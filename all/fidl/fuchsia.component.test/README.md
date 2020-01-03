@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
-*Defined in [fuchsia.component.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/rust/fuchsia-component/blackbox_unit_tests/test.test.fidl#8)*
+*Defined in [fuchsia.component.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/blackbox_unit_tests/test.test.fidl#8)*
 
 <p>A 32-bit counter.</p>
 
@@ -31,7 +31,7 @@
         </tr></table>
 
 ## CounterV2 {#CounterV2}
-*Defined in [fuchsia.component.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/rust/fuchsia-component/blackbox_unit_tests/test.test.fidl#14)*
+*Defined in [fuchsia.component.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/blackbox_unit_tests/test.test.fidl#14)*
 
 <p>A new, 64-bit counter.</p>
 

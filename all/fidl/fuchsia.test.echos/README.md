@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EchoExposedBySibling {#EchoExposedBySibling}
-*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/rust/fuchsia-component/isolated_component_test/echos.test.fidl#8)*
+*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#8)*
 
 
 ### Echo {#Echo}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## EchoExposedByParent {#EchoExposedByParent}
-*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/rust/fuchsia-component/isolated_component_test/echos.test.fidl#13)*
+*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#13)*
 
 
 ### Echo {#Echo}
@@ -62,7 +62,7 @@
         </tr></table>
 
 ## EchoHiddenByParent {#EchoHiddenByParent}
-*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/rust/fuchsia-component/isolated_component_test/echos.test.fidl#18)*
+*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#18)*
 
 
 ### Echo {#Echo}
