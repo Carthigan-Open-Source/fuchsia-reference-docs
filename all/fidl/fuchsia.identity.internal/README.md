@@ -417,41 +417,6 @@ an AccountHandler needs to perform its role in the system.</p>
 <p>This service is supplied into the namespace of AccountHandler by the
 component that launches it (i.e. the AccountManager).</p>
 
-### GetAuthProvider {#GetAuthProvider}
-
-<p>Connects to the <code>AuthProvider</code> implementation for a particular service
-provider, launching it if necessary.  This method will soon be removed
-along with the <code>AuthProvider</code> protocol.</p>
-<p><code>auth_provider_type</code> An OAuth identity provider matching a configuration
-set in an AuthProviderConfig.auth_provider_type
-<code>auth_provider</code> The server end of an <code>AuthProvider</code> channel</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>auth_provider_type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>auth_provider</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.auth/'>fuchsia.auth</a>/<a class='link' href='../fuchsia.auth/#AuthProvider'>AuthProvider</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerContext_GetAuthProvider_Result'>AccountHandlerContext_GetAuthProvider_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetOauth {#GetOauth}
 
 <p>Connects to the <code>Oauth</code> implementation for a particular service provider,
@@ -691,17 +656,6 @@ AuthProviderConfig.auth_provider_type
         </tr>
 </table>
 
-### AccountHandlerContext_GetAuthProvider_Response {#AccountHandlerContext_GetAuthProvider_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### AccountHandlerContext_GetOauth_Response {#AccountHandlerContext_GetOauth_Response}
 *generated*
 
@@ -744,7 +698,7 @@ AuthProviderConfig.auth_provider_type
 ### AccountData {#AccountData}
 
 
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#300)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#289)*
 
 <p>Contents of an account, used for serialization during account transfer.</p>
 
@@ -955,25 +909,6 @@ AuthProviderConfig.auth_provider_type
             <td></td>
         </tr></table>
 
-### AccountHandlerContext_GetAuthProvider_Result {#AccountHandlerContext_GetAuthProvider_Result}
-*generated*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerContext_GetAuthProvider_Response'>AccountHandlerContext_GetAuthProvider_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### AccountHandlerContext_GetOauth_Result {#AccountHandlerContext_GetOauth_Result}
 *generated*
 
@@ -1075,7 +1010,7 @@ AuthProviderConfig.auth_provider_type
                 <code>array</code>[<code><a class='link' href='#HASH_SALT_SIZE'>HASH_SALT_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="EncryptedAccountData">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#306">EncryptedAccountData</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#295">EncryptedAccountData</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>Encrypted form of AccountData.</p>
