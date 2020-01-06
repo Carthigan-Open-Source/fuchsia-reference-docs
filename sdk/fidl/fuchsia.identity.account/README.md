@@ -1591,7 +1591,7 @@ be reported.</p>
 </table>
 
 ### AuthMechanismProperties {#AuthMechanismProperties}
-*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#118)*
+*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#122)*
 
 
 
@@ -1619,7 +1619,7 @@ be reported.</p>
 </table>
 
 ### AuthMechanismEnrollmentMetadata {#AuthMechanismEnrollmentMetadata}
-*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#133)*
+*Defined in [fuchsia.identity.account/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#137)*
 
 
 
@@ -1873,6 +1873,12 @@ a delay, is recommended.</p>
             <td><p>The server is not in the state required to perform the requested
 operation. The request should not be retried unless the server state
 has been corrected before the retry.</p>
+</td>
+        </tr><tr>
+            <td><code>FAILED_AUTHENTICATION</code></td>
+            <td><code>10</code></td>
+            <td><p>The request cannot be processed due to a rejected authentication
+attempt. User consent or input is required before any retry.</p>
 </td>
         </tr></table>
 
@@ -2358,7 +2364,7 @@ LocalAccountId for an account cannot be derived from the LocalPersonaId of
 its personae.</p>
 </td>
         </tr><tr id="AuthMechanismId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#115">AuthMechanismId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#119">AuthMechanismId</a></td>
             <td>
                 <code>string</code></td>
             <td><p>A fuchsia component URI pointing to a component containing an authentication
@@ -2366,7 +2372,7 @@ mechanism. It acts as a unique, stable identifier representing an
 authentication mechanism.</p>
 </td>
         </tr><tr id="AuthMechanismEnrollmentId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#130">AuthMechanismEnrollmentId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/common.fidl#134">AuthMechanismEnrollmentId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>An identifier for an enrollment of an authentication mechanism. It is

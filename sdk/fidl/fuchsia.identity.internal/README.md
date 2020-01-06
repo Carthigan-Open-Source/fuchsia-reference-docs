@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AccountHandlerControl {#AccountHandlerControl}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#81)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#82)*
 
 <p>The control channel for an AccountHandler component.</p>
 <p>This interface is intended only for use by the AccountManager component that
@@ -24,25 +24,25 @@ readable because the disk is not yet decrypted.</li>
 <pre><code>                                       |
                                        V
                                +---------------+
-                +--------------| Uninitialized |
-                |              +---------------+
-                |                      |
-                | PrepareForTransfer   |
-                V                      |
-      +------------------+             |
-      | PendingTransfer  |             |
-      +------------------+             |
-                |                      |
-                | PerformTransfer      | CreateAccount/
-                V                      | LoadAccount
-      +------------------+             |
-      |   Transferred    |             |
-      +------------------+             |
-                |                      |
-                | FinalizeTransfer     |
-                |                      V
-                |              +---------------+
-                +-------------&gt;|  Initialized  |
+                +--------------| Uninitialized |------------+
+                |              +---------------+            |
+                |                      |                    |
+                | PrepareForTransfer   |                    | Preload
+                V                      |                    V
+      +------------------+             |           +------------------+
+      | PendingTransfer  |             |           |      Locked      |
+      +------------------+             |           +------------------+
+                |                      |                    ^
+                | PerformTransfer      |                    |
+                V                      |                    |
+      +------------------+             |                    | LockAccount /
+      |   Transferred    |             | CreateAccount      | UnlockAccount
+      +------------------+             |                    |
+                |                      |                    |
+                | FinalizeTransfer     |                    |
+                |                      V                    |
+                |              +---------------+            |
+                +-------------&gt;|  Initialized  |&lt;-----------+
                                +---------------+
                                        |
                                        | Terminate
@@ -63,6 +63,8 @@ yet known to be valid, and is pending further validation from account
 manager.  The account is not available for use, and regardless of the
 intended lifetime of the account on this device, the account is not
 saved to disk.</li>
+<li><code>Locked</code> - the handler has loaded pre-authentication data, which lets it
+unlock the account subsequently.</li>
 <li><code>Initialized</code> - the handler has loaded account information and is ready
 to serve requests for the <code>Account</code> interface.  If the account is
 persistent on this device, then it is saved to disk.</li>
@@ -72,7 +74,8 @@ terminate.</li>
 
 ### CreateAccount {#CreateAccount}
 
-<p>Creates a completely new Fuchsia account.</p>
+<p>Creates a completely new Fuchsia account, optionally protecting the
+account with a single enrollment of an authentication mechanism.</p>
 <p><code>auth_mechanism_id</code> An <code>AuthMechanismId</code> for a storage
 unlock-capable authentication mechanism. If
 provided, a single enrollment of that
@@ -102,10 +105,10 @@ state.</p>
             </td>
         </tr></table>
 
-### LoadAccount {#LoadAccount}
+### Preload {#Preload}
 
-<p>Loads information about a Fuchsia account that was previously provisioned
-on the current device.</p>
+<p>Loads pre-auth data, which allows the account to be unlocked later.</p>
+<p>This moves the AccountHandler from the <code>Uninitialized</code> state to the <code>Locked</code> state.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Uninitialized</code>
 state.</p>
 
@@ -121,7 +124,55 @@ state.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#AccountHandlerControl_LoadAccount_Result'>AccountHandlerControl_LoadAccount_Result</a></code>
+                <code><a class='link' href='#AccountHandlerControl_Preload_Result'>AccountHandlerControl_Preload_Result</a></code>
+            </td>
+        </tr></table>
+
+### UnlockAccount {#UnlockAccount}
+
+<p>Reach the <code>Initialized</code> state, attempting authentication and unlocking the account where
+necessary.</p>
+<p>Fails with</p>
+<ul>
+<li>FAILED_PRECONDITION if the AccountHandler is not in the <code>Locked</code> or <code>Initialized</code> state.</li>
+<li>FAILED_AUTH_ATTEMPT if the authentication attempt failed.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Result'>AccountHandlerControl_UnlockAccount_Result</a></code>
+            </td>
+        </tr></table>
+
+### LockAccount {#LockAccount}
+
+<p>Reach the <code>Locked</code> state, closing any open <code>Account</code> and <code>Persona</code> channels for the account.</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code> or
+<code>Locked</code> state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_LockAccount_Result'>AccountHandlerControl_LockAccount_Result</a></code>
             </td>
         </tr></table>
 
@@ -410,7 +461,7 @@ component if it hasn't already exited.</p>
 
 
 ## AccountHandlerContext {#AccountHandlerContext}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#253)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#270)*
 
 <p>An interface that supplies the account and authentication services that
 an AccountHandler needs to perform its role in the system.</p>
@@ -536,7 +587,29 @@ AuthProviderConfig.auth_provider_type
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### AccountHandlerControl_LoadAccount_Response {#AccountHandlerControl_LoadAccount_Response}
+### AccountHandlerControl_Preload_Response {#AccountHandlerControl_Preload_Response}
+*generated*
+
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerControl_UnlockAccount_Response {#AccountHandlerControl_UnlockAccount_Response}
+*generated*
+
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerControl_LockAccount_Response {#AccountHandlerControl_LockAccount_Response}
 *generated*
 
 
@@ -698,7 +771,7 @@ AuthProviderConfig.auth_provider_type
 ### AccountData {#AccountData}
 
 
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#289)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#306)*
 
 <p>Contents of an account, used for serialization during account transfer.</p>
 
@@ -738,7 +811,7 @@ AuthProviderConfig.auth_provider_type
             <td></td>
         </tr></table>
 
-### AccountHandlerControl_LoadAccount_Result {#AccountHandlerControl_LoadAccount_Result}
+### AccountHandlerControl_Preload_Result {#AccountHandlerControl_Preload_Result}
 *generated*
 
 
@@ -746,7 +819,45 @@ AuthProviderConfig.auth_provider_type
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#AccountHandlerControl_LoadAccount_Response'>AccountHandlerControl_LoadAccount_Response</a></code>
+                <code><a class='link' href='#AccountHandlerControl_Preload_Response'>AccountHandlerControl_Preload_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_UnlockAccount_Result {#AccountHandlerControl_UnlockAccount_Result}
+*generated*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Response'>AccountHandlerControl_UnlockAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_LockAccount_Result {#AccountHandlerControl_LockAccount_Result}
+*generated*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_LockAccount_Response'>AccountHandlerControl_LockAccount_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1010,7 +1121,7 @@ AuthProviderConfig.auth_provider_type
                 <code>array</code>[<code><a class='link' href='#HASH_SALT_SIZE'>HASH_SALT_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="EncryptedAccountData">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#295">EncryptedAccountData</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#312">EncryptedAccountData</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>Encrypted form of AccountData.</p>
