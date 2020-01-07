@@ -225,6 +225,8 @@ toc:
   path: /reference/fidl/fuchsia.recovery
 - title: fuchsia.recovery.ui
   path: /reference/fidl/fuchsia.recovery.ui
+- title: fuchsia.router.config
+  path: /reference/fidl/fuchsia.router.config
 - title: fuchsia.scenic.scheduling
   path: /reference/fidl/fuchsia.scenic.scheduling
 - title: fuchsia.scenic.snapshot
