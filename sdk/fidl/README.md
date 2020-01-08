@@ -395,10 +395,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.net.dns/index">fuchsia.net.dns</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.net.filter/index">fuchsia.net.filter</a></td>
     <td></td>
 </tr>

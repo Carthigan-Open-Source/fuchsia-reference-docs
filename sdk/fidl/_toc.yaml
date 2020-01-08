@@ -189,8 +189,6 @@ toc:
   path: /reference/fidl/fuchsia.net
 - title: fuchsia.net.dhcp
   path: /reference/fidl/fuchsia.net.dhcp
-- title: fuchsia.net.dns
-  path: /reference/fidl/fuchsia.net.dns
 - title: fuchsia.net.filter
   path: /reference/fidl/fuchsia.net.filter
 - title: fuchsia.net.http
