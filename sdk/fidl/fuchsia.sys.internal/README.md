@@ -103,7 +103,7 @@ and provides a handle to it.</p>
 *Defined in [fuchsia.sys.internal/source_identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#18)*
 
 <p>Identifies a component uniquely within the observing realm.
-Example: hub/r/sys/4566/c/http.cmx/19226/out/objects
+Example: hub/r/sys/4566/c/http.cmx/19226
 moniker: [root, sys, http.cmx]
 component_url: &quot;fuchsia-pkg://fuchsia.com/http#meta/http.cmx&quot;
 component_name: &quot;http.cmx&quot;
