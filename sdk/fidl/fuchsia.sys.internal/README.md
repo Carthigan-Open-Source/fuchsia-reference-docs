@@ -29,13 +29,11 @@ was connected to.</p>
 
 
 ## ComponentEventListener {#ComponentEventListener}
-*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl#24)*
+*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl#22)*
 
 <p>Listener for events about the lifecycle of components.</p>
 <p>When the listener is created it will receive <code>OnStart</code> calls for all
-components that were already in the Realm tree. If some sub-realm has a
-listener attached, events for components under that realm's subtree won't be
-synthesized.</p>
+components that were already in the Realm tree.</p>
 
 ### OnStart {#OnStart}
 
@@ -116,7 +114,7 @@ instance_id: 19226</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>realm_path</code></td>
+            <td><code>moniker</code></td>
             <td>
                 <code>vector&lt;string&gt;[25]</code>
             </td>
@@ -159,8 +157,8 @@ instance_id: 19226</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_REALM_PATH_SEGMENTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#7">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_MONIKER_SEGMENTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#7">MAXIMUM_MONIKER_SEGMENTS</a></td>
             <td>
                     <code>25</code>
                 </td>

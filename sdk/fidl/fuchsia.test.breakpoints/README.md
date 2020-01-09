@@ -210,33 +210,33 @@ the same meaning.</p>
 Depending on its eagerness, this child may/may not be started yet.</p>
 </td>
         </tr><tr>
-            <td><code>BEFORE_START_INSTANCE</code></td>
-            <td><code>2</code></td>
-            <td><p>An instance is about to be started.</p>
-</td>
-        </tr><tr>
             <td><code>POST_DESTROY_INSTANCE</code></td>
-            <td><code>3</code></td>
+            <td><code>2</code></td>
             <td><p>An instance was destroyed successfully. The instance is stopped and no longer
 exists in the parent's realm.</p>
 </td>
         </tr><tr>
             <td><code>PRE_DESTROY_INSTANCE</code></td>
-            <td><code>4</code></td>
+            <td><code>3</code></td>
             <td><p>Destruction of an instance has begun. The instance may/may not be stopped by this point.
 The instance still exists in the parent's realm but will soon be removed.
 TODO(fxb/39417): Ensure the instance is stopped before this event.</p>
 </td>
         </tr><tr>
             <td><code>RESOLVE_INSTANCE</code></td>
-            <td><code>5</code></td>
+            <td><code>4</code></td>
             <td><p>An instance's declaration was resolved successfully for the first time.</p>
 </td>
         </tr><tr>
             <td><code>ROUTE_CAPABILITY</code></td>
-            <td><code>6</code></td>
+            <td><code>5</code></td>
             <td><p>A builtin capability is being requested by a component and requires routing.
 The event propagation system is used to supply the capability being requested.</p>
+</td>
+        </tr><tr>
+            <td><code>START_INSTANCE</code></td>
+            <td><code>6</code></td>
+            <td><p>An instance was bound to. If the instance is executable, it is also started.</p>
 </td>
         </tr><tr>
             <td><code>STOP_INSTANCE</code></td>
