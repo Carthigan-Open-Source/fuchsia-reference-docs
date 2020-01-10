@@ -417,8 +417,6 @@ toc:
   path: /reference/fidl/fuchsia.net
 - title: fuchsia.net.dhcp
   path: /reference/fidl/fuchsia.net.dhcp
-- title: fuchsia.net.dns
-  path: /reference/fidl/fuchsia.net.dns
 - title: fuchsia.net.filter
   path: /reference/fidl/fuchsia.net.filter
 - title: fuchsia.net.http
@@ -499,8 +497,8 @@ toc:
   path: /reference/fidl/fuchsia.space
 - title: fuchsia.stash
   path: /reference/fidl/fuchsia.stash
-- title: fuchsia.storage.ext4server
-  path: /reference/fidl/fuchsia.storage.ext4server
+- title: fuchsia.storage.ext4
+  path: /reference/fidl/fuchsia.storage.ext4
 - title: fuchsia.storage.metrics
   path: /reference/fidl/fuchsia.storage.metrics
 - title: fuchsia.sys
@@ -543,6 +541,8 @@ toc:
   path: /reference/fidl/fuchsia.test.manager
 - title: fuchsia.test.workscheduler
   path: /reference/fidl/fuchsia.test.workscheduler
+- title: fuchsia.testing
+  path: /reference/fidl/fuchsia.testing
 - title: fuchsia.testing.appmgr
   path: /reference/fidl/fuchsia.testing.appmgr
 - title: fuchsia.testing.chrealm
@@ -691,6 +691,8 @@ toc:
   path: /reference/fidl/test.peridot.lib.fidl.appclient
 - title: test.peridot.lib.fidl.jsonxdr
   path: /reference/fidl/test.peridot.lib.fidl.jsonxdr
+- title: test.pkg.eventqueue
+  path: /reference/fidl/test.pkg.eventqueue
 - title: test.processbuilder
   path: /reference/fidl/test.processbuilder
 - title: test.sysmgr

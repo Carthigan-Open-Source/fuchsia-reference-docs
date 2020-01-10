@@ -852,10 +852,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.net.dns/index">fuchsia.net.dns</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.net.filter/index">fuchsia.net.filter</a></td>
     <td></td>
 </tr>
@@ -1017,7 +1013,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.storage.ext4server/index">fuchsia.storage.ext4server</a></td>
+    <td><a href="fuchsia.storage.ext4/index">fuchsia.storage.ext4</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1102,6 +1098,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.test.workscheduler/index">fuchsia.test.workscheduler</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.testing/index">fuchsia.testing</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1403,6 +1403,10 @@
 </tr>
 <tr>
     <td><a href="test.peridot.lib.fidl.jsonxdr/index">test.peridot.lib.fidl.jsonxdr</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.pkg.eventqueue/index">test.pkg.eventqueue</a></td>
     <td></td>
 </tr>
 <tr>
