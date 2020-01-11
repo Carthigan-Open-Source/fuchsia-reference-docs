@@ -228,11 +228,19 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>IDLE</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>IDLE implies that the system is not currently being used by a user.
+In other words, the system is not ACTIVE.</p>
+</td>
         </tr><tr>
             <td><code>ACTIVE</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>ACTIVE implies that a user has recently or is currently using the
+system.</p>
+<p>Activity can be signalled by discrete interactions (cursor, keyboard,
+touchscreen), or by ongoing activities (video playback).</p>
+<p>The specific meaning of &quot;recently&quot; is an implementation
+detail of the Activity Service, but a typical value is 15 minutes.</p>
+</td>
         </tr></table>
 
 

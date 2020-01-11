@@ -265,6 +265,8 @@ toc:
   path: /reference/fidl/fuchsia.fonts
 - title: fuchsia.fonts.experimental
   path: /reference/fidl/fuchsia.fonts.experimental
+- title: fuchsia.fshost
+  path: /reference/fidl/fuchsia.fshost
 - title: fuchsia.game.tennis
   path: /reference/fidl/fuchsia.game.tennis
 - title: fuchsia.gpu.magma
@@ -397,6 +399,8 @@ toc:
   path: /reference/fidl/fuchsia.mem
 - title: fuchsia.memory
   path: /reference/fidl/fuchsia.memory
+- title: fuchsia.migration
+  path: /reference/fidl/fuchsia.migration
 - title: fuchsia.modular
   path: /reference/fidl/fuchsia.modular
 - title: fuchsia.modular.auth

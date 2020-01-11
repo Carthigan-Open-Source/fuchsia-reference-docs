@@ -536,6 +536,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.fshost/index">fuchsia.fshost</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.game.tennis/index">fuchsia.game.tennis</a></td>
     <td></td>
 </tr>
@@ -809,6 +813,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.memory/index">fuchsia.memory</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.migration/index">fuchsia.migration</a></td>
     <td></td>
 </tr>
 <tr>

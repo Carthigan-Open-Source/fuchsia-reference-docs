@@ -292,7 +292,7 @@ service opening event.</p>
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#44)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#71)*
 
 
 ### CreateView {#CreateView}
@@ -607,9 +607,6 @@ log messages to the system logger using the console APIs (<code>debug()</code>, 
 
 ### SetEnableInput {#SetEnableInput}
 
-<p>Used at runtime to enable or disable user input processing (e.g. keyboard, mouse, touch) on
-a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
-<p>Input is enabled by default.</p>
 
 #### Request
 <table>
@@ -618,6 +615,29 @@ a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
             <td><code>enable_input</code></td>
             <td>
                 <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+### ConfigureInputTypes {#ConfigureInputTypes}
+
+<p>Used at runtime to enable or disable user processing for specific types of input on
+a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
+<p>All input types are enabled by default.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enable</code></td>
+            <td>
+                <code><a class='link' href='#InputTypes'>InputTypes</a></code>
+            </td>
+        </tr><tr>
+            <td><code>disable</code></td>
+            <td>
+                <code><a class='link' href='#InputTypes'>InputTypes</a></code>
             </td>
         </tr></table>
 
@@ -692,7 +712,7 @@ should call this method before <a class='link' href='../fuchsia.web.Frame/'>fuch
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#217)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#248)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -753,7 +773,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#243)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#274)*
 
 
 ### OnPopupFrameCreated {#OnPopupFrameCreated}
@@ -1082,7 +1102,7 @@ Type: <code>int32</code>
 ### FrameError {#FrameError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#30)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#57)*
 
 <p>Represents the return status of a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> method.</p>
 
@@ -1443,7 +1463,7 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#193)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#224)*
 
 
 
@@ -1480,7 +1500,7 @@ client.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#234)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#265)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -1913,7 +1933,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ## **XUNIONS**
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#206)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#237)*
 
 
 <table>
@@ -1926,7 +1946,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#210)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#241)*
 
 
 <table>
@@ -2031,6 +2051,53 @@ Requires <a class='link' href='#fuchsia.media.drm.Widevine'>fuchsia.media.drm.Wi
             <td>64</td>
             <td><p>Allows embedders to render web content without graphical output or Scenic.
 Not compatible with the <a class='link' href='#VULKAN'>VULKAN</a> flag.</p>
+</td>
+        </tr></table>
+
+### InputTypes {#InputTypes}
+Type: <code>uint64</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>KEY</td>
+            <td>1</td>
+            <td><p>Keyboard events.</p>
+</td>
+        </tr><tr>
+            <td>MOUSE_CLICK</td>
+            <td>2</td>
+            <td><p>Mouse button events, for any button.</p>
+</td>
+        </tr><tr>
+            <td>MOUSE_WHEEL</td>
+            <td>4</td>
+            <td><p>Mouse scroll wheel events.</p>
+</td>
+        </tr><tr>
+            <td>MOUSE_MOVE</td>
+            <td>8</td>
+            <td><p>Mouse movement events.</p>
+</td>
+        </tr><tr>
+            <td>GESTURE_TAP</td>
+            <td>16</td>
+            <td><p>Single tapping with one finger.</p>
+</td>
+        </tr><tr>
+            <td>GESTURE_PINCH</td>
+            <td>32</td>
+            <td><p>Pinching (for zooming).</p>
+</td>
+        </tr><tr>
+            <td>GESTURE_DRAG</td>
+            <td>64</td>
+            <td><p>Dragging a finger (for scrolling).</p>
+</td>
+        </tr><tr>
+            <td>ALL</td>
+            <td>9223372036854775808</td>
+            <td><p>Matches all input types.</p>
 </td>
         </tr></table>
 
