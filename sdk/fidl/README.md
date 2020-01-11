@@ -239,6 +239,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.telephony.transport/index">fuchsia.hardware.telephony.transport</a></td>
     <td></td>
 </tr>
