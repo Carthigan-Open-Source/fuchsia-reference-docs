@@ -92,6 +92,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.camera3/index">fuchsia.camera3</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.castauth/index">fuchsia.castauth</a></td>
     <td></td>
 </tr>

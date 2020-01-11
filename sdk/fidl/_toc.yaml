@@ -43,6 +43,8 @@ toc:
   path: /reference/fidl/fuchsia.camera2
 - title: fuchsia.camera2.hal
   path: /reference/fidl/fuchsia.camera2.hal
+- title: fuchsia.camera3
+  path: /reference/fidl/fuchsia.camera3
 - title: fuchsia.castauth
   path: /reference/fidl/fuchsia.castauth
 - title: fuchsia.castconfig
