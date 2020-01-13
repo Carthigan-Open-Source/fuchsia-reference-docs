@@ -154,6 +154,34 @@ to EndOngoingActivity.
 
 ## **ENUMS**
 
+### LidState {#LidState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.activity/activity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/activity.fidl#38)*
+
+<p>LidState is an enumeration of states that a clamshell-like device's lid may
+be in.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>OPEN</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CLOSED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FLIPPED</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 ### State {#State}
 Type: <code>uint32</code>
 
@@ -192,7 +220,7 @@ detail of the Activity Service, but a typical value is 15 minutes.</p>
 ### GenericActivity {#GenericActivity}
 
 
-*Defined in [fuchsia.ui.activity/activity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/activity.fidl#21)*
+*Defined in [fuchsia.ui.activity/activity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/activity.fidl#24)*
 
 <p>GenericActivity is a user or system activity of unspecified type, e.g.
 a keyboard press or an alarm going off.</p>
@@ -209,6 +237,26 @@ a keyboard press or an alarm going off.</p>
             <td><p>Brief human-readable label for the activity, for logging/debugging.
 e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
 </td>
+        </tr></table>
+
+### LidActivity {#LidActivity}
+
+
+*Defined in [fuchsia.ui.activity/activity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/activity.fidl#32)*
+
+<p>LidActivity is an event originating from a change in the state of the lid
+of a clamshell-like device.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#LidState'>LidState</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -230,10 +278,18 @@ e.g. &quot;cursor&quot;, &quot;key&quot;, &quot;video&quot;</p>
             </td>
             <td><p>Activities that require no special handling.</p>
 </td>
+        </tr><tr>
+            <td><code>lid</code></td>
+            <td>
+                <code><a class='link' href='#LidActivity'>LidActivity</a></code>
+            </td>
+            <td><p>An activity originating from opening or closing the lid of a
+clamshell-format device.</p>
+</td>
         </tr></table>
 
 ### OngoingActivity {#OngoingActivity}
-*Defined in [fuchsia.ui.activity/activity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/activity.fidl#14)*
+*Defined in [fuchsia.ui.activity/activity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/activity.fidl#17)*
 
 <p>OngoingActivity is an activity which has a definite start and end time.</p>
 
