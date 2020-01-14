@@ -5,36 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Control {#Control}
-*Defined in [fuchsia.ui.activity/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/control.fidl#19)*
-
-<p>The Control protocol can be used to override the activity state of the
-Activity Service.</p>
-<p>State provided through this interface takes precedence over state which
-is determined based on activity sent through the Tracker API.</p>
-<p>Once a state has been assigned through this protocol, the Activity
-Service will no longer determine state based on input to the Tracker
-protocol, and instead will only report state transitions occuring through
-the Control protocol.</p>
-
-### SetState {#SetState}
-
-<p>Sets the Activity Service's state to |state|.
-All listeners registered through the Provider protocol will immediately
-be notified of the new state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## Provider {#Provider}
 *Defined in [fuchsia.ui.activity/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/provider.fidl#12)*
 

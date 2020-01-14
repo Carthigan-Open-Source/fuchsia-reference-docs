@@ -37,9 +37,9 @@ to expect the registered types.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StartComponentManager {#StartComponentManager}
+### StartComponentTree {#StartComponentTree}
 
-<p>Begins component manager's execution.
+<p>Resume the execution of component manager and start the component tree.
 This method is a no-op when invoked more than once or by
 a component inside component manager.</p>
 

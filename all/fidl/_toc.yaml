@@ -199,6 +199,8 @@ toc:
   path: /reference/fidl/fuchsia.camera2
 - title: fuchsia.camera2.hal
   path: /reference/fidl/fuchsia.camera2.hal
+- title: fuchsia.camera3
+  path: /reference/fidl/fuchsia.camera3
 - title: fuchsia.castauth
   path: /reference/fidl/fuchsia.castauth
 - title: fuchsia.castconfig
@@ -309,6 +311,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.rtc
 - title: fuchsia.hardware.securemem
   path: /reference/fidl/fuchsia.hardware.securemem
+- title: fuchsia.hardware.serial
+  path: /reference/fidl/fuchsia.hardware.serial
 - title: fuchsia.hardware.tee
   path: /reference/fidl/fuchsia.hardware.tee
 - title: fuchsia.hardware.telephony.transport
@@ -569,6 +573,8 @@ toc:
   path: /reference/fidl/fuchsia.tts
 - title: fuchsia.ui.activity
   path: /reference/fidl/fuchsia.ui.activity
+- title: fuchsia.ui.activity.control
+  path: /reference/fidl/fuchsia.ui.activity.control
 - title: fuchsia.ui.app
   path: /reference/fidl/fuchsia.ui.app
 - title: fuchsia.ui.brightness

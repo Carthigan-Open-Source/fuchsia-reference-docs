@@ -404,6 +404,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.camera3/index">fuchsia.camera3</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.castauth/index">fuchsia.castauth</a></td>
     <td></td>
 </tr>
@@ -624,6 +628,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.securemem/index">fuchsia.hardware.securemem</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1154,6 +1162,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.activity/index">fuchsia.ui.activity</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.activity.control/index">fuchsia.ui.activity.control</a></td>
     <td></td>
 </tr>
 <tr>
