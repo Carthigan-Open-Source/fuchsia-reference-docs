@@ -1261,8 +1261,15 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#26)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#33)*
 
+<p>DisplaySettings are used to determine the output state of the display.
+The display can be toggled between two modes, auto-brightness on and
+auto-brightness off. When auto-brightness is on a manual offset to the
+total output brightness can be applied by setting <code>user_brightness_offset</code>.
+When auto-brightness is off the display brightness is set manually by
+setting brightness_value. All values can be set at any time to persist
+settings for either mode.</p>
 
 
 <table>
@@ -1273,20 +1280,30 @@ is currently running. Read-only field, cannot be set by client.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>Auto brightness enabled</p>
+</td>
         </tr><tr>
             <td>2</td>
             <td><code>brightness_value</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td><p>Manually set brightness value [0.0 - 1.0]</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>user_brightness_offset</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>User defined offset to the total auto brightness output [-1.0 - 1.0]</p>
+</td>
         </tr></table>
 
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#31)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
 
 
 
