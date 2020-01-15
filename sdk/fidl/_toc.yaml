@@ -283,6 +283,8 @@ toc:
   path: /reference/fidl/fuchsia.tracing.provider
 - title: fuchsia.ui.activity
   path: /reference/fidl/fuchsia.ui.activity
+- title: fuchsia.ui.activity.control
+  path: /reference/fidl/fuchsia.ui.activity.control
 - title: fuchsia.ui.app
   path: /reference/fidl/fuchsia.ui.app
 - title: fuchsia.ui.brightness

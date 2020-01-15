@@ -584,6 +584,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.activity.control/index">fuchsia.ui.activity.control</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.app/index">fuchsia.ui.app</a></td>
     <td></td>
 </tr>
