@@ -91,18 +91,27 @@ evidence to set the system's activity state.</p>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### StartOngoingActivity {#StartOngoingActivity}
 
 <p>Reports the start of an ongoing activity such as media playback.
-Returns a unique |activity_id| which is expected to be later passed
-to EndOngoingActivity.
+|activity_id| is a unique identifier which is expected to be later
+passed to EndOngoingActivity.
 |start_time| is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>activity_id</code></td>
+            <td>
+                <code><a class='link' href='#OngoingActivityId'>OngoingActivityId</a></code>
+            </td>
+        </tr><tr>
             <td><code>activity</code></td>
             <td>
                 <code><a class='link' href='#OngoingActivity'>OngoingActivity</a></code>
@@ -118,17 +127,12 @@ to EndOngoingActivity.
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>activity_id</code></td>
-            <td>
-                <code><a class='link' href='#OngoingActivityId'>OngoingActivityId</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 ### EndOngoingActivity {#EndOngoingActivity}
 
 <p>Reports the end of an ongoing activity such as media playback.
-|activity_id| is the nonce which was returned by StartOngoingActivity.
+|activity_id| is the nonce which was passed into StartOngoingActivity.
 |end_time| is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 
 #### Request
@@ -147,6 +151,10 @@ to EndOngoingActivity.
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
