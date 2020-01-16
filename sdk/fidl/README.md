@@ -80,6 +80,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.buttons/index">fuchsia.buttons</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.camera/index">fuchsia.camera</a></td>
     <td></td>
 </tr>
@@ -258,6 +262,11 @@
     <td><a href="fuchsia.identity.account/index">fuchsia.identity.account</a></td>
     <td> Defines the protocols used to interface with the core Fuchsia identity
  system.</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.identity.authentication/index">fuchsia.identity.authentication</a></td>
+    <td> Defines the protocols used to enroll and interact with user
+ authentication mechanisms.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.identity.external/index">fuchsia.identity.external</a></td>

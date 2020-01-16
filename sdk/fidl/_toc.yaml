@@ -37,6 +37,8 @@ toc:
   path: /reference/fidl/fuchsia.bluetooth.test
 - title: fuchsia.boot
   path: /reference/fidl/fuchsia.boot
+- title: fuchsia.buttons
+  path: /reference/fidl/fuchsia.buttons
 - title: fuchsia.camera
   path: /reference/fidl/fuchsia.camera
 - title: fuchsia.camera2
@@ -125,6 +127,8 @@ toc:
   path: /reference/fidl/fuchsia.hwinfo
 - title: fuchsia.identity.account
   path: /reference/fidl/fuchsia.identity.account
+- title: fuchsia.identity.authentication
+  path: /reference/fidl/fuchsia.identity.authentication
 - title: fuchsia.identity.external
   path: /reference/fidl/fuchsia.identity.external
 - title: fuchsia.identity.internal
