@@ -103,6 +103,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.block.volume
 - title: fuchsia.hardware.bluetooth
   path: /reference/fidl/fuchsia.hardware.bluetooth
+- title: fuchsia.hardware.cpu.ctrl
+  path: /reference/fidl/fuchsia.hardware.cpu.ctrl
 - title: fuchsia.hardware.display
   path: /reference/fidl/fuchsia.hardware.display
 - title: fuchsia.hardware.ethernet
