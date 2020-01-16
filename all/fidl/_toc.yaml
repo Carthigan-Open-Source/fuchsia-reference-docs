@@ -247,6 +247,8 @@ toc:
   path: /reference/fidl/fuchsia.examples
 - title: fuchsia.examples.hello
   path: /reference/fidl/fuchsia.examples.hello
+- title: fuchsia.examples.inspect
+  path: /reference/fidl/fuchsia.examples.inspect
 - title: fuchsia.examples.intl.manager
   path: /reference/fidl/fuchsia.examples.intl.manager
 - title: fuchsia.examples.intl.wisdom
@@ -287,6 +289,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.bluetooth
 - title: fuchsia.hardware.camera
   path: /reference/fidl/fuchsia.hardware.camera
+- title: fuchsia.hardware.cpu.ctrl
+  path: /reference/fidl/fuchsia.hardware.cpu.ctrl
 - title: fuchsia.hardware.cpu.insntrace
   path: /reference/fidl/fuchsia.hardware.cpu.insntrace
 - title: fuchsia.hardware.display
@@ -495,6 +499,8 @@ toc:
   path: /reference/fidl/fuchsia.services.examples
 - title: fuchsia.session
   path: /reference/fidl/fuchsia.session
+- title: fuchsia.session.examples
+  path: /reference/fidl/fuchsia.session.examples
 - title: fuchsia.settings
   path: /reference/fidl/fuchsia.settings
 - title: fuchsia.setui

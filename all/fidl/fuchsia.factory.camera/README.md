@@ -18,9 +18,9 @@ and send data back to a SL4F Facade.</p>
 it. If the device has multiple cameras, the first one listed is chosen.</p>
 <ul>
 <li>response <code>camera_id</code> Identifies the camera. This should not change throughout
-the lifetime of the camera. Is null if no camera exists.</li>
+the lifetime of the camera.</li>
 <li>response <code>camera_info</code> A table providing identifying information about the
-camera. Is null if no camera exists.</li>
+camera.</li>
 </ul>
 <ul>
 <li>error A value indicating whether there is a camera.</li>
@@ -70,7 +70,7 @@ camera. Is null if no camera exists.</li>
 <ul>
 <li>request <code>mode</code> One of the camera's predefined sensor modes (fpms, resolution,
 etc).</li>
-<li>request <code>exposure</code> The camera's sensor exposure parameter.</li>
+<li>request <code>integration_time</code> The camera's sensor integration time parameter.</li>
 <li>request <code>analog_gain</code> The camera's sensor analog gain parameter.</li>
 <li>request <code>digital_gain</code> The camera's sensor digital gain parameter.</li>
 </ul>
@@ -90,9 +90,9 @@ is no camera or it is not streaming.</li>
                 <code>uint32</code>
             </td>
         </tr><tr>
-            <td><code>exposure</code></td>
+            <td><code>integration_time</code></td>
             <td>
-                <code>uint32</code>
+                <code>int32</code>
             </td>
         </tr><tr>
             <td><code>analog_gain</code></td>

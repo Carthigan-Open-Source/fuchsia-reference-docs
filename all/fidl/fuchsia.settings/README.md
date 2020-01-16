@@ -333,6 +333,66 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
+## NightMode {#NightMode}
+*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#15)*
+
+<p>Modify or watch Night Mode setting. Night mode puts the device in a
+restricted mode which can be overrided if the user prefers. During night
+mode, the following settings apply as per night mode parameters:</p>
+<ol>
+<li>DoNotDisturb is enabled/not.</li>
+<li>System volume is set to an override maximum.</li>
+<li>LED Brightness is set to an overridable maximum.</li>
+<li>Sleep mode is enabled/not.</li>
+</ol>
+
+### Watch {#Watch}
+
+<p>Gets the current <a class='link' href='#NightModeSettings'>NightModeSettings</a>. Returns immediately on first
+call; subsequent calls return when the values change.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#NightModeSettings'>NightModeSettings</a></code>
+            </td>
+        </tr></table>
+
+### Set {#Set}
+
+<p>Sets <a class='link' href='#NightModeSettings'>NightModeSettings</a> settings. Any field not explicitly set in
+the table performs a no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#NightModeSettings'>NightModeSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#NightMode_Set_Result'>NightMode_Set_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Privacy {#Privacy}
 *Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#8)*
 
@@ -631,6 +691,17 @@ not perform any system operation.</p>
 </table>
 
 ### Intl_Set_Response {#Intl_Set_Response}
+*generated*
+
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### NightMode_Set_Response {#NightMode_Set_Response}
 *generated*
 
 
@@ -1190,8 +1261,15 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#26)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#33)*
 
+<p>DisplaySettings are used to determine the output state of the display.
+The display can be toggled between two modes, auto-brightness on and
+auto-brightness off. When auto-brightness is on a manual offset to the
+total output brightness can be applied by setting <code>user_brightness_offset</code>.
+When auto-brightness is off the display brightness is set manually by
+setting brightness_value. All values can be set at any time to persist
+settings for either mode.</p>
 
 
 <table>
@@ -1202,20 +1280,30 @@ is currently running. Read-only field, cannot be set by client.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>Auto brightness enabled</p>
+</td>
         </tr><tr>
             <td>2</td>
             <td><code>brightness_value</code></td>
             <td>
                 <code>float32</code>
             </td>
-            <td></td>
+            <td><p>Manually set brightness value [0.0 - 1.0]</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>user_brightness_offset</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>User defined offset to the total auto brightness output [-1.0 - 1.0]</p>
+</td>
         </tr></table>
 
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#31)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
 
 
 
@@ -1313,6 +1401,26 @@ fields.</p>
                 <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#TimeZoneId'>TimeZoneId</a></code>
             </td>
             <td><p>The currently set time zone.</p>
+</td>
+        </tr></table>
+
+### NightModeSettings {#NightModeSettings}
+
+
+*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#26)*
+
+<p>Settings related to Night mode.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>night_mode_status</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the device is in Night mode.</p>
 </td>
         </tr></table>
 
@@ -1560,6 +1668,25 @@ over during setup.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Intl_Set_Response'>Intl_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### NightMode_Set_Result {#NightMode_Set_Result}
+*generated*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#NightMode_Set_Response'>NightMode_Set_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

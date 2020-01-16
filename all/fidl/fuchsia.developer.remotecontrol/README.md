@@ -73,7 +73,7 @@
             <td>1</td>
             <td><code>exit_code</code></td>
             <td>
-                <code>uint32</code>
+                <code>int64</code>
             </td>
             <td></td>
         </tr><tr>

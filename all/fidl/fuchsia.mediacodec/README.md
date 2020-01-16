@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#255)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#258)*
 
 
 ### OnCodecList {#OnCodecList}
@@ -69,7 +69,7 @@
 ## **STRUCTS**
 
 ### CodecDescription {#CodecDescription}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#220)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#223)*
 
 
 
@@ -165,7 +165,7 @@ warnings/errors when a new value is added.</p>
 ### CodecType {#CodecType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#215)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#218)*
 
 
 
@@ -205,7 +205,10 @@ video/h264
 video/vp9
 audio/aac
 input_details.oob_bytes must be an AudioSpecificConfig() as defined
-by AAC spec.</p>
+by AAC spec.
+audio/sbc
+input_details.oob_bytes must be Codec Specific Information Elements
+for SBC as defined by the A2DP spec.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -375,7 +378,7 @@ on input by closing the StreamProcessor channel.</p>
 ### CreateEncoder_Params {#CreateEncoder_Params}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#201)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#204)*
 
 <p>Parameters used to request an encoder.</p>
 

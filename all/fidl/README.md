@@ -500,6 +500,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.examples.inspect/index">fuchsia.examples.inspect</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.examples.intl.manager/index">fuchsia.examples.intl.manager</a></td>
     <td></td>
 </tr>
@@ -577,6 +581,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.camera/index">fuchsia.hardware.camera</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.cpu.ctrl/index">fuchsia.hardware.cpu.ctrl</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1006,6 +1014,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.session/index">fuchsia.session</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.session.examples/index">fuchsia.session.examples</a></td>
     <td></td>
 </tr>
 <tr>
