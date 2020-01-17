@@ -400,6 +400,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.minfs/index">fuchsia.minfs</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.modular/index">fuchsia.modular</a></td>
     <td></td>
 </tr>
