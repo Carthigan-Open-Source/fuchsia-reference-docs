@@ -136,19 +136,24 @@ by a higher layer.</p>
 
 
 
-### WatchPeers {#WatchPeers}
+### ListDevices {#ListDevices}
 
-<p>Monitors updates for connectable peers known to the system. Replies only when
-peers have been added, modified, or removed since the most recent call to WatchPeers().</p>
-<p>Peers are added and updated as new information is obtained during discovery, connection
-establishment, and bonding procedures.</p>
-<p>Peers are removed either:
-a. explicitly via <a class='link' href='../fuchsia.bluetooth.host.Host/'>fuchsia.bluetooth.host.Host</a>/<a class='link' href='../fuchsia.bluetooth.host.Host/#Forget'>Forget</a>, or
-b. no transmission has been received from the peer for an internally determined duration
-of time and the peer is neither connected nor bonded.</p>
+<p>Returns a list of all known connectable devices, included those that are
+currently connected and/or bonded. This list does not include
+non-connectable devices such as LE broadcasters.</p>
+<p>Notes:</p>
 <ul>
-<li>response <code>updated</code> Peers that were added or updated since the last call to WatchPeers().</li>
-<li>response <code>removed</code> Ids of peers that were removed since the last call to WatchPeers().</li>
+<li>
+<p>When used in the GAP central role (BR/EDR or LE) the listed devices are
+obtained during discovery and connection procedures. While in the
+peripheral role, this will contain devices that have successfully initiated
+connections to this host.</p>
+</li>
+<li>
+<p>This list contains connectable devices that are discovered or connected
+via other interfaces obtained using the interface request methods declared
+above.</p>
+</li>
 </ul>
 
 #### Request
@@ -161,14 +166,9 @@ of time and the peer is neither connected nor bonded.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>updated</code></td>
+            <td><code>devices</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Peer'>Peer</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>removed</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#RemoteDevice'>RemoteDevice</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -225,11 +225,13 @@ of time and the peer is neither connected nor bonded.</p>
 ### StartDiscovery {#StartDiscovery}
 
 <p>Initiates a general discovery procedure for BR/EDR and LE devices. On success, discovered
-peers can be monitored using the <a class='link' href='#Host.WatchPeers'>Host.WatchPeers</a> method.</p>
+devices will be reported via OnDeviceUpdated events.</p>
 <p>On the LE transport, only general-discoverable and connectable peripherals will be reported.</p>
 <p>Discovery will continue until it is terminated via StopDiscovery() or if the Host protocol
 channel gets closed. If the device does not support BR/EDR, only LE discovery will be
 performed.</p>
+<p>An OnDeviceUpdated event will be sent when the discovery procedures are
+started.</p>
 
 #### Request
 <table>
@@ -436,9 +438,9 @@ enforced during service access.</p>
 
 ### Forget {#Forget}
 
-<p>Deletes a peer from the Bluetooth host. If the peer is connected, it will be disconnected.
-<code>device_id</code> will no longer refer to any peer, even if a device with the same address is
-discovered again.</p>
+<p>Deletes a peer from the Bluetooth host. If the peer is connected, it will be disconnected,
+then OnDeviceUpdated will be sent. OnDeviceRemoved will be sent. <code>device_id</code> will no longer
+refer to any peer, even if a device with the same address(es) is discovered again.</p>
 <p>Returns success after no peer exists that's identified by <code>device_id</code> (even if it didn't
 exist before Forget), failure if the peer specified by <code>device_id</code> could not be
 disconnected or deleted and still exists.</p>
@@ -554,6 +556,38 @@ using the provided bonding data.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### OnDeviceUpdated {#OnDeviceUpdated}
+
+<p>Events that are sent when a connectable device is added, updated, or
+removed as a result of connection and discovery procedures.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#RemoteDevice'>RemoteDevice</a></code>
+            </td>
+        </tr></table>
+
+### OnDeviceRemoved {#OnDeviceRemoved}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string</code>
             </td>
         </tr></table>
 

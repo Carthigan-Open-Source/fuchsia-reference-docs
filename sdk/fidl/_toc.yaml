@@ -333,6 +333,8 @@ toc:
   path: /reference/fidl/fuchsia.update.channelcontrol
 - title: fuchsia.virtualaudio
   path: /reference/fidl/fuchsia.virtualaudio
+- title: fuchsia.virtualconsole
+  path: /reference/fidl/fuchsia.virtualconsole
 - title: fuchsia.vulkan.loader
   path: /reference/fidl/fuchsia.vulkan.loader
 - title: fuchsia.web

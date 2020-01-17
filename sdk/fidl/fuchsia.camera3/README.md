@@ -252,18 +252,17 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 <p>A Stream represents timing, sequencing, and other camera-specific properties that apply to a set
 of buffers.</p>
 
-### SetCropRegion {#SetCropRegion}
+### SetRegionOfInterest {#SetRegionOfInterest}
 
-<p>Sets the Stream's crop region to the provided region, with the top-left of the image
-represented by (0,0) and the bottom-right of the image represented by (1,1). The resulting
-content is subsequently scaled to fill the output buffer. If the implementation does not
-precisely support the provided value, it will be expanded to the minimum region that covers
-the provided region. If region is set to null, the crop region is unset, which is
-equivalent to specifying a region covering the entire image. Upon initial connection, the
-region is unset. Frames requested after calling this method will return with the new
-region, however previously sent frames may still be in flight using the previous region.
-If the stream does not support crop region, the connection is closed with the
-ZX_ERR_NOT_SUPPORTED epitaph.</p>
+<p>Sets the region of interest to the provided region, with the top-left of the image
+represented by (0,0) and the bottom-right of the image represented by (1,1). If the
+implementation does not precisely support the provided value, it will be expanded to the
+minimum region that covers the provided region. If region is set to null, the region of
+interest is unset, which is equivalent to specifying a region covering the entire image.
+Upon initial connection, the region of interest is unset. Frames requested after calling
+this method will return with the new region, however previously sent frames may still be in
+flight using the previous region. If the stream does not support region of interest, the
+connection is closed with the ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 #### Request
 <table>
@@ -277,11 +276,12 @@ ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 
 
-### WatchCropRegion {#WatchCropRegion}
+### WatchRegionOfInterest {#WatchRegionOfInterest}
 
-<p>Returns the crop region if it has changed from a previously returned value, or is called by
-a client for the first time. Frame callbacks received after receiving this callback reflect
-the use of the new region. See SetCropRegion for a description of the region parameter.</p>
+<p>Returns the region of interest if it has changed from a previously returned value, or is
+called by a client for the first time. Frame callbacks received after receiving this
+callback reflect the use of the new region. See SetRegionOfInterest for a description of
+the region parameter.</p>
 
 #### Request
 <table>
@@ -320,9 +320,9 @@ index 0.</p>
 
 ### WatchResolution {#WatchResolution}
 
-<p>Returns the resolution index if it has changed from a previously returned value, or is
-called by a client for the first time. Frame callbacks received after receiving this
-callback reflect the new resolution.</p>
+<p>Returns the resolution it has changed from a previously returned value, or is called by a
+client for the first time. Frame callbacks received after receiving this callback reflect
+the new region.</p>
 
 #### Request
 <table>
@@ -334,9 +334,9 @@ callback reflect the new resolution.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>index</code></td>
+            <td><code>region</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
             </td>
         </tr></table>
 
@@ -546,11 +546,11 @@ resolution, and that resolution will match that specified by image_format.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>supports_crop_region</code></td>
+            <td><code>supports_region_of_interest</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Indicates whether a stream supports the SetCropRegion method.</p>
+            <td><p>Indicates whether a stream supports the SetRegionOfInterest method.</p>
 </td>
             <td>No default</td>
         </tr>
