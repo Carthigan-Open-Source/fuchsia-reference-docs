@@ -1013,7 +1013,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### CustomAttributeValue {#CustomAttributeValue}
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#218)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#215)*
 
 
 
@@ -1039,7 +1039,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### MediaAttributes {#MediaAttributes}
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#259)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#256)*
 
 
 
@@ -1408,16 +1408,12 @@ Type: <code>uint8</code>
             <td><code>GROUP_REPEAT</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr><tr>
-            <td><code>RESERVED</code></td>
-            <td><code>255</code></td>
-            <td></td>
         </tr></table>
 
 ### ShuffleMode {#ShuffleMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#175)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#174)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1435,16 +1431,12 @@ Type: <code>uint8</code>
             <td><code>GROUP_SHUFFLE</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
-            <td><code>RESERVED</code></td>
-            <td><code>255</code></td>
-            <td></td>
         </tr></table>
 
 ### ScanMode {#ScanMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#183)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#181)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1462,16 +1454,12 @@ Type: <code>uint8</code>
             <td><code>GROUP_SCAN</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr><tr>
-            <td><code>RESERVED</code></td>
-            <td><code>255</code></td>
-            <td></td>
         </tr></table>
 
 ### Equalizer {#Equalizer}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#191)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#188)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1490,7 +1478,7 @@ Type: <code>uint8</code>
 ### PlayerApplicationSettingAttributeId {#PlayerApplicationSettingAttributeId}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#210)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#207)*
 
 <p>0x80 - 0xFF is reserved for custom player application settings.
 Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
@@ -1518,7 +1506,7 @@ Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 ### AvcPanelCommand {#AvcPanelCommand}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#287)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#284)*
 
 <p>Defined by AV\C Panel specification.</p>
 
@@ -1854,7 +1842,7 @@ Defined by AVRCP 1.6.2 Sec 6.7.2.</p>
 ### CustomPlayerApplicationSetting {#CustomPlayerApplicationSetting}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#225)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#222)*
 
 <p>Specification allowed player application settings.
 Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
@@ -1900,7 +1888,7 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 ### PlayerApplicationSettings {#PlayerApplicationSettings}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#241)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#238)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1952,7 +1940,7 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 ### PlayStatus {#PlayStatus}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#272)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#269)*
 
 <p>Status of currently playing media on the TG.
 Defined by AVRCP 1.6.2 section 6.7.1, Table 6.29.</p>
@@ -2448,7 +2436,7 @@ Defined by AVRCP 1.6.2 Appendix H.</p>
 </td>
         </tr>
     <tr id="MAX_CUSTOM_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#198">MAX_CUSTOM_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#195">MAX_CUSTOM_ATTRIBUTES</a></td>
             <td>
                     <code>127</code>
                 </td>
@@ -2458,7 +2446,7 @@ Defined by AVRCP 1.6.2 Appendix F.</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTE_VALUES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#202">MAX_ATTRIBUTE_VALUES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#199">MAX_ATTRIBUTE_VALUES</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2468,7 +2456,7 @@ Defined by AVRCP 1.6.2 Sec 6.5.2</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#206">MAX_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#203">MAX_ATTRIBUTES</a></td>
             <td>
                     <code>131</code>
                 </td>
