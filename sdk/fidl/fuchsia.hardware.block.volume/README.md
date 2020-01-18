@@ -600,8 +600,8 @@
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="AllocatePartitionFlagInactive">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#46">AllocatePartitionFlagInactive</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ALLOCATE_PARTITION_FLAG_INACTIVE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#46">ALLOCATE_PARTITION_FLAG_INACTIVE</a></td>
             <td>
                     <code>1</code>
                 </td>
