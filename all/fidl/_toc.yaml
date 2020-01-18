@@ -411,6 +411,8 @@ toc:
   path: /reference/fidl/fuchsia.memory
 - title: fuchsia.migration
   path: /reference/fidl/fuchsia.migration
+- title: fuchsia.minfs
+  path: /reference/fidl/fuchsia.minfs
 - title: fuchsia.modular
   path: /reference/fidl/fuchsia.modular
 - title: fuchsia.modular.auth

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#17)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#17)*
 
 
 ### TestMethod {#TestMethod}
@@ -97,7 +97,7 @@
 </table>
 
 ### HasBigArray {#HasBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#23)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#23)*
 
 
 
@@ -115,7 +115,7 @@
 </table>
 
 ### Result {#Result}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#32)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#32)*
 
 
 
@@ -133,7 +133,7 @@
 </table>
 
 ### HasHostFidlHandleStubbing {#HasHostFidlHandleStubbing}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#36)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#36)*
 
 
 
@@ -157,7 +157,7 @@
 ### ErrorReturn {#ErrorReturn}
 Type: <code>uint32</code>
 
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#11)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#11)*
 
 
 
@@ -198,7 +198,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### HasStructWithBigArray {#HasStructWithBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#27)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#27)*
 
 
 <table>
@@ -221,7 +221,7 @@ Type: <code>uint32</code>
 ## **XUNIONS**
 
 ### TestXUnion {#TestXUnion}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/rust/fidl/compilation.test.fidl#7)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/fidl/compilation.test.fidl#7)*
 
 
 <table>

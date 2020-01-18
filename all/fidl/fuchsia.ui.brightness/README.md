@@ -166,35 +166,6 @@ to the screen's color adjustment matrix.</p>
 
 
 
-## ColorTint {#ColorTint}
-*Defined in [fuchsia.ui.brightness/color_tint.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_tint.fidl#10)*
-
-
-### CalculateColorTint {#CalculateColorTint}
-
-<p>Given a light sensor reading returns tint values and brightness settings.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#SensorInfo'>SensorInfo</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reply</code></td>
-            <td>
-                <code><a class='link' href='#TargetColorTint'>TargetColorTint</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
@@ -274,137 +245,6 @@ This field may be omitted to disable color adjustment.</p>
 </td>
         </tr></table>
 
-### SensorInfo {#SensorInfo}
-
-
-*Defined in [fuchsia.ui.brightness/color_tint.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_tint.fidl#17)*
-
-<p>Values for a generic sensor.
-Not all entries may be given by a particular sensor.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>red</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Raw red, green, blue and clear values given by the sensor.
-They have no units.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>green</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>blue</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>clear</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>color_temperature</code></td>
-            <td>
-                <code><a class='link' href='#kelvin'>kelvin</a></code>
-            </td>
-            <td><p>The color temperature is measured in degrees Kelvin.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>lux</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The lux is the measured brightness that the sensor is seeing.
-This will be a calibrated value for each type of sensor and
-each device it is built into.</p>
-</td>
-        </tr></table>
-
-### TargetColorTint {#TargetColorTint}
-
-
-*Defined in [fuchsia.ui.brightness/color_tint.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_tint.fidl#36)*
-
-<p>Values for adjusting screen colors based on the raw sensor information.
-Not all entries may be populated by a particular algorithm.
-Either the RGB values or the color temperature may be used
-they are interchangeable.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>red</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Red, green and blue are numbers between 0.0 to 1.0 inclusive, they give
-the tint.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>green</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>blue</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>lux</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The derived brightness from the R, G, B and clear sensor readings.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>color_temperature</code></td>
-            <td>
-                <code><a class='link' href='#kelvin'>kelvin</a></code>
-            </td>
-            <td><p>The derived color temperature matching the red, green and blue values.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>brightness_with_color_match</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Brightness in range 0.0 - 1.0 inclusive if color tinting is used.</p>
-</td>
-        </tr><tr>
-            <td>7</td>
-            <td><code>brightness_without_color_match</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Brightness in range 0.0 - 1.0 inclusive if color tinting is not used.</p>
-</td>
-        </tr></table>
-
 
 
 
@@ -425,10 +265,5 @@ the tint.</p>
             <td><p>A normalized relative brightness adjustment in the range
 0.0 (off/minimum) to 1.0 (maximum).</p>
 </td>
-        </tr><tr id="kelvin">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_tint.fidl#7">kelvin</a></td>
-            <td>
-                <code>float32</code></td>
-            <td></td>
         </tr></table>
 
