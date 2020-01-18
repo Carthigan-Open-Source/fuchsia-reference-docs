@@ -1416,11 +1416,11 @@ fields.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>night_mode_status</code></td>
+            <td><code>night_mode_enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, the device is in Night mode.</p>
+            <td><p>If true, the device/user have opted in for NightMode routine.</p>
 </td>
         </tr></table>
 

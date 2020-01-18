@@ -112,85 +112,8 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 
 
-## Overnet {#Overnet}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#45)*
-
-<p>Legacy Overnet interface for applications that did not distinguish between ServiceConsumer and
-ServicePublisher</p>
-
-### ListPeers {#ListPeers}
-
-<p>Returns a list of all peers that are connected to this Overnet.
-If this list has not been updated since the last call to this method, it waits until
-new data is available.
-Concurrent calls to ListPeers will result in channel closure.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>peers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Peer'>Peer</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### ConnectToService {#ConnectToService}
-
-<p>Connect <code>chan</code> to some external service on <code>node</code> with name <code>service_name</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>node</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#NodeId'>NodeId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>service_name</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-        </tr><tr>
-            <td><code>chan</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### PublishService {#PublishService}
-
-<p>Register a new service to be exported by Overnet.
-If an existing service has the same <code>service_name</code>, it's replaced by this service.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service_name</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-        </tr><tr>
-            <td><code>provider</code></td>
-            <td>
-                <code><a class='link' href='#ServiceProvider'>ServiceProvider</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## ServiceProvider {#ServiceProvider}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#51)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#43)*
 
 <p>A ServiceProvider is a factory for one service.</p>
 
@@ -221,7 +144,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 ## **STRUCTS**
 
 ### Peer {#Peer}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#58)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#50)*
 
 
 
@@ -265,7 +188,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 ### SocketLinkOptions {#SocketLinkOptions}
 
 
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#68)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#60)*
 
 <p>Extra arguments for attaching a socket link to an Overnet mesh.</p>
 
@@ -296,7 +219,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
 ### ConnectionInfo {#ConnectionInfo}
 
 
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#79)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#71)*
 
 <p>Information provided to a ServiceProvider about an incoming connection.</p>
 
