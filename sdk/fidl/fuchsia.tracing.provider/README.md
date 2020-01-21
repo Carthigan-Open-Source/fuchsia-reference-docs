@@ -174,6 +174,131 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#ProviderConfig'>ProviderConfig</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#StartOptions'>StartOptions</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>provider</code></td>
+            <td>
+                <code><a class='link' href='#Provider'>Provider</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>pid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>provider</code></td>
+            <td>
+                <code><a class='link' href='#Provider'>Provider</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>pid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>started</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ProviderConfig {#ProviderConfig}
 *Defined in [fuchsia.tracing.provider/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tracing-provider/provider.fidl#113)*
 

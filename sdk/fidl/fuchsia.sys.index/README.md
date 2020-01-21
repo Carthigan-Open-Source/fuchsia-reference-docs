@@ -46,6 +46,24 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>needle</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ComponentIndex_FuzzySearch_Response {#ComponentIndex_FuzzySearch_Response}
 *generated*
 
@@ -58,6 +76,24 @@ segments. Period '.' is also allowed, to match file extensions.</p>
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ComponentIndex_FuzzySearch_Result'>ComponentIndex_FuzzySearch_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>

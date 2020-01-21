@@ -129,6 +129,24 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>profile</code></td>
+            <td>
+                <code><a class='link' href='#Profile'>Profile</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**

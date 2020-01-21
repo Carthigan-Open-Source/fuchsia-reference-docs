@@ -67,6 +67,24 @@ one or more intermediate CA certs and root CA cert.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hash</code></td>
+            <td>
+                <code><a class='link' href='#Asn1EncodedHash'>Asn1EncodedHash</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CastKeySigner_SignHash_Response {#CastKeySigner_SignHash_Response}
 *generated*
 
@@ -85,6 +103,24 @@ one or more intermediate CA certs and root CA cert.</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CastKeySigner_SignHash_Result'>CastKeySigner_SignHash_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CastKeySigner_GetCertificateChain_Response {#CastKeySigner_GetCertificateChain_Response}
 *generated*
 
@@ -97,6 +133,24 @@ one or more intermediate CA certs and root CA cert.</p>
             <td><code>cert_chain</code></td>
             <td>
                 <code>vector&lt;vector&gt;[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CastKeySigner_GetCertificateChain_Result'>CastKeySigner_GetCertificateChain_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>

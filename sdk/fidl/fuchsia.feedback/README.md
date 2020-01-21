@@ -151,6 +151,24 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='#CrashReport'>CrashReport</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CrashReporter_File_Response {#CrashReporter_File_Response}
 *generated*
 
@@ -160,6 +178,24 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CrashReporter_File_Result'>CrashReporter_File_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### DataProvider_GetData_Response {#DataProvider_GetData_Response}
@@ -174,6 +210,60 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
             <td><code>data</code></td>
             <td>
                 <code><a class='link' href='#Data'>Data</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DataProvider_GetData_Result'>DataProvider_GetData_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>encoding</code></td>
+            <td>
+                <code><a class='link' href='#ImageEncoding'>ImageEncoding</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>screenshot</code></td>
+            <td>
+                <code><a class='link' href='#Screenshot'>Screenshot</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
