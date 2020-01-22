@@ -175,6 +175,186 @@ A client can register as many listeners as it wishes.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#FontSetUpdatedEvent'>FontSetUpdatedEvent</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#Request'>Request</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Response'>Response</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>family</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>family_info</code></td>
+            <td>
+                <code><a class='link' href='#FamilyInfo'>FamilyInfo</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#TypefaceRequest'>TypefaceRequest</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TypefaceResponse'>TypefaceResponse</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>family</code></td>
+            <td>
+                <code><a class='link' href='#FamilyName'>FamilyName</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>family_info</code></td>
+            <td>
+                <code><a class='link' href='#FontFamilyInfo'>FontFamilyInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#FontSetEventListener'>FontSetEventListener</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Request {#Request}
 *Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#34)*
 

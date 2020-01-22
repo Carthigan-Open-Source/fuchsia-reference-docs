@@ -428,10 +428,64 @@ different hardware keys.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>plain_text</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### KeyManager_SealData_Response {#KeyManager_SealData_Response}
 *generated*
 
 
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>cipher_text</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_SealData_Result'>KeyManager_SealData_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
+*generated*
+
+*anonymous struct*
 
 
 
@@ -464,6 +518,49 @@ different hardware keys.</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_UnsealData_Result'>KeyManager_UnsealData_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AsymmetricPrivateKey'>AsymmetricPrivateKey</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### KeyManager_GenerateAsymmetricKey_Response {#KeyManager_GenerateAsymmetricKey_Response}
 *generated*
 
@@ -473,6 +570,56 @@ different hardware keys.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_GenerateAsymmetricKey_Result'>KeyManager_GenerateAsymmetricKey_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key_algorithm</code></td>
+            <td>
+                <code><a class='link' href='#AsymmetricKeyAlgorithm'>AsymmetricKeyAlgorithm</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AsymmetricPrivateKey'>AsymmetricPrivateKey</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### KeyManager_GenerateAsymmetricKeyWithAlgorithm_Response {#KeyManager_GenerateAsymmetricKeyWithAlgorithm_Response}
@@ -486,6 +633,63 @@ different hardware keys.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_GenerateAsymmetricKeyWithAlgorithm_Result'>KeyManager_GenerateAsymmetricKeyWithAlgorithm_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key_algorithm</code></td>
+            <td>
+                <code><a class='link' href='#AsymmetricKeyAlgorithm'>AsymmetricKeyAlgorithm</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AsymmetricPrivateKey'>AsymmetricPrivateKey</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### KeyManager_ImportAsymmetricPrivateKey_Response {#KeyManager_ImportAsymmetricPrivateKey_Response}
 *generated*
 
@@ -495,6 +699,49 @@ different hardware keys.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_ImportAsymmetricPrivateKey_Result'>KeyManager_ImportAsymmetricPrivateKey_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AsymmetricPrivateKey'>AsymmetricPrivateKey</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### KeyManager_GetAsymmetricPrivateKey_Response {#KeyManager_GetAsymmetricPrivateKey_Response}
@@ -508,6 +755,42 @@ different hardware keys.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_GetAsymmetricPrivateKey_Result'>KeyManager_GetAsymmetricPrivateKey_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key_name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### KeyManager_DeleteKey_Response {#KeyManager_DeleteKey_Response}
 *generated*
 
@@ -517,6 +800,24 @@ different hardware keys.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_DeleteKey_Result'>KeyManager_DeleteKey_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Key_GetKeyOrigin_Response {#Key_GetKeyOrigin_Response}
@@ -531,6 +832,24 @@ different hardware keys.</p>
             <td><code>key_origin</code></td>
             <td>
                 <code><a class='link' href='#KeyOrigin'>KeyOrigin</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Key_GetKeyOrigin_Result'>Key_GetKeyOrigin_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -555,6 +874,42 @@ different hardware keys.</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Key_GetKeyProvider_Result'>Key_GetKeyProvider_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### AsymmetricPrivateKey_Sign_Response {#AsymmetricPrivateKey_Sign_Response}
 *generated*
 
@@ -567,6 +922,24 @@ different hardware keys.</p>
             <td><code>signature</code></td>
             <td>
                 <code><a class='link' href='#Signature'>Signature</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AsymmetricPrivateKey_Sign_Result'>AsymmetricPrivateKey_Sign_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -591,6 +964,24 @@ different hardware keys.</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AsymmetricPrivateKey_GetPublicKey_Result'>AsymmetricPrivateKey_GetPublicKey_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### AsymmetricPrivateKey_GetKeyAlgorithm_Response {#AsymmetricPrivateKey_GetKeyAlgorithm_Response}
 *generated*
 
@@ -603,6 +994,24 @@ different hardware keys.</p>
             <td><code>key_algorithm</code></td>
             <td>
                 <code><a class='link' href='#AsymmetricKeyAlgorithm'>AsymmetricKeyAlgorithm</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AsymmetricPrivateKey_GetKeyAlgorithm_Result'>AsymmetricPrivateKey_GetKeyAlgorithm_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -645,6 +1054,24 @@ different hardware keys.</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key_info</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StatelessKeyManager_GetHardwareDerivedKey_Response {#StatelessKeyManager_GetHardwareDerivedKey_Response}
 *generated*
 
@@ -657,6 +1084,60 @@ different hardware keys.</p>
             <td><code>derived_key</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StatelessKeyManager_GetHardwareDerivedKey_Result'>StatelessKeyManager_GetHardwareDerivedKey_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Key_GetKeyOrigin_Result'>Key_GetKeyOrigin_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Key_GetKeyProvider_Result'>Key_GetKeyProvider_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>

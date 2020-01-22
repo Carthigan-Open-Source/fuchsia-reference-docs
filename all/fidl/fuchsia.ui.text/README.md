@@ -461,6 +461,346 @@ ranges to clients, TextField must ensure <code>start</code> is always upstream o
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#TextFieldState'>TextFieldState</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>old_position</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>new_position</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>distance</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>contents</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>start</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>new_text</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>selection</code></td>
+            <td>
+                <code><a class='link' href='#Selection'>Selection</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>composition_range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>highlight_range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>text_field</code></td>
+            <td>
+                <code><a class='link' href='#TextField'>TextField</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**

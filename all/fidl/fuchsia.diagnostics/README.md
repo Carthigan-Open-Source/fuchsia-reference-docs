@@ -330,6 +330,31 @@ FormattedDataHierarchies.</li>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>inspect_reader</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Reader'>Reader</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Archive_ReadInspect_Response {#Archive_ReadInspect_Response}
 *generated*
 
@@ -339,6 +364,49 @@ FormattedDataHierarchies.</li>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Archive_ReadInspect_Result'>Archive_ReadInspect_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>log_reader</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Reader'>Reader</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Archive_ReadLogs_Response {#Archive_ReadLogs_Response}
@@ -352,6 +420,49 @@ FormattedDataHierarchies.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Archive_ReadLogs_Result'>Archive_ReadLogs_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>lifecycle_reader</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Reader'>Reader</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Archive_ReadLifecycleEvents_Response {#Archive_ReadLifecycleEvents_Response}
 *generated*
 
@@ -361,6 +472,49 @@ FormattedDataHierarchies.</li>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Archive_ReadLifecycleEvents_Result'>Archive_ReadLifecycleEvents_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#Format'>Format</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>result_iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Reader_GetSnapshot_Response {#Reader_GetSnapshot_Response}
@@ -374,6 +528,74 @@ FormattedDataHierarchies.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Reader_GetSnapshot_Result'>Reader_GetSnapshot_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>stream_mode</code></td>
+            <td>
+                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#Format'>Format</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>formatted_stream</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>batch_iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Stream_GetBatch_Response {#Stream_GetBatch_Response}
 *generated*
 
@@ -383,6 +605,24 @@ FormattedDataHierarchies.</li>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Stream_GetBatch_Result'>Stream_GetBatch_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
@@ -397,6 +637,24 @@ FormattedDataHierarchies.</li>
             <td><code>batch</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#FormattedContent'>FormattedContent</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BatchIterator_GetNext_Result'>BatchIterator_GetNext_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>

@@ -252,17 +252,18 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 <p>A Stream represents timing, sequencing, and other camera-specific properties that apply to a set
 of buffers.</p>
 
-### SetRegionOfInterest {#SetRegionOfInterest}
+### SetCropRegion {#SetCropRegion}
 
-<p>Sets the region of interest to the provided region, with the top-left of the image
-represented by (0,0) and the bottom-right of the image represented by (1,1). If the
-implementation does not precisely support the provided value, it will be expanded to the
-minimum region that covers the provided region. If region is set to null, the region of
-interest is unset, which is equivalent to specifying a region covering the entire image.
-Upon initial connection, the region of interest is unset. Frames requested after calling
-this method will return with the new region, however previously sent frames may still be in
-flight using the previous region. If the stream does not support region of interest, the
-connection is closed with the ZX_ERR_NOT_SUPPORTED epitaph.</p>
+<p>Sets the Stream's crop region to the provided region, with the top-left of the image
+represented by (0,0) and the bottom-right of the image represented by (1,1). The resulting
+content is subsequently scaled to fill the output buffer. If the implementation does not
+precisely support the provided value, it will be expanded to the minimum region that covers
+the provided region. If region is set to null, the crop region is unset, which is
+equivalent to specifying a region covering the entire image. Upon initial connection, the
+region is unset. Frames requested after calling this method will return with the new
+region, however previously sent frames may still be in flight using the previous region.
+If the stream does not support crop region, the connection is closed with the
+ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 #### Request
 <table>
@@ -276,12 +277,11 @@ connection is closed with the ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 
 
-### WatchRegionOfInterest {#WatchRegionOfInterest}
+### WatchCropRegion {#WatchCropRegion}
 
-<p>Returns the region of interest if it has changed from a previously returned value, or is
-called by a client for the first time. Frame callbacks received after receiving this
-callback reflect the use of the new region. See SetRegionOfInterest for a description of
-the region parameter.</p>
+<p>Returns the crop region if it has changed from a previously returned value, or is called by
+a client for the first time. Frame callbacks received after receiving this callback reflect
+the use of the new region. See SetCropRegion for a description of the region parameter.</p>
 
 #### Request
 <table>
@@ -320,9 +320,9 @@ index 0.</p>
 
 ### WatchResolution {#WatchResolution}
 
-<p>Returns the resolution it has changed from a previously returned value, or is called by a
-client for the first time. Frame callbacks received after receiving this callback reflect
-the new region.</p>
+<p>Returns the resolution index if it has changed from a previously returned value, or is
+called by a client for the first time. Frame callbacks received after receiving this
+callback reflect the new resolution.</p>
 
 #### Request
 <table>
@@ -334,9 +334,9 @@ the new region.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>region</code></td>
+            <td><code>index</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -384,6 +384,171 @@ operations to different coordinated clients.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string[256]?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>configurations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Configuration'>Configuration</a>&gt;[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>software_muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>hardware_muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Configuration {#Configuration}
 *Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#62)*
 
@@ -400,6 +565,157 @@ operations to different coordinated clients.</p>
             </td>
             <td><p>Descriptions of streams that are concurrently available in the configuration.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WatchDevicesEvent'>WatchDevicesEvent</a>&gt;[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#DeviceId'>DeviceId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>region</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>region</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#FrameInfo'>FrameInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -546,11 +862,11 @@ resolution, and that resolution will match that specified by image_format.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>supports_region_of_interest</code></td>
+            <td><code>supports_crop_region</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Indicates whether a stream supports the SetRegionOfInterest method.</p>
+            <td><p>Indicates whether a stream supports the SetCropRegion method.</p>
 </td>
             <td>No default</td>
         </tr>

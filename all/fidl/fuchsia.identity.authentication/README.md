@@ -208,6 +208,24 @@ change in enrollment data is required.</p>
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>enrollments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Enrollment'>Enrollment</a>&gt;[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StorageUnlockMechanism_Authenticate_Response {#StorageUnlockMechanism_Authenticate_Response}
 *generated*
 
@@ -220,6 +238,24 @@ change in enrollment data is required.</p>
             <td><code>attempt</code></td>
             <td>
                 <code><a class='link' href='#AttemptedEvent'>AttemptedEvent</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StorageUnlockMechanism_Authenticate_Result'>StorageUnlockMechanism_Authenticate_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -245,6 +281,24 @@ change in enrollment data is required.</p>
             <td><code>prekey_material</code></td>
             <td>
                 <code><a class='link' href='#PrekeyMaterial'>PrekeyMaterial</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StorageUnlockMechanism_Enroll_Result'>StorageUnlockMechanism_Enroll_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>

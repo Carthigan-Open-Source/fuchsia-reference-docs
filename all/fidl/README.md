@@ -1289,10 +1289,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.virtualconsole/index">fuchsia.virtualconsole</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.virtualization/index">fuchsia.virtualization</a></td>
     <td></td>
 </tr>

@@ -635,8 +635,6 @@ toc:
   path: /reference/fidl/fuchsia.update.installer
 - title: fuchsia.virtualaudio
   path: /reference/fidl/fuchsia.virtualaudio
-- title: fuchsia.virtualconsole
-  path: /reference/fidl/fuchsia.virtualconsole
 - title: fuchsia.virtualization
   path: /reference/fidl/fuchsia.virtualization
 - title: fuchsia.virtualization.hardware

@@ -112,6 +112,31 @@ The caller should wait for the |FunctionsCleared| event.</p>
 
 ## **STRUCTS**
 
+### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>device_desc</code></td>
+            <td>
+                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>function_descriptors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FunctionDescriptor'>FunctionDescriptor</a>&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_SetConfiguration_Response {#Device_SetConfiguration_Response}
 *generated*
 
@@ -121,6 +146,42 @@ The caller should wait for the |FunctionsCleared| event.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_SetConfiguration_Result'>Device_SetConfiguration_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Events'>Events</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### FunctionDescriptor {#FunctionDescriptor}

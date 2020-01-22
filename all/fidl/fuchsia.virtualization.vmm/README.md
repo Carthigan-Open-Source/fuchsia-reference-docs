@@ -30,6 +30,26 @@
 
 
 
+## **STRUCTS**
+
+### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>launch_info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.virtualization/'>fuchsia.virtualization</a>/<a class='link' href='../fuchsia.virtualization/#LaunchInfo'>LaunchInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
