@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AccountHandlerControl {#AccountHandlerControl}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#82)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#83)*
 
 <p>The control channel for an AccountHandler component.</p>
 <p>This interface is intended only for use by the AccountManager component that
@@ -461,7 +461,7 @@ component if it hasn't already exited.</p>
 
 
 ## AccountHandlerContext {#AccountHandlerContext}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#270)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#271)*
 
 <p>An interface that supplies the account and authentication services that
 an AccountHandler needs to perform its role in the system.</p>
@@ -569,6 +569,40 @@ AuthProviderConfig.auth_provider_type
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Result'>AccountHandlerContext_GetOauthOpenIdConnect_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetStorageUnlockAuthMechanism {#GetStorageUnlockAuthMechanism}
+
+<p>Connects to a <code>StorageUnlockMechanism</code> implementation identified by its
+auth mechanism ID, launching the associated Authenticator if necessary.</p>
+<p><code>auth_mechanism_id</code> An identifier matching an authentication mechanism
+configured by the account system.
+<code>storage_unlock_mechanism</code> The server end of an <code>StorageUnlockMechanism</code> channel</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>auth_mechanism_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#AuthMechanismId'>AuthMechanismId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>storage_unlock_mechanism</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.authentication/'>fuchsia.identity.authentication</a>/<a class='link' href='../fuchsia.identity.authentication/#StorageUnlockMechanism'>StorageUnlockMechanism</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Result</a></code>
             </td>
         </tr></table>
 
@@ -1222,6 +1256,60 @@ AuthProviderConfig.auth_provider_type
         </tr>
 </table>
 
+### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>auth_mechanism_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#AuthMechanismId'>AuthMechanismId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>storage_unlock_mechanism</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.authentication/'>fuchsia.identity.authentication</a>/<a class='link' href='../fuchsia.identity.authentication/#StorageUnlockMechanism'>StorageUnlockMechanism</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response}
+*generated*
+
+
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Result</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -1231,7 +1319,7 @@ AuthProviderConfig.auth_provider_type
 ### AccountData {#AccountData}
 
 
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#306)*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#318)*
 
 <p>Contents of an account, used for serialization during account transfer.</p>
 
@@ -1537,6 +1625,25 @@ AuthProviderConfig.auth_provider_type
             <td></td>
         </tr></table>
 
+### AccountHandlerContext_GetStorageUnlockAuthMechanism_Result {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result}
+*generated*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -1547,7 +1654,7 @@ AuthProviderConfig.auth_provider_type
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HASH_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#12">HASH_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#13">HASH_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1555,7 +1662,7 @@ AuthProviderConfig.auth_provider_type
             <td></td>
         </tr>
     <tr id="HASH_SALT_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#13">HASH_SALT_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#14">HASH_SALT_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1571,17 +1678,17 @@ AuthProviderConfig.auth_provider_type
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GlobalIdHash">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#14">GlobalIdHash</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#15">GlobalIdHash</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SIZE'>HASH_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="HashSalt">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#15">HashSalt</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#16">HashSalt</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SALT_SIZE'>HASH_SALT_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="EncryptedAccountData">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#312">EncryptedAccountData</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#324">EncryptedAccountData</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>Encrypted form of AccountData.</p>
