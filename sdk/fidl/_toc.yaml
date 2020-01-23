@@ -363,3 +363,5 @@ toc:
   path: /reference/fidl/fuchsia.wlan.stats
 - title: fuchsia.wlan.tap
   path: /reference/fidl/fuchsia.wlan.tap
+- title: zx
+  path: /reference/fidl/zx
