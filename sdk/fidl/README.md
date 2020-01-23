@@ -109,7 +109,9 @@
 </tr>
 <tr>
     <td><a href="fuchsia.castsetup/index">fuchsia.castsetup</a></td>
-    <td></td>
+    <td> For internal Google use only.
+ This API is not to be used within the Fuchsia tree.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.castsysteminfo/index">fuchsia.castsysteminfo</a></td>
