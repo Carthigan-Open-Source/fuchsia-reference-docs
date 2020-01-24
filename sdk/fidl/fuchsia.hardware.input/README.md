@@ -219,9 +219,9 @@ from <code>GetReportsEvent</code>.</p>
             </td>
         </tr></table>
 
-### GetReports {#GetReports}
+### ReadReports {#ReadReports}
 
-<p>Receive up to MAX_REPORT_DATA bytes of reports that have been sent from a device.
+<p>Read up to MAX_REPORT_DATA bytes of reports that have been sent from a device.
 This is the interface that is supposed to be used for continuous polling.
 Multiple reports can be returned from this API at a time, it is up to the client
 to do the parsing of the reports with the correct sizes and offset.
@@ -280,7 +280,8 @@ the client wishes to know if there are reports in the FIFO.</p>
 
 ### GetReport {#GetReport}
 
-<p>Get a single report of the given (type, id) pair.  This interface is not intended
+<p>Send a request to the hardware for a given report described by type and id.
+Returns the hardware's response. This interface is not intended
 to be used for continuous polling of the reports.</p>
 
 #### Request
