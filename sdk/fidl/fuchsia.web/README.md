@@ -292,7 +292,7 @@ service opening event.</p>
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#71)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#72)*
 
 
 ### CreateView {#CreateView}
@@ -711,8 +711,27 @@ should call this method before <a class='link' href='../fuchsia.web.Frame/'>fuch
 
 
 
+### ForceContentDimensions {#ForceContentDimensions}
+
+<p>Overrides the dimensions reported to web content. The devicePixelRatio reported to
+web content will be adjusted in response to changes in the pixel size of the View,
+rather than changing the size reported to the content. Call with null |web_dips| to
+remove any prior forced content dimensions.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>web_dips</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#vec2'>vec2</a>?</code>
+            </td>
+        </tr></table>
+
+
+
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#248)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#256)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -773,7 +792,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#274)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#282)*
 
 
 ### OnPopupFrameCreated {#OnPopupFrameCreated}
@@ -1656,6 +1675,24 @@ empty entry if no content is being displayed.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>web_dips</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#vec2'>vec2</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
+*generated*
+
+*anonymous struct*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>message</code></td>
             <td>
                 <code><a class='link' href='#WebMessage'>WebMessage</a></code>
@@ -1676,7 +1713,7 @@ empty entry if no content is being displayed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
+### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
 *generated*
 
 *anonymous struct*
@@ -1694,7 +1731,7 @@ empty entry if no content is being displayed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
+### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
 *generated*
 
 *anonymous struct*
@@ -1712,7 +1749,7 @@ empty entry if no content is being displayed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
+### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
 *generated*
 
 *anonymous struct*
@@ -1737,7 +1774,7 @@ empty entry if no content is being displayed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
+### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
 *generated*
 
 *anonymous struct*
@@ -1755,7 +1792,7 @@ empty entry if no content is being displayed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
+### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
 *generated*
 
 *anonymous struct*
@@ -1791,7 +1828,7 @@ empty entry if no content is being displayed.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
+### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
 *generated*
 
 *anonymous struct*
@@ -1809,7 +1846,7 @@ empty entry if no content is being displayed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
+### SomeLongAnonymousPrefix50 {#SomeLongAnonymousPrefix50}
 *generated*
 
 *anonymous struct*
@@ -1827,7 +1864,7 @@ empty entry if no content is being displayed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix51 {#SomeLongAnonymousPrefix51}
+### SomeLongAnonymousPrefix52 {#SomeLongAnonymousPrefix52}
 *generated*
 
 *anonymous struct*
@@ -1867,7 +1904,7 @@ Type: <code>int32</code>
 ### ConsoleLogLevel {#ConsoleLogLevel}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#12)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#13)*
 
 
 
@@ -1902,7 +1939,7 @@ Type: <code>int32</code>
 ### FrameError {#FrameError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#57)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#58)*
 
 <p>Represents the return status of a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> method.</p>
 
@@ -2263,7 +2300,7 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#224)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#232)*
 
 
 
@@ -2300,7 +2337,7 @@ client.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#265)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#273)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2733,7 +2770,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ## **XUNIONS**
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#237)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#245)*
 
 
 <table>
@@ -2746,7 +2783,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#241)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#249)*
 
 
 <table>
