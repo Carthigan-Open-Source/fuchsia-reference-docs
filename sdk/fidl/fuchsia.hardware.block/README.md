@@ -111,7 +111,7 @@
         </tr><tr>
             <td><code>vmoid</code></td>
             <td>
-                <code><a class='link' href='#VmoID'>VmoID</a>?</code>
+                <code><a class='link' href='#VmoId'>VmoId</a>?</code>
             </td>
         </tr></table>
 
@@ -309,7 +309,7 @@
         </tr><tr>
             <td><code>vmoid</code></td>
             <td>
-                <code><a class='link' href='#VmoID'>VmoID</a>?</code>
+                <code><a class='link' href='#VmoId'>VmoId</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -451,7 +451,7 @@
         </tr>
 </table>
 
-### VmoID {#VmoID}
+### VmoId {#VmoId}
 *Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#69)*
 
 
