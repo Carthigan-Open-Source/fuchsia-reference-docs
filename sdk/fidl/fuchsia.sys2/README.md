@@ -1786,12 +1786,20 @@ framework.</p>
             </td>
             <td><p>The rights to expose this directory with, required iff <code>source == self</code>.</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The subdirectory of this directory to expose instead of the root. Optional.</p>
+</td>
         </tr></table>
 
 ### ExposeRunnerDecl {#ExposeRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#94)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#97)*
 
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
@@ -1991,12 +1999,20 @@ itself, or one of its other children.</p>
             </td>
             <td><p>The rights this directory should be offered with, required iff <code>source == self</code>.</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
+</td>
         </tr></table>
 
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#95)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#98)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -2035,7 +2051,7 @@ storage offered by the component itself.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#110)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#113)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2291,12 +2307,20 @@ namespace.</p>
             </td>
             <td><p>The rights required by the component to use this directory.</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The subdirectory of this directory to use instead of the root. Optional.</p>
+</td>
         </tr></table>
 
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#86)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#89)*
 
 <p>Declares storage used by a component, which was offered to the component's
 environment.</p>
@@ -2327,7 +2351,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#99)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#102)*
 
 <p>Declares a runner used by a component, which was offered to the component's
 environment.</p>

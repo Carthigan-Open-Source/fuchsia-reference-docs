@@ -222,6 +222,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.cpu.insntrace/index">fuchsia.hardware.cpu.insntrace</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.display/index">fuchsia.hardware.display</a></td>
     <td></td>
 </tr>
@@ -258,6 +262,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.skipblock/index">fuchsia.hardware.skipblock</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.spi/index">fuchsia.hardware.spi</a></td>
     <td></td>
 </tr>
 <tr>
