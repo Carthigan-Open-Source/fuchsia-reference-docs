@@ -121,6 +121,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.rtc
 - title: fuchsia.hardware.serial
   path: /reference/fidl/fuchsia.hardware.serial
+- title: fuchsia.hardware.skipblock
+  path: /reference/fidl/fuchsia.hardware.skipblock
 - title: fuchsia.hardware.telephony.transport
   path: /reference/fidl/fuchsia.hardware.telephony.transport
 - title: fuchsia.hardware.virtioconsole

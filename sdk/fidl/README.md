@@ -253,6 +253,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.skipblock/index">fuchsia.hardware.skipblock</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.telephony.transport/index">fuchsia.hardware.telephony.transport</a></td>
     <td></td>
 </tr>
