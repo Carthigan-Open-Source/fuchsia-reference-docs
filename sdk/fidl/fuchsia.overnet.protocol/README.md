@@ -41,7 +41,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#129)*
 
 *anonymous struct*
 
@@ -59,7 +59,7 @@ This interface is additionally exported to the Overnet mesh.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#129)*
 
 *anonymous struct*
 

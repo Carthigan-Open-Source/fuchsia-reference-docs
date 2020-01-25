@@ -690,7 +690,7 @@ configuration is currently unbootable.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#58)*
 
 *anonymous struct*
 
@@ -708,7 +708,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#58)*
 
 *anonymous struct*
 
@@ -726,7 +726,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#61)*
 
 *anonymous struct*
 
@@ -744,7 +744,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#71)*
 
 *anonymous struct*
 
@@ -762,7 +762,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#79)*
 
 *anonymous struct*
 
@@ -787,7 +787,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#89)*
 
 *anonymous struct*
 
@@ -812,7 +812,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#97)*
 
 *anonymous struct*
 
@@ -837,7 +837,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#98)*
 
 
 
@@ -855,7 +855,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#98)*
 
 *anonymous struct*
 
@@ -873,7 +873,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#108)*
 
 *anonymous struct*
 
@@ -905,7 +905,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#109)*
 
 *anonymous struct*
 
@@ -923,7 +923,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#113)*
 
 *anonymous struct*
 
@@ -941,7 +941,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#113)*
 
 *anonymous struct*
 
@@ -959,7 +959,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#120)*
 
 *anonymous struct*
 
@@ -977,7 +977,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#120)*
 
 *anonymous struct*
 
@@ -995,7 +995,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#123)*
 
 *anonymous struct*
 
@@ -1020,7 +1020,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#124)*
 
 *anonymous struct*
 
@@ -1038,7 +1038,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#138)*
 
 
 
@@ -1056,7 +1056,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#138)*
 
 *anonymous struct*
 
@@ -1074,7 +1074,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#146)*
 
 *anonymous struct*
 
@@ -1092,7 +1092,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#153)*
 
 *anonymous struct*
 
@@ -1110,7 +1110,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#159)*
 
 
 
@@ -1128,7 +1128,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#159)*
 
 *anonymous struct*
 
@@ -1146,7 +1146,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#164)*
 
 *anonymous struct*
 
@@ -1164,7 +1164,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#165)*
 
 
 
@@ -1182,7 +1182,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#165)*
 
 *anonymous struct*
 
@@ -1200,7 +1200,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#172)*
 
 *anonymous struct*
 
@@ -1218,7 +1218,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#172)*
 
 *anonymous struct*
 
@@ -1236,7 +1236,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#186)*
 
 *anonymous struct*
 
@@ -1254,7 +1254,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#186)*
 
 *anonymous struct*
 
@@ -1272,7 +1272,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#194)*
 
 *anonymous struct*
 
@@ -1317,7 +1317,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#97)*
 
 *anonymous struct*
 
@@ -1342,7 +1342,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#98)*
 
 *anonymous struct*
 
@@ -1360,7 +1360,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#108)*
 
 *anonymous struct*
 
@@ -1392,7 +1392,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#109)*
 
 *anonymous struct*
 
@@ -1410,7 +1410,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#113)*
 
 *anonymous struct*
 
@@ -1428,7 +1428,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#113)*
 
 *anonymous struct*
 
@@ -1446,7 +1446,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#120)*
 
 *anonymous struct*
 
@@ -1464,7 +1464,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#120)*
 
 *anonymous struct*
 
@@ -1482,7 +1482,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#123)*
 
 *anonymous struct*
 
@@ -1507,7 +1507,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#124)*
 
 *anonymous struct*
 
@@ -1525,7 +1525,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#138)*
 
 *anonymous struct*
 
@@ -1624,7 +1624,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#98)*
 
 
 <table>
@@ -1643,7 +1643,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#138)*
 
 
 <table>
@@ -1662,7 +1662,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#159)*
 
 
 <table>
@@ -1681,7 +1681,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*generated*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#165)*
 
 
 <table>

@@ -564,7 +564,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#183)*
 
 *anonymous struct*
 
@@ -582,7 +582,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_WatchOrCreateKeySingleton_Response {#KeyManager_WatchOrCreateKeySingleton_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
 
 
 
@@ -614,7 +614,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
 
 *anonymous struct*
 
@@ -632,7 +632,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#201)*
 
 *anonymous struct*
 
@@ -650,7 +650,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_WatchKeySingleton_Response {#KeyManager_WatchKeySingleton_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
 
 
 
@@ -682,7 +682,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
 
 *anonymous struct*
 
@@ -700,7 +700,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
 
 *anonymous struct*
 
@@ -718,7 +718,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_DeleteKeySingleton_Response {#KeyManager_DeleteKeySingleton_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
 
 
 
@@ -729,7 +729,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
 
 *anonymous struct*
 
@@ -747,7 +747,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#226)*
 
 *anonymous struct*
 
@@ -779,7 +779,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_GetOrCreateKeySet_Response {#KeyManager_GetOrCreateKeySet_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
 
 
 
@@ -790,7 +790,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
 
 *anonymous struct*
 
@@ -808,7 +808,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#238)*
 
 *anonymous struct*
 
@@ -833,7 +833,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_GetKeySet_Response {#KeyManager_GetKeySet_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
 
 
 
@@ -844,7 +844,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
 
 *anonymous struct*
 
@@ -862,7 +862,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
 
 *anonymous struct*
 
@@ -880,7 +880,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_FreezeKeySet_Response {#KeyManager_FreezeKeySet_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
 
 
 
@@ -891,7 +891,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
 
 *anonymous struct*
 
@@ -909,7 +909,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
 
 *anonymous struct*
 
@@ -927,7 +927,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeyManager_DeleteKeySet_Response {#KeyManager_DeleteKeySet_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
 
 
 
@@ -938,7 +938,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
 
 *anonymous struct*
 
@@ -956,7 +956,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#376)*
 
 *anonymous struct*
 
@@ -974,7 +974,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#382)*
 
 *anonymous struct*
 
@@ -992,7 +992,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_WatchSynchronizedIds_Response {#KeySet_WatchSynchronizedIds_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
 
 
 
@@ -1010,7 +1010,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
 
 *anonymous struct*
 
@@ -1028,7 +1028,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_WatchAllIds_Response {#KeySet_WatchAllIds_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#405)*
 
 
 
@@ -1046,7 +1046,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#405)*
 
 *anonymous struct*
 
@@ -1064,7 +1064,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#420)*
 
 *anonymous struct*
 
@@ -1082,7 +1082,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_WatchKey_Response {#KeySet_WatchKey_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#420)*
 
 
 
@@ -1107,7 +1107,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#420)*
 
 *anonymous struct*
 
@@ -1125,7 +1125,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
 
 *anonymous struct*
 
@@ -1143,7 +1143,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_DeleteKey_Response {#KeySet_DeleteKey_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
 
 
 
@@ -1154,7 +1154,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
 
 *anonymous struct*
 
@@ -1172,7 +1172,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_AddKey_Response {#KeySet_AddKey_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
 
 
 
@@ -1183,7 +1183,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
 
 *anonymous struct*
 
@@ -1201,7 +1201,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
 
 *anonymous struct*
 
@@ -1219,7 +1219,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_MarkId_Response {#KeySet_MarkId_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
 
 
 
@@ -1230,7 +1230,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
 
 *anonymous struct*
 
@@ -1248,7 +1248,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_WatchMaxCommittedMarkedId_Response {#KeySet_WatchMaxCommittedMarkedId_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
 
 
 
@@ -1266,7 +1266,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
 
 *anonymous struct*
 
@@ -1284,7 +1284,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### KeySet_WatchMaxPendingMarkedId_Response {#KeySet_WatchMaxPendingMarkedId_Response}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#471)*
 
 
 
@@ -1302,7 +1302,7 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#471)*
 
 *anonymous struct*
 
@@ -1639,7 +1639,7 @@ with access to the identity is remotely revoked.
 ## **UNIONS**
 
 ### KeyManager_WatchOrCreateKeySingleton_Result {#KeyManager_WatchOrCreateKeySingleton_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
 
 
 <table>
@@ -1658,7 +1658,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeyManager_WatchKeySingleton_Result {#KeyManager_WatchKeySingleton_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
 
 
 <table>
@@ -1677,7 +1677,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeyManager_DeleteKeySingleton_Result {#KeyManager_DeleteKeySingleton_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
 
 
 <table>
@@ -1696,7 +1696,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeyManager_GetOrCreateKeySet_Result {#KeyManager_GetOrCreateKeySet_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
 
 
 <table>
@@ -1715,7 +1715,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeyManager_GetKeySet_Result {#KeyManager_GetKeySet_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
 
 
 <table>
@@ -1734,7 +1734,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeyManager_FreezeKeySet_Result {#KeyManager_FreezeKeySet_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
 
 
 <table>
@@ -1753,7 +1753,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeyManager_DeleteKeySet_Result {#KeyManager_DeleteKeySet_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
 
 
 <table>
@@ -1772,7 +1772,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_WatchSynchronizedIds_Result {#KeySet_WatchSynchronizedIds_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
 
 
 <table>
@@ -1791,7 +1791,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_WatchAllIds_Result {#KeySet_WatchAllIds_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#405)*
 
 
 <table>
@@ -1810,7 +1810,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_WatchKey_Result {#KeySet_WatchKey_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#420)*
 
 
 <table>
@@ -1829,7 +1829,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_DeleteKey_Result {#KeySet_DeleteKey_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
 
 
 <table>
@@ -1848,7 +1848,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_AddKey_Result {#KeySet_AddKey_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
 
 
 <table>
@@ -1867,7 +1867,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_MarkId_Result {#KeySet_MarkId_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
 
 
 <table>
@@ -1886,7 +1886,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_WatchMaxCommittedMarkedId_Result {#KeySet_WatchMaxCommittedMarkedId_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
 
 
 <table>
@@ -1905,7 +1905,7 @@ with access to the identity is remotely revoked.
         </tr></table>
 
 ### KeySet_WatchMaxPendingMarkedId_Result {#KeySet_WatchMaxPendingMarkedId_Result}
-*generated*
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#471)*
 
 
 <table>

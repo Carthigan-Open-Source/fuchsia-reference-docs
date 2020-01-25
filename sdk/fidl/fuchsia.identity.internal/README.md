@@ -611,7 +611,7 @@ configured by the account system.
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#95)*
 
 *anonymous struct*
 
@@ -629,7 +629,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_CreateAccount_Response {#AccountHandlerControl_CreateAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
 
 
 
@@ -640,7 +640,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
 
 *anonymous struct*
 
@@ -658,7 +658,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_Preload_Response {#AccountHandlerControl_Preload_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
 
 
 
@@ -669,7 +669,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
 
 *anonymous struct*
 
@@ -687,7 +687,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_UnlockAccount_Response {#AccountHandlerControl_UnlockAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
 
 
 
@@ -698,7 +698,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
 
 *anonymous struct*
 
@@ -716,7 +716,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_LockAccount_Response {#AccountHandlerControl_LockAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
 
 
 
@@ -727,7 +727,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
 
 *anonymous struct*
 
@@ -745,7 +745,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_PrepareForAccountTransfer_Response {#AccountHandlerControl_PrepareForAccountTransfer_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
 
 
 
@@ -756,7 +756,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
 
 *anonymous struct*
 
@@ -774,7 +774,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#164)*
 
 *anonymous struct*
 
@@ -792,7 +792,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_PerformAccountTransfer_Response {#AccountHandlerControl_PerformAccountTransfer_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
 
 
 
@@ -803,7 +803,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
 
 *anonymous struct*
 
@@ -821,7 +821,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_FinalizeAccountTransfer_Response {#AccountHandlerControl_FinalizeAccountTransfer_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
 
 
 
@@ -832,7 +832,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
 
 *anonymous struct*
 
@@ -850,7 +850,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#194)*
 
 *anonymous struct*
 
@@ -868,7 +868,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_EncryptAccountData_Response {#AccountHandlerControl_EncryptAccountData_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
 
 
 
@@ -886,7 +886,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
 
 *anonymous struct*
 
@@ -904,7 +904,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
 
 *anonymous struct*
 
@@ -922,7 +922,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_RemoveAccount_Response {#AccountHandlerControl_RemoveAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
 
 
 
@@ -933,7 +933,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
 
 *anonymous struct*
 
@@ -951,7 +951,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#224)*
 
 *anonymous struct*
 
@@ -976,7 +976,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_GetAccount_Response {#AccountHandlerControl_GetAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
 
 
 
@@ -987,7 +987,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
 
 *anonymous struct*
 
@@ -1005,7 +1005,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_GetPublicKey_Response {#AccountHandlerControl_GetPublicKey_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
 
 
 
@@ -1023,7 +1023,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
 
 *anonymous struct*
 
@@ -1041,7 +1041,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
 
 *anonymous struct*
 
@@ -1059,7 +1059,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerControl_GetGlobalIdHash_Response {#AccountHandlerControl_GetGlobalIdHash_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
 
 
 
@@ -1077,7 +1077,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
 
 *anonymous struct*
 
@@ -1095,7 +1095,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#278)*
 
 *anonymous struct*
 
@@ -1120,7 +1120,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerContext_GetOauth_Response {#AccountHandlerContext_GetOauth_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
 
 
 
@@ -1131,7 +1131,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
 
 *anonymous struct*
 
@@ -1149,7 +1149,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#289)*
 
 *anonymous struct*
 
@@ -1174,7 +1174,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerContext_GetOpenIdConnect_Response {#AccountHandlerContext_GetOpenIdConnect_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
 
 
 
@@ -1185,7 +1185,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
 
 *anonymous struct*
 
@@ -1203,7 +1203,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#300)*
 
 *anonymous struct*
 
@@ -1228,7 +1228,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerContext_GetOauthOpenIdConnect_Response {#AccountHandlerContext_GetOauthOpenIdConnect_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
 
 
 
@@ -1239,7 +1239,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
 
 *anonymous struct*
 
@@ -1257,7 +1257,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#311)*
 
 *anonymous struct*
 
@@ -1282,7 +1282,7 @@ configured by the account system.
 </table>
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
 
 
 
@@ -1293,7 +1293,7 @@ configured by the account system.
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
 
 *anonymous struct*
 
@@ -1341,7 +1341,7 @@ configured by the account system.
 ## **UNIONS**
 
 ### AccountHandlerControl_CreateAccount_Result {#AccountHandlerControl_CreateAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
 
 
 <table>
@@ -1360,7 +1360,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_Preload_Result {#AccountHandlerControl_Preload_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
 
 
 <table>
@@ -1379,7 +1379,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_UnlockAccount_Result {#AccountHandlerControl_UnlockAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
 
 
 <table>
@@ -1398,7 +1398,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_LockAccount_Result {#AccountHandlerControl_LockAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
 
 
 <table>
@@ -1417,7 +1417,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_PrepareForAccountTransfer_Result {#AccountHandlerControl_PrepareForAccountTransfer_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
 
 
 <table>
@@ -1436,7 +1436,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_PerformAccountTransfer_Result {#AccountHandlerControl_PerformAccountTransfer_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
 
 
 <table>
@@ -1455,7 +1455,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_FinalizeAccountTransfer_Result {#AccountHandlerControl_FinalizeAccountTransfer_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
 
 
 <table>
@@ -1474,7 +1474,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_EncryptAccountData_Result {#AccountHandlerControl_EncryptAccountData_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
 
 
 <table>
@@ -1493,7 +1493,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_RemoveAccount_Result {#AccountHandlerControl_RemoveAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
 
 
 <table>
@@ -1512,7 +1512,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_GetAccount_Result {#AccountHandlerControl_GetAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
 
 
 <table>
@@ -1531,7 +1531,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_GetPublicKey_Result {#AccountHandlerControl_GetPublicKey_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
 
 
 <table>
@@ -1550,7 +1550,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerControl_GetGlobalIdHash_Result {#AccountHandlerControl_GetGlobalIdHash_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
 
 
 <table>
@@ -1569,7 +1569,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerContext_GetOauth_Result {#AccountHandlerContext_GetOauth_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
 
 
 <table>
@@ -1588,7 +1588,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerContext_GetOpenIdConnect_Result {#AccountHandlerContext_GetOpenIdConnect_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
 
 
 <table>
@@ -1607,7 +1607,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerContext_GetOauthOpenIdConnect_Result {#AccountHandlerContext_GetOauthOpenIdConnect_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
 
 
 <table>
@@ -1626,7 +1626,7 @@ configured by the account system.
         </tr></table>
 
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Result {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result}
-*generated*
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
 
 
 <table>

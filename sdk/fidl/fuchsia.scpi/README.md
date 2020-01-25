@@ -68,7 +68,7 @@
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.scpi/scpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scpi/scpi.fidl#56)*
 
 *anonymous struct*
 
@@ -86,7 +86,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.scpi/scpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scpi/scpi.fidl#56)*
 
 *anonymous struct*
 
@@ -111,7 +111,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.scpi/scpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scpi/scpi.fidl#57)*
 
 *anonymous struct*
 

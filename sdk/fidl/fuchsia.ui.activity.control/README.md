@@ -42,7 +42,7 @@ transition from ACTIVE to IDLE after 15 minutes of inactivity).</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.ui.activity.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity.control/control.fidl#28)*
 
 *anonymous struct*
 

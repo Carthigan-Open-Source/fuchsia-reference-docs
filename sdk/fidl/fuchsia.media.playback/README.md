@@ -588,7 +588,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#19)*
 
 *anonymous struct*
 
@@ -606,7 +606,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#29)*
 
 *anonymous struct*
 
@@ -624,7 +624,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#32)*
 
 *anonymous struct*
 
@@ -642,7 +642,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#35)*
 
 *anonymous struct*
 
@@ -660,7 +660,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#38)*
 
 *anonymous struct*
 
@@ -678,7 +678,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#42)*
 
 *anonymous struct*
 
@@ -865,7 +865,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/seeking_reader.fidl#15)*
 
 *anonymous struct*
 
@@ -897,7 +897,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/seeking_reader.fidl#20)*
 
 *anonymous struct*
 
@@ -915,7 +915,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.media.playback/seeking_reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/seeking_reader.fidl#20)*
 
 *anonymous struct*
 
@@ -940,7 +940,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#14)*
 
 *anonymous struct*
 
@@ -965,7 +965,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#18)*
 
 *anonymous struct*
 
@@ -990,7 +990,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#26)*
 
 *anonymous struct*
 
@@ -1036,7 +1036,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#32)*
 
 *anonymous struct*
 
@@ -1054,7 +1054,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#38)*
 
 *anonymous struct*
 
@@ -1086,7 +1086,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#43)*
 
 *anonymous struct*
 
@@ -1104,7 +1104,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#51)*
 
 *anonymous struct*
 
@@ -1122,7 +1122,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#70)*
 
 *anonymous struct*
 
@@ -1161,7 +1161,7 @@ general means of dismissing a problem.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#87)*
 
 *anonymous struct*
 
@@ -1257,7 +1257,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#14)*
 
 *anonymous struct*
 
@@ -1282,7 +1282,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#18)*
 
 *anonymous struct*
 
@@ -1307,7 +1307,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#26)*
 
 *anonymous struct*
 
@@ -1353,7 +1353,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#32)*
 
 *anonymous struct*
 
@@ -1371,7 +1371,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#38)*
 
 *anonymous struct*
 
@@ -1403,7 +1403,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#43)*
 
 *anonymous struct*
 
@@ -1421,7 +1421,7 @@ indicates that the source is functioning as intended.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.media.playback/source_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/source_manager.fidl#51)*
 
 *anonymous struct*
 

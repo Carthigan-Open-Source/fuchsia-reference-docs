@@ -32,7 +32,7 @@ created from it.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.scenic.snapshot/loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.snapshot/loader.fidl#14)*
 
 *anonymous struct*
 

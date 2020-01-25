@@ -44,7 +44,7 @@ only returns when there's an update to report.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.auth.oldtokens/credentials_producer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth.oldtokens/credentials_producer.fidl#32)*
 
 *anonymous struct*
 

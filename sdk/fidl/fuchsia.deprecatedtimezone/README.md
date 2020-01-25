@@ -157,7 +157,7 @@ non-zero DST offset when appropriate.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_service.fidl#12)*
 
 *anonymous struct*
 
@@ -175,7 +175,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_service.fidl#13)*
 
 *anonymous struct*
 
@@ -193,7 +193,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#22)*
 
 *anonymous struct*
 
@@ -211,7 +211,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#23)*
 
 *anonymous struct*
 
@@ -236,7 +236,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#26)*
 
 *anonymous struct*
 
@@ -254,7 +254,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#26)*
 
 *anonymous struct*
 
@@ -272,7 +272,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#29)*
 
 *anonymous struct*
 
@@ -290,7 +290,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#32)*
 
 *anonymous struct*
 
@@ -308,7 +308,7 @@ non-zero DST offset when appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#37)*
 
 *anonymous struct*
 

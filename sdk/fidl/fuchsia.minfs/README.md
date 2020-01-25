@@ -91,7 +91,7 @@
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#37)*
 
 *anonymous struct*
 
@@ -116,7 +116,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#40)*
 
 *anonymous struct*
 
@@ -134,7 +134,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#40)*
 
 *anonymous struct*
 
@@ -152,7 +152,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#43)*
 
 *anonymous struct*
 

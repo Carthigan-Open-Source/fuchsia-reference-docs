@@ -106,7 +106,7 @@ with UNSUPPORTED_OPERATION.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#22)*
 
 *anonymous struct*
 
@@ -131,7 +131,7 @@ with UNSUPPORTED_OPERATION.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#43)*
 
 *anonymous struct*
 
@@ -149,7 +149,7 @@ with UNSUPPORTED_OPERATION.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#52)*
 
 *anonymous struct*
 
@@ -167,7 +167,7 @@ with UNSUPPORTED_OPERATION.</p>
 </table>
 
 ### AccountTransfer_CompleteAccountTransfer_Response {#AccountTransfer_CompleteAccountTransfer_Response}
-*generated*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#53)*
 
 
 
@@ -178,7 +178,7 @@ with UNSUPPORTED_OPERATION.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#53)*
 
 *anonymous struct*
 
@@ -204,7 +204,7 @@ with UNSUPPORTED_OPERATION.</p>
 ## **UNIONS**
 
 ### AccountTransfer_CompleteAccountTransfer_Result {#AccountTransfer_CompleteAccountTransfer_Result}
-*generated*
+*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#53)*
 
 
 <table>

@@ -389,7 +389,7 @@ with an empty array being returned if no compositors were found at all.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#40)*
 
 *anonymous struct*
 
@@ -407,7 +407,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#55)*
 
 *anonymous struct*
 
@@ -425,7 +425,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#112)*
 
 
 
@@ -443,7 +443,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#112)*
 
 *anonymous struct*
 
@@ -461,7 +461,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#134)*
 
 *anonymous struct*
 
@@ -486,7 +486,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#162)*
 
 *anonymous struct*
 
@@ -504,7 +504,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#169)*
 
 *anonymous struct*
 
@@ -529,7 +529,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#172)*
 
 *anonymous struct*
 
@@ -554,7 +554,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#186)*
 
 *anonymous struct*
 
@@ -572,7 +572,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#204)*
 
 *anonymous struct*
 
@@ -611,7 +611,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#213)*
 
 *anonymous struct*
 
@@ -636,7 +636,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#220)*
 
 *anonymous struct*
 
@@ -661,7 +661,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#233)*
 
 *anonymous struct*
 
@@ -742,7 +742,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl#24)*
 
 *anonymous struct*
 
@@ -873,7 +873,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*generated*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#112)*
 
 
 <table>

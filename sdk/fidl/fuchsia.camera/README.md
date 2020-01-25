@@ -304,7 +304,7 @@ If it does succeed, the Stream will have the rights indicated.
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#86)*
 
 *anonymous struct*
 
@@ -322,7 +322,7 @@ If it does succeed, the Stream will have the rights indicated.
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#87)*
 
 *anonymous struct*
 
@@ -354,7 +354,7 @@ If it does succeed, the Stream will have the rights indicated.
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#97)*
 
 *anonymous struct*
 
@@ -393,7 +393,7 @@ If it does succeed, the Stream will have the rights indicated.
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#100)*
 
 *anonymous struct*
 
@@ -411,7 +411,7 @@ If it does succeed, the Stream will have the rights indicated.
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#111)*
 
 *anonymous struct*
 
@@ -429,7 +429,7 @@ If it does succeed, the Stream will have the rights indicated.
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#115)*
 
 *anonymous struct*
 
@@ -615,7 +615,7 @@ or an error occurred.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#49)*
 
 *anonymous struct*
 
@@ -633,7 +633,7 @@ or an error occurred.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#53)*
 
 *anonymous struct*
 
@@ -658,7 +658,7 @@ or an error occurred.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#54)*
 
 *anonymous struct*
 
@@ -683,7 +683,7 @@ or an error occurred.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#60)*
 
 *anonymous struct*
 
@@ -722,7 +722,7 @@ or an error occurred.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#68)*
 
 *anonymous struct*
 

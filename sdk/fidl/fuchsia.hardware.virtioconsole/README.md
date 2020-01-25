@@ -34,7 +34,7 @@ have virtio-console just serve fuchsia.hardware.pty.Device directly.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.hardware.virtioconsole/virtioconsole.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-virtioconsole/virtioconsole.fidl#15)*
 
 *anonymous struct*
 

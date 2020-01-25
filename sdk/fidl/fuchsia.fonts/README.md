@@ -176,7 +176,7 @@ A client can register as many listeners as it wishes.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.fonts/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/events.fidl#13)*
 
 *anonymous struct*
 
@@ -194,7 +194,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#114)*
 
 *anonymous struct*
 
@@ -212,7 +212,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#114)*
 
 *anonymous struct*
 
@@ -230,7 +230,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#122)*
 
 *anonymous struct*
 
@@ -248,7 +248,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#122)*
 
 *anonymous struct*
 
@@ -266,7 +266,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#127)*
 
 *anonymous struct*
 
@@ -284,7 +284,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#127)*
 
 *anonymous struct*
 
@@ -302,7 +302,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#135)*
 
 *anonymous struct*
 
@@ -320,7 +320,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#135)*
 
 *anonymous struct*
 
@@ -338,7 +338,7 @@ A client can register as many listeners as it wishes.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#141)*
 
 *anonymous struct*
 

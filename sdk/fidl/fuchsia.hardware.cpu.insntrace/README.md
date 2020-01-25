@@ -308,7 +308,7 @@ May be called multiple times.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
 
 *anonymous struct*
 
@@ -326,7 +326,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
 
 
 
@@ -337,7 +337,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
 
 *anonymous struct*
 
@@ -355,7 +355,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_Terminate_Response {#Controller_Terminate_Response}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
 
 
 
@@ -366,7 +366,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
 
 *anonymous struct*
 
@@ -384,7 +384,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#99)*
 
 *anonymous struct*
 
@@ -402,7 +402,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
 
 *anonymous struct*
 
@@ -420,7 +420,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_AllocateBuffer_Response {#Controller_AllocateBuffer_Response}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
 
 
 
@@ -438,7 +438,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
 
 *anonymous struct*
 
@@ -456,7 +456,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
 
 *anonymous struct*
 
@@ -481,7 +481,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_AssignThreadBuffer_Response {#Controller_AssignThreadBuffer_Response}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
 
 
 
@@ -492,7 +492,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
 
 *anonymous struct*
 
@@ -510,7 +510,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
 
 *anonymous struct*
 
@@ -535,7 +535,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_ReleaseThreadBuffer_Response {#Controller_ReleaseThreadBuffer_Response}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
 
 
 
@@ -546,7 +546,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
 
 *anonymous struct*
 
@@ -564,7 +564,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#113)*
 
 *anonymous struct*
 
@@ -582,7 +582,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#113)*
 
 *anonymous struct*
 
@@ -600,7 +600,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#116)*
 
 *anonymous struct*
 
@@ -618,7 +618,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#116)*
 
 *anonymous struct*
 
@@ -636,7 +636,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#119)*
 
 *anonymous struct*
 
@@ -661,7 +661,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#119)*
 
 *anonymous struct*
 
@@ -679,7 +679,7 @@ May be called multiple times.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#122)*
 
 *anonymous struct*
 
@@ -873,7 +873,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Controller_Initialize_Result {#Controller_Initialize_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
 
 
 <table>
@@ -892,7 +892,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_Terminate_Result {#Controller_Terminate_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
 
 
 <table>
@@ -911,7 +911,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AllocateBuffer_Result {#Controller_AllocateBuffer_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
 
 
 <table>
@@ -930,7 +930,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AssignThreadBuffer_Result {#Controller_AssignThreadBuffer_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
 
 
 <table>
@@ -949,7 +949,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_ReleaseThreadBuffer_Result {#Controller_ReleaseThreadBuffer_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
 
 
 <table>

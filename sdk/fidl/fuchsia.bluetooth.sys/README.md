@@ -536,7 +536,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#44)*
 
 *anonymous struct*
 
@@ -568,7 +568,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#50)*
 
 *anonymous struct*
 
@@ -586,7 +586,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#56)*
 
 *anonymous struct*
 
@@ -604,7 +604,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#65)*
 
 *anonymous struct*
 
@@ -622,7 +622,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_MakeDiscoverable_Response {#Access_MakeDiscoverable_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#65)*
 
 
 
@@ -633,7 +633,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#65)*
 
 *anonymous struct*
 
@@ -651,7 +651,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#75)*
 
 *anonymous struct*
 
@@ -669,7 +669,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_StartDiscovery_Response {#Access_StartDiscovery_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#75)*
 
 
 
@@ -680,7 +680,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#75)*
 
 *anonymous struct*
 
@@ -698,7 +698,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#84)*
 
 *anonymous struct*
 
@@ -723,7 +723,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#92)*
 
 *anonymous struct*
 
@@ -741,7 +741,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_Connect_Response {#Access_Connect_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#92)*
 
 
 
@@ -752,7 +752,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#92)*
 
 *anonymous struct*
 
@@ -770,7 +770,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#100)*
 
 *anonymous struct*
 
@@ -788,7 +788,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_Disconnect_Response {#Access_Disconnect_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#100)*
 
 
 
@@ -799,7 +799,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#100)*
 
 *anonymous struct*
 
@@ -817,7 +817,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#107)*
 
 *anonymous struct*
 
@@ -835,7 +835,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_Forget_Response {#Access_Forget_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#107)*
 
 
 
@@ -846,7 +846,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#107)*
 
 *anonymous struct*
 
@@ -864,7 +864,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#29)*
 
 *anonymous struct*
 
@@ -882,7 +882,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Bootstrap_Commit_Response {#Bootstrap_Commit_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#36)*
 
 
 
@@ -893,7 +893,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#36)*
 
 *anonymous struct*
 
@@ -911,7 +911,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl#48)*
 
 *anonymous struct*
 
@@ -929,7 +929,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl#55)*
 
 *anonymous struct*
 
@@ -947,7 +947,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### HostWatcher_SetActive_Response {#HostWatcher_SetActive_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl#55)*
 
 
 
@@ -958,7 +958,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl#55)*
 
 *anonymous struct*
 
@@ -1122,7 +1122,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#69)*
 
 *anonymous struct*
 
@@ -1154,7 +1154,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#70)*
 
 *anonymous struct*
 
@@ -1179,7 +1179,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#75)*
 
 *anonymous struct*
 
@@ -1204,7 +1204,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#83)*
 
 *anonymous struct*
 
@@ -1229,7 +1229,7 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#87)*
 
 *anonymous struct*
 
@@ -1831,7 +1831,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 ## **UNIONS**
 
 ### Access_MakeDiscoverable_Result {#Access_MakeDiscoverable_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#65)*
 
 
 <table>
@@ -1850,7 +1850,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_StartDiscovery_Result {#Access_StartDiscovery_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#75)*
 
 
 <table>
@@ -1869,7 +1869,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_Connect_Result {#Access_Connect_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#92)*
 
 
 <table>
@@ -1888,7 +1888,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_Disconnect_Result {#Access_Disconnect_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#100)*
 
 
 <table>
@@ -1907,7 +1907,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_Forget_Result {#Access_Forget_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#107)*
 
 
 <table>
@@ -1926,7 +1926,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Bootstrap_Commit_Result {#Bootstrap_Commit_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#36)*
 
 
 <table>
@@ -1945,7 +1945,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### HostWatcher_SetActive_Result {#HostWatcher_SetActive_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl#55)*
 
 
 <table>

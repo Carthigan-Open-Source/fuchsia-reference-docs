@@ -764,7 +764,7 @@
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#655)*
 
 *anonymous struct*
 
@@ -782,7 +782,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#659)*
 
 *anonymous struct*
 
@@ -800,7 +800,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#662)*
 
 *anonymous struct*
 
@@ -818,7 +818,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#666)*
 
 *anonymous struct*
 
@@ -836,7 +836,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#667)*
 
 *anonymous struct*
 
@@ -854,7 +854,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#669)*
 
 *anonymous struct*
 
@@ -872,7 +872,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#670)*
 
 *anonymous struct*
 
@@ -890,7 +890,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#672)*
 
 *anonymous struct*
 
@@ -908,7 +908,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#673)*
 
 *anonymous struct*
 
@@ -926,7 +926,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#675)*
 
 *anonymous struct*
 
@@ -944,7 +944,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#676)*
 
 *anonymous struct*
 
@@ -962,7 +962,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#678)*
 
 *anonymous struct*
 
@@ -980,7 +980,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#680)*
 
 *anonymous struct*
 
@@ -998,7 +998,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#681)*
 
 *anonymous struct*
 
@@ -1016,7 +1016,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#683)*
 
 *anonymous struct*
 
@@ -1034,7 +1034,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#684)*
 
 *anonymous struct*
 
@@ -1052,7 +1052,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#686)*
 
 *anonymous struct*
 
@@ -1070,7 +1070,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#687)*
 
 *anonymous struct*
 
@@ -1088,7 +1088,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#689)*
 
 *anonymous struct*
 
@@ -1106,7 +1106,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#691)*
 
 *anonymous struct*
 
@@ -1124,7 +1124,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#693)*
 
 *anonymous struct*
 
@@ -1142,7 +1142,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#694)*
 
 *anonymous struct*
 
@@ -1160,7 +1160,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#696)*
 
 *anonymous struct*
 
@@ -1178,7 +1178,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#697)*
 
 *anonymous struct*
 
@@ -1196,7 +1196,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#699)*
 
 *anonymous struct*
 
@@ -1214,7 +1214,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#701)*
 
 *anonymous struct*
 
@@ -1232,7 +1232,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#703)*
 
 *anonymous struct*
 
@@ -1250,7 +1250,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#704)*
 
 *anonymous struct*
 
@@ -1268,7 +1268,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#709)*
 
 *anonymous struct*
 
@@ -1286,7 +1286,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#710)*
 
 *anonymous struct*
 
@@ -1304,7 +1304,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#711)*
 
 *anonymous struct*
 
@@ -1322,7 +1322,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#712)*
 
 *anonymous struct*
 
@@ -1340,7 +1340,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#714)*
 
 *anonymous struct*
 
@@ -1358,7 +1358,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#716)*
 
 *anonymous struct*
 
@@ -1376,7 +1376,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#716)*
 
 *anonymous struct*
 
@@ -1394,7 +1394,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#718)*
 
 *anonymous struct*
 
@@ -1412,7 +1412,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#720)*
 
 *anonymous struct*
 
@@ -1430,7 +1430,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#721)*
 
 *anonymous struct*
 
@@ -1448,7 +1448,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#723)*
 
 *anonymous struct*
 
@@ -1466,7 +1466,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#726)*
 
 *anonymous struct*
 
@@ -1484,7 +1484,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#728)*
 
 *anonymous struct*
 
@@ -1502,7 +1502,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#729)*
 
 *anonymous struct*
 
@@ -1520,7 +1520,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#729)*
 
 *anonymous struct*
 
@@ -1538,7 +1538,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#731)*
 
 *anonymous struct*
 
@@ -1556,7 +1556,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#731)*
 
 *anonymous struct*
 
@@ -1574,7 +1574,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#733)*
 
 *anonymous struct*
 
@@ -1592,7 +1592,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix50 {#SomeLongAnonymousPrefix50}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#735)*
 
 *anonymous struct*
 
@@ -1610,7 +1610,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix51 {#SomeLongAnonymousPrefix51}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#740)*
 
 *anonymous struct*
 
@@ -1628,7 +1628,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix52 {#SomeLongAnonymousPrefix52}
-*generated*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#748)*
 
 *anonymous struct*
 

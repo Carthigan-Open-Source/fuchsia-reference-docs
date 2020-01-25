@@ -578,7 +578,7 @@ using the provided bonding data.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#20)*
 
 *anonymous struct*
 
@@ -596,7 +596,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#21)*
 
 *anonymous struct*
 
@@ -614,7 +614,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#22)*
 
 *anonymous struct*
 
@@ -632,7 +632,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#23)*
 
 *anonymous struct*
 
@@ -650,7 +650,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#47)*
 
 *anonymous struct*
 
@@ -668,7 +668,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#50)*
 
 *anonymous struct*
 
@@ -686,7 +686,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#65)*
 
 *anonymous struct*
 
@@ -711,7 +711,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#68)*
 
 *anonymous struct*
 
@@ -729,7 +729,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#68)*
 
 *anonymous struct*
 
@@ -747,7 +747,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#71)*
 
 *anonymous struct*
 
@@ -765,7 +765,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#71)*
 
 *anonymous struct*
 
@@ -783,7 +783,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#81)*
 
 *anonymous struct*
 
@@ -801,7 +801,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#88)*
 
 *anonymous struct*
 
@@ -819,7 +819,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#91)*
 
 *anonymous struct*
 
@@ -837,7 +837,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#91)*
 
 *anonymous struct*
 
@@ -855,7 +855,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#94)*
 
 *anonymous struct*
 
@@ -873,7 +873,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#94)*
 
 *anonymous struct*
 
@@ -891,7 +891,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#114)*
 
 *anonymous struct*
 
@@ -909,7 +909,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#114)*
 
 *anonymous struct*
 
@@ -927,7 +927,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#122)*
 
 *anonymous struct*
 
@@ -945,7 +945,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#122)*
 
 *anonymous struct*
 
@@ -963,7 +963,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#132)*
 
 *anonymous struct*
 
@@ -988,7 +988,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#132)*
 
 *anonymous struct*
 
@@ -1006,7 +1006,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#141)*
 
 *anonymous struct*
 
@@ -1024,7 +1024,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#141)*
 
 *anonymous struct*
 
@@ -1042,7 +1042,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#147)*
 
 *anonymous struct*
 
@@ -1060,7 +1060,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#152)*
 
 *anonymous struct*
 
@@ -1078,7 +1078,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#158)*
 
 *anonymous struct*
 
@@ -1110,7 +1110,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#166)*
 
 *anonymous struct*
 
@@ -1128,7 +1128,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#166)*
 
 *anonymous struct*
 
@@ -1146,7 +1146,7 @@ using the provided bonding data.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#171)*
 
 *anonymous struct*
 

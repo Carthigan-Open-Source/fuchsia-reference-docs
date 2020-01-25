@@ -2359,7 +2359,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#23)*
 
 *anonymous struct*
 
@@ -2391,7 +2391,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#23)*
 
 *anonymous struct*
 
@@ -2416,7 +2416,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#24)*
 
 *anonymous struct*
 
@@ -2448,7 +2448,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#24)*
 
 *anonymous struct*
 
@@ -2473,7 +2473,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#26)*
 
 *anonymous struct*
 
@@ -2491,7 +2491,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#26)*
 
 *anonymous struct*
 
@@ -2509,7 +2509,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#27)*
 
 *anonymous struct*
 
@@ -2527,7 +2527,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#27)*
 
 *anonymous struct*
 
@@ -2545,7 +2545,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#30)*
 
 *anonymous struct*
 
@@ -2570,7 +2570,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#30)*
 
 *anonymous struct*
 
@@ -2588,7 +2588,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#33)*
 
 *anonymous struct*
 
@@ -2613,7 +2613,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#33)*
 
 *anonymous struct*
 
@@ -2631,7 +2631,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#36)*
 
 *anonymous struct*
 
@@ -2656,7 +2656,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#36)*
 
 *anonymous struct*
 
@@ -2674,7 +2674,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#37)*
 
 *anonymous struct*
 
@@ -2699,7 +2699,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#37)*
 
 *anonymous struct*
 
@@ -2717,7 +2717,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#38)*
 
 *anonymous struct*
 
@@ -2742,7 +2742,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#38)*
 
 *anonymous struct*
 
@@ -2767,7 +2767,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#39)*
 
 *anonymous struct*
 
@@ -2785,7 +2785,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#39)*
 
 *anonymous struct*
 
@@ -2803,7 +2803,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#42)*
 
 *anonymous struct*
 
@@ -2821,7 +2821,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#42)*
 
 *anonymous struct*
 
@@ -2846,7 +2846,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#45)*
 
 *anonymous struct*
 
@@ -2864,7 +2864,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#45)*
 
 *anonymous struct*
 
@@ -2889,7 +2889,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#47)*
 
 *anonymous struct*
 
@@ -2907,7 +2907,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#47)*
 
 *anonymous struct*
 
@@ -2925,7 +2925,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#49)*
 
 *anonymous struct*
 
@@ -2943,7 +2943,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#49)*
 
 *anonymous struct*
 
@@ -2968,7 +2968,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#50)*
 
 *anonymous struct*
 
@@ -2986,7 +2986,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#50)*
 
 *anonymous struct*
 
@@ -3004,7 +3004,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#53)*
 
 *anonymous struct*
 
@@ -3022,7 +3022,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#53)*
 
 *anonymous struct*
 
@@ -3047,7 +3047,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#54)*
 
 *anonymous struct*
 
@@ -3065,7 +3065,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#54)*
 
 *anonymous struct*
 
@@ -3083,7 +3083,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#55)*
 
 *anonymous struct*
 
@@ -3108,7 +3108,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#55)*
 
 *anonymous struct*
 
@@ -3126,7 +3126,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#58)*
 
 *anonymous struct*
 
@@ -3144,7 +3144,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#58)*
 
 *anonymous struct*
 
@@ -3162,7 +3162,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#60)*
 
 *anonymous struct*
 
@@ -3180,7 +3180,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#60)*
 
 *anonymous struct*
 
@@ -3205,7 +3205,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#61)*
 
 *anonymous struct*
 
@@ -3223,7 +3223,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#61)*
 
 *anonymous struct*
 
@@ -3241,7 +3241,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#63)*
 
 *anonymous struct*
 
@@ -3259,7 +3259,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#63)*
 
 *anonymous struct*
 
@@ -3284,7 +3284,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#64)*
 
 *anonymous struct*
 
@@ -3302,7 +3302,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#64)*
 
 *anonymous struct*
 
@@ -3320,7 +3320,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#66)*
 
 *anonymous struct*
 
@@ -3338,7 +3338,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#66)*
 
 *anonymous struct*
 
@@ -3363,7 +3363,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#67)*
 
 *anonymous struct*
 
@@ -3381,7 +3381,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#67)*
 
 *anonymous struct*
 
@@ -3399,7 +3399,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix50 {#SomeLongAnonymousPrefix50}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#69)*
 
 *anonymous struct*
 
@@ -3417,7 +3417,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix51 {#SomeLongAnonymousPrefix51}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#69)*
 
 *anonymous struct*
 
@@ -3442,7 +3442,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix52 {#SomeLongAnonymousPrefix52}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#70)*
 
 *anonymous struct*
 
@@ -3460,7 +3460,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix53 {#SomeLongAnonymousPrefix53}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#70)*
 
 *anonymous struct*
 
@@ -3478,7 +3478,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix54 {#SomeLongAnonymousPrefix54}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#72)*
 
 *anonymous struct*
 
@@ -3496,7 +3496,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix55 {#SomeLongAnonymousPrefix55}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#72)*
 
 *anonymous struct*
 
@@ -3521,7 +3521,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix56 {#SomeLongAnonymousPrefix56}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#73)*
 
 *anonymous struct*
 
@@ -3539,7 +3539,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix57 {#SomeLongAnonymousPrefix57}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#73)*
 
 *anonymous struct*
 
@@ -3557,7 +3557,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix58 {#SomeLongAnonymousPrefix58}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#75)*
 
 *anonymous struct*
 
@@ -3575,7 +3575,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix59 {#SomeLongAnonymousPrefix59}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#75)*
 
 *anonymous struct*
 
@@ -3600,7 +3600,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix60 {#SomeLongAnonymousPrefix60}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#76)*
 
 *anonymous struct*
 
@@ -3618,7 +3618,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix61 {#SomeLongAnonymousPrefix61}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#76)*
 
 *anonymous struct*
 
@@ -3636,7 +3636,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix62 {#SomeLongAnonymousPrefix62}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#83)*
 
 *anonymous struct*
 
@@ -3654,7 +3654,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix63 {#SomeLongAnonymousPrefix63}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#83)*
 
 *anonymous struct*
 
@@ -3679,7 +3679,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix64 {#SomeLongAnonymousPrefix64}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#84)*
 
 *anonymous struct*
 
@@ -3697,7 +3697,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix65 {#SomeLongAnonymousPrefix65}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#84)*
 
 *anonymous struct*
 
@@ -3715,7 +3715,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix66 {#SomeLongAnonymousPrefix66}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#85)*
 
 *anonymous struct*
 
@@ -3733,7 +3733,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix67 {#SomeLongAnonymousPrefix67}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#85)*
 
 *anonymous struct*
 
@@ -3758,7 +3758,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix69 {#SomeLongAnonymousPrefix69}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#86)*
 
 *anonymous struct*
 
@@ -3776,7 +3776,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix70 {#SomeLongAnonymousPrefix70}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#92)*
 
 *anonymous struct*
 
@@ -3794,7 +3794,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix71 {#SomeLongAnonymousPrefix71}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#92)*
 
 *anonymous struct*
 
@@ -3819,7 +3819,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix73 {#SomeLongAnonymousPrefix73}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#93)*
 
 *anonymous struct*
 
@@ -3837,7 +3837,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix74 {#SomeLongAnonymousPrefix74}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#94)*
 
 *anonymous struct*
 
@@ -3855,7 +3855,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix75 {#SomeLongAnonymousPrefix75}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#94)*
 
 *anonymous struct*
 
@@ -3880,7 +3880,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix76 {#SomeLongAnonymousPrefix76}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#95)*
 
 *anonymous struct*
 
@@ -3898,7 +3898,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix77 {#SomeLongAnonymousPrefix77}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#95)*
 
 *anonymous struct*
 
@@ -3923,7 +3923,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix79 {#SomeLongAnonymousPrefix79}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#96)*
 
 *anonymous struct*
 
@@ -3941,7 +3941,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix80 {#SomeLongAnonymousPrefix80}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#97)*
 
 *anonymous struct*
 
@@ -3959,7 +3959,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix81 {#SomeLongAnonymousPrefix81}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#97)*
 
 *anonymous struct*
 
@@ -3984,7 +3984,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix82 {#SomeLongAnonymousPrefix82}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#98)*
 
 *anonymous struct*
 
@@ -4002,7 +4002,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix83 {#SomeLongAnonymousPrefix83}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#98)*
 
 *anonymous struct*
 
@@ -4027,7 +4027,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix85 {#SomeLongAnonymousPrefix85}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#99)*
 
 *anonymous struct*
 
@@ -4045,7 +4045,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix87 {#SomeLongAnonymousPrefix87}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#101)*
 
 *anonymous struct*
 
@@ -4063,7 +4063,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix88 {#SomeLongAnonymousPrefix88}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#104)*
 
 *anonymous struct*
 
@@ -4081,7 +4081,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix89 {#SomeLongAnonymousPrefix89}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#104)*
 
 *anonymous struct*
 
@@ -4106,7 +4106,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix90 {#SomeLongAnonymousPrefix90}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#107)*
 
 *anonymous struct*
 
@@ -4124,7 +4124,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix91 {#SomeLongAnonymousPrefix91}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#107)*
 
 *anonymous struct*
 
@@ -4149,7 +4149,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix92 {#SomeLongAnonymousPrefix92}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#110)*
 
 *anonymous struct*
 
@@ -4167,7 +4167,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix93 {#SomeLongAnonymousPrefix93}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#110)*
 
 *anonymous struct*
 
@@ -4192,7 +4192,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix95 {#SomeLongAnonymousPrefix95}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#113)*
 
 *anonymous struct*
 
@@ -4210,7 +4210,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix97 {#SomeLongAnonymousPrefix97}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#114)*
 
 *anonymous struct*
 
@@ -4228,7 +4228,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix99 {#SomeLongAnonymousPrefix99}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#117)*
 
 *anonymous struct*
 
@@ -4246,7 +4246,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix100 {#SomeLongAnonymousPrefix100}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#118)*
 
 *anonymous struct*
 
@@ -4264,7 +4264,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix101 {#SomeLongAnonymousPrefix101}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#118)*
 
 *anonymous struct*
 
@@ -4289,7 +4289,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix103 {#SomeLongAnonymousPrefix103}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#121)*
 
 *anonymous struct*
 
@@ -4307,7 +4307,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix104 {#SomeLongAnonymousPrefix104}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#122)*
 
 *anonymous struct*
 
@@ -4325,7 +4325,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix105 {#SomeLongAnonymousPrefix105}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#122)*
 
 *anonymous struct*
 
@@ -4350,7 +4350,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix106 {#SomeLongAnonymousPrefix106}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#123)*
 
 *anonymous struct*
 
@@ -4368,7 +4368,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix107 {#SomeLongAnonymousPrefix107}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#123)*
 
 *anonymous struct*
 
@@ -4393,7 +4393,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix108 {#SomeLongAnonymousPrefix108}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#124)*
 
 *anonymous struct*
 
@@ -4411,7 +4411,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix109 {#SomeLongAnonymousPrefix109}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#124)*
 
 *anonymous struct*
 
@@ -4436,7 +4436,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix110 {#SomeLongAnonymousPrefix110}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#125)*
 
 *anonymous struct*
 
@@ -4454,7 +4454,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix111 {#SomeLongAnonymousPrefix111}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#125)*
 
 *anonymous struct*
 
@@ -4479,7 +4479,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix112 {#SomeLongAnonymousPrefix112}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#126)*
 
 *anonymous struct*
 
@@ -4497,7 +4497,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix113 {#SomeLongAnonymousPrefix113}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#126)*
 
 *anonymous struct*
 
@@ -4522,7 +4522,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix115 {#SomeLongAnonymousPrefix115}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#127)*
 
 *anonymous struct*
 
@@ -4540,7 +4540,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix117 {#SomeLongAnonymousPrefix117}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#128)*
 
 *anonymous struct*
 
@@ -4558,7 +4558,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix119 {#SomeLongAnonymousPrefix119}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#129)*
 
 *anonymous struct*
 
@@ -4576,7 +4576,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix121 {#SomeLongAnonymousPrefix121}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#130)*
 
 *anonymous struct*
 
@@ -4594,7 +4594,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix123 {#SomeLongAnonymousPrefix123}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#133)*
 
 *anonymous struct*
 
@@ -4612,7 +4612,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix125 {#SomeLongAnonymousPrefix125}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#134)*
 
 *anonymous struct*
 
@@ -4630,7 +4630,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix127 {#SomeLongAnonymousPrefix127}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#135)*
 
 *anonymous struct*
 
@@ -4648,7 +4648,7 @@ from WAN to LAN.</p>
 </table>
 
 ### SomeLongAnonymousPrefix128 {#SomeLongAnonymousPrefix128}
-*generated*
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#137)*
 
 *anonymous struct*
 

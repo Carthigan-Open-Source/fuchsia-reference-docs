@@ -426,7 +426,7 @@ See syslog/logger.go for level definition.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#141)*
 
 *anonymous struct*
 
@@ -451,7 +451,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_AddEthernetInterface_Response {#Stack_AddEthernetInterface_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#141)*
 
 
 
@@ -469,7 +469,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#141)*
 
 *anonymous struct*
 
@@ -487,7 +487,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#144)*
 
 *anonymous struct*
 
@@ -505,7 +505,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DelEthernetInterface_Response {#Stack_DelEthernetInterface_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#144)*
 
 
 
@@ -516,7 +516,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#144)*
 
 *anonymous struct*
 
@@ -534,7 +534,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#147)*
 
 *anonymous struct*
 
@@ -552,7 +552,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#150)*
 
 *anonymous struct*
 
@@ -570,7 +570,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_GetInterfaceInfo_Response {#Stack_GetInterfaceInfo_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#150)*
 
 
 
@@ -588,7 +588,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#150)*
 
 *anonymous struct*
 
@@ -606,7 +606,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#153)*
 
 *anonymous struct*
 
@@ -624,7 +624,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_EnableInterface_Response {#Stack_EnableInterface_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#153)*
 
 
 
@@ -635,7 +635,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#153)*
 
 *anonymous struct*
 
@@ -653,7 +653,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#156)*
 
 *anonymous struct*
 
@@ -671,7 +671,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DisableInterface_Response {#Stack_DisableInterface_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#156)*
 
 
 
@@ -682,7 +682,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#156)*
 
 *anonymous struct*
 
@@ -700,7 +700,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#160)*
 
 *anonymous struct*
 
@@ -725,7 +725,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_AddInterfaceAddress_Response {#Stack_AddInterfaceAddress_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#160)*
 
 
 
@@ -736,7 +736,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#160)*
 
 *anonymous struct*
 
@@ -754,7 +754,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#164)*
 
 *anonymous struct*
 
@@ -779,7 +779,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DelInterfaceAddress_Response {#Stack_DelInterfaceAddress_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#164)*
 
 
 
@@ -790,7 +790,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#164)*
 
 *anonymous struct*
 
@@ -808,7 +808,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#169)*
 
 *anonymous struct*
 
@@ -826,7 +826,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#173)*
 
 *anonymous struct*
 
@@ -844,7 +844,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_AddForwardingEntry_Response {#Stack_AddForwardingEntry_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#173)*
 
 
 
@@ -855,7 +855,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#173)*
 
 *anonymous struct*
 
@@ -873,7 +873,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#178)*
 
 *anonymous struct*
 
@@ -891,7 +891,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DelForwardingEntry_Response {#Stack_DelForwardingEntry_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#178)*
 
 
 
@@ -902,7 +902,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#178)*
 
 *anonymous struct*
 
@@ -920,7 +920,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#181)*
 
 *anonymous struct*
 
@@ -938,7 +938,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_EnablePacketFilter_Response {#Stack_EnablePacketFilter_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#181)*
 
 
 
@@ -949,7 +949,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#181)*
 
 *anonymous struct*
 
@@ -967,7 +967,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#184)*
 
 *anonymous struct*
 
@@ -985,7 +985,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DisablePacketFilter_Response {#Stack_DisablePacketFilter_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#184)*
 
 
 
@@ -996,7 +996,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#184)*
 
 *anonymous struct*
 
@@ -1014,7 +1014,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#195)*
 
 *anonymous struct*
 
@@ -1032,7 +1032,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#215)*
 
 *anonymous struct*
 
@@ -1050,7 +1050,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Log_SetLogLevel_Response {#Log_SetLogLevel_Response}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#215)*
 
 
 
@@ -1061,7 +1061,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#215)*
 
 *anonymous struct*
 
@@ -1425,7 +1425,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
 ## **UNIONS**
 
 ### Stack_AddEthernetInterface_Result {#Stack_AddEthernetInterface_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#141)*
 
 
 <table>
@@ -1444,7 +1444,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DelEthernetInterface_Result {#Stack_DelEthernetInterface_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#144)*
 
 
 <table>
@@ -1463,7 +1463,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_GetInterfaceInfo_Result {#Stack_GetInterfaceInfo_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#150)*
 
 
 <table>
@@ -1482,7 +1482,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_EnableInterface_Result {#Stack_EnableInterface_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#153)*
 
 
 <table>
@@ -1501,7 +1501,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DisableInterface_Result {#Stack_DisableInterface_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#156)*
 
 
 <table>
@@ -1520,7 +1520,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_AddInterfaceAddress_Result {#Stack_AddInterfaceAddress_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#160)*
 
 
 <table>
@@ -1539,7 +1539,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DelInterfaceAddress_Result {#Stack_DelInterfaceAddress_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#164)*
 
 
 <table>
@@ -1558,7 +1558,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_AddForwardingEntry_Result {#Stack_AddForwardingEntry_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#173)*
 
 
 <table>
@@ -1577,7 +1577,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DelForwardingEntry_Result {#Stack_DelForwardingEntry_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#178)*
 
 
 <table>
@@ -1596,7 +1596,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_EnablePacketFilter_Result {#Stack_EnablePacketFilter_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#181)*
 
 
 <table>
@@ -1615,7 +1615,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DisablePacketFilter_Result {#Stack_DisablePacketFilter_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#184)*
 
 
 <table>
@@ -1634,7 +1634,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Log_SetLogLevel_Result {#Log_SetLogLevel_Result}
-*generated*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#215)*
 
 
 <table>

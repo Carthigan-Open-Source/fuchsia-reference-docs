@@ -89,7 +89,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl#56)*
 
 *anonymous struct*
 
@@ -107,7 +107,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl#71)*
 
 *anonymous struct*
 
@@ -125,7 +125,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl#73)*
 
 *anonymous struct*
 

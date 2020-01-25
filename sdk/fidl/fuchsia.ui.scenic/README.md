@@ -477,7 +477,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.ui.scenic/pointer_capture.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/pointer_capture.fidl#12)*
 
 *anonymous struct*
 
@@ -495,7 +495,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.ui.scenic/pointer_capture.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/pointer_capture.fidl#20)*
 
 *anonymous struct*
 
@@ -520,7 +520,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.ui.scenic/pointer_capture.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/pointer_capture.fidl#20)*
 
 *anonymous struct*
 
@@ -538,7 +538,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#21)*
 
 *anonymous struct*
 
@@ -563,7 +563,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#30)*
 
 *anonymous struct*
 
@@ -595,7 +595,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#36)*
 
 *anonymous struct*
 
@@ -613,7 +613,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#39)*
 
 *anonymous struct*
 
@@ -631,7 +631,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#45)*
 
 *anonymous struct*
 
@@ -682,7 +682,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#54)*
 
 *anonymous struct*
 
@@ -700,7 +700,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#165)*
 
 *anonymous struct*
 
@@ -732,7 +732,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#167)*
 
 *anonymous struct*
 
@@ -750,7 +750,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#190)*
 
 *anonymous struct*
 
@@ -768,7 +768,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#191)*
 
 *anonymous struct*
 
@@ -786,7 +786,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#195)*
 
 *anonymous struct*
 
@@ -804,7 +804,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#207)*
 
 *anonymous struct*
 
@@ -822,7 +822,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#208)*
 
 *anonymous struct*
 
@@ -840,7 +840,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#212)*
 
 *anonymous struct*
 
@@ -858,7 +858,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#218)*
 
 *anonymous struct*
 
@@ -876,7 +876,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#222)*
 
 *anonymous struct*
 

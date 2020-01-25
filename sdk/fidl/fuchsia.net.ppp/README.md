@@ -254,7 +254,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
 
 *anonymous struct*
 
@@ -272,7 +272,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### Device_Rx_Response {#Device_Rx_Response}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
 
 
 
@@ -290,7 +290,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
 
 *anonymous struct*
 
@@ -308,7 +308,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
 
 *anonymous struct*
 
@@ -333,7 +333,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### Device_Tx_Response {#Device_Tx_Response}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
 
 
 
@@ -344,7 +344,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
 
 *anonymous struct*
 
@@ -362,7 +362,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#44)*
 
 *anonymous struct*
 
@@ -380,7 +380,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#48)*
 
 *anonymous struct*
 
@@ -398,7 +398,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#48)*
 
 *anonymous struct*
 
@@ -416,7 +416,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#52)*
 
 *anonymous struct*
 
@@ -441,7 +441,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
 
 *anonymous struct*
 
@@ -459,7 +459,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### Device_Enable_Response {#Device_Enable_Response}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
 
 
 
@@ -470,7 +470,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
 
 *anonymous struct*
 
@@ -488,7 +488,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#68)*
 
 *anonymous struct*
 
@@ -506,7 +506,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
 
 *anonymous struct*
 
@@ -531,7 +531,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### Ppp_Open_Response {#Ppp_Open_Response}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
 
 
 
@@ -542,7 +542,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
 
 *anonymous struct*
 
@@ -560,7 +560,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### Ppp_Close_Response {#Ppp_Close_Response}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
 
 
 
@@ -571,7 +571,7 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
 
 *anonymous struct*
 
@@ -677,7 +677,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device_Rx_Result {#Device_Rx_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
 
 
 <table>
@@ -696,7 +696,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_Tx_Result {#Device_Tx_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
 
 
 <table>
@@ -715,7 +715,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_Enable_Result {#Device_Enable_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
 
 
 <table>
@@ -734,7 +734,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Ppp_Open_Result {#Ppp_Open_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
 
 
 <table>
@@ -753,7 +753,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Ppp_Close_Result {#Ppp_Close_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
 
 
 <table>

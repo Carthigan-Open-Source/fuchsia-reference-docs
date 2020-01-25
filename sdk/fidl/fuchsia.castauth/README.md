@@ -68,7 +68,7 @@ one or more intermediate CA certs and root CA cert.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#32)*
 
 *anonymous struct*
 
@@ -86,7 +86,7 @@ one or more intermediate CA certs and root CA cert.</p>
 </table>
 
 ### CastKeySigner_SignHash_Response {#CastKeySigner_SignHash_Response}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#32)*
 
 
 
@@ -104,7 +104,7 @@ one or more intermediate CA certs and root CA cert.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#32)*
 
 *anonymous struct*
 
@@ -122,7 +122,7 @@ one or more intermediate CA certs and root CA cert.</p>
 </table>
 
 ### CastKeySigner_GetCertificateChain_Response {#CastKeySigner_GetCertificateChain_Response}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#39)*
 
 
 
@@ -140,7 +140,7 @@ one or more intermediate CA certs and root CA cert.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#39)*
 
 *anonymous struct*
 
@@ -189,7 +189,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### CastKeySigner_SignHash_Result {#CastKeySigner_SignHash_Result}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#32)*
 
 
 <table>
@@ -208,7 +208,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### CastKeySigner_GetCertificateChain_Result {#CastKeySigner_GetCertificateChain_Result}
-*generated*
+*Defined in [fuchsia.castauth/cast_auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castauth/cast_auth.fidl#39)*
 
 
 <table>

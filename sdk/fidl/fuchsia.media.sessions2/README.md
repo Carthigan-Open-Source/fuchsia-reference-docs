@@ -712,7 +712,7 @@ controlled by clients who have permission to do so.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#51)*
 
 *anonymous struct*
 
@@ -730,7 +730,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#62)*
 
 *anonymous struct*
 
@@ -748,7 +748,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#64)*
 
 *anonymous struct*
 
@@ -766,7 +766,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#66)*
 
 *anonymous struct*
 
@@ -784,7 +784,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#68)*
 
 *anonymous struct*
 
@@ -802,7 +802,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#73)*
 
 *anonymous struct*
 
@@ -820,7 +820,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#94)*
 
 *anonymous struct*
 
@@ -845,7 +845,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#101)*
 
 *anonymous struct*
 
@@ -863,7 +863,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#109)*
 
 *anonymous struct*
 
@@ -888,7 +888,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#115)*
 
 *anonymous struct*
 
@@ -946,7 +946,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#32)*
 
 *anonymous struct*
 
@@ -964,7 +964,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#43)*
 
 *anonymous struct*
 
@@ -982,7 +982,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#45)*
 
 *anonymous struct*
 
@@ -1000,7 +1000,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#47)*
 
 *anonymous struct*
 
@@ -1018,7 +1018,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#49)*
 
 *anonymous struct*
 
@@ -1036,7 +1036,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#160)*
 
 *anonymous struct*
 
@@ -1054,7 +1054,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#21)*
 
 *anonymous struct*
 
@@ -1079,7 +1079,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#24)*
 
 *anonymous struct*
 
@@ -1104,7 +1104,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#24)*
 
 *anonymous struct*
 
@@ -1122,7 +1122,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#32)*
 
 *anonymous struct*
 
@@ -1140,7 +1140,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#43)*
 
 *anonymous struct*
 
@@ -1158,7 +1158,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#45)*
 
 *anonymous struct*
 
@@ -1176,7 +1176,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#47)*
 
 *anonymous struct*
 
@@ -1194,7 +1194,7 @@ controlled by clients who have permission to do so.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#49)*
 
 *anonymous struct*
 

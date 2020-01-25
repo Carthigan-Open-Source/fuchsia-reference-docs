@@ -1081,7 +1081,7 @@ their own keys.
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#20)*
 
 *anonymous struct*
 
@@ -1099,7 +1099,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#29)*
 
 *anonymous struct*
 
@@ -1117,7 +1117,7 @@ their own keys.
 </table>
 
 ### AccountManager_GetAccountAuthStates_Response {#AccountManager_GetAccountAuthStates_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#30)*
 
 
 
@@ -1135,7 +1135,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#30)*
 
 *anonymous struct*
 
@@ -1153,7 +1153,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#42)*
 
 *anonymous struct*
 
@@ -1185,7 +1185,7 @@ their own keys.
 </table>
 
 ### AccountManager_GetAccount_Response {#AccountManager_GetAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#46)*
 
 
 
@@ -1196,7 +1196,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#46)*
 
 *anonymous struct*
 
@@ -1214,7 +1214,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#58)*
 
 *anonymous struct*
 
@@ -1239,7 +1239,7 @@ their own keys.
 </table>
 
 ### AccountManager_RegisterAccountListener_Response {#AccountManager_RegisterAccountListener_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#61)*
 
 
 
@@ -1250,7 +1250,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#61)*
 
 *anonymous struct*
 
@@ -1268,7 +1268,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#74)*
 
 *anonymous struct*
 
@@ -1293,7 +1293,7 @@ their own keys.
 </table>
 
 ### AccountManager_RemoveAccount_Response {#AccountManager_RemoveAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#74)*
 
 
 
@@ -1304,7 +1304,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#74)*
 
 *anonymous struct*
 
@@ -1322,7 +1322,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#97)*
 
 *anonymous struct*
 
@@ -1361,7 +1361,7 @@ their own keys.
 </table>
 
 ### AccountManager_ProvisionFromAuthProvider_Response {#AccountManager_ProvisionFromAuthProvider_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#102)*
 
 
 
@@ -1379,7 +1379,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#102)*
 
 *anonymous struct*
 
@@ -1397,7 +1397,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#116)*
 
 *anonymous struct*
 
@@ -1422,7 +1422,7 @@ their own keys.
 </table>
 
 ### AccountManager_ProvisionNewAccount_Response {#AccountManager_ProvisionNewAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#119)*
 
 
 
@@ -1440,7 +1440,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#119)*
 
 *anonymous struct*
 
@@ -1458,7 +1458,7 @@ their own keys.
 </table>
 
 ### AccountManager_GetAuthenticationMechanisms_Response {#AccountManager_GetAuthenticationMechanisms_Response}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#123)*
 
 
 
@@ -1476,7 +1476,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#123)*
 
 *anonymous struct*
 
@@ -1494,7 +1494,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#189)*
 
 *anonymous struct*
 
@@ -1512,7 +1512,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#198)*
 
 *anonymous struct*
 
@@ -1530,7 +1530,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#203)*
 
 *anonymous struct*
 
@@ -1548,7 +1548,7 @@ their own keys.
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#207)*
 
 *anonymous struct*
 
@@ -1804,7 +1804,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#22)*
 
 *anonymous struct*
 
@@ -1822,7 +1822,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#26)*
 
 *anonymous struct*
 
@@ -1840,7 +1840,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 *anonymous struct*
 
@@ -1858,7 +1858,7 @@ be reported.</p>
 </table>
 
 ### AuthTarget_GetAuthState_Response {#AuthTarget_GetAuthState_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 
 
@@ -1876,7 +1876,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 *anonymous struct*
 
@@ -1894,7 +1894,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#53)*
 
 *anonymous struct*
 
@@ -1933,7 +1933,7 @@ be reported.</p>
 </table>
 
 ### AuthTarget_RegisterAuthListener_Response {#AuthTarget_RegisterAuthListener_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 
 
@@ -1944,7 +1944,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 *anonymous struct*
 
@@ -1962,7 +1962,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#78)*
 
 *anonymous struct*
 
@@ -1980,7 +1980,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#81)*
 
 *anonymous struct*
 
@@ -1998,7 +1998,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#85)*
 
 *anonymous struct*
 
@@ -2016,7 +2016,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#93)*
 
 *anonymous struct*
 
@@ -2034,7 +2034,7 @@ be reported.</p>
 </table>
 
 ### Account_GetDefaultPersona_Response {#Account_GetDefaultPersona_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#94)*
 
 
 
@@ -2052,7 +2052,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#94)*
 
 *anonymous struct*
 
@@ -2070,7 +2070,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#101)*
 
 *anonymous struct*
 
@@ -2095,7 +2095,7 @@ be reported.</p>
 </table>
 
 ### Account_GetPersona_Response {#Account_GetPersona_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#101)*
 
 
 
@@ -2106,7 +2106,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#101)*
 
 *anonymous struct*
 
@@ -2124,7 +2124,7 @@ be reported.</p>
 </table>
 
 ### Account_GetRecoveryAccount_Response {#Account_GetRecoveryAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#111)*
 
 
 
@@ -2142,7 +2142,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#111)*
 
 *anonymous struct*
 
@@ -2160,7 +2160,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#119)*
 
 *anonymous struct*
 
@@ -2178,7 +2178,7 @@ be reported.</p>
 </table>
 
 ### Account_SetRecoveryAccount_Response {#Account_SetRecoveryAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#120)*
 
 
 
@@ -2189,7 +2189,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#120)*
 
 *anonymous struct*
 
@@ -2207,7 +2207,7 @@ be reported.</p>
 </table>
 
 ### Account_GetAuthMechanismEnrollments_Response {#Account_GetAuthMechanismEnrollments_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#124)*
 
 
 
@@ -2225,7 +2225,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#124)*
 
 *anonymous struct*
 
@@ -2243,7 +2243,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#136)*
 
 *anonymous struct*
 
@@ -2261,7 +2261,7 @@ be reported.</p>
 </table>
 
 ### Account_CreateAuthMechanismEnrollment_Response {#Account_CreateAuthMechanismEnrollment_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#137)*
 
 
 
@@ -2279,7 +2279,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#137)*
 
 *anonymous struct*
 
@@ -2297,7 +2297,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix50 {#SomeLongAnonymousPrefix50}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#144)*
 
 *anonymous struct*
 
@@ -2315,7 +2315,7 @@ be reported.</p>
 </table>
 
 ### Account_RemoveAuthMechanismEnrollment_Response {#Account_RemoveAuthMechanismEnrollment_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#144)*
 
 
 
@@ -2326,7 +2326,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix51 {#SomeLongAnonymousPrefix51}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#144)*
 
 *anonymous struct*
 
@@ -2344,7 +2344,7 @@ be reported.</p>
 </table>
 
 ### Account_Lock_Response {#Account_Lock_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#154)*
 
 
 
@@ -2355,7 +2355,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix53 {#SomeLongAnonymousPrefix53}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#154)*
 
 *anonymous struct*
 
@@ -2373,7 +2373,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix55 {#SomeLongAnonymousPrefix55}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#168)*
 
 *anonymous struct*
 
@@ -2391,7 +2391,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix56 {#SomeLongAnonymousPrefix56}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#178)*
 
 *anonymous struct*
 
@@ -2416,7 +2416,7 @@ be reported.</p>
 </table>
 
 ### Persona_GetTokenManager_Response {#Persona_GetTokenManager_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#185)*
 
 
 
@@ -2427,7 +2427,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix57 {#SomeLongAnonymousPrefix57}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#185)*
 
 *anonymous struct*
 
@@ -2445,7 +2445,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix58 {#SomeLongAnonymousPrefix58}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#198)*
 
 *anonymous struct*
 
@@ -2470,7 +2470,7 @@ be reported.</p>
 </table>
 
 ### Persona_GetKeyManager_Response {#Persona_GetKeyManager_Response}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#204)*
 
 
 
@@ -2481,7 +2481,7 @@ be reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix59 {#SomeLongAnonymousPrefix59}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#204)*
 
 *anonymous struct*
 
@@ -2556,7 +2556,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 *anonymous struct*
 
@@ -2574,7 +2574,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 *anonymous struct*
 
@@ -2592,7 +2592,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#53)*
 
 *anonymous struct*
 
@@ -2631,7 +2631,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 *anonymous struct*
 
@@ -2649,7 +2649,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 *anonymous struct*
 
@@ -2667,7 +2667,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 *anonymous struct*
 
@@ -2685,7 +2685,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#53)*
 
 *anonymous struct*
 
@@ -2724,7 +2724,7 @@ fingerprint authenticator.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 *anonymous struct*
 
@@ -2983,7 +2983,7 @@ attempt. User consent or input is required before any retry.</p>
 ## **UNIONS**
 
 ### AccountManager_GetAccountAuthStates_Result {#AccountManager_GetAccountAuthStates_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#30)*
 
 
 <table>
@@ -3002,7 +3002,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AccountManager_GetAccount_Result {#AccountManager_GetAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#46)*
 
 
 <table>
@@ -3021,7 +3021,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AccountManager_RegisterAccountListener_Result {#AccountManager_RegisterAccountListener_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#61)*
 
 
 <table>
@@ -3040,7 +3040,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AccountManager_RemoveAccount_Result {#AccountManager_RemoveAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#74)*
 
 
 <table>
@@ -3059,7 +3059,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AccountManager_ProvisionFromAuthProvider_Result {#AccountManager_ProvisionFromAuthProvider_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#102)*
 
 
 <table>
@@ -3078,7 +3078,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AccountManager_ProvisionNewAccount_Result {#AccountManager_ProvisionNewAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#119)*
 
 
 <table>
@@ -3097,7 +3097,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AccountManager_GetAuthenticationMechanisms_Result {#AccountManager_GetAuthenticationMechanisms_Result}
-*generated*
+*Defined in [fuchsia.identity.account/account_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/account_manager.fidl#123)*
 
 
 <table>
@@ -3116,7 +3116,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AuthTarget_GetAuthState_Result {#AuthTarget_GetAuthState_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 
 <table>
@@ -3135,7 +3135,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AuthTarget_RegisterAuthListener_Result {#AuthTarget_RegisterAuthListener_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 
 <table>
@@ -3154,7 +3154,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetDefaultPersona_Result {#Account_GetDefaultPersona_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#94)*
 
 
 <table>
@@ -3173,7 +3173,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetPersona_Result {#Account_GetPersona_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#101)*
 
 
 <table>
@@ -3192,7 +3192,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetRecoveryAccount_Result {#Account_GetRecoveryAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#111)*
 
 
 <table>
@@ -3211,7 +3211,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_SetRecoveryAccount_Result {#Account_SetRecoveryAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#120)*
 
 
 <table>
@@ -3230,7 +3230,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetAuthMechanismEnrollments_Result {#Account_GetAuthMechanismEnrollments_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#124)*
 
 
 <table>
@@ -3249,7 +3249,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_CreateAuthMechanismEnrollment_Result {#Account_CreateAuthMechanismEnrollment_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#137)*
 
 
 <table>
@@ -3268,7 +3268,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_RemoveAuthMechanismEnrollment_Result {#Account_RemoveAuthMechanismEnrollment_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#144)*
 
 
 <table>
@@ -3287,7 +3287,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_Lock_Result {#Account_Lock_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#154)*
 
 
 <table>
@@ -3306,7 +3306,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Persona_GetTokenManager_Result {#Persona_GetTokenManager_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#185)*
 
 
 <table>
@@ -3325,7 +3325,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Persona_GetKeyManager_Result {#Persona_GetKeyManager_Result}
-*generated*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#204)*
 
 
 <table>

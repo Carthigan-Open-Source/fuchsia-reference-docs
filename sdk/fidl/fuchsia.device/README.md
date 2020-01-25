@@ -525,7 +525,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#130)*
 
 *anonymous struct*
 
@@ -543,7 +543,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_Bind_Response {#Controller_Bind_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#130)*
 
 
 
@@ -554,7 +554,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#130)*
 
 *anonymous struct*
 
@@ -572,7 +572,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#135)*
 
 *anonymous struct*
 
@@ -590,7 +590,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_Rebind_Response {#Controller_Rebind_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#135)*
 
 
 
@@ -601,7 +601,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#135)*
 
 *anonymous struct*
 
@@ -619,7 +619,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_ScheduleUnbind_Response {#Controller_ScheduleUnbind_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#139)*
 
 
 
@@ -630,7 +630,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#139)*
 
 *anonymous struct*
 
@@ -648,7 +648,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#142)*
 
 *anonymous struct*
 
@@ -673,7 +673,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#144)*
 
 *anonymous struct*
 
@@ -691,7 +691,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_GetTopologicalPath_Response {#Controller_GetTopologicalPath_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#147)*
 
 
 
@@ -709,7 +709,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#147)*
 
 *anonymous struct*
 
@@ -727,7 +727,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#150)*
 
 *anonymous struct*
 
@@ -752,7 +752,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#153)*
 
 *anonymous struct*
 
@@ -777,7 +777,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#157)*
 
 *anonymous struct*
 
@@ -802,7 +802,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#157)*
 
 *anonymous struct*
 
@@ -820,7 +820,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#160)*
 
 *anonymous struct*
 
@@ -838,7 +838,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#166)*
 
 *anonymous struct*
 
@@ -856,7 +856,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#166)*
 
 *anonymous struct*
 
@@ -874,7 +874,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_GetDevicePowerCaps_Response {#Controller_GetDevicePowerCaps_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#170)*
 
 
 
@@ -892,7 +892,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#170)*
 
 *anonymous struct*
 
@@ -910,7 +910,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#174)*
 
 *anonymous struct*
 
@@ -935,7 +935,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#178)*
 
 *anonymous struct*
 
@@ -953,7 +953,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_UpdatePowerStateMapping_Response {#Controller_UpdatePowerStateMapping_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#178)*
 
 
 
@@ -964,7 +964,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#178)*
 
 *anonymous struct*
 
@@ -982,7 +982,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_GetPowerStateMapping_Response {#Controller_GetPowerStateMapping_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#182)*
 
 
 
@@ -1000,7 +1000,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#182)*
 
 *anonymous struct*
 
@@ -1018,7 +1018,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#193)*
 
 *anonymous struct*
 
@@ -1036,7 +1036,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#193)*
 
 *anonymous struct*
 
@@ -1061,7 +1061,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#203)*
 
 *anonymous struct*
 
@@ -1079,7 +1079,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### Controller_Resume_Response {#Controller_Resume_Response}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#203)*
 
 
 
@@ -1097,7 +1097,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#203)*
 
 *anonymous struct*
 
@@ -1115,7 +1115,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#212)*
 
 *anonymous struct*
 
@@ -1133,7 +1133,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#212)*
 
 *anonymous struct*
 
@@ -1158,7 +1158,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#214)*
 
 *anonymous struct*
 
@@ -1183,7 +1183,7 @@ On failure, the out_state will have the state that the device can go into.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#215)*
 
 *anonymous struct*
 
@@ -1321,7 +1321,7 @@ when the device is in non-sleeping working device power state.</p>
 </table>
 
 ### NameProvider_GetDeviceName_Response {#NameProvider_GetDeviceName_Response}
-*generated*
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#19)*
 
 
 
@@ -1339,7 +1339,7 @@ when the device is in non-sleeping working device power state.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#19)*
 
 *anonymous struct*
 
@@ -1433,7 +1433,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 ## **UNIONS**
 
 ### Controller_Bind_Result {#Controller_Bind_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#130)*
 
 
 <table>
@@ -1452,7 +1452,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_Rebind_Result {#Controller_Rebind_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#135)*
 
 
 <table>
@@ -1471,7 +1471,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_ScheduleUnbind_Result {#Controller_ScheduleUnbind_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#139)*
 
 
 <table>
@@ -1490,7 +1490,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetTopologicalPath_Result {#Controller_GetTopologicalPath_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#147)*
 
 
 <table>
@@ -1509,7 +1509,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetDevicePowerCaps_Result {#Controller_GetDevicePowerCaps_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#170)*
 
 
 <table>
@@ -1528,7 +1528,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UpdatePowerStateMapping_Result {#Controller_UpdatePowerStateMapping_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#178)*
 
 
 <table>
@@ -1547,7 +1547,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetPowerStateMapping_Result {#Controller_GetPowerStateMapping_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#182)*
 
 
 <table>
@@ -1566,7 +1566,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_Resume_Result {#Controller_Resume_Result}
-*generated*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#203)*
 
 
 <table>
@@ -1585,7 +1585,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### NameProvider_GetDeviceName_Result {#NameProvider_GetDeviceName_Result}
-*generated*
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#19)*
 
 
 <table>

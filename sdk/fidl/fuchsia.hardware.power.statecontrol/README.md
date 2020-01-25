@@ -42,7 +42,7 @@ power state 'state'.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#39)*
 
 *anonymous struct*
 
@@ -60,7 +60,7 @@ power state 'state'.</p>
 </table>
 
 ### Admin_Suspend_Response {#Admin_Suspend_Response}
-*generated*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#39)*
 
 
 
@@ -71,7 +71,7 @@ power state 'state'.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#39)*
 
 *anonymous struct*
 
@@ -137,7 +137,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Admin_Suspend_Result {#Admin_Suspend_Result}
-*generated*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#39)*
 
 
 <table>

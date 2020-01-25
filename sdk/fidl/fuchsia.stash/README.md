@@ -316,7 +316,7 @@ interface can be used to inspect and modify the state of the store.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#56)*
 
 *anonymous struct*
 
@@ -334,7 +334,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#62)*
 
 *anonymous struct*
 
@@ -352,7 +352,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#68)*
 
 *anonymous struct*
 
@@ -370,7 +370,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#68)*
 
 *anonymous struct*
 
@@ -388,7 +388,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#72)*
 
 *anonymous struct*
 
@@ -413,7 +413,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#76)*
 
 *anonymous struct*
 
@@ -431,7 +431,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#79)*
 
 *anonymous struct*
 
@@ -456,7 +456,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#82)*
 
 *anonymous struct*
 
@@ -481,7 +481,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#85)*
 
 *anonymous struct*
 
@@ -499,7 +499,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### StoreAccessor_Flush_Response {#StoreAccessor_Flush_Response}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#96)*
 
 
 
@@ -510,7 +510,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#96)*
 
 *anonymous struct*
 
@@ -528,7 +528,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#106)*
 
 *anonymous struct*
 
@@ -546,7 +546,7 @@ interface can be used to inspect and modify the state of the store.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#110)*
 
 *anonymous struct*
 
@@ -624,7 +624,7 @@ for the store is being set.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#106)*
 
 *anonymous struct*
 
@@ -642,7 +642,7 @@ for the store is being set.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#110)*
 
 *anonymous struct*
 
@@ -726,7 +726,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### StoreAccessor_Flush_Result {#StoreAccessor_Flush_Result}
-*generated*
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#96)*
 
 
 <table>

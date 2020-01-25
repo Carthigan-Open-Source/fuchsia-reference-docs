@@ -130,7 +130,7 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.intl/property_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/property_provider.fidl#18)*
 
 *anonymous struct*
 

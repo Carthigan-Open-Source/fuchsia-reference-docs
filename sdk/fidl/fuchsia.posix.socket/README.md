@@ -1946,7 +1946,7 @@ buffered.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#30)*
 
 *anonymous struct*
 
@@ -1964,7 +1964,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#30)*
 
 *anonymous struct*
 
@@ -1982,7 +1982,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#32)*
 
 *anonymous struct*
 
@@ -2000,7 +2000,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#32)*
 
 *anonymous struct*
 
@@ -2018,7 +2018,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#35)*
 
 *anonymous struct*
 
@@ -2036,7 +2036,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#35)*
 
 *anonymous struct*
 
@@ -2054,7 +2054,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#37)*
 
 *anonymous struct*
 
@@ -2072,7 +2072,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#37)*
 
 *anonymous struct*
 
@@ -2097,7 +2097,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#39)*
 
 *anonymous struct*
 
@@ -2122,7 +2122,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#41)*
 
 *anonymous struct*
 
@@ -2147,7 +2147,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#43)*
 
 *anonymous struct*
 
@@ -2179,7 +2179,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#43)*
 
 *anonymous struct*
 
@@ -2197,7 +2197,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#45)*
 
 *anonymous struct*
 
@@ -2222,7 +2222,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#45)*
 
 *anonymous struct*
 
@@ -2247,7 +2247,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 *anonymous struct*
 
@@ -2265,7 +2265,7 @@ buffered.</p>
 </table>
 
 ### BaseSocket_Bind_Response {#BaseSocket_Bind_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 
 
@@ -2276,7 +2276,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 *anonymous struct*
 
@@ -2294,7 +2294,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 *anonymous struct*
 
@@ -2312,7 +2312,7 @@ buffered.</p>
 </table>
 
 ### BaseSocket_Connect_Response {#BaseSocket_Connect_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 
 
@@ -2323,7 +2323,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 *anonymous struct*
 
@@ -2341,7 +2341,7 @@ buffered.</p>
 </table>
 
 ### BaseSocket_GetSockName_Response {#BaseSocket_GetSockName_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#68)*
 
 
 
@@ -2359,7 +2359,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#68)*
 
 *anonymous struct*
 
@@ -2377,7 +2377,7 @@ buffered.</p>
 </table>
 
 ### BaseSocket_GetPeerName_Response {#BaseSocket_GetPeerName_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#70)*
 
 
 
@@ -2395,7 +2395,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#70)*
 
 *anonymous struct*
 
@@ -2413,7 +2413,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 *anonymous struct*
 
@@ -2445,7 +2445,7 @@ buffered.</p>
 </table>
 
 ### BaseSocket_SetSockOpt_Response {#BaseSocket_SetSockOpt_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 
 
@@ -2456,7 +2456,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 *anonymous struct*
 
@@ -2474,7 +2474,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 *anonymous struct*
 
@@ -2499,7 +2499,7 @@ buffered.</p>
 </table>
 
 ### BaseSocket_GetSockOpt_Response {#BaseSocket_GetSockOpt_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 
 
@@ -2517,7 +2517,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 *anonymous struct*
 
@@ -2535,7 +2535,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#87)*
 
 *anonymous struct*
 
@@ -2553,7 +2553,7 @@ buffered.</p>
 </table>
 
 ### DatagramSocket_Shutdown_Response {#DatagramSocket_Shutdown_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#87)*
 
 
 
@@ -2564,7 +2564,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#87)*
 
 *anonymous struct*
 
@@ -2582,7 +2582,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#89)*
 
 *anonymous struct*
 
@@ -2621,7 +2621,7 @@ buffered.</p>
 </table>
 
 ### DatagramSocket_RecvMsg_Response {#DatagramSocket_RecvMsg_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#89)*
 
 
 
@@ -2660,7 +2660,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#89)*
 
 *anonymous struct*
 
@@ -2678,7 +2678,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#91)*
 
 *anonymous struct*
 
@@ -2717,7 +2717,7 @@ buffered.</p>
 </table>
 
 ### DatagramSocket_SendMsg_Response {#DatagramSocket_SendMsg_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#91)*
 
 
 
@@ -2735,7 +2735,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#91)*
 
 *anonymous struct*
 
@@ -2753,7 +2753,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#107)*
 
 *anonymous struct*
 
@@ -2771,7 +2771,7 @@ buffered.</p>
 </table>
 
 ### StreamSocket_Listen_Response {#StreamSocket_Listen_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#107)*
 
 
 
@@ -2782,7 +2782,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#107)*
 
 *anonymous struct*
 
@@ -2800,7 +2800,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#109)*
 
 *anonymous struct*
 
@@ -2818,7 +2818,7 @@ buffered.</p>
 </table>
 
 ### StreamSocket_Accept_Response {#StreamSocket_Accept_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#109)*
 
 
 
@@ -2836,7 +2836,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#109)*
 
 *anonymous struct*
 
@@ -2854,7 +2854,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#116)*
 
 *anonymous struct*
 
@@ -2886,7 +2886,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#116)*
 
 *anonymous struct*
 
@@ -2911,7 +2911,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#119)*
 
 *anonymous struct*
 
@@ -2943,7 +2943,7 @@ buffered.</p>
 </table>
 
 ### Provider_Socket2_Response {#Provider_Socket2_Response}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#119)*
 
 
 
@@ -2961,7 +2961,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#119)*
 
 *anonymous struct*
 
@@ -2979,7 +2979,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#197)*
 
 *anonymous struct*
 
@@ -3004,7 +3004,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#202)*
 
 *anonymous struct*
 
@@ -3022,7 +3022,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#208)*
 
 *anonymous struct*
 
@@ -3040,7 +3040,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#215)*
 
 *anonymous struct*
 
@@ -3065,7 +3065,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#220)*
 
 *anonymous struct*
 
@@ -3083,7 +3083,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#225)*
 
 *anonymous struct*
 
@@ -3108,7 +3108,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -3133,7 +3133,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -3151,7 +3151,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#239)*
 
 *anonymous struct*
 
@@ -3176,7 +3176,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -3194,7 +3194,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -3212,7 +3212,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#197)*
 
 *anonymous struct*
 
@@ -3237,7 +3237,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#202)*
 
 *anonymous struct*
 
@@ -3255,7 +3255,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#208)*
 
 *anonymous struct*
 
@@ -3273,7 +3273,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#215)*
 
 *anonymous struct*
 
@@ -3298,7 +3298,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#220)*
 
 *anonymous struct*
 
@@ -3316,7 +3316,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#225)*
 
 *anonymous struct*
 
@@ -3341,7 +3341,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -3366,7 +3366,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -3384,7 +3384,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#239)*
 
 *anonymous struct*
 
@@ -3409,7 +3409,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -3427,7 +3427,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -3445,7 +3445,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#197)*
 
 *anonymous struct*
 
@@ -3470,7 +3470,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#202)*
 
 *anonymous struct*
 
@@ -3488,7 +3488,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#208)*
 
 *anonymous struct*
 
@@ -3506,7 +3506,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#215)*
 
 *anonymous struct*
 
@@ -3531,7 +3531,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#220)*
 
 *anonymous struct*
 
@@ -3549,7 +3549,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#225)*
 
 *anonymous struct*
 
@@ -3574,7 +3574,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -3599,7 +3599,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -3617,7 +3617,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#239)*
 
 *anonymous struct*
 
@@ -3642,7 +3642,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -3660,7 +3660,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -3678,7 +3678,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 *anonymous struct*
 
@@ -3696,7 +3696,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 *anonymous struct*
 
@@ -3714,7 +3714,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 *anonymous struct*
 
@@ -3732,7 +3732,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 *anonymous struct*
 
@@ -3750,7 +3750,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#68)*
 
 *anonymous struct*
 
@@ -3768,7 +3768,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#70)*
 
 *anonymous struct*
 
@@ -3786,7 +3786,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 *anonymous struct*
 
@@ -3818,7 +3818,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 *anonymous struct*
 
@@ -3836,7 +3836,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 *anonymous struct*
 
@@ -3861,7 +3861,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 *anonymous struct*
 
@@ -3879,7 +3879,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#197)*
 
 *anonymous struct*
 
@@ -3904,7 +3904,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#202)*
 
 *anonymous struct*
 
@@ -3922,7 +3922,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#208)*
 
 *anonymous struct*
 
@@ -3940,7 +3940,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#215)*
 
 *anonymous struct*
 
@@ -3965,7 +3965,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#220)*
 
 *anonymous struct*
 
@@ -3983,7 +3983,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#225)*
 
 *anonymous struct*
 
@@ -4008,7 +4008,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -4033,7 +4033,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -4051,7 +4051,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#239)*
 
 *anonymous struct*
 
@@ -4076,7 +4076,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -4094,7 +4094,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.posix.socket/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -4112,7 +4112,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 *anonymous struct*
 
@@ -4130,7 +4130,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 *anonymous struct*
 
@@ -4148,7 +4148,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 *anonymous struct*
 
@@ -4166,7 +4166,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 *anonymous struct*
 
@@ -4184,7 +4184,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#68)*
 
 *anonymous struct*
 
@@ -4202,7 +4202,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#70)*
 
 *anonymous struct*
 
@@ -4220,7 +4220,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 *anonymous struct*
 
@@ -4252,7 +4252,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 *anonymous struct*
 
@@ -4270,7 +4270,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 *anonymous struct*
 
@@ -4295,7 +4295,7 @@ buffered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 *anonymous struct*
 
@@ -4321,7 +4321,7 @@ buffered.</p>
 ## **UNIONS**
 
 ### BaseSocket_Bind_Result {#BaseSocket_Bind_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
 
 
 <table>
@@ -4340,7 +4340,7 @@ buffered.</p>
         </tr></table>
 
 ### BaseSocket_Connect_Result {#BaseSocket_Connect_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
 
 
 <table>
@@ -4359,7 +4359,7 @@ buffered.</p>
         </tr></table>
 
 ### BaseSocket_GetSockName_Result {#BaseSocket_GetSockName_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#68)*
 
 
 <table>
@@ -4378,7 +4378,7 @@ buffered.</p>
         </tr></table>
 
 ### BaseSocket_GetPeerName_Result {#BaseSocket_GetPeerName_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#70)*
 
 
 <table>
@@ -4397,7 +4397,7 @@ buffered.</p>
         </tr></table>
 
 ### BaseSocket_SetSockOpt_Result {#BaseSocket_SetSockOpt_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#72)*
 
 
 <table>
@@ -4416,7 +4416,7 @@ buffered.</p>
         </tr></table>
 
 ### BaseSocket_GetSockOpt_Result {#BaseSocket_GetSockOpt_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#74)*
 
 
 <table>
@@ -4435,7 +4435,7 @@ buffered.</p>
         </tr></table>
 
 ### DatagramSocket_Shutdown_Result {#DatagramSocket_Shutdown_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#87)*
 
 
 <table>
@@ -4454,7 +4454,7 @@ buffered.</p>
         </tr></table>
 
 ### DatagramSocket_RecvMsg_Result {#DatagramSocket_RecvMsg_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#89)*
 
 
 <table>
@@ -4473,7 +4473,7 @@ buffered.</p>
         </tr></table>
 
 ### DatagramSocket_SendMsg_Result {#DatagramSocket_SendMsg_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#91)*
 
 
 <table>
@@ -4492,7 +4492,7 @@ buffered.</p>
         </tr></table>
 
 ### StreamSocket_Listen_Result {#StreamSocket_Listen_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#107)*
 
 
 <table>
@@ -4511,7 +4511,7 @@ buffered.</p>
         </tr></table>
 
 ### StreamSocket_Accept_Result {#StreamSocket_Accept_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#109)*
 
 
 <table>
@@ -4530,7 +4530,7 @@ buffered.</p>
         </tr></table>
 
 ### Provider_Socket2_Result {#Provider_Socket2_Result}
-*generated*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#119)*
 
 
 <table>

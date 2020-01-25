@@ -455,7 +455,7 @@ authentication and authorization flows.</li>
 ## **STRUCTS**
 
 ### TokenManager_ListServiceProviders_Response {#TokenManager_ListServiceProviders_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
 
 
 
@@ -473,7 +473,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
 
 *anonymous struct*
 
@@ -491,7 +491,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#40)*
 
 *anonymous struct*
 
@@ -509,7 +509,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_ListAccounts_Response {#TokenManager_ListAccounts_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
 
 
 
@@ -527,7 +527,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
 
 *anonymous struct*
 
@@ -545,7 +545,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#62)*
 
 *anonymous struct*
 
@@ -570,7 +570,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_AddAccount_Response {#TokenManager_AddAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#64)*
 
 
 
@@ -588,7 +588,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#64)*
 
 *anonymous struct*
 
@@ -606,7 +606,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#83)*
 
 *anonymous struct*
 
@@ -638,7 +638,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_ReauthorizeAccount_Response {#TokenManager_ReauthorizeAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
 
 
 
@@ -649,7 +649,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
 
 *anonymous struct*
 
@@ -667,7 +667,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#118)*
 
 *anonymous struct*
 
@@ -706,7 +706,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_GetOauthAccessToken_Response {#TokenManager_GetOauthAccessToken_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#122)*
 
 
 
@@ -724,7 +724,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#122)*
 
 *anonymous struct*
 
@@ -742,7 +742,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#137)*
 
 *anonymous struct*
 
@@ -767,7 +767,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_GetOpenIdUserInfo_Response {#TokenManager_GetOpenIdUserInfo_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
 
 
 
@@ -785,7 +785,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
 
 *anonymous struct*
 
@@ -803,7 +803,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#161)*
 
 *anonymous struct*
 
@@ -835,7 +835,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_GetOpenIdToken_Response {#TokenManager_GetOpenIdToken_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#164)*
 
 
 
@@ -853,7 +853,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#164)*
 
 *anonymous struct*
 
@@ -871,7 +871,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#187)*
 
 *anonymous struct*
 
@@ -903,7 +903,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### TokenManager_DeleteAccount_Response {#TokenManager_DeleteAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#190)*
 
 
 
@@ -914,7 +914,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#190)*
 
 *anonymous struct*
 
@@ -932,7 +932,7 @@ authentication and authorization flows.</li>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager_factory.fidl#27)*
 
 *anonymous struct*
 
@@ -1185,7 +1185,7 @@ is absent the token does not have a fixed expiry time.</p>
 ## **UNIONS**
 
 ### TokenManager_ListServiceProviders_Result {#TokenManager_ListServiceProviders_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
 
 
 <table>
@@ -1204,7 +1204,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_ListAccounts_Result {#TokenManager_ListAccounts_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
 
 
 <table>
@@ -1223,7 +1223,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_AddAccount_Result {#TokenManager_AddAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#64)*
 
 
 <table>
@@ -1242,7 +1242,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_ReauthorizeAccount_Result {#TokenManager_ReauthorizeAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
 
 
 <table>
@@ -1261,7 +1261,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_GetOauthAccessToken_Result {#TokenManager_GetOauthAccessToken_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#122)*
 
 
 <table>
@@ -1280,7 +1280,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_GetOpenIdUserInfo_Result {#TokenManager_GetOpenIdUserInfo_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
 
 
 <table>
@@ -1299,7 +1299,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_GetOpenIdToken_Result {#TokenManager_GetOpenIdToken_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#164)*
 
 
 <table>
@@ -1318,7 +1318,7 @@ is absent the token does not have a fixed expiry time.</p>
         </tr></table>
 
 ### TokenManager_DeleteAccount_Result {#TokenManager_DeleteAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#190)*
 
 
 <table>

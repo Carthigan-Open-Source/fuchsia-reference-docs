@@ -79,7 +79,7 @@ always return an error.
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#63)*
 
 *anonymous struct*
 
@@ -104,7 +104,7 @@ always return an error.
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#63)*
 
 *anonymous struct*
 
@@ -122,7 +122,7 @@ always return an error.
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#67)*
 
 *anonymous struct*
 

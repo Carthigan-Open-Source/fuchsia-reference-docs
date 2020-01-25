@@ -576,7 +576,7 @@ Options must be zero; it is reserved.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#197)*
 
 *anonymous struct*
 
@@ -601,7 +601,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#202)*
 
 *anonymous struct*
 
@@ -619,7 +619,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#208)*
 
 *anonymous struct*
 
@@ -637,7 +637,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#215)*
 
 *anonymous struct*
 
@@ -662,7 +662,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#220)*
 
 *anonymous struct*
 
@@ -680,7 +680,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#225)*
 
 *anonymous struct*
 
@@ -705,7 +705,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -730,7 +730,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#231)*
 
 *anonymous struct*
 
@@ -748,7 +748,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#239)*
 
 *anonymous struct*
 
@@ -773,7 +773,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -791,7 +791,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#249)*
 
 *anonymous struct*
 
@@ -809,7 +809,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#484)*
 
 *anonymous struct*
 
@@ -848,7 +848,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#513)*
 
 *anonymous struct*
 
@@ -866,7 +866,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#513)*
 
 *anonymous struct*
 
@@ -884,7 +884,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#541)*
 
 *anonymous struct*
 
@@ -902,7 +902,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#541)*
 
 *anonymous struct*
 
@@ -927,7 +927,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#546)*
 
 *anonymous struct*
 
@@ -945,7 +945,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#552)*
 
 *anonymous struct*
 
@@ -970,7 +970,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#562)*
 
 *anonymous struct*
 
@@ -1002,7 +1002,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#562)*
 
 *anonymous struct*
 
@@ -1020,7 +1020,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#574)*
 
 *anonymous struct*
 
@@ -1052,7 +1052,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#574)*
 
 *anonymous struct*
 
@@ -1070,7 +1070,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#596)*
 
 *anonymous struct*
 
@@ -1102,7 +1102,7 @@ Options must be zero; it is reserved.</p>
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.wlan.devmgr/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#596)*
 
 *anonymous struct*
 

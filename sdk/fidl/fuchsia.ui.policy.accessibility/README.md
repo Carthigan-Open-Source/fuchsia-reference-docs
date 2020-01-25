@@ -43,7 +43,7 @@ be registered.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl#16)*
 
 *anonymous struct*
 
@@ -61,7 +61,7 @@ be registered.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.ui.policy.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy.accessibility/accessibility.fidl#18)*
 
 *anonymous struct*
 

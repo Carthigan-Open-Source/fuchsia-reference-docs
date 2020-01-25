@@ -2528,7 +2528,7 @@ This will be called before the story is stopped.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.modular/agent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent.fidl#60)*
 
 *anonymous struct*
 
@@ -2553,7 +2553,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.modular/agent_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent_context.fidl#14)*
 
 *anonymous struct*
 
@@ -2571,7 +2571,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.modular/agent_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent_context.fidl#19)*
 
 *anonymous struct*
 
@@ -2589,7 +2589,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.modular/agent_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent_context.fidl#22)*
 
 *anonymous struct*
 
@@ -2635,7 +2635,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#19)*
 
 *anonymous struct*
 
@@ -2660,7 +2660,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#26)*
 
 *anonymous struct*
 
@@ -2678,7 +2678,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#35)*
 
 *anonymous struct*
 
@@ -2696,7 +2696,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#39)*
 
 *anonymous struct*
 
@@ -2732,7 +2732,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#25)*
 
 *anonymous struct*
 
@@ -2750,7 +2750,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#26)*
 
 *anonymous struct*
 
@@ -2775,7 +2775,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#31)*
 
 *anonymous struct*
 
@@ -2793,7 +2793,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#31)*
 
 *anonymous struct*
 
@@ -2811,7 +2811,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#38)*
 
 *anonymous struct*
 
@@ -2829,7 +2829,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#41)*
 
 *anonymous struct*
 
@@ -2847,7 +2847,7 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#44)*
 
 *anonymous struct*
 
@@ -2907,7 +2907,7 @@ can be NULL which means logging-in in an incognito mode.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#16)*
 
 *anonymous struct*
 
@@ -2939,7 +2939,7 @@ can be NULL which means logging-in in an incognito mode.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#32)*
 
 *anonymous struct*
 
@@ -2957,7 +2957,7 @@ can be NULL which means logging-in in an incognito mode.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#36)*
 
 *anonymous struct*
 
@@ -3002,7 +3002,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#13)*
 
 *anonymous struct*
 
@@ -3020,7 +3020,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#18)*
 
 *anonymous struct*
 
@@ -3038,7 +3038,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#18)*
 
 *anonymous struct*
 
@@ -3056,7 +3056,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#22)*
 
 *anonymous struct*
 
@@ -3081,7 +3081,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#23)*
 
 *anonymous struct*
 
@@ -3099,7 +3099,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#28)*
 
 *anonymous struct*
 
@@ -3117,7 +3117,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#34)*
 
 *anonymous struct*
 
@@ -3142,7 +3142,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#43)*
 
 *anonymous struct*
 
@@ -3160,7 +3160,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#27)*
 
 *anonymous struct*
 
@@ -3178,7 +3178,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#27)*
 
 *anonymous struct*
 
@@ -3196,7 +3196,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#34)*
 
 *anonymous struct*
 
@@ -3221,7 +3221,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#34)*
 
 *anonymous struct*
 
@@ -3239,7 +3239,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#41)*
 
 *anonymous struct*
 
@@ -3271,7 +3271,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#42)*
 
 *anonymous struct*
 
@@ -3289,7 +3289,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#57)*
 
 *anonymous struct*
 
@@ -3321,7 +3321,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.modular/entity_reference_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_reference_factory.fidl#24)*
 
 *anonymous struct*
 
@@ -3339,7 +3339,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.modular/entity_reference_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_reference_factory.fidl#24)*
 
 *anonymous struct*
 
@@ -3357,7 +3357,7 @@ shell, base shell, story shell.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.modular/entity_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_resolver.fidl#23)*
 
 *anonymous struct*
 
@@ -3451,7 +3451,7 @@ with the data for this parameter under a link called <code>name</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.modular/intent_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent_handler.fidl#21)*
 
 *anonymous struct*
 
@@ -3499,7 +3499,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#27)*
 
 *anonymous struct*
 
@@ -3538,7 +3538,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#30)*
 
 *anonymous struct*
 
@@ -3556,7 +3556,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#38)*
 
 *anonymous struct*
 
@@ -3595,7 +3595,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#41)*
 
 *anonymous struct*
 
@@ -3613,7 +3613,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#57)*
 
 *anonymous struct*
 
@@ -3645,7 +3645,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#58)*
 
 *anonymous struct*
 
@@ -3663,7 +3663,7 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
 </table>
 
 ### SomeLongAnonymousPrefix52 {#SomeLongAnonymousPrefix52}
-*generated*
+*Defined in [fuchsia.modular/module_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_controller.fidl#29)*
 
 *anonymous struct*
 
@@ -3846,7 +3846,7 @@ execute specified [action].</p>
 </table>
 
 ### SomeLongAnonymousPrefix53 {#SomeLongAnonymousPrefix53}
-*generated*
+*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#21)*
 
 *anonymous struct*
 
@@ -3864,7 +3864,7 @@ execute specified [action].</p>
 </table>
 
 ### SomeLongAnonymousPrefix54 {#SomeLongAnonymousPrefix54}
-*generated*
+*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#21)*
 
 *anonymous struct*
 
@@ -3998,7 +3998,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix55 {#SomeLongAnonymousPrefix55}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#23)*
 
 *anonymous struct*
 
@@ -4016,7 +4016,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix56 {#SomeLongAnonymousPrefix56}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#24)*
 
 *anonymous struct*
 
@@ -4034,7 +4034,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix57 {#SomeLongAnonymousPrefix57}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#31)*
 
 *anonymous struct*
 
@@ -4052,7 +4052,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix59 {#SomeLongAnonymousPrefix59}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#39)*
 
 *anonymous struct*
 
@@ -4070,7 +4070,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix60 {#SomeLongAnonymousPrefix60}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#42)*
 
 *anonymous struct*
 
@@ -4088,7 +4088,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix61 {#SomeLongAnonymousPrefix61}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#52)*
 
 *anonymous struct*
 
@@ -4106,7 +4106,7 @@ visible within the abstraction layer of the Framework.</p>
 </table>
 
 ### SomeLongAnonymousPrefix62 {#SomeLongAnonymousPrefix62}
-*generated*
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#58)*
 
 *anonymous struct*
 
@@ -4161,7 +4161,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix63 {#SomeLongAnonymousPrefix63}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#20)*
 
 *anonymous struct*
 
@@ -4186,7 +4186,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix64 {#SomeLongAnonymousPrefix64}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#22)*
 
 *anonymous struct*
 
@@ -4211,7 +4211,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix65 {#SomeLongAnonymousPrefix65}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#40)*
 
 *anonymous struct*
 
@@ -4229,7 +4229,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix68 {#SomeLongAnonymousPrefix68}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#60)*
 
 *anonymous struct*
 
@@ -4247,7 +4247,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix69 {#SomeLongAnonymousPrefix69}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#61)*
 
 *anonymous struct*
 
@@ -4265,7 +4265,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix70 {#SomeLongAnonymousPrefix70}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#62)*
 
 *anonymous struct*
 
@@ -4283,7 +4283,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix71 {#SomeLongAnonymousPrefix71}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#63)*
 
 *anonymous struct*
 
@@ -4301,7 +4301,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix72 {#SomeLongAnonymousPrefix72}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#64)*
 
 *anonymous struct*
 
@@ -4319,7 +4319,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix73 {#SomeLongAnonymousPrefix73}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#65)*
 
 *anonymous struct*
 
@@ -4337,7 +4337,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix76 {#SomeLongAnonymousPrefix76}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#86)*
 
 *anonymous struct*
 
@@ -4362,7 +4362,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix77 {#SomeLongAnonymousPrefix77}
-*generated*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#90)*
 
 *anonymous struct*
 
@@ -4507,7 +4507,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix78 {#SomeLongAnonymousPrefix78}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#65)*
 
 *anonymous struct*
 
@@ -4532,7 +4532,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix79 {#SomeLongAnonymousPrefix79}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#69)*
 
 *anonymous struct*
 
@@ -4550,7 +4550,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix82 {#SomeLongAnonymousPrefix82}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#72)*
 
 *anonymous struct*
 
@@ -4568,7 +4568,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix83 {#SomeLongAnonymousPrefix83}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#81)*
 
 *anonymous struct*
 
@@ -4586,7 +4586,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix85 {#SomeLongAnonymousPrefix85}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#88)*
 
 *anonymous struct*
 
@@ -4604,7 +4604,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix86 {#SomeLongAnonymousPrefix86}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#98)*
 
 *anonymous struct*
 
@@ -4622,7 +4622,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### StoryPuppetMaster_SetStoryInfoExtra_Response {#StoryPuppetMaster_SetStoryInfoExtra_Response}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
 
 
 
@@ -4633,7 +4633,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix87 {#SomeLongAnonymousPrefix87}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
 
 *anonymous struct*
 
@@ -4651,7 +4651,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix88 {#SomeLongAnonymousPrefix88}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#106)*
 
 *anonymous struct*
 
@@ -4669,7 +4669,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### StoryPuppetMaster_Annotate_Response {#StoryPuppetMaster_Annotate_Response}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
 
 
 
@@ -4680,7 +4680,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix89 {#SomeLongAnonymousPrefix89}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
 
 *anonymous struct*
 
@@ -4698,7 +4698,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix90 {#SomeLongAnonymousPrefix90}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#114)*
 
 *anonymous struct*
 
@@ -4723,7 +4723,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### StoryPuppetMaster_AnnotateModule_Response {#StoryPuppetMaster_AnnotateModule_Response}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
 
 
 
@@ -4734,7 +4734,7 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 </table>
 
 ### SomeLongAnonymousPrefix91 {#SomeLongAnonymousPrefix91}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
 
 *anonymous struct*
 
@@ -4971,7 +4971,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix93 {#SomeLongAnonymousPrefix93}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#15)*
 
 *anonymous struct*
 
@@ -4996,7 +4996,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix95 {#SomeLongAnonymousPrefix95}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#18)*
 
 *anonymous struct*
 
@@ -5021,7 +5021,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix99 {#SomeLongAnonymousPrefix99}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#35)*
 
 *anonymous struct*
 
@@ -5039,7 +5039,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix100 {#SomeLongAnonymousPrefix100}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#40)*
 
 *anonymous struct*
 
@@ -5057,7 +5057,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### StoryController_Annotate_Response {#StoryController_Annotate_Response}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#41)*
 
 
 
@@ -5068,7 +5068,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix101 {#SomeLongAnonymousPrefix101}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#41)*
 
 *anonymous struct*
 
@@ -5086,7 +5086,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix102 {#SomeLongAnonymousPrefix102}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#48)*
 
 *anonymous struct*
 
@@ -5104,7 +5104,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix103 {#SomeLongAnonymousPrefix103}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#51)*
 
 *anonymous struct*
 
@@ -5122,7 +5122,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SomeLongAnonymousPrefix104 {#SomeLongAnonymousPrefix104}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#54)*
 
 *anonymous struct*
 
@@ -5233,7 +5233,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix105 {#SomeLongAnonymousPrefix105}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#18)*
 
 *anonymous struct*
 
@@ -5251,7 +5251,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix106 {#SomeLongAnonymousPrefix106}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#18)*
 
 *anonymous struct*
 
@@ -5269,7 +5269,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix107 {#SomeLongAnonymousPrefix107}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#21)*
 
 *anonymous struct*
 
@@ -5287,7 +5287,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix108 {#SomeLongAnonymousPrefix108}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#21)*
 
 *anonymous struct*
 
@@ -5305,7 +5305,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix109 {#SomeLongAnonymousPrefix109}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#26)*
 
 *anonymous struct*
 
@@ -5323,7 +5323,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix110 {#SomeLongAnonymousPrefix110}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#26)*
 
 *anonymous struct*
 
@@ -5341,7 +5341,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix111 {#SomeLongAnonymousPrefix111}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#29)*
 
 *anonymous struct*
 
@@ -5359,7 +5359,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix112 {#SomeLongAnonymousPrefix112}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#29)*
 
 *anonymous struct*
 
@@ -5377,7 +5377,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix113 {#SomeLongAnonymousPrefix113}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#34)*
 
 *anonymous struct*
 
@@ -5402,7 +5402,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix114 {#SomeLongAnonymousPrefix114}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#38)*
 
 *anonymous struct*
 
@@ -5420,7 +5420,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix115 {#SomeLongAnonymousPrefix115}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#73)*
 
 *anonymous struct*
 
@@ -5452,7 +5452,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix116 {#SomeLongAnonymousPrefix116}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#77)*
 
 *anonymous struct*
 
@@ -5484,7 +5484,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix117 {#SomeLongAnonymousPrefix117}
-*generated*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#85)*
 
 *anonymous struct*
 
@@ -5502,7 +5502,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix118 {#SomeLongAnonymousPrefix118}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#22)*
 
 *anonymous struct*
 
@@ -5520,7 +5520,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix119 {#SomeLongAnonymousPrefix119}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#31)*
 
 *anonymous struct*
 
@@ -5545,7 +5545,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix120 {#SomeLongAnonymousPrefix120}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#34)*
 
 *anonymous struct*
 
@@ -5570,7 +5570,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix121 {#SomeLongAnonymousPrefix121}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#37)*
 
 *anonymous struct*
 
@@ -5595,7 +5595,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix122 {#SomeLongAnonymousPrefix122}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#40)*
 
 *anonymous struct*
 
@@ -5613,7 +5613,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix123 {#SomeLongAnonymousPrefix123}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#43)*
 
 *anonymous struct*
 
@@ -5631,7 +5631,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix125 {#SomeLongAnonymousPrefix125}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#49)*
 
 *anonymous struct*
 
@@ -5649,7 +5649,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix126 {#SomeLongAnonymousPrefix126}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#55)*
 
 *anonymous struct*
 
@@ -5667,7 +5667,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix127 {#SomeLongAnonymousPrefix127}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#66)*
 
 *anonymous struct*
 
@@ -5692,7 +5692,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix128 {#SomeLongAnonymousPrefix128}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#69)*
 
 *anonymous struct*
 
@@ -5717,7 +5717,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix129 {#SomeLongAnonymousPrefix129}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#72)*
 
 *anonymous struct*
 
@@ -5742,7 +5742,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix130 {#SomeLongAnonymousPrefix130}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#138)*
 
 *anonymous struct*
 
@@ -5760,7 +5760,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix131 {#SomeLongAnonymousPrefix131}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#141)*
 
 *anonymous struct*
 
@@ -5778,7 +5778,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix132 {#SomeLongAnonymousPrefix132}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#146)*
 
 *anonymous struct*
 
@@ -5796,7 +5796,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SomeLongAnonymousPrefix133 {#SomeLongAnonymousPrefix133}
-*generated*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#151)*
 
 *anonymous struct*
 
@@ -5916,7 +5916,7 @@ an external action.</p>
 </table>
 
 ### SomeLongAnonymousPrefix134 {#SomeLongAnonymousPrefix134}
-*generated*
+*Defined in [fuchsia.modular/story_shell_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell_factory.fidl#13)*
 
 *anonymous struct*
 
@@ -5941,7 +5941,7 @@ an external action.</p>
 </table>
 
 ### SomeLongAnonymousPrefix135 {#SomeLongAnonymousPrefix135}
-*generated*
+*Defined in [fuchsia.modular/story_shell_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell_factory.fidl#17)*
 
 *anonymous struct*
 
@@ -6787,7 +6787,7 @@ the Module for the constraint to be considered satisfied.</p>
         </tr></table>
 
 ### StoryPuppetMaster_SetStoryInfoExtra_Result {#StoryPuppetMaster_SetStoryInfoExtra_Result}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
 
 
 <table>
@@ -6806,7 +6806,7 @@ the Module for the constraint to be considered satisfied.</p>
         </tr></table>
 
 ### StoryPuppetMaster_Annotate_Result {#StoryPuppetMaster_Annotate_Result}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
 
 
 <table>
@@ -6825,7 +6825,7 @@ the Module for the constraint to be considered satisfied.</p>
         </tr></table>
 
 ### StoryPuppetMaster_AnnotateModule_Result {#StoryPuppetMaster_AnnotateModule_Result}
-*generated*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
 
 
 <table>
@@ -6902,7 +6902,7 @@ DEPRECATED. This command is a no-op.</p>
         </tr></table>
 
 ### StoryController_Annotate_Result {#StoryController_Annotate_Result}
-*generated*
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#41)*
 
 
 <table>

@@ -184,7 +184,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#23)*
 
 *anonymous struct*
 
@@ -202,7 +202,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#23)*
 
 *anonymous struct*
 
@@ -227,7 +227,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#25)*
 
 *anonymous struct*
 
@@ -245,7 +245,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#25)*
 
 *anonymous struct*
 
@@ -270,7 +270,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#28)*
 
 *anonymous struct*
 
@@ -295,7 +295,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#28)*
 
 *anonymous struct*
 
@@ -313,7 +313,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#31)*
 
 *anonymous struct*
 
@@ -338,7 +338,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#31)*
 
 *anonymous struct*
 
@@ -356,7 +356,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#35)*
 
 *anonymous struct*
 
@@ -381,7 +381,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#35)*
 
 *anonymous struct*
 
@@ -399,7 +399,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.devicesettings/devicesettings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.devicesettings/devicesettings.fidl#40)*
 
 *anonymous struct*
 

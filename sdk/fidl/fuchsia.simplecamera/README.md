@@ -38,7 +38,7 @@ The device opened will be /dev/class/camera/camera_id</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.simplecamera/simple_camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.simplecamera/simple_camera.fidl#15)*
 
 *anonymous struct*
 

@@ -85,7 +85,7 @@ Currently only sets network up/down</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#12)*
 
 *anonymous struct*
 
@@ -103,7 +103,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### Qmi_SetChannel_Response {#Qmi_SetChannel_Response}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#12)*
 
 
 
@@ -114,7 +114,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#12)*
 
 *anonymous struct*
 
@@ -132,7 +132,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#16)*
 
 *anonymous struct*
 
@@ -150,7 +150,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#19)*
 
 *anonymous struct*
 
@@ -168,7 +168,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### Qmi_SetSnoopChannel_Response {#Qmi_SetSnoopChannel_Response}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#19)*
 
 
 
@@ -179,7 +179,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#19)*
 
 *anonymous struct*
 
@@ -205,7 +205,7 @@ Currently only sets network up/down</p>
 ## **UNIONS**
 
 ### Qmi_SetChannel_Result {#Qmi_SetChannel_Result}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#12)*
 
 
 <table>
@@ -224,7 +224,7 @@ Currently only sets network up/down</p>
         </tr></table>
 
 ### Qmi_SetSnoopChannel_Result {#Qmi_SetSnoopChannel_Result}
-*generated*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#19)*
 
 
 <table>

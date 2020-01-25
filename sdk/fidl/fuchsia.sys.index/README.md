@@ -47,7 +47,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.sys.index/index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_index/fidl/index.fidl#26)*
 
 *anonymous struct*
 
@@ -65,7 +65,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 </table>
 
 ### ComponentIndex_FuzzySearch_Response {#ComponentIndex_FuzzySearch_Response}
-*generated*
+*Defined in [fuchsia.sys.index/index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_index/fidl/index.fidl#26)*
 
 
 
@@ -83,7 +83,7 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.sys.index/index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_index/fidl/index.fidl#26)*
 
 *anonymous struct*
 
@@ -126,7 +126,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ComponentIndex_FuzzySearch_Result {#ComponentIndex_FuzzySearch_Result}
-*generated*
+*Defined in [fuchsia.sys.index/index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_index/fidl/index.fidl#26)*
 
 
 <table>

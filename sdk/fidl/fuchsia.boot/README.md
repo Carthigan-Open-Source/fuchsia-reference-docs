@@ -248,7 +248,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.boot/arguments.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#12)*
 
 *anonymous struct*
 
@@ -273,7 +273,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.boot/factory-items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/factory-items.fidl#14)*
 
 *anonymous struct*
 
@@ -291,7 +291,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.boot/factory-items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/factory-items.fidl#14)*
 
 *anonymous struct*
 
@@ -316,7 +316,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/items.fidl#15)*
 
 *anonymous struct*
 
@@ -341,7 +341,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/items.fidl#15)*
 
 *anonymous struct*
 
@@ -366,7 +366,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/log.fidl#11)*
 
 *anonymous struct*
 
@@ -384,7 +384,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/log.fidl#18)*
 
 *anonymous struct*
 
@@ -402,7 +402,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/root-job.fidl#13)*
 
 *anonymous struct*
 
@@ -420,7 +420,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.boot/root-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/root-resource.fidl#11)*
 
 *anonymous struct*
 
@@ -438,7 +438,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/root-job.fidl#13)*
 
 *anonymous struct*
 

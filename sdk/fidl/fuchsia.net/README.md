@@ -92,7 +92,7 @@ true.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.net/connectivity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/connectivity.fidl#12)*
 
 *anonymous struct*
 
@@ -110,7 +110,7 @@ true.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#45)*
 
 *anonymous struct*
 
@@ -135,7 +135,7 @@ true.</p>
 </table>
 
 ### NameLookup_LookupIp_Response {#NameLookup_LookupIp_Response}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#45)*
 
 
 
@@ -153,7 +153,7 @@ true.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#45)*
 
 *anonymous struct*
 
@@ -171,7 +171,7 @@ true.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#47)*
 
 *anonymous struct*
 
@@ -189,7 +189,7 @@ true.</p>
 </table>
 
 ### NameLookup_LookupHostname_Response {#NameLookup_LookupHostname_Response}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#47)*
 
 
 
@@ -207,7 +207,7 @@ true.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#47)*
 
 *anonymous struct*
 
@@ -424,7 +424,7 @@ correctly, or was too long).</p>
 ## **UNIONS**
 
 ### NameLookup_LookupIp_Result {#NameLookup_LookupIp_Result}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#45)*
 
 
 <table>
@@ -443,7 +443,7 @@ correctly, or was too long).</p>
         </tr></table>
 
 ### NameLookup_LookupHostname_Result {#NameLookup_LookupHostname_Result}
-*generated*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#47)*
 
 
 <table>

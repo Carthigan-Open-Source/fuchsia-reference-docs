@@ -152,7 +152,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#17)*
 
 *anonymous struct*
 
@@ -170,7 +170,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### CrashReporter_File_Response {#CrashReporter_File_Response}
-*generated*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#17)*
 
 
 
@@ -181,7 +181,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#17)*
 
 *anonymous struct*
 
@@ -199,7 +199,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### DataProvider_GetData_Response {#DataProvider_GetData_Response}
-*generated*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#16)*
 
 
 
@@ -217,7 +217,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#16)*
 
 *anonymous struct*
 
@@ -235,7 +235,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#26)*
 
 *anonymous struct*
 
@@ -253,7 +253,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#26)*
 
 *anonymous struct*
 
@@ -511,7 +511,7 @@ could be a ZIP archive bundling a vector of Attachment objects.</p>
 ## **UNIONS**
 
 ### CrashReporter_File_Result {#CrashReporter_File_Result}
-*generated*
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#17)*
 
 
 <table>
@@ -530,7 +530,7 @@ could be a ZIP archive bundling a vector of Attachment objects.</p>
         </tr></table>
 
 ### DataProvider_GetData_Result {#DataProvider_GetData_Result}
-*generated*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#16)*
 
 
 <table>

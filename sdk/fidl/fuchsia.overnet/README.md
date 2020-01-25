@@ -144,7 +144,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#19)*
 
 *anonymous struct*
 
@@ -162,7 +162,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#21)*
 
 *anonymous struct*
 
@@ -194,7 +194,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#31)*
 
 *anonymous struct*
 
@@ -219,7 +219,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#39)*
 
 *anonymous struct*
 
@@ -244,7 +244,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#46)*
 
 *anonymous struct*
 

@@ -385,7 +385,7 @@ operations to different coordinated clients.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#23)*
 
 *anonymous struct*
 
@@ -403,7 +403,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#28)*
 
 *anonymous struct*
 
@@ -421,7 +421,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#32)*
 
 *anonymous struct*
 
@@ -439,7 +439,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#36)*
 
 *anonymous struct*
 
@@ -457,7 +457,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#42)*
 
 *anonymous struct*
 
@@ -482,7 +482,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#47)*
 
 *anonymous struct*
 
@@ -500,7 +500,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#52)*
 
 *anonymous struct*
 
@@ -532,7 +532,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#58)*
 
 *anonymous struct*
 
@@ -570,7 +570,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.camera3/device_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device_watcher.fidl#25)*
 
 *anonymous struct*
 
@@ -588,7 +588,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.camera3/device_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device_watcher.fidl#29)*
 
 *anonymous struct*
 
@@ -613,7 +613,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#24)*
 
 *anonymous struct*
 
@@ -631,7 +631,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#29)*
 
 *anonymous struct*
 
@@ -649,7 +649,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#35)*
 
 *anonymous struct*
 
@@ -667,7 +667,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#40)*
 
 *anonymous struct*
 
@@ -685,7 +685,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#46)*
 
 *anonymous struct*
 
@@ -703,7 +703,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#50)*
 
 *anonymous struct*
 

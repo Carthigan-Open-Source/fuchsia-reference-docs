@@ -114,7 +114,7 @@ There may be other, unlisted channels.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl#22)*
 
 *anonymous struct*
 
@@ -132,7 +132,7 @@ There may be other, unlisted channels.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl#32)*
 
 *anonymous struct*
 
@@ -150,7 +150,7 @@ There may be other, unlisted channels.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.update.channelcontrol/channelcontrol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.channelcontrol/channelcontrol.fidl#36)*
 
 *anonymous struct*
 
@@ -168,7 +168,7 @@ There may be other, unlisted channels.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.update.channelcontrol/channel.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.channel/channel.fidl#13)*
 
 *anonymous struct*
 

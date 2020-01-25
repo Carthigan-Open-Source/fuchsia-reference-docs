@@ -991,7 +991,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#23)*
 
 *anonymous struct*
 
@@ -1009,7 +1009,7 @@ to be used.</p>
 </table>
 
 ### Device_Provision_Response {#Device_Provision_Response}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#23)*
 
 
 
@@ -1020,7 +1020,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#23)*
 
 *anonymous struct*
 
@@ -1038,7 +1038,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#62)*
 
 *anonymous struct*
 
@@ -1056,7 +1056,7 @@ to be used.</p>
 </table>
 
 ### Device_GetSupportedNetworkTypes_Response {#Device_GetSupportedNetworkTypes_Response}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#66)*
 
 
 
@@ -1074,7 +1074,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#66)*
 
 *anonymous struct*
 
@@ -1092,7 +1092,7 @@ to be used.</p>
 </table>
 
 ### Device_GetSupportedChannels_Response {#Device_GetSupportedChannels_Response}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#74)*
 
 
 
@@ -1110,7 +1110,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#74)*
 
 *anonymous struct*
 
@@ -1128,7 +1128,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#76)*
 
 *anonymous struct*
 
@@ -1146,7 +1146,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#80)*
 
 *anonymous struct*
 
@@ -1164,7 +1164,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#82)*
 
 *anonymous struct*
 
@@ -1182,7 +1182,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#84)*
 
 *anonymous struct*
 
@@ -1200,7 +1200,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#86)*
 
 *anonymous struct*
 
@@ -1218,7 +1218,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#112)*
 
 *anonymous struct*
 
@@ -1243,7 +1243,7 @@ to be used.</p>
 </table>
 
 ### DeviceExtra_Form_Response {#DeviceExtra_Form_Response}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#113)*
 
 
 
@@ -1254,7 +1254,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#113)*
 
 *anonymous struct*
 
@@ -1272,7 +1272,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#129)*
 
 *anonymous struct*
 
@@ -1297,7 +1297,7 @@ to be used.</p>
 </table>
 
 ### DeviceExtra_Join_Response {#DeviceExtra_Join_Response}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#130)*
 
 
 
@@ -1308,7 +1308,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#130)*
 
 *anonymous struct*
 
@@ -1326,7 +1326,7 @@ to be used.</p>
 </table>
 
 ### DeviceExtra_GetCredential_Response {#DeviceExtra_GetCredential_Response}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#134)*
 
 
 
@@ -1344,7 +1344,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#134)*
 
 *anonymous struct*
 
@@ -1362,7 +1362,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#140)*
 
 *anonymous struct*
 
@@ -1380,7 +1380,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#145)*
 
 *anonymous struct*
 
@@ -1398,7 +1398,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#147)*
 
 *anonymous struct*
 
@@ -1416,7 +1416,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#155)*
 
 *anonymous struct*
 
@@ -1467,7 +1467,7 @@ to be used.</p>
 </table>
 
 ### EnergyScanResultStream_Next_Response {#EnergyScanResultStream_Next_Response}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#12)*
 
 
 
@@ -1485,7 +1485,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#12)*
 
 *anonymous struct*
 
@@ -1503,7 +1503,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#19)*
 
 *anonymous struct*
 
@@ -1521,7 +1521,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#22)*
 
 *anonymous struct*
 
@@ -1539,7 +1539,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#37)*
 
 *anonymous struct*
 
@@ -1557,7 +1557,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#44)*
 
 *anonymous struct*
 
@@ -1575,7 +1575,7 @@ to be used.</p>
 </table>
 
 ### BeaconInfoStream_Next_Response {#BeaconInfoStream_Next_Response}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#12)*
 
 
 
@@ -1593,7 +1593,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#12)*
 
 *anonymous struct*
 
@@ -1611,7 +1611,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#20)*
 
 *anonymous struct*
 
@@ -1629,7 +1629,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#23)*
 
 *anonymous struct*
 
@@ -1647,7 +1647,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#32)*
 
 *anonymous struct*
 
@@ -1665,7 +1665,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#36)*
 
 *anonymous struct*
 
@@ -1683,7 +1683,7 @@ to be used.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#43)*
 
 *anonymous struct*
 
@@ -1729,7 +1729,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.lowpan/provisioning_progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/provisioning_progress.fidl#9)*
 
 *anonymous struct*
 
@@ -1747,7 +1747,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.lowpan/provisioning_progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/provisioning_progress.fidl#12)*
 
 *anonymous struct*
 
@@ -1765,7 +1765,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#45)*
 
 *anonymous struct*
 
@@ -1790,7 +1790,7 @@ the network.</p>
 </table>
 
 ### LowpanLookup_Lookup_Response {#LowpanLookup_Lookup_Response}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#45)*
 
 
 
@@ -1801,7 +1801,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#45)*
 
 *anonymous struct*
 
@@ -1819,7 +1819,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#48)*
 
 *anonymous struct*
 
@@ -1837,7 +1837,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#51)*
 
 *anonymous struct*
 
@@ -1855,7 +1855,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#54)*
 
 *anonymous struct*
 
@@ -1873,7 +1873,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#63)*
 
 *anonymous struct*
 
@@ -1898,7 +1898,7 @@ the network.</p>
 </table>
 
 ### LowpanRegistry_Register_Response {#LowpanRegistry_Register_Response}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#63)*
 
 
 
@@ -1916,7 +1916,7 @@ the network.</p>
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#63)*
 
 *anonymous struct*
 
@@ -2291,7 +2291,7 @@ This field is optional when joining, forming, or provisioning.</p>
 ## **UNIONS**
 
 ### Device_Provision_Result {#Device_Provision_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#23)*
 
 
 <table>
@@ -2310,7 +2310,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### Device_GetSupportedNetworkTypes_Result {#Device_GetSupportedNetworkTypes_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#66)*
 
 
 <table>
@@ -2329,7 +2329,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### Device_GetSupportedChannels_Result {#Device_GetSupportedChannels_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#74)*
 
 
 <table>
@@ -2348,7 +2348,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### DeviceExtra_Form_Result {#DeviceExtra_Form_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#113)*
 
 
 <table>
@@ -2367,7 +2367,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### DeviceExtra_Join_Result {#DeviceExtra_Join_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#130)*
 
 
 <table>
@@ -2386,7 +2386,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### DeviceExtra_GetCredential_Result {#DeviceExtra_GetCredential_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#134)*
 
 
 <table>
@@ -2405,7 +2405,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### EnergyScanResultStream_Next_Result {#EnergyScanResultStream_Next_Result}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#12)*
 
 
 <table>
@@ -2424,7 +2424,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### BeaconInfoStream_Next_Result {#BeaconInfoStream_Next_Result}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#12)*
 
 
 <table>
@@ -2443,7 +2443,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### LowpanLookup_Lookup_Result {#LowpanLookup_Lookup_Result}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#45)*
 
 
 <table>
@@ -2462,7 +2462,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### LowpanRegistry_Register_Result {#LowpanRegistry_Register_Result}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#63)*
 
 
 <table>

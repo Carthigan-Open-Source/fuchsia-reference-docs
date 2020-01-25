@@ -63,7 +63,7 @@ is already present on the remote device.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#32)*
 
 *anonymous struct*
 
@@ -95,7 +95,7 @@ is already present on the remote device.</p>
 </table>
 
 ### PrototypeAccountTransferControl_TransferAccount_Response {#PrototypeAccountTransferControl_TransferAccount_Response}
-*generated*
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#35)*
 
 
 
@@ -106,7 +106,7 @@ is already present on the remote device.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#35)*
 
 *anonymous struct*
 
@@ -132,7 +132,7 @@ is already present on the remote device.</p>
 ## **UNIONS**
 
 ### PrototypeAccountTransferControl_TransferAccount_Result {#PrototypeAccountTransferControl_TransferAccount_Result}
-*generated*
+*Defined in [fuchsia.identity.prototype/account_transfer_prototype.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer_prototype.fidl#35)*
 
 
 <table>

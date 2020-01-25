@@ -36,7 +36,7 @@ able to mark VMOs as executable.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.security.resource/vmex.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-security-resource/vmex.fidl#12)*
 
 *anonymous struct*
 

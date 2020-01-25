@@ -977,7 +977,7 @@ and bytes <code>available</code> to write.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#36)*
 
 *anonymous struct*
 
@@ -995,7 +995,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#36)*
 
 *anonymous struct*
 
@@ -1013,7 +1013,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#115)*
 
 *anonymous struct*
 
@@ -1038,7 +1038,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#116)*
 
 *anonymous struct*
 
@@ -1063,7 +1063,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#119)*
 
 *anonymous struct*
 
@@ -1081,7 +1081,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#122)*
 
 *anonymous struct*
 
@@ -1099,7 +1099,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceController_Unbind_Response {#DeviceController_Unbind_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#126)*
 
 
 
@@ -1110,7 +1110,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#126)*
 
 *anonymous struct*
 
@@ -1128,7 +1128,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceController_CompleteRemoval_Response {#DeviceController_CompleteRemoval_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#131)*
 
 
 
@@ -1139,7 +1139,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#131)*
 
 *anonymous struct*
 
@@ -1157,7 +1157,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#134)*
 
 *anonymous struct*
 
@@ -1175,7 +1175,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#134)*
 
 *anonymous struct*
 
@@ -1193,7 +1193,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#138)*
 
 *anonymous struct*
 
@@ -1211,7 +1211,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#138)*
 
 *anonymous struct*
 
@@ -1229,7 +1229,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#145)*
 
 *anonymous struct*
 
@@ -1247,7 +1247,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#153)*
 
 *anonymous struct*
 
@@ -1286,7 +1286,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#169)*
 
 *anonymous struct*
 
@@ -1346,7 +1346,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#181)*
 
 *anonymous struct*
 
@@ -1392,7 +1392,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#184)*
 
 *anonymous struct*
 
@@ -1410,7 +1410,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#196)*
 
 *anonymous struct*
 
@@ -1491,7 +1491,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddDevice_Response {#Coordinator_AddDevice_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#202)*
 
 
 
@@ -1509,7 +1509,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#202)*
 
 *anonymous struct*
 
@@ -1527,7 +1527,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#207)*
 
 *anonymous struct*
 
@@ -1601,7 +1601,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddDeviceInvisible_Response {#Coordinator_AddDeviceInvisible_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#213)*
 
 
 
@@ -1619,7 +1619,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#213)*
 
 *anonymous struct*
 
@@ -1637,7 +1637,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#218)*
 
 *anonymous struct*
 
@@ -1655,7 +1655,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_MakeVisible_Response {#Coordinator_MakeVisible_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#224)*
 
 
 
@@ -1666,7 +1666,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#224)*
 
 *anonymous struct*
 
@@ -1684,7 +1684,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#230)*
 
 *anonymous struct*
 
@@ -1702,7 +1702,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_BindDevice_Response {#Coordinator_BindDevice_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#230)*
 
 
 
@@ -1713,7 +1713,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#230)*
 
 *anonymous struct*
 
@@ -1731,7 +1731,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_GetTopologicalPath_Response {#Coordinator_GetTopologicalPath_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#233)*
 
 
 
@@ -1749,7 +1749,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#233)*
 
 *anonymous struct*
 
@@ -1767,7 +1767,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#236)*
 
 *anonymous struct*
 
@@ -1785,7 +1785,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_LoadFirmware_Response {#Coordinator_LoadFirmware_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#237)*
 
 
 
@@ -1810,7 +1810,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#237)*
 
 *anonymous struct*
 
@@ -1828,7 +1828,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#240)*
 
 *anonymous struct*
 
@@ -1846,7 +1846,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_GetMetadata_Response {#Coordinator_GetMetadata_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#241)*
 
 
 
@@ -1864,7 +1864,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#241)*
 
 *anonymous struct*
 
@@ -1882,7 +1882,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#244)*
 
 *anonymous struct*
 
@@ -1900,7 +1900,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_GetMetadataSize_Response {#Coordinator_GetMetadataSize_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#245)*
 
 
 
@@ -1918,7 +1918,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#245)*
 
 *anonymous struct*
 
@@ -1936,7 +1936,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#251)*
 
 *anonymous struct*
 
@@ -1961,7 +1961,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddMetadata_Response {#Coordinator_AddMetadata_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#252)*
 
 
 
@@ -1972,7 +1972,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#252)*
 
 *anonymous struct*
 
@@ -1990,7 +1990,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#259)*
 
 *anonymous struct*
 
@@ -2022,7 +2022,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_PublishMetadata_Response {#Coordinator_PublishMetadata_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#260)*
 
 
 
@@ -2033,7 +2033,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#260)*
 
 *anonymous struct*
 
@@ -2051,7 +2051,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#265)*
 
 *anonymous struct*
 
@@ -2076,7 +2076,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddCompositeDevice_Response {#Coordinator_AddCompositeDevice_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#266)*
 
 
 
@@ -2087,7 +2087,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#266)*
 
 *anonymous struct*
 
@@ -2105,7 +2105,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#271)*
 
 *anonymous struct*
 
@@ -2137,7 +2137,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_DirectoryWatch_Response {#Coordinator_DirectoryWatch_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#272)*
 
 
 
@@ -2148,7 +2148,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#272)*
 
 *anonymous struct*
 
@@ -2166,7 +2166,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#279)*
 
 *anonymous struct*
 
@@ -2184,7 +2184,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_RunCompatibilityTests_Response {#Coordinator_RunCompatibilityTests_Response}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#279)*
 
 
 
@@ -2195,7 +2195,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#279)*
 
 *anonymous struct*
 
@@ -2358,7 +2358,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#17)*
 
 *anonymous struct*
 
@@ -2376,7 +2376,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#17)*
 
 *anonymous struct*
 
@@ -2408,7 +2408,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix50 {#SomeLongAnonymousPrefix50}
-*generated*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#20)*
 
 *anonymous struct*
 
@@ -2426,7 +2426,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix51 {#SomeLongAnonymousPrefix51}
-*generated*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#20)*
 
 *anonymous struct*
 
@@ -2458,7 +2458,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix52 {#SomeLongAnonymousPrefix52}
-*generated*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#24)*
 
 *anonymous struct*
 
@@ -2476,7 +2476,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### SomeLongAnonymousPrefix53 {#SomeLongAnonymousPrefix53}
-*generated*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#24)*
 
 *anonymous struct*
 
@@ -2595,7 +2595,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DeviceController_Unbind_Result {#DeviceController_Unbind_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#126)*
 
 
 <table>
@@ -2614,7 +2614,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DeviceController_CompleteRemoval_Result {#DeviceController_CompleteRemoval_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#131)*
 
 
 <table>
@@ -2633,7 +2633,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddDevice_Result {#Coordinator_AddDevice_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#202)*
 
 
 <table>
@@ -2652,7 +2652,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddDeviceInvisible_Result {#Coordinator_AddDeviceInvisible_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#213)*
 
 
 <table>
@@ -2671,7 +2671,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_MakeVisible_Result {#Coordinator_MakeVisible_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#224)*
 
 
 <table>
@@ -2690,7 +2690,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_BindDevice_Result {#Coordinator_BindDevice_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#230)*
 
 
 <table>
@@ -2709,7 +2709,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetTopologicalPath_Result {#Coordinator_GetTopologicalPath_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#233)*
 
 
 <table>
@@ -2728,7 +2728,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_LoadFirmware_Result {#Coordinator_LoadFirmware_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#237)*
 
 
 <table>
@@ -2747,7 +2747,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetMetadata_Result {#Coordinator_GetMetadata_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#241)*
 
 
 <table>
@@ -2766,7 +2766,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetMetadataSize_Result {#Coordinator_GetMetadataSize_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#245)*
 
 
 <table>
@@ -2785,7 +2785,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddMetadata_Result {#Coordinator_AddMetadata_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#252)*
 
 
 <table>
@@ -2804,7 +2804,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_PublishMetadata_Result {#Coordinator_PublishMetadata_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#260)*
 
 
 <table>
@@ -2823,7 +2823,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddCompositeDevice_Result {#Coordinator_AddCompositeDevice_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#266)*
 
 
 <table>
@@ -2842,7 +2842,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_DirectoryWatch_Result {#Coordinator_DirectoryWatch_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#272)*
 
 
 <table>
@@ -2861,7 +2861,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_RunCompatibilityTests_Result {#Coordinator_RunCompatibilityTests_Result}
-*generated*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#279)*
 
 
 <table>

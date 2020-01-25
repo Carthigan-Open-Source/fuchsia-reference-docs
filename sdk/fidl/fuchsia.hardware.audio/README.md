@@ -295,7 +295,7 @@ until the gain state changes from what was most recently reported.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/audio.fidl#12)*
 
 *anonymous struct*
 
@@ -313,7 +313,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#92)*
 
 *anonymous struct*
 
@@ -331,7 +331,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#101)*
 
 *anonymous struct*
 
@@ -349,7 +349,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#112)*
 
 *anonymous struct*
 
@@ -374,7 +374,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#113)*
 
 
 
@@ -399,7 +399,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#113)*
 
 *anonymous struct*
 
@@ -417,7 +417,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#117)*
 
 *anonymous struct*
 
@@ -464,7 +464,7 @@ position indicated by |position|.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#160)*
 
 *anonymous struct*
 
@@ -482,7 +482,7 @@ position indicated by |position|.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#171)*
 
 *anonymous struct*
 
@@ -500,7 +500,7 @@ position indicated by |position|.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#179)*
 
 *anonymous struct*
 
@@ -525,7 +525,7 @@ position indicated by |position|.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#184)*
 
 *anonymous struct*
 
@@ -543,7 +543,7 @@ position indicated by |position|.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#187)*
 
 *anonymous struct*
 
@@ -561,7 +561,7 @@ position indicated by |position|.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#192)*
 
 *anonymous struct*
 
@@ -1059,7 +1059,7 @@ effectively continuous range of values. Must be included.</p>
 ## **UNIONS**
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*generated*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#113)*
 
 
 <table>

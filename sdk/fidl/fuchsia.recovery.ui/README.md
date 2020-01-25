@@ -38,7 +38,7 @@ call per connection and then on change after that.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.recovery.ui/countdown.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.recovery.ui/countdown.fidl#25)*
 
 *anonymous struct*
 

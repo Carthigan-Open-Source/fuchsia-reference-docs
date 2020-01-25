@@ -190,7 +190,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.test.breakpoints/breakpoints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/breakpoints.fidl#114)*
 
 *anonymous struct*
 
@@ -215,7 +215,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.test.breakpoints/breakpoints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/breakpoints.fidl#127)*
 
 *anonymous struct*
 
@@ -233,7 +233,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.test.breakpoints/breakpoints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/breakpoints.fidl#144)*
 
 *anonymous struct*
 
@@ -251,7 +251,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.test.breakpoints/breakpoints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/breakpoints.fidl#154)*
 
 *anonymous struct*
 
@@ -276,7 +276,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.test.breakpoints/breakpoints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/breakpoints.fidl#161)*
 
 *anonymous struct*
 

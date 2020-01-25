@@ -499,7 +499,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#24)*
 
 *anonymous struct*
 
@@ -524,7 +524,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#32)*
 
 *anonymous struct*
 
@@ -542,7 +542,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#41)*
 
 *anonymous struct*
 
@@ -574,7 +574,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#42)*
 
 *anonymous struct*
 
@@ -592,7 +592,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#45)*
 
 *anonymous struct*
 
@@ -610,7 +610,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#45)*
 
 *anonymous struct*
 
@@ -628,7 +628,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#60)*
 
 *anonymous struct*
 
@@ -646,7 +646,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#25)*
 
 *anonymous struct*
 
@@ -671,7 +671,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#33)*
 
 *anonymous struct*
 
@@ -689,7 +689,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#47)*
 
 *anonymous struct*
 
@@ -707,7 +707,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#50)*
 
 *anonymous struct*
 
@@ -725,7 +725,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#56)*
 
 *anonymous struct*
 
@@ -743,7 +743,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#63)*
 
 *anonymous struct*
 
@@ -761,7 +761,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### ClientController_SaveNetwork_Response {#ClientController_SaveNetwork_Response}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#63)*
 
 
 
@@ -772,7 +772,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#63)*
 
 *anonymous struct*
 
@@ -790,7 +790,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#68)*
 
 *anonymous struct*
 
@@ -808,7 +808,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### ClientController_RemoveNetwork_Response {#ClientController_RemoveNetwork_Response}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#68)*
 
 
 
@@ -819,7 +819,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#68)*
 
 *anonymous struct*
 
@@ -837,7 +837,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#71)*
 
 *anonymous struct*
 
@@ -855,7 +855,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#81)*
 
 *anonymous struct*
 
@@ -873,7 +873,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#81)*
 
 *anonymous struct*
 
@@ -891,7 +891,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### ScanResultIterator_GetNext_Response {#ScanResultIterator_GetNext_Response}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#92)*
 
 
 
@@ -909,7 +909,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#92)*
 
 *anonymous struct*
 
@@ -927,7 +927,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#139)*
 
 *anonymous struct*
 
@@ -945,7 +945,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#155)*
 
 *anonymous struct*
 
@@ -1534,7 +1534,7 @@ connections and active connection attempts and their outcomes.</p>
 ## **UNIONS**
 
 ### ClientController_SaveNetwork_Result {#ClientController_SaveNetwork_Result}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#63)*
 
 
 <table>
@@ -1553,7 +1553,7 @@ connections and active connection attempts and their outcomes.</p>
         </tr></table>
 
 ### ClientController_RemoveNetwork_Result {#ClientController_RemoveNetwork_Result}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#68)*
 
 
 <table>
@@ -1572,7 +1572,7 @@ connections and active connection attempts and their outcomes.</p>
         </tr></table>
 
 ### ScanResultIterator_GetNext_Result {#ScanResultIterator_GetNext_Result}
-*generated*
+*Defined in [fuchsia.wlan.policy/client_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/client_provider.fidl#92)*
 
 
 <table>

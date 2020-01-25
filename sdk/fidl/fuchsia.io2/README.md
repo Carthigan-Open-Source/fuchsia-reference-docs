@@ -2024,7 +2024,7 @@ between operations.</p>
 ## **STRUCTS**
 
 ### DirectoryIterator_GetNext_Response {#DirectoryIterator_GetNext_Response}
-*generated*
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory-iterator.fidl#24)*
 
 
 
@@ -2042,7 +2042,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory-iterator.fidl#24)*
 
 *anonymous struct*
 
@@ -2060,7 +2060,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory-watcher.fidl#28)*
 
 *anonymous struct*
 
@@ -2089,7 +2089,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#40)*
 
 *anonymous struct*
 
@@ -2128,7 +2128,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#72)*
 
 *anonymous struct*
 
@@ -2146,7 +2146,7 @@ between operations.</p>
 </table>
 
 ### Directory_Unlink_Response {#Directory_Unlink_Response}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#72)*
 
 
 
@@ -2157,7 +2157,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#72)*
 
 *anonymous struct*
 
@@ -2175,7 +2175,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#79)*
 
 *anonymous struct*
 
@@ -2200,7 +2200,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#95)*
 
 *anonymous struct*
 
@@ -2232,7 +2232,7 @@ between operations.</p>
 </table>
 
 ### Directory_Rename_Response {#Directory_Rename_Response}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#97)*
 
 
 
@@ -2243,7 +2243,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#97)*
 
 *anonymous struct*
 
@@ -2261,7 +2261,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#115)*
 
 *anonymous struct*
 
@@ -2293,7 +2293,7 @@ between operations.</p>
 </table>
 
 ### Directory_Link_Response {#Directory_Link_Response}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#117)*
 
 
 
@@ -2304,7 +2304,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#117)*
 
 *anonymous struct*
 
@@ -2322,7 +2322,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#126)*
 
 *anonymous struct*
 
@@ -2354,7 +2354,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#33)*
 
 *anonymous struct*
 
@@ -2379,7 +2379,7 @@ between operations.</p>
 </table>
 
 ### File_Seek_Response {#File_Seek_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#34)*
 
 
 
@@ -2397,7 +2397,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#34)*
 
 *anonymous struct*
 
@@ -2415,7 +2415,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#52)*
 
 *anonymous struct*
 
@@ -2433,7 +2433,7 @@ between operations.</p>
 </table>
 
 ### File_Read_Response {#File_Read_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#52)*
 
 
 
@@ -2451,7 +2451,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#52)*
 
 *anonymous struct*
 
@@ -2469,7 +2469,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#75)*
 
 *anonymous struct*
 
@@ -2487,7 +2487,7 @@ between operations.</p>
 </table>
 
 ### File_Write_Response {#File_Write_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#75)*
 
 
 
@@ -2505,7 +2505,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#75)*
 
 *anonymous struct*
 
@@ -2523,7 +2523,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#92)*
 
 *anonymous struct*
 
@@ -2548,7 +2548,7 @@ between operations.</p>
 </table>
 
 ### File_ReadAt_Response {#File_ReadAt_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#92)*
 
 
 
@@ -2566,7 +2566,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#92)*
 
 *anonymous struct*
 
@@ -2584,7 +2584,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#113)*
 
 *anonymous struct*
 
@@ -2609,7 +2609,7 @@ between operations.</p>
 </table>
 
 ### File_WriteAt_Response {#File_WriteAt_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#114)*
 
 
 
@@ -2627,7 +2627,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#114)*
 
 *anonymous struct*
 
@@ -2645,7 +2645,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#124)*
 
 *anonymous struct*
 
@@ -2663,7 +2663,7 @@ between operations.</p>
 </table>
 
 ### File_Resize_Response {#File_Resize_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#124)*
 
 
 
@@ -2674,7 +2674,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#124)*
 
 *anonymous struct*
 
@@ -2692,7 +2692,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#138)*
 
 *anonymous struct*
 
@@ -2710,7 +2710,7 @@ between operations.</p>
 </table>
 
 ### File_GetMemRange_Response {#File_GetMemRange_Response}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#138)*
 
 
 
@@ -2728,7 +2728,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#138)*
 
 *anonymous struct*
 
@@ -2746,7 +2746,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#24)*
 
 *anonymous struct*
 
@@ -2771,7 +2771,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -2789,7 +2789,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -2807,7 +2807,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#64)*
 
 *anonymous struct*
 
@@ -2825,7 +2825,7 @@ between operations.</p>
 </table>
 
 ### Node_GetToken_Response {#Node_GetToken_Response}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 
 
@@ -2843,7 +2843,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 *anonymous struct*
 
@@ -2861,7 +2861,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 *anonymous struct*
 
@@ -2879,7 +2879,7 @@ between operations.</p>
 </table>
 
 ### Node_GetAttributes_Response {#Node_GetAttributes_Response}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 
 
@@ -2897,7 +2897,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 *anonymous struct*
 
@@ -2915,7 +2915,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -2933,7 +2933,7 @@ between operations.</p>
 </table>
 
 ### Node_UpdateAttributes_Response {#Node_UpdateAttributes_Response}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 
 
@@ -2944,7 +2944,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -2962,7 +2962,7 @@ between operations.</p>
 </table>
 
 ### Node_Sync_Response {#Node_Sync_Response}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 
 
@@ -2973,7 +2973,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 *anonymous struct*
 
@@ -2991,7 +2991,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#24)*
 
 *anonymous struct*
 
@@ -3016,7 +3016,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3034,7 +3034,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3052,7 +3052,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#64)*
 
 *anonymous struct*
 
@@ -3070,7 +3070,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 *anonymous struct*
 
@@ -3088,7 +3088,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 *anonymous struct*
 
@@ -3106,7 +3106,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 *anonymous struct*
 
@@ -3124,7 +3124,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3142,7 +3142,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3160,7 +3160,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 *anonymous struct*
 
@@ -3178,7 +3178,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#24)*
 
 *anonymous struct*
 
@@ -3203,7 +3203,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3221,7 +3221,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3239,7 +3239,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#64)*
 
 *anonymous struct*
 
@@ -3257,7 +3257,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 *anonymous struct*
 
@@ -3275,7 +3275,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 *anonymous struct*
 
@@ -3293,7 +3293,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 *anonymous struct*
 
@@ -3311,7 +3311,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3329,7 +3329,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3347,7 +3347,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 *anonymous struct*
 
@@ -3365,7 +3365,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#24)*
 
 *anonymous struct*
 
@@ -3390,7 +3390,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3408,7 +3408,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3426,7 +3426,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#64)*
 
 *anonymous struct*
 
@@ -3444,7 +3444,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 *anonymous struct*
 
@@ -3462,7 +3462,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 *anonymous struct*
 
@@ -3480,7 +3480,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 *anonymous struct*
 
@@ -3498,7 +3498,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3516,7 +3516,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3534,7 +3534,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 *anonymous struct*
 
@@ -3552,7 +3552,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#24)*
 
 *anonymous struct*
 
@@ -3577,7 +3577,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3595,7 +3595,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3613,7 +3613,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#64)*
 
 *anonymous struct*
 
@@ -3631,7 +3631,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 *anonymous struct*
 
@@ -3649,7 +3649,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 *anonymous struct*
 
@@ -3667,7 +3667,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 *anonymous struct*
 
@@ -3685,7 +3685,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3703,7 +3703,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3721,7 +3721,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 *anonymous struct*
 
@@ -3739,7 +3739,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#24)*
 
 *anonymous struct*
 
@@ -3764,7 +3764,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3782,7 +3782,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#53)*
 
 *anonymous struct*
 
@@ -3800,7 +3800,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#64)*
 
 *anonymous struct*
 
@@ -3818,7 +3818,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 *anonymous struct*
 
@@ -3836,7 +3836,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 *anonymous struct*
 
@@ -3854,7 +3854,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 *anonymous struct*
 
@@ -3872,7 +3872,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3890,7 +3890,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 *anonymous struct*
 
@@ -3908,7 +3908,7 @@ between operations.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 *anonymous struct*
 
@@ -4526,7 +4526,7 @@ node connection.</p>
 ## **UNIONS**
 
 ### DirectoryIterator_GetNext_Result {#DirectoryIterator_GetNext_Result}
-*generated*
+*Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory-iterator.fidl#24)*
 
 
 <table>
@@ -4545,7 +4545,7 @@ node connection.</p>
         </tr></table>
 
 ### Directory_Unlink_Result {#Directory_Unlink_Result}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#72)*
 
 
 <table>
@@ -4564,7 +4564,7 @@ node connection.</p>
         </tr></table>
 
 ### Directory_Rename_Result {#Directory_Rename_Result}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#97)*
 
 
 <table>
@@ -4583,7 +4583,7 @@ node connection.</p>
         </tr></table>
 
 ### Directory_Link_Result {#Directory_Link_Result}
-*generated*
+*Defined in [fuchsia.io2/directory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory.fidl#117)*
 
 
 <table>
@@ -4602,7 +4602,7 @@ node connection.</p>
         </tr></table>
 
 ### File_Seek_Result {#File_Seek_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#34)*
 
 
 <table>
@@ -4621,7 +4621,7 @@ node connection.</p>
         </tr></table>
 
 ### File_Read_Result {#File_Read_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#52)*
 
 
 <table>
@@ -4640,7 +4640,7 @@ node connection.</p>
         </tr></table>
 
 ### File_Write_Result {#File_Write_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#75)*
 
 
 <table>
@@ -4659,7 +4659,7 @@ node connection.</p>
         </tr></table>
 
 ### File_ReadAt_Result {#File_ReadAt_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#92)*
 
 
 <table>
@@ -4678,7 +4678,7 @@ node connection.</p>
         </tr></table>
 
 ### File_WriteAt_Result {#File_WriteAt_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#114)*
 
 
 <table>
@@ -4697,7 +4697,7 @@ node connection.</p>
         </tr></table>
 
 ### File_Resize_Result {#File_Resize_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#124)*
 
 
 <table>
@@ -4716,7 +4716,7 @@ node connection.</p>
         </tr></table>
 
 ### File_GetMemRange_Result {#File_GetMemRange_Result}
-*generated*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#138)*
 
 
 <table>
@@ -4735,7 +4735,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_GetToken_Result {#Node_GetToken_Result}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
 
 
 <table>
@@ -4754,7 +4754,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_GetAttributes_Result {#Node_GetAttributes_Result}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
 
 
 <table>
@@ -4773,7 +4773,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_UpdateAttributes_Result {#Node_UpdateAttributes_Result}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
 
 
 <table>
@@ -4792,7 +4792,7 @@ node connection.</p>
         </tr></table>
 
 ### Node_Sync_Result {#Node_Sync_Result}
-*generated*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
 
 
 <table>

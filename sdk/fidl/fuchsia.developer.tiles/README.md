@@ -143,7 +143,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.tiles/tiles.fidl#14)*
 
 *anonymous struct*
 
@@ -175,7 +175,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.tiles/tiles.fidl#14)*
 
 *anonymous struct*
 
@@ -193,7 +193,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.tiles/tiles.fidl#18)*
 
 *anonymous struct*
 
@@ -218,7 +218,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.tiles/tiles.fidl#18)*
 
 *anonymous struct*
 
@@ -236,7 +236,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.tiles/tiles.fidl#21)*
 
 *anonymous struct*
 
@@ -254,7 +254,7 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.developer.tiles/tiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.tiles/tiles.fidl#24)*
 
 *anonymous struct*
 

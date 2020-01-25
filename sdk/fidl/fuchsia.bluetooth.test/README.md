@@ -274,7 +274,7 @@ already pending.
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#113)*
 
 *anonymous struct*
 
@@ -292,7 +292,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#117)*
 
 *anonymous struct*
 
@@ -310,7 +310,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#129)*
 
 *anonymous struct*
 
@@ -328,7 +328,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
 
 *anonymous struct*
 
@@ -346,7 +346,7 @@ already pending.
 </table>
 
 ### HciEmulator_Publish_Response {#HciEmulator_Publish_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
 
 
 
@@ -357,7 +357,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
 
 *anonymous struct*
 
@@ -375,7 +375,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#152)*
 
 *anonymous struct*
 
@@ -400,7 +400,7 @@ already pending.
 </table>
 
 ### HciEmulator_AddLowEnergyPeer_Response {#HciEmulator_AddLowEnergyPeer_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#152)*
 
 
 
@@ -411,7 +411,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#152)*
 
 *anonymous struct*
 
@@ -429,7 +429,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
 
 *anonymous struct*
 
@@ -454,7 +454,7 @@ already pending.
 </table>
 
 ### HciEmulator_AddBredrPeer_Response {#HciEmulator_AddBredrPeer_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
 
 
 
@@ -465,7 +465,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
 
 *anonymous struct*
 
@@ -483,7 +483,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#172)*
 
 *anonymous struct*
 
@@ -501,7 +501,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#181)*
 
 *anonymous struct*
 
@@ -519,7 +519,7 @@ already pending.
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#191)*
 
 *anonymous struct*
 
@@ -1303,7 +1303,7 @@ connection requests if not connectable.</p>
 ## **UNIONS**
 
 ### HciEmulator_Publish_Result {#HciEmulator_Publish_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
 
 
 <table>
@@ -1322,7 +1322,7 @@ connection requests if not connectable.</p>
         </tr></table>
 
 ### HciEmulator_AddLowEnergyPeer_Result {#HciEmulator_AddLowEnergyPeer_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#152)*
 
 
 <table>
@@ -1341,7 +1341,7 @@ connection requests if not connectable.</p>
         </tr></table>
 
 ### HciEmulator_AddBredrPeer_Result {#HciEmulator_AddBredrPeer_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
 
 
 <table>

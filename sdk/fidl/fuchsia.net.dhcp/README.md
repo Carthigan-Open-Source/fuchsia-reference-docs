@@ -262,7 +262,7 @@ being of the same size as ListOptions.</li>
 ## **STRUCTS**
 
 ### Client_Start_Response {#Client_Start_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/client.fidl#20)*
 
 
 
@@ -273,7 +273,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/client.fidl#20)*
 
 *anonymous struct*
 
@@ -291,7 +291,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Client_Stop_Response {#Client_Stop_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/client.fidl#31)*
 
 
 
@@ -302,7 +302,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/client.fidl#31)*
 
 *anonymous struct*
 
@@ -320,7 +320,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#91)*
 
 *anonymous struct*
 
@@ -338,7 +338,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_GetOption_Response {#Server_GetOption_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#91)*
 
 
 
@@ -356,7 +356,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#91)*
 
 *anonymous struct*
 
@@ -374,7 +374,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#98)*
 
 *anonymous struct*
 
@@ -392,7 +392,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_GetParameter_Response {#Server_GetParameter_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#98)*
 
 
 
@@ -410,7 +410,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#98)*
 
 *anonymous struct*
 
@@ -428,7 +428,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#105)*
 
 *anonymous struct*
 
@@ -446,7 +446,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_SetOption_Response {#Server_SetOption_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#105)*
 
 
 
@@ -457,7 +457,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#105)*
 
 *anonymous struct*
 
@@ -475,7 +475,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#112)*
 
 *anonymous struct*
 
@@ -493,7 +493,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_SetParameter_Response {#Server_SetParameter_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#112)*
 
 
 
@@ -504,7 +504,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#112)*
 
 *anonymous struct*
 
@@ -522,7 +522,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_ListOptions_Response {#Server_ListOptions_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#123)*
 
 
 
@@ -540,7 +540,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#123)*
 
 *anonymous struct*
 
@@ -558,7 +558,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_ListParameters_Response {#Server_ListParameters_Response}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#132)*
 
 
 
@@ -576,7 +576,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#132)*
 
 *anonymous struct*
 
@@ -1111,7 +1111,7 @@ equivalent to the default lease length.</p>
 ## **UNIONS**
 
 ### Client_Start_Result {#Client_Start_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/client.fidl#20)*
 
 
 <table>
@@ -1130,7 +1130,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Client_Stop_Result {#Client_Stop_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/client.fidl#31)*
 
 
 <table>
@@ -1149,7 +1149,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_GetOption_Result {#Server_GetOption_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#91)*
 
 
 <table>
@@ -1168,7 +1168,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_GetParameter_Result {#Server_GetParameter_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#98)*
 
 
 <table>
@@ -1187,7 +1187,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_SetOption_Result {#Server_SetOption_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#105)*
 
 
 <table>
@@ -1206,7 +1206,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_SetParameter_Result {#Server_SetParameter_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#112)*
 
 
 <table>
@@ -1225,7 +1225,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_ListOptions_Result {#Server_ListOptions_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#123)*
 
 
 <table>
@@ -1244,7 +1244,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_ListParameters_Result {#Server_ListParameters_Result}
-*generated*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#132)*
 
 
 <table>

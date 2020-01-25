@@ -879,7 +879,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#183)*
 
 *anonymous struct*
 
@@ -904,7 +904,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#183)*
 
 *anonymous struct*
 
@@ -922,7 +922,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#194)*
 
 *anonymous struct*
 
@@ -947,7 +947,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#194)*
 
 *anonymous struct*
 
@@ -965,7 +965,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#218)*
 
 *anonymous struct*
 
@@ -990,7 +990,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#226)*
 
 *anonymous struct*
 
@@ -1022,7 +1022,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#226)*
 
 *anonymous struct*
 
@@ -1047,7 +1047,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#233)*
 
 *anonymous struct*
 
@@ -1079,7 +1079,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#234)*
 
 *anonymous struct*
 
@@ -1104,7 +1104,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#243)*
 
 *anonymous struct*
 
@@ -1122,7 +1122,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#253)*
 
 *anonymous struct*
 
@@ -1147,7 +1147,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#261)*
 
 *anonymous struct*
 
@@ -1165,7 +1165,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#270)*
 
 *anonymous struct*
 
@@ -1190,7 +1190,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#275)*
 
 *anonymous struct*
 
@@ -1208,7 +1208,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#280)*
 
 *anonymous struct*
 
@@ -1233,7 +1233,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#292)*
 
 *anonymous struct*
 
@@ -1272,7 +1272,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#303)*
 
 *anonymous struct*
 
@@ -1297,7 +1297,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#313)*
 
 *anonymous struct*
 
@@ -1322,7 +1322,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#324)*
 
 *anonymous struct*
 
@@ -1361,7 +1361,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#341)*
 
 *anonymous struct*
 
@@ -1393,7 +1393,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#350)*
 
 *anonymous struct*
 
@@ -1418,7 +1418,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#358)*
 
 *anonymous struct*
 
@@ -1450,7 +1450,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#366)*
 
 *anonymous struct*
 
@@ -1482,7 +1482,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#401)*
 
 *anonymous struct*
 
@@ -1521,7 +1521,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#414)*
 
 *anonymous struct*
 
@@ -1539,7 +1539,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#414)*
 
 *anonymous struct*
 
@@ -1564,7 +1564,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#426)*
 
 *anonymous struct*
 
@@ -1582,7 +1582,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#433)*
 
 *anonymous struct*
 
@@ -1614,7 +1614,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#437)*
 
 *anonymous struct*
 
@@ -1632,7 +1632,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#443)*
 
 *anonymous struct*
 
@@ -1650,7 +1650,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#447)*
 
 *anonymous struct*
 
@@ -1675,7 +1675,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#449)*
 
 *anonymous struct*
 
@@ -1693,7 +1693,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#452)*
 
 *anonymous struct*
 
@@ -1711,7 +1711,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#456)*
 
 *anonymous struct*
 
@@ -1736,7 +1736,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#456)*
 
 *anonymous struct*
 
@@ -1754,7 +1754,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#460)*
 
 *anonymous struct*
 
@@ -1786,7 +1786,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_IsCaptureSupported_Response {#Controller_IsCaptureSupported_Response}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#463)*
 
 
 
@@ -1804,7 +1804,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#463)*
 
 *anonymous struct*
 
@@ -1822,7 +1822,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#471)*
 
 *anonymous struct*
 
@@ -1854,7 +1854,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#472)*
 
 
 
@@ -1872,7 +1872,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#472)*
 
 *anonymous struct*
 
@@ -1890,7 +1890,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#479)*
 
 *anonymous struct*
 
@@ -1915,7 +1915,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_StartCapture_Response {#Controller_StartCapture_Response}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#479)*
 
 
 
@@ -1926,7 +1926,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#479)*
 
 *anonymous struct*
 
@@ -1944,7 +1944,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#483)*
 
 *anonymous struct*
 
@@ -1962,7 +1962,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#483)*
 
 
 
@@ -1973,7 +1973,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#483)*
 
 *anonymous struct*
 
@@ -2400,7 +2400,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#463)*
 
 
 <table>
@@ -2419,7 +2419,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_ImportImageForCapture_Result {#Controller_ImportImageForCapture_Result}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#472)*
 
 
 <table>
@@ -2438,7 +2438,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_StartCapture_Result {#Controller_StartCapture_Result}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#479)*
 
 
 <table>
@@ -2457,7 +2457,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_ReleaseCapture_Result {#Controller_ReleaseCapture_Result}
-*generated*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-display/display-controller.fidl#483)*
 
 
 <table>

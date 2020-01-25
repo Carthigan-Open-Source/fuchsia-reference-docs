@@ -152,7 +152,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.net.oldhttp/http_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.oldhttp/http_service.fidl#9)*
 
 *anonymous struct*
 
@@ -170,7 +170,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl#25)*
 
 *anonymous struct*
 
@@ -188,7 +188,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl#25)*
 
 *anonymous struct*
 
@@ -206,7 +206,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl#30)*
 
 *anonymous struct*
 
@@ -224,7 +224,7 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl#33)*
 
 *anonymous struct*
 

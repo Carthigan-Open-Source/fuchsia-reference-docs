@@ -139,7 +139,7 @@ and rewritten if applicable.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#51)*
 
 *anonymous struct*
 
@@ -164,7 +164,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#54)*
 
 *anonymous struct*
 
@@ -182,7 +182,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#54)*
 
 *anonymous struct*
 
@@ -200,7 +200,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#63)*
 
 *anonymous struct*
 
@@ -218,7 +218,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#63)*
 
 *anonymous struct*
 
@@ -243,7 +243,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#75)*
 
 *anonymous struct*
 
@@ -261,7 +261,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#75)*
 
 *anonymous struct*
 

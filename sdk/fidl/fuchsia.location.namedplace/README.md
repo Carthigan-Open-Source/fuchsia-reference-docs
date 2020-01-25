@@ -109,7 +109,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.namedplace/namedplace.fidl#49)*
 
 *anonymous struct*
 
@@ -127,7 +127,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.location.namedplace/namedplace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.namedplace/namedplace.fidl#73)*
 
 *anonymous struct*
 

@@ -97,7 +97,7 @@ in subsequent calls are removed.
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#24)*
 
 *anonymous struct*
 
@@ -115,7 +115,7 @@ in subsequent calls are removed.
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#24)*
 
 *anonymous struct*
 
@@ -133,7 +133,7 @@ in subsequent calls are removed.
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#33)*
 
 *anonymous struct*
 
@@ -151,7 +151,7 @@ in subsequent calls are removed.
 </table>
 
 ### Buttons_RegisterNotify_Response {#Buttons_RegisterNotify_Response}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#33)*
 
 
 
@@ -162,7 +162,7 @@ in subsequent calls are removed.
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#33)*
 
 *anonymous struct*
 
@@ -180,7 +180,7 @@ in subsequent calls are removed.
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#38)*
 
 *anonymous struct*
 
@@ -246,7 +246,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Buttons_RegisterNotify_Result {#Buttons_RegisterNotify_Result}
-*generated*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-buttons/buttons.fidl#33)*
 
 
 <table>

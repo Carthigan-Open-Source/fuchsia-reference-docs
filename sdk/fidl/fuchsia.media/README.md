@@ -3126,7 +3126,7 @@ events will eventually be disconnected.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#9)*
 
 *anonymous struct*
 
@@ -3144,7 +3144,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#21)*
 
 *anonymous struct*
 
@@ -3169,7 +3169,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#26)*
 
 *anonymous struct*
 
@@ -3187,7 +3187,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#28)*
 
 *anonymous struct*
 
@@ -3205,7 +3205,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#30)*
 
 *anonymous struct*
 
@@ -3230,7 +3230,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#264)*
 
 *anonymous struct*
 
@@ -3248,7 +3248,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#268)*
 
 *anonymous struct*
 
@@ -3280,7 +3280,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#269)*
 
 *anonymous struct*
 
@@ -3298,7 +3298,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#275)*
 
 *anonymous struct*
 
@@ -3316,7 +3316,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#284)*
 
 *anonymous struct*
 
@@ -3334,7 +3334,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#289)*
 
 *anonymous struct*
 
@@ -3352,7 +3352,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#315)*
 
 *anonymous struct*
 
@@ -3370,7 +3370,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#17)*
 
 *anonymous struct*
 
@@ -3395,7 +3395,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#35)*
 
 *anonymous struct*
 
@@ -3434,7 +3434,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#67)*
 
 *anonymous struct*
 
@@ -3466,7 +3466,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#79)*
 
 *anonymous struct*
 
@@ -3484,7 +3484,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#82)*
 
 *anonymous struct*
 
@@ -3502,7 +3502,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#88)*
 
 *anonymous struct*
 
@@ -3531,7 +3531,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#84)*
 
 *anonymous struct*
 
@@ -3549,7 +3549,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#95)*
 
 *anonymous struct*
 
@@ -3574,7 +3574,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#119)*
 
 *anonymous struct*
 
@@ -3592,7 +3592,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#125)*
 
 *anonymous struct*
 
@@ -3610,7 +3610,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#132)*
 
 *anonymous struct*
 
@@ -3635,7 +3635,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#140)*
 
 *anonymous struct*
 
@@ -3653,7 +3653,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix31 {#SomeLongAnonymousPrefix31}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#144)*
 
 *anonymous struct*
 
@@ -3678,7 +3678,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#148)*
 
 *anonymous struct*
 
@@ -3703,7 +3703,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#151)*
 
 *anonymous struct*
 
@@ -3728,7 +3728,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#157)*
 
 *anonymous struct*
 
@@ -3760,7 +3760,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#36)*
 
 *anonymous struct*
 
@@ -3778,7 +3778,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#51)*
 
 *anonymous struct*
 
@@ -3796,7 +3796,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#52)*
 
 *anonymous struct*
 
@@ -3814,7 +3814,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#53)*
 
 *anonymous struct*
 
@@ -3839,7 +3839,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#55)*
 
 *anonymous struct*
 
@@ -3864,7 +3864,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#77)*
 
 *anonymous struct*
 
@@ -3882,7 +3882,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#78)*
 
 *anonymous struct*
 
@@ -3907,7 +3907,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#79)*
 
 *anonymous struct*
 
@@ -3939,7 +3939,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#101)*
 
 *anonymous struct*
 
@@ -3957,7 +3957,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#103)*
 
 *anonymous struct*
 
@@ -3975,7 +3975,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix50 {#SomeLongAnonymousPrefix50}
-*generated*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#105)*
 
 *anonymous struct*
 
@@ -4085,7 +4085,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix51 {#SomeLongAnonymousPrefix51}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#26)*
 
 *anonymous struct*
 
@@ -4103,7 +4103,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix52 {#SomeLongAnonymousPrefix52}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#30)*
 
 *anonymous struct*
 
@@ -4128,7 +4128,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix53 {#SomeLongAnonymousPrefix53}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#91)*
 
 *anonymous struct*
 
@@ -4146,7 +4146,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix54 {#SomeLongAnonymousPrefix54}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#99)*
 
 *anonymous struct*
 
@@ -4164,7 +4164,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix55 {#SomeLongAnonymousPrefix55}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#103)*
 
 *anonymous struct*
 
@@ -4182,7 +4182,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix56 {#SomeLongAnonymousPrefix56}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#112)*
 
 *anonymous struct*
 
@@ -4200,7 +4200,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix57 {#SomeLongAnonymousPrefix57}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#149)*
 
 *anonymous struct*
 
@@ -4218,7 +4218,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix58 {#SomeLongAnonymousPrefix58}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#150)*
 
 *anonymous struct*
 
@@ -4236,7 +4236,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix60 {#SomeLongAnonymousPrefix60}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#162)*
 
 *anonymous struct*
 
@@ -4254,7 +4254,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix61 {#SomeLongAnonymousPrefix61}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#274)*
 
 *anonymous struct*
 
@@ -4279,7 +4279,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix62 {#SomeLongAnonymousPrefix62}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#275)*
 
 *anonymous struct*
 
@@ -4304,7 +4304,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix63 {#SomeLongAnonymousPrefix63}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#276)*
 
 *anonymous struct*
 
@@ -4329,7 +4329,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix65 {#SomeLongAnonymousPrefix65}
-*generated*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#287)*
 
 *anonymous struct*
 
@@ -4397,7 +4397,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix67 {#SomeLongAnonymousPrefix67}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#22)*
 
 *anonymous struct*
 
@@ -4422,7 +4422,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix68 {#SomeLongAnonymousPrefix68}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#29)*
 
 *anonymous struct*
 
@@ -4440,7 +4440,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix69 {#SomeLongAnonymousPrefix69}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#42)*
 
 *anonymous struct*
 
@@ -4458,7 +4458,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix71 {#SomeLongAnonymousPrefix71}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#50)*
 
 *anonymous struct*
 
@@ -4476,7 +4476,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix76 {#SomeLongAnonymousPrefix76}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#74)*
 
 *anonymous struct*
 
@@ -4494,7 +4494,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### SomeLongAnonymousPrefix78 {#SomeLongAnonymousPrefix78}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#81)*
 
 *anonymous struct*
 
@@ -5066,7 +5066,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix83 {#SomeLongAnonymousPrefix83}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#966)*
 
 *anonymous struct*
 
@@ -5091,7 +5091,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix84 {#SomeLongAnonymousPrefix84}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#999)*
 
 *anonymous struct*
 
@@ -5109,7 +5109,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix85 {#SomeLongAnonymousPrefix85}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1028)*
 
 *anonymous struct*
 
@@ -5127,7 +5127,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix86 {#SomeLongAnonymousPrefix86}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1040)*
 
 *anonymous struct*
 
@@ -5145,7 +5145,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix87 {#SomeLongAnonymousPrefix87}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1065)*
 
 *anonymous struct*
 
@@ -5163,7 +5163,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix88 {#SomeLongAnonymousPrefix88}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1141)*
 
 *anonymous struct*
 
@@ -5181,7 +5181,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix89 {#SomeLongAnonymousPrefix89}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1194)*
 
 *anonymous struct*
 
@@ -5199,7 +5199,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix90 {#SomeLongAnonymousPrefix90}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1218)*
 
 *anonymous struct*
 
@@ -5217,7 +5217,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix91 {#SomeLongAnonymousPrefix91}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1220)*
 
 *anonymous struct*
 
@@ -5235,7 +5235,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix92 {#SomeLongAnonymousPrefix92}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1245)*
 
 *anonymous struct*
 
@@ -5253,7 +5253,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix93 {#SomeLongAnonymousPrefix93}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1262)*
 
 *anonymous struct*
 
@@ -5271,7 +5271,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix94 {#SomeLongAnonymousPrefix94}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1304)*
 
 *anonymous struct*
 
@@ -5289,7 +5289,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix95 {#SomeLongAnonymousPrefix95}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1326)*
 
 *anonymous struct*
 
@@ -5321,7 +5321,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix98 {#SomeLongAnonymousPrefix98}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1393)*
 
 *anonymous struct*
 
@@ -5353,7 +5353,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix99 {#SomeLongAnonymousPrefix99}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1408)*
 
 *anonymous struct*
 
@@ -5371,7 +5371,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix100 {#SomeLongAnonymousPrefix100}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1438)*
 
 *anonymous struct*
 
@@ -5396,7 +5396,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix101 {#SomeLongAnonymousPrefix101}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1471)*
 
 *anonymous struct*
 
@@ -5421,7 +5421,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix102 {#SomeLongAnonymousPrefix102}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1487)*
 
 *anonymous struct*
 
@@ -5439,7 +5439,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix103 {#SomeLongAnonymousPrefix103}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1506)*
 
 *anonymous struct*
 
@@ -5457,7 +5457,7 @@ zero-padded to make a full batch for encoding.</p>
 </table>
 
 ### SomeLongAnonymousPrefix104 {#SomeLongAnonymousPrefix104}
-*generated*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#1544)*
 
 *anonymous struct*
 
@@ -5754,7 +5754,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix105 {#SomeLongAnonymousPrefix105}
-*generated*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#41)*
 
 *anonymous struct*
 
@@ -5779,7 +5779,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix107 {#SomeLongAnonymousPrefix107}
-*generated*
+*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#47)*
 
 *anonymous struct*
 
@@ -5804,7 +5804,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix67 {#SomeLongAnonymousPrefix67}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#22)*
 
 *anonymous struct*
 
@@ -5829,7 +5829,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix68 {#SomeLongAnonymousPrefix68}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#29)*
 
 *anonymous struct*
 
@@ -5847,7 +5847,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix76 {#SomeLongAnonymousPrefix76}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#74)*
 
 *anonymous struct*
 
@@ -5865,7 +5865,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix78 {#SomeLongAnonymousPrefix78}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#81)*
 
 *anonymous struct*
 
@@ -5883,7 +5883,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix67 {#SomeLongAnonymousPrefix67}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#22)*
 
 *anonymous struct*
 
@@ -5908,7 +5908,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix68 {#SomeLongAnonymousPrefix68}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#29)*
 
 *anonymous struct*
 
@@ -5926,7 +5926,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix69 {#SomeLongAnonymousPrefix69}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#42)*
 
 *anonymous struct*
 
@@ -5944,7 +5944,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix71 {#SomeLongAnonymousPrefix71}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#50)*
 
 *anonymous struct*
 
@@ -5962,7 +5962,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix67 {#SomeLongAnonymousPrefix67}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#22)*
 
 *anonymous struct*
 
@@ -5987,7 +5987,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix68 {#SomeLongAnonymousPrefix68}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#29)*
 
 *anonymous struct*
 
@@ -6005,7 +6005,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix69 {#SomeLongAnonymousPrefix69}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#42)*
 
 *anonymous struct*
 
@@ -6023,7 +6023,7 @@ Cannot be zero.</p>
 </table>
 
 ### SomeLongAnonymousPrefix71 {#SomeLongAnonymousPrefix71}
-*generated*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#50)*
 
 *anonymous struct*
 

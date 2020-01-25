@@ -135,7 +135,7 @@
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#12)*
 
 *anonymous struct*
 
@@ -160,7 +160,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#17)*
 
 *anonymous struct*
 
@@ -178,7 +178,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#17)*
 
 *anonymous struct*
 
@@ -196,7 +196,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#18)*
 
 *anonymous struct*
 
@@ -214,7 +214,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#18)*
 
 *anonymous struct*
 
@@ -232,7 +232,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#23)*
 
 *anonymous struct*
 
@@ -257,7 +257,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#24)*
 
 *anonymous struct*
 

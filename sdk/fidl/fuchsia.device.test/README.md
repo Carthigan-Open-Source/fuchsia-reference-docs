@@ -153,7 +153,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#27)*
 
 *anonymous struct*
 
@@ -178,7 +178,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#36)*
 
 *anonymous struct*
 
@@ -196,7 +196,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#39)*
 
 *anonymous struct*
 
@@ -214,7 +214,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#58)*
 
 *anonymous struct*
 
@@ -232,7 +232,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#59)*
 
 *anonymous struct*
 
@@ -293,7 +293,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#27)*
 
 *anonymous struct*
 

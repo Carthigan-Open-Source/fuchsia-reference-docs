@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### TestDevice_AddChildDevice_Response {#TestDevice_AddChildDevice_Response}
-*generated*
+*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#11)*
 
 
 
@@ -45,7 +45,7 @@
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#11)*
 
 *anonymous struct*
 
@@ -71,7 +71,7 @@
 ## **UNIONS**
 
 ### TestDevice_AddChildDevice_Result {#TestDevice_AddChildDevice_Result}
-*generated*
+*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#11)*
 
 
 <table>

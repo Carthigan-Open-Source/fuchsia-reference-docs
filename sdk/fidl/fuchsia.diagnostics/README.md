@@ -331,7 +331,7 @@ FormattedDataHierarchies.</li>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#84)*
 
 *anonymous struct*
 
@@ -356,7 +356,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### Archive_ReadInspect_Response {#Archive_ReadInspect_Response}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
 
 
 
@@ -367,7 +367,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
 
 *anonymous struct*
 
@@ -385,7 +385,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#100)*
 
 *anonymous struct*
 
@@ -410,7 +410,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### Archive_ReadLogs_Response {#Archive_ReadLogs_Response}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#101)*
 
 
 
@@ -421,7 +421,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#101)*
 
 *anonymous struct*
 
@@ -439,7 +439,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#116)*
 
 *anonymous struct*
 
@@ -464,7 +464,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### Archive_ReadLifecycleEvents_Response {#Archive_ReadLifecycleEvents_Response}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#117)*
 
 
 
@@ -475,7 +475,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#117)*
 
 *anonymous struct*
 
@@ -493,7 +493,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#136)*
 
 *anonymous struct*
 
@@ -518,7 +518,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### Reader_GetSnapshot_Response {#Reader_GetSnapshot_Response}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#137)*
 
 
 
@@ -529,7 +529,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#137)*
 
 *anonymous struct*
 
@@ -547,7 +547,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#150)*
 
 *anonymous struct*
 
@@ -579,7 +579,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#192)*
 
 *anonymous struct*
 
@@ -597,7 +597,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### Stream_GetBatch_Response {#Stream_GetBatch_Response}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#192)*
 
 
 
@@ -608,7 +608,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#192)*
 
 *anonymous struct*
 
@@ -626,7 +626,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#219)*
 
 
 
@@ -644,7 +644,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#219)*
 
 *anonymous struct*
 
@@ -859,7 +859,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
 ## **UNIONS**
 
 ### Archive_ReadInspect_Result {#Archive_ReadInspect_Result}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
 
 
 <table>
@@ -878,7 +878,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
         </tr></table>
 
 ### Archive_ReadLogs_Result {#Archive_ReadLogs_Result}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#101)*
 
 
 <table>
@@ -897,7 +897,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
         </tr></table>
 
 ### Archive_ReadLifecycleEvents_Result {#Archive_ReadLifecycleEvents_Result}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#117)*
 
 
 <table>
@@ -916,7 +916,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
         </tr></table>
 
 ### Reader_GetSnapshot_Result {#Reader_GetSnapshot_Result}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#137)*
 
 
 <table>
@@ -935,7 +935,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
         </tr></table>
 
 ### Stream_GetBatch_Result {#Stream_GetBatch_Result}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#192)*
 
 
 <table>
@@ -954,7 +954,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
         </tr></table>
 
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*generated*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#219)*
 
 
 <table>

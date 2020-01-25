@@ -193,7 +193,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.kernel/kernel-counter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-counter.fidl#15)*
 
 *anonymous struct*
 
@@ -218,7 +218,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.kernel/kernel-counter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-counter.fidl#20)*
 
 *anonymous struct*
 
@@ -236,7 +236,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.kernel/kernel-debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-debug.fidl#17)*
 
 *anonymous struct*
 
@@ -254,7 +254,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.kernel/kernel-debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-debug.fidl#17)*
 
 *anonymous struct*
 
@@ -272,7 +272,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.kernel/kernel-debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-debug.fidl#20)*
 
 *anonymous struct*
 
@@ -290,7 +290,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.kernel/kernel-debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-debug.fidl#20)*
 
 *anonymous struct*
 
@@ -308,7 +308,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-mexec.fidl#12)*
 
 *anonymous struct*
 
@@ -333,7 +333,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-stats.fidl#58)*
 
 *anonymous struct*
 
@@ -351,7 +351,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-stats.fidl#60)*
 
 *anonymous struct*
 

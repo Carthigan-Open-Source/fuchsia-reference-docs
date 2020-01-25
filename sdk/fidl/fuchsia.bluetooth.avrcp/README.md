@@ -702,7 +702,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#15)*
 
 *anonymous struct*
 
@@ -727,7 +727,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### PeerManager_GetControllerForTarget_Response {#PeerManager_GetControllerForTarget_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#15)*
 
 
 
@@ -738,7 +738,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#15)*
 
 *anonymous struct*
 
@@ -756,7 +756,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#21)*
 
 *anonymous struct*
 
@@ -781,7 +781,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### PeerManager_SetAbsoluteVolumeHandler_Response {#PeerManager_SetAbsoluteVolumeHandler_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#21)*
 
 
 
@@ -792,7 +792,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#21)*
 
 *anonymous struct*
 
@@ -810,7 +810,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#25)*
 
 *anonymous struct*
 
@@ -828,7 +828,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### PeerManager_RegisterTargetHandler_Response {#PeerManager_RegisterTargetHandler_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#25)*
 
 
 
@@ -839,7 +839,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#25)*
 
 *anonymous struct*
 
@@ -857,7 +857,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#36)*
 
 *anonymous struct*
 
@@ -875,7 +875,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#36)*
 
 *anonymous struct*
 
@@ -893,7 +893,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#41)*
 
 *anonymous struct*
 
@@ -911,7 +911,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#44)*
 
 *anonymous struct*
 
@@ -929,7 +929,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#55)*
 
 *anonymous struct*
 
@@ -947,7 +947,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_GetPlayerApplicationSettings_Response {#Controller_GetPlayerApplicationSettings_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#56)*
 
 
 
@@ -965,7 +965,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#56)*
 
 *anonymous struct*
 
@@ -983,7 +983,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#64)*
 
 *anonymous struct*
 
@@ -1001,7 +1001,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SetPlayerApplicationSettings_Response {#Controller_SetPlayerApplicationSettings_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#65)*
 
 
 
@@ -1019,7 +1019,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#65)*
 
 *anonymous struct*
 
@@ -1037,7 +1037,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_GetMediaAttributes_Response {#Controller_GetMediaAttributes_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#70)*
 
 
 
@@ -1055,7 +1055,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#70)*
 
 *anonymous struct*
 
@@ -1073,7 +1073,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_GetPlayStatus_Response {#Controller_GetPlayStatus_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#73)*
 
 
 
@@ -1091,7 +1091,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#73)*
 
 *anonymous struct*
 
@@ -1109,7 +1109,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#78)*
 
 *anonymous struct*
 
@@ -1127,7 +1127,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SetAbsoluteVolume_Response {#Controller_SetAbsoluteVolume_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#78)*
 
 
 
@@ -1145,7 +1145,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#78)*
 
 *anonymous struct*
 
@@ -1163,7 +1163,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#81)*
 
 *anonymous struct*
 
@@ -1181,7 +1181,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_InformBatteryStatus_Response {#Controller_InformBatteryStatus_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#81)*
 
 
 
@@ -1192,7 +1192,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#81)*
 
 *anonymous struct*
 
@@ -1210,7 +1210,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#92)*
 
 *anonymous struct*
 
@@ -1235,7 +1235,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#102)*
 
 *anonymous struct*
 
@@ -1260,7 +1260,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#108)*
 
 *anonymous struct*
 
@@ -1278,7 +1278,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SetAddressedPlayer_Response {#Controller_SetAddressedPlayer_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#108)*
 
 
 
@@ -1289,7 +1289,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#108)*
 
 *anonymous struct*
 
@@ -1307,7 +1307,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#111)*
 
 *anonymous struct*
 
@@ -1325,7 +1325,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SendCommand_Response {#Controller_SendCommand_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#111)*
 
 
 
@@ -1336,7 +1336,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#111)*
 
 *anonymous struct*
 
@@ -1354,7 +1354,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_GetEventsSupported_Response {#TargetHandler_GetEventsSupported_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#12)*
 
 
 
@@ -1372,7 +1372,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#12)*
 
 *anonymous struct*
 
@@ -1390,7 +1390,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_GetMediaAttributes_Response {#TargetHandler_GetMediaAttributes_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#17)*
 
 
 
@@ -1408,7 +1408,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix34 {#SomeLongAnonymousPrefix34}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#17)*
 
 *anonymous struct*
 
@@ -1426,7 +1426,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_GetPlayStatus_Response {#TargetHandler_GetPlayStatus_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#20)*
 
 
 
@@ -1444,7 +1444,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#20)*
 
 *anonymous struct*
 
@@ -1462,7 +1462,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix37 {#SomeLongAnonymousPrefix37}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#25)*
 
 *anonymous struct*
 
@@ -1487,7 +1487,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_SendCommand_Response {#TargetHandler_SendCommand_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#25)*
 
 
 
@@ -1498,7 +1498,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#25)*
 
 *anonymous struct*
 
@@ -1516,7 +1516,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_ListPlayerApplicationSettingAttributes_Response {#TargetHandler_ListPlayerApplicationSettingAttributes_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#30)*
 
 
 
@@ -1534,7 +1534,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#30)*
 
 *anonymous struct*
 
@@ -1552,7 +1552,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#35)*
 
 *anonymous struct*
 
@@ -1570,7 +1570,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_GetPlayerApplicationSettings_Response {#TargetHandler_GetPlayerApplicationSettings_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#36)*
 
 
 
@@ -1588,7 +1588,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#36)*
 
 *anonymous struct*
 
@@ -1606,7 +1606,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#45)*
 
 *anonymous struct*
 
@@ -1624,7 +1624,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_SetPlayerApplicationSettings_Response {#TargetHandler_SetPlayerApplicationSettings_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#46)*
 
 
 
@@ -1642,7 +1642,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix44 {#SomeLongAnonymousPrefix44}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#46)*
 
 *anonymous struct*
 
@@ -1660,7 +1660,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#49)*
 
 *anonymous struct*
 
@@ -1678,7 +1678,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_GetNotification_Response {#TargetHandler_GetNotification_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#49)*
 
 
 
@@ -1696,7 +1696,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#49)*
 
 *anonymous struct*
 
@@ -1714,7 +1714,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#56)*
 
 *anonymous struct*
 
@@ -1746,7 +1746,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### TargetHandler_WatchNotification_Response {#TargetHandler_WatchNotification_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#57)*
 
 
 
@@ -1764,7 +1764,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#57)*
 
 *anonymous struct*
 
@@ -2758,7 +2758,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 ## **UNIONS**
 
 ### PeerManager_GetControllerForTarget_Result {#PeerManager_GetControllerForTarget_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#15)*
 
 
 <table>
@@ -2777,7 +2777,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### PeerManager_SetAbsoluteVolumeHandler_Result {#PeerManager_SetAbsoluteVolumeHandler_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#21)*
 
 
 <table>
@@ -2796,7 +2796,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### PeerManager_RegisterTargetHandler_Result {#PeerManager_RegisterTargetHandler_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#25)*
 
 
 <table>
@@ -2815,7 +2815,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_GetPlayerApplicationSettings_Result {#Controller_GetPlayerApplicationSettings_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#56)*
 
 
 <table>
@@ -2834,7 +2834,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SetPlayerApplicationSettings_Result {#Controller_SetPlayerApplicationSettings_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#65)*
 
 
 <table>
@@ -2853,7 +2853,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_GetMediaAttributes_Result {#Controller_GetMediaAttributes_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#70)*
 
 
 <table>
@@ -2872,7 +2872,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_GetPlayStatus_Result {#Controller_GetPlayStatus_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#73)*
 
 
 <table>
@@ -2891,7 +2891,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SetAbsoluteVolume_Result {#Controller_SetAbsoluteVolume_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#78)*
 
 
 <table>
@@ -2910,7 +2910,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_InformBatteryStatus_Result {#Controller_InformBatteryStatus_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#81)*
 
 
 <table>
@@ -2929,7 +2929,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SetAddressedPlayer_Result {#Controller_SetAddressedPlayer_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#108)*
 
 
 <table>
@@ -2948,7 +2948,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### Controller_SendCommand_Result {#Controller_SendCommand_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#111)*
 
 
 <table>
@@ -2967,7 +2967,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_GetEventsSupported_Result {#TargetHandler_GetEventsSupported_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#12)*
 
 
 <table>
@@ -2986,7 +2986,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_GetMediaAttributes_Result {#TargetHandler_GetMediaAttributes_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#17)*
 
 
 <table>
@@ -3005,7 +3005,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_GetPlayStatus_Result {#TargetHandler_GetPlayStatus_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#20)*
 
 
 <table>
@@ -3024,7 +3024,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_SendCommand_Result {#TargetHandler_SendCommand_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#25)*
 
 
 <table>
@@ -3043,7 +3043,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_ListPlayerApplicationSettingAttributes_Result {#TargetHandler_ListPlayerApplicationSettingAttributes_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#30)*
 
 
 <table>
@@ -3062,7 +3062,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_GetPlayerApplicationSettings_Result {#TargetHandler_GetPlayerApplicationSettings_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#36)*
 
 
 <table>
@@ -3081,7 +3081,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_SetPlayerApplicationSettings_Result {#TargetHandler_SetPlayerApplicationSettings_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#46)*
 
 
 <table>
@@ -3100,7 +3100,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_GetNotification_Result {#TargetHandler_GetNotification_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#49)*
 
 
 <table>
@@ -3119,7 +3119,7 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
         </tr></table>
 
 ### TargetHandler_WatchNotification_Result {#TargetHandler_WatchNotification_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#57)*
 
 
 <table>

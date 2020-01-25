@@ -153,7 +153,7 @@ with an error.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
 
 *anonymous struct*
 
@@ -171,7 +171,7 @@ with an error.</p>
 </table>
 
 ### Focuser_RequestFocus_Response {#Focuser_RequestFocus_Response}
-*generated*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
 
 
 
@@ -182,7 +182,7 @@ with an error.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
 
 *anonymous struct*
 
@@ -200,7 +200,7 @@ with an error.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.ui.views/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view.fidl#96)*
 
 *anonymous struct*
 
@@ -371,7 +371,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Focuser_RequestFocus_Result {#Focuser_RequestFocus_Result}
-*generated*
+*Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
 
 
 <table>

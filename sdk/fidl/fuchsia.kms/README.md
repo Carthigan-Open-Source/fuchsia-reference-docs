@@ -429,7 +429,7 @@ different hardware keys.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#70)*
 
 *anonymous struct*
 
@@ -447,7 +447,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_SealData_Response {#KeyManager_SealData_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#70)*
 
 
 
@@ -465,7 +465,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#70)*
 
 *anonymous struct*
 
@@ -483,7 +483,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#75)*
 
 *anonymous struct*
 
@@ -501,7 +501,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_UnsealData_Response {#KeyManager_UnsealData_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#75)*
 
 
 
@@ -519,7 +519,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#75)*
 
 *anonymous struct*
 
@@ -537,7 +537,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#83)*
 
 *anonymous struct*
 
@@ -562,7 +562,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_GenerateAsymmetricKey_Response {#KeyManager_GenerateAsymmetricKey_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#85)*
 
 
 
@@ -573,7 +573,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#85)*
 
 *anonymous struct*
 
@@ -591,7 +591,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#92)*
 
 *anonymous struct*
 
@@ -623,7 +623,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_GenerateAsymmetricKeyWithAlgorithm_Response {#KeyManager_GenerateAsymmetricKeyWithAlgorithm_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#95)*
 
 
 
@@ -634,7 +634,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#95)*
 
 *anonymous struct*
 
@@ -652,7 +652,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#103)*
 
 *anonymous struct*
 
@@ -691,7 +691,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_ImportAsymmetricPrivateKey_Response {#KeyManager_ImportAsymmetricPrivateKey_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#107)*
 
 
 
@@ -702,7 +702,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#107)*
 
 *anonymous struct*
 
@@ -720,7 +720,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#113)*
 
 *anonymous struct*
 
@@ -745,7 +745,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_GetAsymmetricPrivateKey_Response {#KeyManager_GetAsymmetricPrivateKey_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#115)*
 
 
 
@@ -756,7 +756,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#115)*
 
 *anonymous struct*
 
@@ -774,7 +774,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#122)*
 
 *anonymous struct*
 
@@ -792,7 +792,7 @@ different hardware keys.</p>
 </table>
 
 ### KeyManager_DeleteKey_Response {#KeyManager_DeleteKey_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#122)*
 
 
 
@@ -803,7 +803,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#122)*
 
 *anonymous struct*
 
@@ -821,7 +821,7 @@ different hardware keys.</p>
 </table>
 
 ### Key_GetKeyOrigin_Response {#Key_GetKeyOrigin_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#128)*
 
 
 
@@ -839,7 +839,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#128)*
 
 *anonymous struct*
 
@@ -857,7 +857,7 @@ different hardware keys.</p>
 </table>
 
 ### Key_GetKeyProvider_Response {#Key_GetKeyProvider_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#131)*
 
 
 
@@ -875,7 +875,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#131)*
 
 *anonymous struct*
 
@@ -893,7 +893,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#138)*
 
 *anonymous struct*
 
@@ -911,7 +911,7 @@ different hardware keys.</p>
 </table>
 
 ### AsymmetricPrivateKey_Sign_Response {#AsymmetricPrivateKey_Sign_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#138)*
 
 
 
@@ -929,7 +929,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#138)*
 
 *anonymous struct*
 
@@ -947,7 +947,7 @@ different hardware keys.</p>
 </table>
 
 ### AsymmetricPrivateKey_GetPublicKey_Response {#AsymmetricPrivateKey_GetPublicKey_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#140)*
 
 
 
@@ -965,7 +965,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#140)*
 
 *anonymous struct*
 
@@ -983,7 +983,7 @@ different hardware keys.</p>
 </table>
 
 ### AsymmetricPrivateKey_GetKeyAlgorithm_Response {#AsymmetricPrivateKey_GetKeyAlgorithm_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#142)*
 
 
 
@@ -1001,7 +1001,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#142)*
 
 *anonymous struct*
 
@@ -1055,7 +1055,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
+*Defined in [fuchsia.kms/key_manager_stateless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager_stateless.fidl#18)*
 
 *anonymous struct*
 
@@ -1073,7 +1073,7 @@ different hardware keys.</p>
 </table>
 
 ### StatelessKeyManager_GetHardwareDerivedKey_Response {#StatelessKeyManager_GetHardwareDerivedKey_Response}
-*generated*
+*Defined in [fuchsia.kms/key_manager_stateless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager_stateless.fidl#20)*
 
 
 
@@ -1091,7 +1091,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
+*Defined in [fuchsia.kms/key_manager_stateless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager_stateless.fidl#20)*
 
 *anonymous struct*
 
@@ -1109,7 +1109,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#128)*
 
 *anonymous struct*
 
@@ -1127,7 +1127,7 @@ different hardware keys.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#131)*
 
 *anonymous struct*
 
@@ -1287,7 +1287,7 @@ asymmetric key operation.</p>
 ## **UNIONS**
 
 ### KeyManager_SealData_Result {#KeyManager_SealData_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#70)*
 
 
 <table>
@@ -1306,7 +1306,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### KeyManager_UnsealData_Result {#KeyManager_UnsealData_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#75)*
 
 
 <table>
@@ -1325,7 +1325,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### KeyManager_GenerateAsymmetricKey_Result {#KeyManager_GenerateAsymmetricKey_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#85)*
 
 
 <table>
@@ -1344,7 +1344,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### KeyManager_GenerateAsymmetricKeyWithAlgorithm_Result {#KeyManager_GenerateAsymmetricKeyWithAlgorithm_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#95)*
 
 
 <table>
@@ -1363,7 +1363,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### KeyManager_ImportAsymmetricPrivateKey_Result {#KeyManager_ImportAsymmetricPrivateKey_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#107)*
 
 
 <table>
@@ -1382,7 +1382,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### KeyManager_GetAsymmetricPrivateKey_Result {#KeyManager_GetAsymmetricPrivateKey_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#115)*
 
 
 <table>
@@ -1401,7 +1401,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### KeyManager_DeleteKey_Result {#KeyManager_DeleteKey_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#122)*
 
 
 <table>
@@ -1420,7 +1420,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### Key_GetKeyOrigin_Result {#Key_GetKeyOrigin_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#128)*
 
 
 <table>
@@ -1439,7 +1439,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### Key_GetKeyProvider_Result {#Key_GetKeyProvider_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#131)*
 
 
 <table>
@@ -1458,7 +1458,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### AsymmetricPrivateKey_Sign_Result {#AsymmetricPrivateKey_Sign_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#138)*
 
 
 <table>
@@ -1477,7 +1477,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### AsymmetricPrivateKey_GetPublicKey_Result {#AsymmetricPrivateKey_GetPublicKey_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#140)*
 
 
 <table>
@@ -1496,7 +1496,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### AsymmetricPrivateKey_GetKeyAlgorithm_Result {#AsymmetricPrivateKey_GetKeyAlgorithm_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#142)*
 
 
 <table>
@@ -1515,7 +1515,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### StatelessKeyManager_GetHardwareDerivedKey_Result {#StatelessKeyManager_GetHardwareDerivedKey_Result}
-*generated*
+*Defined in [fuchsia.kms/key_manager_stateless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager_stateless.fidl#20)*
 
 
 <table>

@@ -284,7 +284,7 @@ is inactive, it will return an empty vector.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.exception/handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/handler.fidl#23)*
 
 *anonymous struct*
 
@@ -343,7 +343,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#34)*
 
 *anonymous struct*
 
@@ -361,7 +361,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#40)*
 
 *anonymous struct*
 
@@ -379,7 +379,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### ProcessLimbo_WatchProcessesWaitingOnException_Response {#ProcessLimbo_WatchProcessesWaitingOnException_Response}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#56)*
 
 
 
@@ -397,7 +397,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#56)*
 
 *anonymous struct*
 
@@ -415,7 +415,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#66)*
 
 *anonymous struct*
 
@@ -433,7 +433,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### ProcessLimbo_RetrieveException_Response {#ProcessLimbo_RetrieveException_Response}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#66)*
 
 
 
@@ -451,7 +451,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#66)*
 
 *anonymous struct*
 
@@ -469,7 +469,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#71)*
 
 *anonymous struct*
 
@@ -487,7 +487,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### ProcessLimbo_ReleaseProcess_Response {#ProcessLimbo_ReleaseProcess_Response}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#71)*
 
 
 
@@ -498,7 +498,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#71)*
 
 *anonymous struct*
 
@@ -516,7 +516,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#95)*
 
 *anonymous struct*
 
@@ -534,7 +534,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### ProcessLimbo_AppendFilters_Response {#ProcessLimbo_AppendFilters_Response}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#95)*
 
 
 
@@ -545,7 +545,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#95)*
 
 *anonymous struct*
 
@@ -563,7 +563,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#101)*
 
 *anonymous struct*
 
@@ -581,7 +581,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### ProcessLimbo_RemoveFilters_Response {#ProcessLimbo_RemoveFilters_Response}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#101)*
 
 
 
@@ -592,7 +592,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#101)*
 
 *anonymous struct*
 
@@ -610,7 +610,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#105)*
 
 *anonymous struct*
 
@@ -775,7 +775,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 ## **UNIONS**
 
 ### ProcessLimbo_WatchProcessesWaitingOnException_Result {#ProcessLimbo_WatchProcessesWaitingOnException_Result}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#56)*
 
 
 <table>
@@ -794,7 +794,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
         </tr></table>
 
 ### ProcessLimbo_RetrieveException_Result {#ProcessLimbo_RetrieveException_Result}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#66)*
 
 
 <table>
@@ -813,7 +813,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
         </tr></table>
 
 ### ProcessLimbo_ReleaseProcess_Result {#ProcessLimbo_ReleaseProcess_Result}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#71)*
 
 
 <table>
@@ -832,7 +832,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
         </tr></table>
 
 ### ProcessLimbo_AppendFilters_Result {#ProcessLimbo_AppendFilters_Result}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#95)*
 
 
 <table>
@@ -851,7 +851,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
         </tr></table>
 
 ### ProcessLimbo_RemoveFilters_Result {#ProcessLimbo_RemoveFilters_Result}
-*generated*
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/process_limbo.fidl#101)*
 
 
 <table>

@@ -159,7 +159,7 @@ assign sensible ids.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#21)*
 
 *anonymous struct*
 
@@ -184,7 +184,7 @@ assign sensible ids.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#25)*
 
 *anonymous struct*
 
@@ -202,7 +202,7 @@ assign sensible ids.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#28)*
 
 *anonymous struct*
 
@@ -220,7 +220,7 @@ assign sensible ids.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
 
 *anonymous struct*
 
@@ -238,7 +238,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_SendOutputReport_Response {#InputDevice_SendOutputReport_Response}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
 
 
 
@@ -249,7 +249,7 @@ assign sensible ids.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
 
 *anonymous struct*
 
@@ -1218,7 +1218,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 ## **UNIONS**
 
 ### InputDevice_SendOutputReport_Result {#InputDevice_SendOutputReport_Result}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
 
 
 <table>

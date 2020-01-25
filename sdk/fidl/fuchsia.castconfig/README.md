@@ -66,7 +66,7 @@ is appropriate.</p>
 ## **STRUCTS**
 
 ### Provider_Watch_Response {#Provider_Watch_Response}
-*generated*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#25)*
 
 
 
@@ -84,7 +84,7 @@ is appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#25)*
 
 *anonymous struct*
 
@@ -102,7 +102,7 @@ is appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#32)*
 
 *anonymous struct*
 
@@ -120,7 +120,7 @@ is appropriate.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#32)*
 
 *anonymous struct*
 
@@ -169,7 +169,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Provider_Watch_Result {#Provider_Watch_Result}
-*generated*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#25)*
 
 
 <table>

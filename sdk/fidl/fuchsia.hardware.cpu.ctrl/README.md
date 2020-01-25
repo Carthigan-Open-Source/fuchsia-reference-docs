@@ -88,7 +88,7 @@ n is the value returned by GetNumLogicalCores().</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#27)*
 
 *anonymous struct*
 
@@ -106,7 +106,7 @@ n is the value returned by GetNumLogicalCores().</p>
 </table>
 
 ### Device_GetPerformanceStateInfo_Response {#Device_GetPerformanceStateInfo_Response}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#27)*
 
 
 
@@ -124,7 +124,7 @@ n is the value returned by GetNumLogicalCores().</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#27)*
 
 *anonymous struct*
 
@@ -142,7 +142,7 @@ n is the value returned by GetNumLogicalCores().</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#31)*
 
 *anonymous struct*
 
@@ -160,7 +160,7 @@ n is the value returned by GetNumLogicalCores().</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#36)*
 
 *anonymous struct*
 
@@ -178,7 +178,7 @@ n is the value returned by GetNumLogicalCores().</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#36)*
 
 *anonymous struct*
 
@@ -231,7 +231,7 @@ n is the value returned by GetNumLogicalCores().</p>
 ## **UNIONS**
 
 ### Device_GetPerformanceStateInfo_Result {#Device_GetPerformanceStateInfo_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-ctrl/ctrl.fidl#27)*
 
 
 <table>

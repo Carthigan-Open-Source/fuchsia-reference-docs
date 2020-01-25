@@ -209,7 +209,7 @@ change in enrollment data is required.</p>
 </table>
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#27)*
 
 *anonymous struct*
 
@@ -227,7 +227,7 @@ change in enrollment data is required.</p>
 </table>
 
 ### StorageUnlockMechanism_Authenticate_Response {#StorageUnlockMechanism_Authenticate_Response}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#28)*
 
 
 
@@ -245,7 +245,7 @@ change in enrollment data is required.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#28)*
 
 *anonymous struct*
 
@@ -263,7 +263,7 @@ change in enrollment data is required.</p>
 </table>
 
 ### StorageUnlockMechanism_Enroll_Response {#StorageUnlockMechanism_Enroll_Response}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#38)*
 
 
 
@@ -288,7 +288,7 @@ change in enrollment data is required.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#38)*
 
 *anonymous struct*
 
@@ -375,7 +375,7 @@ failure. Retry, after a delay, is recommended.</p>
 ## **UNIONS**
 
 ### StorageUnlockMechanism_Authenticate_Result {#StorageUnlockMechanism_Authenticate_Result}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#28)*
 
 
 <table>
@@ -394,7 +394,7 @@ failure. Retry, after a delay, is recommended.</p>
         </tr></table>
 
 ### StorageUnlockMechanism_Enroll_Result {#StorageUnlockMechanism_Enroll_Result}
-*generated*
+*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#38)*
 
 
 <table>

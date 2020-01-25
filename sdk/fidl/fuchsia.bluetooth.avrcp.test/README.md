@@ -153,7 +153,7 @@ disconnects or does not return a response in set amount of time.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#21)*
 
 *anonymous struct*
 
@@ -178,7 +178,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### PeerManagerExt_GetControllerForTarget_Response {#PeerManagerExt_GetControllerForTarget_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#21)*
 
 
 
@@ -189,7 +189,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#21)*
 
 *anonymous struct*
 
@@ -207,7 +207,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#27)*
 
 *anonymous struct*
 
@@ -225,7 +225,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### ControllerExt_GetEventsSupported_Response {#ControllerExt_GetEventsSupported_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#32)*
 
 
 
@@ -243,7 +243,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#32)*
 
 *anonymous struct*
 
@@ -261,7 +261,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#43)*
 
 *anonymous struct*
 
@@ -286,7 +286,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### ControllerExt_SendRawVendorDependentCommand_Response {#ControllerExt_SendRawVendorDependentCommand_Response}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#43)*
 
 
 
@@ -304,7 +304,7 @@ disconnects or does not return a response in set amount of time.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#43)*
 
 *anonymous struct*
 
@@ -330,7 +330,7 @@ disconnects or does not return a response in set amount of time.</p>
 ## **UNIONS**
 
 ### PeerManagerExt_GetControllerForTarget_Result {#PeerManagerExt_GetControllerForTarget_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#21)*
 
 
 <table>
@@ -349,7 +349,7 @@ disconnects or does not return a response in set amount of time.</p>
         </tr></table>
 
 ### ControllerExt_GetEventsSupported_Result {#ControllerExt_GetEventsSupported_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#32)*
 
 
 <table>
@@ -368,7 +368,7 @@ disconnects or does not return a response in set amount of time.</p>
         </tr></table>
 
 ### ControllerExt_SendRawVendorDependentCommand_Result {#ControllerExt_SendRawVendorDependentCommand_Result}
-*generated*
+*Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#43)*
 
 
 <table>

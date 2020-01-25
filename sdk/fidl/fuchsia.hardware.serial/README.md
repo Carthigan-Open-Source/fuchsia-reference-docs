@@ -177,7 +177,7 @@ New drivers should implement this instead of the Device interface above.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#59)*
 
 *anonymous struct*
 
@@ -195,7 +195,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#62)*
 
 *anonymous struct*
 
@@ -213,7 +213,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#62)*
 
 *anonymous struct*
 
@@ -231,7 +231,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### NewDevice_Read_Response {#NewDevice_Read_Response}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#72)*
 
 
 
@@ -249,7 +249,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#72)*
 
 *anonymous struct*
 
@@ -267,7 +267,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#75)*
 
 *anonymous struct*
 
@@ -285,7 +285,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### NewDevice_Write_Response {#NewDevice_Write_Response}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#75)*
 
 
 
@@ -296,7 +296,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#75)*
 
 *anonymous struct*
 
@@ -314,7 +314,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#80)*
 
 *anonymous struct*
 
@@ -378,7 +378,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#59)*
 
 *anonymous struct*
 
@@ -396,7 +396,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#62)*
 
 *anonymous struct*
 
@@ -414,7 +414,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#62)*
 
 *anonymous struct*
 
@@ -556,7 +556,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### NewDevice_Read_Result {#NewDevice_Read_Result}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#72)*
 
 
 <table>
@@ -575,7 +575,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### NewDevice_Write_Result {#NewDevice_Write_Result}
-*generated*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#75)*
 
 
 <table>
