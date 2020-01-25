@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## WlantapCtl {#WlantapCtl}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#21)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#21)*
 
 <p>Instruct the wlantap-ctl device to creates a fake wlantap-phy device based on the
 <code>WlantapPhyConfig</code> passed in. The newly created wlantap-phy device will use the channel to
@@ -42,7 +42,7 @@ allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
         </tr></table>
 
 ## WlantapPhy {#WlantapPhy}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#112)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#112)*
 
 <p>Allow the test program to observe and control the behavior of the wlantap-phy device.
 A wlantap-phy device is a special vendor device and its driver (Fuchsia being the vendor)
@@ -226,7 +226,7 @@ specified country.</p>
 ## **STRUCTS**
 
 ### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#22)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#22)*
 
 *anonymous struct*
 
@@ -251,7 +251,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#22)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#22)*
 
 *anonymous struct*
 
@@ -269,7 +269,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#117)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#117)*
 
 *anonymous struct*
 
@@ -301,7 +301,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#119)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#119)*
 
 *anonymous struct*
 
@@ -326,7 +326,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#122)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#122)*
 
 *anonymous struct*
 
@@ -351,7 +351,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#128)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#128)*
 
 *anonymous struct*
 
@@ -369,7 +369,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#132)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#132)*
 
 *anonymous struct*
 
@@ -387,7 +387,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#134)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#134)*
 
 *anonymous struct*
 
@@ -405,7 +405,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#137)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#137)*
 
 *anonymous struct*
 
@@ -423,7 +423,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#142)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#142)*
 
 *anonymous struct*
 
@@ -441,7 +441,7 @@ specified country.</p>
 </table>
 
 ### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#149)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#149)*
 
 *anonymous struct*
 
@@ -459,7 +459,7 @@ specified country.</p>
 </table>
 
 ### WlantapPhyConfig {#WlantapPhyConfig}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#12)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#12)*
 
 
 
@@ -492,7 +492,7 @@ specified country.</p>
 </table>
 
 ### WlanRxInfo {#WlanRxInfo}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#28)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#28)*
 
 
 
@@ -569,7 +569,7 @@ See wlan_rx_info_t for details about each field.</p>
 </table>
 
 ### WlanTxInfo {#WlanTxInfo}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#43)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#43)*
 
 
 
@@ -625,7 +625,7 @@ See wlan_tx_info_t for details about each field.</p>
 </table>
 
 ### WlanTxPacket {#WlanTxPacket}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#54)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#54)*
 
 
 
@@ -652,7 +652,7 @@ in its wire format.</p>
 </table>
 
 ### WlanBssConfig {#WlanBssConfig}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#62)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#62)*
 
 
 
@@ -687,7 +687,7 @@ See wlan_bss_config_t for details about each field.</p>
 </table>
 
 ### WlanKeyConfig {#WlanKeyConfig}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#71)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#71)*
 
 
 
@@ -750,7 +750,7 @@ See wlan_key_config_t for details about each field.</p>
 </table>
 
 ### WlanTxStatusEntry {#WlanTxStatusEntry}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#84)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#84)*
 
 
 
@@ -778,7 +778,7 @@ See wlan_tx_status_entry_t for details about each field.</p>
 </table>
 
 ### WlanTxStatus {#WlanTxStatus}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#92)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#92)*
 
 
 
@@ -813,7 +813,7 @@ See wlan_tx_status_t for details about each field.</p>
 </table>
 
 ### SetCountryArgs {#SetCountryArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#101)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#101)*
 
 
 
@@ -834,7 +834,7 @@ See also phy.fidl SetCountryRequest/Response.</p>
 </table>
 
 ### TxArgs {#TxArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#152)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#152)*
 
 
 
@@ -859,7 +859,7 @@ See also phy.fidl SetCountryRequest/Response.</p>
 </table>
 
 ### SetChannelArgs {#SetChannelArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#157)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#157)*
 
 
 
@@ -884,7 +884,7 @@ See also phy.fidl SetCountryRequest/Response.</p>
 </table>
 
 ### ConfigureBssArgs {#ConfigureBssArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#162)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#162)*
 
 
 
@@ -909,7 +909,7 @@ See also phy.fidl SetCountryRequest/Response.</p>
 </table>
 
 ### SetKeyArgs {#SetKeyArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#167)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#167)*
 
 
 
@@ -934,7 +934,7 @@ See also phy.fidl SetCountryRequest/Response.</p>
 </table>
 
 ### WlanmacStartArgs {#WlanmacStartArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/lib/wlan/fidl/wlantap.fidl#172)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#172)*
 
 
 

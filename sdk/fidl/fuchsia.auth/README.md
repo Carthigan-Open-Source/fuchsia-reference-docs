@@ -43,7 +43,7 @@ an error status is returned.</p>
         </tr></table>
 
 ## AuthenticationUIContext {#AuthenticationUIContext}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#61)*
+*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#37)*
 
 <p>This interface is implemented by base shell. It is used to notify the
 base shell that a view for login needs to be started / stopped.</p>
@@ -330,60 +330,6 @@ token.</p>
             </td>
         </tr></table>
 
-### GetFirebaseToken {#GetFirebaseToken}
-
-<p>Returns a Firebase token from an auth provider for the given account and
-Fuchsia component, and Firebase client. The component's OAuth configuration
-is supplied in <code>app_config</code>, the Firebase client is supplied in
-<code>firebase_api_key</code>, and <code>user_profile_id</code> is a unique account identifier
-returned by the Authorize() or ListProfileIds() calls.</p>
-<p>This api invokes firebase auth's VerifyAssertion endpoint that takes an
-OAuth IdToken as the fuchsia.ui.input. Audience is the intended recipient
-of the firebase id token.</p>
-<p>The Firebase auth token is returned from cache if possible, otherwise it is
-refreshed from the auth provider.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>app_config</code></td>
-            <td>
-                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>user_profile_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>audience</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>firebase_api_key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>firebase_token</code></td>
-            <td>
-                <code><a class='link' href='#FirebaseToken'>FirebaseToken</a>?</code>
-            </td>
-        </tr></table>
-
 ### DeleteAllTokens {#DeleteAllTokens}
 
 <p>Deletes and revokes all long lived and short lived tokens generated for
@@ -513,7 +459,7 @@ component's OAuth configuration provided in <code>app_config</code>.</p>
 </table>
 
 ### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#65)*
+*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#41)*
 
 *anonymous struct*
 
@@ -530,56 +476,8 @@ component's OAuth configuration provided in <code>app_config</code>.</p>
         </tr>
 </table>
 
-### FirebaseToken {#FirebaseToken}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#18)*
-
-
-
-<p>Stores attributes related to a firebase auth token for a given firebase api
-key.</p>
-<p>These tokens are minted by Firebase Auth server and are meant to be used for
-authorizing users into Firebase services such as DB and storage.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id_token</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Use this as the auth token in firebase database and storage requests.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>local_id</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>Use this to uniquely identify users.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>email</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>Use this to uniquely identify user's email address provided by the
-Auth Provider Firebase server.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>expires_in</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The remaining lifetime of the token in seconds.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### UserProfileInfo {#UserProfileInfo}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#36)*
+*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#12)*
 
 
 
@@ -915,71 +813,7 @@ opaque string.</p>
 </table>
 
 ### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#199)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>app_config</code></td>
-            <td>
-                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>user_profile_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>audience</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>firebase_api_key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#201)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>firebase_token</code></td>
-            <td>
-                <code><a class='link' href='#FirebaseToken'>FirebaseToken</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#220)*
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#203)*
 
 *anonymous struct*
 
@@ -1010,8 +844,8 @@ opaque string.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#221)*
+### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#204)*
 
 *anonymous struct*
 
@@ -1028,8 +862,8 @@ opaque string.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#225)*
+### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#208)*
 
 *anonymous struct*
 
@@ -1046,8 +880,8 @@ opaque string.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#226)*
+### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#209)*
 
 *anonymous struct*
 
