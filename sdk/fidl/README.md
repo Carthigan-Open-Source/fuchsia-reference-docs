@@ -273,6 +273,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.peripheral/index">fuchsia.hardware.usb.peripheral</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.virtioconsole/index">fuchsia.hardware.virtioconsole</a></td>
     <td></td>
 </tr>
