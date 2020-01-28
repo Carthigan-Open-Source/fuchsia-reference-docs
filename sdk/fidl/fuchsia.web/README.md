@@ -37,7 +37,7 @@ service.</li>
 
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#155)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#159)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of
 <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
@@ -974,7 +974,7 @@ empty entry if no content is being displayed.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#178)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#182)*
 
 
 
@@ -1380,12 +1380,21 @@ https://w3c.github.io/webappsec-secure-contexts/ and
 https://www.w3.org/TR/powerful-features/#is-origin-trustworthy.
 Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>.</p>
 </td>
+        </tr><tr>
+            <td>10</td>
+            <td><code>cors_exempt_headers</code></td>
+            <td>
+                <code>vector&lt;vector&gt;</code>
+            </td>
+            <td><p>Specifies a set of header names for which <a href="https://www.w3.org/TR/cors/">Cross-Origin Resource Sharing
+(CORS)</a> checks should not be enforced.</p>
+</td>
         </tr></table>
 
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#181)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#185)*
 
 
 
@@ -1801,7 +1810,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#178)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#182)*
 
 
 <table>
