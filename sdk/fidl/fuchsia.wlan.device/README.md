@@ -124,154 +124,8 @@
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#113)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>resp</code></td>
-            <td>
-                <code><a class='link' href='#QueryResponse'>QueryResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#114)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#CreateIfaceRequest'>CreateIfaceRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#114)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>resp</code></td>
-            <td>
-                <code><a class='link' href='#CreateIfaceResponse'>CreateIfaceResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#115)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#DestroyIfaceRequest'>DestroyIfaceRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#115)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>resp</code></td>
-            <td>
-                <code><a class='link' href='#DestroyIfaceResponse'>DestroyIfaceResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#116)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#SetCountryRequest'>SetCountryRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#116)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#124)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Phy'>Phy</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### HtCapabilities {#HtCapabilities}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#31)*
-
-
 
 
 
@@ -326,8 +180,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>vht_capability_info</code></td>
@@ -351,8 +203,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>base_freq</code></td>
@@ -373,8 +223,6 @@
 
 ### BandInfo {#BandInfo}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#55)*
-
-
 
 
 
@@ -419,8 +267,6 @@
 
 ### PhyInfo {#PhyInfo}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#63)*
-
-
 
 
 
@@ -489,8 +335,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>status</code></td>
@@ -511,8 +355,6 @@
 
 ### CreateIfaceRequest {#CreateIfaceRequest}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#87)*
-
-
 
 
 
@@ -539,8 +381,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>status</code></td>
@@ -564,8 +404,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -582,8 +420,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>status</code></td>
@@ -597,8 +433,6 @@
 
 ### SetCountryRequest {#SetCountryRequest}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#108)*
-
-
 
 <p>The country code for a target WLAN PHY device.
 alpha2 is ISO 3166-1 code to indicate a country. eg. AF for Afghanistan.</p>

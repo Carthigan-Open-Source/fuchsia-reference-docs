@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>minimum_latency</code></td>
@@ -58,8 +56,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>success</code></td>
@@ -80,8 +76,6 @@
 
 ### FsMetrics {#FsMetrics}
 *Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-storage-metrics/storage-metrics.fidl#50)*
-
-
 
 
 

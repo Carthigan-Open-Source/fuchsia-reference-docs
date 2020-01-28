@@ -38,28 +38,8 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#11)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_AddChildDevice_Result'>TestDevice_AddChildDevice_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 

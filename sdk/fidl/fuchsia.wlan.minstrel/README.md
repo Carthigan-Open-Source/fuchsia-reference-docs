@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>peers</code></td>
@@ -27,8 +25,6 @@
 
 ### StatsEntry {#StatsEntry}
 *Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl#12)*
-
-
 
 
 
@@ -108,8 +104,6 @@
 
 ### Peer {#Peer}
 *Defined in [fuchsia.wlan.minstrel/wlan_minstrel.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.minstrel/wlan_minstrel.fidl#25)*
-
-
 
 
 

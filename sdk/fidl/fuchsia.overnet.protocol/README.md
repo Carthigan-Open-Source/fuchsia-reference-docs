@@ -40,46 +40,8 @@ This interface is additionally exported to the Overnet mesh.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#129)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>selector</code></td>
-            <td>
-                <code><a class='link' href='#ProbeSelector'>ProbeSelector</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#129)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ProbeResult'>ProbeResult</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### StreamId {#StreamId}
 *Defined in [fuchsia.overnet.protocol/labels.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#8)*
-
-
 
 <p>Identifies a single overnet stream between two processes on the Overnet mesh</p>
 
@@ -97,8 +59,6 @@ This interface is additionally exported to the Overnet mesh.</p>
 
 ### NodeId {#NodeId}
 *Defined in [fuchsia.overnet.protocol/labels.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#13)*
-
-
 
 <p>Address of a node on the overlay network.</p>
 
@@ -119,16 +79,12 @@ This interface is additionally exported to the Overnet mesh.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### UpdateLinkStatus {#UpdateLinkStatus}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#45)*
-
-
 
 <p>Update status of all links starting from a given node
 By bundling all link updates together, we guarantee:</p>
@@ -152,8 +108,6 @@ By bundling all link updates together, we guarantee:</p>
 
 ### ConnectToService {#ConnectToService}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#52)*
-
-
 
 <p>Create a new stream, labelled <code>stream_id</code>, to communicate with the
 advertised service <code>service_name</code>.</p>
@@ -189,8 +143,6 @@ advertised service <code>service_name</code>.</p>
 
 ### LinkStatus {#LinkStatus}
 *Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#80)*
-
-
 
 <p>Status packet for a single link. A link is a unidirectional connection between two peers,
 and is owned by the first peer. The target node is identified by <code>to</code>.</p>
@@ -229,8 +181,6 @@ links.</p>
 ### ZirconChannelMessage {#ZirconChannelMessage}
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#10)*
 
-
-
 <p>A single message proxied from a Zircon channel over an Overnet stream.</p>
 
 
@@ -257,8 +207,6 @@ links.</p>
 ### ChannelHandle {#ChannelHandle}
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#27)*
 
-
-
 <p>A proxied channel.</p>
 
 
@@ -277,8 +225,6 @@ The protocol over said stream will be a <code>ZirconChannel</code>.</p>
 
 ### SocketHandle {#SocketHandle}
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#34)*
-
-
 
 <p>A proxied socket.</p>
 

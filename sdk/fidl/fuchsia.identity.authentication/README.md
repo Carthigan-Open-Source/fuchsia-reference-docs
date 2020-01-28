@@ -85,8 +85,6 @@ against this enrollment.</p>
 ### Enrollment {#Enrollment}
 *Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#64)*
 
-
-
 <p>Enrollments allow some authentication mechanisms to produce authentication
 events. An enrollment must first be created in order to be authenticated
 against. Both creation and authentication may involve user interaction.
@@ -117,8 +115,6 @@ such as a fingerprint, a password or a security key.</p>
 ### PositiveEvent {#PositiveEvent}
 *Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#97)*
 
-
-
 <p>An authentication event is a statement which an authentication mechanism
 makes about the presence and/or engagement of an account owner, and thus
 affecting the entity's authentication state. The effect of an event depends
@@ -142,8 +138,6 @@ authentication state.</p>
 ### NegativeEvent {#NegativeEvent}
 *Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#109)*
 
-
-
 <p>A negative authentication event may contribute to a decrease in
 authentication state.</p>
 
@@ -162,8 +156,6 @@ authentication state.</p>
 
 ### AttemptedEvent {#AttemptedEvent}
 *Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#120)*
-
-
 
 <p>A attempted authentication event may contribute to an increase in
 authentication state if and only if the pre-key material is correct.
@@ -208,28 +200,8 @@ change in enrollment data is required.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#27)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>enrollments</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Enrollment'>Enrollment</a>&gt;[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### StorageUnlockMechanism_Authenticate_Response {#StorageUnlockMechanism_Authenticate_Response}
 *Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#28)*
-
-
 
 
 
@@ -244,28 +216,8 @@ change in enrollment data is required.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#28)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StorageUnlockMechanism_Authenticate_Result'>StorageUnlockMechanism_Authenticate_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### StorageUnlockMechanism_Enroll_Response {#StorageUnlockMechanism_Enroll_Response}
 *Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#38)*
-
-
 
 
 
@@ -281,24 +233,6 @@ change in enrollment data is required.</p>
             <td><code>prekey_material</code></td>
             <td>
                 <code><a class='link' href='#PrekeyMaterial'>PrekeyMaterial</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.identity.authentication/mechanisms.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/mechanisms.fidl#38)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StorageUnlockMechanism_Enroll_Result'>StorageUnlockMechanism_Enroll_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>

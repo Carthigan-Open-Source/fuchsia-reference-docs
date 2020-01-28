@@ -112,35 +112,8 @@ The caller should wait for the |FunctionsCleared| event.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#53)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>device_desc</code></td>
-            <td>
-                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>function_descriptors</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FunctionDescriptor'>FunctionDescriptor</a>&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_SetConfiguration_Response {#Device_SetConfiguration_Response}
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#55)*
-
-
 
 
 
@@ -148,46 +121,8 @@ The caller should wait for the |FunctionsCleared| event.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#55)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_SetConfiguration_Result'>Device_SetConfiguration_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#62)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>listener</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Events'>Events</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FunctionDescriptor {#FunctionDescriptor}
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#14)*
-
-
 
 
 
@@ -218,8 +153,6 @@ The caller should wait for the |FunctionsCleared| event.</p>
 
 ### DeviceDescriptor {#DeviceDescriptor}
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#22)*
-
-
 
 <p>The fields in DeviceDescriptor match those in usb_descriptor_t in the USB specification,
 except for the string fields.</p>

@@ -225,243 +225,8 @@ specified country.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#22)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#WlantapPhyConfig'>WlantapPhyConfig</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>proxy</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#WlantapPhy'>WlantapPhy</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#22)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#117)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>wlanmac_id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#WlanRxInfo'>WlanRxInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#119)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>wlanmac_id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>st</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#122)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>wlanmac_id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>txs</code></td>
-            <td>
-                <code><a class='link' href='#WlanTxStatus'>WlanTxStatus</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#128)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#TxArgs'>TxArgs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#132)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#WlanmacStartArgs'>WlanmacStartArgs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#134)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#SetChannelArgs'>SetChannelArgs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#137)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#ConfigureBssArgs'>ConfigureBssArgs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#142)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#SetKeyArgs'>SetKeyArgs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#149)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code><a class='link' href='#SetCountryArgs'>SetCountryArgs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### WlantapPhyConfig {#WlantapPhyConfig}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#12)*
-
-
 
 <p>Describes the capabilities of the fake wlantap-phy device to be created.</p>
 
@@ -493,8 +258,6 @@ specified country.</p>
 
 ### WlanRxInfo {#WlanRxInfo}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#28)*
-
-
 
 <p>Information pertaining to incoming packets. One WlanRxInfo is associated with each packet.
 You are encouraged to use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs
@@ -571,8 +334,6 @@ See wlan_rx_info_t for details about each field.</p>
 ### WlanTxInfo {#WlanTxInfo}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#43)*
 
-
-
 <p>Instruction from generic WLAN driver on how to send a packet. One WlanTxInfo per packet.
 These values are populated by the wlantap driver and should not be specified manually.
 See wlan_tx_info_t for details about each field.</p>
@@ -627,8 +388,6 @@ See wlan_tx_info_t for details about each field.</p>
 ### WlanTxPacket {#WlanTxPacket}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#54)*
 
-
-
 <p>An outgoing packet that is to be &quot;sent&quot; by the wlantap device. |data| contains the packet
 in its wire format.</p>
 
@@ -653,8 +412,6 @@ in its wire format.</p>
 
 ### WlanBssConfig {#WlanBssConfig}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#62)*
-
-
 
 <p>BSS that is to be configured, or &quot;remembered&quot;, by the wlantap device.
 These values are populated by the wlantap driver and should not be specified manually.
@@ -688,8 +445,6 @@ See wlan_bss_config_t for details about each field.</p>
 
 ### WlanKeyConfig {#WlanKeyConfig}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#71)*
-
-
 
 <p>Configuration pertaining to security keys, often used by RSN and other secure authentication.
 These values are populated by the wlantap driver and should not be specified manually.
@@ -752,8 +507,6 @@ See wlan_key_config_t for details about each field.</p>
 ### WlanTxStatusEntry {#WlanTxStatusEntry}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#84)*
 
-
-
 <p>One entry in a WlanTxStatus report, 1 report can contain up to 8 entries (see below).
 These values are populated by the wlantap driver and should not be specified manually.
 See wlan_tx_status_entry_t for details about each field.</p>
@@ -779,8 +532,6 @@ See wlan_tx_status_entry_t for details about each field.</p>
 
 ### WlanTxStatus {#WlanTxStatus}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#92)*
-
-
 
 <p>TX status report used by Minstrel rate selection algorithm. One report per packet.
 You are encouraged to use the default value in //src/connectivity/wlan/testing/hw-sim/src/lib.rs
@@ -815,8 +566,6 @@ See wlan_tx_status_t for details about each field.</p>
 ### SetCountryArgs {#SetCountryArgs}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#101)*
 
-
-
 <p>Country code the device is to switch to.
 These values are populated by the wlantap driver and should not be specified manually.
 See also phy.fidl SetCountryRequest/Response.</p>
@@ -835,8 +584,6 @@ See also phy.fidl SetCountryRequest/Response.</p>
 
 ### TxArgs {#TxArgs}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#152)*
-
-
 
 
 
@@ -863,8 +610,6 @@ See also phy.fidl SetCountryRequest/Response.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>wlanmac_id</code></td>
@@ -885,8 +630,6 @@ See also phy.fidl SetCountryRequest/Response.</p>
 
 ### ConfigureBssArgs {#ConfigureBssArgs}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#162)*
-
-
 
 
 
@@ -913,8 +656,6 @@ See also phy.fidl SetCountryRequest/Response.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>wlanmac_id</code></td>
@@ -935,8 +676,6 @@ See also phy.fidl SetCountryRequest/Response.</p>
 
 ### WlanmacStartArgs {#WlanmacStartArgs}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#172)*
-
-
 
 
 

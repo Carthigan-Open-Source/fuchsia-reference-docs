@@ -105,94 +105,13 @@ with UNSUPPORTED_OPERATION.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#22)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>lifetime</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Lifetime'>Lifetime</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>account_transfer</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AccountTransfer'>AccountTransfer</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#43)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>target_key</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#52)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>encrypted_account_data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### AccountTransfer_CompleteAccountTransfer_Response {#AccountTransfer_CompleteAccountTransfer_Response}
 *Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#53)*
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.identity.transfer/account_transfer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_transfer.fidl#53)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountTransfer_CompleteAccountTransfer_Result'>AccountTransfer_CompleteAccountTransfer_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 

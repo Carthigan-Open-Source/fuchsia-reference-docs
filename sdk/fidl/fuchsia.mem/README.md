@@ -10,8 +10,6 @@
 ### Buffer {#Buffer}
 *Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-mem/buffer.fidl#14)*
 
-
-
 <p>A buffer for data whose size is not necessarily a multiple of the page
 size.</p>
 <p>VMO objects have a physical size that is always a multiple of the page
@@ -46,8 +44,6 @@ the beginning of the VMO, use <code>Range</code> rather than buffer.</p>
 
 ### Range {#Range}
 *Defined in [fuchsia.mem/range.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-mem/range.fidl#8)*
-
-
 
 <p>A range of bytes within a VMO.</p>
 

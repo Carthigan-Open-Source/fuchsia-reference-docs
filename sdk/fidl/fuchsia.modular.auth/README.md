@@ -10,8 +10,6 @@
 ### Account {#Account}
 *Defined in [fuchsia.modular.auth/account.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.auth/account/account.fidl#11)*
 
-
-
 <p>Stores attributes related to an account that is exposed to base shell.
 A list of existing account(s) can be obtained via
 UserProvider.PreviousUsers() and a new account can be added via

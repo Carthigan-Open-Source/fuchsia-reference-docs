@@ -180,8 +180,6 @@ has completed.</p>
 ### StringMutation {#StringMutation}
 *Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#13)*
 
-
-
 <p>Configuration for string mutations.</p>
 
 
@@ -205,8 +203,6 @@ has completed.</p>
 
 ### WirelessMutation {#WirelessMutation}
 *Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#37)*
-
-
 
 <p>Configuration for wireless mutations.</p>
 
@@ -239,8 +235,6 @@ has completed.</p>
 ### TimeZoneMutation {#TimeZoneMutation}
 *Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#44)*
 
-
-
 <p>Configuration for time zone mutation.</p>
 
 
@@ -257,8 +251,6 @@ has completed.</p>
 
 ### LocalesMutation {#LocalesMutation}
 *Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#49)*
-
-
 
 <p>Mutation that replaces the existing list of locales with a new list.</p>
 
@@ -278,8 +270,6 @@ has completed.</p>
 ### HourCycleMutation {#HourCycleMutation}
 *Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#55)*
 
-
-
 <p>Mutation that changes the <code>HourCycle</code>.</p>
 
 
@@ -296,8 +286,6 @@ has completed.</p>
 
 ### TemperatureUnitMutation {#TemperatureUnitMutation}
 *Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#60)*
-
-
 
 <p>Mutation that changes the <code>TemperatureUnit</code>.</p>
 
@@ -318,8 +306,6 @@ has completed.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>view_holder_token</code></td>
@@ -331,218 +317,8 @@ has completed.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#37)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#SettingListener'>SettingListener</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#42)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#42)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>setting</code></td>
-            <td>
-                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#46)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#46)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#UpdateResponse'>UpdateResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#48)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mutation</code></td>
-            <td>
-                <code><a class='link' href='#Mutation'>Mutation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#48)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MutationResponse'>MutationResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#50)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mutation</code></td>
-            <td>
-                <code><a class='link' href='#Mutation'>Mutation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mutation_handles</code></td>
-            <td>
-                <code><a class='link' href='#MutationHandles'>MutationHandles</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#50)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MutationResponse'>MutationResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#56)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>object</code></td>
-            <td>
-                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### SettingsObject {#SettingsObject}
 *Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#13)*
-
-
 
 
 
@@ -569,8 +345,6 @@ has completed.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>return_code</code></td>
@@ -587,8 +361,6 @@ has completed.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>return_code</code></td>
@@ -602,8 +374,6 @@ has completed.</p>
 
 ### TimeZoneInfo {#TimeZoneInfo}
 *Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#48)*
-
-
 
 
 
@@ -630,8 +400,6 @@ To update the time zone, set this value.</p>
 
 ### TimeZone {#TimeZone}
 *Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#57)*
-
-
 
 
 
@@ -665,8 +433,6 @@ To update the time zone, set this value.</p>
 
 ### WirelessAccessPoint {#WirelessAccessPoint}
 *Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#114)*
-
-
 
 
 
@@ -707,8 +473,6 @@ To update the time zone, set this value.</p>
 
 ### WirelessNetwork {#WirelessNetwork}
 *Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#128)*
-
-
 
 
 
@@ -761,8 +525,6 @@ To update the time zone, set this value.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>wireless_networks</code></td>
@@ -780,8 +542,6 @@ To update the time zone, set this value.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>reachability</code></td>
@@ -796,8 +556,6 @@ To update the time zone, set this value.</p>
 
 ### IntlSettings {#IntlSettings}
 *Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#176)*
-
-
 
 <p>Collection of internationalization-related settings stored in Stash.</p>
 

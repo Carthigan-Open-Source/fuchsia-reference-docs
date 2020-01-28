@@ -152,28 +152,8 @@ with an error.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>view_ref</code></td>
-            <td>
-                <code><a class='link' href='#ViewRef'>ViewRef</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Focuser_RequestFocus_Response {#Focuser_RequestFocus_Response}
 *Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
-
-
 
 
 
@@ -181,46 +161,8 @@ with an error.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*Defined in [fuchsia.ui.views/focuser.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/focuser.fidl#37)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Focuser_RequestFocus_Result'>Focuser_RequestFocus_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*Defined in [fuchsia.ui.views/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view.fidl#96)*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>view_token</code></td>
-            <td>
-                <code><a class='link' href='#ViewToken'>ViewToken</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ViewRef {#ViewRef}
 *Defined in [fuchsia.ui.views/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view.fidl#120)*
-
-
 
 <p>A ViewRef is a handle to a kernel object which identifies a unique View
 across the system. Two ViewRefs to the same View have the same KOID.</p>
@@ -254,8 +196,6 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 ### ViewRefControl {#ViewRefControl}
 *Defined in [fuchsia.ui.views/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view.fidl#138)*
 
-
-
 <p>A ViewRefControl is the peer to a ViewRef. Their <code>reference</code>s are linked.</p>
 <p>Like ViewRef, a ViewRefControl is a typed handle to an eventpair.  Unlike
 ViewRef, a ViewRefControl's handle is unique. Scenic uses this property
@@ -284,8 +224,6 @@ is not created.</p>
 ### ViewHolderToken {#ViewHolderToken}
 *Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#14)*
 
-
-
 <p>Token that uniquely identifies an attachment point for a <code>View</code> in the
 global scene graph.  Each <code>ViewHolderToken</code> has exactly one corresponding
 <code>ViewToken</code>.</p>
@@ -307,8 +245,6 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 
 ### ViewToken {#ViewToken}
 *Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#25)*
-
-
 
 <p>Token that uniquely identifies a <code>View</code>, which is the root point for a
 subgraph in the global scene graph. Each <code>ViewToken</code> has exactly one

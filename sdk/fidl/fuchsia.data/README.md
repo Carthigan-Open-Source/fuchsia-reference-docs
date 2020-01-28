@@ -10,8 +10,6 @@
 ### Vector {#Vector}
 *Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#19)*
 
-
-
 <p>A vector is a sequence of values.</p>
 
 
@@ -28,8 +26,6 @@
 
 ### Dictionary {#Dictionary}
 *Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#25)*
-
-
 
 <p>A dictionary is a sequence of key/value pairs.
 Keys must be unique and sorted in lexicographically increasing order.</p>
@@ -48,8 +44,6 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 ### Entry {#Entry}
 *Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#30)*
-
-
 
 <p>A key/value pair in a <code>Dictionary</code>.</p>
 
