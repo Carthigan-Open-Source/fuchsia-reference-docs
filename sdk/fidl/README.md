@@ -277,6 +277,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.tee/index">fuchsia.hardware.tee</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.telephony.transport/index">fuchsia.hardware.telephony.transport</a></td>
     <td></td>
 </tr>
@@ -600,6 +604,14 @@
 </tr>
 <tr>
     <td><a href="fuchsia.sysmem/index">fuchsia.sysmem</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.tee/index">fuchsia.tee</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.tee.manager/index">fuchsia.tee.manager</a></td>
     <td></td>
 </tr>
 <tr>

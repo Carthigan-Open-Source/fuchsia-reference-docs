@@ -133,6 +133,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.skipblock
 - title: fuchsia.hardware.spi
   path: /reference/fidl/fuchsia.hardware.spi
+- title: fuchsia.hardware.tee
+  path: /reference/fidl/fuchsia.hardware.tee
 - title: fuchsia.hardware.telephony.transport
   path: /reference/fidl/fuchsia.hardware.telephony.transport
 - title: fuchsia.hardware.usb.peripheral
@@ -291,6 +293,10 @@ toc:
   path: /reference/fidl/fuchsia.sysinfo
 - title: fuchsia.sysmem
   path: /reference/fidl/fuchsia.sysmem
+- title: fuchsia.tee
+  path: /reference/fidl/fuchsia.tee
+- title: fuchsia.tee.manager
+  path: /reference/fidl/fuchsia.tee.manager
 - title: fuchsia.telephony.snoop
   path: /reference/fidl/fuchsia.telephony.snoop
 - title: fuchsia.test
