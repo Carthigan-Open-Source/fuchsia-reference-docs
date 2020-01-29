@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Profile {#Profile}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#25)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#56)*
 
 <p>Profile provides Bluetooth services a way to register a service definition,
 making that service discoverable by remote peers.  Registered services will receive
@@ -22,6 +22,8 @@ The <code>security_level</code> provided here will be required before a connecti
 established.
 If <code>devices</code> is true, connections to the service's channels will create a
 device instead of producing an OnConnected event.
+<code>parameters</code> indicates what channel parameters the host should
+attempt to negotiate on behalf of the profile when a channel for this service is created.
 Returns <code>status</code> for success or error.
 If successful, a unique <code>service_id</code> is returned to identify this service.</p>
 
@@ -39,9 +41,9 @@ If successful, a unique <code>service_id</code> is returned to identify this ser
                 <code><a class='link' href='#SecurityLevel'>SecurityLevel</a></code>
             </td>
         </tr><tr>
-            <td><code>devices</code></td>
+            <td><code>parameters</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#ChannelParameters'>ChannelParameters</a></code>
             </td>
         </tr></table>
 
@@ -107,10 +109,10 @@ relevant profile specification documents.</p>
 ### ConnectL2cap {#ConnectL2cap}
 
 <p>Connect a channel to the connected remote device <code>peer_id</code> using the
-protocol and channel listed. For L2CAP, dynamic PSMs can be specified.
+protocol and desired channel <code>parameters</code> listed. For L2CAP, dynamic PSMs can be specified.
 See the defined PSMs in <code>service.fidl</code>
 Returns the channel after it has been connected. <code>status</code> will indicate
-an error if the channel could not be connected.</p>
+an error if the channel could not be connected, in which case <code>channel</code> will be empty.</p>
 
 #### Request
 <table>
@@ -118,12 +120,17 @@ an error if the channel could not be connected.</p>
     <tr>
             <td><code>peer_id</code></td>
             <td>
-                <code>string</code>
+                <code>string[16]</code>
             </td>
         </tr><tr>
             <td><code>psm</code></td>
             <td>
                 <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#ChannelParameters'>ChannelParameters</a></code>
             </td>
         </tr></table>
 
@@ -139,7 +146,7 @@ an error if the channel could not be connected.</p>
         </tr><tr>
             <td><code>channel</code></td>
             <td>
-                <code>handle&lt;socket&gt;?</code>
+                <code><a class='link' href='#Channel'>Channel</a></code>
             </td>
         </tr></table>
 
@@ -147,9 +154,9 @@ an error if the channel could not be connected.</p>
 
 <p>Produced when a protocol channel is connected for this profile.
 <code>channel</code> contains the channel connected to, and information about the
-protocol is provided in <code>protocol</code>. All protocols supported internally will
-be handled, for example an RFCOMM socket will be provided instead of an
-L2CAP socket if the services protocol descriptor includes it.</p>
+protocol is provided in <code>protocol</code>. All protocols supported internally will be handled, for
+example an RFCOMM socket will be provided instead of an L2CAP socket if the services protocol
+descriptor includes it.</p>
 
 
 
@@ -169,7 +176,7 @@ L2CAP socket if the services protocol descriptor includes it.</p>
         </tr><tr>
             <td><code>channel</code></td>
             <td>
-                <code>handle&lt;socket&gt;</code>
+                <code><a class='link' href='#Channel'>Channel</a></code>
             </td>
         </tr><tr>
             <td><code>protocol</code></td>
@@ -462,6 +469,29 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### ChannelMode {#ChannelMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#24)*
+
+<p>Used to specify preferred and accepted L2CAP channel modes.
+If the peer rejects a non-BASIC mode, the Bluetooth system will attempt to
+open the channel in BASIC mode instead.
+For a description of each mode, see Core Spec v5.2, Volume 3, Part A, Sec 2.4,
+&quot;Modes of Operation&quot;.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>BASIC</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ENHANCED_RETRANSMISSION</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### DataElementType {#DataElementType}
 Type: <code>uint32</code>
 
@@ -739,6 +769,75 @@ Video Distribution Profile (VDP)</p>
         </tr></table>
 
 
+
+## **TABLES**
+
+### ChannelParameters {#ChannelParameters}
+
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#30)*
+
+<p>Used to specify preferred L2CAP channel parameters.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>channel_mode</code></td>
+            <td>
+                <code><a class='link' href='#ChannelMode'>ChannelMode</a></code>
+            </td>
+            <td><p>Optional. If not provided, BASIC will be used.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>max_rx_sdu_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Maximum SDU size this profile is capable of accepting. Must be &gt;= 48.
+Optional. If not provided, the size will be determined by the Bluetooth system.
+No guarantees are given regarding the size selected.</p>
+</td>
+        </tr></table>
+
+### Channel {#Channel}
+
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#41)*
+
+<p>Used to return an opened channel. If there was an error in opening the channel,
+<code>Channel</code> will be empty. Otherwise, all fields will be present.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td><p>Socket interface for sending/receiving SDUs on the channel.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>channel_mode</code></td>
+            <td>
+                <code><a class='link' href='#ChannelMode'>ChannelMode</a></code>
+            </td>
+            <td><p>Channel mode accepted by the peer.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>max_tx_sdu_size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Maximum SDU size the peer is capable of accepting.</p>
+</td>
+        </tr></table>
 
 
 
