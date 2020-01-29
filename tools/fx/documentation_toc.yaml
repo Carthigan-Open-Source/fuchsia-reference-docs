@@ -1,0 +1,7 @@
+toc:
+- title: "helpdoc"
+  path: /reference/tools/fx/cmd/helpdoc.md
+- title: "fidldoc"
+  path: /reference/tools/fx/cmd/fidldoc.md
+- title: "rustdoc"
+  path: /reference/tools/fx/cmd/rustdoc.md

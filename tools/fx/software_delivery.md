@@ -1,0 +1,17 @@
+# Software delivery fx subcommands
+
+Command | Description
+------- | -----------
+[add-update-source](cmd/add-update-source.md) | register dev host as target's update source
+[build-push](cmd/build-push.md) | build Fuchsia and push to device
+[mkzedboot](cmd/mkzedboot.md) | make a zedboot USB key
+[netboot](cmd/netboot.md) | run bootserver for netbooting
+[ota](cmd/ota.md) | perform a system OTA on a connected device
+[pave](cmd/pave.md) | run bootserver for paving
+[pave-zedboot](cmd/pave-zedboot.md) | run bootserver for paving zedboot
+[push-package](cmd/push-package.md) | push packages to a device
+[serve](cmd/serve.md) | start `pave` and `serve-updates` in a single command
+[serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device
+[update](cmd/update.md) | perform a full update of a target system
+[delta](cmd/delta.md) | compare all built Fuchsia packages with a prior package snapshot
+[save-package-stats](cmd/save-package-stats.md) | take a snapshot of all built Fuchsia packages

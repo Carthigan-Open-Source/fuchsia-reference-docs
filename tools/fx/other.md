@@ -1,0 +1,29 @@
+# Other fx subcommands
+
+Command | Description
+------- | -----------
+[exec](cmd/exec.md) | read the current build config, then exec
+[list-usb-disks](cmd/list-usb-disks.md) | list attached usb disks
+[metrics](cmd/metrics.md) | manage collection of metrics in fx tools
+[multi](cmd/multi.md) | Run an `fx` command across multiple build directories.
+[self-test](cmd/self-test.md) | run tests of fx and subcommands
+[setup-macos](cmd/setup-macos.md) | register Zircon tools at MacOS Application Firewall
+[setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
+[status](cmd/status.md) | print relevant information about the developer setup
+[vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
+[bt-snoop-from-bugreport](cmd/bt-snoop-from-bugreport.md) | extract a snoop log from a bugreport as pcap formatted data
+[component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
+[exec-host-tests](cmd/exec-host-tests.md) | 
+[fidltags](cmd/fidltags.md) | generate tags for .fidl files
+[gce](cmd/gce.md) | Google Compute Engine commands
+[gen-cargo](cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
+[init-partition-tables](cmd/init-partition-tables.md) | run bootserver for initializing partition tables
+[make-fuchsia-vol](cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
+[qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | Generate CIPD files to download the current QEMU package.
+[roll-compiler](cmd/roll-compiler.md) | 
+[rustdoc](cmd/rustdoc.md) | Runs a Rust helper script inside the fx environment
+[rustfmt](cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
+[set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
+[setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
+[update-rustc-crate-map](cmd/update-rustc-crate-map.md) | Runs a Rust helper script inside the fx environment
+[zedmon](cmd/zedmon.md) | run zedmon client

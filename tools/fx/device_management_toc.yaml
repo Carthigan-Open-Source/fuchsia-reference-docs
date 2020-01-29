@@ -1,0 +1,25 @@
+toc:
+- title: "DEPRECATED! aemu"
+  path: /reference/tools/fx/cmd/aemu.md
+- title: "cp"
+  path: /reference/tools/fx/cmd/cp.md
+- title: "flash"
+  path: /reference/tools/fx/cmd/flash.md
+- title: "reboot"
+  path: /reference/tools/fx/cmd/reboot.md
+- title: "scp"
+  path: /reference/tools/fx/cmd/scp.md
+- title: "serial"
+  path: /reference/tools/fx/cmd/serial.md
+- title: "sftp"
+  path: /reference/tools/fx/cmd/sftp.md
+- title: "shell"
+  path: /reference/tools/fx/cmd/shell.md
+- title: "ssh"
+  path: /reference/tools/fx/cmd/ssh.md
+- title: "wait"
+  path: /reference/tools/fx/cmd/wait.md
+- title: "screenshot"
+  path: /reference/tools/fx/cmd/screenshot.md
+- title: "set-clock"
+  path: /reference/tools/fx/cmd/set-clock.md

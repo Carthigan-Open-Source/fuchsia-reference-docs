@@ -1,0 +1,34 @@
+# Run, inspect and debug fx subcommands
+
+Command | Description
+------- | -----------
+[emu](cmd/emu.md) | start fuchsia in an emulator
+[fdt](cmd/fdt.md) | run fuchsia devtools
+[klog](cmd/klog.md) | listen for kernel logs.
+[log](cmd/log.md) | listen for logs.
+[qemu](cmd/qemu.md) | start fuchsia in qemu with a FVM disk
+[run](cmd/run.md) | DEPRECATED! deprecated: use fx emu / fx qemu instead
+[run-host-tests](cmd/run-host-tests.md) | build and run tests on host
+[run-netboot](cmd/run-netboot.md) | start fuchsia in qemu via netboot
+[run-test](cmd/run-test.md) | build a test package and run on target.
+[run-test-component](cmd/run-test-component.md) | DEPRECATED! build a test package and run on target.
+[symbolize](cmd/symbolize.md) | symbolize backtraces and program locations provided as input on stdin
+[syslog](cmd/syslog.md) | DEPRECATED! [deprecated] alias for fx log
+[test](cmd/test.md) | [EXPERIMENTAL] Entry point for all Fuchsia tests (host and target)
+[zxdb](cmd/zxdb.md) | Fuchsia native debugger
+[blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
+[bugreport](cmd/bugreport.md) | Obtain and parse a bugreport from a connected target.
+[component-graph](cmd/component-graph.md) | start component graph server to map component topology
+[dart-remote-test](cmd/dart-remote-test.md) | runs a single remote test target through //scripts/run-dart-action.py
+[dart-tunnel](cmd/dart-tunnel.md) | forward local ports to Dart VMs on the device.
+[debug](cmd/debug.md) | run the debug agent on target and connect to it with zxdb
+[fidlcat](cmd/fidlcat.md) | run fidlcat on given target.
+[flutter-attach](cmd/flutter-attach.md) | attach to a running flutter module to enable hot reload and debugging
+[fuzz](cmd/fuzz.md) | run a fuzz test on target a device
+[iquery](cmd/iquery.md) | generate a report with component exposed data
+[overnet](cmd/overnet.md) | start an overnet host-pipe to target device
+[run-dart-action](cmd/run-dart-action.md) | Run Dart actions (analysis, test, target-test)
+[run-e2e-tests](cmd/run-e2e-tests.md) | run e2e tests
+[run-recovery](cmd/run-recovery.md) | start Fuchsia System Recovery in qemu
+[sniff](cmd/sniff.md) | packet capture and display tool
+[triage](cmd/triage.md) | generate a report of error conditions

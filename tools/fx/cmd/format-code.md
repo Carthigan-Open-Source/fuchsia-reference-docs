@@ -1,0 +1,28 @@
+# fx format-code
+
+runs source formatters on modified files
+
+```none
+Usage: fx format-code
+          [--dry-run] [--verbose] [--all]
+          [--files=FILES,[FILES ...]]
+          [--target=GN_TARGET]
+          [--git] [-- PATTERN]
+
+  --dry-run Stops the program short of running the formatters
+  --all     Formats all code in the git repo under the current working
+            directory.
+  --files   Allows the user to specify files.  Files are comma separated.
+            Globs are dealt with by bash; fx format-code "--files=foo/*" will
+            work as expected.
+  --target  Allows the user to specify a gn target.
+  --git     The default; it uses `git diff` against the newest parent
+            commit in the upstream branch (or against HEAD if no such commit
+            is found).  Files that are locally modified, staged or touched by
+            any commits introduced on the local branch are formatted.
+   -- PATTERN
+            For --all or --git, passes along -- PATTERN to `git ls-files`
+            to filter what files are affected.
+```
+
+[format-code source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/format-code)
