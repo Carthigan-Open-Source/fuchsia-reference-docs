@@ -160,56 +160,56 @@ except for the string fields.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bcdUSB</code></td>
+            <td><code>bcd_usb</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bDeviceClass</code></td>
+            <td><code>b_device_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bDeviceSubClass</code></td>
+            <td><code>b_device_sub_class</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bDeviceProtocol</code></td>
+            <td><code>b_device_protocol</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bMaxPacketSize0</code></td>
+            <td><code>b_max_packet_size0</code></td>
             <td>
                 <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>idVendor</code></td>
+            <td><code>id_vendor</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>idProduct</code></td>
+            <td><code>id_product</code></td>
             <td>
                 <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bcdDevice</code></td>
+            <td><code>bcd_device</code></td>
             <td>
                 <code>uint16</code>
             </td>
@@ -237,7 +237,7 @@ except for the string fields.</p>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bNumConfigurations</code></td>
+            <td><code>b_num_configurations</code></td>
             <td>
                 <code>uint8</code>
             </td>
