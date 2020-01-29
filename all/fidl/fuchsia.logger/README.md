@@ -116,114 +116,8 @@
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code><a class='link' href='#LogListener'>LogListener</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code><a class='link' href='#LogListener'>LogListener</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>log</code></td>
-            <td>
-                <code><a class='link' href='#LogMessage'>LogMessage</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>log</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#LogMessage'>LogMessage</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### LogFilterOptions {#LogFilterOptions}
 *Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#23)*
-
-
 
 
 
@@ -282,8 +176,6 @@
 
 ### LogMessage {#LogMessage}
 *Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#52)*
-
-
 
 
 

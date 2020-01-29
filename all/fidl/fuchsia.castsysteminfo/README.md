@@ -36,9 +36,7 @@ available at startup.</p>
 ## **STRUCTS**
 
 ### Provider_GetSystemInfo_Response {#Provider_GetSystemInfo_Response}
-*generated*
-
-
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl#35)*
 
 
 
@@ -47,24 +45,6 @@ available at startup.</p>
             <td><code>systemInfo</code></td>
             <td>
                 <code><a class='link' href='#SystemInfo'>SystemInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_GetSystemInfo_Result'>Provider_GetSystemInfo_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -139,7 +119,7 @@ the command is accepted and consumed by the device.</p>
 ## **UNIONS**
 
 ### Provider_GetSystemInfo_Result {#Provider_GetSystemInfo_Result}
-*generated*
+*Defined in [fuchsia.castsysteminfo/cast_system_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsysteminfo/cast_system_info.fidl#35)*
 
 
 <table>

@@ -53,8 +53,6 @@ override it and apply additional customizations.</p>
 ### LocaleId {#LocaleId}
 *Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#18)*
 
-
-
 <p>Typed identifier for a single Locale, which is a set of internationalization-related properties.</p>
 <p>Most APIs that consume locales will probably want to accept a vector of locales to account for
 priority.</p>
@@ -87,8 +85,6 @@ Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday<
 ### CalendarId {#CalendarId}
 *Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#39)*
 
-
-
 <p>Typed identifier for a single calendar system. Currently consists only of a calendar ID.</p>
 
 
@@ -112,8 +108,6 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
 ### TimeZoneId {#TimeZoneId}
 *Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#54)*
 
-
-
 <p>Typed identifier for a time zone.</p>
 
 
@@ -125,24 +119,6 @@ https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
             </td>
             <td><p>Time zone ID from tzdata, e.g. &quot;America/New_York&quot;. See https://www.iana.org/time-zones.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>profile</code></td>
-            <td>
-                <code><a class='link' href='#Profile'>Profile</a></code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>

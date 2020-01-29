@@ -37,31 +37,6 @@ The device opened will be /dev/class/camera/camera_id</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>camera_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>image_pipe</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe'>ImagePipe</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 

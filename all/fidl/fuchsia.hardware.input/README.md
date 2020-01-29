@@ -185,9 +185,43 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             </td>
         </tr></table>
 
-### GetReports {#GetReports}
+### ReadReport {#ReadReport}
 
-<p>Receive up to MAX_REPORT_DATA bytes of reports that have been sent from a device.
+<p>Read one report out of the report FIFO. Only a single report will be
+returned in this API. <code>time</code> is the time the report was created, from
+the view of the monotonic clock.
+If status is ZX_ERR_SHOULD_WAIT the client can wait on the event
+from <code>GetReportsEvent</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr><tr>
+            <td><code>time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
+
+### ReadReports {#ReadReports}
+
+<p>Read up to MAX_REPORT_DATA bytes of reports that have been sent from a device.
 This is the interface that is supposed to be used for continuous polling.
 Multiple reports can be returned from this API at a time, it is up to the client
 to do the parsing of the reports with the correct sizes and offset.
@@ -246,7 +280,8 @@ the client wishes to know if there are reports in the FIFO.</p>
 
 ### GetReport {#GetReport}
 
-<p>Get a single report of the given (type, id) pair.  This interface is not intended
+<p>Send a request to the hardware for a given report described by type and id.
+Returns the hardware's response. This interface is not intended
 to be used for continuous polling of the reports.</p>
 
 #### Request
@@ -335,354 +370,8 @@ to be used for continuous polling of the reports.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#BootProtocol'>BootProtocol</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ids</code></td>
-            <td>
-                <code><a class='link' href='#DeviceIds'>DeviceIds</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>desc</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ids</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[256]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ReportType'>ReportType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ReportId'>ReportId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ReportType'>ReportType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ReportId'>ReportId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ReportType'>ReportType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ReportId'>ReportId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix24 {#SomeLongAnonymousPrefix24}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DeviceIds {#DeviceIds}
 *Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-input/input.fidl#33)*
-
-
 
 <p>DeviceIds lets a clients determine the vendor and product id for a device.
 If the device is real HID device, then the id information

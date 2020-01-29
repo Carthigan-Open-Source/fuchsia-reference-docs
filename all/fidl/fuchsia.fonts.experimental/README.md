@@ -137,28 +137,8 @@ results remain.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Provider_GetTypefaceById_Response {#Provider_GetTypefaceById_Response}
-*generated*
-
-
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#35)*
 
 
 
@@ -173,53 +153,8 @@ results remain.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_GetTypefaceById_Result'>Provider_GetTypefaceById_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#ListTypefacesRequest'>ListTypefacesRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ListTypefacesIterator'>ListTypefacesIterator</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Provider_ListTypefaces_Response {#Provider_ListTypefaces_Response}
-*generated*
-
-
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#42)*
 
 
 
@@ -227,82 +162,8 @@ results remain.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_ListTypefaces_Result'>Provider_ListTypefaces_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>family</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Provider_GetTypefacesByFamily_Response {#Provider_GetTypefacesByFamily_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TypefaceInfoResponse'>TypefaceInfoResponse</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_GetTypefacesByFamily_Result'>Provider_GetTypefacesByFamily_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#54)*
 
 
 
@@ -319,8 +180,6 @@ results remain.</p>
 
 ### SlantRange {#SlantRange}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#109)*
-
-
 
 <p>Represents a range of acceptable <code>Slant</code>s. Both bounds are inclusive.</p>
 
@@ -346,8 +205,6 @@ results remain.</p>
 ### WeightRange {#WeightRange}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#115)*
 
-
-
 <p>Represents a range of acceptable <code>Weight</code>s. Both bounds are inclusive.</p>
 
 
@@ -371,8 +228,6 @@ results remain.</p>
 
 ### WidthRange {#WidthRange}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#121)*
-
-
 
 <p>Represents a range of acceptable <code>Width</code>s. Both bounds are inclusive.</p>
 
@@ -588,7 +443,7 @@ with <code>asset_id</code> to directly request this font.</p>
 ## **UNIONS**
 
 ### Provider_GetTypefaceById_Result {#Provider_GetTypefaceById_Result}
-*generated*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#35)*
 
 
 <table>
@@ -607,7 +462,7 @@ with <code>asset_id</code> to directly request this font.</p>
         </tr></table>
 
 ### Provider_ListTypefaces_Result {#Provider_ListTypefaces_Result}
-*generated*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#42)*
 
 
 <table>
@@ -626,7 +481,7 @@ with <code>asset_id</code> to directly request this font.</p>
         </tr></table>
 
 ### Provider_GetTypefacesByFamily_Result {#Provider_GetTypefacesByFamily_Result}
-*generated*
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#54)*
 
 
 <table>

@@ -307,57 +307,17 @@ May be called multiple times.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>allocation</code></td>
-            <td>
-                <code><a class='link' href='#Allocation'>Allocation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_Initialize_Result'>Controller_Initialize_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Controller_Terminate_Response {#Controller_Terminate_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
 
 
 
@@ -365,100 +325,8 @@ May be called multiple times.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_Terminate_Result'>Controller_Terminate_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>allocation</code></td>
-            <td>
-                <code><a class='link' href='#Allocation'>Allocation</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#BufferConfig'>BufferConfig</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Controller_AllocateBuffer_Response {#Controller_AllocateBuffer_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_AllocateBuffer_Result'>Controller_AllocateBuffer_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
 
 
 
@@ -467,13 +335,6 @@ May be called multiple times.</p>
             <td><code>descriptor</code></td>
             <td>
                 <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>thread</code></td>
-            <td>
-                <code>handle&lt;thread&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -481,225 +342,25 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_AssignThreadBuffer_Response {#Controller_AssignThreadBuffer_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_AssignThreadBuffer_Result'>Controller_AssignThreadBuffer_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>thread</code></td>
-            <td>
-                <code>handle&lt;thread&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Controller_ReleaseThreadBuffer_Response {#Controller_ReleaseThreadBuffer_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_ReleaseThreadBuffer_Result'>Controller_ReleaseThreadBuffer_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#BufferConfig'>BufferConfig</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#BufferState'>BufferState</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>chunk_num</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#BufferDescriptor'>BufferDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Allocation {#Allocation}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#27)*
-
-
 
 <p>The allocation configuration of a trace.</p>
 
@@ -725,8 +386,6 @@ May be called multiple times.</p>
 ### AddressRange {#AddressRange}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#40)*
 
-
-
 <p>An address range, as [start,end].</p>
 
 
@@ -750,8 +409,6 @@ May be called multiple times.</p>
 
 ### BufferConfig {#BufferConfig}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#46)*
-
-
 
 <p>A buffer's configuration.</p>
 
@@ -823,8 +480,6 @@ so spell these out individually</p>
 ### BufferState {#BufferState}
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#73)*
 
-
-
 <p>A buffer's runtime state.</p>
 
 
@@ -873,7 +528,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Controller_Initialize_Result {#Controller_Initialize_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
 
 
 <table>
@@ -892,7 +547,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_Terminate_Result {#Controller_Terminate_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
 
 
 <table>
@@ -911,7 +566,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AllocateBuffer_Result {#Controller_AllocateBuffer_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
 
 
 <table>
@@ -930,7 +585,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AssignThreadBuffer_Result {#Controller_AssignThreadBuffer_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
 
 
 <table>
@@ -949,7 +604,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_ReleaseThreadBuffer_Result {#Controller_ReleaseThreadBuffer_Result}
-*generated*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
 
 
 <table>

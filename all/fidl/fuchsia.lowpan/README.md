@@ -828,8 +828,6 @@ for the device is returned.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>identity</code></td>
@@ -893,8 +891,6 @@ flags associated with this beacon, like
 
 ### ChannelInfo {#ChannelInfo}
 *Defined in [fuchsia.lowpan/channel_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/channel_info.fidl#7)*
-
-
 
 
 
@@ -990,28 +986,8 @@ to be used.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='#ProvisioningParams'>ProvisioningParams</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_Provision_Response {#Device_Provision_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#23)*
 
 
 
@@ -1019,46 +995,8 @@ to be used.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_Provision_Result'>Device_Provision_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_GetSupportedNetworkTypes_Response {#Device_GetSupportedNetworkTypes_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#66)*
 
 
 
@@ -1073,28 +1011,8 @@ to be used.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetSupportedNetworkTypes_Result'>Device_GetSupportedNetworkTypes_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_GetSupportedChannels_Response {#Device_GetSupportedChannels_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#74)*
 
 
 
@@ -1109,197 +1027,17 @@ to be used.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetSupportedChannels_Result'>Device_GetSupportedChannels_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>observer</code></td>
-            <td>
-                <code><a class='link' href='#DeviceObserver'>DeviceObserver</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>role</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>role</code></td>
-            <td>
-                <code><a class='link' href='#Role'>Role</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>is_enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>is_provisioned</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='#ProvisioningParams'>ProvisioningParams</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>progress</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ProvisioningProgress'>ProvisioningProgress</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DeviceExtra_Form_Response {#DeviceExtra_Form_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#113)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DeviceExtra_Form_Result'>DeviceExtra_Form_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='#ProvisioningParams'>ProvisioningParams</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>progress</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ProvisioningProgress'>ProvisioningProgress</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### DeviceExtra_Join_Response {#DeviceExtra_Join_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#130)*
 
 
 
@@ -1307,28 +1045,8 @@ to be used.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DeviceExtra_Join_Result'>DeviceExtra_Join_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DeviceExtra_GetCredential_Response {#DeviceExtra_GetCredential_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#134)*
 
 
 
@@ -1343,100 +1061,8 @@ to be used.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DeviceExtra_GetCredential_Result'>DeviceExtra_GetCredential_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>scanner</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#NetworkScanner'>NetworkScanner</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>scanner</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EnergyScanner'>EnergyScanner</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>observer</code></td>
-            <td>
-                <code><a class='link' href='#DeviceExtraObserver'>DeviceExtraObserver</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>identity</code></td>
-            <td>
-                <code><a class='link' href='#Identity'>Identity</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### EnergyScanResult {#EnergyScanResult}
 *Defined in [fuchsia.lowpan/energy_scan_result.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scan_result.fidl#8)*
-
-
 
 <p>Describes the result from one channel of an energy scan.</p>
 
@@ -1467,9 +1093,7 @@ to be used.</p>
 </table>
 
 ### EnergyScanResultStream_Next_Response {#EnergyScanResultStream_Next_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#12)*
 
 
 
@@ -1484,100 +1108,8 @@ to be used.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#EnergyScanResultStream_Next_Result'>EnergyScanResultStream_Next_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>channel_indexes</code></td>
-            <td>
-                <code>vector&lt;uint16&gt;[100]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix28 {#SomeLongAnonymousPrefix28}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>channel_indexes</code></td>
-            <td>
-                <code>vector&lt;uint16&gt;[100]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix29 {#SomeLongAnonymousPrefix29}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ms</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix30 {#SomeLongAnonymousPrefix30}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>stream</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EnergyScanResultStream'>EnergyScanResultStream</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### BeaconInfoStream_Next_Response {#BeaconInfoStream_Next_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#12)*
 
 
 
@@ -1592,118 +1124,8 @@ to be used.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix32 {#SomeLongAnonymousPrefix32}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BeaconInfoStream_Next_Result'>BeaconInfoStream_Next_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix33 {#SomeLongAnonymousPrefix33}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>channel_indexes</code></td>
-            <td>
-                <code>vector&lt;uint16&gt;[100]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix35 {#SomeLongAnonymousPrefix35}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>channel_indexes</code></td>
-            <td>
-                <code>vector&lt;uint16&gt;[100]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix36 {#SomeLongAnonymousPrefix36}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>power</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix38 {#SomeLongAnonymousPrefix38}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>tx_power</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix39 {#SomeLongAnonymousPrefix39}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>stream</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#BeaconInfoStream'>BeaconInfoStream</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ProvisioningParams {#ProvisioningParams}
 *Defined in [fuchsia.lowpan/provisioning_params.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/provisioning_params.fidl#7)*
-
-
 
 
 
@@ -1728,71 +1150,8 @@ the network.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix40 {#SomeLongAnonymousPrefix40}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#ProvisionError'>ProvisionError</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix41 {#SomeLongAnonymousPrefix41}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>identity</code></td>
-            <td>
-                <code><a class='link' href='#Identity'>Identity</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix42 {#SomeLongAnonymousPrefix42}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>device</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### LowpanLookup_Lookup_Response {#LowpanLookup_Lookup_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#45)*
 
 
 
@@ -1800,107 +1159,8 @@ the network.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix43 {#SomeLongAnonymousPrefix43}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#LowpanLookup_Lookup_Result'>LowpanLookup_Lookup_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix45 {#SomeLongAnonymousPrefix45}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>device_names</code></td>
-            <td>
-                <code>vector&lt;string&gt;[8]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix46 {#SomeLongAnonymousPrefix46}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix47 {#SomeLongAnonymousPrefix47}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix48 {#SomeLongAnonymousPrefix48}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='#Device'>Device</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### LowpanRegistry_Register_Response {#LowpanRegistry_Register_Response}
-*generated*
-
-
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#63)*
 
 
 
@@ -1909,24 +1169,6 @@ the network.</p>
             <td><code>name</code></td>
             <td>
                 <code><a class='link' href='#interface_name'>interface_name</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix49 {#SomeLongAnonymousPrefix49}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#LowpanRegistry_Register_Result'>LowpanRegistry_Register_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2291,7 +1533,7 @@ This field is optional when joining, forming, or provisioning.</p>
 ## **UNIONS**
 
 ### Device_Provision_Result {#Device_Provision_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#23)*
 
 
 <table>
@@ -2310,7 +1552,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### Device_GetSupportedNetworkTypes_Result {#Device_GetSupportedNetworkTypes_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#66)*
 
 
 <table>
@@ -2329,7 +1571,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### Device_GetSupportedChannels_Result {#Device_GetSupportedChannels_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#74)*
 
 
 <table>
@@ -2348,7 +1590,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### DeviceExtra_Form_Result {#DeviceExtra_Form_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#113)*
 
 
 <table>
@@ -2367,7 +1609,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### DeviceExtra_Join_Result {#DeviceExtra_Join_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#130)*
 
 
 <table>
@@ -2386,7 +1628,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### DeviceExtra_GetCredential_Result {#DeviceExtra_GetCredential_Result}
-*generated*
+*Defined in [fuchsia.lowpan/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/device.fidl#134)*
 
 
 <table>
@@ -2405,7 +1647,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### EnergyScanResultStream_Next_Result {#EnergyScanResultStream_Next_Result}
-*generated*
+*Defined in [fuchsia.lowpan/energy_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/energy_scanner.fidl#12)*
 
 
 <table>
@@ -2424,7 +1666,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### BeaconInfoStream_Next_Result {#BeaconInfoStream_Next_Result}
-*generated*
+*Defined in [fuchsia.lowpan/network_scanner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/network_scanner.fidl#12)*
 
 
 <table>
@@ -2443,7 +1685,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### LowpanLookup_Lookup_Result {#LowpanLookup_Lookup_Result}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#45)*
 
 
 <table>
@@ -2462,7 +1704,7 @@ This field is optional when joining, forming, or provisioning.</p>
         </tr></table>
 
 ### LowpanRegistry_Register_Result {#LowpanRegistry_Register_Result}
-*generated*
+*Defined in [fuchsia.lowpan/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/service.fidl#63)*
 
 
 <table>

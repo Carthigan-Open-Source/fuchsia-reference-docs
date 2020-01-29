@@ -253,76 +253,13 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_Rx_Response {#Device_Rx_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_Rx_Result'>Device_Rx_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
             <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;</code>
@@ -333,265 +270,43 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 </table>
 
 ### Device_Tx_Response {#Device_Tx_Response}
-*generated*
-
-
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_Tx_Result'>Device_Tx_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#Info'>Info</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>up</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>up</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>up</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Device_Enable_Response {#Device_Enable_Response}
-*generated*
-
-
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_Enable_Result'>Device_Enable_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>instance</code></td>
-            <td>
-                <code><a class='link' href='#Device'>Device</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>instance</code></td>
-            <td>
-                <code><a class='link' href='#Device'>Device</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Ppp_Open_Response {#Ppp_Open_Response}
-*generated*
-
-
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Ppp_Open_Result'>Ppp_Open_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Ppp_Close_Response {#Ppp_Close_Response}
-*generated*
-
-
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Ppp_Close_Result'>Ppp_Close_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Info {#Info}
 *Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#12)*
-
-
 
 <p>Information about PPP device configuration.</p>
 
@@ -609,8 +324,6 @@ supports the requested protocols. Only one connection can be open at a time.</p>
 
 ### ConnectionOptions {#ConnectionOptions}
 *Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#18)*
-
-
 
 <p>Options for a PPP connection.</p>
 
@@ -677,7 +390,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device_Rx_Result {#Device_Rx_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
 
 
 <table>
@@ -696,7 +409,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_Tx_Result {#Device_Tx_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
 
 
 <table>
@@ -715,7 +428,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Device_Enable_Result {#Device_Enable_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
 
 
 <table>
@@ -734,7 +447,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Ppp_Open_Result {#Ppp_Open_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
 
 
 <table>
@@ -753,7 +466,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Ppp_Close_Result {#Ppp_Close_Result}
-*generated*
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
 
 
 <table>

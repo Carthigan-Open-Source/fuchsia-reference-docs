@@ -10,8 +10,6 @@
 ### Address {#Address}
 *Defined in [fuchsia.bluetooth/address.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/address.fidl#16)*
 
-
-
 <p>Represents a 48-bit Bluetooth Device Address.</p>
 
 
@@ -38,8 +36,6 @@
 ### DeviceClass {#DeviceClass}
 *Defined in [fuchsia.bluetooth/device_class.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/device_class.fidl#14)*
 
-
-
 <p>The &quot;Class of Device/Service&quot; is a variable-format field that defines the category of a
 Bluetooth device. The bitfield is divided into segments called &quot;major service class&quot;,
 &quot;major device class&quot;, and &quot;minor device class&quot;.</p>
@@ -62,8 +58,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 ### Id {#Id}
 *Defined in [fuchsia.bluetooth/id.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/id.fidl#8)*
 
-
-
 <p>Generic 64-bit identifier type.</p>
 
 
@@ -80,8 +74,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 ### PeerId {#PeerId}
 *Defined in [fuchsia.bluetooth/id.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/id.fidl#13)*
-
-
 
 <p>64-bit unique value used by the system to identify peer devices.</p>
 
@@ -102,8 +94,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -117,8 +107,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 ### Int8 {#Int8}
 *Defined in [fuchsia.bluetooth/nullables.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/nullables.fidl#14)*
-
-
 
 
 
@@ -138,8 +126,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -153,8 +139,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 ### Error {#Error}
 *Defined in [fuchsia.bluetooth/status.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/status.fidl#26)*
-
-
 
 
 
@@ -188,8 +172,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>error</code></td>
@@ -203,8 +185,6 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
 
 ### Uuid {#Uuid}
 *Defined in [fuchsia.bluetooth/uuid.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/uuid.fidl#10)*
-
-
 
 <p>Represents a Bluetooth UUID in its 128-bit canonical form. While the Bluetooth standard supports
 16- and 32-bit short form UUIDs over the wire, the Fuchsia FIDL libraries require all UUIDs to

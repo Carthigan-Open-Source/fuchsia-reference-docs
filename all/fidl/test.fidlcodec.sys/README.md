@@ -313,271 +313,8 @@
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>return_code</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>termination_reason</code></td>
-            <td>
-                <code><a class='link' href='#TerminationReason'>TerminationReason</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>environment</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Environment'>Environment</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EnvironmentController'>EnvironmentController</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>label</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>additional_services</code></td>
-            <td>
-                <code><a class='link' href='#ServiceList'>ServiceList</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#EnvironmentOptions'>EnvironmentOptions</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>launcher</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Launcher'>Launcher</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>services</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Provider'>Provider</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>job</code></td>
-            <td>
-                <code>handle&lt;job&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>launch_info</code></td>
-            <td>
-                <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix16 {#SomeLongAnonymousPrefix16}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>package</code></td>
-            <td>
-                <code><a class='link' href='#Package'>Package</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix17 {#SomeLongAnonymousPrefix17}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>package</code></td>
-            <td>
-                <code><a class='link' href='#Package'>Package</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>startup_info</code></td>
-            <td>
-                <code><a class='link' href='#StartupInfo'>StartupInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>service_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Buffer {#Buffer}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#17)*
-
-
 
 <p>A Buffer for data whose size is not necessarily a multiple of the page
 size.</p>
@@ -610,8 +347,6 @@ than the physical size of the vmo.</p>
 
 ### EnvironmentOptions {#EnvironmentOptions}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#115)*
-
-
 
 
 
@@ -652,8 +387,6 @@ than the physical size of the vmo.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>paths</code></td>
@@ -674,8 +407,6 @@ than the physical size of the vmo.</p>
 
 ### FileDescriptor {#FileDescriptor}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#205)*
-
-
 
 
 
@@ -727,8 +458,6 @@ than the physical size of the vmo.</p>
 
 ### LaunchInfo {#LaunchInfo}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#219)*
-
-
 
 
 
@@ -790,8 +519,6 @@ than the physical size of the vmo.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>names</code></td>
@@ -819,8 +546,6 @@ than the physical size of the vmo.</p>
 
 ### StartupInfo {#StartupInfo}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#300)*
-
-
 
 
 
@@ -854,8 +579,6 @@ than the physical size of the vmo.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>key</code></td>
@@ -876,8 +599,6 @@ than the physical size of the vmo.</p>
 
 ### Package {#Package}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#330)*
-
-
 
 
 

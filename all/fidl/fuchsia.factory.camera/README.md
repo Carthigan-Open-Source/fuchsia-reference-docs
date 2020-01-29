@@ -189,9 +189,7 @@ is no camera or it is not streaming.</li>
 ## **STRUCTS**
 
 ### CameraFactory_DetectCamera_Response {#CameraFactory_DetectCamera_Response}
-*generated*
-
-
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#37)*
 
 
 
@@ -213,67 +211,8 @@ is no camera or it is not streaming.</li>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_DetectCamera_Result'>CameraFactory_DetectCamera_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mode</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>integration_time</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>analog_gain</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>digital_gain</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### CameraFactory_SetConfig_Response {#CameraFactory_SetConfig_Response}
-*generated*
-
-
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#58)*
 
 
 
@@ -281,28 +220,8 @@ is no camera or it is not streaming.</li>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_SetConfig_Result'>CameraFactory_SetConfig_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### CameraFactory_CaptureImage_Response {#CameraFactory_CaptureImage_Response}
-*generated*
-
-
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
 
 
 
@@ -324,76 +243,13 @@ is no camera or it is not streaming.</li>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_CaptureImage_Result'>CameraFactory_CaptureImage_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>calibration_data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>file_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### CameraFactory_WriteCalibrationData_Response {#CameraFactory_WriteCalibrationData_Response}
-*generated*
-
-
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#79)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_WriteCalibrationData_Result'>CameraFactory_WriteCalibrationData_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 
@@ -428,7 +284,7 @@ reached.</p>
 ## **UNIONS**
 
 ### CameraFactory_DetectCamera_Result {#CameraFactory_DetectCamera_Result}
-*generated*
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#37)*
 
 
 <table>
@@ -447,7 +303,7 @@ reached.</p>
         </tr></table>
 
 ### CameraFactory_SetConfig_Result {#CameraFactory_SetConfig_Result}
-*generated*
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#58)*
 
 
 <table>
@@ -466,7 +322,7 @@ reached.</p>
         </tr></table>
 
 ### CameraFactory_CaptureImage_Result {#CameraFactory_CaptureImage_Result}
-*generated*
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
 
 
 <table>
@@ -485,7 +341,7 @@ reached.</p>
         </tr></table>
 
 ### CameraFactory_WriteCalibrationData_Result {#CameraFactory_WriteCalibrationData_Result}
-*generated*
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#79)*
 
 
 <table>

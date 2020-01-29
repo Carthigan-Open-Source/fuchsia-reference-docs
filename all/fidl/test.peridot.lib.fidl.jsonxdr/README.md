@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
@@ -128,8 +126,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
@@ -157,8 +153,6 @@
 
 ### RequiredRepeatedRequiredData {#RequiredRepeatedRequiredData}
 *Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#31)*
-
-
 
 
 
@@ -276,8 +270,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
@@ -305,8 +297,6 @@
 
 ### OptionalRepeatedRequiredData {#OptionalRepeatedRequiredData}
 *Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#58)*
-
-
 
 
 
@@ -424,8 +414,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
@@ -453,8 +441,6 @@
 
 ### ArrayData {#ArrayData}
 *Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#82)*
-
-
 
 
 
@@ -569,8 +555,6 @@
 
 ### Struct {#Struct}
 *Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#103)*
-
-
 
 
 

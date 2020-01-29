@@ -215,223 +215,35 @@ May be called multiple times.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#Properties'>Properties</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>allocation</code></td>
-            <td>
-                <code><a class='link' href='#Allocation'>Allocation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
-*generated*
-
-
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#142)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_Initialize_Result'>Controller_Initialize_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>allocation</code></td>
-            <td>
-                <code><a class='link' href='#Allocation'>Allocation</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#Config'>Config</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Controller_StageConfig_Response {#Controller_StageConfig_Response}
-*generated*
-
-
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#157)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_StageConfig_Result'>Controller_StageConfig_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#Config'>Config</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Controller_Start_Response {#Controller_Start_Response}
-*generated*
-
-
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#171)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_Start_Result'>Controller_Start_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Properties {#Properties}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#34)*
-
-
 
 <p>The properties of this system.</p>
 
@@ -531,8 +343,6 @@ These values are for informational/display purposes.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>event</code></td>
@@ -575,8 +385,6 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 ### Config {#Config}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#116)*
 
-
-
 <p>Passed to <code>StageConfig()</code> to select the data to be collected.</p>
 
 
@@ -594,8 +402,6 @@ Otherwise data for the event is collected once, when tracing stops.</li>
 
 ### Allocation {#Allocation}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#124)*
-
-
 
 <p>The allocation configuration for a data collection run.
 This is generally the first call to allocate resources for a trace,
@@ -633,7 +439,7 @@ Each cpu gets same buffer size.</p>
 ## **UNIONS**
 
 ### Controller_Initialize_Result {#Controller_Initialize_Result}
-*generated*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#142)*
 
 
 <table>
@@ -652,7 +458,7 @@ Each cpu gets same buffer size.</p>
         </tr></table>
 
 ### Controller_StageConfig_Result {#Controller_StageConfig_Result}
-*generated*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#157)*
 
 
 <table>
@@ -671,7 +477,7 @@ Each cpu gets same buffer size.</p>
         </tr></table>
 
 ### Controller_Start_Result {#Controller_Start_Result}
-*generated*
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-perfmon-cpu/perfmon.fidl#171)*
 
 
 <table>

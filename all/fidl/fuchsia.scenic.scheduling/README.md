@@ -10,8 +10,6 @@
 ### FuturePresentationTimes {#FuturePresentationTimes}
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#37)*
 
-
-
 <p>The data type returned in |fuchsia.ui.scenic::RequestPresentationTimes|. See
 that method description for more information.</p>
 
@@ -46,8 +44,6 @@ OnFramePresented() event.</p>
 
 ### FramePresentedInfo {#FramePresentedInfo}
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#55)*
-
-
 
 
 

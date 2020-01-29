@@ -116,8 +116,6 @@ if the output report does not follow the OutputDescriptor.</p>
 ### DeviceInfo {#DeviceInfo}
 *Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#15)*
 
-
-
 <p>DeviceInfo provides more information about the device and lets a client
 distinguish between devices (e.g between two touchscreens that come from
 different vendors). If the device is a HID device, then the id information
@@ -158,89 +156,8 @@ assign sensible ids.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>reports</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#InputReport'>InputReport</a>&gt;[50]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code><a class='link' href='#OutputReport'>OutputReport</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### InputDevice_SendOutputReport_Response {#InputDevice_SendOutputReport_Response}
-*generated*
-
-
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
 
 
 
@@ -248,28 +165,8 @@ assign sensible ids.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#InputDevice_SendOutputReport_Result'>InputDevice_SendOutputReport_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### SensorAxis {#SensorAxis}
 *Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#44)*
-
-
 
 <p>A |SensorAxis| is a normal |Axis| with an additional |SensorType| to describe what the
 axis is measuring.</p>
@@ -296,8 +193,6 @@ axis is measuring.</p>
 ### Range {#Range}
 *Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#50)*
 
-
-
 <p>Describe a |Range| of values.</p>
 
 
@@ -321,8 +216,6 @@ axis is measuring.</p>
 
 ### Axis {#Axis}
 *Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#56)*
-
-
 
 <p>An |Axis| is defined as a |range| and a |unit|.</p>
 
@@ -1218,7 +1111,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 ## **UNIONS**
 
 ### InputDevice_SendOutputReport_Result {#InputDevice_SendOutputReport_Result}
-*generated*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
 
 
 <table>

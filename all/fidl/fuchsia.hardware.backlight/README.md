@@ -127,45 +127,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 ## **STRUCTS**
 
 ### Device_GetStateNormalized_Response {#Device_GetStateNormalized_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetStateNormalized_Result'>Device_GetStateNormalized_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#23)*
 
 
 
@@ -181,9 +143,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 </table>
 
 ### Device_SetStateNormalized_Response {#Device_SetStateNormalized_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#27)*
 
 
 
@@ -191,64 +151,8 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_SetStateNormalized_Result'>Device_SetStateNormalized_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_GetStateAbsolute_Response {#Device_GetStateAbsolute_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetStateAbsolute_Result'>Device_GetStateAbsolute_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#30)*
 
 
 
@@ -264,9 +168,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 </table>
 
 ### Device_SetStateAbsolute_Response {#Device_SetStateAbsolute_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#33)*
 
 
 
@@ -274,28 +176,8 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_SetStateAbsolute_Result'>Device_SetStateAbsolute_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Device_GetMaxAbsoluteBrightness_Response {#Device_GetMaxAbsoluteBrightness_Response}
-*generated*
-
-
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#37)*
 
 
 
@@ -310,28 +192,8 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetMaxAbsoluteBrightness_Result'>Device_GetMaxAbsoluteBrightness_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### State {#State}
 *Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#8)*
-
-
 
 
 
@@ -371,7 +233,7 @@ by the |GetStateNormalized| / |SetStateNormalized| calls.</li>
 ## **UNIONS**
 
 ### Device_GetStateNormalized_Result {#Device_GetStateNormalized_Result}
-*generated*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#23)*
 
 
 <table>
@@ -390,7 +252,7 @@ by the |GetStateNormalized| / |SetStateNormalized| calls.</li>
         </tr></table>
 
 ### Device_SetStateNormalized_Result {#Device_SetStateNormalized_Result}
-*generated*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#27)*
 
 
 <table>
@@ -409,7 +271,7 @@ by the |GetStateNormalized| / |SetStateNormalized| calls.</li>
         </tr></table>
 
 ### Device_GetStateAbsolute_Result {#Device_GetStateAbsolute_Result}
-*generated*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#30)*
 
 
 <table>
@@ -428,7 +290,7 @@ by the |GetStateNormalized| / |SetStateNormalized| calls.</li>
         </tr></table>
 
 ### Device_SetStateAbsolute_Result {#Device_SetStateAbsolute_Result}
-*generated*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#33)*
 
 
 <table>
@@ -447,7 +309,7 @@ by the |GetStateNormalized| / |SetStateNormalized| calls.</li>
         </tr></table>
 
 ### Device_GetMaxAbsoluteBrightness_Result {#Device_GetMaxAbsoluteBrightness_Result}
-*generated*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-backlight/backlight.fidl#37)*
 
 
 <table>

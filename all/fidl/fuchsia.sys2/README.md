@@ -575,8 +575,6 @@ a number of nanoseconds between dispatching batches of work.</p>
 ### RealmRef {#RealmRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#19)*
 
-
-
 <p>A reference to a component’s containing realm, i.e. the parent component.</p>
 
 
@@ -587,8 +585,6 @@ a number of nanoseconds between dispatching batches of work.</p>
 ### SelfRef {#SelfRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#23)*
 
-
-
 <p>A reference to the component itself.</p>
 
 
@@ -598,8 +594,6 @@ a number of nanoseconds between dispatching batches of work.</p>
 
 ### ChildRef {#ChildRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#27)*
-
-
 
 <p>A reference to one of the component's child instances.</p>
 
@@ -631,8 +625,6 @@ a component declaration. Optional.</p>
 ### CollectionRef {#CollectionRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#39)*
 
-
-
 <p>A reference to one of the component's collections.</p>
 
 
@@ -649,8 +641,6 @@ a component declaration. Optional.</p>
 
 ### StorageRef {#StorageRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#44)*
-
-
 
 <p>A reference to one of the component's storage sections.</p>
 
@@ -669,8 +659,6 @@ a component declaration. Optional.</p>
 ### FrameworkRef {#FrameworkRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#49)*
 
-
-
 <p>A reference to the component framework itself.</p>
 
 
@@ -680,8 +668,6 @@ a component declaration. Optional.</p>
 
 ### Moniker {#Moniker}
 *Defined in [fuchsia.sys2/moniker.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/moniker.fidl#19)*
-
-
 
 <p>A moniker encodes the relationship between two component instances that
 exist in the component instance tree at runtime.</p>
@@ -707,237 +693,44 @@ through &quot;P&quot; (their common ancestor).</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>child</code></td>
-            <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>exposed_dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Realm_BindChild_Response {#Realm_BindChild_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#41)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_BindChild_Result'>Realm_BindChild_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>collection</code></td>
-            <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>decl</code></td>
-            <td>
-                <code><a class='link' href='#ChildDecl'>ChildDecl</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#52)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_CreateChild_Result'>Realm_CreateChild_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>child</code></td>
-            <td>
-                <code><a class='link' href='#ChildRef'>ChildRef</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#65)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_DestroyChild_Result'>Realm_DestroyChild_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>collection</code></td>
-            <td>
-                <code><a class='link' href='#CollectionRef'>CollectionRef</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>iter</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ChildIterator'>ChildIterator</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#76)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Realm_ListChildren_Result'>Realm_ListChildren_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>children</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ChildRef'>ChildRef</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### ComponentNamespace {#ComponentNamespace}
 *Defined in [fuchsia.sys2/component_namespace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_namespace.fidl#21)*
-
-
 
 <p>A namespace specifies the set of directories that a component instance
 receives at start-up.  Each component instance's namespace is tailored
@@ -976,226 +769,35 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>component_url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>component</code></td>
-            <td>
-                <code><a class='link' href='#Component'>Component</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>start_info</code></td>
-            <td>
-                <code><a class='link' href='#ComponentStartInfo'>ComponentStartInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ComponentRunner_Start_Response {#ComponentRunner_Start_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ComponentRunner_Start_Result'>ComponentRunner_Start_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix18 {#SomeLongAnonymousPrefix18}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>work_id</code></td>
-            <td>
-                <code><a class='link' href='#WorkId'>WorkId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>work_request</code></td>
-            <td>
-                <code><a class='link' href='#WorkRequest'>WorkRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### WorkScheduler_ScheduleWork_Response {#WorkScheduler_ScheduleWork_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#44)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix19 {#SomeLongAnonymousPrefix19}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#WorkScheduler_ScheduleWork_Result'>WorkScheduler_ScheduleWork_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix20 {#SomeLongAnonymousPrefix20}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>work_id</code></td>
-            <td>
-                <code><a class='link' href='#WorkId'>WorkId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### WorkScheduler_CancelWork_Response {#WorkScheduler_CancelWork_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#47)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix21 {#SomeLongAnonymousPrefix21}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#WorkScheduler_CancelWork_Result'>WorkScheduler_CancelWork_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix22 {#SomeLongAnonymousPrefix22}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>work_id</code></td>
-            <td>
-                <code><a class='link' href='#WorkId'>WorkId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Worker_DoWork_Response {#Worker_DoWork_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#58)*
 
 
 
@@ -1203,64 +805,8 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix23 {#SomeLongAnonymousPrefix23}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Worker_DoWork_Result'>Worker_DoWork_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### WorkSchedulerControl_GetBatchPeriod_Response {#WorkSchedulerControl_GetBatchPeriod_Response}
-*generated*
-
-
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>batch_period</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix25 {#SomeLongAnonymousPrefix25}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#WorkSchedulerControl_GetBatchPeriod_Result'>WorkSchedulerControl_GetBatchPeriod_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix26 {#SomeLongAnonymousPrefix26}
-*generated*
-
-*anonymous struct*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#73)*
 
 
 
@@ -1276,32 +822,12 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### WorkSchedulerControl_SetBatchPeriod_Response {#WorkSchedulerControl_SetBatchPeriod_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#77)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix27 {#SomeLongAnonymousPrefix27}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#WorkSchedulerControl_SetBatchPeriod_Result'>WorkSchedulerControl_SetBatchPeriod_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 
@@ -1786,12 +1312,20 @@ framework.</p>
             </td>
             <td><p>The rights to expose this directory with, required iff <code>source == self</code>.</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The subdirectory of this directory to expose instead of the root. Optional.</p>
+</td>
         </tr></table>
 
 ### ExposeRunnerDecl {#ExposeRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#94)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#97)*
 
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
@@ -1991,12 +1525,20 @@ itself, or one of its other children.</p>
             </td>
             <td><p>The rights this directory should be offered with, required iff <code>source == self</code>.</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
+</td>
         </tr></table>
 
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#95)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#98)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -2035,7 +1577,7 @@ storage offered by the component itself.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#110)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#113)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -2291,12 +1833,20 @@ namespace.</p>
             </td>
             <td><p>The rights required by the component to use this directory.</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The subdirectory of this directory to use instead of the root. Optional.</p>
+</td>
         </tr></table>
 
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#86)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#89)*
 
 <p>Declares storage used by a component, which was offered to the component's
 environment.</p>
@@ -2327,7 +1877,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#99)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#102)*
 
 <p>Declares a runner used by a component, which was offered to the component's
 environment.</p>
@@ -2514,7 +2064,7 @@ until it is canceled.</p>
 ## **UNIONS**
 
 ### Realm_BindChild_Result {#Realm_BindChild_Result}
-*generated*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#41)*
 
 
 <table>
@@ -2533,7 +2083,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*generated*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#52)*
 
 
 <table>
@@ -2552,7 +2102,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*generated*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#65)*
 
 
 <table>
@@ -2571,7 +2121,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*generated*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#76)*
 
 
 <table>
@@ -2590,7 +2140,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### ComponentRunner_Start_Result {#ComponentRunner_Start_Result}
-*generated*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
 
 
 <table>
@@ -2609,7 +2159,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### WorkScheduler_ScheduleWork_Result {#WorkScheduler_ScheduleWork_Result}
-*generated*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#44)*
 
 
 <table>
@@ -2628,7 +2178,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### WorkScheduler_CancelWork_Result {#WorkScheduler_CancelWork_Result}
-*generated*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#47)*
 
 
 <table>
@@ -2647,7 +2197,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### Worker_DoWork_Result {#Worker_DoWork_Result}
-*generated*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#58)*
 
 
 <table>
@@ -2666,7 +2216,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### WorkSchedulerControl_GetBatchPeriod_Result {#WorkSchedulerControl_GetBatchPeriod_Result}
-*generated*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#73)*
 
 
 <table>
@@ -2685,7 +2235,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### WorkSchedulerControl_SetBatchPeriod_Result {#WorkSchedulerControl_SetBatchPeriod_Result}
-*generated*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#77)*
 
 
 <table>

@@ -18,8 +18,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>elem1</code></td>
@@ -50,8 +48,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>elem1</code></td>
@@ -72,8 +68,6 @@
 
 ### ThreeByteInStruct {#ThreeByteInStruct}
 *Defined in [conformance/alignment.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/alignment.test.fidl#18)*
-
-
 
 
 
@@ -107,8 +101,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>elem1</code></td>
@@ -139,8 +131,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>elems</code></td>
@@ -154,8 +144,6 @@
 
 ### FiveByteInVector {#FiveByteInVector}
 *Defined in [conformance/alignment.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/alignment.test.fidl#34)*
-
-
 
 
 
@@ -175,8 +163,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>elems</code></td>
@@ -190,8 +176,6 @@
 
 ### FiveByteInArray {#FiveByteInArray}
 *Defined in [conformance/alignment.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/alignment.test.fidl#42)*
-
-
 
 
 
@@ -211,8 +195,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>x</code></td>
@@ -226,8 +208,6 @@
 
 ### StructWithArrays {#StructWithArrays}
 *Defined in [conformance/arrays_and_vectors.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/arrays_and_vectors.test.fidl#16)*
-
-
 
 
 
@@ -279,8 +259,6 @@
 
 ### StructWithVectors {#StructWithVectors}
 *Defined in [conformance/arrays_and_vectors.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/arrays_and_vectors.test.fidl#25)*
-
-
 
 
 
@@ -342,8 +320,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -357,8 +333,6 @@
 
 ### InterfaceConfig {#InterfaceConfig}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/mix_and_match.test.fidl#26)*
-
-
 
 
 
@@ -382,8 +356,6 @@
 
 ### TestAddEthernetDeviceRequest {#TestAddEthernetDeviceRequest}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/mix_and_match.test.fidl#31)*
-
-
 
 
 
@@ -414,8 +386,6 @@
 
 ### NodeAttributes {#NodeAttributes}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/mix_and_match.test.fidl#38)*
-
-
 
 
 
@@ -477,8 +447,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>s</code></td>
@@ -499,8 +467,6 @@
 
 ### StructWithOptionals {#StructWithOptionals}
 *Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/optionals.test.fidl#25)*
-
-
 
 
 
@@ -562,8 +528,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -577,8 +541,6 @@
 
 ### MyByte {#MyByte}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/primitives.test.fidl#11)*
-
-
 
 
 
@@ -598,8 +560,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -613,8 +573,6 @@
 
 ### MyInt16 {#MyInt16}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/primitives.test.fidl#19)*
-
-
 
 
 
@@ -634,8 +592,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -649,8 +605,6 @@
 
 ### MyInt64 {#MyInt64}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/primitives.test.fidl#27)*
-
-
 
 
 
@@ -670,8 +624,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -685,8 +637,6 @@
 
 ### MyUint16 {#MyUint16}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/primitives.test.fidl#35)*
-
-
 
 
 
@@ -706,8 +656,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -721,8 +669,6 @@
 
 ### MyUint64 {#MyUint64}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/primitives.test.fidl#43)*
-
-
 
 
 
@@ -742,8 +688,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -757,8 +701,6 @@
 
 ### MyFloat64 {#MyFloat64}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/primitives.test.fidl#51)*
-
-
 
 
 
@@ -778,8 +720,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>length_2_string</code></td>
@@ -793,8 +733,6 @@
 
 ### StringWrapper {#StringWrapper}
 *Defined in [conformance/strings.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/strings.test.fidl#11)*
-
-
 
 
 
@@ -814,16 +752,12 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### EmptyStructSandwich {#EmptyStructSandwich}
 *Defined in [conformance/structs.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/structs.test.fidl#9)*
-
-
 
 
 
@@ -854,8 +788,6 @@
 
 ### Uint8Uint16Uint32Uint64 {#Uint8Uint16Uint32Uint64}
 *Defined in [conformance/structs.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/structs.test.fidl#15)*
-
-
 
 
 
@@ -896,8 +828,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>f1</code></td>
@@ -935,8 +865,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -950,8 +878,6 @@
 
 ### SimpleTableThenUint64 {#SimpleTableThenUint64}
 *Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/tables.test.fidl#19)*
-
-
 
 
 
@@ -978,8 +904,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -996,8 +920,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -1011,8 +933,6 @@
 
 ### TransactionHeader {#TransactionHeader}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#7)*
-
-
 
 
 
@@ -1053,8 +973,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>f1</code></td>
@@ -1075,8 +993,6 @@
 
 ### Sandwich1 {#Sandwich1}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#39)*
-
-
 
 
 
@@ -1110,8 +1026,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>header</code></td>
@@ -1132,8 +1046,6 @@
 
 ### Sandwich1WithOptUnion {#Sandwich1WithOptUnion}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#50)*
-
-
 
 
 
@@ -1167,8 +1079,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>before</code></td>
@@ -1196,8 +1106,6 @@
 
 ### Sandwich3 {#Sandwich3}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#62)*
-
-
 
 
 
@@ -1231,8 +1139,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>before</code></td>
@@ -1263,8 +1169,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>header</code></td>
@@ -1285,8 +1189,6 @@
 
 ### Sandwich5 {#Sandwich5}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#94)*
-
-
 
 
 
@@ -1320,8 +1222,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>header</code></td>
@@ -1345,8 +1245,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>three_bytes</code></td>
@@ -1360,8 +1258,6 @@
 
 ### StructSize3Align2 {#StructSize3Align2}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#109)*
-
-
 
 
 
@@ -1385,8 +1281,6 @@
 
 ### Sandwich6 {#Sandwich6}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#127)*
-
-
 
 
 
@@ -1420,8 +1314,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>before</code></td>
@@ -1452,8 +1344,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>header</code></td>
@@ -1474,8 +1364,6 @@
 
 ### Sandwich8 {#Sandwich8}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#145)*
-
-
 
 
 
@@ -1506,8 +1394,6 @@
 
 ### Regression1 {#Regression1}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#151)*
-
-
 
 
 
@@ -1562,8 +1448,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>head</code></td>
@@ -1587,8 +1471,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>opt_value</code></td>
@@ -1602,8 +1484,6 @@
 
 ### Struct_Table_NoFields {#Struct_Table_NoFields}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#172)*
-
-
 
 
 
@@ -1623,8 +1503,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>t</code></td>
@@ -1638,8 +1516,6 @@
 
 ### Table_StructWithReservedSandwichStruct {#Table_StructWithReservedSandwichStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#192)*
-
-
 
 
 
@@ -1659,8 +1535,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -1674,8 +1548,6 @@
 
 ### Table_UnionWithVector_ReservedSandwichStruct {#Table_UnionWithVector_ReservedSandwichStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#213)*
-
-
 
 
 
@@ -1695,8 +1567,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -1710,8 +1580,6 @@
 
 ### XUnionWithStructStruct {#XUnionWithStructStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#231)*
-
-
 
 
 
@@ -1731,8 +1599,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>xu</code></td>
@@ -1749,8 +1615,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>data</code></td>
@@ -1764,8 +1628,6 @@
 
 ### Size5Alignment4 {#Size5Alignment4}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#252)*
-
-
 
 
 
@@ -1792,8 +1654,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>v</code></td>
@@ -1807,8 +1667,6 @@
 
 ### Size5Alignment4Vector {#Size5Alignment4Vector}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#261)*
-
-
 
 
 
@@ -1828,8 +1686,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>a</code></td>
@@ -1846,8 +1702,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>a</code></td>
@@ -1861,8 +1715,6 @@
 
 ### ArrayStruct {#ArrayStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#279)*
-
-
 
 
 
@@ -1889,16 +1741,12 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### EmptyStructUnionStruct {#EmptyStructUnionStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#292)*
-
-
 
 
 
@@ -1918,8 +1766,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>data</code></td>
@@ -1933,8 +1779,6 @@
 
 ### NoCodingTablesStressor {#NoCodingTablesStressor}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#300)*
-
-
 
 
 
@@ -2045,8 +1889,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>before</code></td>
@@ -2077,8 +1919,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>before</code></td>
@@ -2106,8 +1946,6 @@
 
 ### Regression4 {#Regression4}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#330)*
-
-
 
 
 
@@ -2169,8 +2007,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>f1</code></td>
@@ -2219,8 +2055,6 @@
 
 ### Regression6 {#Regression6}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#373)*
-
-
 
 
 
@@ -2275,8 +2109,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -2290,8 +2122,6 @@
 
 ### Regression8OptUnionSize12Align4 {#Regression8OptUnionSize12Align4}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#418)*
-
-
 
 
 
@@ -2325,8 +2155,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -2343,8 +2171,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -2358,8 +2184,6 @@
 
 ### StringUnionStruct {#StringUnionStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#445)*
-
-
 
 
 
@@ -2386,8 +2210,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>sus</code></td>
@@ -2401,8 +2223,6 @@
 
 ### StringUnionStructWrapperResponse {#StringUnionStructWrapperResponse}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#454)*
-
-
 
 
 
@@ -2429,8 +2249,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>u</code></td>
@@ -2451,8 +2269,6 @@
 
 ### Regression9Message {#Regression9Message}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#470)*
-
-
 
 
 
@@ -2479,8 +2295,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -2494,8 +2308,6 @@
 
 ### Regression10V2 {#Regression10V2}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#504)*
-
-
 
 
 
@@ -2515,8 +2327,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table</code></td>
@@ -2533,8 +2343,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>table_of_table</code></td>
@@ -2548,8 +2356,6 @@
 
 ### Sandwich4Align8 {#Sandwich4Align8}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#522)*
-
-
 
 
 
@@ -2576,8 +2382,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>sandwich4</code></td>
@@ -2598,8 +2402,6 @@
 
 ### Sandwich9 {#Sandwich9}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#537)*
-
-
 
 
 
@@ -2633,8 +2435,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>the_array</code></td>
@@ -2651,8 +2451,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>the_vector</code></td>
@@ -2666,8 +2464,6 @@
 
 ### LaunchInfo {#LaunchInfo}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#555)*
-
-
 
 
 
@@ -2729,8 +2525,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>launch_info</code></td>
@@ -2754,8 +2548,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -2776,8 +2568,6 @@
 
 ### MixedFieldsBody {#MixedFieldsBody}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/transformer.test.fidl#598)*
-
-
 
 
 
@@ -2832,8 +2622,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>header</code></td>
@@ -2857,8 +2645,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
@@ -2872,8 +2658,6 @@
 
 ### UnionWithBoundStringStruct {#UnionWithBoundStringStruct}
 *Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/union.test.fidl#11)*
-
-
 
 
 
@@ -2893,8 +2677,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>u</code></td>
@@ -2908,8 +2690,6 @@
 
 ### ReverseOrdinalUnionStruct {#ReverseOrdinalUnionStruct}
 *Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/union.test.fidl#31)*
-
-
 
 
 
@@ -2929,8 +2709,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>x</code></td>
@@ -2944,8 +2722,6 @@
 
 ### TestInlineXUnionInStruct {#TestInlineXUnionInStruct}
 *Defined in [conformance/xunion.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/xunion.test.fidl#32)*
-
-
 
 
 
@@ -2979,8 +2755,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>before</code></td>
@@ -3011,8 +2785,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>xu</code></td>
@@ -3026,8 +2798,6 @@
 
 ### TestFlexibleXUnionInStruct {#TestFlexibleXUnionInStruct}
 *Defined in [conformance/xunion.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl-conformance-suite/xunion.test.fidl#48)*
-
-
 
 
 

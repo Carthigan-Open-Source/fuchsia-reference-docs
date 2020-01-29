@@ -292,8 +292,6 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>compositor_id</code></td>
@@ -314,8 +312,6 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 ### SendPointerInputCmd {#SendPointerInputCmd}
 *Defined in [fuchsia.ui.input/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/commands.fidl#25)*
-
-
 
 
 
@@ -340,8 +336,6 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 ### SetHardKeyboardDeliveryCmd {#SetHardKeyboardDeliveryCmd}
 *Defined in [fuchsia.ui.input/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/commands.fidl#36)*
 
-
-
 <p>Typically, clients should receive text inputs from an IME.</p>
 <p>For cases where no IME mediation is desired (such as a game application),
 this command requests Scenic to deliver hard keyboard events to the client.</p>
@@ -362,8 +356,6 @@ this command requests Scenic to deliver hard keyboard events to the client.</p>
 ### SetParallelDispatchCmd {#SetParallelDispatchCmd}
 *Defined in [fuchsia.ui.input/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/commands.fidl#46)*
 
-
-
 <p>Typically, clients that participate in the hit test should receive input
 events in parallel. This behavior is required for gesture disambiguation.</p>
 <p>This command, typically set by the root presenter, allows disabling parallel
@@ -381,171 +373,8 @@ dispatch; it is part of the input v2 transition work.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>keyboard_type</code></td>
-            <td>
-                <code><a class='link' href='#KeyboardType'>KeyboardType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code><a class='link' href='#InputMethodAction'>InputMethodAction</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>initial_state</code></td>
-            <td>
-                <code><a class='link' href='#TextInputState'>TextInputState</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>client</code></td>
-            <td>
-                <code><a class='link' href='#InputMethodEditorClient'>InputMethodEditorClient</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>editor</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#InputMethodEditor'>InputMethodEditor</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#InputEvent'>InputEvent</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#KeyEvent'>KeyEvent</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>handled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>visible</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>input_device</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#InputDevice'>InputDevice</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code><a class='link' href='#InputReport'>InputReport</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### KeyboardEvent {#KeyboardEvent}
 *Defined in [fuchsia.ui.input/input_events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_events.fidl#32)*
-
-
 
 <p><code>KeyboardEvent</code> represents event generated by a user's interaction with a
 keyboard.</p>
@@ -616,8 +445,6 @@ Dead keys are represented as Unicode combining characters.</p>
 
 ### PointerEvent {#PointerEvent}
 *Defined in [fuchsia.ui.input/input_events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_events.fidl#115)*
-
-
 
 <p>Pointers represent raw data about the user's interaction with the screen.</p>
 <p>The state transitions should be as follows:
@@ -709,8 +536,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>event_time</code></td>
@@ -737,8 +562,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>min</code></td>
@@ -762,8 +585,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>min</code></td>
@@ -784,8 +605,6 @@ to the uptime of the machine.</p>
 
 ### Axis {#Axis}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#35)*
-
-
 
 
 
@@ -819,8 +638,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>range</code></td>
@@ -851,8 +668,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>buttons</code></td>
@@ -866,8 +681,6 @@ to the uptime of the machine.</p>
 
 ### KeyboardDescriptor {#KeyboardDescriptor}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#57)*
-
-
 
 
 
@@ -887,8 +700,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>pressed_keys</code></td>
@@ -902,8 +713,6 @@ to the uptime of the machine.</p>
 
 ### MouseDescriptor {#MouseDescriptor}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#72)*
-
-
 
 
 
@@ -951,8 +760,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>rel_x</code></td>
@@ -997,8 +804,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>x</code></td>
@@ -1040,8 +845,6 @@ to the uptime of the machine.</p>
 
 ### StylusReport {#StylusReport}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#120)*
-
-
 
 
 
@@ -1103,8 +906,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>x</code></td>
@@ -1132,8 +933,6 @@ to the uptime of the machine.</p>
 
 ### Touch {#Touch}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#155)*
-
-
 
 
 
@@ -1181,8 +980,6 @@ to the uptime of the machine.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>touches</code></td>
@@ -1196,8 +993,6 @@ to the uptime of the machine.</p>
 
 ### SensorDescriptor {#SensorDescriptor}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#197)*
-
-
 
 
 
@@ -1257,8 +1052,6 @@ to the uptime of the machine.</p>
 ### MediaButtonsReport {#MediaButtonsReport}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#225)*
 
-
-
 <p><code>MediaButtonsReport</code> describes the media buttons event delivered from the event stream.
 Each bool in the report represents a single button where true means the button
 is being pressed. A single report should be sent on every state change.</p>
@@ -1308,8 +1101,6 @@ is being pressed. A single report should be sent on every state change.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>vendor_id</code></td>
@@ -1344,8 +1135,6 @@ is being pressed. A single report should be sent on every state change.</p>
 
 ### DeviceDescriptor {#DeviceDescriptor}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#243)*
-
-
 
 
 
@@ -1404,8 +1193,6 @@ is being pressed. A single report should be sent on every state change.</p>
 
 ### InputReport {#InputReport}
 *Defined in [fuchsia.ui.input/input_reports.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_reports.fidl#254)*
-
-
 
 
 
@@ -1472,8 +1259,6 @@ is being pressed. A single report should be sent on every state change.</p>
 ### TextRange {#TextRange}
 *Defined in [fuchsia.ui.input/text_editing.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_editing.fidl#32)*
 
-
-
 <p>A range of characters in a string of text. Although strings in FIDL's wire
 format are UTF-8 encoded, these indices are measured in UTF-16 code units
 for legacy reasons. These text input APIs will eventually be replaced by
@@ -1504,8 +1289,6 @@ fuchsia.ui.text, which uses code points instead.</p>
 
 ### TextSelection {#TextSelection}
 *Defined in [fuchsia.ui.input/text_editing.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_editing.fidl#51)*
-
-
 
 <p>A range of text that represents a selection. Although strings in FIDL's wire
 format are UTF-8 encoded, these indices are measured in UTF-16 code units
@@ -1550,107 +1333,8 @@ painting the caret.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>keyboard_type</code></td>
-            <td>
-                <code><a class='link' href='#KeyboardType'>KeyboardType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#TextInputState'>TextInputState</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#InputEvent'>InputEvent</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix14 {#SomeLongAnonymousPrefix14}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#TextInputState'>TextInputState</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#InputEvent'>InputEvent</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix15 {#SomeLongAnonymousPrefix15}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code><a class='link' href='#InputMethodAction'>InputMethodAction</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### TextInputState {#TextInputState}
 *Defined in [fuchsia.ui.input/text_input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/text_input.fidl#26)*
-
-
 
 <p>The current text, selection, and composing state for editing a run of text.</p>
 

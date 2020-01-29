@@ -78,35 +78,8 @@ does not already exist.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>project_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>method</code></td>
-            <td>
-                <code><a class='link' href='#LogMethod'>LogMethod</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### LoggerQuerier_WatchLogs_Response {#LoggerQuerier_WatchLogs_Response}
-*generated*
-
-
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt.test/query.test.fidl#44)*
 
 
 
@@ -122,49 +95,6 @@ does not already exist.</p>
             <td><code>more</code></td>
             <td>
                 <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#LoggerQuerier_WatchLogs_Result'>LoggerQuerier_WatchLogs_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>project_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>method</code></td>
-            <td>
-                <code><a class='link' href='#LogMethod'>LogMethod</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -240,7 +170,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### LoggerQuerier_WatchLogs_Result {#LoggerQuerier_WatchLogs_Result}
-*generated*
+*Defined in [fuchsia.cobalt.test/query.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.cobalt.test/query.test.fidl#44)*
 
 
 <table>

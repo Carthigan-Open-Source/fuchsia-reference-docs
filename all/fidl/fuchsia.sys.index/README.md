@@ -46,28 +46,8 @@ segments. Period '.' is also allowed, to match file extensions.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>needle</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ComponentIndex_FuzzySearch_Response {#ComponentIndex_FuzzySearch_Response}
-*generated*
-
-
+*Defined in [fuchsia.sys.index/index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_index/fidl/index.fidl#26)*
 
 
 
@@ -76,24 +56,6 @@ segments. Period '.' is also allowed, to match file extensions.</p>
             <td><code>uris</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ComponentIndex_FuzzySearch_Result'>ComponentIndex_FuzzySearch_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -126,7 +88,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ComponentIndex_FuzzySearch_Result {#ComponentIndex_FuzzySearch_Result}
-*generated*
+*Defined in [fuchsia.sys.index/index.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_index/fidl/index.fidl#26)*
 
 
 <table>

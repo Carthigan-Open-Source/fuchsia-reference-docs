@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>i16_0</code></td>
@@ -41,8 +39,6 @@
 
 ### packing_1 {#packing_1}
 *Defined in [fidl.examples.alignment/alignment.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/alignment.test.fidl#13)*
-
-
 
 
 
@@ -83,8 +79,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>i16_0</code></td>
@@ -119,8 +113,6 @@
 
 ### packing_3 {#packing_3}
 *Defined in [fidl.examples.alignment/alignment.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/alignment.test.fidl#27)*
-
-
 
 
 

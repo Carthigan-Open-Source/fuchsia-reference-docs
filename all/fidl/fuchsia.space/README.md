@@ -34,32 +34,12 @@
 ## **STRUCTS**
 
 ### Manager_Gc_Response {#Manager_Gc_Response}
-*generated*
-
-
+*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#14)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Manager_Gc_Result'>Manager_Gc_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 
@@ -87,7 +67,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Manager_Gc_Result {#Manager_Gc_Result}
-*generated*
+*Defined in [fuchsia.space/space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.space/space.fidl#14)*
 
 
 <table>

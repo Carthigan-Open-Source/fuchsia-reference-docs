@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>foo</code></td>
@@ -55,8 +53,6 @@
 
 ### ExampleStruct2 {#ExampleStruct2}
 *Defined in [test.dart.fidl.json/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/dart_fidl_json/test/fidl/dart.fidl.json.test/types.test.fidl#11)*
-
-
 
 
 

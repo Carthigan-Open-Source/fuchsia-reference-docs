@@ -229,6 +229,8 @@ toc:
   path: /reference/fidl/fuchsia.developer.tiles
 - title: fuchsia.device
   path: /reference/fidl/fuchsia.device
+- title: fuchsia.device.devhost.test
+  path: /reference/fidl/fuchsia.device.devhost.test
 - title: fuchsia.device.manager
   path: /reference/fidl/fuchsia.device.manager
 - title: fuchsia.device.mock
@@ -305,8 +307,12 @@ toc:
   path: /reference/fidl/fuchsia.hardware.goldfish
 - title: fuchsia.hardware.input
   path: /reference/fidl/fuchsia.hardware.input
+- title: fuchsia.hardware.light
+  path: /reference/fidl/fuchsia.hardware.light
 - title: fuchsia.hardware.mediacodec
   path: /reference/fidl/fuchsia.hardware.mediacodec
+- title: fuchsia.hardware.midi
+  path: /reference/fidl/fuchsia.hardware.midi
 - title: fuchsia.hardware.power
   path: /reference/fidl/fuchsia.hardware.power
 - title: fuchsia.hardware.power.statecontrol
@@ -319,6 +325,10 @@ toc:
   path: /reference/fidl/fuchsia.hardware.securemem
 - title: fuchsia.hardware.serial
   path: /reference/fidl/fuchsia.hardware.serial
+- title: fuchsia.hardware.skipblock
+  path: /reference/fidl/fuchsia.hardware.skipblock
+- title: fuchsia.hardware.spi
+  path: /reference/fidl/fuchsia.hardware.spi
 - title: fuchsia.hardware.tee
   path: /reference/fidl/fuchsia.hardware.tee
 - title: fuchsia.hardware.telephony.transport

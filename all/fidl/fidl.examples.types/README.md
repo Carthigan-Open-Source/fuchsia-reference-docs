@@ -42,53 +42,8 @@
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### this_is_a_struct {#this_is_a_struct}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#7)*
-
-
 
 
 
@@ -105,8 +60,6 @@
 
 ### protocols_and_requests {#protocols_and_requests}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#24)*
-
-
 
 
 
@@ -144,8 +97,6 @@
 
 ### primitive_types {#primitive_types}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#31)*
-
-
 
 
 
@@ -232,8 +183,6 @@
 
 ### default_values {#default_values}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#45)*
-
-
 
 
 
@@ -334,8 +283,6 @@
 
 ### arrays {#arrays}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#63)*
-
-
 
 
 
@@ -597,8 +544,6 @@
 
 ### vectors {#vectors}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#106)*
-
-
 
 
 
@@ -1451,8 +1396,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>handle_handle</code></td>
@@ -1728,8 +1671,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>s</code></td>
@@ -1781,8 +1722,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>s</code></td>
@@ -1803,8 +1742,6 @@
 
 ### unions {#unions}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#355)*
-
-
 
 
 
@@ -1831,8 +1768,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>xu</code></td>
@@ -1856,8 +1791,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>i</code></td>
@@ -1878,8 +1811,6 @@
 
 ### requests {#requests}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#370)*
-
-
 
 
 

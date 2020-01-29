@@ -46,46 +46,8 @@ this value was part of previous [Spec] and identifies the part of
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Value'>Value</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>spec</code></td>
-            <td>
-                <code><a class='link' href='#Spec'>Spec</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### NumberValue {#NumberValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#34)*
-
-
 
 <p>Represents a number type in a ui spec with an associated action.</p>
 
@@ -111,8 +73,6 @@ this value was part of previous [Spec] and identifies the part of
 ### TextValue {#TextValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#40)*
 
-
-
 <p>Represents a string type in a ui spec with an associated action.</p>
 
 
@@ -136,8 +96,6 @@ this value was part of previous [Spec] and identifies the part of
 
 ### ButtonValue {#ButtonValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#46)*
-
-
 
 <p>Represents a button type in a ui spec with an associated action.</p>
 
@@ -163,8 +121,6 @@ this value was part of previous [Spec] and identifies the part of
 ### ProgressValue {#ProgressValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#52)*
 
-
-
 <p>Represents a progress indicator type in a ui spec with an associated action.</p>
 
 
@@ -188,8 +144,6 @@ this value was part of previous [Spec] and identifies the part of
 
 ### InputValue {#InputValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#59)*
-
-
 
 <p>Represents an input type in a ui spec with an associated action.</p>
 
@@ -222,8 +176,6 @@ this value was part of previous [Spec] and identifies the part of
 ### IconValue {#IconValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#67)*
 
-
-
 <p>Represents an icon type in a ui spec with an associated action.</p>
 
 
@@ -255,8 +207,6 @@ this value was part of previous [Spec] and identifies the part of
 ### GridValue {#GridValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#74)*
 
-
-
 <p>Represents a grid of strings type in a ui spec with an associated action.</p>
 
 
@@ -280,8 +230,6 @@ this value was part of previous [Spec] and identifies the part of
 
 ### ListValue {#ListValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#80)*
-
-
 
 <p>Represents a list of strings type in a ui spec.</p>
 
@@ -321,8 +269,6 @@ this value was part of previous [Spec] and identifies the part of
 ### GraphValue {#GraphValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#88)*
 
-
-
 <p>Represents a graph type in a ui spec with an associated action.</p>
 
 
@@ -354,8 +300,6 @@ this value was part of previous [Spec] and identifies the part of
 ### Group {#Group}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#110)*
 
-
-
 <p>Represents a group of [Value]s with a title.</p>
 
 
@@ -379,8 +323,6 @@ this value was part of previous [Spec] and identifies the part of
 
 ### Spec {#Spec}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#118)*
-
-
 
 <p>Describes a specification of quick UI.</p>
 

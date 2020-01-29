@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>dest_address</code></td>
@@ -41,8 +39,6 @@
 
 ### MeshPathTable {#MeshPathTable}
 *Defined in [fuchsia.wlan.mesh/wlan_mesh.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mesh/wlan_mesh.fidl#15)*
-
-
 
 
 

@@ -66,9 +66,7 @@ is appropriate.</p>
 ## **STRUCTS**
 
 ### Provider_Watch_Response {#Provider_Watch_Response}
-*generated*
-
-
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#25)*
 
 
 
@@ -77,60 +75,6 @@ is appropriate.</p>
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_Watch_Result'>Provider_Watch_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>processed</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>retry</code></td>
-            <td>
-                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -169,7 +113,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Provider_Watch_Result {#Provider_Watch_Result}
-*generated*
+*Defined in [fuchsia.castconfig/cast_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castconfig/cast_config.fidl#25)*
 
 
 <table>

@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>val</code></td>
@@ -27,8 +25,6 @@
 
 ### BasicUnionStruct {#BasicUnionStruct}
 *Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#22)*
-
-
 
 
 
@@ -48,8 +44,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>u</code></td>
@@ -63,8 +57,6 @@
 
 ### SingleVariantUnionStructWithHeader {#SingleVariantUnionStructWithHeader}
 *Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#34)*
-
-
 
 
 

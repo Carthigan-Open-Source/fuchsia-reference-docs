@@ -149,174 +149,40 @@ already registered.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>utterance</code></td>
-            <td>
-                <code><a class='link' href='#Utterance'>Utterance</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Engine_Enqueue_Response {#Engine_Enqueue_Response}
-*generated*
-
-
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#46)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Engine_Enqueue_Result'>Engine_Enqueue_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Engine_Speak_Response {#Engine_Speak_Response}
-*generated*
-
-
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#50)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Engine_Speak_Result'>Engine_Speak_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>engine_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Engine'>Engine</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### TtsManager_OpenEngine_Response {#TtsManager_OpenEngine_Response}
-*generated*
-
-
+*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl#16)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TtsManager_OpenEngine_Result'>TtsManager_OpenEngine_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>engine</code></td>
-            <td>
-                <code><a class='link' href='#Engine'>Engine</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### EngineRegistry_RegisterEngine_Response {#EngineRegistry_RegisterEngine_Response}
-*generated*
-
-
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#17)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#EngineRegistry_RegisterEngine_Result'>EngineRegistry_RegisterEngine_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 
@@ -414,7 +280,7 @@ splitting when necessary into several utterances.</p>
 ## **UNIONS**
 
 ### Engine_Enqueue_Result {#Engine_Enqueue_Result}
-*generated*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#46)*
 
 
 <table>
@@ -433,7 +299,7 @@ splitting when necessary into several utterances.</p>
         </tr></table>
 
 ### Engine_Speak_Result {#Engine_Speak_Result}
-*generated*
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#50)*
 
 
 <table>
@@ -452,7 +318,7 @@ splitting when necessary into several utterances.</p>
         </tr></table>
 
 ### TtsManager_OpenEngine_Result {#TtsManager_OpenEngine_Result}
-*generated*
+*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl#16)*
 
 
 <table>
@@ -471,7 +337,7 @@ splitting when necessary into several utterances.</p>
         </tr></table>
 
 ### EngineRegistry_RegisterEngine_Result {#EngineRegistry_RegisterEngine_Result}
-*generated*
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#17)*
 
 
 <table>

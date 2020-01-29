@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>wheels</code></td>
@@ -27,8 +25,6 @@
 
 ### Wheel {#Wheel}
 *Defined in [fuchsia.examples/examples.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/examples.test.fidl#11)*
-
-
 
 
 

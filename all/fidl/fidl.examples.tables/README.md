@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>foo</code></td>
@@ -27,8 +25,6 @@
 
 ### B {#B}
 *Defined in [fidl.examples.tables/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/tables.test.fidl#11)*
-
-
 
 
 
@@ -48,8 +44,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>baz</code></td>
@@ -63,8 +57,6 @@
 
 ### D {#D}
 *Defined in [fidl.examples.tables/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/tables.test.fidl#19)*
-
-
 
 
 

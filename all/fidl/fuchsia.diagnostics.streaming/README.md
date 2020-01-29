@@ -10,8 +10,6 @@
 ### Record {#Record}
 *Defined in [fuchsia.diagnostics.streaming/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/streams/record.fidl#22)*
 
-
-
 <p>A record in the diagnostic stream.</p>
 
 
@@ -37,8 +35,6 @@
 
 ### Argument {#Argument}
 *Defined in [fuchsia.diagnostics.streaming/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/streams/record.fidl#31)*
-
-
 
 <p>A named key-value pair in the diagnostic record.</p>
 

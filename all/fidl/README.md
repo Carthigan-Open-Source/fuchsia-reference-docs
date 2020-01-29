@@ -421,7 +421,9 @@
 </tr>
 <tr>
     <td><a href="fuchsia.castsetup/index">fuchsia.castsetup</a></td>
-    <td></td>
+    <td> For internal Google use only.
+ This API is not to be used within the Fuchsia tree.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.castsysteminfo/index">fuchsia.castsysteminfo</a></td>
@@ -461,6 +463,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.device/index">fuchsia.device</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.device.devhost.test/index">fuchsia.device.devhost.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -616,7 +622,15 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.light/index">fuchsia.hardware.light</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.mediacodec/index">fuchsia.hardware.mediacodec</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.midi/index">fuchsia.hardware.midi</a></td>
     <td></td>
 </tr>
 <tr>
@@ -644,6 +658,14 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.skipblock/index">fuchsia.hardware.skipblock</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.spi/index">fuchsia.hardware.spi</a></td>
     <td></td>
 </tr>
 <tr>

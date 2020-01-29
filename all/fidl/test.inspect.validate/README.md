@@ -73,89 +73,8 @@ correctness and memory-packing efficiency.)</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='#InitializationParams'>InitializationParams</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestResult'>TestResult</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code><a class='link' href='#Action'>Action</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestResult'>TestResult</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### CreateNode {#CreateNode}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#35)*
-
-
 
 <p>Tells the puppet to create a Node with the given name, parentage, and ID
 (the id is specified so other nodes can later be created under it).</p>
@@ -189,8 +108,6 @@ correctness and memory-packing efficiency.)</p>
 ### DeleteNode {#DeleteNode}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#42)*
 
-
-
 <p>Tells the puppet to delete the given node.</p>
 
 
@@ -207,8 +124,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### CreateNumericProperty {#CreateNumericProperty}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#59)*
-
-
 
 <p>Tells the puppet to create a property with the given numeric value.</p>
 
@@ -248,8 +163,6 @@ correctness and memory-packing efficiency.)</p>
 ### CreateBytesProperty {#CreateBytesProperty}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#67)*
 
-
-
 <p>Tells the puppet to create a property with the given byte array value.</p>
 
 
@@ -287,8 +200,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### CreateStringProperty {#CreateStringProperty}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#75)*
-
-
 
 <p>Tells the puppet to create a property with the given string value.</p>
 
@@ -328,8 +239,6 @@ correctness and memory-packing efficiency.)</p>
 ### DeleteProperty {#DeleteProperty}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#83)*
 
-
-
 <p>Tells the puppet to delete an existing property.</p>
 
 
@@ -346,8 +255,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### AddNumber {#AddNumber}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#87)*
-
-
 
 
 
@@ -374,8 +281,6 @@ correctness and memory-packing efficiency.)</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -396,8 +301,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### SetNumber {#SetNumber}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#97)*
-
-
 
 
 
@@ -424,8 +327,6 @@ correctness and memory-packing efficiency.)</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -449,8 +350,6 @@ correctness and memory-packing efficiency.)</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -471,8 +370,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### CreateArrayProperty {#CreateArrayProperty}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#112)*
-
-
 
 
 
@@ -520,8 +417,6 @@ correctness and memory-packing efficiency.)</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -549,8 +444,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### ArrayAdd {#ArrayAdd}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#126)*
-
-
 
 
 
@@ -584,8 +477,6 @@ correctness and memory-packing efficiency.)</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -613,8 +504,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### CreateLinearHistogram {#CreateLinearHistogram}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#138)*
-
-
 
 
 
@@ -666,8 +555,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### CreateExponentialHistogram {#CreateExponentialHistogram}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#147)*
-
-
 
 
 
@@ -729,8 +616,6 @@ correctness and memory-packing efficiency.)</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
@@ -751,8 +636,6 @@ correctness and memory-packing efficiency.)</p>
 
 ### InsertMultiple {#InsertMultiple}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#162)*
-
-
 
 
 

@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>b</code></td>
@@ -27,8 +25,6 @@
 
 ### Bar {#Bar}
 *Defined in [fidl.examples.example0/example-0.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-0.test.fidl#11)*
-
-
 
 
 

@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -27,8 +25,6 @@
 
 ### alignas {#alignas}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#12)*
-
-
 
 
 
@@ -48,8 +44,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -63,8 +57,6 @@
 
 ### and {#and}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#20)*
-
-
 
 
 
@@ -84,8 +76,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -99,8 +89,6 @@
 
 ### as {#as}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#28)*
-
-
 
 
 
@@ -120,8 +108,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -135,8 +121,6 @@
 
 ### assert {#assert}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#36)*
-
-
 
 
 
@@ -156,8 +140,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -171,8 +153,6 @@
 
 ### atomic_cancel {#atomic_cancel}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#44)*
-
-
 
 
 
@@ -192,8 +172,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -207,8 +185,6 @@
 
 ### atomic_noexcept {#atomic_noexcept}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#52)*
-
-
 
 
 
@@ -228,8 +204,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -243,8 +217,6 @@
 
 ### await {#await}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#60)*
-
-
 
 
 
@@ -264,8 +236,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -279,8 +249,6 @@
 
 ### bitand {#bitand}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#68)*
-
-
 
 
 
@@ -300,8 +268,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -315,8 +281,6 @@
 
 ### bool {#bool}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#76)*
-
-
 
 
 
@@ -336,8 +300,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -351,8 +313,6 @@
 
 ### break {#break}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#84)*
-
-
 
 
 
@@ -372,8 +332,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -387,8 +345,6 @@
 
 ### case {#case}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#92)*
-
-
 
 
 
@@ -408,8 +364,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -423,8 +377,6 @@
 
 ### chan {#chan}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#100)*
-
-
 
 
 
@@ -444,8 +396,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -459,8 +409,6 @@
 
 ### char16_t {#char16_t}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#108)*
-
-
 
 
 
@@ -480,8 +428,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -495,8 +441,6 @@
 
 ### class {#class}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#116)*
-
-
 
 
 
@@ -516,8 +460,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -531,8 +473,6 @@
 
 ### co_return {#co_return}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#124)*
-
-
 
 
 
@@ -552,8 +492,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -567,8 +505,6 @@
 
 ### coding_traits {#coding_traits}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#132)*
-
-
 
 
 
@@ -588,8 +524,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -603,8 +537,6 @@
 
 ### concept {#concept}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#140)*
-
-
 
 
 
@@ -624,8 +556,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -639,8 +569,6 @@
 
 ### const_cast {#const_cast}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#148)*
-
-
 
 
 
@@ -660,8 +588,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -675,8 +601,6 @@
 
 ### continue {#continue}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#156)*
-
-
 
 
 
@@ -696,8 +620,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -711,8 +633,6 @@
 
 ### covariant {#covariant}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#164)*
-
-
 
 
 
@@ -732,8 +652,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -747,8 +665,6 @@
 
 ### decltype {#decltype}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#172)*
-
-
 
 
 
@@ -768,8 +684,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -783,8 +697,6 @@
 
 ### default {#default}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#180)*
-
-
 
 
 
@@ -804,8 +716,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -819,8 +729,6 @@
 
 ### deferred {#deferred}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#188)*
-
-
 
 
 
@@ -840,8 +748,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -855,8 +761,6 @@
 
 ### do {#do}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#196)*
-
-
 
 
 
@@ -876,8 +780,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -891,8 +793,6 @@
 
 ### dynamic {#dynamic}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#204)*
-
-
 
 
 
@@ -912,8 +812,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -927,8 +825,6 @@
 
 ### else {#else}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#212)*
-
-
 
 
 
@@ -948,8 +844,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -963,8 +857,6 @@
 
 ### ensure_values_instantiated {#ensure_values_instantiated}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#220)*
-
-
 
 
 
@@ -984,8 +876,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -999,8 +889,6 @@
 
 ### empty {#empty}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#228)*
-
-
 
 
 
@@ -1020,8 +908,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1035,8 +921,6 @@
 
 ### explicit {#explicit}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#236)*
-
-
 
 
 
@@ -1056,8 +940,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1071,8 +953,6 @@
 
 ### extends {#extends}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#244)*
-
-
 
 
 
@@ -1092,8 +972,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1107,8 +985,6 @@
 
 ### external {#external}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#252)*
-
-
 
 
 
@@ -1128,8 +1004,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1143,8 +1017,6 @@
 
 ### fallthrough {#fallthrough}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#260)*
-
-
 
 
 
@@ -1164,8 +1036,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1179,8 +1049,6 @@
 
 ### fidl {#fidl}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#268)*
-
-
 
 
 
@@ -1200,8 +1068,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1215,8 +1081,6 @@
 
 ### final {#final}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#276)*
-
-
 
 
 
@@ -1236,8 +1100,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1251,8 +1113,6 @@
 
 ### float {#float}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#284)*
-
-
 
 
 
@@ -1272,8 +1132,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1287,8 +1145,6 @@
 
 ### for {#for}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#292)*
-
-
 
 
 
@@ -1308,8 +1164,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1323,8 +1177,6 @@
 
 ### func {#func}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#300)*
-
-
 
 
 
@@ -1344,8 +1196,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1359,8 +1209,6 @@
 
 ### futures {#futures}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#308)*
-
-
 
 
 
@@ -1380,8 +1228,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1395,8 +1241,6 @@
 
 ### go {#go}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#316)*
-
-
 
 
 
@@ -1416,8 +1260,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1431,8 +1273,6 @@
 
 ### has_invalid_tag {#has_invalid_tag}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#324)*
-
-
 
 
 
@@ -1452,8 +1292,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1467,8 +1305,6 @@
 
 ### if {#if}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#332)*
-
-
 
 
 
@@ -1488,8 +1324,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1503,8 +1337,6 @@
 
 ### implements {#implements}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#340)*
-
-
 
 
 
@@ -1524,8 +1356,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1539,8 +1369,6 @@
 
 ### in {#in}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#348)*
-
-
 
 
 
@@ -1560,8 +1388,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1575,8 +1401,6 @@
 
 ### inline {#inline}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#356)*
-
-
 
 
 
@@ -1596,8 +1420,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1611,8 +1433,6 @@
 
 ### int16 {#int16}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#364)*
-
-
 
 
 
@@ -1632,8 +1452,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1647,8 +1465,6 @@
 
 ### int64 {#int64}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#372)*
-
-
 
 
 
@@ -1668,8 +1484,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1683,8 +1497,6 @@
 
 ### interface {#interface}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#380)*
-
-
 
 
 
@@ -1704,8 +1516,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1719,8 +1529,6 @@
 
 ### is {#is}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#388)*
-
-
 
 
 
@@ -1740,8 +1548,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1755,8 +1561,6 @@
 
 ### lhs {#lhs}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#396)*
-
-
 
 
 
@@ -1776,8 +1580,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1791,8 +1593,6 @@
 
 ### list {#list}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#404)*
-
-
 
 
 
@@ -1812,8 +1612,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1827,8 +1625,6 @@
 
 ### loop {#loop}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#412)*
-
-
 
 
 
@@ -1848,8 +1644,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1863,8 +1657,6 @@
 
 ### map {#map}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#420)*
-
-
 
 
 
@@ -1884,8 +1676,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1899,8 +1689,6 @@
 
 ### mixin {#mixin}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#428)*
-
-
 
 
 
@@ -1920,8 +1708,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1935,8 +1721,6 @@
 
 ### module {#module}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#436)*
-
-
 
 
 
@@ -1956,8 +1740,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -1971,8 +1753,6 @@
 
 ### mut {#mut}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#444)*
-
-
 
 
 
@@ -1992,8 +1772,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2007,8 +1785,6 @@
 
 ### namespace {#namespace}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#452)*
-
-
 
 
 
@@ -2028,8 +1804,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2043,8 +1817,6 @@
 
 ### new {#new}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#460)*
-
-
 
 
 
@@ -2064,8 +1836,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2079,8 +1849,6 @@
 
 ### noexcept {#noexcept}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#468)*
-
-
 
 
 
@@ -2100,8 +1868,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2115,8 +1881,6 @@
 
 ### not {#not}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#476)*
-
-
 
 
 
@@ -2136,8 +1900,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2151,8 +1913,6 @@
 
 ### null {#null}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#484)*
-
-
 
 
 
@@ -2172,8 +1932,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2187,8 +1945,6 @@
 
 ### num {#num}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#492)*
-
-
 
 
 
@@ -2208,8 +1964,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2223,8 +1977,6 @@
 
 ### offset {#offset}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#500)*
-
-
 
 
 
@@ -2244,8 +1996,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2259,8 +2009,6 @@
 
 ### ok {#ok}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#508)*
-
-
 
 
 
@@ -2280,8 +2028,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2295,8 +2041,6 @@
 
 ### operator {#operator}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#516)*
-
-
 
 
 
@@ -2316,8 +2060,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2331,8 +2073,6 @@
 
 ### or {#or}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#524)*
-
-
 
 
 
@@ -2352,8 +2092,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2367,8 +2105,6 @@
 
 ### override {#override}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#532)*
-
-
 
 
 
@@ -2388,8 +2124,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2403,8 +2137,6 @@
 
 ### part {#part}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#540)*
-
-
 
 
 
@@ -2424,8 +2156,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2439,8 +2169,6 @@
 
 ### private {#private}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#548)*
-
-
 
 
 
@@ -2460,8 +2188,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2475,8 +2201,6 @@
 
 ### protected {#protected}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#556)*
-
-
 
 
 
@@ -2496,8 +2220,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2511,8 +2233,6 @@
 
 ### pub {#pub}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#564)*
-
-
 
 
 
@@ -2532,8 +2252,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2547,8 +2265,6 @@
 
 ### pure {#pure}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#572)*
-
-
 
 
 
@@ -2568,8 +2284,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2583,8 +2297,6 @@
 
 ### ref {#ref}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#580)*
-
-
 
 
 
@@ -2604,8 +2316,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2619,8 +2329,6 @@
 
 ### reinterpret_cast {#reinterpret_cast}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#588)*
-
-
 
 
 
@@ -2640,8 +2348,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2655,8 +2361,6 @@
 
 ### result {#result}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#596)*
-
-
 
 
 
@@ -2676,8 +2380,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2691,8 +2393,6 @@
 
 ### return {#return}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#604)*
-
-
 
 
 
@@ -2712,8 +2412,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2727,8 +2425,6 @@
 
 ### rune {#rune}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#612)*
-
-
 
 
 
@@ -2748,8 +2444,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2763,8 +2457,6 @@
 
 ### select {#select}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#620)*
-
-
 
 
 
@@ -2784,8 +2476,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2799,8 +2489,6 @@
 
 ### send {#send}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#628)*
-
-
 
 
 
@@ -2820,8 +2508,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2835,8 +2521,6 @@
 
 ### set_controller {#set_controller}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#636)*
-
-
 
 
 
@@ -2856,8 +2540,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2871,8 +2553,6 @@
 
 ### signed {#signed}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#644)*
-
-
 
 
 
@@ -2892,8 +2572,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2907,8 +2585,6 @@
 
 ### some {#some}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#652)*
-
-
 
 
 
@@ -2928,8 +2604,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2943,8 +2617,6 @@
 
 ### static_assert {#static_assert}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#660)*
-
-
 
 
 
@@ -2964,8 +2636,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -2979,8 +2649,6 @@
 
 ### stream {#stream}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#668)*
-
-
 
 
 
@@ -3000,8 +2668,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3015,8 +2681,6 @@
 
 ### struct {#struct}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#676)*
-
-
 
 
 
@@ -3036,8 +2700,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3051,8 +2713,6 @@
 
 ### super {#super}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#684)*
-
-
 
 
 
@@ -3072,8 +2732,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3087,8 +2745,6 @@
 
 ### synchronized {#synchronized}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#692)*
-
-
 
 
 
@@ -3108,8 +2764,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3123,8 +2777,6 @@
 
 ### this {#this}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#700)*
-
-
 
 
 
@@ -3144,8 +2796,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3159,8 +2809,6 @@
 
 ### throw {#throw}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#708)*
-
-
 
 
 
@@ -3180,8 +2828,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3195,8 +2841,6 @@
 
 ### trait {#trait}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#716)*
-
-
 
 
 
@@ -3216,8 +2860,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3231,8 +2873,6 @@
 
 ### try {#try}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#724)*
-
-
 
 
 
@@ -3252,8 +2892,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3267,8 +2905,6 @@
 
 ### typedef {#typedef}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#732)*
-
-
 
 
 
@@ -3288,8 +2924,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3303,8 +2937,6 @@
 
 ### typename {#typename}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#740)*
-
-
 
 
 
@@ -3324,8 +2956,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3339,8 +2969,6 @@
 
 ### uint16 {#uint16}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#748)*
-
-
 
 
 
@@ -3360,8 +2988,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3375,8 +3001,6 @@
 
 ### uint8 {#uint8}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#756)*
-
-
 
 
 
@@ -3396,8 +3020,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3411,8 +3033,6 @@
 
 ### unsafe {#unsafe}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#764)*
-
-
 
 
 
@@ -3432,8 +3052,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3447,8 +3065,6 @@
 
 ### unsized {#unsized}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#772)*
-
-
 
 
 
@@ -3468,8 +3084,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3483,8 +3097,6 @@
 
 ### using {#using}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#780)*
-
-
 
 
 
@@ -3504,8 +3116,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3519,8 +3129,6 @@
 
 ### value_of {#value_of}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#788)*
-
-
 
 
 
@@ -3540,8 +3148,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3555,8 +3161,6 @@
 
 ### values_map {#values_map}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#796)*
-
-
 
 
 
@@ -3576,8 +3180,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3591,8 +3193,6 @@
 
 ### vec {#vec}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#804)*
-
-
 
 
 
@@ -3612,8 +3212,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3627,8 +3225,6 @@
 
 ### void {#void}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#812)*
-
-
 
 
 
@@ -3648,8 +3244,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3663,8 +3257,6 @@
 
 ### wchar_t {#wchar_t}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#820)*
-
-
 
 
 
@@ -3684,8 +3276,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3699,8 +3289,6 @@
 
 ### which {#which}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#828)*
-
-
 
 
 
@@ -3720,8 +3308,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3735,8 +3321,6 @@
 
 ### with {#with}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#836)*
-
-
 
 
 
@@ -3756,8 +3340,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3771,8 +3353,6 @@
 
 ### xor_eq {#xor_eq}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#844)*
-
-
 
 
 
@@ -3792,8 +3372,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3807,8 +3385,6 @@
 
 ### yield {#yield}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#852)*
-
-
 
 
 
@@ -3828,8 +3404,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>member</code></td>
@@ -3843,8 +3417,6 @@
 
 ### DangerousMembers {#DangerousMembers}
 *Defined in [fidl.test.dangerous.struct.types.lower/fidl.test.dangerous.struct.types.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.lower.test.fidl#860)*
-
-
 
 
 

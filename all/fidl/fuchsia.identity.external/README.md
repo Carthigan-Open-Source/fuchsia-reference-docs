@@ -212,28 +212,8 @@ Connect tokens.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#OauthRefreshTokenRequest'>OauthRefreshTokenRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Oauth_CreateRefreshToken_Response {#Oauth_CreateRefreshToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#41)*
 
 
 
@@ -255,46 +235,8 @@ Connect tokens.</p>
         </tr>
 </table>
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Oauth_CreateRefreshToken_Result'>Oauth_CreateRefreshToken_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#OauthAccessTokenFromOauthRefreshTokenRequest'>OauthAccessTokenFromOauthRefreshTokenRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Oauth_GetAccessTokenFromRefreshToken_Response {#Oauth_GetAccessTokenFromRefreshToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#48)*
 
 
 
@@ -303,42 +245,6 @@ Connect tokens.</p>
             <td><code>access_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OauthAccessToken'>OauthAccessToken</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Oauth_GetAccessTokenFromRefreshToken_Result'>Oauth_GetAccessTokenFromRefreshToken_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix4 {#SomeLongAnonymousPrefix4}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>refresh_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OauthRefreshToken'>OauthRefreshToken</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -346,103 +252,25 @@ Connect tokens.</p>
 </table>
 
 ### Oauth_RevokeRefreshToken_Response {#Oauth_RevokeRefreshToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#51)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix5 {#SomeLongAnonymousPrefix5}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Oauth_RevokeRefreshToken_Result'>Oauth_RevokeRefreshToken_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix6 {#SomeLongAnonymousPrefix6}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>access_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OauthAccessToken'>OauthAccessToken</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Oauth_RevokeAccessToken_Response {#Oauth_RevokeAccessToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#54)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SomeLongAnonymousPrefix7 {#SomeLongAnonymousPrefix7}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Oauth_RevokeAccessToken_Result'>Oauth_RevokeAccessToken_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix8 {#SomeLongAnonymousPrefix8}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OpenIdToken'>OpenIdToken</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### OpenIdConnect_RevokeIdToken_Response {#OpenIdConnect_RevokeIdToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#62)*
 
 
 
@@ -450,46 +278,8 @@ Connect tokens.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SomeLongAnonymousPrefix9 {#SomeLongAnonymousPrefix9}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#OpenIdConnect_RevokeIdToken_Result'>OpenIdConnect_RevokeIdToken_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix10 {#SomeLongAnonymousPrefix10}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#OpenIdTokenFromOauthRefreshTokenRequest'>OpenIdTokenFromOauthRefreshTokenRequest</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response {#OauthOpenIdConnect_GetIdTokenFromRefreshToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#88)*
 
 
 
@@ -498,42 +288,6 @@ Connect tokens.</p>
             <td><code>id_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OpenIdToken'>OpenIdToken</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix11 {#SomeLongAnonymousPrefix11}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result'>OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix12 {#SomeLongAnonymousPrefix12}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#OpenIdUserInfoFromOauthAccessTokenRequest'>OpenIdUserInfoFromOauthAccessTokenRequest</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -541,9 +295,7 @@ Connect tokens.</p>
 </table>
 
 ### OauthOpenIdConnect_GetUserInfoFromAccessToken_Response {#OauthOpenIdConnect_GetUserInfoFromAccessToken_Response}
-*generated*
-
-
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#92)*
 
 
 
@@ -552,24 +304,6 @@ Connect tokens.</p>
             <td><code>user_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.identity.tokens/'>fuchsia.identity.tokens</a>/<a class='link' href='../fuchsia.identity.tokens/#OpenIdUserInfo'>OpenIdUserInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix13 {#SomeLongAnonymousPrefix13}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#OauthOpenIdConnect_GetUserInfoFromAccessToken_Result'>OauthOpenIdConnect_GetUserInfoFromAccessToken_Result</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -789,7 +523,7 @@ Info response as defined by OpenID Connect.</p>
 ## **UNIONS**
 
 ### Oauth_CreateRefreshToken_Result {#Oauth_CreateRefreshToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#41)*
 
 
 <table>
@@ -808,7 +542,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_GetAccessTokenFromRefreshToken_Result {#Oauth_GetAccessTokenFromRefreshToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#48)*
 
 
 <table>
@@ -827,7 +561,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_RevokeRefreshToken_Result {#Oauth_RevokeRefreshToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#51)*
 
 
 <table>
@@ -846,7 +580,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### Oauth_RevokeAccessToken_Result {#Oauth_RevokeAccessToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#54)*
 
 
 <table>
@@ -865,7 +599,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### OpenIdConnect_RevokeIdToken_Result {#OpenIdConnect_RevokeIdToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#62)*
 
 
 <table>
@@ -884,7 +618,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result {#OauthOpenIdConnect_GetIdTokenFromRefreshToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#88)*
 
 
 <table>
@@ -903,7 +637,7 @@ Info response as defined by OpenID Connect.</p>
         </tr></table>
 
 ### OauthOpenIdConnect_GetUserInfoFromAccessToken_Result {#OauthOpenIdConnect_GetUserInfoFromAccessToken_Result}
-*generated*
+*Defined in [fuchsia.identity.external/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.external/auth_provider.fidl#92)*
 
 
 <table>

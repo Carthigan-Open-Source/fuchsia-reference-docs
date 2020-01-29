@@ -28,24 +28,6 @@
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix0 {#SomeLongAnonymousPrefix0}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>iface</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fidl.examples.echo/'>fidl.examples.echo</a>/<a class='link' href='../fidl.examples.echo/#Echo'>Echo</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 

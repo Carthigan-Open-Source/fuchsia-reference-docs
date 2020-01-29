@@ -5,6 +5,28 @@
 
 ## **PROTOCOLS**
 
+## DeviceWatcherTester {#DeviceWatcherTester}
+*Defined in [fuchsia.camera.test/device_watcher_tester.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/device_watcher/device_watcher_tester.test.fidl#12)*
+
+<p>This interface provides manipulation methods for a standard DeviceWatcher. This is intended for
+test purposes only.</p>
+
+### InjectDevice {#InjectDevice}
+
+<p>Inserts the given controller implementation as a new device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>controller</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.camera2.hal/'>fuchsia.camera2.hal</a>/<a class='link' href='../fuchsia.camera2.hal/#Controller'>Controller</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## IspTester {#IspTester}
 *Defined in [fuchsia.camera.test/isp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/test/isp_tester/isp.fidl#30)*
 
@@ -73,78 +95,8 @@ Returns the status from the test.</p>
 
 ## **STRUCTS**
 
-### SomeLongAnonymousPrefix1 {#SomeLongAnonymousPrefix1}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code><a class='link' href='#TestReport'>TestReport</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix2 {#SomeLongAnonymousPrefix2}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>stream</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#Stream'>Stream</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SomeLongAnonymousPrefix3 {#SomeLongAnonymousPrefix3}
-*generated*
-
-*anonymous struct*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>buffers</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### TestReport {#TestReport}
 *Defined in [fuchsia.camera.test/isp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/test/isp_tester/isp.fidl#16)*
-
-
 
 <p>Returns the result summary of a test run</p>
 

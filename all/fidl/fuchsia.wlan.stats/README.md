@@ -12,8 +12,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>count</code></td>
@@ -34,8 +32,6 @@
 
 ### PacketCounter {#PacketCounter}
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#12)*
-
-
 
 
 
@@ -90,8 +86,6 @@
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>any_packet</code></td>
@@ -127,8 +121,6 @@
 ### RssiStats {#RssiStats}
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#34)*
 
-
-
 <p>RssiStats count the occurrence of the RSSIs.
 RSSI value r's occurrence is counted in the bin[-r],
 where r is defined in [-128, 0] in dBm.</p>
@@ -147,8 +139,6 @@ where r is defined in [-128, 0] in dBm.</p>
 
 ### ClientMlmeStats {#ClientMlmeStats}
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#39)*
-
-
 
 
 
@@ -210,8 +200,6 @@ where r is defined in [-128, 0] in dBm.</p>
 
 
 
-
-
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>not_used</code></td>
@@ -225,8 +213,6 @@ where r is defined in [-128, 0] in dBm.</p>
 
 ### IfaceStats {#IfaceStats}
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#60)*
-
-
 
 
 
