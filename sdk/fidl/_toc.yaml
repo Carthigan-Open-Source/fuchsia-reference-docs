@@ -135,6 +135,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.pty
 - title: fuchsia.hardware.rtc
   path: /reference/fidl/fuchsia.hardware.rtc
+- title: fuchsia.hardware.securemem
+  path: /reference/fidl/fuchsia.hardware.securemem
 - title: fuchsia.hardware.serial
   path: /reference/fidl/fuchsia.hardware.serial
 - title: fuchsia.hardware.skipblock
