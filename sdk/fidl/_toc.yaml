@@ -21,6 +21,8 @@ toc:
   path: /reference/fidl/fuchsia.bluetooth.avrcp.test
 - title: fuchsia.bluetooth.bredr
   path: /reference/fidl/fuchsia.bluetooth.bredr
+- title: fuchsia.bluetooth.component
+  path: /reference/fidl/fuchsia.bluetooth.component
 - title: fuchsia.bluetooth.control
   path: /reference/fidl/fuchsia.bluetooth.control
 - title: fuchsia.bluetooth.gatt
