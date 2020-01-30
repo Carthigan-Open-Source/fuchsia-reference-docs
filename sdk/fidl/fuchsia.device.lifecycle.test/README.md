@@ -1,0 +1,278 @@
+[TOC]
+
+# fuchsia.device.lifecycle.test
+
+
+## **PROTOCOLS**
+
+## TestDevice {#TestDevice}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#9)*
+
+
+### AddChild {#AddChild}
+
+<p>Adds a child device and returns a unique |id| for the created device.
+|complete_init| specifies whether the init hook should be replied to immediately,
+or completed later by the caller with |CompleteChildInit|.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>init_complete</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>init_status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_AddChild_Result'>TestDevice_AddChild_Result</a></code>
+            </td>
+        </tr></table>
+
+### RemoveChild {#RemoveChild}
+
+<p>Removes the child device of the given |id|.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>child_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_RemoveChild_Result'>TestDevice_RemoveChild_Result</a></code>
+            </td>
+        </tr></table>
+
+### CompleteChildInit {#CompleteChildInit}
+
+<p>Replies to the child init hook.
+Returns an error if the child has no pending init.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>child_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_CompleteChildInit_Result'>TestDevice_CompleteChildInit_Result</a></code>
+            </td>
+        </tr></table>
+
+### SubscribeToLifecycle {#SubscribeToLifecycle}
+
+<p>Registers the client for device lifecycle events.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>client</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Lifecycle'>Lifecycle</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_SubscribeToLifecycle_Result'>TestDevice_SubscribeToLifecycle_Result</a></code>
+            </td>
+        </tr></table>
+
+## Lifecycle {#Lifecycle}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#26)*
+
+
+### OnChildPreRelease {#OnChildPreRelease}
+
+<p>Sent when the ChildPreRelease hook is called.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>child_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### TestDevice_AddChild_Response {#TestDevice_AddChild_Response}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>child_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestDevice_RemoveChild_Response {#TestDevice_RemoveChild_Response}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_CompleteChildInit_Response {#TestDevice_CompleteChildInit_Response}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#20)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_SubscribeToLifecycle_Response {#TestDevice_SubscribeToLifecycle_Response}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#23)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
+
+
+
+
+
+## **UNIONS**
+
+### TestDevice_AddChild_Result {#TestDevice_AddChild_Result}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#13)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_AddChild_Response'>TestDevice_AddChild_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestDevice_RemoveChild_Result {#TestDevice_RemoveChild_Result}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#16)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_RemoveChild_Response'>TestDevice_RemoveChild_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestDevice_CompleteChildInit_Result {#TestDevice_CompleteChildInit_Result}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_CompleteChildInit_Response'>TestDevice_CompleteChildInit_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestDevice_SubscribeToLifecycle_Result {#TestDevice_SubscribeToLifecycle_Result}
+*Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-lifecycle/lifecycle.test.fidl#23)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_SubscribeToLifecycle_Response'>TestDevice_SubscribeToLifecycle_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+

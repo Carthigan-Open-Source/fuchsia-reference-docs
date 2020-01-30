@@ -69,8 +69,16 @@ toc:
   path: /reference/fidl/fuchsia.device
 - title: fuchsia.device.devhost.test
   path: /reference/fidl/fuchsia.device.devhost.test
+- title: fuchsia.device.lifecycle.test
+  path: /reference/fidl/fuchsia.device.lifecycle.test
 - title: fuchsia.device.manager
   path: /reference/fidl/fuchsia.device.manager
+- title: fuchsia.device.mock
+  path: /reference/fidl/fuchsia.device.mock
+- title: fuchsia.device.power.test
+  path: /reference/fidl/fuchsia.device.power.test
+- title: fuchsia.device.schedule.work.test
+  path: /reference/fidl/fuchsia.device.schedule.work.test
 - title: fuchsia.device.test
   path: /reference/fidl/fuchsia.device.test
 - title: fuchsia.devicesettings
@@ -137,6 +145,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.tee
 - title: fuchsia.hardware.telephony.transport
   path: /reference/fidl/fuchsia.hardware.telephony.transport
+- title: fuchsia.hardware.test
+  path: /reference/fidl/fuchsia.hardware.test
 - title: fuchsia.hardware.thermal
   path: /reference/fidl/fuchsia.hardware.thermal
 - title: fuchsia.hardware.usb.peripheral
