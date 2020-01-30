@@ -1211,6 +1211,25 @@
             </td>
         </tr></table>
 
+### GetNumEventAggregatorRuns {#GetNumEventAggregatorRuns}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>num_runs</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
 ### GenerateAggregatedObservations {#GenerateAggregatedObservations}
 
 
