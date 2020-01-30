@@ -398,6 +398,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.lowpan.spinel/index">fuchsia.lowpan.spinel</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.math/index">fuchsia.math</a></td>
     <td></td>
 </tr>
