@@ -5,8 +5,46 @@
 
 ## **PROTOCOLS**
 
+## ComponentController {#ComponentController}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#33)*
+
+
+### OnTerminated {#OnTerminated}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>exit_code</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+### Kill {#Kill}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>success</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ## FdbRemoteControl {#FdbRemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#25)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#47)*
 
 
 ### RunComponent {#RunComponent}
@@ -38,13 +76,52 @@
             </td>
         </tr></table>
 
+### StartComponent {#StartComponent}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code>string[2083]</code>
+            </td>
+        </tr><tr>
+            <td><code>args</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>success</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### RebootDevice {#RebootDevice}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>reboot_type</code></td>
+            <td>
+                <code><a class='link' href='#RebootType'>RebootType</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -58,6 +135,30 @@
 
 
 
+## **ENUMS**
+
+### RebootType {#RebootType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>REBOOT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RECOVERY</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BOOTLOADER</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -65,7 +166,7 @@
 ### RunComponentResponse {#RunComponentResponse}
 
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#13)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#22)*
 
 
 

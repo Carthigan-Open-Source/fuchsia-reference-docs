@@ -159,8 +159,6 @@ toc:
   path: /reference/fidl/fuchsia.accessibility.tts
 - title: fuchsia.amber
   path: /reference/fidl/fuchsia.amber
-- title: fuchsia.app.discover
-  path: /reference/fidl/fuchsia.app.discover
 - title: fuchsia.auth
   path: /reference/fidl/fuchsia.auth
 - title: fuchsia.auth.oldtokens
@@ -303,6 +301,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.ethernet
 - title: fuchsia.hardware.ethertap
   path: /reference/fidl/fuchsia.hardware.ethertap
+- title: fuchsia.hardware.ftdi
+  path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
 - title: fuchsia.hardware.input
@@ -373,6 +373,8 @@ toc:
   path: /reference/fidl/fuchsia.intl
 - title: fuchsia.io
   path: /reference/fidl/fuchsia.io
+- title: fuchsia.io.test
+  path: /reference/fidl/fuchsia.io.test
 - title: fuchsia.io2
   path: /reference/fidl/fuchsia.io2
 - title: fuchsia.kernel

@@ -324,10 +324,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.app.discover/index">fuchsia.app.discover</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
     <td></td>
 </tr>
@@ -614,6 +610,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.ftdi/index">fuchsia.hardware.ftdi</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
     <td></td>
 </tr>
@@ -760,6 +760,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.io/index">fuchsia.io</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.io.test/index">fuchsia.io.test</a></td>
     <td></td>
 </tr>
 <tr>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MockDevice {#MockDevice}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#87)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#96)*
 
 <p>Interface for controlling a mock device.  The test suite will implement this interface.
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
@@ -306,7 +306,7 @@ to perform that list of actions in order.</p>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
             </td>
         </tr><tr>
-            <td><code>flags</code></td>
+            <td><code>requested_state</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -417,8 +417,23 @@ to perform that list of actions in order.</p>
 
 
 
+### ResumeReplyDone {#ResumeReplyDone}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ## MockDeviceThread {#MockDeviceThread}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#113)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#123)*
 
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
@@ -485,12 +500,27 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
+### ResumeReplyDone {#ResumeReplyDone}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### HookInvocation {#HookInvocation}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#10)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#10)*
 
 <p>A record of the invocation of a hook</p>
 
@@ -524,7 +554,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 </table>
 
 ### UnbindReplyAction {#UnbindReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#20)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#20)*
 
 <p>Marker struct for unbind reply action</p>
 
@@ -542,7 +572,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 </table>
 
 ### SuspendReplyAction {#SuspendReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#26)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#26)*
 
 <p>Marker struct for suspend reply action</p>
 
@@ -559,8 +589,26 @@ this interface.  Closing the interface causes the thread to exit.</p>
         </tr>
 </table>
 
+### ResumeReplyAction {#ResumeReplyAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#32)*
+
+<p>Marker struct for resume reply action</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Value that will be echoed back in the completion message</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### AddDeviceAction {#AddDeviceAction}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#35)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#41)*
 
 <p>Request to add a new child device</p>
 
@@ -628,7 +676,7 @@ debug messages.</p>
 ## **UNIONS**
 
 ### Action {#Action}
-*Defined in [fuchsia.device.mock/mock-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#58)*
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#64)*
 
 <p>What a hook should do.</p>
 
@@ -682,6 +730,12 @@ debug messages.</p>
             </td>
             <td><p>Signal that the suspend has completed.</p>
 </td>
+        </tr><tr>
+            <td><code>resume_reply</code></td>
+            <td>
+                <code><a class='link' href='#ResumeReplyAction'>ResumeReplyAction</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -694,7 +748,7 @@ debug messages.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PROPERTIES_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#31">MAX_PROPERTIES_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#37">MAX_PROPERTIES_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -702,7 +756,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#32">MAX_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#38">MAX_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -710,7 +764,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_ACTIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#81">MAX_ACTIONS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#90">MAX_ACTIONS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -718,7 +772,7 @@ debug messages.</p>
             <td></td>
         </tr>
     <tr id="MAX_WRITE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.fidl#82">MAX_WRITE_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/mock-device/mock-device.test.fidl#91">MAX_WRITE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>

@@ -92,6 +92,35 @@
 
 
 
+## DisplayProvider {#DisplayProvider}
+*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#25)*
+
+
+### Get {#Get}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Processed {#Processed}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 
 
 ## **STRUCTS**

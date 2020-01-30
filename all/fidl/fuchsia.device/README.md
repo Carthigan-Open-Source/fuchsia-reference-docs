@@ -230,26 +230,6 @@ Each set bit in <code>set_flags</code> will then be set in the log flags state.<
             </td>
         </tr></table>
 
-### DebugResume {#DebugResume}
-
-<p>Debug command: execute the device's resume hook</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### RunCompatibilityTests {#RunCompatibilityTests}
 
 <p>Runs compatibility tests for the driver that binds to this device.
@@ -611,7 +591,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_GetDevicePowerCaps_Response {#Controller_GetDevicePowerCaps_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#174)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#171)*
 
 
 
@@ -627,7 +607,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_UpdatePowerStateMapping_Response {#Controller_UpdatePowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#188)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#185)*
 
 
 
@@ -636,7 +616,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_GetPowerStateMapping_Response {#Controller_GetPowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#192)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#189)*
 
 
 
@@ -943,7 +923,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetDevicePowerCaps_Result {#Controller_GetDevicePowerCaps_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#174)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#171)*
 
 
 <table>
@@ -962,7 +942,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UpdatePowerStateMapping_Result {#Controller_UpdatePowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#188)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#185)*
 
 
 <table>
@@ -981,7 +961,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetPowerStateMapping_Result {#Controller_GetPowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#192)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#189)*
 
 
 <table>

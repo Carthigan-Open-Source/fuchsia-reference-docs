@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ElementManager {#ElementManager}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#20)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#27)*
 
 <p>The ElementManager is responsible for service requests to add elements to a
 session.</p>
@@ -26,7 +26,9 @@ element component is actively running, or not, is left to the session's
 discretion. For example, a session may decide to conserve resources by
 suspending an element which is not in focus, or delay the running of an
 element until a more appropriate time.</p>
-<p><code>spec</code> describes the Element to add.</p>
+<p><code>spec</code> describes the Element to add.
+<code>element_controller</code> can be used to set and get annotations on the Element
+created by the <code>ElementManager</code>.</p>
 
 #### Request
 <table>
@@ -35,6 +37,11 @@ element until a more appropriate time.</p>
             <td><code>spec</code></td>
             <td>
                 <code><a class='link' href='#ElementSpec'>ElementSpec</a></code>
+            </td>
+        </tr><tr>
+            <td><code>element_controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ElementController'>ElementController</a>&gt;?</code>
             </td>
         </tr></table>
 
@@ -46,6 +53,60 @@ element until a more appropriate time.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#ElementManager_ProposeElement_Result'>ElementManager_ProposeElement_Result</a></code>
+            </td>
+        </tr></table>
+
+## ElementController {#ElementController}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#44)*
+
+
+### SetAnnotations {#SetAnnotations}
+
+<p>The server is expected to adhere to the following conventions:</p>
+<ul>
+<li>If a key is new, a new annotation is added.</li>
+<li>If a key already exists, the annotation is updated.</li>
+<li>If a key exists with a null value, the annotation is deleted.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ElementController_SetAnnotations_Result'>ElementController_SetAnnotations_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetAnnotations {#GetAnnotations}
+
+<p>Returns the current <code>annotations</code> for the controlled element.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
         </tr></table>
 
@@ -86,7 +147,16 @@ be destroyed.</p>
 ## **STRUCTS**
 
 ### ElementManager_ProposeElement_Response {#ElementManager_ProposeElement_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#31)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ElementController_SetAnnotations_Response {#ElementController_SetAnnotations_Response}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#49)*
 
 
 
@@ -110,7 +180,7 @@ be destroyed.</p>
 ### ProposeElementError {#ProposeElementError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#35)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#56)*
 
 <p>Errors which can be returned when attempting to add elements to a session.</p>
 
@@ -125,6 +195,22 @@ Type: <code>uint32</code>
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The session rejected the proposal to add the element.</p>
+</td>
+        </tr></table>
+
+### AnnotationError {#AnnotationError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#65)*
+
+<p>Error returned from calls to SetAnnotations().</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>REJECTED</code></td>
+            <td><code>1</code></td>
+            <td><p>The session rejected the annotations to add to the controlled element.</p>
 </td>
         </tr></table>
 
@@ -153,10 +239,30 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
+### Annotations {#Annotations}
+
+
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#11)*
+
+<p>Describes the annotations which is metadata that describes an element.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>custom_annotations</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+            </td>
+            <td><p>The user-defined annotations.</p>
+</td>
+        </tr></table>
+
 ### ElementSpec {#ElementSpec}
 
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#44)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#71)*
 
 <p>Describes an Element to be added to a session.</p>
 
@@ -170,6 +276,14 @@ Type: <code>uint32</code>
                 <code>string[4096]</code>
             </td>
             <td><p>The component URL of the Element.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+            <td><p>Initial <code>Annotations</code> on the element. Optional.</p>
 </td>
         </tr></table>
 
@@ -198,7 +312,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ElementManager_ProposeElement_Result {#ElementManager_ProposeElement_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#31)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#41)*
 
 
 <table>
@@ -212,6 +326,25 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ElementController_SetAnnotations_Result {#ElementController_SetAnnotations_Result}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#49)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ElementController_SetAnnotations_Response'>ElementController_SetAnnotations_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
             <td></td>
         </tr></table>
