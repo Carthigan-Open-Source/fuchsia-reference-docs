@@ -2651,6 +2651,18 @@ the capability to read.</p>
 In append mode, the seek offset is moved to the end before every
 write, the two steps performed in an atomic manner.</p>
 </td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>stream</code></td>
+            <td>
+                <code>handle&lt;stream&gt;</code>
+            </td>
+            <td><p>An optional stream object, which can be used to read to and write from
+the file.</p>
+<p>Reading and writing the file using the stream object can be up to 20x
+faster than reading and writing the file using the Read and Write
+operations in the <a class='link' href='#File'>File</a> protocol.</p>
+</td>
         </tr></table>
 
 ### MemoryInfo {#MemoryInfo}
