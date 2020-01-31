@@ -123,6 +123,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.display
 - title: fuchsia.hardware.ethernet
   path: /reference/fidl/fuchsia.hardware.ethernet
+- title: fuchsia.hardware.ftdi
+  path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
 - title: fuchsia.hardware.input

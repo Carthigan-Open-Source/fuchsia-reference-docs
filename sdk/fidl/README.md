@@ -254,6 +254,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.ftdi/index">fuchsia.hardware.ftdi</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
     <td></td>
 </tr>
