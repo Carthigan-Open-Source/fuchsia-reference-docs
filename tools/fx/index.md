@@ -12,7 +12,7 @@ Also see the [global options and flags](fx.md) that affect all subcommands.
 
 ## Main subcommands
 
-Subcommands that are part of the [fx workflow](//docs/development/workflows/fx.md).
+Subcommands that are part of the [fx workflow](/docs/development/workflows/fx.md).
 
 Command | Category | Description
 ------- | -------- | -----------
