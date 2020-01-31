@@ -224,7 +224,7 @@ The protocol over said stream will be a <code>ZirconChannel</code>.</p>
 </table>
 
 ### SocketHandle {#SocketHandle}
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#34)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#39)*
 
 <p>A proxied socket.</p>
 
@@ -240,9 +240,9 @@ The protocol over said stream will be a <code>ZirconSocket</code>.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>options</code></td>
+            <td><code>socket_type</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#SocketType'>SocketType</a></code>
             </td>
             <td><p>Socket options, per <code>zx_socket_create</code>.</p>
 </td>
@@ -309,6 +309,24 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td><p>The <code>hoist</code> Rust crate embedding Overnet.</p>
 </td>
+        </tr></table>
+
+### SocketType {#SocketType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DATAGRAM</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STREAM</code></td>
+            <td><code>1</code></td>
+            <td></td>
         </tr></table>
 
 

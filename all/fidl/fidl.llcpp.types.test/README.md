@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#54)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#54)*
 
 
 ### TestMethod {#TestMethod}
@@ -34,7 +34,7 @@
         </tr></table>
 
 ## Baz {#Baz}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#67)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#67)*
 
 
 ### Foo {#Foo}
@@ -66,7 +66,7 @@
 ## **STRUCTS**
 
 ### CopyableStruct {#CopyableStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#7)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#7)*
 
 
 
@@ -82,7 +82,7 @@
 </table>
 
 ### MoveOnlyStruct {#MoveOnlyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#11)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#11)*
 
 
 
@@ -98,7 +98,7 @@
 </table>
 
 ### FooRequest {#FooRequest}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#59)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#59)*
 
 <p>Verifies that method argument types don't conflict with user-defined types.</p>
 
@@ -115,7 +115,7 @@
 </table>
 
 ### FooResponse {#FooResponse}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#63)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#63)*
 
 
 
@@ -131,7 +131,7 @@
 </table>
 
 ### TestXUnionStruct {#TestXUnionStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#71)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#71)*
 
 
 
@@ -155,7 +155,7 @@
 ### SampleTable {#SampleTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#44)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#44)*
 
 <p>Verifies that user code can build and access tables.</p>
 
@@ -188,7 +188,7 @@
 ### SampleEmptyTable {#SampleEmptyTable}
 
 
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#51)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#51)*
 
 <p>Verifies that an empty table compiles.</p>
 
@@ -202,7 +202,7 @@
 ## **UNIONS**
 
 ### TestUnion {#TestUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#16)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#16)*
 
 <p>Verifies that user code can manipulate these union payloads.</p>
 
@@ -232,7 +232,7 @@
 ## **XUNIONS**
 
 ### TestXUnion {#TestXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#22)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#22)*
 
 
 <table>
@@ -257,7 +257,7 @@
         </tr></table>
 
 ### TestStrictXUnion {#TestStrictXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/types.test.fidl#28)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#28)*
 
 
 <table>

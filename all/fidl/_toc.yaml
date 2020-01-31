@@ -229,10 +229,16 @@ toc:
   path: /reference/fidl/fuchsia.device
 - title: fuchsia.device.devhost.test
   path: /reference/fidl/fuchsia.device.devhost.test
+- title: fuchsia.device.lifecycle.test
+  path: /reference/fidl/fuchsia.device.lifecycle.test
 - title: fuchsia.device.manager
   path: /reference/fidl/fuchsia.device.manager
 - title: fuchsia.device.mock
   path: /reference/fidl/fuchsia.device.mock
+- title: fuchsia.device.power.test
+  path: /reference/fidl/fuchsia.device.power.test
+- title: fuchsia.device.schedule.work.test
+  path: /reference/fidl/fuchsia.device.schedule.work.test
 - title: fuchsia.device.test
   path: /reference/fidl/fuchsia.device.test
 - title: fuchsia.devicesettings
@@ -273,8 +279,6 @@ toc:
   path: /reference/fidl/fuchsia.fonts.experimental
 - title: fuchsia.fshost
   path: /reference/fidl/fuchsia.fshost
-- title: fuchsia.game.tennis
-  path: /reference/fidl/fuchsia.game.tennis
 - title: fuchsia.gpu.magma
   path: /reference/fidl/fuchsia.gpu.magma
 - title: fuchsia.hardware.audio
@@ -333,6 +337,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.tee
 - title: fuchsia.hardware.telephony.transport
   path: /reference/fidl/fuchsia.hardware.telephony.transport
+- title: fuchsia.hardware.test
+  path: /reference/fidl/fuchsia.hardware.test
 - title: fuchsia.hardware.thermal
   path: /reference/fidl/fuchsia.hardware.thermal
 - title: fuchsia.hardware.usb.peripheral
@@ -399,6 +405,8 @@ toc:
   path: /reference/fidl/fuchsia.logger
 - title: fuchsia.lowpan
   path: /reference/fidl/fuchsia.lowpan
+- title: fuchsia.lowpan.spinel
+  path: /reference/fidl/fuchsia.lowpan.spinel
 - title: fuchsia.math
   path: /reference/fidl/fuchsia.math
 - title: fuchsia.maxwell.internal
@@ -481,6 +489,8 @@ toc:
   path: /reference/fidl/fuchsia.overnet.examples.interfacepassing
 - title: fuchsia.overnet.protocol
   path: /reference/fidl/fuchsia.overnet.protocol
+- title: fuchsia.overnet.socketpassingexample
+  path: /reference/fidl/fuchsia.overnet.socketpassingexample
 - title: fuchsia.paver
   path: /reference/fidl/fuchsia.paver
 - title: fuchsia.perfmon.cpu

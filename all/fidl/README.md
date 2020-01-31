@@ -466,11 +466,23 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.device.lifecycle.test/index">fuchsia.device.lifecycle.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.device.manager/index">fuchsia.device.manager</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.device.mock/index">fuchsia.device.mock</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.device.power.test/index">fuchsia.device.power.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.device.schedule.work.test/index">fuchsia.device.schedule.work.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -551,10 +563,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.fshost/index">fuchsia.fshost</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.game.tennis/index">fuchsia.game.tennis</a></td>
     <td></td>
 </tr>
 <tr>
@@ -674,6 +682,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.telephony.transport/index">fuchsia.hardware.telephony.transport</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.test/index">fuchsia.hardware.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -815,6 +827,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.lowpan/index">fuchsia.lowpan</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.lowpan.spinel/index">fuchsia.lowpan.spinel</a></td>
     <td></td>
 </tr>
 <tr>
@@ -979,6 +995,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.overnet.protocol/index">fuchsia.overnet.protocol</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.overnet.socketpassingexample/index">fuchsia.overnet.socketpassingexample</a></td>
     <td></td>
 </tr>
 <tr>

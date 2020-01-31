@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ErrorMethods {#ErrorMethods}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#16)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#16)*
 
 <p>Protocol for testing methods with error types.
 In the implementation, each method is hardcoded to return either the
@@ -62,7 +62,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 ## Frobinator {#Frobinator}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#21)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#21)*
 
 
 ### Frob {#Frob}
@@ -124,7 +124,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ## **STRUCTS**
 
 ### ErrorMethods_NoArgsPrimitiveError_Response {#ErrorMethods_NoArgsPrimitiveError_Response}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#17)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#17)*
 
 
 
@@ -133,7 +133,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 </table>
 
 ### ErrorMethods_ManyArgsCustomError_Response {#ErrorMethods_ManyArgsCustomError_Response}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#18)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#18)*
 
 
 
@@ -169,7 +169,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 ### MyError {#MyError}
 Type: <code>int32</code>
 
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#7)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#7)*
 
 
 
@@ -191,7 +191,7 @@ Type: <code>int32</code>
 ## **UNIONS**
 
 ### ErrorMethods_NoArgsPrimitiveError_Result {#ErrorMethods_NoArgsPrimitiveError_Result}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#17)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#17)*
 
 
 <table>
@@ -210,7 +210,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### ErrorMethods_ManyArgsCustomError_Result {#ErrorMethods_ManyArgsCustomError_Result}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/llcpp/protocol.test.fidl#18)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#18)*
 
 
 <table>
