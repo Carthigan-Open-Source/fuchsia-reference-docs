@@ -270,6 +270,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.nand/index">fuchsia.hardware.nand</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power.statecontrol/index">fuchsia.hardware.power.statecontrol</a></td>
     <td></td>
 </tr>
