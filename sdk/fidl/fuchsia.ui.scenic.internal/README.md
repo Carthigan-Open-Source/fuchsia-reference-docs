@@ -146,6 +146,33 @@ information from their parent before calling Present(), if they wish.</p>
 
 
 
+### UnlinkFromParent {#UnlinkFromParent}
+
+<p>Disconnects this Graph from its parent Graph and returns the GraphLinkToken used to
+establish the link. This token can then be used to establish a new link with the Parent
+graph.</p>
+<p>To clear the existing content from the screen without unlinking the current Graph, use
+SetRootTransform(0) instead.</p>
+<p>Despite having a return type, this function is still feed-forward Like LinkToParent() and
+requires a call to Present() to be executed. The GraphLinkToken will be returned after the
+presented operations have been executed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#GraphLinkToken'>GraphLinkToken</a></code>
+            </td>
+        </tr></table>
+
 ### ClearGraph {#ClearGraph}
 
 <p>This function will reset all state on this interface.</p>
