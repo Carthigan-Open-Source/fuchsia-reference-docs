@@ -383,6 +383,36 @@ construct a new object).</p>
 
 
 
+### ReleaseLink {#ReleaseLink}
+
+<p>Releasing a Link removes the attached sub-Graph from the scene, even if the Link is still
+connected to a Transform.</p>
+<p>Use SetLinkOnTransform(transform_id, 0) to clean up references to deleted Links.</p>
+<p>Despite having a return type, this function is still feed-forward Like LinkToParent() and
+requires a call to Present() to be executed. The ContentLinkToken will be returned after the
+presented operations have been executed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#LinkId'>LinkId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
+            </td>
+        </tr></table>
+
 ## Snapshot {#Snapshot}
 *Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl#20)*
 
