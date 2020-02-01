@@ -43,7 +43,7 @@
             </td>
         </tr></table>
 
-## FdbRemoteControl {#FdbRemoteControl}
+## RemoteControl {#RemoteControl}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#47)*
 
 

@@ -336,6 +336,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.a2dp/index">fuchsia.bluetooth.a2dp</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.avdtp/index">fuchsia.bluetooth.avdtp</a></td>
     <td></td>
 </tr>
@@ -349,6 +353,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.bluetooth.bredr/index">fuchsia.bluetooth.bredr</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.bluetooth.component/index">fuchsia.bluetooth.component</a></td>
     <td></td>
 </tr>
 <tr>
@@ -639,6 +647,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.midi/index">fuchsia.hardware.midi</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.nand/index">fuchsia.hardware.nand</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1164,6 +1176,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.test.breakpoints/index">fuchsia.test.breakpoints</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.test.echofactory/index">fuchsia.test.echofactory</a></td>
     <td></td>
 </tr>
 <tr>

@@ -165,6 +165,8 @@ toc:
   path: /reference/fidl/fuchsia.auth.oldtokens
 - title: fuchsia.bluetooth
   path: /reference/fidl/fuchsia.bluetooth
+- title: fuchsia.bluetooth.a2dp
+  path: /reference/fidl/fuchsia.bluetooth.a2dp
 - title: fuchsia.bluetooth.avdtp
   path: /reference/fidl/fuchsia.bluetooth.avdtp
 - title: fuchsia.bluetooth.avrcp
@@ -173,6 +175,8 @@ toc:
   path: /reference/fidl/fuchsia.bluetooth.avrcp.test
 - title: fuchsia.bluetooth.bredr
   path: /reference/fidl/fuchsia.bluetooth.bredr
+- title: fuchsia.bluetooth.component
+  path: /reference/fidl/fuchsia.bluetooth.component
 - title: fuchsia.bluetooth.control
   path: /reference/fidl/fuchsia.bluetooth.control
 - title: fuchsia.bluetooth.gatt
@@ -317,6 +321,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.mediacodec
 - title: fuchsia.hardware.midi
   path: /reference/fidl/fuchsia.hardware.midi
+- title: fuchsia.hardware.nand
+  path: /reference/fidl/fuchsia.hardware.nand
 - title: fuchsia.hardware.power
   path: /reference/fidl/fuchsia.hardware.power
 - title: fuchsia.hardware.power.statecontrol
@@ -573,6 +579,8 @@ toc:
   path: /reference/fidl/fuchsia.test
 - title: fuchsia.test.breakpoints
   path: /reference/fidl/fuchsia.test.breakpoints
+- title: fuchsia.test.echofactory
+  path: /reference/fidl/fuchsia.test.echofactory
 - title: fuchsia.test.echos
   path: /reference/fidl/fuchsia.test.echos
 - title: fuchsia.test.hub

@@ -34,7 +34,7 @@
         </tr></table>
 
 ## Reverser {#Reverser}
-*Defined in [fuchsia.examples.inspect/reverser.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/examples/inspect/fidl/reverser.test.fidl#9)*
+*Defined in [fuchsia.examples.inspect/reverser.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/examples/inspect/fidl/reverser.test.fidl#10)*
 
 
 ### Reverse {#Reverse}
