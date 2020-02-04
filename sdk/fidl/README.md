@@ -278,10 +278,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.input/index">fuchsia.hardware.input</a></td>
     <td></td>
 </tr>
@@ -342,10 +338,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.thermal/index">fuchsia.hardware.thermal</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.hardware.usb.device/index">fuchsia.hardware.usb.device</a></td>
     <td></td>
 </tr>
 <tr>

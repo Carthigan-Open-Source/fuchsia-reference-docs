@@ -135,8 +135,6 @@ toc:
   path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
-- title: fuchsia.hardware.i2c
-  path: /reference/fidl/fuchsia.hardware.i2c
 - title: fuchsia.hardware.input
   path: /reference/fidl/fuchsia.hardware.input
 - title: fuchsia.hardware.light
@@ -167,8 +165,6 @@ toc:
   path: /reference/fidl/fuchsia.hardware.test
 - title: fuchsia.hardware.thermal
   path: /reference/fidl/fuchsia.hardware.thermal
-- title: fuchsia.hardware.usb.device
-  path: /reference/fidl/fuchsia.hardware.usb.device
 - title: fuchsia.hardware.usb.peripheral
   path: /reference/fidl/fuchsia.hardware.usb.peripheral
 - title: fuchsia.hardware.usb.virtual.bus
