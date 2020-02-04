@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Realm {#Realm}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#15)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#16)*
 
 <p>A protocol used by a component instance to manage its own realm, such as for
 binding to its children.</p>
@@ -178,7 +178,7 @@ won't be observed by the iterator after this method returns.</p>
         </tr></table>
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#81)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#82)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -258,7 +258,7 @@ the component's resources.</li>
         </tr></table>
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#23)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#24)*
 
 <p>An interface for running components.</p>
 <p>This interface is implemented by components that provide an execution
@@ -320,7 +320,7 @@ resources.</li>
         </tr></table>
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#110)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#111)*
 
 <p>An interface for binding client connections and controlling the lifetime
 of a component instance started using <code>ComponentRunner.Start()</code>.</p>
@@ -408,7 +408,7 @@ is exited we expect the system will reboot.</p>
     </table>
 
 ## WorkScheduler {#WorkScheduler}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#40)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#41)*
 
 <p>Framework service: API for scheduling and canceling work. Each component instance can access
 work items that it has scheduled (but not others' scheduled work items). Work items are
@@ -476,7 +476,7 @@ reschedule work roughly every <code>work_request.period</code> until the the wor
         </tr></table>
 
 ## Worker {#Worker}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#57)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#58)*
 
 <p>Component-exposed service: Work scheduler connects to this service to invoke scheduled work item
 callbacks. The service implementation is responsible for invoking the code that corresponds to
@@ -509,7 +509,7 @@ provider (i.e., the framework) and no one else.</p>
         </tr></table>
 
 ## WorkSchedulerControl {#WorkSchedulerControl}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#69)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#70)*
 
 <p>Framework service: Administrative API for controlling parameters of the <code>WorkScheduler</code>
 framework service. So long as there are work items with deadlines in the next <code>batch_period</code>,
@@ -573,7 +573,7 @@ a number of nanoseconds between dispatching batches of work.</p>
 ## **STRUCTS**
 
 ### RealmRef {#RealmRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#19)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
 
 <p>A reference to a component’s containing realm, i.e. the parent component.</p>
 
@@ -583,7 +583,7 @@ a number of nanoseconds between dispatching batches of work.</p>
 </table>
 
 ### SelfRef {#SelfRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#23)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#25)*
 
 <p>A reference to the component itself.</p>
 
@@ -593,7 +593,7 @@ a number of nanoseconds between dispatching batches of work.</p>
 </table>
 
 ### ChildRef {#ChildRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#27)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#29)*
 
 <p>A reference to one of the component's child instances.</p>
 
@@ -602,7 +602,7 @@ a number of nanoseconds between dispatching batches of work.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#child_name'>child_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent. If <code>collection</code> is set,
 <code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.
@@ -612,7 +612,7 @@ Required.</p>
         </tr><tr>
             <td><code>collection</code></td>
             <td>
-                <code><a class='link' href='#collection_name'>collection_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#collection_name'>collection_name</a></code>
             </td>
             <td><p>The collection <code>name</code> belongs to. If omitted, <code>name</code> references a static
 instance. This field must be omitted if the <code>ChildRef</code> is being used in
@@ -623,7 +623,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### CollectionRef {#CollectionRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#39)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#41)*
 
 <p>A reference to one of the component's collections.</p>
 
@@ -632,7 +632,7 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#collection_name'>collection_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#collection_name'>collection_name</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -640,7 +640,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### StorageRef {#StorageRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#44)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#46)*
 
 <p>A reference to one of the component's storage sections.</p>
 
@@ -657,7 +657,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### FrameworkRef {#FrameworkRef}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#49)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#51)*
 
 <p>A reference to the component framework itself.</p>
 
@@ -694,7 +694,7 @@ through &quot;P&quot; (their common ancestor).</p>
 </table>
 
 ### Realm_BindChild_Response {#Realm_BindChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#41)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*
 
 
 
@@ -703,7 +703,7 @@ through &quot;P&quot; (their common ancestor).</p>
 </table>
 
 ### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#52)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#53)*
 
 
 
@@ -712,7 +712,7 @@ through &quot;P&quot; (their common ancestor).</p>
 </table>
 
 ### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#65)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#66)*
 
 
 
@@ -721,7 +721,7 @@ through &quot;P&quot; (their common ancestor).</p>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#76)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#77)*
 
 
 
@@ -770,7 +770,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### ComponentRunner_Start_Response {#ComponentRunner_Start_Response}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
 
 
 
@@ -779,7 +779,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### WorkScheduler_ScheduleWork_Response {#WorkScheduler_ScheduleWork_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#44)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#45)*
 
 
 
@@ -788,7 +788,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### WorkScheduler_CancelWork_Response {#WorkScheduler_CancelWork_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#47)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#48)*
 
 
 
@@ -797,7 +797,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### Worker_DoWork_Response {#Worker_DoWork_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#58)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#59)*
 
 
 
@@ -806,7 +806,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### WorkSchedulerControl_GetBatchPeriod_Response {#WorkSchedulerControl_GetBatchPeriod_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#73)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#74)*
 
 
 
@@ -822,7 +822,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### WorkSchedulerControl_SetBatchPeriod_Response {#WorkSchedulerControl_SetBatchPeriod_Response}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#77)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#78)*
 
 
 
@@ -837,7 +837,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 ### StartupMode {#StartupMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#30)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#33)*
 
 <p>Describes under what conditions the component may be started.</p>
 
@@ -860,7 +860,7 @@ started by binding to it.</p>
 ### Durability {#Durability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/collection_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl#18)*
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl#20)*
 
 <p>The durability of component instances created in a collection.</p>
 
@@ -882,7 +882,7 @@ or it is explicitly destroyed.</p>
 ### StorageType {#StorageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/storage_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/storage_decl.fidl#8)*
+*Defined in [fuchsia.sys2/storage_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/storage_decl.fidl#10)*
 
 <p>The type of storage offered by this component.</p>
 
@@ -906,63 +906,6 @@ and other information about the component</p>
 </td>
         </tr></table>
 
-### Error {#Error}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sys2/error.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/error.fidl#8)*
-
-<p>Standard error codes for component framework protocols.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INTERNAL</code></td>
-            <td><code>1</code></td>
-            <td><p>Component manager encountered an otherwise unspecified error while
-performing the operation.</p>
-</td>
-        </tr><tr>
-            <td><code>INVALID_ARGUMENTS</code></td>
-            <td><code>2</code></td>
-            <td><p>At least one argument had an invalid format.</p>
-</td>
-        </tr><tr>
-            <td><code>UNSUPPORTED</code></td>
-            <td><code>3</code></td>
-            <td><p>The feature is not yet supported.</p>
-</td>
-        </tr><tr>
-            <td><code>INSTANCE_NOT_FOUND</code></td>
-            <td><code>4</code></td>
-            <td><p>The component instance was not found.</p>
-</td>
-        </tr><tr>
-            <td><code>INSTANCE_ALREADY_EXISTS</code></td>
-            <td><code>5</code></td>
-            <td><p>The component instance already exists.</p>
-</td>
-        </tr><tr>
-            <td><code>INSTANCE_CANNOT_START</code></td>
-            <td><code>6</code></td>
-            <td><p>The component instance could not be started.</p>
-</td>
-        </tr><tr>
-            <td><code>INSTANCE_CANNOT_RESOLVE</code></td>
-            <td><code>7</code></td>
-            <td><p>Failed to resolve the component's declaration.</p>
-</td>
-        </tr><tr>
-            <td><code>COLLECTION_NOT_FOUND</code></td>
-            <td><code>8</code></td>
-            <td><p>The component collection was not found.</p>
-</td>
-        </tr><tr>
-            <td><code>NO_SPACE</code></td>
-            <td><code>9</code></td>
-            <td><p>There was insufficient space to perform the operation.</p>
-</td>
-        </tr></table>
-
 
 
 ## **TABLES**
@@ -970,7 +913,7 @@ performing the operation.</p>
 ### ChildDecl {#ChildDecl}
 
 
-*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#8)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#11)*
 
 <p>Statically declares a child component instance.</p>
 
@@ -981,7 +924,7 @@ performing the operation.</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#child_name'>child_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent.</p>
 <p>Must be non-empty, unique among all siblings, and contain only the
@@ -991,7 +934,7 @@ following characters: [a-z0-9-_.].</p>
             <td>2</td>
             <td><code>url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td><p>The child component's URL.</p>
 <p>Must be non-empty and a well-formed URL.</p>
@@ -1009,7 +952,7 @@ following characters: [a-z0-9-_.].</p>
 ### CollectionDecl {#CollectionDecl}
 
 
-*Defined in [fuchsia.sys2/collection_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl#8)*
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl#10)*
 
 <p>Statically declares a component instance collection.</p>
 
@@ -1020,7 +963,7 @@ following characters: [a-z0-9-_.].</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#collection_name'>collection_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#collection_name'>collection_name</a></code>
             </td>
             <td><p>The name of the collection. Instances created in the collection are
 scoped to this name.</p>
@@ -1157,7 +1100,7 @@ Runner capabilities can be exposed to the parent's realm or offered to children.
 ### ExposeServiceDecl {#ExposeServiceDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#23)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#24)*
 
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
@@ -1209,7 +1152,7 @@ framework.</p>
 ### ExposeProtocolDecl {#ExposeProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#49)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#50)*
 
 <p>Declares a legacy service exposed to a component's containing realm, such as
 a legacy service exposed by the component or one of its children at runtime.</p>
@@ -1260,7 +1203,7 @@ framework.</p>
 ### ExposeDirectoryDecl {#ExposeDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#70)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#71)*
 
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
@@ -1325,7 +1268,7 @@ framework.</p>
 ### ExposeRunnerDecl {#ExposeRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#97)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#98)*
 
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
@@ -1346,7 +1289,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>The name of the runner, by which it was presented to this component.</p>
 </td>
@@ -1363,7 +1306,7 @@ framework.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
@@ -1372,7 +1315,7 @@ framework.</p>
 ### OfferServiceDecl {#OfferServiceDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#26)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#27)*
 
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1423,7 +1366,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### OfferProtocolDecl {#OfferProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#51)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#52)*
 
 <p>Declares a legacy service offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
@@ -1473,7 +1416,7 @@ FIDL protocol.</p>
 ### OfferDirectoryDecl {#OfferDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#71)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#72)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -1538,7 +1481,7 @@ itself, or one of its other children.</p>
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#98)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#99)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -1577,7 +1520,7 @@ storage offered by the component itself.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#113)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#114)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1599,7 +1542,7 @@ or one of its other children.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>Name of the runner being offered.</p>
 </td>
@@ -1616,7 +1559,7 @@ or one of its other children.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
 </td>
@@ -1625,7 +1568,7 @@ or one of its other children.</p>
 ### RunnerDecl {#RunnerDecl}
 
 
-*Defined in [fuchsia.sys2/runner_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/runner_decl.fidl#8)*
+*Defined in [fuchsia.sys2/runner_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/runner_decl.fidl#10)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -1636,7 +1579,7 @@ or one of its other children.</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>The name of this runner.</p>
 </td>
@@ -1662,7 +1605,7 @@ Must be <code>realm</code>, <code>self</code>, or <code>child</code>.</p>
 ### StorageDecl {#StorageDecl}
 
 
-*Defined in [fuchsia.sys2/storage_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/storage_decl.fidl#22)*
+*Defined in [fuchsia.sys2/storage_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/storage_decl.fidl#24)*
 
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
@@ -1702,7 +1645,7 @@ path by which the capability was presented to the component.</p>
 ### UseServiceDecl {#UseServiceDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#24)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#25)*
 
 <p>Declares a service used by a component, which was offered to the component's
 environment.</p>
@@ -1746,7 +1689,7 @@ namespace.</p>
 ### UseProtocolDecl {#UseProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#47)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#48)*
 
 <p>Declares a legacy service used by a component, which was offered to the
 component's environment.</p>
@@ -1789,7 +1732,7 @@ namespace.</p>
 ### UseDirectoryDecl {#UseDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#65)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#66)*
 
 <p>Declares a directory used by a component, which was offered to the
 component's environment.</p>
@@ -1846,7 +1789,7 @@ namespace.</p>
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#89)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#90)*
 
 <p>Declares storage used by a component, which was offered to the component's
 environment.</p>
@@ -1877,7 +1820,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#102)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#103)*
 
 <p>Declares a runner used by a component, which was offered to the component's
 environment.</p>
@@ -1889,7 +1832,7 @@ environment.</p>
             <td>1</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>The name of the runner, as it was presented to this component by the
 realm.</p>
@@ -1947,7 +1890,7 @@ applications.</p>
 ### ComponentStartInfo {#ComponentStartInfo}
 
 
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#50)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#51)*
 
 <p>Parameters for starting a new component instance.</p>
 
@@ -2032,7 +1975,7 @@ the component.</p>
 ### WorkRequest {#WorkRequest}
 
 
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#22)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#23)*
 
 <p>Parameters for a new piece of work to be scheduled.</p>
 
@@ -2064,7 +2007,7 @@ until it is canceled.</p>
 ## **UNIONS**
 
 ### Realm_BindChild_Result {#Realm_BindChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#41)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*
 
 
 <table>
@@ -2077,13 +2020,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#52)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#53)*
 
 
 <table>
@@ -2096,13 +2039,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#65)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#66)*
 
 
 <table>
@@ -2115,13 +2058,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#76)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#77)*
 
 
 <table>
@@ -2134,13 +2077,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### ComponentRunner_Start_Result {#ComponentRunner_Start_Result}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
 
 
 <table>
@@ -2153,13 +2096,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### WorkScheduler_ScheduleWork_Result {#WorkScheduler_ScheduleWork_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#44)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#45)*
 
 
 <table>
@@ -2172,13 +2115,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### WorkScheduler_CancelWork_Result {#WorkScheduler_CancelWork_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#47)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#48)*
 
 
 <table>
@@ -2191,13 +2134,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### Worker_DoWork_Result {#Worker_DoWork_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#58)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#59)*
 
 
 <table>
@@ -2210,13 +2153,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### WorkSchedulerControl_GetBatchPeriod_Result {#WorkSchedulerControl_GetBatchPeriod_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#73)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#74)*
 
 
 <table>
@@ -2229,13 +2172,13 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
 
 ### WorkSchedulerControl_SetBatchPeriod_Result {#WorkSchedulerControl_SetBatchPeriod_Result}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#77)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#78)*
 
 
 <table>
@@ -2248,7 +2191,7 @@ until it is canceled.</p>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -2258,7 +2201,7 @@ until it is canceled.</p>
 ## **XUNIONS**
 
 ### ExposeDecl {#ExposeDecl}
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#11)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#12)*
 
 <p>Declares a capability exposed to either a component's containing realm or to the framework.
 For example, a legacy service exposed by the component at runtime.</p>
@@ -2291,7 +2234,7 @@ For example, a legacy service exposed by the component at runtime.</p>
         </tr></table>
 
 ### OfferDecl {#OfferDecl}
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#12)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#13)*
 
 <p>Declares a capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -2331,7 +2274,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Ref {#Ref}
-*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#9)*
+*Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#11)*
 
 <p>A reference to a capability source or destination relative to this
 component.</p>
@@ -2376,7 +2319,7 @@ component.</p>
         </tr></table>
 
 ### UseDecl {#UseDecl}
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#11)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#12)*
 
 <p>Declares a capability used by a component, which was offered to the
 component's environment.</p>
@@ -2415,7 +2358,7 @@ component's environment.</p>
         </tr></table>
 
 ### Start {#Start}
-*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#13)*
+*Defined in [fuchsia.sys2/work_scheduler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#14)*
 
 <p>Different ways to specify when to schedule a work item for the first time.</p>
 
@@ -2518,7 +2461,7 @@ number of nanoseconds since the system was powered on.</p>
 </td>
         </tr>
     <tr id="MAX_WORK_ID_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#9">MAX_WORK_ID_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#10">MAX_WORK_ID_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -2533,23 +2476,8 @@ number of nanoseconds since the system was powered on.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="child_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/types.fidl#7">child_name</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_CHILD_NAME_LENGTH'>MAX_CHILD_NAME_LENGTH</a></code>]</td>
-            <td></td>
-        </tr><tr id="collection_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/types.fidl#8">collection_name</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_COLLECTION_NAME_LENGTH'>MAX_COLLECTION_NAME_LENGTH</a></code>]</td>
-            <td></td>
-        </tr><tr id="runner_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/types.fidl#9">runner_name</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_RUNNER_NAME_LENGTH'>MAX_RUNNER_NAME_LENGTH</a></code>]</td>
-            <td></td>
-        </tr><tr id="WorkId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#10">WorkId</a></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="WorkId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/work_scheduler.fidl#11">WorkId</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_WORK_ID_LENGTH'>MAX_WORK_ID_LENGTH</a></code>]</td>
             <td></td>

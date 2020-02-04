@@ -126,6 +126,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component/index">fuchsia.component</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.data/index">fuchsia.data</a></td>
     <td></td>
 </tr>
@@ -768,6 +772,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.update.channelcontrol/index">fuchsia.update.channelcontrol</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
 </tr>
 <tr>
