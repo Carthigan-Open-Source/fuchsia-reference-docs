@@ -341,6 +341,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.device/index">fuchsia.hardware.usb.device</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.peripheral/index">fuchsia.hardware.usb.peripheral</a></td>
     <td></td>
 </tr>
