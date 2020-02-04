@@ -1,0 +1,222 @@
+[TOC]
+
+# fuchsia.hardware.i2c
+
+
+## **PROTOCOLS**
+
+## Device {#Device}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#30)*
+
+
+### SubordinateTransfer {#SubordinateTransfer}
+
+<p>Send and receive data on the I2C device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>in</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8196]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>out</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8196]</code>
+            </td>
+        </tr></table>
+
+## Device2 {#Device2}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#38)*
+
+
+### Transfer {#Transfer}
+
+<p>Write and read segments of data for a particular I2C device.</p>
+<p>The |segments_is_write| vector specifies the type (write or read) of each segment.
+The |write_segments_data| vector of segments specifies the data to write for each write
+segment. Each segment itself is a vector of uint8s, so |write_segments_data| is a vector of
+vectors of uint8s.
+The |read_segments_length| vector specifies the length of the read segments.
+If there is no error, |read_segments_data| returns a vector of segments, with each segment
+data itself returned in vectors.</p>
+<p>For a simple I2C read, for instance 2 bytes write followed by one byte read,
+|segments_is_write| would be a vector with 2 elements: true, false and
+|write_segments_data| would be a vector with 1 element including the 2 bytes address of the
+read. Upon success |read_segments_data| would return a vector with one element, the byte
+read.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>segments_is_write</code></td>
+            <td>
+                <code>vector&lt;bool&gt;[8]</code>
+            </td>
+        </tr><tr>
+            <td><code>write_segments_data</code></td>
+            <td>
+                <code>vector&lt;vector&gt;[8]</code>
+            </td>
+        </tr><tr>
+            <td><code>read_segments_length</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device2_Transfer_Result'>Device2_Transfer_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### Device2_Transfer_Response {#Device2_Transfer_Response}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>read_segments_data</code></td>
+            <td>
+                <code>vector&lt;vector&gt;[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Segment {#Segment}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#24)*
+
+<p>Segment header for a serialized SubordinateTransfer.
+TODO(ZX-3029): Avoid requiring serialization and have SubordinateTransfer take an argument of
+<code>vector&lt;Segment&gt;:MAX_SEGMENTS</code> instead once we have better support in the C bindings or for C++.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>len</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### SegmentType {#SegmentType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>END</code></td>
+            <td><code>1</code></td>
+            <td><p>Flags the end of a serialized list of segments.</p>
+</td>
+        </tr><tr>
+            <td><code>READ</code></td>
+            <td><code>2</code></td>
+            <td><p>Segment to be read from the I2C device.</p>
+</td>
+        </tr><tr>
+            <td><code>WRITE</code></td>
+            <td><code>3</code></td>
+            <td><p>Segment to be written to the I2C device.</p>
+</td>
+        </tr></table>
+
+
+
+
+
+## **UNIONS**
+
+### Device2_Transfer_Result {#Device2_Transfer_Result}
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#57)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device2_Transfer_Response'>Device2_Transfer_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRANSFER_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#9">MAX_TRANSFER_SIZE</a></td>
+            <td>
+                    <code>8196</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_SEGMENTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-i2c/i2c.fidl#10">MAX_COUNT_SEGMENTS</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
+
+
+
