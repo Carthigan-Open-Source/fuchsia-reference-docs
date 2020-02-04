@@ -28,6 +28,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.blobfs/index">fuchsia.blobfs</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth/index">fuchsia.bluetooth</a></td>
     <td></td>
 </tr>
@@ -207,6 +211,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.fonts/index">fuchsia.fonts</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.fs/index">fuchsia.fs</a></td>
     <td></td>
 </tr>
 <tr>

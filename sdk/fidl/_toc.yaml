@@ -11,6 +11,8 @@ toc:
   path: /reference/fidl/fuchsia.auth
 - title: fuchsia.auth.oldtokens
   path: /reference/fidl/fuchsia.auth.oldtokens
+- title: fuchsia.blobfs
+  path: /reference/fidl/fuchsia.blobfs
 - title: fuchsia.bluetooth
   path: /reference/fidl/fuchsia.bluetooth
 - title: fuchsia.bluetooth.avdtp
@@ -101,6 +103,8 @@ toc:
   path: /reference/fidl/fuchsia.feedback
 - title: fuchsia.fonts
   path: /reference/fidl/fuchsia.fonts
+- title: fuchsia.fs
+  path: /reference/fidl/fuchsia.fs
 - title: fuchsia.fshost
   path: /reference/fidl/fuchsia.fshost
 - title: fuchsia.gpu.magma
