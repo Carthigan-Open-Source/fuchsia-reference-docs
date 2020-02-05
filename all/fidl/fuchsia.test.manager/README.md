@@ -22,7 +22,7 @@ v2 component test.</p>
     <tr>
             <td><code>suite_url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
         </tr><tr>
             <td><code>logger</code></td>

@@ -120,6 +120,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.service.test/index">fidl.service.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.after/index">fidl.test.after</a></td>
     <td></td>
 </tr>
@@ -332,6 +336,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.blobfs/index">fuchsia.blobfs</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth/index">fuchsia.bluetooth</a></td>
     <td></td>
 </tr>
@@ -439,6 +447,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.cobalt.test/index">fuchsia.cobalt.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.component/index">fuchsia.component</a></td>
     <td></td>
 </tr>
 <tr>
@@ -567,6 +579,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.fonts.experimental/index">fuchsia.fonts.experimental</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.fs/index">fuchsia.fs</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1095,6 +1111,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.shell/index">fuchsia.shell</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.simplecamera/index">fuchsia.simplecamera</a></td>
     <td></td>
 </tr>
@@ -1344,6 +1364,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.update.installer/index">fuchsia.update.installer</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
 </tr>
 <tr>

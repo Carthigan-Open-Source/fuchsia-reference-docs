@@ -549,7 +549,7 @@ to the device.</p>
             <td>1</td>
             <td><code>keys</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a>&gt;[150]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a>&gt;[256]</code>
             </td>
             <td><p>The list of keys that this keyboard contains.</p>
 </td>
@@ -1157,7 +1157,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
     <tr id="KEYBOARD_MAX_NUM_KEYS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#11">KEYBOARD_MAX_NUM_KEYS</a></td>
             <td>
-                    <code>150</code>
+                    <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Hardcoded max sizes for keyboard vectors. These sizes should be increased

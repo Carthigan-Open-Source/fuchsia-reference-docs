@@ -57,6 +57,8 @@ toc:
   path: /reference/fidl/fidl.llcpp.types.test
 - title: fidl.rust.test.compilation
   path: /reference/fidl/fidl.rust.test.compilation
+- title: fidl.service.test
+  path: /reference/fidl/fidl.service.test
 - title: fidl.test.after
   path: /reference/fidl/fidl.test.after
 - title: fidl.test.before
@@ -163,6 +165,8 @@ toc:
   path: /reference/fidl/fuchsia.auth
 - title: fuchsia.auth.oldtokens
   path: /reference/fidl/fuchsia.auth.oldtokens
+- title: fuchsia.blobfs
+  path: /reference/fidl/fuchsia.blobfs
 - title: fuchsia.bluetooth
   path: /reference/fidl/fuchsia.bluetooth
 - title: fuchsia.bluetooth.a2dp
@@ -217,6 +221,8 @@ toc:
   path: /reference/fidl/fuchsia.cobalt
 - title: fuchsia.cobalt.test
   path: /reference/fidl/fuchsia.cobalt.test
+- title: fuchsia.component
+  path: /reference/fidl/fuchsia.component
 - title: fuchsia.component.test
   path: /reference/fidl/fuchsia.component.test
 - title: fuchsia.data
@@ -281,6 +287,8 @@ toc:
   path: /reference/fidl/fuchsia.fonts
 - title: fuchsia.fonts.experimental
   path: /reference/fidl/fuchsia.fonts.experimental
+- title: fuchsia.fs
+  path: /reference/fidl/fuchsia.fs
 - title: fuchsia.fshost
   path: /reference/fidl/fuchsia.fshost
 - title: fuchsia.gpu.magma
@@ -537,6 +545,8 @@ toc:
   path: /reference/fidl/fuchsia.settings
 - title: fuchsia.setui
   path: /reference/fidl/fuchsia.setui
+- title: fuchsia.shell
+  path: /reference/fidl/fuchsia.shell
 - title: fuchsia.simplecamera
   path: /reference/fidl/fuchsia.simplecamera
 - title: fuchsia.space
@@ -663,6 +673,8 @@ toc:
   path: /reference/fidl/fuchsia.update.channelcontrol
 - title: fuchsia.update.installer
   path: /reference/fidl/fuchsia.update.installer
+- title: fuchsia.url
+  path: /reference/fidl/fuchsia.url
 - title: fuchsia.virtualaudio
   path: /reference/fidl/fuchsia.virtualaudio
 - title: fuchsia.virtualization

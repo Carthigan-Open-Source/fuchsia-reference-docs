@@ -273,7 +273,7 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><code>component_url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[2083]</code>
             </td>
             <td><p>The component URL of the Element.</p>
 </td>
@@ -301,7 +301,7 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><code>session_url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>string[2083]</code>
             </td>
             <td><p>The component URL of the session.</p>
 </td>
