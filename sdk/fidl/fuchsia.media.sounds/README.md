@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#13)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#14)*
 
 <p>Allows clients to play fire-and-forget sounds.</p>
 
@@ -14,7 +14,8 @@
 
 <p>Adds a sound to the collection maintained for the client, reading the sound from a file.
 If <code>id</code> identifies an existing sound in the collection, the service will close the
-connection.</p>
+connection. Returns the duration of the sound or an error status returned from an I/O
+operation.</p>
 <p>Currently, only PCM WAV files are supported.</p>
 
 #### Request
@@ -26,9 +27,9 @@ connection.</p>
                 <code>uint32</code>
             </td>
         </tr><tr>
-            <td><code>file_channel</code></td>
+            <td><code>file</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
             </td>
         </tr></table>
 
@@ -133,16 +134,23 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 ## **STRUCTS**
 
 ### Player_AddSoundFromFile_Response {#Player_AddSoundFromFile_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#19)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#21)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>duration</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Player_PlaySound_Response {#Player_PlaySound_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#44)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#46)*
 
 
 
@@ -157,7 +165,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 ### PlaySoundError {#PlaySoundError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#48)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#50)*
 
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
@@ -177,7 +185,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Player_AddSoundFromFile_Result {#Player_AddSoundFromFile_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#19)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#21)*
 
 
 <table>
@@ -196,7 +204,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Player_PlaySound_Result {#Player_PlaySound_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#44)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#46)*
 
 
 <table>
