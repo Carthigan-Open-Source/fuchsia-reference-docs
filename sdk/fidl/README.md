@@ -242,6 +242,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.block.encrypted/index">fuchsia.hardware.block.encrypted</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.block.partition/index">fuchsia.hardware.block.partition</a></td>
     <td></td>
 </tr>

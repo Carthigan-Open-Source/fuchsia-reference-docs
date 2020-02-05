@@ -117,6 +117,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.backlight
 - title: fuchsia.hardware.block
   path: /reference/fidl/fuchsia.hardware.block
+- title: fuchsia.hardware.block.encrypted
+  path: /reference/fidl/fuchsia.hardware.block.encrypted
 - title: fuchsia.hardware.block.partition
   path: /reference/fidl/fuchsia.hardware.block.partition
 - title: fuchsia.hardware.block.volume
