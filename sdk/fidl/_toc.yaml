@@ -5,6 +5,8 @@ toc:
   path: /reference/fidl/fidl.examples.echo
 - title: fidl.service.test
   path: /reference/fidl/fidl.service.test
+- title: fidl.test.simple
+  path: /reference/fidl/fidl.test.simple
 - title: fuchsia.accessibility.semantics
   path: /reference/fidl/fuchsia.accessibility.semantics
 - title: fuchsia.amber
