@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Node {#Node}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#172)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#177)*
 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
@@ -253,7 +253,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 ## File {#File}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#325)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#330)*
 
 <p>File defines the interface of a node which contains a flat layout of data.</p>
 
@@ -794,7 +794,7 @@ requested access rights.</p>
         </tr></table>
 
 ## DirectoryWatcher {#DirectoryWatcher}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#445)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#450)*
 
 <p>DirectoryWatcher transmits messages from a filesystem server
 about events happening in the filesystem. Clients can register
@@ -817,7 +817,7 @@ filter which events they want to receive notifications for.</p>
 
 
 ## Directory {#Directory}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#452)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#457)*
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
@@ -1380,7 +1380,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#628)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#633)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -2138,11 +2138,20 @@ connection that does not have the capability to read.</p>
 <p>The &quot;<code>FILE_SIGNAL_</code>&quot; values may be observed on this event.</p>
 </td>
             <td>No default</td>
+        </tr><tr>
+            <td><code>stream</code></td>
+            <td>
+                <code>handle&lt;stream&gt;?</code>
+            </td>
+            <td><p>A placeholder for future stream support.</p>
+<p>Currently, servers are required not to send a handle in this field.</p>
+</td>
+            <td>No default</td>
         </tr>
 </table>
 
 ### DirectoryObject {#DirectoryObject}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#49)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#54)*
 
 <p>The object may be cast to interface 'Directory'.</p>
 
@@ -2152,7 +2161,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### Pipe {#Pipe}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#53)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#58)*
 
 <p>The object is accompanied by a pipe.</p>
 
@@ -2169,7 +2178,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### Vmofile {#Vmofile}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#61)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#66)*
 
 <p>The object is a file which is represented as an immutable VMO.
 Although a VMO is returned as a part of this structure, this underlying object
@@ -2206,7 +2215,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### Device {#Device}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#82)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#87)*
 
 <p>The object may be cast to interface 'Device'.</p>
 
@@ -2225,7 +2234,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### Tty {#Tty}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#90)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#95)*
 
 <p>The object may be cast to interface 'Tty'</p>
 
@@ -2242,7 +2251,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### DatagramSocket {#DatagramSocket}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#95)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#100)*
 
 <p>The object may be cast to interface <a class='link' href='#fuchsia.posix.socket.DatagramSocket'>fuchsia.posix.socket.DatagramSocket</a>.</p>
 
@@ -2260,7 +2269,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### StreamSocket {#StreamSocket}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#101)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#106)*
 
 <p>The object may be cast to interface <a class='link' href='#fuchsia.posix.socket.StreamSocket'>fuchsia.posix.socket.StreamSocket</a>.</p>
 
@@ -2277,7 +2286,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### NodeAttributes {#NodeAttributes}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#262)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#267)*
 
 <p>NodeAttributes defines generic information about a filesystem node.</p>
 
@@ -2343,7 +2352,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### WatchedEvent {#WatchedEvent}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#433)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#438)*
 
 <p>WatchedEvent describes events returned from a DirectoryWatcher.</p>
 
@@ -2374,7 +2383,7 @@ that represents the single file, an offset and length parameter are also supplie
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#597)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#602)*
 
 
 
@@ -2477,7 +2486,7 @@ across reboots.</p>
 ### SeekOrigin {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#295)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#300)*
 
 <p>Update the Seek offset.</p>
 
@@ -2604,7 +2613,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_READABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#71">DEVICE_SIGNAL_READABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#76">DEVICE_SIGNAL_READABLE</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -2613,7 +2622,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_OOB">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#73">DEVICE_SIGNAL_OOB</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#78">DEVICE_SIGNAL_OOB</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -2622,7 +2631,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_WRITABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#75">DEVICE_SIGNAL_WRITABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#80">DEVICE_SIGNAL_WRITABLE</a></td>
             <td>
                     <code>67108864</code>
                 </td>
@@ -2631,7 +2640,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_ERROR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#77">DEVICE_SIGNAL_ERROR</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#82">DEVICE_SIGNAL_ERROR</a></td>
             <td>
                     <code>134217728</code>
                 </td>
@@ -2640,7 +2649,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_HANGUP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#79">DEVICE_SIGNAL_HANGUP</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#84">DEVICE_SIGNAL_HANGUP</a></td>
             <td>
                     <code>268435456</code>
                 </td>
@@ -2649,7 +2658,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_READABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#106">OPEN_RIGHT_READABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#111">OPEN_RIGHT_READABLE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2658,7 +2667,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_WRITABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#108">OPEN_RIGHT_WRITABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#113">OPEN_RIGHT_WRITABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2667,7 +2676,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_ADMIN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#110">OPEN_RIGHT_ADMIN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#115">OPEN_RIGHT_ADMIN</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2676,7 +2685,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_RIGHT_EXECUTABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#112">OPEN_RIGHT_EXECUTABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#117">OPEN_RIGHT_EXECUTABLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2685,7 +2694,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_CREATE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#115">OPEN_FLAG_CREATE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#120">OPEN_FLAG_CREATE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -2694,7 +2703,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_CREATE_IF_ABSENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#117">OPEN_FLAG_CREATE_IF_ABSENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#122">OPEN_FLAG_CREATE_IF_ABSENT</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -2703,7 +2712,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_TRUNCATE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#119">OPEN_FLAG_TRUNCATE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#124">OPEN_FLAG_TRUNCATE</a></td>
             <td>
                     <code>262144</code>
                 </td>
@@ -2712,7 +2721,7 @@ how to interpret the optional handle.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_DIRECTORY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#122">OPEN_FLAG_DIRECTORY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#127">OPEN_FLAG_DIRECTORY</a></td>
             <td>
                     <code>524288</code>
                 </td>
@@ -2722,7 +2731,7 @@ Return an error if the target object is not a directory.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_APPEND">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#124">OPEN_FLAG_APPEND</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#129">OPEN_FLAG_APPEND</a></td>
             <td>
                     <code>1048576</code>
                 </td>
@@ -2731,7 +2740,7 @@ Return an error if the target object is not a directory.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_NO_REMOTE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#126">OPEN_FLAG_NO_REMOTE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#131">OPEN_FLAG_NO_REMOTE</a></td>
             <td>
                     <code>2097152</code>
                 </td>
@@ -2740,7 +2749,7 @@ Return an error if the target object is not a directory.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_NODE_REFERENCE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#137">OPEN_FLAG_NODE_REFERENCE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#142">OPEN_FLAG_NODE_REFERENCE</a></td>
             <td>
                     <code>4194304</code>
                 </td>
@@ -2760,7 +2769,7 @@ and, if the node is a file, these extra operations: <code>GetFlags</code>, <code
 </td>
         </tr>
     <tr id="OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#140">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#145">OPEN_FLAGS_ALLOWED_WITH_NODE_REFERENCE</a></td>
             <td>
                     <code>46661632</code>
                 </td>
@@ -2770,7 +2779,7 @@ and, if the node is a file, these extra operations: <code>GetFlags</code>, <code
 </td>
         </tr>
     <tr id="OPEN_FLAG_DESCRIBE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#143">OPEN_FLAG_DESCRIBE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#148">OPEN_FLAG_DESCRIBE</a></td>
             <td>
                     <code>8388608</code>
                 </td>
@@ -2780,7 +2789,7 @@ The event will contain a non-null NodeInfo if the open/clone is successful.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_POSIX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#161">OPEN_FLAG_POSIX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#166">OPEN_FLAG_POSIX</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -2805,7 +2814,7 @@ on the expected behavior for clients.</p>
 </td>
         </tr>
     <tr id="OPEN_FLAG_NOT_DIRECTORY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#164">OPEN_FLAG_NOT_DIRECTORY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#169">OPEN_FLAG_NOT_DIRECTORY</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -2815,7 +2824,7 @@ Return an error if the target object is a directory.</p>
 </td>
         </tr>
     <tr id="CLONE_FLAG_SAME_RIGHTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#168">CLONE_FLAG_SAME_RIGHTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#173">CLONE_FLAG_SAME_RIGHTS</a></td>
             <td>
                     <code>67108864</code>
                 </td>
@@ -2826,7 +2835,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with <
 </td>
         </tr>
     <tr id="MODE_PROTECTION_MASK">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#250">MODE_PROTECTION_MASK</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#255">MODE_PROTECTION_MASK</a></td>
             <td>
                     <code>4095</code>
                 </td>
@@ -2838,7 +2847,7 @@ definitions.</p>
 </td>
         </tr>
     <tr id="MODE_TYPE_MASK">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#254">MODE_TYPE_MASK</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#259">MODE_TYPE_MASK</a></td>
             <td>
                     <code>1044480</code>
                 </td>
@@ -2849,7 +2858,7 @@ for a node type is to take 'mode', bitwise AND it with the
 </td>
         </tr>
     <tr id="MODE_TYPE_DIRECTORY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#255">MODE_TYPE_DIRECTORY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#260">MODE_TYPE_DIRECTORY</a></td>
             <td>
                     <code>16384</code>
                 </td>
@@ -2857,7 +2866,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MODE_TYPE_BLOCK_DEVICE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#256">MODE_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#261">MODE_TYPE_BLOCK_DEVICE</a></td>
             <td>
                     <code>24576</code>
                 </td>
@@ -2865,7 +2874,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MODE_TYPE_FILE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#257">MODE_TYPE_FILE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#262">MODE_TYPE_FILE</a></td>
             <td>
                     <code>32768</code>
                 </td>
@@ -2873,7 +2882,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MODE_TYPE_SOCKET">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#258">MODE_TYPE_SOCKET</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#263">MODE_TYPE_SOCKET</a></td>
             <td>
                     <code>49152</code>
                 </td>
@@ -2881,7 +2890,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MODE_TYPE_SERVICE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#259">MODE_TYPE_SERVICE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#264">MODE_TYPE_SERVICE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -2889,7 +2898,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MAX_BUF">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#281">MAX_BUF</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#286">MAX_BUF</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -2899,7 +2908,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_PATH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#285">MAX_PATH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#290">MAX_PATH</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -2908,7 +2917,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FILENAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#287">MAX_FILENAME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#292">MAX_FILENAME</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2917,7 +2926,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_CREATION_TIME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#291">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#296">NODE_ATTRIBUTE_FLAG_CREATION_TIME</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2927,7 +2936,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#292">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#297">NODE_ATTRIBUTE_FLAG_MODIFICATION_TIME</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2935,7 +2944,7 @@ by the 'flags' argument.</p>
             <td></td>
         </tr>
     <tr id="VMO_FLAG_READ">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#305">VMO_FLAG_READ</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#310">VMO_FLAG_READ</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2944,7 +2953,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_WRITE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#308">VMO_FLAG_WRITE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#313">VMO_FLAG_WRITE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2953,7 +2962,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_EXEC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#311">VMO_FLAG_EXEC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#316">VMO_FLAG_EXEC</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2962,7 +2971,7 @@ by the 'flags' argument.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_PRIVATE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#316">VMO_FLAG_PRIVATE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#321">VMO_FLAG_PRIVATE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -2973,7 +2982,7 @@ May not be supplied with fuchsia_io_<code>VMO_FLAG_EXACT</code>.</p>
 </td>
         </tr>
     <tr id="VMO_FLAG_EXACT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#321">VMO_FLAG_EXACT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#326">VMO_FLAG_EXACT</a></td>
             <td>
                     <code>131072</code>
                 </td>
@@ -2984,7 +2993,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="DIRENT_TYPE_UNKNOWN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#391">DIRENT_TYPE_UNKNOWN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#396">DIRENT_TYPE_UNKNOWN</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2993,7 +3002,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="DIRENT_TYPE_DIRECTORY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#393">DIRENT_TYPE_DIRECTORY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#398">DIRENT_TYPE_DIRECTORY</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3002,7 +3011,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="DIRENT_TYPE_BLOCK_DEVICE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#395">DIRENT_TYPE_BLOCK_DEVICE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#400">DIRENT_TYPE_BLOCK_DEVICE</a></td>
             <td>
                     <code>6</code>
                 </td>
@@ -3011,7 +3020,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="DIRENT_TYPE_FILE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#397">DIRENT_TYPE_FILE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#402">DIRENT_TYPE_FILE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3020,7 +3029,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SOCKET">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#399">DIRENT_TYPE_SOCKET</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#404">DIRENT_TYPE_SOCKET</a></td>
             <td>
                     <code>12</code>
                 </td>
@@ -3029,7 +3038,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="DIRENT_TYPE_SERVICE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#401">DIRENT_TYPE_SERVICE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#406">DIRENT_TYPE_SERVICE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3038,7 +3047,7 @@ May not be supplied with <code>VMO_FLAG_PRIVATE</code>.</p>
 </td>
         </tr>
     <tr id="INO_UNKNOWN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#405">INO_UNKNOWN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#410">INO_UNKNOWN</a></td>
             <td>
                     <code>18446744073709551615</code>
                 </td>
@@ -3048,7 +3057,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_DELETED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#408">WATCH_EVENT_DELETED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#413">WATCH_EVENT_DELETED</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -3057,7 +3066,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_ADDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#410">WATCH_EVENT_ADDED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#415">WATCH_EVENT_ADDED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3066,7 +3075,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_REMOVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#412">WATCH_EVENT_REMOVED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#417">WATCH_EVENT_REMOVED</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3075,7 +3084,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_EXISTING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#414">WATCH_EVENT_EXISTING</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#419">WATCH_EVENT_EXISTING</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -3084,7 +3093,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_EVENT_IDLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#416">WATCH_EVENT_IDLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#421">WATCH_EVENT_IDLE</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3093,7 +3102,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_DELETED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#419">WATCH_MASK_DELETED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#424">WATCH_MASK_DELETED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3102,7 +3111,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_ADDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#421">WATCH_MASK_ADDED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#426">WATCH_MASK_ADDED</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3111,7 +3120,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_REMOVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#423">WATCH_MASK_REMOVED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#428">WATCH_MASK_REMOVED</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3120,7 +3129,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_EXISTING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#425">WATCH_MASK_EXISTING</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#430">WATCH_MASK_EXISTING</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3129,7 +3138,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_IDLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#427">WATCH_MASK_IDLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#432">WATCH_MASK_IDLE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3138,7 +3147,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="WATCH_MASK_ALL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#429">WATCH_MASK_ALL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#434">WATCH_MASK_ALL</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -3147,7 +3156,7 @@ from Readdir and GetAttr.</p>
 </td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#593">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#598">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3155,7 +3164,7 @@ from Readdir and GetAttr.</p>
             <td></td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#595">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io/io.fidl#600">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>

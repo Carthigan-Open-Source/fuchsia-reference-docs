@@ -308,6 +308,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.unionmigration/index">fidl.test.unionmigration</a></td>
     <td></td>
 </tr>
@@ -606,6 +610,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.block.encrypted/index">fuchsia.hardware.block.encrypted</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.block.partition/index">fuchsia.hardware.block.partition</a></td>
     <td></td>
 </tr>
@@ -647,6 +655,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
     <td></td>
 </tr>
 <tr>
@@ -718,6 +730,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.thermal/index">fuchsia.hardware.thermal</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.usb.device/index">fuchsia.hardware.usb.device</a></td>
     <td></td>
 </tr>
 <tr>

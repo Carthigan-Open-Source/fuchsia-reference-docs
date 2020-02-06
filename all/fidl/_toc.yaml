@@ -151,6 +151,8 @@ toc:
   path: /reference/fidl/fidl.test.frobinator
 - title: fidl.test.misc
   path: /reference/fidl/fidl.test.misc
+- title: fidl.test.simple
+  path: /reference/fidl/fidl.test.simple
 - title: fidl.test.unionmigration
   path: /reference/fidl/fidl.test.unionmigration
 - title: fuchsia.accessibility
@@ -299,6 +301,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.backlight
 - title: fuchsia.hardware.block
   path: /reference/fidl/fuchsia.hardware.block
+- title: fuchsia.hardware.block.encrypted
+  path: /reference/fidl/fuchsia.hardware.block.encrypted
 - title: fuchsia.hardware.block.partition
   path: /reference/fidl/fuchsia.hardware.block.partition
 - title: fuchsia.hardware.block.volume
@@ -321,6 +325,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
+- title: fuchsia.hardware.i2c
+  path: /reference/fidl/fuchsia.hardware.i2c
 - title: fuchsia.hardware.input
   path: /reference/fidl/fuchsia.hardware.input
 - title: fuchsia.hardware.light
@@ -355,6 +361,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.test
 - title: fuchsia.hardware.thermal
   path: /reference/fidl/fuchsia.hardware.thermal
+- title: fuchsia.hardware.usb.device
+  path: /reference/fidl/fuchsia.hardware.usb.device
 - title: fuchsia.hardware.usb.peripheral
   path: /reference/fidl/fuchsia.hardware.usb.peripheral
 - title: fuchsia.hardware.usb.virtual.bus

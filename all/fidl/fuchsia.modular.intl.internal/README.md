@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### HourCycle {#HourCycle}
-*Defined in [fuchsia.modular.intl.internal/internal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/bin/basemgr/intl_property_provider_impl/internal.fidl#12)*
+*Defined in [fuchsia.modular.intl.internal/internal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/intl/intl_property_provider_impl/internal.fidl#12)*
 
 <p>Stores the optional hour cycle setting.  An enum can not be optional so we
 wrap it here.</p>
@@ -26,7 +26,7 @@ wrap it here.</p>
 </table>
 
 ### RawProfileData {#RawProfileData}
-*Defined in [fuchsia.modular.intl.internal/internal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/bin/basemgr/intl_property_provider_impl/internal.fidl#19)*
+*Defined in [fuchsia.modular.intl.internal/internal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/intl/intl_property_provider_impl/internal.fidl#19)*
 
 <p>Raw inputs for producing a <code>fuchsia.intl.Profile</code>. This is only used internally in
 <code>IntlPropertyProviderImpl</code>, for keeping track of incoming settings before assembling a
