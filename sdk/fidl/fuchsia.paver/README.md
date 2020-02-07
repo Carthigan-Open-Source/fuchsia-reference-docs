@@ -214,7 +214,7 @@ configurations.</p>
     <tr>
             <td><code>payload</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#PayloadStream'>PayloadStream</a>&gt;</code>
+                <code><a class='link' href='#PayloadStream'>PayloadStream</a></code>
             </td>
         </tr></table>
 
@@ -402,7 +402,7 @@ configurations.</p>
     <tr>
             <td><code>payload</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#PayloadStream'>PayloadStream</a>&gt;</code>
+                <code><a class='link' href='#PayloadStream'>PayloadStream</a></code>
             </td>
         </tr></table>
 
