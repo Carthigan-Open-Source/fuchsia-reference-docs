@@ -506,6 +506,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.memorypressure/index">fuchsia.memorypressure</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.migration/index">fuchsia.migration</a></td>
     <td></td>
 </tr>

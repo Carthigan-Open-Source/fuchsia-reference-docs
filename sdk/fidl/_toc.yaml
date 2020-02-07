@@ -243,6 +243,8 @@ toc:
   path: /reference/fidl/fuchsia.mem
 - title: fuchsia.memory
   path: /reference/fidl/fuchsia.memory
+- title: fuchsia.memorypressure
+  path: /reference/fidl/fuchsia.memorypressure
 - title: fuchsia.migration
   path: /reference/fidl/fuchsia.migration
 - title: fuchsia.minfs
