@@ -132,14 +132,6 @@ performing the operation.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_MONIKER_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#13">MAX_MONIKER_LENGTH</a></td>
-            <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     
 </table>
 
