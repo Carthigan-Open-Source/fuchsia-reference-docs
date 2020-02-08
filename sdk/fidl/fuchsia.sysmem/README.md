@@ -1794,7 +1794,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#77)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#97)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -2158,32 +2158,41 @@ contained within (in contrast with Vulkan).</p>
         </tr><tr>
             <td><code>R8G8B8A8</code></td>
             <td><code>1</code></td>
-            <td><p>RGB only, 8 bits per each of R/G/B/A sample</p>
+            <td><p>RGB only, 8 bits per each of R/G/B/A sample
+Compatible with VK_FORMAT_R8G8B8A8_UNORM.
+Compatible with ZX_PIXEL_FORMAT_ABGR_8888 and ZX_PIXEL_FORMAT_BGR_x8888.</p>
 </td>
         </tr><tr>
             <td><code>BGRA32</code></td>
             <td><code>101</code></td>
-            <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.</p>
+            <td><p>32bpp BGRA, 1 plane.  RGB only, 8 bits per each of B/G/R/A sample.
+Compatible with VK_FORMAT_B8G8R8A8_UNORM.
+Compatible with ZX_PIXEL_FORMAT_RGB_x888 and ZX_PIXEL_FORMAT_ARGB_8888.</p>
 </td>
         </tr><tr>
             <td><code>I420</code></td>
             <td><code>102</code></td>
-            <td><p>YUV only, 8 bits per Y sample</p>
+            <td><p>YUV only, 8 bits per Y sample
+Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM.</p>
 </td>
         </tr><tr>
             <td><code>M420</code></td>
             <td><code>103</code></td>
-            <td><p>YUV only, 8 bits per Y sample</p>
+            <td><p>YUV only, 8 bits per Y sample
+Not compatible with any vulkan format.</p>
 </td>
         </tr><tr>
             <td><code>NV12</code></td>
             <td><code>104</code></td>
-            <td><p>YUV only, 8 bits per Y sample</p>
+            <td><p>YUV only, 8 bits per Y sample
+Compatible with VK_FORMAT_G8_B8R8_2PLANE_420_UNORM.
+Compatible with ZX_PIXEL_FORMAT_NV12.</p>
 </td>
         </tr><tr>
             <td><code>YUY2</code></td>
             <td><code>105</code></td>
-            <td><p>YUV only, 8 bits per Y sample</p>
+            <td><p>YUV only, 8 bits per Y sample
+Compatible with VK_FORMAT_G8B8G8R8_422_UNORM.</p>
 </td>
         </tr><tr>
             <td><code>MJPEG</code></td>
@@ -2192,39 +2201,50 @@ contained within (in contrast with Vulkan).</p>
         </tr><tr>
             <td><code>YV12</code></td>
             <td><code>107</code></td>
-            <td><p>YUV only, 8 bits per Y sample</p>
+            <td><p>YUV only, 8 bits per Y sample
+Compatible with VK_FORMAT_G8_B8_R8_3PLANE_420_UNORM with B and R swizzled.</p>
 </td>
         </tr><tr>
             <td><code>BGR24</code></td>
             <td><code>108</code></td>
-            <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample</p>
+            <td><p>24bpp BGR, 1 plane. RGB only, 8 bits per each of B/G/R sample
+Compatible with VK_FORMAT_B8G8R8_UNORM.
+Compatible with ZX_PIXEL_FORMAT_RGB_888.</p>
 </td>
         </tr><tr>
             <td><code>RGB565</code></td>
             <td><code>109</code></td>
-            <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B</p>
+            <td><p>16bpp RGB, 1 plane. 5 bits R, 6 bits G, 5 bits B
+Compatible with VK_FORMAT_R5G6B5_UNORM_PACK16.
+Compatible with ZX_PIXEL_FORMAT_RGB_565.</p>
 </td>
         </tr><tr>
             <td><code>RGB332</code></td>
             <td><code>110</code></td>
-            <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B</p>
+            <td><p>8bpp RGB, 1 plane. 3 bits R, 3 bits G, 2 bits B
+Not compatible with any vulkan format.
+Compatible with ZX_PIXEL_FORMAT_RGB_332.</p>
 </td>
         </tr><tr>
             <td><code>RGB2220</code></td>
             <td><code>111</code></td>
-            <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B</p>
+            <td><p>8bpp RGB, 1 plane. 2 bits R, 2 bits G, 2 bits B
+Not compatible with any vulkan format.
+Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
 </td>
         </tr><tr>
             <td><code>L8</code></td>
             <td><code>112</code></td>
-            <td><p>8bpp, Luminance-only.</p>
+            <td><p>8bpp, Luminance-only.
+Compatible with VK_FORMAT_R8_UNORM.
+Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
 </td>
         </tr></table>
 
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#107)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#127)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
