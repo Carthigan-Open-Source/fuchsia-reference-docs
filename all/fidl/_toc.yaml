@@ -449,6 +449,8 @@ toc:
   path: /reference/fidl/fuchsia.mem
 - title: fuchsia.memory
   path: /reference/fidl/fuchsia.memory
+- title: fuchsia.memorypressure
+  path: /reference/fidl/fuchsia.memorypressure
 - title: fuchsia.migration
   path: /reference/fidl/fuchsia.migration
 - title: fuchsia.minfs
@@ -553,8 +555,6 @@ toc:
   path: /reference/fidl/fuchsia.setui
 - title: fuchsia.shell
   path: /reference/fidl/fuchsia.shell
-- title: fuchsia.simplecamera
-  path: /reference/fidl/fuchsia.simplecamera
 - title: fuchsia.space
   path: /reference/fidl/fuchsia.space
 - title: fuchsia.stash

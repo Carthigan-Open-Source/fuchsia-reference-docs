@@ -692,7 +692,7 @@ NOTE: Currently all Fuchsia accounts have exactly one persona.</p>
 
 <p>Connects a channel to read properties of and access tokens for
 the default persona for the account.</p>
-<p><code>persona</code> The client end of a <code>Persona</code> channel</p>
+<p><code>persona</code> The server end of a <code>Persona</code> channel</p>
 <p>Returns: <code>id</code> The identifier for the default persona</p>
 
 #### Request
@@ -721,7 +721,7 @@ the default persona for the account.</p>
 <p>Connects a channel to read properties of and access tokens for
 one of the personae for the account.</p>
 <p><code>id</code> The persona's identifier as returned by GetPersonaIds()
-<code>persona</code> The client end of a <code>Persona</code> channel</p>
+<code>persona</code> The server end of a <code>Persona</code> channel</p>
 
 #### Request
 <table>
@@ -1010,7 +1010,7 @@ this persona.</p>
 <p><code>application_url</code> A url for the Fuchsia agent that this channel will be
 used by. Applications are only allowed to access
 tokens that they created.
-<code>token_manager</code> The client end of a <code>TokenManager</code> channel</p>
+<code>token_manager</code> The server end of a <code>TokenManager</code> channel</p>
 
 #### Request
 <table>
@@ -1048,7 +1048,7 @@ scalable forms of synchronization to other applications (e.g. Ledger).</p>
 <p><code>application_url</code> A url for the component that this channel will be
 used by. Applications are only allowed to access
 their own keys.
-<code>key_manager</code> The client end of a <code>KeyManager</code> channel</p>
+<code>key_manager</code> The server end of a <code>KeyManager</code> channel</p>
 
 #### Request
 <table>
