@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Vmex {#Vmex}
-*Defined in [fuchsia.security.resource/vmex.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-security-resource/vmex.fidl#10)*
+*Defined in [fuchsia.security.resource/vmex.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.security.resource/vmex.fidl#10)*
 
 <p>Protocol for providing a <code>ZX_RSRC_KIND_VMEX</code> to programs that should be
 able to mark VMOs as executable.</p>
