@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Light {#Light}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-light/light.fidl#25)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#25)*
 
 
 ### GetName {#GetName}
@@ -212,7 +212,7 @@
 ## **STRUCTS**
 
 ### Rgb {#Rgb}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-light/light.fidl#18)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#18)*
 
 
 
@@ -248,7 +248,7 @@
 ### Capability {#Capability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-light/light.fidl#10)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#10)*
 
 
 
@@ -277,7 +277,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LIGHT_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-light/light.fidl#8">LIGHT_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#8">LIGHT_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
