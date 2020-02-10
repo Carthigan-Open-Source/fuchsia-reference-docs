@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#83)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#83)*
 
 
 ### Initialize {#Initialize}
@@ -308,7 +308,7 @@ May be called multiple times.</p>
 ## **STRUCTS**
 
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#87)*
 
 
 
@@ -317,7 +317,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_Terminate_Response {#Controller_Terminate_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#96)*
 
 
 
@@ -326,7 +326,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_AllocateBuffer_Response {#Controller_AllocateBuffer_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#104)*
 
 
 
@@ -342,7 +342,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_AssignThreadBuffer_Response {#Controller_AssignThreadBuffer_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#107)*
 
 
 
@@ -351,7 +351,7 @@ May be called multiple times.</p>
 </table>
 
 ### Controller_ReleaseThreadBuffer_Response {#Controller_ReleaseThreadBuffer_Response}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#110)*
 
 
 
@@ -360,7 +360,7 @@ May be called multiple times.</p>
 </table>
 
 ### Allocation {#Allocation}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#27)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#27)*
 
 <p>The allocation configuration of a trace.</p>
 
@@ -384,7 +384,7 @@ May be called multiple times.</p>
 </table>
 
 ### AddressRange {#AddressRange}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#40)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#40)*
 
 <p>An address range, as [start,end].</p>
 
@@ -408,7 +408,7 @@ May be called multiple times.</p>
 </table>
 
 ### BufferConfig {#BufferConfig}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#46)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#46)*
 
 <p>A buffer's configuration.</p>
 
@@ -478,7 +478,7 @@ so spell these out individually</p>
 </table>
 
 ### BufferState {#BufferState}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#73)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#73)*
 
 <p>A buffer's runtime state.</p>
 
@@ -505,7 +505,7 @@ wrapped without scanning records.</p>
 ### Mode {#Mode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#19)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#19)*
 
 <p>Tracing modes</p>
 
@@ -528,7 +528,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Controller_Initialize_Result {#Controller_Initialize_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#87)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#87)*
 
 
 <table>
@@ -547,7 +547,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_Terminate_Result {#Controller_Terminate_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#96)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#96)*
 
 
 <table>
@@ -566,7 +566,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AllocateBuffer_Result {#Controller_AllocateBuffer_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#104)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#104)*
 
 
 <table>
@@ -585,7 +585,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_AssignThreadBuffer_Result {#Controller_AssignThreadBuffer_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#107)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#107)*
 
 
 <table>
@@ -604,7 +604,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Controller_ReleaseThreadBuffer_Result {#Controller_ReleaseThreadBuffer_Result}
-*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#110)*
+*Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#110)*
 
 
 <table>
@@ -632,7 +632,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="API_VERSION">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#9">API_VERSION</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#9">API_VERSION</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -640,7 +640,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_TRACES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#13">MAX_NUM_TRACES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#13">MAX_NUM_TRACES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -650,7 +650,7 @@ A &quot;trace&quot; is the instruction stream for one entity, cpu or thread.</p>
 </td>
         </tr>
     <tr id="MAX_NUM_ADDR_RANGES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#16">MAX_NUM_ADDR_RANGES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#16">MAX_NUM_ADDR_RANGES</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -667,7 +667,7 @@ A &quot;trace&quot; is the instruction stream for one entity, cpu or thread.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="BufferDescriptor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-cpu-insntrace/insntrace.fidl#81">BufferDescriptor</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#81">BufferDescriptor</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
