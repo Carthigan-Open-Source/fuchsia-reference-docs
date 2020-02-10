@@ -9,8 +9,6 @@ toc:
   path: /reference/fidl/fidl.test.simple
 - title: fuchsia.accessibility.semantics
   path: /reference/fidl/fuchsia.accessibility.semantics
-- title: fuchsia.amber
-  path: /reference/fidl/fuchsia.amber
 - title: fuchsia.auth
   path: /reference/fidl/fuchsia.auth
 - title: fuchsia.auth.oldtokens

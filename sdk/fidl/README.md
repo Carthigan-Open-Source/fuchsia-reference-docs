@@ -24,10 +24,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.amber/index">fuchsia.amber</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
     <td></td>
 </tr>
