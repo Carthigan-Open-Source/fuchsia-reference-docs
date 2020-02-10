@@ -98,7 +98,7 @@ device based on value passed for the loopback flag.</p>
         </tr></table>
 
 ## AudioCapturer {#AudioCapturer}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#256)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#272)*
 
 <p>AudioCapturer</p>
 <p>An AudioCapturer is an interface returned from an fuchsia.media.Audio's
@@ -765,6 +765,45 @@ and thereafter with respect to the previously-reported status value.</p>
             <td><code>audio_out_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateAudioCapturerWithConfiguration {#CreateAudioCapturerWithConfiguration}
+
+<p>Create a new Audio Capturer according to the given requirements.</p>
+<p><code>pcm_stream_type</code> sets the stream type of the stream to be delivered.
+It causes the source material to be reformatted/resampled if needed
+in order to produce the requested stream type.</p>
+<p><code>usage</code> is used by Fuchsia to make decisions about user experience.
+See <code>AudioCaptureUsage</code> for more details.</p>
+<p><code>configuration</code> must be initialized to a variant, or no capturer
+can be created.</p>
+<p>TODO(45240): Implement</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_type</code></td>
+            <td>
+                <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#AudioCapturerConfiguration'>AudioCapturerConfiguration</a></code>
+            </td>
+        </tr><tr>
+            <td><code>audio_capturer_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -4158,7 +4197,7 @@ Type: <code>uint32</code>
 ### AudioOutputRoutingPolicy {#AudioOutputRoutingPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#170)*
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#190)*
 
 
 
@@ -4567,6 +4606,32 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### LoopbackAudioCapturerConfiguration {#LoopbackAudioCapturerConfiguration}
+
+
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#11)*
+
+<p>Configuration for a capturer which will receive a loopback stream
+a system output.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### InputAudioCapturerConfiguration {#InputAudioCapturerConfiguration}
+
+
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#16)*
+
+<p>Configuration for a capturer which will receive a stream from an
+input device.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
 
 ### AudioConsumerStatus {#AudioConsumerStatus}
 
@@ -5890,6 +5955,26 @@ mute the volume of all streams with this usage.</p>
 
 
 ## **UNIONS**
+
+### AudioCapturerConfiguration {#AudioCapturerConfiguration}
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#20)*
+
+<p>Configuration for an audio Capturer.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>loopback</code></td>
+            <td>
+                <code><a class='link' href='#LoopbackAudioCapturerConfiguration'>LoopbackAudioCapturerConfiguration</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#InputAudioCapturerConfiguration'>InputAudioCapturerConfiguration</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### AudioConsumerError {#AudioConsumerError}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#135)*
