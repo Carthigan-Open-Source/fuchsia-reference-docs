@@ -53,8 +53,6 @@ toc:
   path: /reference/fidl/fidl.examples.types
 - title: fidl.examples.xunion
   path: /reference/fidl/fidl.examples.xunion
-- title: fidl.llcpp.types.test
-  path: /reference/fidl/fidl.llcpp.types.test
 - title: fidl.rust.test.compilation
   path: /reference/fidl/fidl.rust.test.compilation
 - title: fidl.service.test
@@ -725,12 +723,6 @@ toc:
   path: /reference/fidl/fuchsia.wlan.tap
 - title: fuchsia.zircon.benchmarks
   path: /reference/fidl/fuchsia.zircon.benchmarks
-- title: llcpptest.flexible.test
-  path: /reference/fidl/llcpptest.flexible.test
-- title: llcpptest.protocol.test
-  path: /reference/fidl/llcpptest.protocol.test
-- title: llcpptest.transitional.test
-  path: /reference/fidl/llcpptest.transitional.test
 - title: test.appmgr.integration
   path: /reference/fidl/test.appmgr.integration
 - title: test.component.mockrunner

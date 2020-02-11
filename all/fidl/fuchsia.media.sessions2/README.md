@@ -465,7 +465,7 @@ playback mode.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#155)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#172)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -653,7 +653,7 @@ status changes.</p>
         </tr></table>
 
 ## Publisher {#Publisher}
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#19)*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#24)*
 
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
@@ -873,6 +873,33 @@ Type: <code>uint32</code>
             <td><code>SINGLE</code></td>
             <td><code>2</code></td>
             <td><p>Repeat the currently playing media.</p>
+</td>
+        </tr></table>
+
+### InterruptionBehavior {#InterruptionBehavior}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#144)*
+
+<p>The behavior enforced on the player when it is
+interrupted, such as by an alarm.</p>
+<p>Interruptions are detected using the player's usage.</p>
+<p>By default the interruption behavior is <code>NONE</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td><p>Interruptions have no effect on the player
+and it may continue in spite of reduced audibility.</p>
+</td>
+        </tr><tr>
+            <td><code>PAUSE</code></td>
+            <td><code>1</code></td>
+            <td><p>With this behavior, when playback is interrupted, the player
+will be paused until the interruption is over, so the user
+does not miss any content.</p>
 </td>
         </tr></table>
 
@@ -1100,7 +1127,7 @@ corresponds to the control commands it can execute.</p>
 ### PlayerInfoDelta {#PlayerInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#140)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#156)*
 
 <p>When emitted, fields that have changed should be set.
 The first emission to a new client should be a snapshot.</p>
@@ -1147,12 +1174,19 @@ receiving an audio stream to act as a speaker.</p>
                 <code><a class='link' href='#PlayerCapabilities'>PlayerCapabilities</a></code>
             </td>
             <td></td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>interruption_behavior</code></td>
+            <td>
+                <code><a class='link' href='#InterruptionBehavior'>InterruptionBehavior</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### PlayerRegistration {#PlayerRegistration}
 
 
-*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#10)*
+*Defined in [fuchsia.media.sessions2/publisher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/publisher.fidl#12)*
 
 <p>All information required by the media session registry service to
 register a player so that clients may observe its status and control
@@ -1169,6 +1203,15 @@ it.</p>
             </td>
             <td><p>The domain on which the player exists. Unset if it is the native
 Fuchsia domain.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
+            </td>
+            <td><p>The usage of the player's audio output. By default, this is assumed
+to be MEDIA.</p>
 </td>
         </tr></table>
 

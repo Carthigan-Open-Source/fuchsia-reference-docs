@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TapDevice {#TapDevice}
-*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#45)*
+*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#45)*
 
 <p>Provides control over the created tap device. The lifetime of the device itself is tied to the
 channel over which this protocol is served, closing a <code>TapDevice</code> channel will trigger the
@@ -88,7 +88,7 @@ this event, containing the set parameters request arguments.</p>
         </tr></table>
 
 ## TapControl {#TapControl}
-*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#60)*
+*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#60)*
 
 <p>Ethertap driver interface.</p>
 
@@ -135,7 +135,7 @@ and no <code>device</code> is created.</p>
 ## **STRUCTS**
 
 ### Config {#Config}
-*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#29)*
+*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#29)*
 
 <p>Configuration of an ethertap device.</p>
 
@@ -193,7 +193,7 @@ device will fail.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="OPT_TRACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#11">OPT_TRACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#11">OPT_TRACE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -202,7 +202,7 @@ device will fail.</p>
 </td>
         </tr>
     <tr id="OPT_TRACE_PACKETS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#13">OPT_TRACE_PACKETS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#13">OPT_TRACE_PACKETS</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -211,7 +211,7 @@ device will fail.</p>
 </td>
         </tr>
     <tr id="OPT_REPORT_PARAM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#17">OPT_REPORT_PARAM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#17">OPT_REPORT_PARAM</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -222,7 +222,7 @@ EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will 
 </td>
         </tr>
     <tr id="OPT_ONLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#19">OPT_ONLINE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#19">OPT_ONLINE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -231,7 +231,7 @@ EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will 
 </td>
         </tr>
     <tr id="MAX_MTU">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#22">MAX_MTU</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#22">MAX_MTU</a></td>
             <td>
                     <code>2000</code>
                 </td>
@@ -240,7 +240,7 @@ EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will 
 </td>
         </tr>
     <tr id="MAX_PARAM_DATA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#24">MAX_PARAM_DATA</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#24">MAX_PARAM_DATA</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -249,7 +249,7 @@ EthernetImplSetParam().  If this option is not set, EthernetImplSetParam() will 
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethertap/ethertap.fidl#26">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#26">MAX_NAME_LENGTH</a></td>
             <td>
                     <code>30</code>
                 </td>

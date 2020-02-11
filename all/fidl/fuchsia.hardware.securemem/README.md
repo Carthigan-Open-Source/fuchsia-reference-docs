@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.securemem/securemem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-securemem/securemem.fidl#11)*
+*Defined in [fuchsia.hardware.securemem/securemem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.securemem/securemem.fidl#11)*
 
 <p>This protocol currently is a temporary measure to allow for services to get the physical address
 of a previously pinned VMO until trusted services can be handed BTI handles.</p>

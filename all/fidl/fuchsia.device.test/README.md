@@ -120,6 +120,7 @@ the socket set by SetOutputSocket().</p>
 
 <p>Create a device with the given <code>name</code> that is a child of this device.
 If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p>
+<p>If <code>device_request</code> is given, it is connected to the newly created device.</p>
 <p>On success, <code>path</code> will be the filesystem path of the new device.</p>
 
 #### Request
@@ -129,6 +130,11 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
             <td><code>name</code></td>
             <td>
                 <code>string[31]</code>
+            </td>
+        </tr><tr>
+            <td><code>device_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;?</code>
             </td>
         </tr></table>
 

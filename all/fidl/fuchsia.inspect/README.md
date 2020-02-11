@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TreeNameIterator {#TreeNameIterator}
-*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-inspect/tree.fidl#23)*
+*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#23)*
 
 <p>Iterator protocol for listing the names of children of a particular Tree.</p>
 
@@ -33,7 +33,7 @@ Implementors may eagerly close the channel after sending the last batch.</p>
         </tr></table>
 
 ## Tree {#Tree}
-*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-inspect/tree.fidl#43)*
+*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#43)*
 
 <p>The Tree protocol represents a hierarchy of Inspect VMOs.</p>
 <p>Link values stored in an Inspect file contain references to new
@@ -124,7 +124,7 @@ ListChildNames and OpenChild.</p>
 ### TreeContent {#TreeContent}
 
 
-*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-inspect/tree.fidl#17)*
+*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#17)*
 
 <p>The content of a specific Inspect Tree.</p>
 
@@ -153,7 +153,7 @@ ListChildNames and OpenChild.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TREE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-inspect/tree.fidl#9">MAX_TREE_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#9">MAX_TREE_NAME_LENGTH</a></td>
             <td>
                     <code>2040</code>
                 </td>
@@ -162,7 +162,7 @@ ListChildNames and OpenChild.</p>
 </td>
         </tr>
     <tr id="MAX_TREE_NAME_LIST_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-inspect/tree.fidl#12">MAX_TREE_NAME_LIST_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#12">MAX_TREE_NAME_LIST_SIZE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -179,7 +179,7 @@ ListChildNames and OpenChild.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="TreeName">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-inspect/tree.fidl#14">TreeName</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#14">TreeName</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_TREE_NAME_LENGTH'>MAX_TREE_NAME_LENGTH</a></code>]</td>
             <td></td>

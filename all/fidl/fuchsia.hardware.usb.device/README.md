@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-device/usb-device.fidl#19)*
+*Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl#19)*
 
 
 ### GetDeviceSpeed {#GetDeviceSpeed}
@@ -299,7 +299,7 @@ For informational purposes only.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEVICE_DESC_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-device/usb-device.fidl#10">DEVICE_DESC_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl#10">DEVICE_DESC_SIZE</a></td>
             <td>
                     <code>18</code>
                 </td>
@@ -308,7 +308,7 @@ For informational purposes only.</p>
 </td>
         </tr>
     <tr id="MAX_CONFIG_DESC_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-device/usb-device.fidl#13">MAX_CONFIG_DESC_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl#13">MAX_CONFIG_DESC_SIZE</a></td>
             <td>
                     <code>65536</code>
                 </td>
@@ -317,7 +317,7 @@ For informational purposes only.</p>
 </td>
         </tr>
     <tr id="MAX_STRING_DESC_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-device/usb-device.fidl#16">MAX_STRING_DESC_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl#16">MAX_STRING_DESC_SIZE</a></td>
             <td>
                     <code>384</code>
                 </td>

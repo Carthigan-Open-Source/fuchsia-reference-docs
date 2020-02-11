@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Qmi {#Qmi}
-*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#10)*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl#10)*
 
 
 ### SetChannel {#SetChannel}
@@ -85,7 +85,7 @@ Currently only sets network up/down</p>
 ## **STRUCTS**
 
 ### Qmi_SetChannel_Response {#Qmi_SetChannel_Response}
-*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#12)*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl#12)*
 
 
 
@@ -94,7 +94,7 @@ Currently only sets network up/down</p>
 </table>
 
 ### Qmi_SetSnoopChannel_Response {#Qmi_SetSnoopChannel_Response}
-*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#19)*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl#19)*
 
 
 
@@ -111,7 +111,7 @@ Currently only sets network up/down</p>
 ## **UNIONS**
 
 ### Qmi_SetChannel_Result {#Qmi_SetChannel_Result}
-*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#12)*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl#12)*
 
 
 <table>
@@ -130,7 +130,7 @@ Currently only sets network up/down</p>
         </tr></table>
 
 ### Qmi_SetSnoopChannel_Result {#Qmi_SetSnoopChannel_Result}
-*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-telephony-transport/qmi.fidl#19)*
+*Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl#19)*
 
 
 <table>

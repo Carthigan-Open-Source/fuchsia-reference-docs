@@ -112,10 +112,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.llcpp.types.test/index">fidl.llcpp.types.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.rust.test.compilation/index">fidl.rust.test.compilation</a></td>
     <td></td>
 </tr>
@@ -1468,18 +1464,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.zircon.benchmarks/index">fuchsia.zircon.benchmarks</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.flexible.test/index">llcpptest.flexible.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.protocol.test/index">llcpptest.protocol.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.transitional.test/index">llcpptest.transitional.test</a></td>
     <td></td>
 </tr>
 <tr>

@@ -11,7 +11,7 @@ correctness and memory-packing efficiency.)</p>
 ## **PROTOCOLS**
 
 ## Validate {#Validate}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#192)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#208)*
 
 
 ### Initialize {#Initialize}
@@ -236,8 +236,46 @@ correctness and memory-packing efficiency.)</p>
         </tr>
 </table>
 
-### DeleteProperty {#DeleteProperty}
+### CreateBooleanProperty {#CreateBooleanProperty}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#83)*
+
+<p>Tells the puppet to create a property with the given boolean value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeleteProperty {#DeleteProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#92)*
 
 <p>Tells the puppet to delete an existing property.</p>
 
@@ -254,7 +292,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### AddNumber {#AddNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#87)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#96)*
 
 
 
@@ -277,7 +315,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### SubtractNumber {#SubtractNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#92)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#101)*
 
 
 
@@ -300,7 +338,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### SetNumber {#SetNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#97)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#106)*
 
 
 
@@ -323,7 +361,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### SetBytes {#SetBytes}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#102)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#111)*
 
 
 
@@ -346,7 +384,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### SetString {#SetString}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#107)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#116)*
 
 
 
@@ -368,8 +406,31 @@ correctness and memory-packing efficiency.)</p>
         </tr>
 </table>
 
+### SetBoolean {#SetBoolean}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CreateArrayProperty {#CreateArrayProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#112)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#126)*
 
 
 
@@ -413,7 +474,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### ArraySet {#ArraySet}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#120)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#134)*
 
 
 
@@ -443,7 +504,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### ArrayAdd {#ArrayAdd}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#126)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#140)*
 
 
 
@@ -473,7 +534,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### ArraySubtract {#ArraySubtract}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#132)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#146)*
 
 
 
@@ -503,7 +564,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### CreateLinearHistogram {#CreateLinearHistogram}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#138)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#152)*
 
 
 
@@ -554,7 +615,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### CreateExponentialHistogram {#CreateExponentialHistogram}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#147)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#161)*
 
 
 
@@ -612,7 +673,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### Insert {#Insert}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#157)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#171)*
 
 
 
@@ -635,7 +696,7 @@ correctness and memory-packing efficiency.)</p>
 </table>
 
 ### InsertMultiple {#InsertMultiple}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#162)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#176)*
 
 
 
@@ -776,7 +837,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Action {#Action}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#169)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#183)*
 
 <p>Tells the puppet to do something to modify the VMO.</p>
 
@@ -893,6 +954,18 @@ Type: <code>uint8</code>
             <td><code>insert_multiple</code></td>
             <td>
                 <code><a class='link' href='#InsertMultiple'>InsertMultiple</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>create_boolean_property</code></td>
+            <td>
+                <code><a class='link' href='#CreateBooleanProperty'>CreateBooleanProperty</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>set_boolean</code></td>
+            <td>
+                <code><a class='link' href='#SetBoolean'>SetBoolean</a></code>
             </td>
             <td></td>
         </tr></table>
