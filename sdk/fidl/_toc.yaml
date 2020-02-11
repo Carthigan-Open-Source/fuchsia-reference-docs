@@ -73,6 +73,8 @@ toc:
   path: /reference/fidl/fuchsia.debugdata
 - title: fuchsia.deprecatedtimezone
   path: /reference/fidl/fuchsia.deprecatedtimezone
+- title: fuchsia.developer.remotecontrol
+  path: /reference/fidl/fuchsia.developer.remotecontrol
 - title: fuchsia.developer.tiles
   path: /reference/fidl/fuchsia.developer.tiles
 - title: fuchsia.device
@@ -343,8 +345,8 @@ toc:
   path: /reference/fidl/fuchsia.telephony.snoop
 - title: fuchsia.test
   path: /reference/fidl/fuchsia.test
-- title: fuchsia.test.breakpoints
-  path: /reference/fidl/fuchsia.test.breakpoints
+- title: fuchsia.test.events
+  path: /reference/fidl/fuchsia.test.events
 - title: fuchsia.time
   path: /reference/fidl/fuchsia.time
 - title: fuchsia.tracing.controller

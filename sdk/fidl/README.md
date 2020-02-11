@@ -154,6 +154,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.developer.remotecontrol/index">fuchsia.developer.remotecontrol</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.developer.tiles/index">fuchsia.developer.tiles</a></td>
     <td></td>
 </tr>
@@ -707,7 +711,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.test.breakpoints/index">fuchsia.test.breakpoints</a></td>
+    <td><a href="fuchsia.test.events/index">fuchsia.test.events</a></td>
     <td></td>
 </tr>
 <tr>
