@@ -2272,28 +2272,29 @@ instead of forwarding the request. The object must be a directory.</p>
 ### SeekOrigin {#SeekOrigin}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#142)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#144)*
 
 <p>The reference point for updating the seek offset. See <a class='link' href='#File.Seek'>File.Seek</a>.</p>
+<p>This enum matches the <code>zx_stream_seek_origin_t</code> enum.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>START</code></td>
-            <td><code>1</code></td>
+            <td><code>0</code></td>
             <td><p>Seek from the start of the file.
 The seek offset will be set to <code>offset</code> bytes.
 The seek offset cannot be negative in this case.</p>
 </td>
         </tr><tr>
             <td><code>CURRENT</code></td>
-            <td><code>2</code></td>
+            <td><code>1</code></td>
             <td><p>Seek from the current position in the file.
 The seek offset will be the current seek offset plus <code>offset</code> bytes.</p>
 </td>
         </tr><tr>
             <td><code>END</code></td>
-            <td><code>3</code></td>
+            <td><code>2</code></td>
             <td><p>Seek from the end of the file.
 The seek offset will be the file size plus <code>offset</code> bytes.</p>
 </td>
@@ -2614,7 +2615,7 @@ connection speaks the <a class='link' href='#Directory'>Directory</a> protocol.<
 ### FileInfo {#FileInfo}
 
 
-*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#182)*
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/file.fidl#184)*
 
 <p>Auxiliary data for the file representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
