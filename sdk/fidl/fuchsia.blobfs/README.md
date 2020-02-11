@@ -38,11 +38,7 @@
             </td>
         </tr></table>
 
-## BlobfsAdmin {#BlobfsAdmin}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#22)*
-
-
-### HandleCorruptBlobs {#HandleCorruptBlobs}
+### SetCorruptBlobHandler {#SetCorruptBlobHandler}
 
 
 #### Request
@@ -67,7 +63,7 @@
         </tr></table>
 
 ## CorruptBlobHandler {#CorruptBlobHandler}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#41)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#40)*
 
 
 ### CorruptBlob {#CorruptBlob}
@@ -128,7 +124,7 @@
 ### TakeAction {#TakeAction}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#29)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#28)*
 
 
 
