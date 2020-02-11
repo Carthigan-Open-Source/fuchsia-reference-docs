@@ -282,6 +282,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.input/index">fuchsia.hardware.input</a></td>
     <td></td>
 </tr>
