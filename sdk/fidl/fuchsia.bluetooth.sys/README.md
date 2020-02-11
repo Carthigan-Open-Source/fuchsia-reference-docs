@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ProcedureToken {#ProcedureToken}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#22)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#37)*
 
 <p>Represents an active procedure. The validity of a handle that supports this protocol is tied to
 the activity of the procedure that it is attached to. To elaborate:</p>
@@ -16,7 +16,7 @@ the activity of the procedure that it is attached to. To elaborate:</p>
 </ol>
 
 ## Access {#Access}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#33)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#49)*
 
 <p>Protocol that abstracts the operational modes and procedures defined in the Bluetooth Generic
 Access Profile (see Core Specification v5.1, Vol 3, Part C).</p>
@@ -536,7 +536,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 ## **STRUCTS**
 
 ### Access_MakeDiscoverable_Response {#Access_MakeDiscoverable_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#65)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#81)*
 
 
 
@@ -545,7 +545,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_StartDiscovery_Response {#Access_StartDiscovery_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#75)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#91)*
 
 
 
@@ -554,7 +554,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_Connect_Response {#Access_Connect_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#92)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#108)*
 
 
 
@@ -563,7 +563,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_Disconnect_Response {#Access_Disconnect_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#100)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#116)*
 
 
 
@@ -572,7 +572,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 </table>
 
 ### Access_Forget_Response {#Access_Forget_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#107)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#123)*
 
 
 
@@ -755,6 +755,31 @@ Type: <code>uint32</code>
             <td><code>PEER_NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td><p>The peer designated for the operation was not found.</p>
+</td>
+        </tr><tr>
+            <td><code>TIMED_OUT</code></td>
+            <td><code>3</code></td>
+            <td><p>The time limit for the operation has expired.</p>
+</td>
+        </tr><tr>
+            <td><code>CANCELED</code></td>
+            <td><code>4</code></td>
+            <td><p>The operation was canceled.</p>
+</td>
+        </tr><tr>
+            <td><code>IN_PROGRESS</code></td>
+            <td><code>5</code></td>
+            <td><p>Operation already in progress.</p>
+</td>
+        </tr><tr>
+            <td><code>NOT_SUPPORTED</code></td>
+            <td><code>6</code></td>
+            <td><p>Operation not supported.</p>
+</td>
+        </tr><tr>
+            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><code>7</code></td>
+            <td><p>The operation was given an invalid set of arguments.</p>
 </td>
         </tr></table>
 
@@ -1312,7 +1337,7 @@ appearance information was obtained over advertising and/or GATT.</p>
 ## **UNIONS**
 
 ### Access_MakeDiscoverable_Result {#Access_MakeDiscoverable_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#65)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#81)*
 
 
 <table>
@@ -1331,7 +1356,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_StartDiscovery_Result {#Access_StartDiscovery_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#75)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#91)*
 
 
 <table>
@@ -1350,7 +1375,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_Connect_Result {#Access_Connect_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#92)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#108)*
 
 
 <table>
@@ -1369,7 +1394,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_Disconnect_Result {#Access_Disconnect_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#100)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#116)*
 
 
 <table>
@@ -1388,7 +1413,7 @@ appearance information was obtained over advertising and/or GATT.</p>
         </tr></table>
 
 ### Access_Forget_Result {#Access_Forget_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#107)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#123)*
 
 
 <table>
