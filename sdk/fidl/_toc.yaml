@@ -17,6 +17,8 @@ toc:
   path: /reference/fidl/fuchsia.blobfs
 - title: fuchsia.bluetooth
   path: /reference/fidl/fuchsia.bluetooth
+- title: fuchsia.bluetooth.a2dp
+  path: /reference/fidl/fuchsia.bluetooth.a2dp
 - title: fuchsia.bluetooth.avdtp
   path: /reference/fidl/fuchsia.bluetooth.avdtp
 - title: fuchsia.bluetooth.avrcp

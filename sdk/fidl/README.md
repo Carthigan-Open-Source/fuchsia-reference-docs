@@ -40,6 +40,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.bluetooth.a2dp/index">fuchsia.bluetooth.a2dp</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.bluetooth.avdtp/index">fuchsia.bluetooth.avdtp</a></td>
     <td></td>
 </tr>
