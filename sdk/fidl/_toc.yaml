@@ -379,8 +379,6 @@ toc:
   path: /reference/fidl/fuchsia.ui.scenic.internal
 - title: fuchsia.ui.types
   path: /reference/fidl/fuchsia.ui.types
-- title: fuchsia.ui.vectorial
-  path: /reference/fidl/fuchsia.ui.vectorial
 - title: fuchsia.ui.views
   path: /reference/fidl/fuchsia.ui.views
 - title: fuchsia.update

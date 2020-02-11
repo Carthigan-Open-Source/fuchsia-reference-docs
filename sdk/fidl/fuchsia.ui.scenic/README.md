@@ -577,7 +577,7 @@ least one future time.</p>
 ## **UNIONS**
 
 ### Command {#Command}
-*Defined in [fuchsia.ui.scenic/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/commands.fidl#12)*
+*Defined in [fuchsia.ui.scenic/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/commands.fidl#11)*
 
 
 <table>
@@ -588,9 +588,9 @@ least one future time.</p>
             </td>
             <td></td>
         </tr><tr>
-            <td><code>vectorial</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.vectorial/'>fuchsia.ui.vectorial</a>/<a class='link' href='../fuchsia.ui.vectorial/#Command'>Command</a></code>
+                <code></code>
             </td>
             <td></td>
         </tr><tr>

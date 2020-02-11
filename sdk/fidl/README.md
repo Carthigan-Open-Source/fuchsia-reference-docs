@@ -779,10 +779,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.ui.vectorial/index">fuchsia.ui.vectorial</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.ui.views/index">fuchsia.ui.views</a></td>
     <td></td>
 </tr>
