@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#9)*
+*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/devhost-test/test.fidl#9)*
 
 
 ### AddChildDevice {#AddChildDevice}
@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### TestDevice_AddChildDevice_Response {#TestDevice_AddChildDevice_Response}
-*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#11)*
+*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/devhost-test/test.fidl#11)*
 
 
 
@@ -51,7 +51,7 @@
 ## **UNIONS**
 
 ### TestDevice_AddChildDevice_Result {#TestDevice_AddChildDevice_Result}
-*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/devhost-test/test.fidl#11)*
+*Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/devhost-test/test.fidl#11)*
 
 
 <table>
