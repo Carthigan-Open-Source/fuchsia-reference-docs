@@ -1,6 +1,8 @@
 toc:
 - title: Overview
   path: /reference/fidl/README.md
+- title: fidl.developer.bridge
+  path: /reference/fidl/fidl.developer.bridge
 - title: fidl.examples.echo
   path: /reference/fidl/fidl.examples.echo
 - title: fidl.service.test
