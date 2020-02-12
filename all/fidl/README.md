@@ -324,10 +324,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.amber/index">fuchsia.amber</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.auth/index">fuchsia.auth</a></td>
     <td></td>
 </tr>
@@ -654,6 +650,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.input/index">fuchsia.hardware.input</a></td>
     <td></td>
 </tr>
@@ -671,6 +671,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.nand/index">fuchsia.hardware.nand</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.network/index">fuchsia.hardware.network</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1348,10 +1352,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.types/index">fuchsia.ui.types</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ui.vectorial/index">fuchsia.ui.vectorial</a></td>
     <td></td>
 </tr>
 <tr>

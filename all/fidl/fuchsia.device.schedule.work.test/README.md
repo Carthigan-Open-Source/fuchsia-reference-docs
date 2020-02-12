@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestDevice {#TestDevice}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#24)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#24)*
 
 
 ### ScheduleWork {#ScheduleWork}
@@ -132,7 +132,7 @@ number of work items.</p>
         </tr></table>
 
 ## OwnedChannelDevice {#OwnedChannelDevice}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#45)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#45)*
 
 
 ### ScheduleWork {#ScheduleWork}
@@ -172,7 +172,7 @@ many work_items to keep outstanding at any given time, while
 ## **STRUCTS**
 
 ### TestDevice_ScheduleWork_Response {#TestDevice_ScheduleWork_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#28)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#28)*
 
 
 
@@ -181,7 +181,7 @@ many work_items to keep outstanding at any given time, while
 </table>
 
 ### TestDevice_ScheduleWorkDifferentThread_Response {#TestDevice_ScheduleWorkDifferentThread_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#31)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#31)*
 
 
 
@@ -190,7 +190,7 @@ many work_items to keep outstanding at any given time, while
 </table>
 
 ### TestDevice_GetDoneEvent_Response {#TestDevice_GetDoneEvent_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#34)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#34)*
 
 
 
@@ -206,7 +206,7 @@ many work_items to keep outstanding at any given time, while
 </table>
 
 ### TestDevice_GetChannel_Response {#TestDevice_GetChannel_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#40)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#40)*
 
 
 
@@ -215,7 +215,7 @@ many work_items to keep outstanding at any given time, while
 </table>
 
 ### OwnedChannelDevice_ScheduleWork_Response {#OwnedChannelDevice_ScheduleWork_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#50)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#50)*
 
 
 
@@ -231,7 +231,7 @@ many work_items to keep outstanding at any given time, while
 </table>
 
 ### LatencyHistogram {#LatencyHistogram}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#20)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#20)*
 
 <p>Buckets are arranged as following:
 [0] =&gt; [0ns, 100ns]
@@ -266,7 +266,7 @@ many work_items to keep outstanding at any given time, while
 ## **UNIONS**
 
 ### TestDevice_ScheduleWork_Result {#TestDevice_ScheduleWork_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#28)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#28)*
 
 
 <table>
@@ -285,7 +285,7 @@ many work_items to keep outstanding at any given time, while
         </tr></table>
 
 ### TestDevice_ScheduleWorkDifferentThread_Result {#TestDevice_ScheduleWorkDifferentThread_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#31)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#31)*
 
 
 <table>
@@ -304,7 +304,7 @@ many work_items to keep outstanding at any given time, while
         </tr></table>
 
 ### TestDevice_GetDoneEvent_Result {#TestDevice_GetDoneEvent_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#34)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#34)*
 
 
 <table>
@@ -323,7 +323,7 @@ many work_items to keep outstanding at any given time, while
         </tr></table>
 
 ### TestDevice_GetChannel_Result {#TestDevice_GetChannel_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#40)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#40)*
 
 
 <table>
@@ -342,7 +342,7 @@ many work_items to keep outstanding at any given time, while
         </tr></table>
 
 ### OwnedChannelDevice_ScheduleWork_Result {#OwnedChannelDevice_ScheduleWork_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/dev/test/ddk-schedule-work/schedule-work.test.fidl#50)*
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#50)*
 
 
 <table>

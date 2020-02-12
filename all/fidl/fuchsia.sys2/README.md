@@ -837,7 +837,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 ### StartupMode {#StartupMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#33)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#41)*
 
 <p>Describes under what conditions the component may be started.</p>
 
@@ -876,6 +876,28 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>An instance exists until either its parent instance is stopped
 or it is explicitly destroyed.</p>
+</td>
+        </tr></table>
+
+### EnvironmentExtends {#EnvironmentExtends}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#10)*
+
+<p>Specifies how a declared environment's initial set of properties are assigned.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td><p>The environment has no initial set of properties.</p>
+</td>
+        </tr><tr>
+            <td><code>REALM</code></td>
+            <td><code>1</code></td>
+            <td><p>The environment's initial set of properties are inherited from its realm.
+Inherited properties include any fields defined in <code>EnvironmentDecl</code>.</p>
 </td>
         </tr></table>
 
@@ -947,6 +969,18 @@ following characters: [a-z0-9-_.].</p>
             </td>
             <td><p>The startup mode for the component instance.</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>environment</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
+            </td>
+            <td><p>The environment assigned to the child. This environment will be used
+when resolving the child's <code>url</code>.</p>
+<p>Must be non-empty, reference an environment defined in the containing
+<code>ComponentDecl</code>, and contain only the following characters:
+[a-z0-9-_.].</p>
+</td>
         </tr></table>
 
 ### CollectionDecl {#CollectionDecl}
@@ -981,7 +1015,7 @@ scoped to this name.</p>
 ### ComponentDecl {#ComponentDecl}
 
 
-*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#14)*
+*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#15)*
 
 <p>A component declaration.</p>
 <p>This information is typically encoded in the component manifest (.cm file)
@@ -1094,6 +1128,44 @@ Storage capabilities can be offered to children.</p>
             </td>
             <td><p>List of runner capabilities created by this component.
 Runner capabilities can be exposed to the parent's realm or offered to children.</p>
+</td>
+        </tr><tr>
+            <td>10</td>
+            <td><code>environments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#EnvironmentDecl'>EnvironmentDecl</a>&gt;[100]</code>
+            </td>
+            <td><p>List of environments declared by this component.
+Environments are assigned to children and control aspects of a child component's
+runtime.</p>
+</td>
+        </tr></table>
+
+### EnvironmentDecl {#EnvironmentDecl}
+
+
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#19)*
+
+<p>Declares an environment which specifies intrinsic properties of a component.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
+            </td>
+            <td><p>The name of this environment.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>extends</code></td>
+            <td>
+                <code><a class='link' href='#EnvironmentExtends'>EnvironmentExtends</a></code>
+            </td>
+            <td><p>Specifies how the initial state of this environment is constructed.</p>
 </td>
         </tr></table>
 

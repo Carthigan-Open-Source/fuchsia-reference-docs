@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tracing-kernel/ktrace.fidl#12)*
+*Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl#12)*
 
 
 ### Start {#Start}

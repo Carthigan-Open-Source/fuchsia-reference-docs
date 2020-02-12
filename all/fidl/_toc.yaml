@@ -159,8 +159,6 @@ toc:
   path: /reference/fidl/fuchsia.accessibility.semantics
 - title: fuchsia.accessibility.tts
   path: /reference/fidl/fuchsia.accessibility.tts
-- title: fuchsia.amber
-  path: /reference/fidl/fuchsia.amber
 - title: fuchsia.auth
   path: /reference/fidl/fuchsia.auth
 - title: fuchsia.auth.oldtokens
@@ -323,6 +321,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
+- title: fuchsia.hardware.i2c
+  path: /reference/fidl/fuchsia.hardware.i2c
 - title: fuchsia.hardware.input
   path: /reference/fidl/fuchsia.hardware.input
 - title: fuchsia.hardware.light
@@ -333,6 +333,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.midi
 - title: fuchsia.hardware.nand
   path: /reference/fidl/fuchsia.hardware.nand
+- title: fuchsia.hardware.network
+  path: /reference/fidl/fuchsia.hardware.network
 - title: fuchsia.hardware.power
   path: /reference/fidl/fuchsia.hardware.power
 - title: fuchsia.hardware.power.statecontrol
@@ -665,8 +667,6 @@ toc:
   path: /reference/fidl/fuchsia.ui.text.testing
 - title: fuchsia.ui.types
   path: /reference/fidl/fuchsia.ui.types
-- title: fuchsia.ui.vectorial
-  path: /reference/fidl/fuchsia.ui.vectorial
 - title: fuchsia.ui.views
   path: /reference/fidl/fuchsia.ui.views
 - title: fuchsia.update

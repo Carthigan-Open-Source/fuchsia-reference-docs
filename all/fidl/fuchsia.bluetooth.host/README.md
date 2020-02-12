@@ -191,9 +191,9 @@ of time and the peer is neither connected nor bonded.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_SetLocalName_Result'>Host_SetLocalName_Result</a></code>
             </td>
         </tr></table>
 
@@ -216,9 +216,9 @@ of time and the peer is neither connected nor bonded.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_SetDeviceClass_Result'>Host_SetDeviceClass_Result</a></code>
             </td>
         </tr></table>
 
@@ -241,9 +241,9 @@ performed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_StartDiscovery_Result'>Host_StartDiscovery_Result</a></code>
             </td>
         </tr></table>
 
@@ -260,15 +260,6 @@ success.</p>
     </table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
 
 ### SetConnectable {#SetConnectable}
 
@@ -289,9 +280,9 @@ success.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_SetConnectable_Result'>Host_SetConnectable_Result</a></code>
             </td>
         </tr></table>
 
@@ -314,25 +305,25 @@ success.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_SetDiscoverable_Result'>Host_SetDiscoverable_Result</a></code>
             </td>
         </tr></table>
 
 ### Connect {#Connect}
 
-<p>Establish a BR/EDR and/or LE connection to the remote device with identifier <code>device_id</code>:</p>
+<p>Establish a BR/EDR and/or LE connection to the peer with identifier <code>id</code>:</p>
 <ul>
 <li>
-<p>If the device is known to support the BR/EDR transport then a logical link over that
+<p>If the peer is known to support the BR/EDR transport then a logical link over that
 transport will be established to the device. If the connection attempt is successful,
 local services registered using &quot;RequestProfile()&quot; will be available to the peer.
 Traditional services discovered on the peer will be notified to local services
 asynchronously.</p>
 </li>
 <li>
-<p>If the device is known to support the LE transport then a logical link over that
+<p>If the peer is known to support the LE transport then a logical link over that
 transport will be established to the device. If the connection attempt is successful,
 GATT services in the local database (populated via RequestGattServer()) will become
 available to the peer. Similarly, remote GATT services that are discovered on the
@@ -348,9 +339,9 @@ error Status will be returned and neither transport will be connected.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>device_id</code></td>
+            <td><code>id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
         </tr></table>
 
@@ -359,17 +350,17 @@ error Status will be returned and neither transport will be connected.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_Connect_Result'>Host_Connect_Result</a></code>
             </td>
         </tr></table>
 
 ### Disconnect {#Disconnect}
 
-<p>Terminate all connections (BR/EDR or LE) to the remote peer with identifier <code>peer_id</code>.</p>
+<p>Terminate all connections (BR/EDR or LE) to the remote peer with identifier <code>id</code>.</p>
 <ul>
-<li>request <code>peer_id</code> The identifier of the peer to disconnect.</li>
+<li>request <code>id</code> The identifier of the peer to disconnect.</li>
 </ul>
 <ul>
 <li>response <code>status</code> Contains an error if either LE or BR/EDR transport fails to disconnect. Contains
@@ -381,9 +372,9 @@ disconnected.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>peer_id</code></td>
+            <td><code>id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
         </tr></table>
 
@@ -392,9 +383,9 @@ disconnected.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_Disconnect_Result'>Host_Disconnect_Result</a></code>
             </td>
         </tr></table>
 
@@ -428,9 +419,9 @@ enforced during service access.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_Pair_Result'>Host_Pair_Result</a></code>
             </td>
         </tr></table>
 
@@ -447,9 +438,9 @@ disconnected or deleted and still exists.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>device_id</code></td>
+            <td><code>id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
         </tr></table>
 
@@ -458,9 +449,9 @@ disconnected or deleted and still exists.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+                <code><a class='link' href='#Host_Forget_Result'>Host_Forget_Result</a></code>
             </td>
         </tr></table>
 
@@ -577,11 +568,265 @@ using the provided bonding data.</p>
 
 ## **STRUCTS**
 
+### Host_SetLocalName_Response {#Host_SetLocalName_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#68)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_SetDeviceClass_Response {#Host_SetDeviceClass_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#71)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_StartDiscovery_Response {#Host_StartDiscovery_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_SetConnectable_Response {#Host_SetConnectable_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#91)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_SetDiscoverable_Response {#Host_SetDiscoverable_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#94)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_Connect_Response {#Host_Connect_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#114)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_Disconnect_Response {#Host_Disconnect_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#122)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_Pair_Response {#Host_Pair_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#132)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Host_Forget_Response {#Host_Forget_Response}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#141)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
 
 
 
 
 
+
+
+## **UNIONS**
+
+### Host_SetLocalName_Result {#Host_SetLocalName_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#68)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_SetLocalName_Response'>Host_SetLocalName_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_SetDeviceClass_Result {#Host_SetDeviceClass_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#71)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_SetDeviceClass_Response'>Host_SetDeviceClass_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_StartDiscovery_Result {#Host_StartDiscovery_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#81)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_StartDiscovery_Response'>Host_StartDiscovery_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_SetConnectable_Result {#Host_SetConnectable_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#91)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_SetConnectable_Response'>Host_SetConnectable_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_SetDiscoverable_Result {#Host_SetDiscoverable_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#94)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_SetDiscoverable_Response'>Host_SetDiscoverable_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_Connect_Result {#Host_Connect_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#114)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_Connect_Response'>Host_Connect_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_Disconnect_Result {#Host_Disconnect_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#122)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_Disconnect_Response'>Host_Disconnect_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_Pair_Result {#Host_Pair_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#132)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_Pair_Response'>Host_Pair_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host_Forget_Result {#Host_Forget_Result}
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#141)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Host_Forget_Response'>Host_Forget_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
