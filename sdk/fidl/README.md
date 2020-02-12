@@ -815,6 +815,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.update.installer/index">fuchsia.update.installer</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
 </tr>
