@@ -155,6 +155,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.midi
 - title: fuchsia.hardware.nand
   path: /reference/fidl/fuchsia.hardware.nand
+- title: fuchsia.hardware.network
+  path: /reference/fidl/fuchsia.hardware.network
 - title: fuchsia.hardware.power.statecontrol
   path: /reference/fidl/fuchsia.hardware.power.statecontrol
 - title: fuchsia.hardware.pty
