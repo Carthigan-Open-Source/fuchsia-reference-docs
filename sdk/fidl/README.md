@@ -20,6 +20,18 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.llcpp.basictypes/index">fidl.test.llcpp.basictypes</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.llcpp.controlflow/index">fidl.test.llcpp.controlflow</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.llcpp.dirent/index">fidl.test.llcpp.dirent</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
     <td></td>
 </tr>
