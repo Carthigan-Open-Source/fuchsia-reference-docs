@@ -886,6 +886,42 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 </td>
         </tr></table>
 
+### HourCycle {#HourCycle}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#24)*
+
+<p>Whether if the time format should be using 12 hour or 24 hour clock. H indicates the
+maximum number that the hour indicator will ever show.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>H11</code></td>
+            <td><code>1</code></td>
+            <td><p>12-hour clock, 0:10am after midnight.</p>
+</td>
+        </tr><tr>
+            <td><code>H12</code></td>
+            <td><code>2</code></td>
+            <td><p>12-hour clock, 12:10am after midnight.</p>
+</td>
+        </tr><tr>
+            <td><code>H23</code></td>
+            <td><code>3</code></td>
+            <td><p>24-hour clock, 0:10 after midnight.</p>
+</td>
+        </tr><tr>
+            <td><code>H24</code></td>
+            <td><code>4</code></td>
+            <td><p>24-hour clock, 24:10 after midnight.</p>
+</td>
+        </tr></table>
+
 ### Error {#Error}
 Type: <code>uint32</code>
 
@@ -1339,7 +1375,7 @@ fields.</p>
 ### IntlSettings {#IntlSettings}
 
 
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#23)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#41)*
 
 <p>Collection of internationalization-related settings.</p>
 
@@ -1369,6 +1405,14 @@ fields.</p>
                 <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#TimeZoneId'>TimeZoneId</a></code>
             </td>
             <td><p>The currently set time zone.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>hour_cycle</code></td>
+            <td>
+                <code><a class='link' href='#HourCycle'>HourCycle</a></code>
+            </td>
+            <td><p>The preferred hour cycle.</p>
 </td>
         </tr></table>
 
