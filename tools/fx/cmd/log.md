@@ -1,13 +1,25 @@
 # fx log
 
-listen for logs.
+listen for logs from the on-device log\_listener
 
 ```none
-usage: fx syslog [--raw] [flags]
+usage: fx log [-h | --help] [--raw] [-r | --remote-symbols] LOG_LISTENER_FLAGS
+
+   --raw                   do not attempt to symbolize the log
+
+   --remote-symbols|-r     attemp to resolve symbols using predefined remote
+                           symbol servers for symbols that cannot be resolved
+                           locally. See `fx help symbolize` for more
+                           information on remote symbol servers.
+
+   --help|-h               show this help and attempt to also show the
+                           on-device log_listener help
+
+   LOG_LISTENER_FLAGS      bypass flags for the on-device log_listener
 
 Creates an SSH connection with a device and starts listening for logs.
-Pass -h to get help with log-listener flags.
-pass --raw as the first argument to get the raw, unsymbolized logs.
+It will listen to the device specified with `fx -d DEVICE log` or
+`fx set-device`, otherwise it will try to find a connected device.
 ```
 
 [log source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/log)

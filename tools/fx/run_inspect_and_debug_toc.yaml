@@ -25,8 +25,12 @@ toc:
   path: /reference/tools/fx/cmd/syslog.md
 - title: "test"
   path: /reference/tools/fx/cmd/test.md
+- title: "traceutil"
+  path: /reference/tools/fx/cmd/traceutil.md
 - title: "zxdb"
   path: /reference/tools/fx/cmd/zxdb.md
+- title: "bindc"
+  path: /reference/tools/fx/cmd/bindc.md
 - title: "blobstats"
   path: /reference/tools/fx/cmd/blobstats.md
 - title: "bugreport"

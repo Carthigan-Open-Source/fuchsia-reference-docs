@@ -37,12 +37,12 @@ Command | Category | Description
 [gn](cmd/gn.md) | [Build](build) | meta-build system that generates build files for Ninja
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation) | create markdown docs for fx subcommands
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
-[klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs.
+[klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
 [list-packages](cmd/list-packages.md) | [Build](build) | list packages are built
 [list-products](cmd/list-products.md) | [Build](build) | list products available for building
 [list-usb-disks](cmd/list-usb-disks.md) | [Other](other) | list attached usb disks
-[log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for logs.
+[log](cmd/log.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for logs from the on-device log\_listener
 [metrics](cmd/metrics.md) | [Other](other) | manage collection of metrics in fx tools
 [mkzedboot](cmd/mkzedboot.md) | [Software delivery](software_delivery) | make a zedboot USB key
 [multi](cmd/multi.md) | [Other](other) | Run an `fx` command across multiple build directories.
@@ -79,6 +79,7 @@ Command | Category | Description
 [symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug) | symbolize backtraces and program locations provided as input on stdin
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | [EXPERIMENTAL] Entry point for all Fuchsia tests (host and target)
+[traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery) | unset the default device to interact with
 [update](cmd/update.md) | [Software delivery](software_delivery) | perform a full update of a target system
 [use](cmd/use.md) | [Build](build) | re-use a previous build directory set up by `fx set`
@@ -94,6 +95,7 @@ contrib directory provides a pointer to the member that supports each script.
 
 Command | Category | Description
 ------- | -------- | -----------
+[bindc](cmd/bindc.md) | [Run, inspect and debug](run_inspect_and_debug) | run the bind program compiler and debugger
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug) | compute some blobfs statistics from the build
 [bt-snoop-from-bugreport](cmd/bt-snoop-from-bugreport.md) | [Other](other) | extract a snoop log from a bugreport as pcap formatted data
 [bugreport](cmd/bugreport.md) | [Run, inspect and debug](run_inspect_and_debug) | Obtain and parse a bugreport from a connected target.
@@ -107,6 +109,7 @@ Command | Category | Description
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug) | run the debug agent on target and connect to it with zxdb
 [delta](cmd/delta.md) | [Software delivery](software_delivery) | compare all built Fuchsia packages with a prior package snapshot
 [exec-host-tests](cmd/exec-host-tests.md) | [Other](other) | 
+[extract-zbi](cmd/extract-zbi.md) | [Other](other) | 
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug) | run fidlcat on given target.
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation) | generate documentation for FIDL
 [fidltags](cmd/fidltags.md) | [Other](other) | generate tags for .fidl files
@@ -144,4 +147,5 @@ Command | Category | Description
 [update-rustc-crate-map](cmd/update-rustc-crate-map.md) | [Source tree](source_tree) | record mapping from Rust package name to crate name and crate type
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree) | updates rustc\_library and rustc\_binary third\_party dependencies
 [verify-build-packages](cmd/verify-build-packages.md) | [Build](build) | verify the structure of the build package directory in a layer
+[wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | [Other](other) | run zedmon client

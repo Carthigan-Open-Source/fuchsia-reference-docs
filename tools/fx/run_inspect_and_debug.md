@@ -4,8 +4,8 @@ Command | Description
 ------- | -----------
 [emu](cmd/emu.md) | start fuchsia in an emulator
 [fdt](cmd/fdt.md) | run fuchsia devtools
-[klog](cmd/klog.md) | listen for kernel logs.
-[log](cmd/log.md) | listen for logs.
+[klog](cmd/klog.md) | listen for kernel logs
+[log](cmd/log.md) | listen for logs from the on-device log\_listener
 [qemu](cmd/qemu.md) | start fuchsia in qemu with a FVM disk
 [run](cmd/run.md) | DEPRECATED! deprecated: use fx emu / fx qemu instead
 [run-host-tests](cmd/run-host-tests.md) | build and run tests on host
@@ -15,7 +15,9 @@ Command | Description
 [symbolize](cmd/symbolize.md) | symbolize backtraces and program locations provided as input on stdin
 [syslog](cmd/syslog.md) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [EXPERIMENTAL] Entry point for all Fuchsia tests (host and target)
+[traceutil](cmd/traceutil.md) | Fuchsia tracing utility
 [zxdb](cmd/zxdb.md) | Fuchsia native debugger
+[bindc](cmd/bindc.md) | run the bind program compiler and debugger
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
 [bugreport](cmd/bugreport.md) | Obtain and parse a bugreport from a connected target.
 [component-graph](cmd/component-graph.md) | start component graph server to map component topology

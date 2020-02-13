@@ -23,6 +23,8 @@ toc:
   path: /reference/tools/fx/cmd/component-surveyor.md
 - title: "exec-host-tests"
   path: /reference/tools/fx/cmd/exec-host-tests.md
+- title: "extract-zbi"
+  path: /reference/tools/fx/cmd/extract-zbi.md
 - title: "fidltags"
   path: /reference/tools/fx/cmd/fidltags.md
 - title: "gce"
@@ -47,5 +49,7 @@ toc:
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
 - title: "update-rustc-crate-map"
   path: /reference/tools/fx/cmd/update-rustc-crate-map.md
+- title: "wipe-partition-tables"
+  path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zedmon"
   path: /reference/tools/fx/cmd/zedmon.md

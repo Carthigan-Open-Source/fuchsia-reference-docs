@@ -14,6 +14,7 @@ Command | Description
 [bt-snoop-from-bugreport](cmd/bt-snoop-from-bugreport.md) | extract a snoop log from a bugreport as pcap formatted data
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [exec-host-tests](cmd/exec-host-tests.md) | 
+[extract-zbi](cmd/extract-zbi.md) | 
 [fidltags](cmd/fidltags.md) | generate tags for .fidl files
 [gce](cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
@@ -26,4 +27,5 @@ Command | Description
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
 [update-rustc-crate-map](cmd/update-rustc-crate-map.md) | Runs a Rust helper script inside the fx environment
+[wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | run zedmon client
