@@ -795,6 +795,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.input.inject/index">fuchsia.input.inject</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.input.report/index">fuchsia.input.report</a></td>
     <td></td>
 </tr>
@@ -1030,6 +1034,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.openthread.devmgr/index">fuchsia.openthread.devmgr</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.overnet/index">fuchsia.overnet</a></td>
     <td></td>
 </tr>
@@ -1207,15 +1215,15 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.test.breakpoints/index">fuchsia.test.breakpoints</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.test.echofactory/index">fuchsia.test.echofactory</a></td>
     <td></td>
 </tr>
 <tr>
     <td><a href="fuchsia.test.echos/index">fuchsia.test.echos</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.test.events/index">fuchsia.test.events</a></td>
     <td></td>
 </tr>
 <tr>

@@ -6,12 +6,12 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#106)*
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#107)*
 
 
 ### GetOsInfo {#GetOsInfo}
 
-<p>Obtain information about the TEE OS</p>
+<p>Obtains information about the TEE OS</p>
 
 #### Request
 <table>
@@ -42,6 +42,175 @@
                 <code><a class='link' href='#Uuid'>Uuid</a></code>
             </td>
         </tr><tr>
+            <td><code>parameter_set</code></td>
+            <td>
+                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>op_result</code></td>
+            <td>
+                <code><a class='link' href='#OpResult'>OpResult</a></code>
+            </td>
+        </tr></table>
+
+### InvokeCommand {#InvokeCommand}
+
+<p>Requests the trusted application perform the provided command. The command is unique to the
+trusted application.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>command_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>parameter_set</code></td>
+            <td>
+                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>op_result</code></td>
+            <td>
+                <code><a class='link' href='#OpResult'>OpResult</a></code>
+            </td>
+        </tr></table>
+
+### CloseSession {#CloseSession}
+
+<p>Closes an established session.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## DeviceInfo {#DeviceInfo}
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#125)*
+
+<p>Provides information about the TEE device.</p>
+
+### GetOsInfo {#GetOsInfo}
+
+<p>Obtains information about the TEE OS.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
+            </td>
+        </tr></table>
+
+## Application {#Application}
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#131)*
+
+<p>Represents a connection to an application running in the TEE.</p>
+
+### GetOsInfo {#GetOsInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
+            </td>
+        </tr></table>
+
+### OpenSession {#OpenSession}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>trusted_app</code></td>
+            <td>
+                <code><a class='link' href='#Uuid'>Uuid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>parameter_set</code></td>
+            <td>
+                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>op_result</code></td>
+            <td>
+                <code><a class='link' href='#OpResult'>OpResult</a></code>
+            </td>
+        </tr></table>
+
+### OpenSession2 {#OpenSession2}
+
+<p>Initiates a communication session with the trusted application.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
             <td><code>parameter_set</code></td>
             <td>
                 <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>

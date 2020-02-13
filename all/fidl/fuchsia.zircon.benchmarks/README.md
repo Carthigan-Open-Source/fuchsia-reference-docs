@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RoundTripService {#RoundTripService}
-*Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/bin/zircon_benchmarks/round_trip_service.fidl#8)*
+*Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/microbenchmarks/round_trip_service.fidl#8)*
 
 
 ### RoundTripTest {#RoundTripTest}

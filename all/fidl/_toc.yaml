@@ -389,6 +389,8 @@ toc:
   path: /reference/fidl/fuchsia.identity.transfer
 - title: fuchsia.images
   path: /reference/fidl/fuchsia.images
+- title: fuchsia.input.inject
+  path: /reference/fidl/fuchsia.input.inject
 - title: fuchsia.input.report
   path: /reference/fidl/fuchsia.input.report
 - title: fuchsia.inspect
@@ -505,6 +507,8 @@ toc:
   path: /reference/fidl/fuchsia.netemul.sync
 - title: fuchsia.netstack
   path: /reference/fidl/fuchsia.netstack
+- title: fuchsia.openthread.devmgr
+  path: /reference/fidl/fuchsia.openthread.devmgr
 - title: fuchsia.overnet
   path: /reference/fidl/fuchsia.overnet
 - title: fuchsia.overnet.examples.interfacepassing
@@ -593,12 +597,12 @@ toc:
   path: /reference/fidl/fuchsia.terminal
 - title: fuchsia.test
   path: /reference/fidl/fuchsia.test
-- title: fuchsia.test.breakpoints
-  path: /reference/fidl/fuchsia.test.breakpoints
 - title: fuchsia.test.echofactory
   path: /reference/fidl/fuchsia.test.echofactory
 - title: fuchsia.test.echos
   path: /reference/fidl/fuchsia.test.echos
+- title: fuchsia.test.events
+  path: /reference/fidl/fuchsia.test.events
 - title: fuchsia.test.hub
   path: /reference/fidl/fuchsia.test.hub
 - title: fuchsia.test.manager
