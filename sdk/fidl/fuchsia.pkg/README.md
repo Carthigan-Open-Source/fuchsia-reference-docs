@@ -538,6 +538,8 @@ successfully cached.</li>
 <ul>
 <li><code>ZX_OK</code> if the package was successfully opened.</li>
 <li><code>ZX_ERR_ACCESS_DENIED</code> if the resolver does not have permission to fetch a package blob.</li>
+<li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error while
+handling the request</li>
 <li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the package or a package blob does not exist.</li>
 <li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
@@ -577,6 +579,42 @@ successfully cached.</li>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetHash {#GetHash}
+
+<p>Determines the hash of a package.</p>
+<p>Arguments:</p>
+<ul>
+<li><code>package_url</code> The package URL for a package.</li>
+</ul>
+<p>Return Values:</p>
+<ul>
+<li><code>ZX_OK</code> if the hash of the package was successfully obtained.</li>
+<li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error while
+handling the request</li>
+<li><code>ZX_ERR_NOT_FOUND</code> if the package does not exist.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>package_url</code></td>
+            <td>
+                <code><a class='link' href='#PackageUrl'>PackageUrl</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#PackageResolver_GetHash_Result'>PackageResolver_GetHash_Result</a></code>
             </td>
         </tr></table>
 
@@ -627,8 +665,42 @@ artifact's length in bytes.</p>
         </tr>
 </table>
 
+### PackageUrl {#PackageUrl}
+*Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#22)*
+
+<p>PackageUrl is the URL for a package.
+https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>url</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>meta_far_blob_id</code></td>
+            <td>
+                <code><a class='link' href='#BlobId'>BlobId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### UpdatePolicy {#UpdatePolicy}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#44)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#61)*
 
 <p>The <code>UpdatePolicy</code> provides different policies to be used when the <code>PackageResolver</code> is
 fetching packages.</p>
@@ -798,6 +870,27 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#56)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PackageResolver_GetHash_Response'>PackageResolver_GetHash_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
