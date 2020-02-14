@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EventSourceSync {#EventSourceSync}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#110)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#109)*
 
 <p>Registers breakpoints in component manager.</p>
 
@@ -54,7 +54,7 @@ EventSourceSync.  This method is idempotent.</p>
     </table>
 
 ## EventStreamSync {#EventStreamSync}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#122)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#121)*
 
 <p>Receives events for registered events in component manager.</p>
 
@@ -81,7 +81,7 @@ allowed to proceed until resumed explicitly via the Handler.</p>
         </tr></table>
 
 ## Handler {#Handler}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#131)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#130)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -101,7 +101,7 @@ allowed to proceed until resumed explicitly via the Handler.</p>
     </table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#138)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#137)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
@@ -160,7 +160,7 @@ Replacing the existing provider sets up Client &lt;---&gt; Interposer</p>
     </table>
 
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#158)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#157)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -196,7 +196,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 ### EventType {#EventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#21)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#20)*
 
 <p>These EventTypes are used for the Breakpoints protocol.
 They are FIDL versions of the EventType enum in hooks.rs and have
@@ -254,7 +254,7 @@ This event must occur before PostDestroyInstance.</p>
 ### FrameworkCapability {#FrameworkCapability}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#61)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#60)*
 
 <p>Describes a capability provided by the framework</p>
 
@@ -265,7 +265,7 @@ This event must occur before PostDestroyInstance.</p>
             <td>1</td>
             <td><code>scope_moniker</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string[4096]</code>
             </td>
             <td><p>The moniker of the instance that this capability is scoped to.</p>
 </td>
@@ -274,7 +274,7 @@ This event must occur before PostDestroyInstance.</p>
 ### ComponentCapability {#ComponentCapability}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#67)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#66)*
 
 <p>Describes a capability provided by a component</p>
 
@@ -285,7 +285,7 @@ This event must occur before PostDestroyInstance.</p>
             <td>1</td>
             <td><code>source_moniker</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string[4096]</code>
             </td>
             <td><p>The moniker of the instance that is providing this capability.</p>
 </td>
@@ -294,7 +294,7 @@ This event must occur before PostDestroyInstance.</p>
 ### EventPayload {#EventPayload}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#73)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#72)*
 
 <p>Encapsulates additional data/protocols for some event types.</p>
 
@@ -314,7 +314,7 @@ This event must occur before PostDestroyInstance.</p>
 ### RoutingPayload {#RoutingPayload}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#79)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#78)*
 
 <p>Payload for RouteCapability events</p>
 
@@ -353,7 +353,7 @@ For a runner capability, this is the name.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#94)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#93)*
 
 <p>Contains all information about a single event of a breakpoint</p>
 
@@ -372,7 +372,7 @@ For a runner capability, this is the name.</p>
             <td>2</td>
             <td><code>target_moniker</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string[4096]</code>
             </td>
             <td><p>Moniker of instance corresponding to the event</p>
 </td>
@@ -401,7 +401,7 @@ For a runner capability, this is the name.</p>
 ## **XUNIONS**
 
 ### CapabilitySource {#CapabilitySource}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#51)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#50)*
 
 <p>Describes the source of a routed capability.</p>
 
@@ -431,7 +431,7 @@ scoped down to a component.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_EVENT_TYPES_RECEIVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#9">MAX_NUM_EVENT_TYPES_RECEIVED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#11">MAX_NUM_EVENT_TYPES_RECEIVED</a></td>
             <td>
                     <code>9</code>
                 </td>
@@ -440,17 +440,8 @@ scoped down to a component.</p>
 This capacity should match the actual number of event types.</p>
 </td>
         </tr>
-    <tr id="MAX_MONIKER_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#12">MAX_MONIKER_LENGTH</a></td>
-            <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum string length of a component moniker.</p>
-</td>
-        </tr>
     <tr id="MAX_CAPABILITY_ID_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#16">MAX_CAPABILITY_ID_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#15">MAX_CAPABILITY_ID_LENGTH</a></td>
             <td>
                     <code>50</code>
                 </td>
