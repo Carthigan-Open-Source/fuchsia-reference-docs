@@ -901,6 +901,29 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 </td>
         </tr></table>
 
+### DependencyType {#DependencyType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#22)*
+
+<p>Describes the type of dependency implied by the capability.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>STRONG</code></td>
+            <td><code>1</code></td>
+            <td><p>A strong dependency which may be required by components that use it.</p>
+</td>
+        </tr><tr>
+            <td><code>WEAK_FOR_MIGRATION</code></td>
+            <td><code>2</code></td>
+            <td><p>A weak dependency specifically used to mark cyclic dependencies of
+migrated components. Components that use a weak dependency must support
+the dependency being unavailable at arbitrary times.</p>
+</td>
+        </tr></table>
+
 ### StorageType {#StorageType}
 Type: <code>uint32</code>
 
@@ -1403,7 +1426,7 @@ framework.</p>
 ### OfferServiceDecl {#OfferServiceDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#27)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#37)*
 
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1454,7 +1477,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### OfferProtocolDecl {#OfferProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#52)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#62)*
 
 <p>Declares a legacy service offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
@@ -1499,12 +1522,22 @@ FIDL protocol.</p>
             <td><p>The path under which the capability is being offered.</p>
 <p>Must be an absolute path starting with /.</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this offer represents. A component which recieves a
+weak offer must support the offered capability being unavailable at any
+point.</p>
+</td>
         </tr></table>
 
 ### OfferDirectoryDecl {#OfferDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#72)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#87)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -1564,12 +1597,22 @@ itself, or one of its other children.</p>
             </td>
             <td><p>The subdirectory of this directory to offer instead of the root. Optional.</p>
 </td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>dependency_type</code></td>
+            <td>
+                <code><a class='link' href='#DependencyType'>DependencyType</a></code>
+            </td>
+            <td><p>The dependency type this offer represents. A component which recieves a
+weak offer must support the offered capability being unavailable at any
+point.</p>
+</td>
         </tr></table>
 
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#99)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#119)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -1608,7 +1651,7 @@ storage offered by the component itself.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#114)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#134)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
