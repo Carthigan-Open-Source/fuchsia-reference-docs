@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#63)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#65)*
 
 <p>Listens to updates from test runs.</p>
 
@@ -55,7 +55,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#74)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#76)*
 
 
 ### GetTests {#GetTests}
@@ -117,9 +117,9 @@ specified. Closing |run_listener| marks end of this call.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#17)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#18)*
 
-<p>Defines the outcome of running a test case.</p>
+<p>Represents success, failure, or other possible conditions following a test invocation.</p>
 
 
 <table>
@@ -152,7 +152,6 @@ to the subject under test.</p>
 <p>Examples:
 The test could not accurately determine whether the intended
 behavior was actually observed.
-The test was marked as flaky by the developer.
 The test was canceled prior to completion.
 The test infrastructure needed to run the test was not available.
 An unknown error occurred while attempting to run the test.</p>
@@ -179,7 +178,8 @@ An unknown error occurred while attempting to run the test.</p>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
             </td>
-            <td><p>Uniquely identifies a test case within a test suite.</p>
+            <td><p>Uniquely identifies a test case within a test suite.
+This member is required.</p>
 </td>
         </tr></table>
 
@@ -199,14 +199,15 @@ An unknown error occurred while attempting to run the test.</p>
             <td>
                 <code><a class='link' href='#Name'>Name</a></code>
             </td>
-            <td><p>Uniquely identifies a test case within a test suite.</p>
+            <td><p>Uniquely identifies a test case within a test suite.
+This member is required.</p>
 </td>
         </tr></table>
 
 ### RunOptions {#RunOptions}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#54)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#55)*
 
 <p>Optional additional instructions for running test cases.</p>
 
@@ -218,7 +219,7 @@ An unknown error occurred while attempting to run the test.</p>
 ### Outcome {#Outcome}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#58)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#59)*
 
 <p>Results of invoking a single test case.</p>
 
@@ -231,7 +232,8 @@ An unknown error occurred while attempting to run the test.</p>
             <td>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
-            <td></td>
+            <td><p>This member is required.</p>
+</td>
         </tr></table>
 
 
@@ -251,7 +253,7 @@ An unknown error occurred while attempting to run the test.</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#8">Name</a></td>
             <td>
                 <code>string</code></td>
-            <td><p>Developer-defined human-readable name for a test case.</p>
+            <td><p>Human-readable name for a test case.</p>
 </td>
         </tr></table>
 

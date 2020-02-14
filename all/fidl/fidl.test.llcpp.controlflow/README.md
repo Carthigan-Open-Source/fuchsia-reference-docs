@@ -1,0 +1,78 @@
+[TOC]
+
+# fidl.test.llcpp.controlflow
+
+
+## **PROTOCOLS**
+
+## ControlFlow {#ControlFlow}
+*Defined in [fidl.test.llcpp.controlflow/controlflow.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl-llcpp-interop/controlflow.fidl#9)*
+
+<p>Interface for testing shutdown/epitaphs etc.</p>
+
+### Shutdown {#Shutdown}
+
+<p>Shutdown the server without a reply.
+The server should unbind the channel from the dispatch loop, closing it.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### NoReplyMustSendAccessDeniedEpitaph {#NoReplyMustSendAccessDeniedEpitaph}
+
+<p>Calling this method generates no reply and a epitaph with error set to
+<code>ZX_ERR_ACCESS_DENIED</code>. The channel will then be closed.
+This tests sending an epitaph from the one-way method call handler.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### MustSendAccessDeniedEpitaph {#MustSendAccessDeniedEpitaph}
+
+<p>Despite the fact that a reply was defined in the method signature,
+Calling this method generates no reply and a epitaph with error set to
+<code>ZX_ERR_ACCESS_DENIED</code>. The channel will then be closed.
+This tests sending an epitaph from a normal (two-way) method call handler.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reply</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

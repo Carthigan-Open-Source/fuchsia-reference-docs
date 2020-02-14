@@ -300,6 +300,18 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.llcpp.basictypes/index">fidl.test.llcpp.basictypes</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.llcpp.controlflow/index">fidl.test.llcpp.controlflow</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.llcpp.dirent/index">fidl.test.llcpp.dirent</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.misc/index">fidl.test.misc</a></td>
     <td></td>
 </tr>
@@ -1364,6 +1376,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.views/index">fuchsia.ui.views</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ui.views.accessibility/index">fuchsia.ui.views.accessibility</a></td>
     <td></td>
 </tr>
 <tr>

@@ -147,6 +147,12 @@ toc:
   path: /reference/fidl/fidl.test.during
 - title: fidl.test.frobinator
   path: /reference/fidl/fidl.test.frobinator
+- title: fidl.test.llcpp.basictypes
+  path: /reference/fidl/fidl.test.llcpp.basictypes
+- title: fidl.test.llcpp.controlflow
+  path: /reference/fidl/fidl.test.llcpp.controlflow
+- title: fidl.test.llcpp.dirent
+  path: /reference/fidl/fidl.test.llcpp.dirent
 - title: fidl.test.misc
   path: /reference/fidl/fidl.test.misc
 - title: fidl.test.simple
@@ -673,6 +679,8 @@ toc:
   path: /reference/fidl/fuchsia.ui.types
 - title: fuchsia.ui.views
   path: /reference/fidl/fuchsia.ui.views
+- title: fuchsia.ui.views.accessibility
+  path: /reference/fidl/fuchsia.ui.views.accessibility
 - title: fuchsia.update
   path: /reference/fidl/fuchsia.update
 - title: fuchsia.update.channel

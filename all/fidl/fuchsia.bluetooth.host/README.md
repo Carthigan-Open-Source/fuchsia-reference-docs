@@ -495,7 +495,7 @@ instead (which is the default).</p>
 ### SetPairingDelegate {#SetPairingDelegate}
 
 <p>Assigns the pairing delegate that will respond to authentication challenges using the given
-I/O capabilities. Setting a pairing delegate cancels any on-going pairing procedure started
+I/O capabilities. Calling this method cancels any on-going pairing procedure started
 using a previous delegate. Pairing requests will be rejected if no PairingDelegate has been
 assigned.</p>
 
@@ -505,17 +505,17 @@ assigned.</p>
     <tr>
             <td><code>input</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#InputCapabilityType'>InputCapabilityType</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#InputCapability'>InputCapability</a></code>
             </td>
         </tr><tr>
             <td><code>output</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#OutputCapabilityType'>OutputCapabilityType</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#OutputCapability'>OutputCapability</a></code>
             </td>
         </tr><tr>
             <td><code>delegate</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#PairingDelegate'>PairingDelegate</a>?</code>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#PairingDelegate'>PairingDelegate</a></code>
             </td>
         </tr></table>
 
