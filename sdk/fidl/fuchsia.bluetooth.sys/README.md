@@ -393,7 +393,7 @@ procedures will be terminated.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Id'>Id</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#HostId'>HostId</a></code>
             </td>
         </tr></table>
 
@@ -948,7 +948,7 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Id'>Id</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#HostId'>HostId</a></code>
             </td>
             <td><p>Uniquely identifies a host on the current system.</p>
 <p>This field is always present.</p>
