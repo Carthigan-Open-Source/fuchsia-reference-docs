@@ -20,6 +20,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.example.codingtablesdeps/index">fidl.test.example.codingtablesdeps</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.llcpp.basictypes/index">fidl.test.llcpp.basictypes</a></td>
     <td></td>
 </tr>
