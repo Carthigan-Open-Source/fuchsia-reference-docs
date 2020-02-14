@@ -11,9 +11,11 @@
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
 
-### SetListener {#SetListener}
+### AddListener {#AddListener}
 
-<p>Set key event listener for the specified View.</p>
+<p>Add a key event listener for the specified View.
+If multiple listeners are added, each will receive key events independently and
+should respond with a <code>Status</code>.</p>
 
 #### Request
 <table>
@@ -37,18 +39,21 @@ physical key events.</p>
     </table>
 
 ## KeyboardListener {#KeyboardListener}
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#18)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#20)*
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
 ### OnKeyEvent {#OnKeyEvent}
 
 <p>Called when a key event takes place, such as key press or release.
-Clients must respond to acknowledge the event by returning Status in a timely manner.
+Protocol implementers must respond to acknowledge the event by returning Status
+in a timely manner, i.e. not introducing significant delays to the
+input pipeline (typically 10s of milliseconds).
+Returning <code>NOT_HANDLED</code> means the event will propagate to another client or listener.
 Clients that do not acknowledge their events will eventually be disconnected.
 Notification is only dispatched when the View is focused (ViewRef is on FocusChain).
 Parent Views receive the notification first, child Views last.
-Returning HANDLED will stop event propagation to other clients.</p>
+Returning <code>HANDLED</code> will stop event propagation to other clients and listeners.</p>
 
 #### Request
 <table>
@@ -90,24 +95,24 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>PRESSED</code></td>
-            <td><code>0</code></td>
+            <td><code>1</code></td>
             <td><p>Key is pressed down.</p>
 </td>
         </tr><tr>
             <td><code>RELEASED</code></td>
-            <td><code>1</code></td>
+            <td><code>2</code></td>
             <td><p>Key is released.</p>
 </td>
         </tr><tr>
             <td><code>SYNC</code></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td><p>Key was pressed while the client wasn't able to receive it, e.g new device connected
 with a key held down or before system was started.
 Client should not handle this as a key press.</p>
 </td>
         </tr><tr>
             <td><code>CANCEL</code></td>
-            <td><code>3</code></td>
+            <td><code>4</code></td>
             <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
 or focus lost.
 Client should not handle this as a key release.</p>
@@ -117,7 +122,7 @@ Client should not handle this as a key release.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#29)*
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#34)*
 
 <p>Return type for clients key events listener.</p>
 
@@ -131,7 +136,7 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>NOT_HANDLED</code></td>
             <td><code>2</code></td>
-            <td><p>The key event wasn't handled and should be delivered to other clients.</p>
+            <td><p>The key event wasn't handled and should be delivered to other clients or listeners.</p>
 </td>
         </tr></table>
 
@@ -140,8 +145,8 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.ui.input3/keys.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keys.fidl#17)*
 
-<p>A Fuchsia key represents a control that can be pressed or released such as a button
-on a keyboard.</p>
+<p>A Fuchsia key represents a control that can be pressed or released such as a key or
+a button on a keyboard or another input device.</p>
 <p>Ordinal index for enum elements is derived from the USB HID Usage Tables at the time
 of definition and is a 32 bit unsigned integer representing the USB HID Usage
 where the low 16 bits are the USB HID Usage ID and the high 16 bits are the
@@ -183,7 +188,7 @@ Actual behavior varies by layout.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>Time in nanoseconds when the event was recorded.</p>
+            <td><p>Time in nanoseconds when the event was recorded, in the <code>CLOCK_MONOTONIC</code> time base.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -207,7 +212,23 @@ Actual behavior varies by layout.</p>
             <td>
                 <code><a class='link' href='#Modifiers'>Modifiers</a></code>
             </td>
-            <td><p>Modifiers in effect at the time of the event.</p>
+            <td><p>Modifiers in effect at the time of the event.
+Example:
+CapsLock is off, user presses CapsLock, then A, then releases both.
+Event sequence is as follows:</p>
+<ol>
+<li>type: Pressed, key: CapsLock, modifiers: None</li>
+<li>type: Pressed, key: A, modifiers: CapsLock</li>
+<li>type: Released, key: CapsLock, modifiers: CapsLock</li>
+<li>type: Released, key: A, modifiers: CapsLock</li>
+</ol>
+<p>CapsLock is on, user presses CapsLock, then A, then releases both.</p>
+<ol>
+<li>type: Pressed, key: CapsLock, modifiers: CapsLock</li>
+<li>type: Pressed, key: A, modifiers: None</li>
+<li>type: Released, key: CapsLock, modifiers: None</li>
+<li>type: Released, key: A, modifiers: None</li>
+</ol>
 </td>
         </tr></table>
 
@@ -220,7 +241,7 @@ Actual behavior varies by layout.</p>
 ## **BITS**
 
 ### Modifiers {#Modifiers}
-Type: <code>uint32</code>
+Type: <code>uint64</code>
 
 
 <table>
