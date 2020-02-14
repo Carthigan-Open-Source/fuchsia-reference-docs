@@ -1135,9 +1135,25 @@ Runner capabilities can be exposed to the parent's realm or offered to children.
             <td>
                 <code>vector&lt;<a class='link' href='#EnvironmentDecl'>EnvironmentDecl</a>&gt;[100]</code>
             </td>
-            <td><p>List of environments declared by this component.
+            <td><p>List of environments created by this component.
 Environments are assigned to children and control aspects of a child component's
 runtime.</p>
+</td>
+        </tr><tr>
+            <td>11</td>
+            <td><code>resolvers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ResolverDecl'>ResolverDecl</a>&gt;[100]</code>
+            </td>
+            <td><p>List of resolver capabilities created by this component.</p>
+<p>A component can:</p>
+<ul>
+<li>&quot;expose&quot; a resolver capability to its realm,</li>
+<li>&quot;offer&quot; a resolver capability to its children.</li>
+</ul>
+<p>A component cannot &quot;use&quot; a resolver capability directly. Component manager uses
+a resolver capability on behalf of a component when that component's environment
+contains the resolver capability.</p>
 </td>
         </tr></table>
 
@@ -1634,6 +1650,37 @@ or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
+</td>
+        </tr></table>
+
+### ResolverDecl {#ResolverDecl}
+
+
+*Defined in [fuchsia.sys2/resolver_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/resolver_decl.fidl#11)*
+
+<p>Declares a resolver which is responsible for resolving component URLs to actual components.
+See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+            </td>
+            <td><p>The name of this resolver.
+Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>, and
+contain only the following characters: [a-z0-9-_.].</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The path of the capability in the declaring component's namespace.</p>
 </td>
         </tr></table>
 
