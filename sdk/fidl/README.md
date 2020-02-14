@@ -791,6 +791,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.input3/index">fuchsia.ui.input3</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.lifecycle/index">fuchsia.ui.lifecycle</a></td>
     <td></td>
 </tr>

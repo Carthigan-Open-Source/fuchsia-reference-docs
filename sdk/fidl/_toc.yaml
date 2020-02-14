@@ -385,6 +385,8 @@ toc:
   path: /reference/fidl/fuchsia.ui.input.accessibility
 - title: fuchsia.ui.input2
   path: /reference/fidl/fuchsia.ui.input2
+- title: fuchsia.ui.input3
+  path: /reference/fidl/fuchsia.ui.input3
 - title: fuchsia.ui.lifecycle
   path: /reference/fidl/fuchsia.ui.lifecycle
 - title: fuchsia.ui.policy

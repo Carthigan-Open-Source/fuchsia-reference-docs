@@ -666,33 +666,6 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Moniker {#Moniker}
-*Defined in [fuchsia.sys2/moniker.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/moniker.fidl#21)*
-
-<p>A moniker encodes the relationship between two component instances that
-exist in the component instance tree at runtime.</p>
-<p>To understand this better, consider two component instances labeled &quot;A&quot;
-and &quot;B&quot; that are both children of a component instance labeled &quot;P&quot;.</p>
-<p>At runtime, when &quot;B&quot; requests a service from &quot;A&quot; through a channel
-established by the component manager, the component manager may provide
-&quot;A&quot; with a moniker that encodes &quot;B's&quot; identity relative to &quot;A&quot; itself.
-The moniker's encoded value describes the directed path to traverse from
-&quot;A&quot; (the moniker's origin) to &quot;B&quot; (the moniker's referent), passing
-through &quot;P&quot; (their common ancestor).</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>encoded_value</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td><p>An opaque representation of the moniker's relation.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Realm_BindChild_Response {#Realm_BindChild_Response}
 *Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*
 
