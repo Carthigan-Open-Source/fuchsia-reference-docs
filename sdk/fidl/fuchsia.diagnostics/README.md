@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Archive {#Archive}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#68)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#110)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
@@ -55,96 +55,56 @@ value indicating that the provided selectors failed to verify.</li>
             </td>
         </tr></table>
 
-### ReadLogs {#ReadLogs}
+### StreamDiagnostics {#StreamDiagnostics}
 
-<p>Creates a Reader for interacting with structured Log data.
-The resulting interface can be used to analyze structured Log data
-scoped to the components specified by the static configurations of the Accessor
-pipeline that the client connects to, and the provided selectors vector argument.</p>
+<p>Creates an iterator over diagnostics data on the system.</p>
 <ul>
-<li>request <code>log_reader</code> is a [fuchsia.diagnostics/Reader] that processes
-Reader requests, sitting on top of Log data.</li>
-<li>request <code>selectors</code> is a vector of [fuchsia.diagnostics/SelectorArgument] which
-provide additional filters to scope data with. If the vector is empty,
-all available results are returned.</li>
+<li>The iterator may be finite by streaming in SNAPSHOT mode, serving only the
+current state of diagnostics data on the system.</li>
+<li>The iterator may be infinite by streaming in either SNAPSHOT_THEN_SUBSCRIBE
+or SUBSCRIBE mode; the prior first provides iteration over the current state of
+the sytem, and then both provide ongoing iteration over newly arriving diagnostics
+data.</li>
 </ul>
 <ul>
-<li>error a [fuchsia.diagnostics/AccessorError]
-value indicating that the provided selectors failed to verify.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>log_reader</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Reader'>Reader</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>selectors</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Archive_ReadLogs_Result'>Archive_ReadLogs_Result</a></code>
-            </td>
-        </tr></table>
-
-### ReadLifecycleEvents {#ReadLifecycleEvents}
-
-<p>Creates a Reader for interacting with lifecycle event data.
-The resulting interface can be used to analyze lifecycle event data
-scoped to the components specified by the static configurations of the Accessor
-pipeline that the client connects to, and the provided selectors vector argument.</p>
+<li>
+<p>request <code>result stream</code> a [fuchsia.diagnostics/BatchIterator] that diagnostic
+records are exposed to the client over.</p>
 <ul>
-<li>request <code>lifecycle_reader</code> is a [fuchsia.diagnostics/Reader] that processes Reader
-requests, sitting on top of lifecycle event data.</li>
-<li>request <code>selectors</code> is a vector of [fuchsia.diagnostics/SelectorArgument] which
-provide additional filters to scope data with. If the vector is empty,
-all available results are returned.</li>
-</ul>
+<li>epitaphs:
 <ul>
-<li>error a [fuchsia.diagnostics/AccessorError]
-value indicating that the provided selectors failed to verify.</li>
+<li>INVALID_ARGS: A required argument in the StreamParameters struct was missing.</li>
+<li>WRONG_TYPE: A selector provided by the StreamParameters struct was incorrectly
+formatted.</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>request <code>stream_parameters</code> is a [fuchsia.diagnostics/StreamParameter] which
+specifies how to configure the stream.</p>
+</li>
 </ul>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>lifecycle_reader</code></td>
+            <td><code>result_stream</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Reader'>Reader</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
             </td>
         </tr><tr>
-            <td><code>selectors</code></td>
+            <td><code>stream_parameters</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+                <code><a class='link' href='#StreamParameters'>StreamParameters</a></code>
             </td>
         </tr></table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Archive_ReadLifecycleEvents_Result'>Archive_ReadLifecycleEvents_Result</a></code>
-            </td>
-        </tr></table>
 
 ## Reader {#Reader}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#121)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#150)*
 
 <p>A protocol to access data from a particular data source.</p>
 
@@ -193,95 +153,8 @@ connection.</li>
             </td>
         </tr></table>
 
-### ReadStream {#ReadStream}
-
-<p>Creates a Stream for polling a Reader data sources for new data.
-The resulting interface can be used retrieve the next batch of data matching
-which is within the ComponentSelector and TreeSelector scopes defined by the Archive
-and Reader protocols through which this stream was created, in addition to the
-static configurations that define the allowlist of data the reader has access to.</p>
-<ul>
-<li>request <code>format_settings</code> the [fuchsia.diagnostics/FormatSettings] that
-specifies the format of data returned by the Batch during
-FormatBatch calls.</li>
-<li>request <code>stream_mode</code> is a [fuchsia.diagnostics/StreamMode] that specifies how the
-streaming server provides streamed results.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>stream_mode</code></td>
-            <td>
-                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
-            </td>
-        </tr><tr>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#Format'>Format</a></code>
-            </td>
-        </tr><tr>
-            <td><code>formatted_stream</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## Stream {#Stream}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#170)*
-
-<p>Protocol offering an API for batch-retrieving all newly updated diagnostics data sincee
-the last call.</p>
-
-### GetBatch {#GetBatch}
-
-<p>Retrieves the batch of data which has appeared since the last GetNext call and matches
-the configured ComponentSelector and TreeSelector scopes, in addition to the
-static configurations that define the allowlist of data the reader has access to.</p>
-<p>The batch of data which has appeared since the last FormatNext call is formatted
-according to the FormatSettings provided to the ReadStream call
-which created the connection and then is served over a BatchIterator.</p>
-<p>If no new data has appeared since the last FormatBatch call, the BatchIterator
-that starts serving over <code>batch_iterator</code> will just serve an empty vector, and then
-close.</p>
-<ul>
-<li>request <code>batch_iterator</code> is a [fuchsia.diagnostics.BatchIterator] that
-processes client requests to fetch [fuchsia.diagnostics/FormattedContent]
-structs encoding newly available data from the data hierarchies the Reader that spawned
-this stream is sitting upon.</li>
-</ul>
-<ul>
-<li>error a [fuchsia.diagnostics/ReaderError]
-value indicating that there was an issue configuring the Batch
-connection for the stream data.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>batch_iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Stream_GetBatch_Result'>Stream_GetBatch_Result</a></code>
-            </td>
-        </tr></table>
-
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#197)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
@@ -331,25 +204,7 @@ FormattedDataHierarchies.</li>
 ## **STRUCTS**
 
 ### Archive_ReadInspect_Response {#Archive_ReadInspect_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Archive_ReadLogs_Response {#Archive_ReadLogs_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#101)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Archive_ReadLifecycleEvents_Response {#Archive_ReadLifecycleEvents_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#117)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#127)*
 
 
 
@@ -358,16 +213,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### Reader_GetSnapshot_Response {#Reader_GetSnapshot_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#137)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Stream_GetBatch_Response {#Stream_GetBatch_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#192)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#166)*
 
 
 
@@ -376,7 +222,7 @@ FormattedDataHierarchies.</li>
 </table>
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#219)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#193)*
 
 
 
@@ -454,7 +300,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#18)*
 
-<p>Enum describing the potential fail-states of the Accessor service.</p>
+<p>Enum describing the potential failure states of configuring diagnostics streams.</p>
 
 
 <table>
@@ -469,8 +315,8 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#27)*
 
-<p>Enum describing the potential fail-states of the Accessor service due to issues
-reading the data.</p>
+<p>Enum describing the potential failure states of the streaming protocol when serving results
+to the client over the result iterator.</p>
 
 
 <table>
@@ -478,42 +324,112 @@ reading the data.</p>
             <td><code>IO</code></td>
             <td><code>1</code></td>
             <td></td>
+        </tr><tr>
+            <td><code>BACKLOG_BUFFER_EXCEEDED</code></td>
+            <td><code>2</code></td>
+            <td></td>
         </tr></table>
 
 ### StreamMode {#StreamMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#154)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#66)*
 
 <p>Enum specifying the modes by which a user can connect to and stream diagnostics metrics.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>REPLAY_ONLY</code></td>
+            <td><code>SNAPSHOT</code></td>
             <td><code>1</code></td>
-            <td><p>The first call to FormatBatch will serve the historical polling records of metrics
-configured to store state in buffers, then the server will close.</p>
+            <td><p>The stream will serve a snapshot of the diagnostics data at the time of
+connection, then end.</p>
 </td>
         </tr><tr>
-            <td><code>REPLAY_THEN_ONGOING</code></td>
+            <td><code>SNAPSHOT_THEN_SUBSCRIBE</code></td>
             <td><code>2</code></td>
-            <td><p>The first call to FormatBatch will serve the historical polling records of metrics
-configured to store state in buffers, then will close. Subsequent calls to FormatBatch
-will return newly polled records that were taken since the last FormatBatch call.</p>
+            <td><p>The stream will serve a snapshot of the diagnostics data at the time of
+connection, then subsequent calls to the stream will hang until
+new diagnostics data is available.</p>
 </td>
         </tr><tr>
-            <td><code>ONGOING_ONLY</code></td>
+            <td><code>SUBSCRIBE</code></td>
             <td><code>3</code></td>
-            <td><p>The first call to FormatBatch will return newly polled records that were taken
-since the client connection was established. Subsequent calls to FormatBatch
-will return newly polled records that were taken since the last FormatBatch call.</p>
+            <td><p>Calls to the stream will hang until new diagnostics data is available. Between calls to
+the stream, newly arrived data is buffered.</p>
+</td>
+        </tr></table>
+
+### DataType {#DataType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#80)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INSPECT</code></td>
+            <td><code>1</code></td>
+            <td><p>Complete inspect hierarchies on the system.</p>
 </td>
         </tr></table>
 
 
 
 ## **TABLES**
+
+### StreamParameters {#StreamParameters}
+
+
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#86)*
+
+<p>Parameters needed to configure a stream of diagnostics information.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>data_type</code></td>
+            <td>
+                <code><a class='link' href='#DataType'>DataType</a></code>
+            </td>
+            <td><p>A [fuchsia.diagnostics/DataType] that specifies the diagnostics data type
+to stream to the client.
+NOTE: REQUIRED</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>stream_mode</code></td>
+            <td>
+                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
+            </td>
+            <td><p>A [fuchsia.diagnostics/StreamMode] that specifies how the
+streaming server provides streamed results.
+NOTE: REQUIRED</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#Format'>Format</a></code>
+            </td>
+            <td><p>A [fuchsia.diagnostics/Format] that specifies how to format the returned
+diagnostics data.
+NOTE: REQUIRED</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+            </td>
+            <td><p>A vector of [fuchsia.diagnostics/SelectorArgument] which
+provide additional filters to scope data streams with. If the argument is not provided,
+or the vector is empty, all available results are returned.</p>
+</td>
+        </tr></table>
 
 ### ComponentSelector {#ComponentSelector}
 
@@ -587,7 +503,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
 ## **UNIONS**
 
 ### Archive_ReadInspect_Result {#Archive_ReadInspect_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#127)*
 
 
 <table>
@@ -605,46 +521,8 @@ will select the entire subtree of all nodes selected by the node_path.</p>
             <td></td>
         </tr></table>
 
-### Archive_ReadLogs_Result {#Archive_ReadLogs_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#101)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Archive_ReadLogs_Response'>Archive_ReadLogs_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AccessorError'>AccessorError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Archive_ReadLifecycleEvents_Result {#Archive_ReadLifecycleEvents_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#117)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Archive_ReadLifecycleEvents_Response'>Archive_ReadLifecycleEvents_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AccessorError'>AccessorError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### Reader_GetSnapshot_Result {#Reader_GetSnapshot_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#137)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#166)*
 
 
 <table>
@@ -662,27 +540,8 @@ will select the entire subtree of all nodes selected by the node_path.</p>
             <td></td>
         </tr></table>
 
-### Stream_GetBatch_Result {#Stream_GetBatch_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#192)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Stream_GetBatch_Response'>Stream_GetBatch_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ReaderError'>ReaderError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#219)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#193)*
 
 
 <table>
@@ -705,7 +564,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
 ## **XUNIONS**
 
 ### SelectorArgument {#SelectorArgument}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#35)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#39)*
 
 <p>Argument used for Archive selectors, can be either the pre-parsed
 fidl struct or string representation.</p>
@@ -724,8 +583,7 @@ and properties in a data hierarchy namespaced by component.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>The Archive protocol parses the raw_selector
-into a structured [fuchsia.diagnostics/Selector]
+            <td><p>A raw string representing a [fuchsia.diagnostics/Selector].
 The Selector defines a pattern-matcher which selects for components within a hierarchy
 and properties in a data hierarchy namespaced by component.
 NOTE: All StringSelectors parsed from the raw_selector will be interperetted in
@@ -735,31 +593,27 @@ TODO(4601): Link to in-tree documentation for raw selector strings.</p>
         </tr></table>
 
 ### FormattedContent {#FormattedContent}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#52)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#55)*
 
 <p>A fidl union containing a complete hierarchy of structured diagnostics
 data, such that the content can be parsed into a file by itself.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>formatted_json_hierarchy</code></td>
+            <td><code>json</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td><p>A complete formatted data hierarchy encoded as json.
-Data hierarchies are the hierarchical representation
-of the structured diagnostics data on the system.
-The VMO will contain up to 1mb of diagnostics data,
-with dropped subtrees if the hierarchy is too large.</p>
+            <td><p>A diagnostics schema encoded as json.
+The VMO will contain up to 1mb of diagnostics data.</p>
 </td>
         </tr><tr>
-            <td><code>formatted_text_hierarchy</code></td>
+            <td><code>text</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td><p>A complete formatted data hierarchy encoded as text.
-The VMO will contain up to 1mb of diagnostics data,
-with dropped subtrees if the hierarchy is too large.</p>
+            <td><p>A diagnostics schema encoded as text.
+The VMO will contain up to 1mb of diagnostics data.</p>
 </td>
         </tr></table>
 
