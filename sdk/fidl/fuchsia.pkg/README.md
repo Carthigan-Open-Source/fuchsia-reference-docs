@@ -542,6 +542,7 @@ successfully cached.</li>
 handling the request</li>
 <li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the package or a package blob does not exist.</li>
+<li><code>ZX_ERR_ADDRESS_UNREACHABLE</code> if the resolver does not know about the repo.</li>
 <li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
 <li><code>ZX_ERR_UNAVAILABLE</code> if the resolver is currently unable to fetch a package blob.</li>
 </ul>
@@ -595,6 +596,7 @@ handling the request</li>
 <li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error while
 handling the request</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the package does not exist.</li>
+<li><code>ZX_ERR_ADDRESS_UNREACHABLE</code> if the resolver does not know about the repo.</li>
 </ul>
 
 #### Request
@@ -684,7 +686,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 </table>
 
 ### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#56)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#58)*
 
 
 
@@ -700,7 +702,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 </table>
 
 ### UpdatePolicy {#UpdatePolicy}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#61)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#63)*
 
 <p>The <code>UpdatePolicy</code> provides different policies to be used when the <code>PackageResolver</code> is
 fetching packages.</p>
@@ -874,7 +876,7 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 ## **UNIONS**
 
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#56)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#58)*
 
 
 <table>
