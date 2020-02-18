@@ -447,6 +447,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.input/index">fuchsia.input</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.input.report/index">fuchsia.input.report</a></td>
     <td></td>
 </tr>

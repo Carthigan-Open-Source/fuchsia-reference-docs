@@ -215,6 +215,8 @@ toc:
   path: /reference/fidl/fuchsia.identity.transfer
 - title: fuchsia.images
   path: /reference/fidl/fuchsia.images
+- title: fuchsia.input
+  path: /reference/fidl/fuchsia.input
 - title: fuchsia.input.report
   path: /reference/fidl/fuchsia.input.report
 - title: fuchsia.inspect
