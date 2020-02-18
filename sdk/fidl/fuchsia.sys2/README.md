@@ -877,7 +877,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### DependencyType {#DependencyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#22)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#23)*
 
 <p>Describes the type of dependency implied by the capability.</p>
 
@@ -1184,7 +1184,7 @@ contains the resolver capability.</p>
 ### ExposeServiceDecl {#ExposeServiceDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#24)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#25)*
 
 <p>Declares a service exposed to a component's containing realm, such as a
 service exposed by the component or one of its children at runtime.</p>
@@ -1236,7 +1236,7 @@ framework.</p>
 ### ExposeProtocolDecl {#ExposeProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#50)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#51)*
 
 <p>Declares a legacy service exposed to a component's containing realm, such as
 a legacy service exposed by the component or one of its children at runtime.</p>
@@ -1287,7 +1287,7 @@ framework.</p>
 ### ExposeDirectoryDecl {#ExposeDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#71)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#72)*
 
 <p>Declares a directory exposed to a component's containing realm, such as a
 directory exposed by the component or one of its children at runtime.</p>
@@ -1352,7 +1352,7 @@ framework.</p>
 ### ExposeRunnerDecl {#ExposeRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#98)*
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#99)*
 
 <p>Declares a runner exposed to a component's containing realm, such as a
 runner exposed by the component or one of its children at runtime.</p>
@@ -1396,10 +1396,57 @@ framework.</p>
 </td>
         </tr></table>
 
+### ExposeResolverDecl {#ExposeResolverDecl}
+
+
+*Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#117)*
+
+<p>Declares a resolver exposed to a component's containing realm, such as a
+resolver exposed by the component or one of its children at runtime.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the capability relative to the component itself. Must
+be <code>self</code> or <code>child</code>.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+            </td>
+            <td><p>The name of the resolver, by which it was presented to this component.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The destination to which the resolver is exposed: either the component's realm or the
+framework.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+            </td>
+            <td><p>The name by which the capability is being exposed.</p>
+</td>
+        </tr></table>
+
 ### OfferServiceDecl {#OfferServiceDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#37)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#38)*
 
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1450,7 +1497,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### OfferProtocolDecl {#OfferProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#62)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#63)*
 
 <p>Declares a legacy service offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
@@ -1510,7 +1557,7 @@ point.</p>
 ### OfferDirectoryDecl {#OfferDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#87)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#88)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -1585,7 +1632,7 @@ point.</p>
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#119)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#120)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -1624,7 +1671,7 @@ storage offered by the component itself.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#134)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#135)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1664,6 +1711,54 @@ or one of its other children.</p>
             <td><code>target_name</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+            </td>
+            <td><p>Name under which the capability is being offered.</p>
+</td>
+        </tr></table>
+
+### OfferResolverDecl {#OfferResolverDecl}
+
+
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#154)*
+
+<p>Declares a resolver capability offered by a component to one of its children, which
+may have been offered by the component's containing realm, the component itself,
+or one of its other children.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the capability relative to the component itself. Must be
+<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+            </td>
+            <td><p>Name of the resolver being offered.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>Reference to the target of the capability. Must be <code>child</code> or
+<code>collection</code>.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
 </td>
@@ -2366,6 +2461,12 @@ For example, a legacy service exposed by the component at runtime.</p>
                 <code><a class='link' href='#ExposeRunnerDecl'>ExposeRunnerDecl</a></code>
             </td>
             <td></td>
+        </tr><tr>
+            <td><code>resolver</code></td>
+            <td>
+                <code><a class='link' href='#ExposeResolverDecl'>ExposeResolverDecl</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### OfferDecl {#OfferDecl}
@@ -2404,6 +2505,12 @@ itself, or one of its other children.</p>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#OfferRunnerDecl'>OfferRunnerDecl</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>resolver</code></td>
+            <td>
+                <code><a class='link' href='#OfferResolverDecl'>OfferResolverDecl</a></code>
             </td>
             <td></td>
         </tr></table>
