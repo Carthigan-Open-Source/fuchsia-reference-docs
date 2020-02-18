@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Test {#Test}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#23)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#23)*
 
 
 ### RunTests {#RunTests}
@@ -37,7 +37,7 @@ the socket set by SetOutputSocket().</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#32)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#32)*
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
@@ -112,7 +112,7 @@ the socket set by SetOutputSocket().</p>
 
 
 ## RootDevice {#RootDevice}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#53)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#53)*
 
 <p>Interface for creating devices within a devhost.</p>
 
@@ -159,7 +159,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 ## **STRUCTS**
 
 ### TestReport {#TestReport}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#13)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#13)*
 
 <p>Returns the result summary of a test run</p>
 
@@ -208,14 +208,14 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CONTROL_DEVICE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#10">CONTROL_DEVICE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#10">CONTROL_DEVICE</a></td>
             <td><code>/dev/test/test</code></td>
                     <td><code>String</code></td>
             <td><p>The path which can be used to open the control device</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#46">MAX_DEVICE_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#46">MAX_DEVICE_NAME_LEN</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -224,7 +224,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 </td>
         </tr>
     <tr id="MAX_DEVICE_PATH_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-test/test.fidl#49">MAX_DEVICE_PATH_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#49">MAX_DEVICE_PATH_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>
