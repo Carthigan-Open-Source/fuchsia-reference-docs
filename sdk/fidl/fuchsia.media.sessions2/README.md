@@ -8,8 +8,8 @@
 ## SessionControl {#SessionControl}
 *Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#53)*
 
-<p>A protocol for clients to control sessions and view their status.</p>
-<p>The channel will close if the backing player is removed.</p>
+<p>Controls a media session and views its status.</p>
+<p>The channel will close if the media session is stopped.</p>
 
 ### Play {#Play}
 
@@ -193,8 +193,36 @@ the current state.</p>
             </td>
         </tr></table>
 
+## SessionObserver {#SessionObserver}
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#91)*
+
+<p>Views a media session's status.</p>
+<p>The channel will close if the media session is stopped.</p>
+
+### WatchStatus {#WatchStatus}
+
+<p>Watches the session status. Leave a request hanging to receive a reply when
+the session status changes. The first request will be answered immediately with
+the current state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_info_delta</code></td>
+            <td>
+                <code><a class='link' href='#SessionInfoDelta'>SessionInfoDelta</a></code>
+            </td>
+        </tr></table>
+
 ## SessionsWatcher {#SessionsWatcher}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#99)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#109)*
 
 <p><code>SessionsWatcher</code> watches the collection of published sessions.</p>
 
@@ -251,7 +279,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
     </table>
 
 ## Discovery {#Discovery}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#119)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#129)*
 
 <p><code>Discovery</code> observes the collection of published media sessions
 and connects clients to them.</p>
@@ -294,6 +322,55 @@ given channel otherwise.</p>
             <td><code>session_control_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#SessionControl'>SessionControl</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## ObserverDiscovery {#ObserverDiscovery}
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#144)*
+
+<p><code>ObserverDiscovery</code> observes the collection of published media sessions
+and connects clients to them for observation without playback controls.</p>
+
+### WatchSessions {#WatchSessions}
+
+<p>Connects a session watcher configured with the given options.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>watch_options</code></td>
+            <td>
+                <code><a class='link' href='#WatchOptions'>WatchOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>sessions_watcher</code></td>
+            <td>
+                <code><a class='link' href='#SessionsWatcher'>SessionsWatcher</a></code>
+            </td>
+        </tr></table>
+
+
+
+### ConnectToSession {#ConnectToSession}
+
+<p>Connects to a <code>SessionObserver</code> for <code>session_id</code> if present. Drops the
+given channel otherwise.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code><a class='link' href='#SessionId'>SessionId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>session_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#SessionObserver'>SessionObserver</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -990,7 +1067,7 @@ session is not active.</p>
 ### WatchOptions {#WatchOptions}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#91)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#101)*
 
 <p>Options that specify which sessions are watched when watching the collection.</p>
 <p>The watched set is the set of sessions which satisfies all options.</p>
