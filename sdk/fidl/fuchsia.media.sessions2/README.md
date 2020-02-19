@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SessionControl {#SessionControl}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#41)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#53)*
 
 <p>A protocol for clients to control sessions and view their status.</p>
 <p>The channel will close if the backing player is removed.</p>
@@ -194,7 +194,7 @@ the current state.</p>
         </tr></table>
 
 ## SessionsWatcher {#SessionsWatcher}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#87)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#99)*
 
 <p><code>SessionsWatcher</code> watches the collection of published sessions.</p>
 
@@ -251,7 +251,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
     </table>
 
 ## Discovery {#Discovery}
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#107)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#119)*
 
 <p><code>Discovery</code> observes the collection of published media sessions
 and connects clients to them.</p>
@@ -910,12 +910,9 @@ does not miss any content.</p>
 ### SessionInfoDelta {#SessionInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#17)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#14)*
 
-<p>SessionInfoDelta holds a description of a given session. The first
-time a client receives this, it is a state of the world. On successive
-receipts of this table, only the changed fields will be present (this
-property is not recursive; top-level fields if set are snapshots).</p>
+<p>SessionInfoDelta holds a description of a media session.</p>
 
 
 <table>
@@ -927,8 +924,9 @@ property is not recursive; top-level fields if set are snapshots).</p>
                 <code><a class='link' href='#Domain'>Domain</a></code>
             </td>
             <td><p>The domain on which the session takes place. A domain identifies a set of
-mutually compatable media targets and sessions; sessions on a domain may
+mutually compatible media targets and sessions; sessions on a domain may
 be played back on targets of the same domain.</p>
+<p>This field is always present.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -936,10 +934,8 @@ be played back on targets of the same domain.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether the entry point for the media into our device network is the local
-machine; this should be true if this is the device streaming from
-a music service, but false if this machine is just receiving an audio stream
-to act as a speaker.</p>
+            <td><p>Whether the source of the media playback is on this device.</p>
+<p>This field is present only if known.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -947,10 +943,11 @@ to act as a speaker.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If this is set, the playback is taking place local to the device.
+            <td><p>If this is <code>true</code>, the playback is taking place local to the device.
 Playing on the device speaker is local, playing on a remote speaker
 is not. This is only set when the session is playing back; a paused
 session is not active.</p>
+<p>This field is always present.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -958,34 +955,42 @@ session is not active.</p>
             <td>
                 <code><a class='link' href='#PlayerStatus'>PlayerStatus</a></code>
             </td>
-            <td></td>
+            <td><p>The status of the player.</p>
+<p>This field is always present.</p>
+</td>
         </tr><tr>
             <td>5</td>
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a></code>
             </td>
-            <td></td>
+            <td><p>Metadata describing the media session.</p>
+<p>This field is always present.</p>
+</td>
         </tr><tr>
             <td>6</td>
             <td><code>media_images</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;</code>
             </td>
-            <td></td>
+            <td><p>Images associated with the media or its source.</p>
+<p>This field is always present.</p>
+</td>
         </tr><tr>
             <td>7</td>
             <td><code>player_capabilities</code></td>
             <td>
                 <code><a class='link' href='#PlayerCapabilities'>PlayerCapabilities</a></code>
             </td>
-            <td></td>
+            <td><p>The capabilities the player of the media implements.</p>
+<p>This field is always present.</p>
+</td>
         </tr></table>
 
 ### WatchOptions {#WatchOptions}
 
 
-*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#79)*
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#91)*
 
 <p>Options that specify which sessions are watched when watching the collection.</p>
 <p>The watched set is the set of sessions which satisfies all options.</p>
