@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Minfs {#Minfs}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#35)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#53)*
 
 
 ### GetMetrics {#GetMetrics}
@@ -86,6 +86,30 @@
             </td>
         </tr></table>
 
+### GetMountState {#GetMountState}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mount_state</code></td>
+            <td>
+                <code><a class='link' href='#MountState'>MountState</a>?</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -155,8 +179,52 @@
         </tr>
 </table>
 
+### MountState {#MountState}
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>readonly_after_initialization</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>collect_metrics</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>verbose</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>repair_filesystem</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>use_journal</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#29)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#47)*
 
 
 
