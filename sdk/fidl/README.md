@@ -353,6 +353,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.sdio/index">fuchsia.hardware.sdio</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.securemem/index">fuchsia.hardware.securemem</a></td>
     <td></td>
 </tr>

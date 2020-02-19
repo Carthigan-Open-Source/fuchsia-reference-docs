@@ -171,6 +171,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.pty
 - title: fuchsia.hardware.rtc
   path: /reference/fidl/fuchsia.hardware.rtc
+- title: fuchsia.hardware.sdio
+  path: /reference/fidl/fuchsia.hardware.sdio
 - title: fuchsia.hardware.securemem
   path: /reference/fidl/fuchsia.hardware.securemem
 - title: fuchsia.hardware.serial
