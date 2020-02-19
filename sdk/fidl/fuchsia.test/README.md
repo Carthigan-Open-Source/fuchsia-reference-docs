@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#65)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#53)*
 
 <p>Listens to updates from test runs.</p>
 
@@ -55,7 +55,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#76)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#64)*
 
 
 ### GetTests {#GetTests}
@@ -143,19 +143,6 @@ the test.</p>
 The test was disabled by the developer.
 A precondition for running the test was not satisfied.</p>
 </td>
-        </tr><tr>
-            <td><code>INCONCLUSIVE</code></td>
-            <td><code>4</code></td>
-            <td><p>The test was inconclusive.
-An inconclusive outcome typically indicates a problem that is unrelated
-to the subject under test.</p>
-<p>Examples:
-The test could not accurately determine whether the intended
-behavior was actually observed.
-The test was canceled prior to completion.
-The test infrastructure needed to run the test was not available.
-An unknown error occurred while attempting to run the test.</p>
-</td>
         </tr></table>
 
 
@@ -186,7 +173,7 @@ This member is required.</p>
 ### Invocation {#Invocation}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#48)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#36)*
 
 <p>Specification of a test to run.</p>
 
@@ -207,7 +194,7 @@ This member is required.</p>
 ### RunOptions {#RunOptions}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#55)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#43)*
 
 <p>Optional additional instructions for running test cases.</p>
 
@@ -219,7 +206,7 @@ This member is required.</p>
 ### Outcome {#Outcome}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#59)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#47)*
 
 <p>Results of invoking a single test case.</p>
 
