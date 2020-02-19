@@ -121,7 +121,7 @@ trusted application.</p>
     </table>
 
 ## DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#125)*
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#126)*
 
 <p>Provides information about the TEE device.</p>
 
@@ -146,7 +146,7 @@ trusted application.</p>
         </tr></table>
 
 ## Application {#Application}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#131)*
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-tee/tee.fidl#132)*
 
 <p>Represents a connection to an application running in the TEE.</p>
 
