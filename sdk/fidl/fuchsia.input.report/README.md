@@ -405,7 +405,7 @@ value is measuring in the world.</p>
 ### TouchType {#TouchType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#12)*
+*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#13)*
 
 <p>The device type from which the touch originated.</p>
 
@@ -415,6 +415,11 @@ Type: <code>uint32</code>
             <td><code>TOUCHSCREEN</code></td>
             <td><code>1</code></td>
             <td><p>A touch screen has direct finger input associated with a display.</p>
+</td>
+        </tr><tr>
+            <td><code>TOUCHPAD</code></td>
+            <td><code>2</code></td>
+            <td><p>A touch pad is a pointer device that tracks finger positions.</p>
 </td>
         </tr></table>
 
@@ -1032,7 +1037,7 @@ the values in |SensorDescriptor|.</p>
 ### ContactInputDescriptor {#ContactInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#18)*
+*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#21)*
 
 <p><code>ContactDescriptor</code> describes the fields associated with a touch on a touch device.</p>
 
@@ -1084,7 +1089,7 @@ the values in |SensorDescriptor|.</p>
 ### TouchInputDescriptor {#TouchInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#37)*
+*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#40)*
 
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
@@ -1116,12 +1121,20 @@ to the device.</p>
             </td>
             <td><p>The type of touch device being used.</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>buttons</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[10]</code>
+            </td>
+            <td><p>Identifiers for the physical buttons on a touch device.</p>
+</td>
         </tr></table>
 
 ### TouchDescriptor {#TouchDescriptor}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#49)*
+*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#55)*
 
 <p>The capabilities of a touch device.</p>
 
@@ -1140,7 +1153,7 @@ to the device.</p>
 ### ContactInputReport {#ContactInputReport}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#54)*
+*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#60)*
 
 <p><code>Contact</code> describes one touch on a touch device.</p>
 
@@ -1206,7 +1219,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 ### TouchInputReport {#TouchInputReport}
 
 
-*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#81)*
+*Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#87)*
 
 <p><code>TouchscreenReport</code> describes the current contacts recorded by the touchscreen.</p>
 
@@ -1220,6 +1233,14 @@ and they should be in the same units as <code>position_x</code> and <code>positi
                 <code>vector&lt;<a class='link' href='#ContactInputReport'>ContactInputReport</a>&gt;[10]</code>
             </td>
             <td><p>The contacts currently being reported by the device.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>pressed_buttons</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[10]</code>
+            </td>
+            <td><p>Identifiers for currently pressed buttons.</p>
 </td>
         </tr></table>
 
@@ -1336,6 +1357,14 @@ if we ever see a sensor with more values.</p>
             <td><p>A hardcoded number of max contacts per report. This should be increased in the future if
 we see devices with more than the max amount.</p>
 </td>
+        </tr>
+    <tr id="TOUCH_MAX_NUM_BUTTONS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#10">TOUCH_MAX_NUM_BUTTONS</a></td>
+            <td>
+                    <code>10</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
         </tr>
     
 </table>
