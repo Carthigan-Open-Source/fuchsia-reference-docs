@@ -538,6 +538,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.media.target/index">fuchsia.media.target</a></td>
+    <td> A library of protocols for routing media between devices.</td>
+</tr>
+<tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>
     <td></td>
 </tr>
