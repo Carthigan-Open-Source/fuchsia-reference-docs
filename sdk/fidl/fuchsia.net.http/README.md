@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#106)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#113)*
 
 <p>An HTTP loader.</p>
 <p>The loader can service many HTTP requests concurrently. The loader tracks
@@ -69,7 +69,7 @@ to the <code>LoaderClient</code>.</p>
 
 
 ## LoaderClient {#LoaderClient}
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#128)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#135)*
 
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
@@ -103,7 +103,7 @@ underlying channel.</p>
 ## **STRUCTS**
 
 ### Header {#Header}
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#21)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#28)*
 
 <p>An HTTP header field.</p>
 
@@ -147,6 +147,21 @@ Type: <code>uint32</code>
             <td><p>Some other problem occurred that cannot be classified using one of the
 more specific statuses. Retry is optional.</p>
 </td>
+        </tr><tr>
+            <td><code>UNABLE_TO_PARSE</code></td>
+            <td><code>2</code></td>
+            <td><p>An HTTP parse error.</p>
+</td>
+        </tr><tr>
+            <td><code>CHANNEL_CLOSED</code></td>
+            <td><code>3</code></td>
+            <td><p>Indicates a channel (client or body sender) is closed.</p>
+</td>
+        </tr><tr>
+            <td><code>CONNECT</code></td>
+            <td><code>4</code></td>
+            <td><p>Error occurred while connecting.</p>
+</td>
         </tr></table>
 
 
@@ -156,7 +171,7 @@ more specific statuses. Retry is optional.</p>
 ### Request {#Request}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#39)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#46)*
 
 <p>An HTTP request.</p>
 
@@ -204,7 +219,7 @@ Content-Length header will automatically be added.</p>
 ### RedirectTarget {#RedirectTarget}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#64)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#71)*
 
 <p>A description of the redirect the server requested.</p>
 <p>The semantics of an HTTP redirect vary according to the status code use to
@@ -243,7 +258,7 @@ agree on the interpretation of the redirect response from the server.</p>
 ### Response {#Response}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#76)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#83)*
 
 <p>A response to an HTTP request.</p>
 
@@ -314,7 +329,7 @@ set.</p>
 ## **UNIONS**
 
 ### Body {#Body}
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#30)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#37)*
 
 <p>The body of an HTTP request.</p>
 
