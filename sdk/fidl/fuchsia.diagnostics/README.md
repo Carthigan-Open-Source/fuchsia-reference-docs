@@ -10,51 +10,6 @@
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
-### ReadInspect {#ReadInspect}
-
-<p>Creates a Reader for interacting with Inspect data.
-The resulting interface can be used to analyze Inspect hierarchy data
-scoped to the components specified by the static configurations of the Accessor
-pipeline that the client connects to, and the provided selectors vector argument.</p>
-<ul>
-<li>request <code>inspect_reader</code> is a [fuchsia.diagnostics/Reader] that processes
-Reader requests, sitting on top of inspect data.</li>
-<li>request <code>selectors</code> is a vector of [fuchsia.diagnostics/SelectorArgument] which
-provide additional filters to scope data with. If the vector is empty,
-all available results are returned.
-.</li>
-</ul>
-<ul>
-<li>error a [fuchsia.diagnostics/AccessorError]
-value indicating that the provided selectors failed to verify.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>inspect_reader</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Reader'>Reader</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>selectors</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Archive_ReadInspect_Result'>Archive_ReadInspect_Result</a></code>
-            </td>
-        </tr></table>
-
 ### StreamDiagnostics {#StreamDiagnostics}
 
 <p>Creates an iterator over diagnostics data on the system.</p>
@@ -103,58 +58,8 @@ specifies how to configure the stream.</p>
 
 
 
-## Reader {#Reader}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#150)*
-
-<p>A protocol to access data from a particular data source.</p>
-
-### GetSnapshot {#GetSnapshot}
-
-<p>Filters the data hierarchies of components based on the statically provided allowlists
-and the selectors provided by the accessor request, formats these filtered data
-hierarchies according to the specified [fuchsia.diagnostics/FormatSettings]
-argument, then serves the resulting data hierarchies over a BatchIterator.</p>
-<ul>
-<li>request <code>format_settings</code> the [fuchsia.diagnostics/FormatSettings] that
-specifies the format of data returned by the BatchIterator.</li>
-<li>request <code>result_iterator</code> is a [fuchsia.diagnostics.BatchIterator] that
-processes client requests to fetch [fuchsia.diagnostics/FormattedContent]
-structs from the current snapshot.</li>
-</ul>
-<ul>
-<li>error a [fuchsia.diagnostics/ReaderError]
-value indicating that there was an issue configuring the BatchIterator
-connection.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#Format'>Format</a></code>
-            </td>
-        </tr><tr>
-            <td><code>result_iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Reader_GetSnapshot_Result'>Reader_GetSnapshot_Result</a></code>
-            </td>
-        </tr></table>
-
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#133)*
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
@@ -203,26 +108,8 @@ FormattedDataHierarchies.</li>
 
 ## **STRUCTS**
 
-### Archive_ReadInspect_Response {#Archive_ReadInspect_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#127)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Reader_GetSnapshot_Response {#Reader_GetSnapshot_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#166)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#193)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#155)*
 
 
 
@@ -502,46 +389,8 @@ will select the entire subtree of all nodes selected by the node_path.</p>
 
 ## **UNIONS**
 
-### Archive_ReadInspect_Result {#Archive_ReadInspect_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#127)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Archive_ReadInspect_Response'>Archive_ReadInspect_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AccessorError'>AccessorError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Reader_GetSnapshot_Result {#Reader_GetSnapshot_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#166)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Reader_GetSnapshot_Response'>Reader_GetSnapshot_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ReaderError'>ReaderError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#193)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#155)*
 
 
 <table>
