@@ -53,6 +53,8 @@ toc:
   path: /reference/fidl/fidl.examples.types
 - title: fidl.examples.xunion
   path: /reference/fidl/fidl.examples.xunion
+- title: fidl.llcpp.types.test
+  path: /reference/fidl/fidl.llcpp.types.test
 - title: fidl.rust.test.compilation
   path: /reference/fidl/fidl.rust.test.compilation
 - title: fidl.service.test
@@ -145,6 +147,8 @@ toc:
   path: /reference/fidl/fidl.test.dangerous.using.upper
 - title: fidl.test.during
   path: /reference/fidl/fidl.test.during
+- title: fidl.test.example.codingtablesdeps
+  path: /reference/fidl/fidl.test.example.codingtablesdeps
 - title: fidl.test.frobinator
   path: /reference/fidl/fidl.test.frobinator
 - title: fidl.test.llcpp.basictypes
@@ -349,6 +353,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.pty
 - title: fuchsia.hardware.rtc
   path: /reference/fidl/fuchsia.hardware.rtc
+- title: fuchsia.hardware.sdio
+  path: /reference/fidl/fuchsia.hardware.sdio
 - title: fuchsia.hardware.securemem
   path: /reference/fidl/fuchsia.hardware.securemem
 - title: fuchsia.hardware.serial
@@ -395,6 +401,8 @@ toc:
   path: /reference/fidl/fuchsia.identity.transfer
 - title: fuchsia.images
   path: /reference/fidl/fuchsia.images
+- title: fuchsia.input
+  path: /reference/fidl/fuchsia.input
 - title: fuchsia.input.inject
   path: /reference/fidl/fuchsia.input.inject
 - title: fuchsia.input.report
@@ -405,6 +413,8 @@ toc:
   path: /reference/fidl/fuchsia.inspect.deprecated
 - title: fuchsia.intl
   path: /reference/fidl/fuchsia.intl
+- title: fuchsia.intl.merge
+  path: /reference/fidl/fuchsia.intl.merge
 - title: fuchsia.io
   path: /reference/fidl/fuchsia.io
 - title: fuchsia.io.test
@@ -469,8 +479,6 @@ toc:
   path: /reference/fidl/fuchsia.modular.auth
 - title: fuchsia.modular.internal
   path: /reference/fidl/fuchsia.modular.internal
-- title: fuchsia.modular.intl.internal
-  path: /reference/fidl/fuchsia.modular.intl.internal
 - title: fuchsia.modular.session
   path: /reference/fidl/fuchsia.modular.session
 - title: fuchsia.modular.storymodel
@@ -657,6 +665,8 @@ toc:
   path: /reference/fidl/fuchsia.ui.input.accessibility
 - title: fuchsia.ui.input2
   path: /reference/fidl/fuchsia.ui.input2
+- title: fuchsia.ui.input3
+  path: /reference/fidl/fuchsia.ui.input3
 - title: fuchsia.ui.lifecycle
   path: /reference/fidl/fuchsia.ui.lifecycle
 - title: fuchsia.ui.policy
@@ -735,6 +745,12 @@ toc:
   path: /reference/fidl/fuchsia.wlan.tap
 - title: fuchsia.zircon.benchmarks
   path: /reference/fidl/fuchsia.zircon.benchmarks
+- title: llcpptest.flexible.test
+  path: /reference/fidl/llcpptest.flexible.test
+- title: llcpptest.protocol.test
+  path: /reference/fidl/llcpptest.protocol.test
+- title: llcpptest.transitional.test
+  path: /reference/fidl/llcpptest.transitional.test
 - title: test.appmgr.integration
   path: /reference/fidl/test.appmgr.integration
 - title: test.component.mockrunner

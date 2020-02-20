@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#57)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#57)*
 
 <p>Legacy synchronous device interface.
 New drivers should implement NewDevice instead.</p>
@@ -57,7 +57,7 @@ New drivers should implement NewDevice instead.</p>
         </tr></table>
 
 ## NewDevice {#NewDevice}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#68)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#68)*
 
 <p>FIDL device utilizing the new asynchronous serial driver
 instead of the synchronous FDIO-backed read/write interface.
@@ -154,7 +154,7 @@ New drivers should implement this instead of the Device interface above.</p>
         </tr></table>
 
 ## NewDeviceProxy {#NewDeviceProxy}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#79)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#78)*
 
 
 ### GetChannel {#GetChannel}
@@ -177,7 +177,7 @@ New drivers should implement this instead of the Device interface above.</p>
 ## **STRUCTS**
 
 ### NewDevice_Read_Response {#NewDevice_Read_Response}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#72)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#72)*
 
 
 
@@ -193,7 +193,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### NewDevice_Write_Response {#NewDevice_Write_Response}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#75)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#75)*
 
 
 
@@ -202,7 +202,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### Config {#Config}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#46)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#46)*
 
 
 
@@ -252,7 +252,7 @@ New drivers should implement this instead of the Device interface above.</p>
 ### Class {#Class}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#10)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#10)*
 
 <p>Description of what type of serial device this is</p>
 
@@ -277,7 +277,7 @@ Type: <code>uint8</code>
 ### CharacterWidth {#CharacterWidth}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#19)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#19)*
 
 <p>Number of bits per character</p>
 
@@ -304,7 +304,7 @@ Type: <code>uint8</code>
 ### StopWidth {#StopWidth}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#27)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#27)*
 
 <p>Number of stop bits</p>
 
@@ -323,7 +323,7 @@ Type: <code>uint8</code>
 ### Parity {#Parity}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#33)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#33)*
 
 <p>Which parity computation to use, if any.</p>
 
@@ -346,7 +346,7 @@ Type: <code>uint8</code>
 ### FlowControl {#FlowControl}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#40)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#40)*
 
 <p>What flow control mechanism to use</p>
 
@@ -370,7 +370,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### NewDevice_Read_Result {#NewDevice_Read_Result}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#72)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#72)*
 
 
 <table>
@@ -389,7 +389,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### NewDevice_Write_Result {#NewDevice_Write_Result}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-serial/serial.fidl#75)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#75)*
 
 
 <table>

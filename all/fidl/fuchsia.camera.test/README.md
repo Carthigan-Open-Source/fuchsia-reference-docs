@@ -19,9 +19,9 @@ test purposes only.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>controller</code></td>
+            <td><code>camera</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.camera2.hal/'>fuchsia.camera2.hal</a>/<a class='link' href='../fuchsia.camera2.hal/#Controller'>Controller</a></code>
+                <code><a class='link' href='../fuchsia.hardware.camera/'>fuchsia.hardware.camera</a>/<a class='link' href='../fuchsia.hardware.camera/#Device'>Device</a></code>
             </td>
         </tr></table>
 

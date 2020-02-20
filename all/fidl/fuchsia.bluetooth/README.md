@@ -55,10 +55,10 @@ https://www.bluetooth.com/specifications/assigned-numbers/baseband.</p>
         </tr>
 </table>
 
-### Id {#Id}
+### HostId {#HostId}
 *Defined in [fuchsia.bluetooth/id.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth/id.fidl#8)*
 
-<p>Generic 64-bit identifier type.</p>
+<p>64-bit unique value used by the system to identify host adapters.</p>
 
 
 <table>

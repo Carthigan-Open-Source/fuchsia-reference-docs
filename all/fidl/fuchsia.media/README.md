@@ -1528,8 +1528,8 @@ a CT of 0.</p>
 
 ### SetUsage {#SetUsage}
 
-<p>Sets the usage of the render stream. This must be called before a call to
-|SetPcmStreamType|.</p>
+<p>Sets the usage of the render stream. This method may not be called after 
+<code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
 
 #### Request
 <table>

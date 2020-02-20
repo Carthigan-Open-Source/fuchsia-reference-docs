@@ -108,8 +108,16 @@ performing the operation.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_RESOLVER_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#10">MAX_RESOLVER_NAME_LENGTH</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="MAX_RUNNER_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#10">MAX_RUNNER_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#11">MAX_RUNNER_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -117,7 +125,7 @@ performing the operation.</p>
             <td></td>
         </tr>
     <tr id="MAX_STORAGE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#11">MAX_STORAGE_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#12">MAX_STORAGE_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -125,7 +133,7 @@ performing the operation.</p>
             <td></td>
         </tr>
     <tr id="MAX_ENVIRONMENT_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#12">MAX_ENVIRONMENT_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#13">MAX_ENVIRONMENT_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -133,7 +141,7 @@ performing the operation.</p>
             <td></td>
         </tr>
     <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#13">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#14">MAX_PATH_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -141,7 +149,7 @@ performing the operation.</p>
             <td></td>
         </tr>
     <tr id="MAX_MONIKER_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#14">MAX_MONIKER_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#15">MAX_MONIKER_LENGTH</a></td>
             <td>
                     <code>4096</code>
                 </td>
@@ -149,12 +157,21 @@ performing the operation.</p>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ENVIRONMENTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#17">MAX_NUM_ENVIRONMENTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#18">MAX_NUM_ENVIRONMENTS</a></td>
             <td>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of environments a component can declare.</p>
+</td>
+        </tr>
+    <tr id="MAX_NUM_RESOLVERS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#21">MAX_NUM_RESOLVERS</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of resolvers a component can declare.</p>
 </td>
         </tr>
     
@@ -175,15 +192,20 @@ performing the operation.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_COLLECTION_NAME_LENGTH'>MAX_COLLECTION_NAME_LENGTH</a></code>]</td>
             <td></td>
-        </tr><tr id="runner_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#9">runner_name</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_RUNNER_NAME_LENGTH'>MAX_RUNNER_NAME_LENGTH</a></code>]</td>
-            <td></td>
         </tr><tr id="environment_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#10">environment_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#9">environment_name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ENVIRONMENT_NAME_LENGTH'>MAX_ENVIRONMENT_NAME_LENGTH</a></code>]</td>
+            <td></td>
+        </tr><tr id="resolver_name">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#10">resolver_name</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_RESOLVER_NAME_LENGTH'>MAX_RESOLVER_NAME_LENGTH</a></code>]</td>
+            <td></td>
+        </tr><tr id="runner_name">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/types.fidl#11">runner_name</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_RUNNER_NAME_LENGTH'>MAX_RUNNER_NAME_LENGTH</a></code>]</td>
             <td></td>
         </tr></table>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestCases {#TestCases}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io-test/io.test.fidl#32)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#36)*
 
 <p>Conformance test harnesses will implement this protocol to setup its
 associated filesystem servers with the described directory layout,
@@ -21,7 +21,10 @@ lifecycle and implementation.</p>
 to obtain the directory in its original state. In other words, repeated
 test case set up should &quot;as-if&quot; yield new directories.</p>
 <p>See <code>src/storage/conformance/README.md</code> for an overview of io conformance
-testing.</p>
+testing.
+TODO(tianruichen): Remove these TestCases in favor of separate io1 and
+io2 harnesses such as Io1TestHarness listed below. This old model should not
+be used.</p>
 
 ### GetEmptyDirectory {#GetEmptyDirectory}
 
@@ -104,6 +107,99 @@ The directory layout is:</p>
             <td><code>directory_request</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## HarnessReceiver {#HarnessReceiver}
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#106)*
+
+<p>Temporary protocol for child components of test component to expose their
+harness protocol to prevent race conditions by just having the child
+component expose their protocol.
+TODO(fxb/45684): Change this to use ComponentManager events for connections
+once available.</p>
+
+### SendIo1Harness {#SendIo1Harness}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>harness</code></td>
+            <td>
+                <code><a class='link' href='#Io1TestHarness'>Io1TestHarness</a></code>
+            </td>
+        </tr></table>
+
+
+
+## Io1TestHarness {#Io1TestHarness}
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#117)*
+
+<p>Copy of TestCases to allow testing adding additional protocols without
+affecting existing users of TestCases
+TODO(fxb/45610): Merge this and the above test cases once we come up with a
+good enough set of functions that we have enough flexibility to create
+variable directory structures to test.</p>
+
+### GetEmptyDirectory {#GetEmptyDirectory}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>directory_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetDirectoryWithVmoFile {#GetDirectoryWithVmoFile}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
+            </td>
+        </tr><tr>
+            <td><code>directory_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetDirectoryWithRemoteDirectory {#GetDirectoryWithRemoteDirectory}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>remote_directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr><tr>
+            <td><code>directory_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
             </td>
         </tr></table>
 

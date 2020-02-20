@@ -1,0 +1,61 @@
+[TOC]
+
+# fidl.test.example.codingtablesdeps
+
+
+
+
+
+
+
+
+
+
+
+
+## **XUNIONS**
+
+### MyXUnionA {#MyXUnionA}
+*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl-coding-tables/coding_tables_deps.test.fidl#3)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#MyXUnionB'>MyXUnionB</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### MyXUnionB {#MyXUnionB}
+*Defined in [fidl.test.example.codingtablesdeps/coding_tables_deps.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl-coding-tables/coding_tables_deps.test.fidl#8)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>foo</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>bar</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
