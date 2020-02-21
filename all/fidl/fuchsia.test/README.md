@@ -46,9 +46,9 @@ available.</p>
                 <code><a class='link' href='#Name'>Name</a></code>
             </td>
         </tr><tr>
-            <td><code>outcome</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Outcome'>Outcome</a></code>
+                <code><a class='link' href='#Result'>Result</a></code>
             </td>
         </tr></table>
 
@@ -203,12 +203,12 @@ This member is required.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### Outcome {#Outcome}
+### Result {#Result}
 
 
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#47)*
 
-<p>Results of invoking a single test case.</p>
+<p>Result of invoking a single test case.</p>
 
 
 <table>

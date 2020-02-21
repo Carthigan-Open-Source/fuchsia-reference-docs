@@ -851,10 +851,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.io.test/index">fuchsia.io.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.io2/index">fuchsia.io2</a></td>
     <td> # Library Overview</td>
 </tr>
@@ -940,6 +936,10 @@
 <tr>
     <td><a href="fuchsia.media.sounds/index">fuchsia.media.sounds</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.media.target/index">fuchsia.media.target</a></td>
+    <td> A library of protocols for routing media between devices.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>

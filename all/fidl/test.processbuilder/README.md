@@ -90,6 +90,25 @@
             </td>
         </tr></table>
 
+### GetLifecycleKoid {#GetLifecycleKoid}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>koid</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**

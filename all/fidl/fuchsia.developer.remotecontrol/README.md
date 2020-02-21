@@ -24,6 +24,25 @@
             </td>
         </tr></table>
 
+### Ping {#Ping}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### Kill {#Kill}
 
 
@@ -44,37 +63,8 @@
         </tr></table>
 
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#34)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#22)*
 
-
-### RunComponent {#RunComponent}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>component_url</code></td>
-            <td>
-                <code>string[2083]</code>
-            </td>
-        </tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RunComponentResponse'>RunComponentResponse</a></code>
-            </td>
-        </tr></table>
 
 ### StartComponent {#StartComponent}
 
@@ -144,7 +134,7 @@
 ## **STRUCTS**
 
 ### ComponentController_Kill_Response {#ComponentController_Kill_Response}
-*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/component-control.fidl#22)*
+*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/component-control.fidl#26)*
 
 
 
@@ -153,7 +143,7 @@
 </table>
 
 ### RemoteControl_StartComponent_Response {#RemoteControl_StartComponent_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#56)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#36)*
 
 
 
@@ -207,46 +197,12 @@ Type: <code>uint32</code>
 
 
 
-## **TABLES**
-
-### RunComponentResponse {#RunComponentResponse}
-
-
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#22)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>exit_code</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>component_stdout</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>component_stderr</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 
 
 ## **UNIONS**
 
 ### ComponentController_Kill_Result {#ComponentController_Kill_Result}
-*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/component-control.fidl#22)*
+*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/component-control.fidl#26)*
 
 
 <table>
@@ -265,7 +221,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_StartComponent_Result {#RemoteControl_StartComponent_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#56)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/remote-control.fidl#36)*
 
 
 <table>

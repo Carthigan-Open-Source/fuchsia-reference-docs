@@ -36,9 +36,9 @@ v2 component test.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>outcome</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Outcome'>Outcome</a></code>
+                <code><a class='link' href='#Result'>Result</a></code>
             </td>
         </tr></table>
 
@@ -50,12 +50,12 @@ v2 component test.</p>
 
 ## **ENUMS**
 
-### Outcome {#Outcome}
+### Result {#Result}
 Type: <code>uint32</code>
 
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#20)*
 
-<p>Outcome of running the suite.</p>
+<p>Result of running the suite.</p>
 
 
 <table>
