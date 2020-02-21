@@ -258,7 +258,7 @@ the component's resources.</li>
         </tr></table>
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#24)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#23)*
 
 <p>An interface for running components.</p>
 <p>This interface is implemented by components that provide an execution
@@ -320,7 +320,7 @@ resources.</li>
         </tr></table>
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#111)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#110)*
 
 <p>An interface for binding client connections and controlling the lifetime
 of a component instance started using <code>ComponentRunner.Start()</code>.</p>
@@ -572,6 +572,65 @@ a number of nanoseconds between dispatching batches of work.</p>
 
 ## **STRUCTS**
 
+### Vector {#Vector}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#19)*
+
+<p>A vector is a sequence of values.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Object {#Object}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#25)*
+
+<p>An object is a sequence of key/value pairs.
+Keys must be unique and sorted in lexicographically increasing order.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Entry'>Entry</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Entry {#Entry}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#30)*
+
+<p>A key/value pair in an <code>Object</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Value'>Value</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### RealmRef {#RealmRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
 
@@ -743,7 +802,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### ComponentRunner_Start_Response {#ComponentRunner_Start_Response}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
 
 
 
@@ -1011,7 +1070,7 @@ scoped to this name.</p>
 ### ComponentDecl {#ComponentDecl}
 
 
-*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#15)*
+*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#14)*
 
 <p>A component declaration.</p>
 <p>This information is typically encoded in the component manifest (.cm file)
@@ -1025,7 +1084,7 @@ those that don't.</p>
             <td>1</td>
             <td><code>program</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td><p>Information about the program to run when the component is executed.</p>
 <p>The component manager provides the contents of this dictionary to the
@@ -1086,7 +1145,7 @@ child, the containing realm, or the component's own outgoing namespace.</p>
             <td>5</td>
             <td><code>facets</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td><p>Additional metadata about the component.</p>
 </td>
@@ -2120,7 +2179,7 @@ applications.</p>
 ### ComponentStartInfo {#ComponentStartInfo}
 
 
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#51)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#50)*
 
 <p>Parameters for starting a new component instance.</p>
 
@@ -2141,7 +2200,7 @@ following redirects and resolving relative paths.</p>
             <td>2</td>
             <td><code>program</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td><p>The component's program declaration.
 This information originates from <code>ComponentDecl.program</code>.</p>
@@ -2236,6 +2295,50 @@ until it is canceled.</p>
 
 ## **UNIONS**
 
+### Value {#Value}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#8)*
+
+<p>A value is a boolean, integer, float, string, vector, or object.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>bit</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>inum</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>fnum</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>str</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>vec</code></td>
+            <td>
+                <code><a class='link' href='#Vector'>Vector</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>obj</code></td>
+            <td>
+                <code><a class='link' href='#Object'>Object</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Realm_BindChild_Result {#Realm_BindChild_Result}
 *Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*
 
@@ -2313,7 +2416,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### ComponentRunner_Start_Result {#ComponentRunner_Start_Result}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
 
 
 <table>
