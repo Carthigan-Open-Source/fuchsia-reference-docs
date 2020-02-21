@@ -258,7 +258,7 @@ the component's resources.</li>
         </tr></table>
 
 ## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#23)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#24)*
 
 <p>An interface for running components.</p>
 <p>This interface is implemented by components that provide an execution
@@ -320,7 +320,7 @@ resources.</li>
         </tr></table>
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#110)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#111)*
 
 <p>An interface for binding client connections and controlling the lifetime
 of a component instance started using <code>ComponentRunner.Start()</code>.</p>
@@ -802,7 +802,7 @@ For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
 </table>
 
 ### ComponentRunner_Start_Response {#ComponentRunner_Start_Response}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
 
 
 
@@ -1070,7 +1070,7 @@ scoped to this name.</p>
 ### ComponentDecl {#ComponentDecl}
 
 
-*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#14)*
+*Defined in [fuchsia.sys2/component_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/component_decl.fidl#15)*
 
 <p>A component declaration.</p>
 <p>This information is typically encoded in the component manifest (.cm file)
@@ -1084,7 +1084,7 @@ those that don't.</p>
             <td>1</td>
             <td><code>program</code></td>
             <td>
-                <code><a class='link' href='#Object'>Object</a></code>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
             <td><p>Information about the program to run when the component is executed.</p>
 <p>The component manager provides the contents of this dictionary to the
@@ -2179,7 +2179,7 @@ applications.</p>
 ### ComponentStartInfo {#ComponentStartInfo}
 
 
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#50)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#51)*
 
 <p>Parameters for starting a new component instance.</p>
 
@@ -2200,7 +2200,7 @@ following redirects and resolving relative paths.</p>
             <td>2</td>
             <td><code>program</code></td>
             <td>
-                <code><a class='link' href='#Object'>Object</a></code>
+                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
             </td>
             <td><p>The component's program declaration.
 This information originates from <code>ComponentDecl.program</code>.</p>
@@ -2416,7 +2416,7 @@ until it is canceled.</p>
         </tr></table>
 
 ### ComponentRunner_Start_Result {#ComponentRunner_Start_Result}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#46)*
+*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
 
 
 <table>
