@@ -81,8 +81,10 @@ available.</p>
 ### Run {#Run}
 
 <p>Run the specified test cases. Results are returned over the results
-channel. The Suite is expected to execute tests one at a time in the order
-specified. Closing |run_listener| marks end of this call.</p>
+channel.</p>
+<p>|tests| may contain duplicate elements, in which case the same test is
+run multiple times as indicated.
+Closing |run_listener| marks the end of this call.</p>
 
 #### Request
 <table>
