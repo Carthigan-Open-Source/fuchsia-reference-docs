@@ -4827,10 +4827,21 @@ Currently, there is no additional format details for decrypted output.</p>
             <td></td>
         </tr></table>
 
+### H264EncoderSettings {#H264EncoderSettings}
+
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#554)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#586)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#590)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -6285,7 +6296,7 @@ only indirectly represented here.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#556)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#559)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
@@ -6301,6 +6312,12 @@ formats.</p>
             <td><code>aac</code></td>
             <td>
                 <code><a class='link' href='#AacEncoderSettings'>AacEncoderSettings</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>h264</code></td>
+            <td>
+                <code><a class='link' href='#H264EncoderSettings'>H264EncoderSettings</a></code>
             </td>
             <td></td>
         </tr></table>

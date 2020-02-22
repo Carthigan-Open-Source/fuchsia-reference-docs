@@ -31,35 +31,9 @@ received.</li>
 
 
 
-### ExecuteExecutionContext {#ExecuteExecutionContext}
-
-<p>Executes all the pending instructions. This can generate one or several errors using
-OnError.
-When the execution is finished (all the pending instructions have been handled),
-OnExecutionDone is called.
-This will execute all the instructions added to the execution context is received.
-It is illegal to add more instructions once this function has been called.
-If you need to execute more instructions, you need to create another execution context.</p>
-<ul>
-<li><code>context_id</code> the id for the execution context previously created with
-CreateExecutionContext.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>context_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
 ### AddNodes {#AddNodes}
 
-<p>Add nodes to the AST. This message can be used several time to build an AST.</p>
+<p>Adds nodes to the AST. This message can be used several time to build an AST.</p>
 <ul>
 <li><code>context_id</code> the id for the execution context. Instructions without a container are
 added to the context's pending instructions. All other nodes without a container are
@@ -81,6 +55,55 @@ calls.</li>
             <td><code>nodes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeDefinition'>NodeDefinition</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### DumpExecutionContext {#DumpExecutionContext}
+
+<p>Dumps all the pending instructions. This generates an OnTextResult event for each pending
+instruction with a brief description of that instruction.
+When everything is dumped, OnDumpDone is called. Only the instructions successfully added
+are dumped.</p>
+<ul>
+<li><code>context_id</code> the id for the execution context previously created with
+CreateExecutionContext.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>context_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### ExecuteExecutionContext {#ExecuteExecutionContext}
+
+<p>Executes all the pending instructions. This can generate one or several errors using
+OnError.
+When the execution is finished (all the pending instructions have been handled),
+OnExecutionDone is called.
+This will execute all the instructions added to the execution context is received.
+It is illegal to add more instructions once this function has been called.
+If you need to execute more instructions, you need to create another execution context.</p>
+<ul>
+<li><code>context_id</code> the id for the execution context previously created with
+CreateExecutionContext.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>context_id</code></td>
+            <td>
+                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -120,6 +143,25 @@ For global errors (not relative to a file), this is empty.</li>
             <td><code>error_message</code></td>
             <td>
                 <code>string</code>
+            </td>
+        </tr></table>
+
+### OnDumpDone {#OnDumpDone}
+
+<p>Signals that the shell has dumped all the pending instructions.</p>
+<ul>
+<li><code>context_id</code> the execution context id.</li>
+</ul>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>context_id</code></td>
+            <td>
+                <code>uint64</code>
             </td>
         </tr></table>
 

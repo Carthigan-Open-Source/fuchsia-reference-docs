@@ -130,22 +130,6 @@
         </tr>
 </table>
 
-### TestXUnionStruct {#TestXUnionStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#71)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>xu</code></td>
-            <td>
-                <code><a class='link' href='#TestXUnion'>TestXUnion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 

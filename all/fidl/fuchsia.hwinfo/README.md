@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#34)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#35)*
 
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
@@ -30,7 +30,7 @@
         </tr></table>
 
 ## Product {#Product}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#40)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#41)*
 
 <p>Product provides an interface to retrieve product-specific properties.</p>
 
@@ -54,7 +54,7 @@
         </tr></table>
 
 ## Board {#Board}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#46)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#47)*
 
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
@@ -166,12 +166,19 @@ product line.</p>
                 <code>string</code>
             </td>
             <td></td>
+        </tr><tr>
+            <td>8</td>
+            <td><code>build_date</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### BoardInfo {#BoardInfo}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#27)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#28)*
 
 <p>Collection of properties that are common among a set of devices based on
 hardware type</p>

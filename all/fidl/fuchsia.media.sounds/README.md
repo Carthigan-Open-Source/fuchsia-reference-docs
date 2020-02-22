@@ -176,6 +176,11 @@ Type: <code>uint32</code>
             <td><code>1</code></td>
             <td><p>The <code>id</code> passed to <code>PlaySound</code> is not recognized.</p>
 </td>
+        </tr><tr>
+            <td><code>RENDERER_FAILED</code></td>
+            <td><code>2</code></td>
+            <td><p>Underlying audio renderer failed.</p>
+</td>
         </tr></table>
 
 

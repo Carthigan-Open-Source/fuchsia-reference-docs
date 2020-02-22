@@ -572,6 +572,65 @@ a number of nanoseconds between dispatching batches of work.</p>
 
 ## **STRUCTS**
 
+### Vector {#Vector}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#19)*
+
+<p>A vector is a sequence of values.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Object {#Object}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#25)*
+
+<p>An object is a sequence of key/value pairs.
+Keys must be unique and sorted in lexicographically increasing order.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Entry'>Entry</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Entry {#Entry}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#30)*
+
+<p>A key/value pair in an <code>Object</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Value'>Value</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### RealmRef {#RealmRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
 
@@ -1086,7 +1145,7 @@ child, the containing realm, or the component's own outgoing namespace.</p>
             <td>5</td>
             <td><code>facets</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
+                <code><a class='link' href='#Object'>Object</a></code>
             </td>
             <td><p>Additional metadata about the component.</p>
 </td>
@@ -2235,6 +2294,50 @@ until it is canceled.</p>
 
 
 ## **UNIONS**
+
+### Value {#Value}
+*Defined in [fuchsia.sys2/object.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/object.fidl#8)*
+
+<p>A value is a boolean, integer, float, string, vector, or object.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>bit</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>inum</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>fnum</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>str</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>vec</code></td>
+            <td>
+                <code><a class='link' href='#Vector'>Vector</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>obj</code></td>
+            <td>
+                <code><a class='link' href='#Object'>Object</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Realm_BindChild_Result {#Realm_BindChild_Result}
 *Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#42)*

@@ -7,43 +7,8 @@
 
 ## **STRUCTS**
 
-### Vector {#Vector}
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#19)*
-
-<p>A vector is a sequence of values.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Dictionary {#Dictionary}
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#25)*
-
-<p>A dictionary is a sequence of key/value pairs.
-Keys must be unique and sorted in lexicographically increasing order.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>entries</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Entry'>Entry</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Entry {#Entry}
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#30)*
+### DictionaryEntry {#DictionaryEntry}
+*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#23)*
 
 <p>A key/value pair in a <code>Dictionary</code>.</p>
 
@@ -52,14 +17,14 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>key</code></td>
             <td>
-                <code>string</code>
+                <code>string[1024]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#Value'>Value</a>?</code>
+                <code><a class='link' href='#DictionaryValue'>DictionaryValue</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -70,50 +35,48 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+## **TABLES**
+
+### Dictionary {#Dictionary}
+
+
+*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#15)*
+
+<p>A dictionary is a sequence of key/value pairs.
+Keys must be unique and sorted in lexicographically increasing order.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DictionaryEntry'>DictionaryEntry</a>&gt;[1024]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
-### Value {#Value}
-*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#8)*
+### DictionaryValue {#DictionaryValue}
+*Defined in [fuchsia.data/data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#32)*
 
-<p>A value is a boolean, integer, float, string, vector, or dictionary.</p>
+<p>A dictionary's value is a string, or a list of strings.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>bit</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>inum</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>fnum</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td></td>
-        </tr><tr>
             <td><code>str</code></td>
             <td>
-                <code>string</code>
+                <code>string[1024]</code>
             </td>
             <td></td>
         </tr><tr>
-            <td><code>vec</code></td>
+            <td><code>str_vec</code></td>
             <td>
-                <code><a class='link' href='#Vector'>Vector</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>dict</code></td>
-            <td>
-                <code><a class='link' href='#Dictionary'>Dictionary</a></code>
+                <code>vector&lt;string&gt;[1024]</code>
             </td>
             <td></td>
         </tr></table>
@@ -123,6 +86,44 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_VALUE_ITEMS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#8">MAX_NUM_VALUE_ITEMS</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NUM_ENTRIES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#9">MAX_NUM_ENTRIES</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_KEY_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#10">MAX_KEY_LENGTH</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_VALUE_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#11">MAX_VALUE_LENGTH</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 

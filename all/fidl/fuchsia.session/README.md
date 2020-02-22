@@ -110,6 +110,117 @@ created by the <code>ElementManager</code>.</p>
             </td>
         </tr></table>
 
+## GraphicalPresenter {#GraphicalPresenter}
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#21)*
+
+<p>A <code>GraphicalPresenter</code> organizes and presents graphical views.</p>
+<p>The presented views can be annotated with <code>fuchsia.session.Annotations</code> to communicate
+presentation properties to the <code>GraphicalPresenter</code>.</p>
+<p>The <code>GraphicalPresenter</code> protocol is used, for example, when a session component written
+in Rust wants to delegate presenting element views to a child component written in
+Flutter.</p>
+<p>For example, a session component that manages the lifecycle of elements may delegate
+presentation of element views to a different child component that implements
+<code>GraphicalPresenter</code>.</p>
+
+### PresentView {#PresentView}
+
+<p>Presents the view described by <code>view_spec</code>.</p>
+<p><code>view_controller_request</code> allows clients to control aspects of the presented view.
+If the <code>view_controller_request</code> is closed by the <code>GraphicalPresenter</code>, the client
+can assume that the view is no longer being presented.</p>
+<p>If the client closes the <code>view_controller_request</code>, or there is no request, the
+<code>GraphicalPresenter</code> may dismiss the view at any time with no signal to the
+client.</p>
+<p>The client is notified of view events via the <code>ViewController</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>view_spec</code></td>
+            <td>
+                <code><a class='link' href='#ViewSpec'>ViewSpec</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_controller_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## ViewController {#ViewController}
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#74)*
+
+<p>A <code>ViewController</code> gives clients of <code>GraphicalPresenter</code> control over the views
+they present.</p>
+<p>EPITAPH</p>
+<p>This interface uses a FIDL epitaph to indicate that the view:</p>
+<ul>
+<li>failed to be presented: <code>INVALID_VIEW_SPEC</code></li>
+<li>presentation was rejected: <code>REJECTED</code></li>
+<li>view was dismissed: <code>ZX_OK</code></li>
+</ul>
+
+### Annotate {#Annotate}
+
+<p>Annotates the view with |annotations|.
+The presenter must observe incoming annotation requests and update
+the presentation accordingly.</p>
+<p>The presenter must adhere to the following rules for annotation updates:</p>
+<ul>
+<li>Annotations are added when their <code>Annotation.key</code> was not present in a previous
+set of annotations.</li>
+<li>Annotations are updated when their <code>Annotation.value</code> is non-null.</li>
+<li>Annotations are deleted when their <code>Annotation.value</code> is null.</li>
+</ul>
+<p>When the <code>Annotate</code> call returns, clients can assume that annotations have
+been updated and incorporated into the presentation.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### Dismiss {#Dismiss}
+
+<p>Instructs the presenter to dismiss the associated view.</p>
+<p>This call results in the <code>ViewController</code> being closed with a
+<code>ZX_OK</code> epitaph once any exit animation has been performed, the
+view/view holder connection has been severed, and the component
+instance serving the view can be terminated.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### OnPresented {#OnPresented}
+
+<p>Informs the view controller that the view was presented successfully.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## Launcher {#Launcher}
 *Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#11)*
 
@@ -279,6 +390,27 @@ type constraints, such as:</p>
 </td>
         </tr></table>
 
+### ViewControllerEpitaph {#ViewControllerEpitaph}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#37)*
+
+<p>Errors returned by <code>GraphicalPresenter.PresentView</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID_VIEW_SPEC</code></td>
+            <td><code>1</code></td>
+            <td><p>The provided <code>ViewSpec</code> was missing a valid <code>ViewHolderToken</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>REJECTED</code></td>
+            <td><code>2</code></td>
+            <td><p>The presenter rejected the request to present the view.</p>
+</td>
+        </tr></table>
+
 ### LaunchSessionError {#LaunchSessionError}
 Type: <code>uint32</code>
 
@@ -361,6 +493,43 @@ The Element Manager should forward these capabilities to the relevant Runner, an
 Runner should expose these capabilities to the launched component's incoming namespace.
 (This mechanism allows backward compatibility for Runners to launch v1 (<code>.cmx</code>) components
 that require additional services.)</p>
+</td>
+        </tr></table>
+
+### ViewSpec {#ViewSpec}
+
+
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#45)*
+
+<p>A <code>ViewSpec</code> contains all the information <code>GraphicalPresenter</code> needs to present a view.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>view_holder_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
+            </td>
+            <td><p>The view holder token for the presented view.
+Required.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+            <td><p>The annotations associated with the presented view.</p>
+<p>The presenter must observe incoming annotations and update the presentation
+accordingly.</p>
+<p>For views that come from elements, the annotations are expected to be the same
+as the annotations for the element. For example, if the <code>GraphicalPresenter</code>
+component uses <code>ElementManager</code> to add an element to the session, and gives it
+an annotation, the presenter can expect that annotation to be passed back in
+<code>ViewSpec.annotations</code> for the associated view.</p>
+<p>Optional.</p>
 </td>
         </tr></table>
 
