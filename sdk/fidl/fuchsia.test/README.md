@@ -5,47 +5,20 @@
 
 ## **PROTOCOLS**
 
-## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#53)*
+## TestCaseListener {#TestCaseListener}
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#60)*
 
-<p>Listens to updates from test runs.</p>
+<p>Listens to updates from test case run.</p>
 
-### OnTestCaseStarted {#OnTestCaseStarted}
+### Finished {#Finished}
 
-<p>Indicates that an individual test case has started execution.
-Provides the primary log stream used by this test case.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#Name'>Name</a></code>
-            </td>
-        </tr><tr>
-            <td><code>primary_log</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### OnTestCaseFinished {#OnTestCaseFinished}
-
-<p>Indicates that an invididual test case has completed and outcome is
+<p>Indicates that an invididual test case has completed and result is
 available.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#Name'>Name</a></code>
-            </td>
-        </tr><tr>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Result'>Result</a></code>
@@ -54,8 +27,39 @@ available.</p>
 
 
 
+## RunListener {#RunListener}
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#67)*
+
+<p>Listens to updates from test runs.</p>
+
+### OnTestCaseStarted {#OnTestCaseStarted}
+
+<p>Indicates that an individual test invocation has started execution.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>invocation</code></td>
+            <td>
+                <code><a class='link' href='#Invocation'>Invocation</a></code>
+            </td>
+        </tr><tr>
+            <td><code>primary_log</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TestCaseListener'>TestCaseListener</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#64)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#73)*
 
 
 ### GetTests {#GetTests}
@@ -119,7 +123,7 @@ Closing |run_listener| marks the end of this call.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#18)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#21)*
 
 <p>Represents success, failure, or other possible conditions following a test invocation.</p>
 
@@ -154,7 +158,7 @@ A precondition for running the test was not satisfied.</p>
 ### Case {#Case}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#11)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#14)*
 
 <p>Describes a single test case.</p>
 
@@ -175,7 +179,7 @@ This member is required.</p>
 ### Invocation {#Invocation}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#36)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#39)*
 
 <p>Specification of a test to run.</p>
 
@@ -191,12 +195,21 @@ This member is required.</p>
             <td><p>Uniquely identifies a test case within a test suite.
 This member is required.</p>
 </td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>tag</code></td>
+            <td>
+                <code><a class='link' href='#Tag'>Tag</a></code>
+            </td>
+            <td><p>Optional tag, arbitrarily specified by clients of <code>Suite</code>.
+This field is not used by Suite protocol.</p>
+</td>
         </tr></table>
 
 ### RunOptions {#RunOptions}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#43)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#50)*
 
 <p>Optional additional instructions for running test cases.</p>
 
@@ -208,7 +221,7 @@ This member is required.</p>
 ### Result {#Result}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#47)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#54)*
 
 <p>Result of invoking a single test case.</p>
 
@@ -243,6 +256,12 @@ This member is required.</p>
             <td>
                 <code>string</code></td>
             <td><p>Human-readable name for a test case.</p>
+</td>
+        </tr><tr id="Tag">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#11">Tag</a></td>
+            <td>
+                <code>string</code></td>
+            <td><p>Optional unique tag to identitfy Invocation.</p>
 </td>
         </tr></table>
 
