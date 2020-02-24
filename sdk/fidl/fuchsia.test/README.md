@@ -27,7 +27,7 @@ available.</p>
 
 
 
-## RunListener {#RunListener}
+## TestListener {#TestListener}
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#67)*
 
 <p>Listens to updates from test runs.</p>
@@ -88,7 +88,7 @@ available.</p>
 channel.</p>
 <p>|tests| may contain duplicate elements, in which case the same test is
 run multiple times as indicated.
-Closing |run_listener| marks the end of this call.</p>
+Closing |test_listener| marks the end of this call.</p>
 
 #### Request
 <table>
@@ -106,7 +106,7 @@ Closing |run_listener| marks the end of this call.</p>
         </tr><tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#RunListener'>RunListener</a></code>
+                <code><a class='link' href='#TestListener'>TestListener</a></code>
             </td>
         </tr></table>
 
