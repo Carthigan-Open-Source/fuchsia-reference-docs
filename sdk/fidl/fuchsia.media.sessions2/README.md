@@ -542,7 +542,7 @@ playback mode.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#172)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#190)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -883,7 +883,7 @@ applicable value.</p>
 ### PlayerState {#PlayerState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#81)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#99)*
 
 <p>State of a media player.</p>
 
@@ -916,7 +916,7 @@ Type: <code>uint32</code>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#93)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#111)*
 
 
 
@@ -930,7 +930,7 @@ Type: <code>uint32</code>
 ### RepeatMode {#RepeatMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#98)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#116)*
 
 <p>Modes of repeating playback of the current media.</p>
 
@@ -956,7 +956,7 @@ Type: <code>uint32</code>
 ### InterruptionBehavior {#InterruptionBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#144)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#162)*
 
 <p>The behavior enforced on the player when it is
 interrupted, such as by an alarm.</p>
@@ -1136,7 +1136,8 @@ session is not active.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td><p>Total duration of playing media. Omitted if not known or not applicable.</p>
+            <td><p>Total duration of playing media.</p>
+<p>Omit if not known or not applicable.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1144,7 +1145,9 @@ session is not active.</p>
             <td>
                 <code><a class='link' href='#PlayerState'>PlayerState</a></code>
             </td>
-            <td></td>
+            <td><p>State of the player.</p>
+<p>Will always be present.</p>
+</td>
         </tr><tr>
             <td>3</td>
             <td><code>timeline_function</code></td>
@@ -1153,6 +1156,8 @@ session is not active.</p>
             </td>
             <td><p>A playback function that describes the position and rate of
 play through the media as a function of <code>CLOCK_MONOTONIC</code>.</p>
+<p>Include in order to render a position in media timeline
+for users. Optional.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -1160,22 +1165,26 @@ play through the media as a function of <code>CLOCK_MONOTONIC</code>.</p>
             <td>
                 <code><a class='link' href='#RepeatMode'>RepeatMode</a></code>
             </td>
-            <td></td>
+            <td><p>Repeat mode of the player.</p>
+<p>Will always be present.</p>
+</td>
         </tr><tr>
             <td>5</td>
             <td><code>shuffle_on</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>Shuffle mode of the player.</p>
+<p>Will always be present.</p>
+</td>
         </tr><tr>
             <td>6</td>
             <td><code>content_type</code></td>
             <td>
                 <code><a class='link' href='#ContentType'>ContentType</a></code>
             </td>
-            <td><p>The type of content playing back. Omitted if it is not a first class
-category.</p>
+            <td><p>The type of content playing back.</p>
+<p>Will always be present.</p>
 </td>
         </tr><tr>
             <td>7</td>
@@ -1183,13 +1192,15 @@ category.</p>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
-            <td></td>
+            <td><p>An error the player may have encountered.</p>
+<p>Should only be present in case of error.</p>
+</td>
         </tr></table>
 
 ### PlayerCapabilities {#PlayerCapabilities}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#134)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#152)*
 
 <p><code>PlaybackCapabilities</code> enumerates the capabilities of a media player, and
 corresponds to the control commands it can execute.</p>
@@ -1209,7 +1220,7 @@ corresponds to the control commands it can execute.</p>
 ### PlayerInfoDelta {#PlayerInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#156)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#174)*
 
 <p>When emitted, fields that have changed should be set.
 The first emission to a new client should be a snapshot.</p>
