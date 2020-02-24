@@ -143,7 +143,7 @@ Type: <code>uint32</code>
             <td><code>SKIPPED</code></td>
             <td><code>3</code></td>
             <td><p>The test was skipped.
-A skipped outcome typically indicates that no attempt was made to run
+A skipped status typically indicates that no attempt was made to run
 the test.</p>
 <p>Examples:
 The test was disabled by the developer.
