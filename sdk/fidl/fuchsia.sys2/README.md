@@ -1997,6 +1997,9 @@ namespace at runtime.</p>
 In that case, it is the runner's responsibility to load the component's
 resource from the <code>resolved_url</code>.  This mechanism is used for web
 applications.</p>
+<p>Most runners, including but not limited to the builtin ELF runner,
+require the package's directory connection to have OPEN_RIGHT_EXECUTABLE
+rights in order to run the resolved component.</p>
 </td>
         </tr></table>
 
