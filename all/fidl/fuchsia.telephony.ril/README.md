@@ -174,6 +174,31 @@ binary formats.</p>
             </td>
         </tr></table>
 
+### RawCommand {#RawCommand}
+
+<p>Raw string to send to modem for development.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>command</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RadioInterfaceLayer_RawCommand_Result'>RadioInterfaceLayer_RawCommand_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -261,6 +286,22 @@ binary formats.</p>
             <td><code>dbm</code></td>
             <td>
                 <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RadioInterfaceLayer_RawCommand_Response {#RadioInterfaceLayer_RawCommand_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#76)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -482,6 +523,25 @@ that is currently unsupported.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_GetSignalStrength_Response'>RadioInterfaceLayer_GetSignalStrength_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RilError'>RilError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RadioInterfaceLayer_RawCommand_Result {#RadioInterfaceLayer_RawCommand_Result}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#76)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RadioInterfaceLayer_RawCommand_Response'>RadioInterfaceLayer_RawCommand_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

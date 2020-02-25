@@ -1268,7 +1268,7 @@ changes.</p>
 
 
 ## SessionShell {#SessionShell}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#15)*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#14)*
 
 <p>This interface is implemented by a session shell and is used by the
 sessionmgr to hand to the session shell views of stories, or to notify that
@@ -1350,32 +1350,11 @@ shell will rather observe a call to Lifecycle.Terminate().</p>
     </table>
 
 ## SessionShellContext {#SessionShellContext}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#57)*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#56)*
 
 <p>This interface allows a <code>SessionShell</code> to request capabilities from its
 creator in a way that is more explicit about the services that are
 offered than a generic <code>ServiceProvider</code>.</p>
-
-### GetAccount {#GetAccount}
-
-<p>The account associated with the currently logged-in user. It's NULL if
-logged into GUEST mode.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>account</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.auth/'>fuchsia.modular.auth</a>/<a class='link' href='../fuchsia.modular.auth/#Account'>Account</a>?</code>
-            </td>
-        </tr></table>
 
 ### GetComponentContext {#GetComponentContext}
 
@@ -1476,7 +1455,7 @@ logged into GUEST mode.</p>
 
 
 ## SessionShellPresentationProvider {#SessionShellPresentationProvider}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#83)*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#79)*
 
 <p>Session shell provides this service to the framework which may plumb it to
 different subscribers, such as story shell and intelligence provider.</p>
@@ -3024,7 +3003,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### ViewIdentifier {#ViewIdentifier}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#49)*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#48)*
 
 <p>Identifies a view provided to a session shell. The values of the <code>story_id</code>
 field match those used in the <code>StoryProvider</code> interface, allowing

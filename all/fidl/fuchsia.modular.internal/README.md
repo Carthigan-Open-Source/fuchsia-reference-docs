@@ -66,7 +66,7 @@ sessionmgr has been torn down.</p>
 
 
 ## Sessionmgr {#Sessionmgr}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#16)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#15)*
 
 <p>The basemgr application (there is no <code>Basemgr</code> service) requests
 an instance of this service in order to launch and display a <code>Sessionmgr</code>.</p>
@@ -87,11 +87,6 @@ tries to access won't be available.</p>
             <td><code>session_id</code></td>
             <td>
                 <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>account</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.auth/'>fuchsia.modular.auth</a>/<a class='link' href='../fuchsia.modular.auth/#Account'>Account</a>?</code>
             </td>
         </tr><tr>
             <td><code>session_shell</code></td>
@@ -147,7 +142,7 @@ tries to access won't be available.</p>
     </table>
 
 ## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#39)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#37)*
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 

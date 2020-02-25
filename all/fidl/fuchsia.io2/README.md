@@ -2023,6 +2023,87 @@ between operations.</p>
 
 ## **STRUCTS**
 
+### RightsRequest {#RightsRequest}
+*Defined in [fuchsia.io2/connection-options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/connection-options.fidl#128)*
+
+<p>Options for requesting rights on the new connection. Because opening a
+new connection may involve multiple hops through directory proxies,
+we require the client to set an upper bound and lower bound on the
+rights request, and intermediate proxies to refine these bounds.</p>
+<p>The rights manipulation should be implemented mechanically
+without knowledge of any specific rights, and servers should propagate
+unknown bits members, to gracefully handle future rights extensions.</p>
+<h2>Implementation Notes</h2>
+<p>It could be common for a client to request an exact set of rights.
+We recommend client libraries to define a helper function like follows:</p>
+<pre><code>fn Exact(exact_rights: Rights) -&gt; RightsRequest {
+    RightsRequest {
+        at_most: exact_rights,
+        at_least: exact_rights,
+        resolution: RightsResolution.MAXIMIZE,
+    }
+}
+</code></pre>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>at_most</code></td>
+            <td>
+                <code><a class='link' href='#Rights'>Rights</a></code>
+            </td>
+            <td><p>Sets an upper bound on the resulting rights. The exact rights will
+depend on <code>resolution</code>.</p>
+<h2>Implementation Notes</h2>
+<p>When a directory proxy encounters this variant, it should compute the
+intersection between this and the rights on the connection where it
+received the request, to shrink the rights.</p>
+<ul>
+<li>If the intersection is empty, or not a superset of <code>at_least</code>,
+the proxy should close <code>object_request</code> with the
+<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</li>
+<li>Otherwise, the proxy should forward the <code>Open</code> call as usual,
+but update <code>at_most</code> with the shrunk rights.</li>
+</ul>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>at_least</code></td>
+            <td>
+                <code><a class='link' href='#Rights'>Rights</a></code>
+            </td>
+            <td><p>Sets a lower bound on the resulting rights. The exact rights will
+depend on <code>resolution</code>.</p>
+<ul>
+<li>During <a class='link' href='#Directory.Open'>Directory.Open</a>, you may only specify the same rights as
+what the directory connection already has, or a subset of those.</li>
+<li>During <a class='link' href='#Node.Reopen'>Node.Reopen</a>, similarly, you may only specify the same or
+a subset of rights possessed by the original connection.</li>
+<li>Exceeding those rights causes <code>object_request</code> to be closed with a
+<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</li>
+</ul>
+<p>Therefore there are these invariants which should be maintained:</p>
+<pre><code>at_most ⊋ {}
+at_most ⊃ at_least
+rights_on_connection_where_open_is_received ⊋ {}
+rights_on_connection_where_open_is_received ⊃ at_least
+</code></pre>
+<p>using the superset (<code>⊃</code>), proper superset (<code>⊋</code>),
+and empty set (<code>{}</code>) notations.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>resolution</code></td>
+            <td>
+                <code><a class='link' href='#RightsResolution'>RightsResolution</a></code>
+            </td>
+            <td><p>Controls how the rights on the new connection are computed from
+<code>at_most</code> and <code>at_least</code>. See <a class='link' href='#RightsResolution'>RightsResolution</a>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### DirectoryIterator_GetNext_Response {#DirectoryIterator_GetNext_Response}
 *Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/directory-iterator.fidl#24)*
 
@@ -2234,6 +2315,44 @@ between operations.</p>
 
 ## **ENUMS**
 
+### RightsResolution {#RightsResolution}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.io2/connection-options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/connection-options.fidl#175)*
+
+<p>When an <code>Open</code>/<code>Reopen</code> request reaches its final remote server, it should
+assign rights on the new connection based on one of these modes.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MAXIMIZE</code></td>
+            <td><code>1</code></td>
+            <td><p>The rights will be the intersection between <a class='link' href='#RightsRequest.at_most'>RightsRequest.at_most</a>
+and the connection where the <code>Open</code>/<code>Reopen</code> request was received,
+closing <code>object_request</code> with <code>ZX_ERR_ACCESS_DENIED</code> if it is empty.</p>
+</td>
+        </tr><tr>
+            <td><code>POSIX</code></td>
+            <td><code>2</code></td>
+            <td><p>The rights will be determined by the following rules:</p>
+<ul>
+<li>If the negotiated protocol on the new connection is
+<a class='link' href='#Directory'>Directory</a>, the rules from the <code>MAXIMIZE</code> case applies.</li>
+<li>Otherwise, the rights will be <a class='link' href='#RightsRequest.at_least'>RightsRequest.at_least</a> if it
+does not exceed rights on the current connection.</li>
+<li>Otherwise, <code>object_request</code> should be closed with
+<code>ZX_ERR_ACCESS_DENIED</code>.</li>
+</ul>
+<p>The motivation for this enum is to facilitate implementing POSIX
+compatibility layers. The POSIX file permission model relies on ambient
+authority: access control on files are resolved based on the <code>mode</code> of
+the file, and the current user. There is no concept of hierarchical
+permissions. Fuchsia, on the other hand, restricts rights on file
+connections to never exceed that of its containing directory connection.</p>
+</td>
+        </tr></table>
+
 ### OpenMode {#OpenMode}
 Type: <code>uint32</code>
 
@@ -2405,47 +2524,57 @@ the resulting protocol is unspecified.</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>rights</code></td>
+            <td><code>rights_request</code></td>
             <td>
-                <code><a class='link' href='#Rights'>Rights</a></code>
+                <code><a class='link' href='#RightsRequest'>RightsRequest</a></code>
             </td>
-            <td><p>Requests the specified rights on the new connection. If absent, inherits
-the same rights as the source connection.</p>
+            <td><p>Requests rights on the new connection according to the specified rules.
+See <a class='link' href='#RightsRequest'>RightsRequest</a>.</p>
 <h2>Rights Hierarchy</h2>
-<p>Respecting principles of least privileges, <code>rights</code> must meet the
-following restrictions:</p>
+<p>Respecting principles of least privileges, rights in general must meet
+the following restrictions:</p>
 <ul>
 <li>A connection must have nonzero rights.</li>
-<li>Rights must never increase in a derived connection:
-<ul>
-<li>During <a class='link' href='#Directory.Open'>Directory.Open</a>, you may only request the same rights as
-what the directory connection already has, or a subset of those.</li>
-<li>During <a class='link' href='#Node.Reopen'>Node.Reopen</a>, similarly, you may only request the same or
-a subset of rights possessed by the original connection.</li>
-</ul>
-</li>
-<li>Exceeding those rights causes <code>object_request</code> to be closed with a
-<code>ZX_ERR_ACCESS_DENIED</code> epitaph.</li>
+<li>From the perspective of a client, rights must never increase in a
+derived connection.</li>
+<li>From the perspective of a directory proxy, it must ensure that
+new connections opened through it cannot have more rights than
+the connection where the proxy received the <code>Open</code>/<code>Reopen</code> call.</li>
 </ul>
 <p>The proper enforcement of the rights hierarchy is a powerful refinement
 over the existing access control facilities offered by directory
-sandboxing. The rights manipulation should be implemented mechanically
-without knowledge of any specific rights, and servers should propagate
-unknown bits members, to gracefully handle future rights extensions.</p>
+sandboxing.</p>
 <h2>Rights Inheritance</h2>
-<p>Absent <code>rights</code> field means inheriting the same rights as the source.</p>
+<p>If <code>rights_request</code> is absent, inherits at most the rights on the source
+connection:</p>
 <ul>
 <li>During <a class='link' href='#Node.Reopen'>Node.Reopen</a>, the new connection would have the same rights
 as the connection where the <code>Reopen</code> call is made.</li>
-<li>During <a class='link' href='#Directory.Open'>Directory.Open</a>, the connection would have the same
-rights as the connection where the <code>Open</code> call is made.</li>
+<li>During <a class='link' href='#Directory.Open'>Directory.Open</a>, the rights on the connection would inherit
+from the connection where the <code>Open</code> call is made. If the path crosses
+intermediate proxies, a proxy may strip elements from the resulting
+rights if the intermediate connection does not have the corresponding
+rights.</li>
 </ul>
-<p>Note: <code>rights</code> limits the set of operations allowed on the new
-connection, but does not guarantee their availability. For convenience,
-clients may query the <a class='link' href='#ConnectionInfo.available_operations'>ConnectionInfo.available_operations</a> field on a
-new connection, which is the intersection of the rights and abilities
-and indicates the guaranteed set of available operations.</p>
+<h2>Rights vs Abilities</h2>
+<p>The rights on a connection limits the set of operations allowed on that
+connection, but does not guarantee their availability, because the
+object may not support it. For convenience, clients may query the
+<a class='link' href='#ConnectionInfo.available_operations'>ConnectionInfo.available_operations</a> field on a new connection,
+which is the intersection of the rights and abilities and indicates the
+guaranteed set of available operations.</p>
 <p>See <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>.</p>
+<h2>Implementation Notes</h2>
+<p>When a directory proxy encounters an absent <code>rights</code> field, let <code>r</code> be
+the rights on the connection where it received this request, the proxy
+should fill in this field with the following:</p>
+<pre><code>RightsRequest {
+    at_most: r,
+    at_least: 0,
+    resolution: RightsResolution.MAXIMIZE,
+}
+</code></pre>
+<p>before forwarding the request to the remote party.</p>
 </td>
         </tr></table>
 
