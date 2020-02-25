@@ -8,7 +8,7 @@
 ## EventSourceSync {#EventSourceSync}
 *Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#109)*
 
-<p>Registers breakpoints in component manager.</p>
+<p>Subscribe to events in component manager.</p>
 
 ### Subscribe {#Subscribe}
 
@@ -25,9 +25,9 @@ to expect the registered types.</p>
                 <code>vector&lt;<a class='link' href='#EventType'>EventType</a>&gt;[9]</code>
             </td>
         </tr><tr>
-            <td><code>server_end</code></td>
+            <td><code>stream</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#EventStreamSync'>EventStreamSync</a>&gt;</code>
+                <code><a class='link' href='#EventStream'>EventStream</a></code>
             </td>
         </tr></table>
 
@@ -53,24 +53,16 @@ EventSourceSync.  This method is idempotent.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## EventStreamSync {#EventStreamSync}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#121)*
+## EventStream {#EventStream}
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#122)*
 
-<p>Receives events for registered events in component manager.</p>
+<p>Listener for events on the component hierarchy. The server won't wait for the client
+to handle the request before sending more events.</p>
 
-### Next {#Next}
+### OnEvent {#OnEvent}
 
-<p>Blocks until the next event is dispatched.</p>
-<p>Note: The component manager is blocked after this call and will not be
-allowed to proceed until resumed explicitly via the Handler.</p>
 
 #### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -80,8 +72,10 @@ allowed to proceed until resumed explicitly via the Handler.</p>
             </td>
         </tr></table>
 
+
+
 ## Handler {#Handler}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#130)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#127)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -101,7 +95,7 @@ allowed to proceed until resumed explicitly via the Handler.</p>
     </table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#137)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#134)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
@@ -160,7 +154,7 @@ Replacing the existing provider sets up Client &lt;---&gt; Interposer</p>
     </table>
 
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#157)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#154)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -198,7 +192,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#20)*
 
-<p>These EventTypes are used for the Breakpoints protocol.
+<p>These EventTypes are used for the EventStream protocol.
 They are FIDL versions of the EventType enum in hooks.rs and have
 the same meaning.</p>
 
@@ -355,7 +349,7 @@ For a runner capability, this is the name.</p>
 
 *Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#93)*
 
-<p>Contains all information about a single event of a breakpoint</p>
+<p>Contains all information about a single event</p>
 
 
 <table>
