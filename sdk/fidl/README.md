@@ -162,6 +162,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.runner/index">fuchsia.component.runner</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.data/index">fuchsia.data</a></td>
     <td></td>
 </tr>
