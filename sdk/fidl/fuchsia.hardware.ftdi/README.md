@@ -1,0 +1,126 @@
+[TOC]
+
+# fuchsia.hardware.ftdi
+
+
+## **PROTOCOLS**
+
+## Device {#Device}
+*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl#28)*
+
+
+### CreateI2C {#CreateI2C}
+
+<p>Create an I2c bus on the FTDI device with a given <code>layout</code> and
+with <code>device</code> attached to it.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layout</code></td>
+            <td>
+                <code><a class='link' href='#I2cBusLayout'>I2cBusLayout</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#I2cDevice'>I2cDevice</a></code>
+            </td>
+        </tr></table>
+
+
+
+
+
+## **STRUCTS**
+
+### I2cDevice {#I2cDevice}
+*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl#10)*
+
+<p>Each one of these represents an I2cDevice that will exist
+on the newly created bus. The I2C bus will try and bind
+a driver on the bus with the given VID, PID, DID.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>pid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>did</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### I2cBusLayout {#I2cBusLayout}
+*Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl#19)*
+
+<p>This represents the data necessary for the FTDI device
+to create an I2C bus.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>scl</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>sda_out</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The FTDI needs two pins to be able to drive input and output for
+SDA. Please specify the two pins here. They <em>must</em> be physically
+tied together on the board with a jumper wire.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>sda_in</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
