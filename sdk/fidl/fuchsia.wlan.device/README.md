@@ -463,23 +463,23 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>DSSS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CCK</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>OFDM</code></td>
+            <td><code>CCK</code></td>
             <td><code>2</code></td>
             <td></td>
         </tr><tr>
-            <td><code>HT</code></td>
+            <td><code>OFDM</code></td>
             <td><code>3</code></td>
             <td></td>
         </tr><tr>
-            <td><code>VHT</code></td>
+            <td><code>HT</code></td>
             <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VHT</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
@@ -493,15 +493,15 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>CLIENT</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>AP</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>MESH</code></td>
+            <td><code>AP</code></td>
             <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MESH</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr></table>
 
@@ -515,23 +515,23 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>SHORT_PREAMBLE</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SPECTRUM_MGMT</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>SHORT_SLOT_TIME</code></td>
+            <td><code>SPECTRUM_MGMT</code></td>
             <td><code>2</code></td>
             <td></td>
         </tr><tr>
-            <td><code>RADIO_MSMT</code></td>
+            <td><code>SHORT_SLOT_TIME</code></td>
             <td><code>3</code></td>
             <td></td>
         </tr><tr>
-            <td><code>SIMULTANEOUS_CLIENT_AP</code></td>
+            <td><code>RADIO_MSMT</code></td>
             <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SIMULTANEOUS_CLIENT_AP</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
