@@ -92,7 +92,7 @@ created by the <code>ElementManager</code>.</p>
 
 ### GetAnnotations {#GetAnnotations}
 
-<p>Returns the current <code>annotations</code> for the controlled element.</p>
+<p>Returns the current <code>Annotations</code> for the controlled element.</p>
 
 #### Request
 <table>
@@ -104,9 +104,9 @@ created by the <code>ElementManager</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>annotations</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Annotations'>Annotations</a></code>
+                <code><a class='link' href='#ElementController_GetAnnotations_Result'>ElementController_GetAnnotations_Result</a></code>
             </td>
         </tr></table>
 
@@ -258,7 +258,7 @@ be destroyed.</p>
 ## **STRUCTS**
 
 ### Annotation {#Annotation}
-*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#39)*
+*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#22)*
 
 <p>An annotation defined dynamically by key/value pair.</p>
 <p>The <code>Key</code>, <code>Value</code> type, and legal values are not enforced by the Session Framework. Cooperating
@@ -270,7 +270,7 @@ own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>key</code></td>
             <td>
-                <code><a class='link' href='#Key'>Key</a></code>
+                <code>string</code>
             </td>
             <td><p>An identfier for this annotation.</p>
 </td>
@@ -304,8 +304,24 @@ own conventions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### ElementController_GetAnnotations_Response {#ElementController_GetAnnotations_Response}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### AdditionalCapabilities {#AdditionalCapabilities}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#97)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#87)*
 
 <p>Provides a list of capabilities to be offered to a proposed element, and a Directory from which
 another component can connect to the implementations of those capabilities.</p>
@@ -345,6 +361,34 @@ example, &quot;/svc/fuchsia.util.SomeService&quot;).</p>
 
 ## **ENUMS**
 
+### AnnotationError {#AnnotationError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#31)*
+
+<p>Error returned from calls to SetAnnotations() or GetAnnotations().</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>REJECTED</code></td>
+            <td><code>1</code></td>
+            <td><p>The session rejected the annotations to add to the controlled element.
+Reasons for rejection may be due to annotations that violate defined
+type constraints, such as:</p>
+<ul>
+<li>The <code>Value</code> size exceeds the maximum length.</li>
+<li>The total number of annotations on an element exceeds <code>MAX</code></li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>NOT_FOUND</code></td>
+            <td><code>2</code></td>
+            <td><p>The element failed to return the annotations from a call to get_annotations()/
+Reasons for the failure may be due to inability to read buffer bytes.</p>
+</td>
+        </tr></table>
+
 ### ProposeElementError {#ProposeElementError}
 Type: <code>uint32</code>
 
@@ -365,28 +409,6 @@ Type: <code>uint32</code>
             <td><p>The session rejected the proposal to add the element. Reasons may include
 errors with components of the ElementSpec. (See <code>AnnotationError</code> for
 some specific examples.)</p>
-</td>
-        </tr></table>
-
-### AnnotationError {#AnnotationError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#62)*
-
-<p>Error returned from calls to SetAnnotations().</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>REJECTED</code></td>
-            <td><code>1</code></td>
-            <td><p>The session rejected the annotations to add to the controlled element.
-Reasons for rejection may be due to annotations that violate defined
-type constraints, such as:</p>
-<ul>
-<li>The <code>Value</code> size exceeds the maximum length, <code>MAX_TEXT_LENGTH</code> or <code>MAX_BUFFER_BYTES</code></li>
-<li>The total number of annotations on an element exceeds <code>MAX_ANNOTATIONS</code>.</li>
-</ul>
 </td>
         </tr></table>
 
@@ -439,7 +461,7 @@ Type: <code>uint32</code>
 ### Annotations {#Annotations}
 
 
-*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#51)*
+*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#48)*
 
 <p>Contains the annotations applied to an Element.</p>
 
@@ -450,7 +472,7 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><code>custom_annotations</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[100]</code>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;</code>
             </td>
             <td><p>A list of dynamically-defined annotations.</p>
 </td>
@@ -459,7 +481,7 @@ Type: <code>uint32</code>
 ### ElementSpec {#ElementSpec}
 
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#72)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#62)*
 
 <p>Describes an Element to be added to a session.</p>
 
@@ -558,17 +580,16 @@ an annotation, the presenter can expect that annotation to be passed back in
 ## **UNIONS**
 
 ### Value {#Value}
-*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#29)*
+*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#12)*
 
 <p>The value of a <a class='link' href='#Entry'>Entry</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
-<p>The size of <code>buffer</code> is limited to <code>MAX_BUFFER_BYTES</code> bytes.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>text</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>string</code>
             </td>
             <td></td>
         </tr><tr>
@@ -617,6 +638,25 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
+### ElementController_GetAnnotations_Result {#ElementController_GetAnnotations_Result}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ElementController_GetAnnotations_Response'>ElementController_GetAnnotations_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Launcher_LaunchSession_Result {#Launcher_LaunchSession_Result}
 *Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#16)*
 
@@ -642,58 +682,5 @@ an annotation, the presenter can expect that annotation to be passed back in
 
 
 
-## **CONSTANTS**
 
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ANNOTATIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#10">MAX_ANNOTATIONS</a></td>
-            <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum number of annotations per element.</p>
-</td>
-        </tr>
-    <tr id="MAX_KEY_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#13">MAX_KEY_LENGTH</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum length of <a class='link' href='#Key'>Key</a>.</p>
-</td>
-        </tr>
-    <tr id="MAX_TEXT_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#16">MAX_TEXT_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum length of a <a class='link' href='#Value'>Value</a> <code>text</code> field, in characters.</p>
-</td>
-        </tr>
-    <tr id="MAX_BUFFER_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#19">MAX_BUFFER_BYTES</a></td>
-            <td>
-                    <code>102400</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum length of a <a class='link' href='#Value'>Value</a> <code>buffer</code> field, in bytes.</p>
-</td>
-        </tr>
-    
-</table>
-
-
-
-## **TYPE ALIASES**
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Key">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#22">Key</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_KEY_LENGTH'>MAX_KEY_LENGTH</a></code>]</td>
-            <td><p>An identifier for an <a class='link' href='#Annotation'>Annotation</a>.</p>
-</td>
-        </tr></table>
 

@@ -53,6 +53,25 @@
             </td>
         </tr></table>
 
+### IdentifyHost {#IdentifyHost}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#RemoteControl_IdentifyHost_Result'>RemoteControl_IdentifyHost_Result</a></code>
+            </td>
+        </tr></table>
+
 ### RebootDevice {#RebootDevice}
 
 

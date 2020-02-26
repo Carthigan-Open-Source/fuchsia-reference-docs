@@ -257,133 +257,6 @@ the component's resources.</li>
             </td>
         </tr></table>
 
-## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#24)*
-
-<p>An interface for running components.</p>
-<p>This interface is implemented by components that provide an execution
-environment for running particular classes of programs.  For example,
-the Dart virtual machine exposes a service with this interface to run
-Dart programs.</p>
-<p>To specify the runner needed to run your component, set the &quot;runner_url&quot;
-property in your component's manifest.</p>
-<p>Note: The component manager is the only intended direct client of this
-interface.</p>
-
-### Start {#Start}
-
-<p>Starts running a new component instance described by <code>start_info</code>.</p>
-<p>The caller of this method takes responsibility for binding client
-connections and controlling the lifetime of the newly started
-component instance through the requested <code>controller</code>.</p>
-<p>If an error is returned, the runner must ensure that resources
-are cleaned up; the caller will not invoke the <code>controller</code>
-interfaces, for example.</p>
-<p>Errors:</p>
-<ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>resolved_url</code> is not supported by this runner;
-<code>program</code> contains missing or invalid arguments; or a required field
-in <code>start_info</code> (such <code>ns</code>, <code>outgoing_dir</code>, or <code>runtime_dir</code>) was not
-provided.</li>
-<li><code>INSTANCE_CANNOT_START</code>: The runner could not start the component.
-For example, a critical part of the program could not be found or
-loaded, or the referenced binary was invalid for this runner.</li>
-<li><code>NO_SPACE</code>: The component could not be launched due to lack of
-resources.</li>
-<li><code>INTERNAL</code>: An unexpected internal runner error was encountered.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>start_info</code></td>
-            <td>
-                <code><a class='link' href='#ComponentStartInfo'>ComponentStartInfo</a></code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ComponentRunner_Start_Result'>ComponentRunner_Start_Result</a></code>
-            </td>
-        </tr></table>
-
-## ComponentController {#ComponentController}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#111)*
-
-<p>An interface for binding client connections and controlling the lifetime
-of a component instance started using <code>ComponentRunner.Start()</code>.</p>
-<p>When the controlled component instance terminates or becomes inaccessible
-for any reason, the server invokes <code>OnEpitaph()</code> and closes its endpoint
-of the controller interface.</p>
-<p>LIFECYCLE</p>
-<p>A component may exist in one of two states, Started or Stopped. The component
-is Started from time <code>ComponentRunner.Start()</code> is called until the
-ComponentRunner closes the ComponentController handle. The component then
-transitions to Stopped.</p>
-<p><code>Stop()</code> is called to indicate a ComponentRunner should end a component's
-execution. <code>Kill()</code> indicates that a runner must halt a component's
-execution immediately and close the ComponentController's server end. After
-the ComponentController is closed the component manager can tear down the
-namespace it hosts for the stopped component. The component manager may
-call <code>Kill()</code> without first having called <code>Stop()</code>.</p>
-<p>EPITAPH</p>
-<p>This interface uses a FIDL epitaph to indicate that the controller
-component instance has terminated and to describe its final disposition.</p>
-<p>The following epitaph status codes have particular significance:</p>
-<ul>
-<li><code>ZX_OK</code>: The component instance was successfully terminated in response
-to <code>Stop()</code> and its runtime resources have been fully released.</li>
-<li><code>ZX_ERR_UNAVAILABLE</code>: The runner was unable to start the component
-instance.  e.g. The runner could not retrieve the component's assets.</li>
-<li><code>ERR_COMPONENT_DIED</code>: The component instance was started but
-subsequently terminated unexpectedly.</li>
-</ul>
-<p>Other status codes (e.g. <code>ZX_ERR_PEER_CLOSED</code>) may indicate a failure
-of the component runner itself.  The component manager may respond to such
-failures by terminating the component runner's job to ensure system
-stability.</p>
-
-### Stop {#Stop}
-
-<p>Requests the runner to stop the controlled component instance.</p>
-<p>After stopping the component instance, the server should report
-an epitaph then close its endpoint of the controller interface.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Kill {#Kill}
-
-<p>Stop this component immediately. This ComponentRunner must immediately
-kill the component instance, set an epitaph set on the channel, and
-close the channel. After the channel closes, the component instance will
-be considered by the component manager to be Stopped and the component's
-namespace will be torn down.</p>
-<p>Kill() may have been preceeded by Stop(), but that is not guaranteed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## SystemController {#SystemController}
 *Defined in [fuchsia.sys2/system_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/system_controller.fidl#10)*
 
@@ -754,55 +627,6 @@ a component declaration. Optional.</p>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
 *Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#77)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ComponentNamespace {#ComponentNamespace}
-*Defined in [fuchsia.sys2/component_namespace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_namespace.fidl#21)*
-
-<p>A namespace specifies the set of directories that a component instance
-receives at start-up.  Each component instance's namespace is tailored
-to provide access to a set of files and services that are appropriate
-to that component instance's role in the system (its sandbox).</p>
-<p>By convention, a component's namespace typically contains some or all
-of the following directories:</p>
-<ul>
-<li>&quot;/svc&quot;: A directory containing services that the component requested
-to use via its &quot;import&quot; declarations.</li>
-<li>&quot;/pkg&quot;: A directory containing the component's package, including its
-binaries, libraries, and other assets.</li>
-</ul>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>paths</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The mount point for each of the directories below, each including a
-leading slash.  For example, [&quot;/pkg&quot;, &quot;/svc&quot;, &quot;/config/data&quot;].</p>
-<p>Each mount point must be unique and non-overlapping.
-For example, [&quot;/foo&quot;, &quot;/foo/bar&quot;] is invalid.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>directories</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-            <td><p>The directories mounted at each path in the namespace.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ComponentRunner_Start_Response {#ComponentRunner_Start_Response}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
 
 
 
@@ -2173,62 +1997,9 @@ namespace at runtime.</p>
 In that case, it is the runner's responsibility to load the component's
 resource from the <code>resolved_url</code>.  This mechanism is used for web
 applications.</p>
-</td>
-        </tr></table>
-
-### ComponentStartInfo {#ComponentStartInfo}
-
-
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#51)*
-
-<p>Parameters for starting a new component instance.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>resolved_url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The resolved URL of the component.
-This is the canonical URL obtained by the component resolver after
-following redirects and resolving relative paths.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>program</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.data/'>fuchsia.data</a>/<a class='link' href='../fuchsia.data/#Dictionary'>Dictionary</a></code>
-            </td>
-            <td><p>The component's program declaration.
-This information originates from <code>ComponentDecl.program</code>.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>ns</code></td>
-            <td>
-                <code><a class='link' href='#ComponentNamespace'>ComponentNamespace</a></code>
-            </td>
-            <td><p>The namespace to provide to the component instance.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>outgoing_dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-            <td><p>The directory this component serves.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>runtime_dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-            <td><p>The directory served by the runner to present runtime information about
-the component.</p>
+<p>Most runners, including but not limited to the builtin ELF runner,
+require the package's directory connection to have OPEN_RIGHT_EXECUTABLE
+rights in order to run the resolved component.</p>
 </td>
         </tr></table>
 
@@ -2405,25 +2176,6 @@ until it is canceled.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Realm_ListChildren_Response'>Realm_ListChildren_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ComponentRunner_Start_Result {#ComponentRunner_Start_Result}
-*Defined in [fuchsia.sys2/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/runtime/component_runner.fidl#47)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ComponentRunner_Start_Response'>ComponentRunner_Start_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

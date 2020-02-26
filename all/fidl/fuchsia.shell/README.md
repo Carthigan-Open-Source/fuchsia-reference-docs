@@ -6,13 +6,18 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#128)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#135)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
 ### CreateExecutionContext {#CreateExecutionContext}
 
-<p>Creates an execution context.</p>
+<p>Creates an execution context. An execution context can be a very small chunk of code.
+For example, with a command line interface for which the user types an instruction and
+then hits enter, each instruction will be in it's own execution context. However, they all
+share the same isolate which stores globals. Each global variable definition in an
+execution context is created at the isolate level (and, therefore, accessible from other
+execution context).</p>
 <ul>
 <li><code>context_id</code> the id for the context. This id is provided by the client which must ensure
 that the id is unique. A context_id can be reused as soon as OnExecutionDone is
@@ -108,6 +113,38 @@ CreateExecutionContext.</li>
         </tr></table>
 
 
+
+### LoadGlobal {#LoadGlobal}
+
+<p>Loads the value of the global variable specified by name.
+This gives the value for the interpreter associated with the connection. The value is
+independent from an execution context. However, if one or several execution contexts are
+running when this method is called, the value of the variable is just a snapshot value (it
+may be modified later by the running code).</p>
+<ul>
+<li><code>name</code> the name of the variable to load.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Value'>Value</a></code>
+            </td>
+        </tr></table>
 
 ### OnError {#OnError}
 
@@ -560,6 +597,27 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#VariableDefinition'>VariableDefinition</a></code>
             </td>
             <td><p>A variable.</p>
+</td>
+        </tr></table>
+
+### Value {#Value}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#126)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>undef</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Value not defined.</p>
+</td>
+        </tr><tr>
+            <td><code>integer_literal</code></td>
+            <td>
+                <code><a class='link' href='#IntegerLiteral'>IntegerLiteral</a></code>
+            </td>
+            <td><p>An integer value.</p>
 </td>
         </tr></table>
 

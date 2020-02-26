@@ -284,6 +284,29 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
+### SetClockDomain {#SetClockDomain}
+
+<p>Set the virtual audio device's clock domain, an int32 provided by the
+clock tree, with special values 0 for the MONOTONIC clock domain and
+-1 for EXTERNAL domains that are not controllable  locally. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, this value is returned by the driver in response
+to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
+to clients by public APIs but is used in AudioCore's clock recovery for
+this device (or more accurately, for this domain).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetFifoDepth {#SetFifoDepth}
 
 <p>Set the virtual audio device's fifo depth, in bytes. This must be called
@@ -980,6 +1003,29 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+
+### SetClockDomain {#SetClockDomain}
+
+<p>Set the virtual audio device's clock domain, an int32 provided by the
+clock tree, with special values 0 for the MONOTONIC clock domain and
+-1 for EXTERNAL domains that are not controllable  locally. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, this value is returned by the driver in response
+to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
+to clients by public APIs but is used in AudioCore's clock recovery for
+this device (or more accurately, for this domain).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
 
 
 
@@ -1682,6 +1728,29 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
+### SetClockDomain {#SetClockDomain}
+
+<p>Set the virtual audio device's clock domain, an int32 provided by the
+clock tree, with special values 0 for the MONOTONIC clock domain and
+-1 for EXTERNAL domains that are not controllable  locally. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, this value is returned by the driver in response
+to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
+to clients by public APIs but is used in AudioCore's clock recovery for
+this device (or more accurately, for this domain).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetFifoDepth {#SetFifoDepth}
 
 <p>Set the virtual audio device's fifo depth, in bytes. This must be called
@@ -2380,6 +2449,29 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+
+### SetClockDomain {#SetClockDomain}
+
+<p>Set the virtual audio device's clock domain, an int32 provided by the
+clock tree, with special values 0 for the MONOTONIC clock domain and
+-1 for EXTERNAL domains that are not controllable  locally. This method
+must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
+device is activated, this value is returned by the driver in response
+to an <code>AUDIO_STREAM_CMD_GET_CLOCK_DOMAIN</code> command. This is not exposed
+to clients by public APIs but is used in AudioCore's clock recovery for
+this device (or more accurately, for this domain).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
 
 
 
