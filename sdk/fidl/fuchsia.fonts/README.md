@@ -537,7 +537,7 @@ Type: <code>uint32</code>
 ### GenericFontFamily {#GenericFontFamily}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.fonts/styles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#82)*
+*Defined in [fuchsia.fonts/styles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#91)*
 
 <p>Generic groups of font families that can serve as fallbacks for a specific family.</p>
 <p>Every font family belongs to some <em>generic</em> font family (see examples below).</p>
@@ -812,7 +812,7 @@ whitespace and capitalization.</p>
 ### Style2 {#Style2}
 
 
-*Defined in [fuchsia.fonts/styles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#56)*
+*Defined in [fuchsia.fonts/styles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#65)*
 
 <p>Style properties that can be used when requesting or describing a type face.</p>
 
@@ -1013,6 +1013,27 @@ matches the requested style exactly.</p>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
+        </tr>
+    <tr id="DEFAULT_WEIGHT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#56">DEFAULT_WEIGHT</a></td>
+            <td>
+                    <code><a class='link' href='#WEIGHT_NORMAL'>WEIGHT_NORMAL</a></code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>Default weight of a typeface when none is specified.</p>
+</td>
+        </tr>
+    <tr id="DEFAULT_SLANT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#59">DEFAULT_SLANT</a></td>
+            
+            <td><p>Default slant of a typeface when none is specified.</p>
+</td>
+        </tr>
+    <tr id="DEFAULT_WIDTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/styles.fidl#62">DEFAULT_WIDTH</a></td>
+            
+            <td><p>Default width of a typeface when none is specified.</p>
+</td>
         </tr>
     
 </table>
