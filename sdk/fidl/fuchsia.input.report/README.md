@@ -655,7 +655,7 @@ Output information typically represents device output to the user
 ### KeyboardInputDescriptor {#KeyboardInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#17)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#18)*
 
 <p>Describes the format of the input report that will be sent from the keyboard
 to the device.</p>
@@ -669,6 +669,15 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a>&gt;[256]</code>
             </td>
+            <td><p>The list of keys that this keyboard contains.
+Deprecated: in process of migration to input3.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>keys3</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
+            </td>
             <td><p>The list of keys that this keyboard contains.</p>
 </td>
         </tr></table>
@@ -676,7 +685,7 @@ to the device.</p>
 ### KeyboardOutputDescriptor {#KeyboardOutputDescriptor}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#23)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#28)*
 
 <p>Describes the format of the output report that can be sent to the keyboard..</p>
 
@@ -696,7 +705,7 @@ to the device.</p>
 ### KeyboardDescriptor {#KeyboardDescriptor}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#29)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#34)*
 
 <p>The capabilities of a keyboard device.</p>
 
@@ -722,7 +731,7 @@ to the device.</p>
 ### KeyboardInputReport {#KeyboardInputReport}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#35)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#40)*
 
 <p>A single report created by a keyboard device.</p>
 
@@ -735,6 +744,15 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a>&gt;[15]</code>
             </td>
+            <td><p>The list of keys that are currently pressed down.
+Deprecated: in process of migration to input3.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>pressed_keys3</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[15]</code>
+            </td>
             <td><p>The list of keys that are currently pressed down.</p>
 </td>
         </tr></table>
@@ -742,7 +760,7 @@ to the device.</p>
 ### KeyboardOutputReport {#KeyboardOutputReport}
 
 
-*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#41)*
+*Defined in [fuchsia.input.report/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#50)*
 
 <p>A single report containing output information for a keyboard.</p>
 
@@ -1308,7 +1326,7 @@ if we ever see a device with more objects than can be represented.</p>
             <td></td>
         </tr>
     <tr id="KEYBOARD_MAX_NUM_KEYS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#11">KEYBOARD_MAX_NUM_KEYS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#12">KEYBOARD_MAX_NUM_KEYS</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1318,7 +1336,7 @@ if we ever see keyboards with more objects than can be represented.</p>
 </td>
         </tr>
     <tr id="KEYBOARD_MAX_NUM_LEDS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#12">KEYBOARD_MAX_NUM_LEDS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#13">KEYBOARD_MAX_NUM_LEDS</a></td>
             <td>
                     <code>10</code>
                 </td>
@@ -1326,7 +1344,7 @@ if we ever see keyboards with more objects than can be represented.</p>
             <td></td>
         </tr>
     <tr id="KEYBOARD_MAX_PRESSED_KEYS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#13">KEYBOARD_MAX_PRESSED_KEYS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#14">KEYBOARD_MAX_PRESSED_KEYS</a></td>
             <td>
                     <code>15</code>
                 </td>
