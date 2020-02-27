@@ -5,10 +5,10 @@
 
 ## **PROTOCOLS**
 
-## TestCaseListener {#TestCaseListener}
+## CaseListener {#CaseListener}
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#60)*
 
-<p>Listens to updates from test case run.</p>
+<p>Listens to updates from an individual test case run.</p>
 
 ### Finished {#Finished}
 
@@ -27,7 +27,7 @@ available.</p>
 
 
 
-## TestListener {#TestListener}
+## RunListener {#RunListener}
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#67)*
 
 <p>Listens to updates from test runs.</p>
@@ -52,19 +52,20 @@ available.</p>
         </tr><tr>
             <td><code>listener</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#TestCaseListener'>TestCaseListener</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#CaseListener'>CaseListener</a>&gt;</code>
             </td>
         </tr></table>
 
 
 
-## Suite {#Suite}
+## CaseIterator {#CaseIterator}
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#73)*
 
+<p>Iterator for listing available test cases.</p>
 
-### GetTests {#GetTests}
+### GetNext {#GetNext}
 
-<p>Enumerate the test cases available in this test suite.</p>
+<p>Returns the next batch of test cases.</p>
 
 #### Request
 <table>
@@ -81,6 +82,26 @@ available.</p>
                 <code>vector&lt;<a class='link' href='#Case'>Case</a>&gt;</code>
             </td>
         </tr></table>
+
+## Suite {#Suite}
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#79)*
+
+
+### GetTests {#GetTests}
+
+<p>Enumerate the test cases available in this test suite.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#CaseIterator'>CaseIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### Run {#Run}
 
@@ -106,7 +127,7 @@ Closing |test_listener| marks the end of this call.</p>
         </tr><tr>
             <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#TestListener'>TestListener</a></code>
+                <code><a class='link' href='#RunListener'>RunListener</a></code>
             </td>
         </tr></table>
 
