@@ -359,6 +359,9 @@ ModuleContext and an Agent gets it from its AgentContext.</p>
 
 ### ConnectToAgent {#ConnectToAgent}
 
+<p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
+to connect to services provided by agents. See
+/docs/concepts/modular/guide/how_to_write_an_agent_cc.md for an example.</p>
 <p>Used to start an agent in the user scope if it isn't already running, and
 connect to it.</p>
 
@@ -386,6 +389,9 @@ connect to it.</p>
 
 ### ConnectToAgentService {#ConnectToAgentService}
 
+<p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
+to connect to services provided by agents. See
+/docs/concepts/modular/guide/how_to_write_an_agent_cc.md for an example.</p>
 <p>Connects to an agent that provides the given <code>request.service_name</code>, and
 then connects the given <code>request.channel</code> to that service.
 <code>request.agent_controller</code> must be kept alive until the service is no
@@ -3958,7 +3964,7 @@ If parent is dismissed, child is dismissed as well.</p>
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#40)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#48)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 
