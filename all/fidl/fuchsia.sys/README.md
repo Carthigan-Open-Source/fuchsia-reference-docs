@@ -311,7 +311,9 @@ requested, the component instance is killed when the interface is closed.</p>
 
 ### LoadUrl {#LoadUrl}
 
-<p>LoadUrl a package by url.</p>
+<p>Load a package by url.  The returned <code>package</code>'s <code>data</code> VMO handle will
+not have <code>ZX_RIGHT_EXECUTE</code>, but the <code>directory</code> field, if present, will
+have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
 
 #### Request
 <table>

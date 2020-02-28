@@ -178,8 +178,9 @@ with a <code>#!resolve</code> directive.</p>
 <p>Resolves the given <code>name</code> to an <code>executable</code> and an shared library
 loader.</p>
 <p>If present, the <code>executable</code> is suitable for use as the <code>executable</code>
-property of <code>LaunchInfo</code>. If present, the <code>ldsvc</code> is suitable for use as
-the <code>PA_LDSVC_LOADER</code> handle when launching the process.</p>
+property of <code>LaunchInfo</code> -- in particular, it will have <code>ZX_RIGHT_EXECUTE</code>.
+If present, the <code>ldsvc</code> is suitable for use as the <code>PA_LDSVC_LOADER</code>
+handle when launching the process.</p>
 <p>For example, the resolver might locate the given <code>name</code> inside a package
 and return the executable binary from the package as well as a shared
 library loader scoped to that package.</p>

@@ -653,6 +653,8 @@ toc:
   path: /reference/fidl/fuchsia.ui.activity
 - title: fuchsia.ui.activity.control
   path: /reference/fidl/fuchsia.ui.activity.control
+- title: fuchsia.ui.annotation
+  path: /reference/fidl/fuchsia.ui.annotation
 - title: fuchsia.ui.app
   path: /reference/fidl/fuchsia.ui.app
 - title: fuchsia.ui.brightness
