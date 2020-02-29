@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#17)*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#15)*
 
 <p>A Device represents a unique physical camera present in the system. Only one client may connect
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
@@ -146,9 +146,8 @@ clients. When transitioning to the unmuted state, this method returns immediatel
 
 ### ConnectToStream {#ConnectToStream}
 
-<p>Connects to the Stream at the provided stream, using the provided token to negotiate
-buffers. If any clients already exist for this stream, the request is closed with the
-ZX_ERR_ALREADY_BOUND epitaph.</p>
+<p>Connects to the Stream at the provided index. If any clients already exist for this stream,
+the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 
 #### Request
 <table>
@@ -157,11 +156,6 @@ ZX_ERR_ALREADY_BOUND epitaph.</p>
             <td><code>index</code></td>
             <td>
                 <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr><tr>
             <td><code>request</code></td>
@@ -249,8 +243,8 @@ the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 ## Stream {#Stream}
 *Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#13)*
 
-<p>A Stream represents timing, sequencing, and other camera-specific properties that apply to a set
-of buffers.</p>
+<p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
+collection.</p>
 
 ### SetCropRegion {#SetCropRegion}
 
@@ -258,11 +252,9 @@ of buffers.</p>
 represented by (0,0) and the bottom-right of the image represented by (1,1). The resulting
 content is subsequently scaled to fill the output buffer. If the implementation does not
 precisely support the provided value, it will be expanded to the minimum region that covers
-the provided region. If region is set to null, the crop region is unset, which is
-equivalent to specifying a region covering the entire image. Upon initial connection, the
-region is unset. Frames requested after calling this method will return with the new
-region, however previously sent frames may still be in flight using the previous region.
-If the stream does not support crop region, the connection is closed with the
+the provided region. If region is set to null, the crop region is unset, which is equivalent
+to specifying a region covering the entire image. Upon initial connection, the region is
+unset. If the stream does not support crop region, the connection is closed with the
 ZX_ERR_NOT_SUPPORTED epitaph.</p>
 
 #### Request
@@ -301,18 +293,17 @@ the use of the new region. See SetCropRegion for a description of the region par
 
 ### SetResolution {#SetResolution}
 
-<p>Sets the resolution of the stream to the provided index. Frames requested after calling
-this method will return with the new resolution, however previously sent frames may still
-be in flight using the previous resolution. Upon initial connection, the resolution used is
-index 0.</p>
+<p>Sets the resolution of the stream to the provided value. If the implementation does not
+precisely support the provided value, it will be expanded to the minimum resolution that
+exceeds the provided resolution.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>index</code></td>
+            <td><code>coded_size</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
             </td>
         </tr></table>
 
@@ -320,9 +311,9 @@ index 0.</p>
 
 ### WatchResolution {#WatchResolution}
 
-<p>Returns the resolution index if it has changed from a previously returned value, or is
-called by a client for the first time. Frame callbacks received after receiving this
-callback reflect the new resolution.</p>
+<p>Returns the resolution if it has changed from a previously returned value, or is called by
+a client for the first time. Frame callbacks received after receiving this callback reflect
+the new resolution.</p>
 
 #### Request
 <table>
@@ -334,9 +325,52 @@ callback reflect the new resolution.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>index</code></td>
+            <td><code>coded_size</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
+            </td>
+        </tr></table>
+
+### SetBufferCollection {#SetBufferCollection}
+
+<p>If non-null, requests renegotiation of the buffer collection backing this stream, and
+identifies this client as a participant in buffer negotiation. If null, identifies this
+client as a non-participant in buffer negotiation. Upon initial connection, the client is a
+non-participant. After registering as a participant, clients must always have an outstanding
+call to WatchBufferCollection to receive tokens from the server so that they are able to
+respond to current and future renegotiation requests.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
+            </td>
+        </tr></table>
+
+
+
+### WatchBufferCollection {#WatchBufferCollection}
+
+<p>Returns when the server or any buffer negotiation participant (including the current client)
+requires buffer renegotiation, and the current client is registered as a participant. Frame
+callbacks received after receiving this callback apply to the newly negotiated collection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
             </td>
         </tr></table>
 
@@ -344,8 +378,9 @@ callback reflect the new resolution.</p>
 
 <p>Request the next available frame for this stream. Returns when the stream has completed
 populating the buffer and may be read by the client, provided the number of unreleased
-buffers held by the client is less than the count provided in the buffer collection token
-used to connect to this stream.</p>
+buffers held by the client is less than the count provided via the most recently negotiated
+buffer collection token. If a buffer renegotiation is in progress, this call will return
+only after the negotiation is complete and a new collection is available.</p>
 
 #### Request
 <table>
@@ -385,7 +420,7 @@ operations to different coordinated clients.</p>
 ## **STRUCTS**
 
 ### Configuration {#Configuration}
-*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#62)*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#57)*
 
 <p>Describes a distinct configuration for the camera.</p>
 
@@ -403,7 +438,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#54)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#65)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -414,7 +449,8 @@ operations to different coordinated clients.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The buffer index of the associated buffer collection.</p>
+            <td><p>Identifies the buffer used for this frame as an index into the most recently negotiated
+buffer collection.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -422,9 +458,9 @@ operations to different coordinated clients.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>A monotonically increasing counter indicating the number of frames written to buffers
-associated with this stream's buffer collection. Clients can use this to detect dropped
-frames, or generate nominal timestamps using the associated stream's framerate.</p>
+            <td><p>A monotonically increasing counter indicating the number of frames written to this stream's
+most recently negotiated buffer collection. Clients can use this to detect dropped frames
+or generate nominal timestamps using the associated stream's framerate.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -447,35 +483,8 @@ populating the buffer.</p>
         </tr>
 </table>
 
-### Resolution {#Resolution}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#72)*
-
-<p>Properties describing image data in a buffer.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>coded_size</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
-            </td>
-            <td><p>Extents of the image in pixels.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bytes_per_row</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The number of bytes between each row in the image. This may be larger than the value
-implied by the image width.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#83)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#85)*
 
 <p>The frequency at which a Stream produces frames. The value is |numerator| / |denominator|, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -502,7 +511,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#92)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#94)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -513,8 +522,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a></code>
             </td>
-            <td><p>Describes the image format used by a stream. The resolution indicated has the same values
-as the first element of supported_resolutions (below).</p>
+            <td><p>Describes the native image format used by a stream.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -523,16 +531,6 @@ as the first element of supported_resolutions (below).</p>
                 <code><a class='link' href='#FrameRate'>FrameRate</a></code>
             </td>
             <td><p>Describes the framerate used by a stream.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>supported_resolutions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Resolution'>Resolution</a>&gt;[1024]</code>
-            </td>
-            <td><p>Describes the supported resolutions of a stream. Elements are provided in decreasing order
-of total coded pixels (i.e. width * height). All streams will have at least one supported
-resolution, and that resolution will match that specified by image_format.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -592,7 +590,7 @@ resolution, and that resolution will match that specified by image_format.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_IDENTIFIER_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#9">MAX_IDENTIFIER_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#7">MAX_IDENTIFIER_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -600,7 +598,7 @@ resolution, and that resolution will match that specified by image_format.</p>
             <td></td>
         </tr>
     <tr id="MAX_CONFIGURATIONS_PER_CAMERA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#10">MAX_CONFIGURATIONS_PER_CAMERA</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#8">MAX_CONFIGURATIONS_PER_CAMERA</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -608,7 +606,7 @@ resolution, and that resolution will match that specified by image_format.</p>
             <td></td>
         </tr>
     <tr id="MAX_STREAMS_PER_CONFIGURATION">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#11">MAX_STREAMS_PER_CONFIGURATION</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#9">MAX_STREAMS_PER_CONFIGURATION</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -616,7 +614,7 @@ resolution, and that resolution will match that specified by image_format.</p>
             <td></td>
         </tr>
     <tr id="MAX_RESOLUTIONS_PER_STREAM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#12">MAX_RESOLUTIONS_PER_STREAM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#10">MAX_RESOLUTIONS_PER_STREAM</a></td>
             <td>
                     <code>1024</code>
                 </td>
