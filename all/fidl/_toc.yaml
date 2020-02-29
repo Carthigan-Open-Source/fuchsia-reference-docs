@@ -549,6 +549,8 @@ toc:
   path: /reference/fidl/fuchsia.power
 - title: fuchsia.process
   path: /reference/fidl/fuchsia.process
+- title: fuchsia.process.lifecycle
+  path: /reference/fidl/fuchsia.process.lifecycle
 - title: fuchsia.recovery
   path: /reference/fidl/fuchsia.recovery
 - title: fuchsia.recovery.ui

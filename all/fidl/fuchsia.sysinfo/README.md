@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#23)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#24)*
 
 
 ### GetHypervisorResource {#GetHypervisorResource}
@@ -84,6 +84,31 @@
             </td>
         </tr></table>
 
+### GetBootloaderVendor {#GetBootloaderVendor}
+
+<p>Return the bootloader vendor for the platform we are running on.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>vendor</code></td>
+            <td>
+                <code>string[32]?</code>
+            </td>
+        </tr></table>
+
 ### GetInterruptControllerInfo {#GetInterruptControllerInfo}
 
 
@@ -113,7 +138,7 @@
 ## **STRUCTS**
 
 ### InterruptControllerInfo {#InterruptControllerInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#18)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#19)*
 
 
 
@@ -135,7 +160,7 @@
 ### InterruptControllerType {#InterruptControllerType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#11)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#12)*
 
 
 
@@ -171,8 +196,16 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SYSINFO_BOARD_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#9">SYSINFO_BOARD_NAME_LEN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BOARD_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#9">BOARD_NAME_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="BOOTLOADER_VENDOR_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#10">BOOTLOADER_VENDOR_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>

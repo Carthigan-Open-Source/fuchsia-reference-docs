@@ -145,7 +145,7 @@ client.</p>
         </tr><tr>
             <td><code>view_controller_request</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;</code>
+                <code>request&lt;<a class='link' href='#ViewController'>ViewController</a>&gt;?</code>
             </td>
         </tr></table>
 

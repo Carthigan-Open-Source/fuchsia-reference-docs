@@ -1,0 +1,42 @@
+[TOC]
+
+# fuchsia.process.lifecycle
+
+
+## **PROTOCOLS**
+
+## Lifecycle {#Lifecycle}
+*Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl#7)*
+
+
+### Stop {#Stop}
+
+<p>The process must clean up its state in preparation for termination, and
+must close the channel hosting the |Lifecycle| protocol when it is
+ready to be terminated. At the discretion of the system the process may
+be terminated before it closes the |Lifecycle| channel. The process may
+exit when it is ready.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1118,6 +1118,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.process.lifecycle/index">fuchsia.process.lifecycle</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.recovery/index">fuchsia.recovery</a></td>
     <td></td>
 </tr>
