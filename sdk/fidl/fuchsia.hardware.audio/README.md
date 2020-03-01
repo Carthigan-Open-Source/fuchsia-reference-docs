@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/audio.fidl#10)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/audio.fidl#10)*
 
 
 ### GetChannel {#GetChannel}
@@ -30,7 +30,7 @@
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#90)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#90)*
 
 
 ### GetProperties {#GetProperties}
@@ -153,7 +153,7 @@ parameter.</p>
     </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#158)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#158)*
 
 
 ### GetProperties {#GetProperties}
@@ -295,7 +295,7 @@ until the gain state changes from what was most recently reported.</p>
 ## **STRUCTS**
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#113)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#113)*
 
 
 
@@ -318,7 +318,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### RingBufferPositionInfo {#RingBufferPositionInfo}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#72)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#72)*
 
 
 
@@ -345,7 +345,7 @@ position indicated by |position|.</p>
 </table>
 
 ### PcmSupportedFormats {#PcmSupportedFormats}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#43)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#43)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of |number_of_channels| samples
 which have |valid_bits_per_sample| bits of left-justified data within |bytes_per_sample|
@@ -403,7 +403,7 @@ additional bits will be ignored.</p>
 </table>
 
 ### PcmFormat {#PcmFormat}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#71)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#71)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of |number_of_channels| samples
 which have |valid_bits_per_sample| bits of left-justified data within |bytes_per_channel|.
@@ -473,7 +473,7 @@ receiver.</p>
 ### GetVmoError {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#82)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#82)*
 
 
 
@@ -493,7 +493,7 @@ Type: <code>uint32</code>
 ### SampleFormat {#SampleFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#21)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#21)*
 
 
 
@@ -518,7 +518,7 @@ Type: <code>uint8</code>
 ### PlugDetectCapabilities {#PlugDetectCapabilities}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#117)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#117)*
 
 
 
@@ -542,7 +542,7 @@ Type: <code>uint32</code>
 ### RingBufferProperties {#RingBufferProperties}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#15)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#15)*
 
 
 
@@ -624,7 +624,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### SupportedFormats {#SupportedFormats}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#32)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#32)*
 
 
 
@@ -643,7 +643,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### Format {#Format}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#63)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#63)*
 
 
 
@@ -662,7 +662,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### GainState {#GainState}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#96)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#96)*
 
 <p>Gain state requested by the client or returned a current by the driver.</p>
 
@@ -698,7 +698,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### PlugState {#PlugState}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#108)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#108)*
 
 <p>Plug state as returned by the driver.</p>
 
@@ -727,7 +727,7 @@ Must be included.</p>
 ### StreamProperties {#StreamProperties}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#125)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#125)*
 
 
 
@@ -821,7 +821,7 @@ effectively continuous range of values. Must be included.</p>
 ## **UNIONS**
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#113)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#113)*
 
 
 <table>
@@ -849,7 +849,7 @@ effectively continuous range of values. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOCK_DOMAIN_MONOTONIC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#12">CLOCK_DOMAIN_MONOTONIC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#12">CLOCK_DOMAIN_MONOTONIC</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -857,7 +857,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="CLOCK_DOMAIN_EXTERNAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#13">CLOCK_DOMAIN_EXTERNAL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#13">CLOCK_DOMAIN_EXTERNAL</a></td>
             <td>
                     <code>4294967295</code>
                 </td>
@@ -865,7 +865,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="UNIQUE_ID_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#11">UNIQUE_ID_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#11">UNIQUE_ID_SIZE</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -873,7 +873,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#12">MAX_UI_STRING_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#12">MAX_UI_STRING_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -881,7 +881,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_CHANNELS_TO_USE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#13">MAX_COUNT_CHANNELS_TO_USE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#13">MAX_COUNT_CHANNELS_TO_USE</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -889,7 +889,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#14">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#14">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -897,7 +897,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_SAMPLE_FORMATS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#15">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#15">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
             <td>
                     <code>3</code>
                 </td>
@@ -905,7 +905,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_RATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#16">MAX_COUNT_SUPPORTED_RATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#16">MAX_COUNT_SUPPORTED_RATES</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -913,7 +913,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#17">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#17">MAX_COUNT_SUPPORTED_BYTES_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -921,7 +921,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#18">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#18">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -929,7 +929,7 @@ effectively continuous range of values. Must be included.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_FORMATS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/stream.fidl#19">MAX_COUNT_FORMATS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#19">MAX_COUNT_FORMATS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -945,7 +945,7 @@ effectively continuous range of values. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="clock_domain">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-audio/ring_buffer.fidl#11">clock_domain</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#11">clock_domain</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
