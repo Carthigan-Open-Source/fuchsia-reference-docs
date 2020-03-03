@@ -239,6 +239,8 @@ toc:
   path: /reference/fidl/fuchsia.kms
 - title: fuchsia.ldsvc
   path: /reference/fidl/fuchsia.ldsvc
+- title: fuchsia.legacymetrics
+  path: /reference/fidl/fuchsia.legacymetrics
 - title: fuchsia.location.namedplace
   path: /reference/fidl/fuchsia.location.namedplace
 - title: fuchsia.logger
