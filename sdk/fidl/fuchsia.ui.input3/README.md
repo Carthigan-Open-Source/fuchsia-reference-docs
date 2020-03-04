@@ -87,7 +87,7 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 ### KeyEventType {#KeyEventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/events.fidl#10)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/events.fidl#11)*
 
 <p>Type of the keyboard key input event.</p>
 
@@ -140,34 +140,6 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Key {#Key}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.input3/keys.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keys.fidl#17)*
-
-<p>A Fuchsia key represents a control that can be pressed or released such as a key or
-a button on a keyboard or another input device.</p>
-<p>Ordinal index for enum elements is derived from the USB HID Usage Tables at the time
-of definition and is a 32 bit unsigned integer representing the USB HID Usage
-where the low 16 bits are the USB HID Usage ID and the high 16 bits are the
-USB HID Usage Page.</p>
-<p>The descriptions for each value in the enum assume a US English keyboard layout.
-Actual behavior varies by layout.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>A</code></td>
-            <td><code>458756</code></td>
-            <td><p>Keyboard a and A</p>
-</td>
-        </tr><tr>
-            <td><code>B</code></td>
-            <td><code>458757</code></td>
-            <td><p>Keyboard b and B</p>
-</td>
-        </tr></table>
-
 
 
 ## **TABLES**
@@ -175,7 +147,7 @@ Actual behavior varies by layout.</p>
 ### KeyEvent {#KeyEvent}
 
 
-*Defined in [fuchsia.ui.input3/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/events.fidl#29)*
+*Defined in [fuchsia.ui.input3/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/events.fidl#30)*
 
 <p>Keyboard event is generated to reflect key input.</p>
 
@@ -202,7 +174,7 @@ Actual behavior varies by layout.</p>
             <td>3</td>
             <td><code>key</code></td>
             <td>
-                <code><a class='link' href='#Key'>Key</a></code>
+                <code><a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a></code>
             </td>
             <td><p>Identifies the key ignoring modifiers, layout, prior key events, etc.</p>
 </td>
