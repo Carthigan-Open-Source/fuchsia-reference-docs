@@ -1758,7 +1758,7 @@ path by which the capability was presented to the component.</p>
 ### UseServiceDecl {#UseServiceDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#25)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#26)*
 
 <p>Declares a service used by a component, which was offered to the component's
 environment.</p>
@@ -1802,7 +1802,7 @@ namespace.</p>
 ### UseProtocolDecl {#UseProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#48)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#49)*
 
 <p>Declares a legacy service used by a component, which was offered to the
 component's environment.</p>
@@ -1845,7 +1845,7 @@ namespace.</p>
 ### UseDirectoryDecl {#UseDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#66)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#67)*
 
 <p>Declares a directory used by a component, which was offered to the
 component's environment.</p>
@@ -1902,7 +1902,7 @@ namespace.</p>
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#90)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#91)*
 
 <p>Declares storage used by a component, which was offered to the component's
 environment.</p>
@@ -1933,7 +1933,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#103)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#104)*
 
 <p>Declares a runner used by a component, which was offered to the component's
 environment.</p>
@@ -1949,6 +1949,34 @@ environment.</p>
             </td>
             <td><p>The name of the runner, as it was presented to this component by the
 realm.</p>
+</td>
+        </tr></table>
+
+### UseEventDecl {#UseEventDecl}
+
+
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#111)*
+
+<p>Declares an event used by a component.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+            </td>
+            <td><p>Name identifying the event which was presented to this component.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+            </td>
+            <td><p>The name which the component will use to refer to this event.</p>
 </td>
         </tr></table>
 
@@ -2450,6 +2478,12 @@ component's environment.</p>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#UseRunnerDecl'>UseRunnerDecl</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#UseEventDecl'>UseEventDecl</a></code>
             </td>
             <td></td>
         </tr></table>
