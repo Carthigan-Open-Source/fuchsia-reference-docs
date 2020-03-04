@@ -376,6 +376,35 @@ given channel otherwise.</p>
 
 
 
+## ActiveSession {#ActiveSession}
+*Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#160)*
+
+<p>A protocol for watching the current active media session on the device.</p>
+<p>The currently active media session is the most recent existing media session
+to announce a &quot;Playing&quot; state on the local device, even if it is now paused.</p>
+
+### WatchActiveSession {#WatchActiveSession}
+
+<p>Watches the active session. The first request will be answered immediately
+with the current active session. Always leave a request hanging to receive
+a reply when the active session changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session</code></td>
+            <td>
+                <code><a class='link' href='#SessionControl'>SessionControl</a>?</code>
+            </td>
+        </tr></table>
+
 ## PlayerControl {#PlayerControl}
 *Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#22)*
 

@@ -1090,41 +1090,6 @@ and should not be exposed outside.</p>
             </td>
         </tr></table>
 
-## ModuleResolver {#ModuleResolver}
-*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#8)*
-
-
-### FindModules {#FindModules}
-
-<p>Finds Modules (contained in Fuchsia packages) that satisfy the constraints
-specified in <code>query</code>. Module resolution is done by matching the requested
-<code>query.action</code> and <code>query.parameter_constraints</code> (with both names and
-types) against actions and constraints specified in module manifests.</p>
-<p>If no results could be found, <code>response.results</code> will be empty.</p>
-<p>For detailed information on the resolution process, see
-docs/modular/module_resolution.md.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>query</code></td>
-            <td>
-                <code><a class='link' href='#FindModulesQuery'>FindModulesQuery</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#FindModulesResponse'>FindModulesResponse</a></code>
-            </td>
-        </tr></table>
-
 ## FocusController {#FocusController}
 *Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#21)*
 
@@ -2865,114 +2830,6 @@ execute specified [action].</p>
         </tr>
 </table>
 
-### FindModulesQuery {#FindModulesQuery}
-*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#30)*
-
-<p>Mirrors the information present in a Intent. Where a Intent is meant to
-interface between Modules and the Framework, this structure is specific to
-the interface between the Framework and the ModuleResolver.</p>
-<p>In that role, it has references to structures and concepts that are only
-visible within the abstraction layer of the Framework.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>handler</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>The handler is a module URL; if the handler is specified, the search for
-(action, parameter_constraints) is scoped within the specified handler.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>parameter_constraints</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FindModulesParameterConstraint'>FindModulesParameterConstraint</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FindModulesParameterConstraint {#FindModulesParameterConstraint}
-*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#38)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>param_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>param_types</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FindModulesResponse {#FindModulesResponse}
-*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#51)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#FindModulesStatus'>FindModulesStatus</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>results</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FindModulesResult'>FindModulesResult</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FindModulesResult {#FindModulesResult}
-*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#56)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>module_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The ID of the Module. For now, this is the URL of the Module binary.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>manifest</code></td>
-            <td>
-                <code><a class='link' href='#ModuleManifest'>ModuleManifest</a>?</code>
-            </td>
-            <td><p>The Module's manifest file (see docs/manifests/module.md).</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FocusInfo {#FocusInfo}
 *Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#62)*
 
@@ -3738,27 +3595,6 @@ to be expected.</p>
             <td><code>5</code></td>
             <td><p>Connection to the Module instance was closed without Stop() request. No
 further transitions are to be expected.</p>
-</td>
-        </tr></table>
-
-### FindModulesStatus {#FindModulesStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.modular/module_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module_resolver/module_resolver.fidl#43)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td><p>A search was successfully conducted.</p>
-</td>
-        </tr><tr>
-            <td><code>UNKNOWN_HANDLER</code></td>
-            <td><code>1</code></td>
-            <td><p><code>FindModulesQuery.handler</code> was specified but the resolver doesn't know
-about it.</p>
 </td>
         </tr></table>
 

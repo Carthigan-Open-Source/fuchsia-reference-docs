@@ -58,8 +58,19 @@ available.</p>
 
 
 
+### OnFinished {#OnFinished}
+
+<p>Indicates that the last test case that started has finished, and no more test cases will start.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#73)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#76)*
 
 <p>Iterator for listing available test cases.</p>
 
@@ -84,7 +95,7 @@ available.</p>
         </tr></table>
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#79)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#82)*
 
 
 ### GetTests {#GetTests}

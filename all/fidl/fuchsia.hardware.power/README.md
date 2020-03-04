@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#59)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#59)*
 
 
 ### GetPowerInfo {#GetPowerInfo}
@@ -86,7 +86,7 @@
 ## **STRUCTS**
 
 ### SourceInfo {#SourceInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#18)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#18)*
 
 
 
@@ -109,7 +109,7 @@
 </table>
 
 ### BatteryInfo {#BatteryInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#30)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#30)*
 
 
 
@@ -201,7 +201,7 @@
 ### PowerType {#PowerType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#8)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#8)*
 
 
 
@@ -219,7 +219,7 @@ Type: <code>uint8</code>
 ### BatteryUnit {#BatteryUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#23)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#23)*
 
 
 
@@ -248,7 +248,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="POWER_STATE_ONLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#13">POWER_STATE_ONLINE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#13">POWER_STATE_ONLINE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -256,7 +256,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_DISCHARGING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#14">POWER_STATE_DISCHARGING</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#14">POWER_STATE_DISCHARGING</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -264,7 +264,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_CHARGING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#15">POWER_STATE_CHARGING</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#15">POWER_STATE_CHARGING</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -272,7 +272,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="POWER_STATE_CRITICAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power/power.fidl#16">POWER_STATE_CRITICAL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#16">POWER_STATE_CRITICAL</a></td>
             <td>
                     <code>8</code>
                 </td>

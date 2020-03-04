@@ -439,6 +439,8 @@ toc:
   path: /reference/fidl/fuchsia.ledger.syncabletest
 - title: fuchsia.ledger.testing
   path: /reference/fidl/fuchsia.ledger.testing
+- title: fuchsia.legacymetrics
+  path: /reference/fidl/fuchsia.legacymetrics
 - title: fuchsia.location.namedplace
   path: /reference/fidl/fuchsia.location.namedplace
 - title: fuchsia.logger

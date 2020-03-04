@@ -732,7 +732,7 @@ remove any prior forced content dimensions.</p>
 
 ### SetPermissionState {#SetPermissionState}
 
-<p>Sets permission state for the specified <code>permission</code> and <code>web_origin</code>. By default all
+<p>Sets the permission state for the specified <code>permission</code> and <code>web_origin</code>. By default, all
 permissions are denied.</p>
 
 #### Request

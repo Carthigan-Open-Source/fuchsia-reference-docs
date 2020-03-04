@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#135)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#130)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
@@ -140,9 +140,9 @@ may be modified later by the running code).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>value</code></td>
+            <td><code>nodes</code></td>
             <td>
-                <code><a class='link' href='#Value'>Value</a></code>
+                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -369,7 +369,7 @@ There is no negative zero. That means that, for zero, negative should be false.<
 </table>
 
 ### NodeDefinition {#NodeDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#105)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#107)*
 
 <p>Define a node which has to be inserted in the AST. The node will stay pending until it is used
 by another node.</p>
@@ -598,26 +598,12 @@ Type: <code>uint32</code>
             </td>
             <td><p>A variable.</p>
 </td>
-        </tr></table>
-
-### Value {#Value}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#126)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>undef</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Value not defined.</p>
-</td>
         </tr><tr>
-            <td><code>integer_literal</code></td>
+            <td><code>string_literal</code></td>
             <td>
-                <code><a class='link' href='#IntegerLiteral'>IntegerLiteral</a></code>
+                <code>string</code>
             </td>
-            <td><p>An integer value.</p>
+            <td><p>A string value.</p>
 </td>
         </tr></table>
 
