@@ -69,7 +69,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
 ### HistogramType {#HistogramType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.legacymetrics/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/event.fidl#55)*
+*Defined in [fuchsia.legacymetrics/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/event.fidl#56)*
 
 <p>See Chromium Histogram documentation for more info:
 https://cs.chromium.org/chromium/src/base/metrics/histogram.h</p>
@@ -121,7 +121,7 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>Required timestamp of the event occurence. See TimeTicks in
+            <td><p>Required timestamp of the event occurrence. See TimeTicks in
 https://cs.chromium.org/chromium/src/base/time/time.h</p>
 </td>
         </tr></table>
@@ -151,7 +151,8 @@ https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/histogra
             <td>
                 <code><a class='link' href='#HistogramType'>HistogramType</a></code>
             </td>
-            <td><p>Describes the structure of the histogram. Defaults to EXPONENTIAL when empty.</p>
+            <td><p>Describes the structure of the histogram. Defaults to EXPONENTIAL when
+empty.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -184,7 +185,7 @@ Required for all histogram types.</p>
 ### ImplementationDefinedEvent {#ImplementationDefinedEvent}
 
 
-*Defined in [fuchsia.legacymetrics/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/event.fidl#68)*
+*Defined in [fuchsia.legacymetrics/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/event.fidl#69)*
 
 <p>A custom event defined by the MetricsRecorder service. Refer to your
 MetricsRecorder implementation for more details on the payload structure.</p>
@@ -201,6 +202,16 @@ MetricsRecorder implementation for more details on the payload structure.</p>
             <td><p>Custom binary payload whose structure is defined by the MetricsRecorder
 implementation. For example, it can represent a custom event protocol
 buffer serialized to its wire format.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Event identifier required if it's not already included in binary |data|.
+This field takes precedence over any equivalent name included in binary
+|data|, if both are provided.</p>
 </td>
         </tr></table>
 
