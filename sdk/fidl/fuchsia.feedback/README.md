@@ -93,6 +93,34 @@ callers might want to block on it before changing the view.</p>
             </td>
         </tr></table>
 
+## DeviceIdProvider {#DeviceIdProvider}
+*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#13)*
+
+<p>Provides the device's feedback ID.</p>
+<p>The feedback ID is a persisted UUID used to group feedback reports. The ID
+is not intended to be used for any reporting purposes other than feedback,
+e.g., not intended to be used for telemetry.</p>
+
+### GetId {#GetId}
+
+<p>Returns the device's feedback ID.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceIdProvider_GetId_Result'>DeviceIdProvider_GetId_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -196,6 +224,22 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
         </tr>
 </table>
 
+### DeviceIdProvider_GetId_Response {#DeviceIdProvider_GetId_Response}
+*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>feedback_id</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -214,6 +258,24 @@ returned in other encodings if need arises.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>PNG</code></td>
             <td><code>0</code></td>
+            <td></td>
+        </tr></table>
+
+### DeviceIdError {#DeviceIdError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#20)*
+
+<p>The DeviceIdError values are returned in the following circumstances:</p>
+<ul>
+<li>NOT_FOUND - a valid feedback id was not found by the server.</li>
+</ul>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NOT_FOUND</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr></table>
 
@@ -444,6 +506,25 @@ could be a ZIP archive bundling a vector of Attachment objects.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DeviceIdProvider_GetId_Result {#DeviceIdProvider_GetId_Result}
+*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceIdProvider_GetId_Response'>DeviceIdProvider_GetId_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#DeviceIdError'>DeviceIdError</a></code>
             </td>
             <td></td>
         </tr></table>
