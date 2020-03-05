@@ -317,6 +317,32 @@ with SetParameter or ResetParameters.</p>
             </td>
         </tr></table>
 
+### ClearLeases {#ClearLeases}
+
+<p>Clears all leases maintained by the Server. On success, ClearLeases will
+take effect immediately. Server administrators should take care when
+calling this method as the DHCP protocol does not provide a mechanism by
+which a Server can notify a client that its lease has been cleared.</p>
+<ul>
+<li>error a zx.status indicating the cause of failure.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_ClearLeases_Result'>Server_ClearLeases_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -432,6 +458,15 @@ with SetParameter or ResetParameters.</p>
 
 ### Server_ResetParameters_Response {#Server_ResetParameters_Response}
 *Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#165)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Server_ClearLeases_Response {#Server_ClearLeases_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#173)*
 
 
 
@@ -1140,6 +1175,25 @@ equivalent to the default lease length.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ResetParameters_Response'>Server_ResetParameters_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Server_ClearLeases_Result {#Server_ClearLeases_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#173)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_ClearLeases_Response'>Server_ClearLeases_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
