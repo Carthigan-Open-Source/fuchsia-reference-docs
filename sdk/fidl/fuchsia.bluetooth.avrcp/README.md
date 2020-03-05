@@ -697,6 +697,31 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
             </td>
         </tr></table>
 
+### SetAddressedPlayer {#SetAddressedPlayer}
+
+<p>Changes the addressed <code>player_id</code> on the target when multiple are supported.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>player_id</code></td>
+            <td>
+                <code><a class='link' href='#AddressedPlayerId'>AddressedPlayerId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TargetHandler_SetAddressedPlayer_Result'>TargetHandler_SetAddressedPlayer_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -972,8 +997,37 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
         </tr>
 </table>
 
+### TargetHandler_SetAddressedPlayer_Response {#TargetHandler_SetAddressedPlayer_Response}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#60)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AddressedPlayerId {#AddressedPlayerId}
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#51)*
+
+<p>The <code>AddressedPlayerId</code> is a unique identifier, assigned by AVRCP, for a media player.
+This ID is only used for AVRCP purposes, and should not be interpreted as an
+identification created, assigned, or used by MediaSession or any other API surfaces.</p>
+<p>Defined in AVRCP 1.6, Section 6.10.2.1.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CustomAttributeValue {#CustomAttributeValue}
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#215)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#224)*
 
 <p>The custom attribute value and its description.</p>
 
@@ -1122,7 +1176,7 @@ Style note: named exactly as they are in Table 6.49 with the &quot;REJECTED_&quo
 ### NotificationEvent {#NotificationEvent}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#53)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#62)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification) and Appendix H.
 Style note: named exactly as they are in the specification with the &quot;EVENT_&quot; prefix.</p>
@@ -1186,7 +1240,7 @@ Style note: named exactly as they are in the specification with the &quot;EVENT_
 ### SystemStatus {#SystemStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#136)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#145)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification).
 Format for <code>EVENT_SYSTEM_STATUS_CHANGED</code>.</p>
@@ -1210,7 +1264,7 @@ Format for <code>EVENT_SYSTEM_STATUS_CHANGED</code>.</p>
 ### PlaybackStatus {#PlaybackStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#144)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#153)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification).
 Format for <code>EVENT_PLAYBACK_STATUS_CHANGED</code>.</p>
@@ -1246,7 +1300,7 @@ Format for <code>EVENT_PLAYBACK_STATUS_CHANGED</code>.</p>
 ### BatteryStatus {#BatteryStatus}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#156)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#165)*
 
 <p>Defined by AVRCP 1.6.2 section 6.7.2 (RegisterNotification).
 Format for <code>EVENT_BATT_STATUS_CHANGED</code>.
@@ -1283,7 +1337,7 @@ Same encoding also defined by 6.5.8 (InformBatteryStatusOfCT).</p>
 ### RepeatStatusMode {#RepeatStatusMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#166)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#175)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1310,7 +1364,7 @@ Type: <code>uint8</code>
 ### ShuffleMode {#ShuffleMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#174)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#183)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1333,7 +1387,7 @@ Type: <code>uint8</code>
 ### ScanMode {#ScanMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#181)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#190)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1356,7 +1410,7 @@ Type: <code>uint8</code>
 ### Equalizer {#Equalizer}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#188)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#197)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1375,7 +1429,7 @@ Type: <code>uint8</code>
 ### PlayerApplicationSettingAttributeId {#PlayerApplicationSettingAttributeId}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#207)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#216)*
 
 <p>0x80 - 0xFF is reserved for custom player application settings.
 Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
@@ -1403,7 +1457,7 @@ Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 ### AvcPanelCommand {#AvcPanelCommand}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#295)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#304)*
 
 <p>Defined by AV\C Panel specification.</p>
 
@@ -1654,7 +1708,7 @@ Type: <code>uint8</code>
 ### Notification {#Notification}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#105)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#114)*
 
 <p>Event data from incoming target notifications.
 Defined by AVRCP 1.6.2 Sec 6.7.2.</p>
@@ -1739,7 +1793,7 @@ Defined by AVRCP 1.6.2 Sec 6.7.2.</p>
 ### CustomPlayerApplicationSetting {#CustomPlayerApplicationSetting}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#222)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#231)*
 
 <p>Specification allowed player application settings.
 Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
@@ -1785,7 +1839,7 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 ### PlayerApplicationSettings {#PlayerApplicationSettings}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#238)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#247)*
 
 <p>Defined by AVRCP 1.6.2 Appendix F (player application settings).</p>
 
@@ -1837,7 +1891,7 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 ### MediaAttributes {#MediaAttributes}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#260)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#269)*
 
 <p>Defined by AVRCP 1.6.2 Appendix E (media attributes).</p>
 
@@ -1905,7 +1959,7 @@ defined in AVRCP 1.6.2 Appendix F.</p>
 ### PlayStatus {#PlayStatus}
 
 
-*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#280)*
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#289)*
 
 <p>Status of currently playing media on the TG.
 Defined by AVRCP 1.6.2 section 6.7.1, Table 6.29.</p>
@@ -2326,6 +2380,25 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
             <td></td>
         </tr></table>
 
+### TargetHandler_SetAddressedPlayer_Result {#TargetHandler_SetAddressedPlayer_Result}
+*Defined in [fuchsia.bluetooth.avrcp/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/target.fidl#60)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TargetHandler_SetAddressedPlayer_Response'>TargetHandler_SetAddressedPlayer_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#TargetAvcError'>TargetAvcError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -2390,7 +2463,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NOTIFICATIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#49">MAX_NOTIFICATIONS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#58">MAX_NOTIFICATIONS</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2401,7 +2474,7 @@ Defined by AVRCP 1.6.2 Appendix H.</p>
 </td>
         </tr>
     <tr id="MAX_CUSTOM_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#195">MAX_CUSTOM_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#204">MAX_CUSTOM_ATTRIBUTES</a></td>
             <td>
                     <code>127</code>
                 </td>
@@ -2411,7 +2484,7 @@ Defined by AVRCP 1.6.2 Appendix F.</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTE_VALUES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#199">MAX_ATTRIBUTE_VALUES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#208">MAX_ATTRIBUTE_VALUES</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -2421,7 +2494,7 @@ Defined by AVRCP 1.6.2 Sec 6.5.2</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#203">MAX_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#212">MAX_ATTRIBUTES</a></td>
             <td>
                     <code>131</code>
                 </td>
@@ -2431,7 +2504,7 @@ defined attributes, <code>PlayerApplicationSettingAttributeId</code>. 4 + 127 = 
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTE_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#257">MAX_ATTRIBUTE_VALUE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#266">MAX_ATTRIBUTE_VALUE_LENGTH</a></td>
             <td>
                     <code>65535</code>
                 </td>
