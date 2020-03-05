@@ -806,6 +806,22 @@ to the device.</p>
             <td><p>The range of relative Y movement.</p>
 </td>
         </tr><tr>
+            <td>6</td>
+            <td><code>position_x</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of the absolute position of X.</p>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>position_y</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>The range of the absolute position of Y.</p>
+</td>
+        </tr><tr>
             <td>3</td>
             <td><code>scroll_v</code></td>
             <td>
@@ -834,7 +850,7 @@ to the device.</p>
 ### MouseDescriptor {#MouseDescriptor}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/mouse.fidl#31)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/mouse.fidl#37)*
 
 <p>The capabilities of a mouse device.</p>
 
@@ -853,7 +869,7 @@ to the device.</p>
 ### MouseInputReport {#MouseInputReport}
 
 
-*Defined in [fuchsia.input.report/mouse.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/mouse.fidl#39)*
+*Defined in [fuchsia.input.report/mouse.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/mouse.fidl#45)*
 
 <p>|MouseReport| gives the relative movement of the mouse and currently
 pressed buttons. Relative means the movement seen between the previous
@@ -878,6 +894,22 @@ converting it to absolute movement.</p>
                 <code>int64</code>
             </td>
             <td><p>Relative Y positional displacement.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>position_x</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>The absolute position of X.</p>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>position_y</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>The absolute position of Y.</p>
 </td>
         </tr><tr>
             <td>3</td>
