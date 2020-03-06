@@ -5,6 +5,32 @@
 
 ## **PROTOCOLS**
 
+## ActivityReporter {#ActivityReporter}
+*Defined in [fuchsia.media/activity_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/activity_reporter.fidl#11)*
+
+<p>A protocol for monitoring the usage activity of the AudioRenderers.</p>
+
+### WatchRenderActivity {#WatchRenderActivity}
+
+<p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
+It returns immediately the first time that it is called.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>active_usages</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a>&gt;[5]</code>
+            </td>
+        </tr></table>
+
 ## Audio {#Audio}
 *Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#8)*
 

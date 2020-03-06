@@ -1685,6 +1685,13 @@ Type: <code>uint32</code>
                 <code>bool</code>
             </td>
             <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>pause</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -1727,7 +1734,7 @@ Structs defined in input_events.fidl.</p>
         </tr></table>
 
 ### InputEvent {#InputEvent}
-*Defined in [fuchsia.ui.input/input_events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_events.fidl#162)*
+*Defined in [fuchsia.ui.input/input_events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_events.fidl#163)*
 
 <p>This union does not include MediaButtonsEvent because it's processed differently.</p>
 

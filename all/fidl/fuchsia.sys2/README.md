@@ -760,7 +760,7 @@ Inherited properties include any fields defined in <code>EnvironmentDecl</code>.
 ### DependencyType {#DependencyType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#23)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#24)*
 
 <p>Describes the type of dependency implied by the capability.</p>
 
@@ -1329,7 +1329,7 @@ framework.</p>
 ### OfferServiceDecl {#OfferServiceDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#38)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#39)*
 
 <p>Declares a service offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1380,7 +1380,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
 ### OfferProtocolDecl {#OfferProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#63)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#64)*
 
 <p>Declares a legacy service offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
@@ -1440,7 +1440,7 @@ point.</p>
 ### OfferDirectoryDecl {#OfferDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#88)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#89)*
 
 <p>Declares a directory offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component
@@ -1515,7 +1515,7 @@ point.</p>
 ### OfferStorageDecl {#OfferStorageDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#120)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#121)*
 
 <p>Declares a storage capability offered by a component to one of its children,
 such as meta storage offered by the component's containing realm or cache
@@ -1554,7 +1554,7 @@ storage offered by the component itself.</p>
 ### OfferRunnerDecl {#OfferRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#135)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#136)*
 
 <p>Declares a runner offered by a component to one of its children, which may
 have been offered by the component's containing realm, the component itself,
@@ -1602,7 +1602,7 @@ or one of its other children.</p>
 ### OfferResolverDecl {#OfferResolverDecl}
 
 
-*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#154)*
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#155)*
 
 <p>Declares a resolver capability offered by a component to one of its children, which
 may have been offered by the component's containing realm, the component itself,
@@ -1644,6 +1644,50 @@ or one of its other children.</p>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
+</td>
+        </tr></table>
+
+### OfferEventDecl {#OfferEventDecl}
+
+
+*Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#172)*
+
+<p>Declares an event offered by a component.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the event. Must be <code>realm</code>.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+            </td>
+            <td><p>Name of the event being offered.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>target</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>Reference to the target of the event. Must be <code>child</code> or <code>collection</code>.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+            </td>
+            <td><p>Name under which the event is being offered.</p>
 </td>
         </tr></table>
 
@@ -1758,7 +1802,7 @@ path by which the capability was presented to the component.</p>
 ### UseServiceDecl {#UseServiceDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#25)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#26)*
 
 <p>Declares a service used by a component, which was offered to the component's
 environment.</p>
@@ -1802,7 +1846,7 @@ namespace.</p>
 ### UseProtocolDecl {#UseProtocolDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#48)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#49)*
 
 <p>Declares a legacy service used by a component, which was offered to the
 component's environment.</p>
@@ -1845,7 +1889,7 @@ namespace.</p>
 ### UseDirectoryDecl {#UseDirectoryDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#66)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#67)*
 
 <p>Declares a directory used by a component, which was offered to the
 component's environment.</p>
@@ -1902,7 +1946,7 @@ namespace.</p>
 ### UseStorageDecl {#UseStorageDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#90)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#91)*
 
 <p>Declares storage used by a component, which was offered to the component's
 environment.</p>
@@ -1933,7 +1977,7 @@ namespace. Must not be set if <code>type</code> is <code>META</code>.</p>
 ### UseRunnerDecl {#UseRunnerDecl}
 
 
-*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#103)*
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#104)*
 
 <p>Declares a runner used by a component, which was offered to the component's
 environment.</p>
@@ -1949,6 +1993,34 @@ environment.</p>
             </td>
             <td><p>The name of the runner, as it was presented to this component by the
 realm.</p>
+</td>
+        </tr></table>
+
+### UseEventDecl {#UseEventDecl}
+
+
+*Defined in [fuchsia.sys2/use_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/use_decl.fidl#111)*
+
+<p>Declares an event used by a component.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+            </td>
+            <td><p>Name identifying the event which was presented to this component.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+            </td>
+            <td><p>The name which the component will use to refer to this event.</p>
 </td>
         </tr></table>
 
@@ -2368,6 +2440,12 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='#OfferResolverDecl'>OfferResolverDecl</a></code>
             </td>
             <td></td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#OfferEventDecl'>OfferEventDecl</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### Ref {#Ref}
@@ -2450,6 +2528,12 @@ component's environment.</p>
             <td><code>runner</code></td>
             <td>
                 <code><a class='link' href='#UseRunnerDecl'>UseRunnerDecl</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#UseEventDecl'>UseEventDecl</a></code>
             </td>
             <td></td>
         </tr></table>

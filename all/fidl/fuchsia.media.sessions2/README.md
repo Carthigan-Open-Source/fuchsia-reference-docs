@@ -571,7 +571,7 @@ playback mode.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#196)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#220)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -1277,6 +1277,8 @@ The first emission to a new client should be a snapshot.</p>
 local machine; this should be true if this is the device streaming
 from a music service, but false or omitted if this machine is just
 receiving an audio stream to act as a speaker.</p>
+<p>If omitted, the previous value is retained. If no value is ever
+sent, the default is <code>true</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1284,35 +1286,51 @@ receiving an audio stream to act as a speaker.</p>
             <td>
                 <code><a class='link' href='#PlayerStatus'>PlayerStatus</a></code>
             </td>
-            <td></td>
+            <td><p>The status of the player.</p>
+<p>If omitted, the previous status is retained. This must be included
+at least once.</p>
+</td>
         </tr><tr>
             <td>3</td>
             <td><code>metadata</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a></code>
             </td>
-            <td></td>
+            <td><p>The metadata of the playing media.</p>
+<p>If omitted, the previous metadata is retained. Including this at
+least once for each new media is highly recommended.</p>
+</td>
         </tr><tr>
             <td>4</td>
             <td><code>media_images</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;[16]</code>
             </td>
-            <td></td>
+            <td><p>The images associated with the playing media.</p>
+<p>If omitted, the previous media images are retained. Send an empty
+vector to clear media images.</p>
+</td>
         </tr><tr>
             <td>5</td>
             <td><code>player_capabilities</code></td>
             <td>
                 <code><a class='link' href='#PlayerCapabilities'>PlayerCapabilities</a></code>
             </td>
-            <td></td>
+            <td><p>The capabilities of the player.</p>
+<p>If omitted, the previous capabilities are retained. This must be
+sent at least once.</p>
+</td>
         </tr><tr>
             <td>6</td>
             <td><code>interruption_behavior</code></td>
             <td>
                 <code><a class='link' href='#InterruptionBehavior'>InterruptionBehavior</a></code>
             </td>
-            <td></td>
+            <td><p>The behavior the player would like to engage in when interrupted
+by something, such as an alarm.</p>
+<p>If omitted, the previous behavior is retained. If no value is ever
+sent, the default is <code>NONE</code>.</p>
+</td>
         </tr></table>
 
 ### PlayerRegistration {#PlayerRegistration}

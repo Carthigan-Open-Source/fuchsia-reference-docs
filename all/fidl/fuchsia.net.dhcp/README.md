@@ -135,10 +135,11 @@ value in case new errors are returned in the future.</p>
 
 ### SetOption {#SetOption}
 
-<p>Sets the Option to the argument. Each SetOption call is treated as its own atomic
-transaction. On success, a SetOption will take effect immediately.</p>
+<p>Sets the Option to the argument. On success, a SetOption will take
+effect immediately.</p>
 <ul>
-<li>request <code>value</code> an Option whose value will be set to the value of this argument.</li>
+<li>request <code>value</code> an Option whose value will be set to the value of this
+argument.</li>
 </ul>
 <ul>
 <li>error a zx.status indicating the cause of failure.</li>
@@ -167,10 +168,15 @@ transaction. On success, a SetOption will take effect immediately.</p>
 
 ### SetParameter {#SetParameter}
 
-<p>Sets the Parameter to the argument. Each SetParameter call is treated as its own atomic
-transaction. On success, a SetParameter will take effect immediately.</p>
+<p>Sets the Parameter to the argument. On success, the new parameter value
+can be queried by GetParameter or ListParameter immediately. However,
+the server may require a restart in order for the new Parameter value to
+take effect. To ensure expected operation, administrators should restart
+the server after mutating its parameters with SetParameter or
+ResetParameters.</p>
 <ul>
-<li>request <code>value</code> a Parameter whose value will be set to the value of this argument.</li>
+<li>request <code>value</code> a Parameter whose value will be set to the value of
+this argument.</li>
 </ul>
 <ul>
 <li>error a zx.status indicating the cause of failure.</li>
@@ -199,14 +205,14 @@ transaction. On success, a SetParameter will take effect immediately.</p>
 
 ### ListOptions {#ListOptions}
 
-<p>Lists all DHCP options for which the Server has a value. Any option which does
-not have a value will be omitted from the returned list. ListOptions provides administrators
-a means to print a server's configuration as opposed to querying the value of a single
-Option.</p>
+<p>Lists all DHCP options for which the Server has a value. Any option
+which does not have a value will be omitted from the returned list.
+ListOptions provides administrators a means to print a server's
+configuration as opposed to querying the value of a single Option.</p>
 <ul>
-<li>response <code>options</code> a vector containing all of the options for which the Server has a
-value. Bounded to 256 as options are identified by a 1 octet code and 256 is the maximum
-number of such codes.</li>
+<li>response <code>options</code> a vector containing all of the options for which
+the Server has a value. Bounded to 256 as options are identified by a 1
+octet code and 256 is the maximum number of such codes.</li>
 </ul>
 <ul>
 <li>error a zx.status indicating the cause of failure.</li>
@@ -230,12 +236,14 @@ number of such codes.</li>
 
 ### ListParameters {#ListParameters}
 
-<p>Lists all DHCP server parameters. ListParameters provides administrators a means to print a
-server's configuration as opposed to querying the value of a single Parameter.</p>
+<p>Lists all DHCP server parameters. ListParameters provides administrators
+a means to print a server's configuration as opposed to querying the
+value of a single Parameter.</p>
 <ul>
-<li>response <code>parameter</code> a vector containing the values of all of the Server's parameters.
-Bounded to 256 to provide a generous upper limit on the number of server parameters while
-being of the same size as ListOptions.</li>
+<li>response <code>parameter</code> a vector containing the values of all of the
+Server's parameters. Bounded to 256 to provide a generous upper limit
+on the number of server parameters while being of the same size as
+ListOptions.</li>
 </ul>
 <ul>
 <li>error a zx.status indicating the cause of failure.</li>
@@ -254,6 +262,84 @@ being of the same size as ListOptions.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Server_ListParameters_Result'>Server_ListParameters_Result</a></code>
+            </td>
+        </tr></table>
+
+### ResetOptions {#ResetOptions}
+
+<p>Resets all DHCP options to have no value. On success, ResetOptions will
+take effect immediately.</p>
+<ul>
+<li>error a zx.status indicating the cause of failure.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_ResetOptions_Result'>Server_ResetOptions_Result</a></code>
+            </td>
+        </tr></table>
+
+### ResetParameters {#ResetParameters}
+
+<p>Resets all DHCP server parameters to their default value. On success,
+the reset parameter values can be queried immediately with GetParameter
+or ListParameters. However, the server must be restarted before all new
+parameter values take effect. To ensure expected operation,
+administrators should restart the server after mutating its parameters
+with SetParameter or ResetParameters.</p>
+<ul>
+<li>error a zx.status indicating the cause of failure.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_ResetParameters_Result'>Server_ResetParameters_Result</a></code>
+            </td>
+        </tr></table>
+
+### ClearLeases {#ClearLeases}
+
+<p>Clears all leases maintained by the Server. On success, ClearLeases will
+take effect immediately. Server administrators should take care when
+calling this method as the DHCP protocol does not provide a mechanism by
+which a Server can notify a client that its lease has been cleared.</p>
+<ul>
+<li>error a zx.status indicating the cause of failure.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_ClearLeases_Result'>Server_ClearLeases_Result</a></code>
             </td>
         </tr></table>
 
@@ -312,7 +398,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_SetOption_Response {#Server_SetOption_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#114)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#115)*
 
 
 
@@ -321,7 +407,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_SetParameter_Response {#Server_SetParameter_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#121)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#127)*
 
 
 
@@ -330,7 +416,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_ListOptions_Response {#Server_ListOptions_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#132)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
 
 
 
@@ -346,7 +432,7 @@ being of the same size as ListOptions.</li>
 </table>
 
 ### Server_ListParameters_Response {#Server_ListParameters_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#141)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#149)*
 
 
 
@@ -359,6 +445,33 @@ being of the same size as ListOptions.</li>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Server_ResetOptions_Response {#Server_ResetOptions_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#155)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Server_ResetParameters_Response {#Server_ResetParameters_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#165)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Server_ClearLeases_Response {#Server_ClearLeases_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#173)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -959,7 +1072,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_SetOption_Result {#Server_SetOption_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#114)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#115)*
 
 
 <table>
@@ -978,7 +1091,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_SetParameter_Result {#Server_SetParameter_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#121)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#127)*
 
 
 <table>
@@ -997,7 +1110,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_ListOptions_Result {#Server_ListOptions_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#132)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
 
 
 <table>
@@ -1016,7 +1129,7 @@ equivalent to the default lease length.</p>
         </tr></table>
 
 ### Server_ListParameters_Result {#Server_ListParameters_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#141)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#149)*
 
 
 <table>
@@ -1024,6 +1137,63 @@ equivalent to the default lease length.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_ListParameters_Response'>Server_ListParameters_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Server_ResetOptions_Result {#Server_ResetOptions_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#155)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_ResetOptions_Response'>Server_ResetOptions_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Server_ResetParameters_Result {#Server_ResetParameters_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#165)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_ResetParameters_Response'>Server_ResetParameters_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Server_ClearLeases_Result {#Server_ClearLeases_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#173)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_ClearLeases_Response'>Server_ClearLeases_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

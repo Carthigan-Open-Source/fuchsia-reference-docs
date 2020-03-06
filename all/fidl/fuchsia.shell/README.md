@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#130)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#170)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
@@ -298,10 +298,52 @@ called. All the results must be concatenated to reconstruct the original text.</
         </tr>
 </table>
 
-### IntegerLiteral {#IntegerLiteral}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#74)*
+### ObjectFieldSchemaDefinition {#ObjectFieldSchemaDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#66)*
 
-<p>Define an integer value.</p>
+<p>A definition of a field of an object.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ShellType'>ShellType</a></code>
+            </td>
+            <td><p>The type of the field.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the field.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ObjectSchemaDefinition {#ObjectSchemaDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#73)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### IntegerLiteral {#IntegerLiteral}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#88)*
+
+<p>Defines an integer value.</p>
 
 
 <table>
@@ -326,10 +368,61 @@ There is no negative zero. That means that, for zero, negative should be false.<
         </tr>
 </table>
 
-### VariableDefinition {#VariableDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#84)*
+### ObjectFieldDefinition {#ObjectFieldDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#97)*
 
-<p>Define a variable.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>object_field_schema</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The schema of this field.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The nodeid containing the value of this field.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ObjectDefinition {#ObjectDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#105)*
+
+<p>Defines an object value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
+            </td>
+            <td><p>A list of nodes of type ObjectField corresponding to the fields of this object
+object.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>object_schema</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VariableDefinition {#VariableDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#114)*
+
+<p>Defines a variable.</p>
 
 
 <table>
@@ -369,9 +462,9 @@ There is no negative zero. That means that, for zero, negative should be false.<
 </table>
 
 ### NodeDefinition {#NodeDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#107)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#147)*
 
-<p>Define a node which has to be inserted in the AST. The node will stay pending until it is used
+<p>Defines a node which has to be inserted in the AST. The node will stay pending until it is used
 by another node.</p>
 
 
@@ -557,7 +650,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### ShellType {#ShellType}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#66)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#78)*
 
 <p>Defines a type used by the shell.</p>
 
@@ -567,7 +660,7 @@ Type: <code>uint32</code>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Undefined type (can be used when the type can be infered).</p>
+            <td><p>Undefined type (can be used when the type can be inferred).</p>
 </td>
         </tr><tr>
             <td><code>builtin_type</code></td>
@@ -576,12 +669,19 @@ Type: <code>uint32</code>
             </td>
             <td><p>A builtin type.</p>
 </td>
+        </tr><tr>
+            <td><code>object_schema</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The NodeId corresponding to an object schema.</p>
+</td>
         </tr></table>
 
 ### Node {#Node}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#96)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#126)*
 
-<p>Define a node (expression, instruction, ...).</p>
+<p>Defines a node (expression, instruction, ...).</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
@@ -599,11 +699,42 @@ Type: <code>uint32</code>
             <td><p>A variable.</p>
 </td>
         </tr><tr>
+            <td><code>object_schema</code></td>
+            <td>
+                <code><a class='link' href='#ObjectSchemaDefinition'>ObjectSchemaDefinition</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>field_schema</code></td>
+            <td>
+                <code><a class='link' href='#ObjectFieldSchemaDefinition'>ObjectFieldSchemaDefinition</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>object</code></td>
+            <td>
+                <code><a class='link' href='#ObjectDefinition'>ObjectDefinition</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>object_field</code></td>
+            <td>
+                <code><a class='link' href='#ObjectFieldDefinition'>ObjectFieldDefinition</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
             <td><code>string_literal</code></td>
             <td>
                 <code>string</code>
             </td>
             <td><p>A string value.</p>
+</td>
+        </tr><tr>
+            <td><code>variable</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The value of a previously defined variable;</p>
 </td>
         </tr></table>
 
