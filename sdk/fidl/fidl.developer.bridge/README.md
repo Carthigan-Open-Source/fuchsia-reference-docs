@@ -116,6 +116,32 @@
             </td>
         </tr></table>
 
+### ListTargets {#ListTargets}
+
+<p>Lists targets by nodename. TODO(awdavies) respond with an actual
+structure here.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
