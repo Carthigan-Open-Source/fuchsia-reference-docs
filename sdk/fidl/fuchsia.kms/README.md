@@ -398,9 +398,9 @@ should close the invalid handles once get <code>KEY_NOT_FOUND</code> error.</p>
 ### GetHardwareDerivedKey {#GetHardwareDerivedKey}
 
 <p>Get a hardware key derived key.</p>
-<p>Get a key derived from hardware root key using | key_info | as info and the trusted app ID
+<p>Get a key derived from hardware root key using <code>key_info</code> as info and the trusted app ID
 as salt. This call is deterministic and always returns the same result if given the same
-| key_info | on the same device and would be different across different devices if they have
+<code>key_info</code> on the same device and would be different across different devices if they have
 different hardware keys.</p>
 
 #### Request

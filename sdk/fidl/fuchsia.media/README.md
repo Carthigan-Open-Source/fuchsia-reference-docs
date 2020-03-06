@@ -1299,11 +1299,11 @@ status to be changed simultaneously.</p>
 renderer is considered operational whenever it has packets queued to be rendered; otherwise it
 is <em>configurable</em>. Once an AudioRenderer enters the operational state, calls to &quot;configuring&quot;
 methods are disallowed and will cause the audio service to disconnect the client's connection.
-The following are considered configuring methods: |AddPayloadBuffer|, |SetPcmStreamType|,
-|SetStreamType|, |SetPtsUnits|, |SetPtsContinuityThreshold|.</p>
+The following are considered configuring methods: <code>AddPayloadBuffer</code>, <code>SetPcmStreamType</code>,
+<code>SetStreamType</code>, <code>SetPtsUnits</code>, <code>SetPtsContinuityThreshold</code>.</p>
 <p>If an AudioRenderer must be reconfigured, the client must ensure that no packets are still
 enqueued when these &quot;configuring&quot; methods are called. Thus it is best practice to call
-|DiscardAllPackets| on the AudioRenderer (and ideally |Stop| before |DiscardAllPackets|), prior
+<code>DiscardAllPackets</code> on the AudioRenderer (and ideally <code>Stop</code> before <code>DiscardAllPackets</code>), prior
 to reconfiguring the renderer.</p>
 
 ### AddPayloadBuffer {#AddPayloadBuffer}
@@ -1563,7 +1563,7 @@ unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
 ### SetUsage {#SetUsage}
 
 <p>Sets the usage of the render stream. This method may not be called after
-|SetPcmStreamType| is called. The default usage is <code>MEDIA</code>.</p>
+<code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
 
 #### Request
 <table>
@@ -1581,9 +1581,9 @@ unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
 
 <p>Sets the type of the stream to be delivered by the client. Using this method implies
 that the stream encoding is <code>AUDIO_ENCODING_LPCM</code>.</p>
-<p>This must be called before |Play| or |PlayNoReply|. After a call to |SetPcmStreamType|,
-the client must then send an |AddPayloadBuffer| request, then the various |StreamSink|
-methods such as |SendPacket|/|SendPacketNoReply|.</p>
+<p>This must be called before <code>Play</code> or <code>PlayNoReply</code>. After a call to <code>SetPcmStreamType</code>,
+the client must then send an <code>AddPayloadBuffer</code> request, then the various <code>StreamSink</code>
+methods such as <code>SendPacket</code>/<code>SendPacketNoReply</code>.</p>
 
 #### Request
 <table>
@@ -1601,9 +1601,9 @@ methods such as |SendPacket|/|SendPacketNoReply|.</p>
 
 <p>Enable or disable notifications about changes to the minimum clock lead
 time (in nanoseconds) for this AudioRenderer. Calling this method with
-'enabled' set to true will trigger an immediate |OnMinLeadTimeChanged|
+'enabled' set to true will trigger an immediate <code>OnMinLeadTimeChanged</code>
 event with the current minimum lead time for the AudioRenderer. If the
-value changes, an |OnMinLeadTimeChanged| event will be raised with the
+value changes, an <code>OnMinLeadTimeChanged</code> event will be raised with the
 new value. This behavior will continue until the user calls
 <code>EnableMinLeadTimeEvents(false)</code>.</p>
 <p>The minimum clock lead time is the amount of time ahead of the reference
@@ -1647,12 +1647,12 @@ need to be skipped in order to present the packet at the scheduled time.</p>
 
 ### GetMinLeadTime {#GetMinLeadTime}
 
-<p>While it is possible to call |GetMinLeadTime| before |SetPcmStreamType|,
+<p>While it is possible to call <code>GetMinLeadTime</code> before <code>SetPcmStreamType</code>,
 there's little reason to do so. This is because lead time is a function
-of format/rate, so lead time will be recalculated after |SetPcmStreamType|.
-If min lead time events are enabled before |SetPcmStreamType| (with
-|EnableMinLeadTimeEvents(true)|), then an event will be generated in
-response to |SetPcmStreamType|.</p>
+of format/rate, so lead time will be recalculated after <code>SetPcmStreamType</code>.
+If min lead time events are enabled before <code>SetPcmStreamType</code> (with
+<code>EnableMinLeadTimeEvents(true)</code>), then an event will be generated in
+response to <code>SetPcmStreamType</code>.</p>
 
 #### Request
 <table>
@@ -1680,8 +1680,8 @@ between the media and reference timelines (i.e., how to translate between
 the domain of presentation timestamps, and the realm of local system
 time).</p>
 <p>Local system time is specified in units of nanoseconds; media_time is
-specified in the units defined by the user in the |SetPtsUnits| function,
-or nanoseconds if |SetPtsUnits| is not called.</p>
+specified in the units defined by the user in the <code>SetPtsUnits</code> function,
+or nanoseconds if <code>SetPtsUnits</code> is not called.</p>
 <p>The act of placing an AudioRenderer into the playback state establishes a
 relationship between 1) the user-defined media (or presentation) timeline
 for this particular AudioRenderer, and 2) the real-world system reference
@@ -1701,7 +1701,7 @@ should be presented next.</p>
 <p>With the corresponding reference_time and media_time values, a user can
 translate arbitrary time values from one timeline into the other. After
 calling <code>SetPtsUnits(pts_per_sec_numerator, pts_per_sec_denominator)</code> and
-given the 'ref_start' and 'media_start' values from |Play|, then for
+given the 'ref_start' and 'media_start' values from <code>Play</code>, then for
 any 'ref_time':</p>
 <p>media_time = ( (ref_time - ref_start) / 1e9
 * (pts_per_sec_numerator / pts_per_sec_denominator) )
@@ -1744,25 +1744,25 @@ specified or not) in the return value of the play call.</p>
 <p>Examples</p>
 <ol>
 <li>
-<p>A user has queued some audio using |SendPacket| and simply wishes them
+<p>A user has queued some audio using <code>SendPacket</code> and simply wishes them
 to start playing as soon as possible. The user may call Play without
 providing explicit timestamps -- <code>Play(NO_TIMESTAMP, NO_TIMESTAMP)</code>.</p>
 </li>
 <li>
-<p>A user has queued some audio using |SendPacket|, and wishes to start
+<p>A user has queued some audio using <code>SendPacket</code>, and wishes to start
 playback at a specified 'reference_time', in sync with some other media
 stream, either initially or after discarding packets. The user would call
 <code>Play(reference_time, NO_TIMESTAMP)</code>.</p>
 </li>
 <li>
-<p>A user has queued some audio using |SendPacket|. The first of these
+<p>A user has queued some audio using <code>SendPacket</code>. The first of these
 packets has a PTS of zero, and the user wishes playback to begin as soon
 as possible, but wishes to skip all of the audio content between PTS 0
 and PTS 'media_time'. The user would call
 <code>Play(NO_TIMESTAMP, media_time)</code>.</p>
 </li>
 <li>
-<p>A user has queued some audio using |SendPacket| and want to present
+<p>A user has queued some audio using <code>SendPacket</code> and want to present
 this media in synch with another player in a different device. The
 coordinator of the group of distributed players sends an explicit
 message to each player telling them to begin presentation of audio at

@@ -46,17 +46,17 @@
 ### Transfer {#Transfer}
 
 <p>Write and read segments of data for a particular I2C device.</p>
-<p>The |segments_is_write| vector specifies the type (write or read) of each segment.
-The |write_segments_data| vector of segments specifies the data to write for each write
-segment. Each segment itself is a vector of uint8s, so |write_segments_data| is a vector of
+<p>The <code>segments_is_write</code> vector specifies the type (write or read) of each segment.
+The <code>write_segments_data</code> vector of segments specifies the data to write for each write
+segment. Each segment itself is a vector of uint8s, so <code>write_segments_data</code> is a vector of
 vectors of uint8s.
-The |read_segments_length| vector specifies the length of the read segments.
-If there is no error, |read_segments_data| returns a vector of segments, with each segment
+The <code>read_segments_length</code> vector specifies the length of the read segments.
+If there is no error, <code>read_segments_data</code> returns a vector of segments, with each segment
 data itself returned in vectors.</p>
 <p>For a simple I2C read, for instance 2 bytes write followed by one byte read,
-|segments_is_write| would be a vector with 2 elements: true, false and
-|write_segments_data| would be a vector with 1 element including the 2 bytes address of the
-read. Upon success |read_segments_data| would return a vector with one element, the byte
+<code>segments_is_write</code> would be a vector with 2 elements: true, false and
+<code>write_segments_data</code> would be a vector with 1 element including the 2 bytes address of the
+read. Upon success <code>read_segments_data</code> would return a vector with one element, the byte
 read.</p>
 
 #### Request

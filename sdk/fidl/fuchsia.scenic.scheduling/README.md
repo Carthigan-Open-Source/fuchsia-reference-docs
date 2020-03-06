@@ -10,7 +10,7 @@
 ### FuturePresentationTimes {#FuturePresentationTimes}
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#37)*
 
-<p>The data type returned in |fuchsia.ui.scenic::RequestPresentationTimes|. See
+<p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
 that method description for more information.</p>
 
 
@@ -54,8 +54,8 @@ OnFramePresented() event.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The time the frame was presented to the user. This value was captured
-after the fact, differentiating it from the |presentation_time|s
-included in |FuturePresentationTimes|.</p>
+after the fact, differentiating it from the <code>presentation_time</code>s
+included in <code>FuturePresentationTimes</code>.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -72,7 +72,7 @@ content of this frame. These are ordered by present submission order.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>The number of times remaining that the client can call |Present2|.</p>
+            <td><p>The number of times remaining that the client can call <code>Present2</code>.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -90,7 +90,7 @@ content of this frame. These are ordered by present submission order.</p>
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#11)*
 
 <p>The times we predict for a future presentation, expressed in nanoseconds in
-the |CLOCK_MONOTONIC| timebase.</p>
+the <code>CLOCK_MONOTONIC</code> timebase.</p>
 
 
 <table>
@@ -104,8 +104,8 @@ the |CLOCK_MONOTONIC| timebase.</p>
             <td><p>The time where Scenic processes all pending updates to its scene graph
 and render a new frame. Clients should aim to have all  commands sent
 and acquire fences reached in order to have their  content be
-presented at the corresponding |presentation_time|. The |latch_point|
-is guaranteed to be less than |presentation_time|.</p>
+presented at the corresponding <code>presentation_time</code>. The <code>latch_point</code>
+is guaranteed to be less than <code>presentation_time</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -113,7 +113,7 @@ is guaranteed to be less than |presentation_time|.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>The time in which the enqueued operations submitted before |latch_point|
+            <td><p>The time in which the enqueued operations submitted before <code>latch_point</code>
 take visible effect. This time is usually but not necessarily vsync.</p>
 </td>
         </tr></table>
@@ -124,7 +124,7 @@ take visible effect. This time is usually but not necessarily vsync.</p>
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#26)*
 
 <p>The times we record for each Present2, expressed in nanoseconds in the
-|CLOCK_MONOTONIC| timebase.</p>
+<code>CLOCK_MONOTONIC</code> timebase.</p>
 
 
 <table>
@@ -144,7 +144,7 @@ take visible effect. This time is usually but not necessarily vsync.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The time Scenic latched the Present2 call to. This is guaranteed to be
-greater than the |present_received_time|.</p>
+greater than the <code>present_received_time</code>.</p>
 </td>
         </tr></table>
 

@@ -17,7 +17,7 @@ of a previously pinned VMO until trusted services can be handed BTI handles.</p>
 <p>Note:</p>
 <ul>
 <li>The VMO must be contiguous.</li>
-<li>|secure_mem| is expected to have a stable physical address that is pinned by some other
+<li><code>secure_mem</code> is expected to have a stable physical address that is pinned by some other
 entity. The protocol implementation should not be expected to keep the VMO pinned.</li>
 <li>The server implementation must not use an IOMMU-backed BTI handle, as the physical
 address of the VMO being pinned must be stable.</li>

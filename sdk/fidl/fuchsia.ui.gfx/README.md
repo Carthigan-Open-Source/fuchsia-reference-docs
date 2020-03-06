@@ -2481,18 +2481,18 @@ using content contributed from many different processes.</p>
 *Defined in [fuchsia.ui.gfx/resources.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/resources.fidl#140)*
 
 <p>Represents the root of a subgraph within a larger scene graph.  Nodes can be
-attached to the |View| as children, and these Nodes will have the |View|s'
+attached to the <code>View</code> as children, and these Nodes will have the <code>View</code>s'
 coordinate transform applied to their own, in addition to being clipped to
-the |View|s' bounding box.
-See |ViewProperties|.</p>
-<p>Each |View| is linked to a paired |ViewHolder| via a shared token pair.</p>
-<p>Usually the |View| and its associated |ViewHolder| exist in separate
+the <code>View</code>s' bounding box.
+See <code>ViewProperties</code>.</p>
+<p>Each <code>View</code> is linked to a paired <code>ViewHolder</code> via a shared token pair.</p>
+<p>Usually the <code>View</code> and its associated <code>ViewHolder</code> exist in separate
 processes.  By combining them, the UI for an entire system can be built
 using content contributed from many different processes.</p>
-<p>Clients self-identify their |View| with a |ViewRef|, which is a stable
+<p>Clients self-identify their <code>View</code> with a <code>ViewRef</code>, which is a stable
 identifier that may be cloned and passed to other components in a
-feed-forward style. It is accompanied by a |ViewRefControl|, which Scenic
-uses to signal |View| destruction across the system; the |ViewRefControl|
+feed-forward style. It is accompanied by a <code>ViewRefControl</code>, which Scenic
+uses to signal <code>View</code> destruction across the system; the <code>ViewRefControl</code>
 must be unique - do not clone it.</p>
 
 
@@ -2509,7 +2509,7 @@ must be unique - do not clone it.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefControl'>ViewRefControl</a></code>
             </td>
-            <td><p>|control_ref.reference| must have full rights (i.e., with signaling).</p>
+            <td><p><code>control_ref.reference</code> must have full rights (i.e., with signaling).</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -2517,7 +2517,7 @@ must be unique - do not clone it.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
-            <td><p>|view_ref.reference| must have basic rights (i.e., no signaling).</p>
+            <td><p><code>view_ref.reference</code> must have basic rights (i.e., no signaling).</p>
 </td>
             <td>No default</td>
         </tr><tr>

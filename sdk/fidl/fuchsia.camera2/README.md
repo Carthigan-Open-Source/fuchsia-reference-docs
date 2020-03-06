@@ -13,11 +13,11 @@
 
 <p>Notifies the client when a camera becomes available.  A number of these events will
 be sent when a client first connects to this protocol.
-|device_id| is used to identify the camera.  The device_id should not change throughout
+<code>device_id</code> is used to identify the camera.  The device_id should not change throughout
 the lifetime of the camera.
-|last_known_camera| is set to true when the Camera Manager has notified the client
+<code>last_known_camera</code> is set to true when the Camera Manager has notified the client
 of all the devices it currently knows about.
-|description| describes the properties of the camera.</p>
+<code>description</code> describes the properties of the camera.</p>
 
 
 
@@ -60,7 +60,7 @@ of all the devices it currently knows about.
 ### OnDeviceMuteChanged {#OnDeviceMuteChanged}
 
 <p>Notifies the client when a camera becomes muted or unmuted.
-|device_id| refers to the device_id from the description of a previous OnDeviceAvailable
+<code>device_id</code> refers to the device_id from the description of a previous OnDeviceAvailable
 call.</p>
 
 
@@ -95,20 +95,20 @@ events will be sent.</p>
 ### ConnectToStream {#ConnectToStream}
 
 <p>Connect to a camera stream:
-|device_id| Refers to a specific device_id that has been advertised by OnDeviceAvailable.
-|constraints| contains a set of constraints on the requested stream.  The Camera
+<code>device_id</code> Refers to a specific device_id that has been advertised by OnDeviceAvailable.
+<code>constraints</code> contains a set of constraints on the requested stream.  The Camera
 Manager will attempt to find a stream that meets the constraints.  If multiple
 streams match, one of the matching streams will be connected.
-|token| refers to a Sysmem buffer allocation that will be used to pass images using
+<code>token</code> refers to a Sysmem buffer allocation that will be used to pass images using
 the Stream protocol.  The Camera Manager will apply a BufferCollectionContraints
 related to the image format(s), so the client does not need to apply any
 ImageFormatConstraints.
-Sync is assumed to have been called on |token| before it is passed to
+Sync is assumed to have been called on <code>token</code> before it is passed to
 ConnectToStream.
-Since |constraints| may not dictate a specific format, the initial format of images
+Since <code>constraints</code> may not dictate a specific format, the initial format of images
 on the stream is indicated on the response.
 The connection is considered to be successful once a response has been given, unless
-|stream| is closed.</p>
+<code>stream</code> is closed.</p>
 
 #### Request
 <table>
@@ -156,7 +156,7 @@ The connection is considered to be successful once a response has been given, un
 camera will not produce any more images until
 unmute is called.  You can still connect to streams from a muted camera, but they
 will not produce frames until the camera is unmuted.
-|device_id| refers to the device_id from a previous OnDeviceAvailable call.</p>
+<code>device_id</code> refers to the device_id from a previous OnDeviceAvailable call.</p>
 
 #### Request
 <table>

@@ -56,11 +56,11 @@
 ### WatchClockRecoveryPositionInfo {#WatchClockRecoveryPositionInfo}
 
 <p>Gets the ring buffer current position via a hanging get. The driver must immediately
-respond to a client's first |WatchClockRecoveryPositionInfo| call, but will not respond to
+respond to a client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to
 subsequent client calls until the position information has changed from what was most
-recently provided to that client. If |clock_recovery_notifications_per_ring| is not zero,
+recently provided to that client. If <code>clock_recovery_notifications_per_ring</code> is not zero,
 the driver will reply with its estimated position to be used for clock recovery at most at
-|clock_recovery_notifications_per_ring| frequency.
+<code>clock_recovery_notifications_per_ring</code> frequency.
 Must be delivered with timestamps that are monotonically increasing.</p>
 
 #### Request
@@ -82,11 +82,11 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 ### GetVmo {#GetVmo}
 
 <p>Requests a shared buffer to be used for moving bulk audio data. Requests the buffer size to
-fit at least |min_frames|, and returns the actual |num_frames| allocated in
-|ring_buffer|.</p>
-<p>If |clock_recovery_notifications_per_ring| is non-zero, the driver will send replies to
-|WatchClockRecoveryPositionInfo| client requests at most at
-|clock_recovery_notifications_per_ring| frequency. These notifications are meant to be used
+fit at least <code>min_frames</code>, and returns the actual <code>num_frames</code> allocated in
+<code>ring_buffer</code>.</p>
+<p>If <code>clock_recovery_notifications_per_ring</code> is non-zero, the driver will send replies to
+<code>WatchClockRecoveryPositionInfo</code> client requests at most at
+<code>clock_recovery_notifications_per_ring</code> frequency. These notifications are meant to be used
 for clock recovery.</p>
 
 #### Request
@@ -179,13 +179,13 @@ parameter.</p>
 ### GetSupportedFormats {#GetSupportedFormats}
 
 <p>Gets formats supported by a given driver. When not all combinations supported by the
-driver can be described with one |SupportedFormats|, the driver returns more than one
-|SupportedFormats| in the returned vector. For example, if one |SupportedFormats| allows
+driver can be described with one <code>SupportedFormats</code>, the driver returns more than one
+<code>SupportedFormats</code> in the returned vector. For example, if one <code>SupportedFormats</code> allows
 for 32 bits samples at 48KHz, and 16 bits samples at 96KHz, but not 32 bits samples at
-96KHz, then the driver replies with 2 |SupportedFormats|: &lt;&lt;32bits&gt;,&lt;48KHz&gt;&gt; and
+96KHz, then the driver replies with 2 <code>SupportedFormats</code>: &lt;&lt;32bits&gt;,&lt;48KHz&gt;&gt; and
 &lt;&lt;16bits&gt;,&lt;96KHz&gt;&gt;. For simplicity, this example ignores parameters other than rate and
 bits per sample. In the case where the driver supports either 16 or 32 bits samples at
-either 48 or 96KHz, the driver would reply with 1 |SupportedFormats|:
+either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 &lt;&lt;16bits,32bits&gt;,&lt;48KHz,96KHz&gt;&gt;.</p>
 
 #### Request
@@ -206,9 +206,9 @@ either 48 or 96KHz, the driver would reply with 1 |SupportedFormats|:
 
 ### CreateRingBuffer {#CreateRingBuffer}
 
-<p>|CreateRingBuffer| is sent by clients to select a stream format based on information that
-the driver provides in |GetSupportedFormats| what is supported by the client, and any other
-requirement. The |ring_buffer| channel is used to control the audio buffer, if a previous
+<p><code>CreateRingBuffer</code> is sent by clients to select a stream format based on information that
+the driver provides in <code>GetSupportedFormats</code> what is supported by the client, and any other
+requirement. The <code>ring_buffer</code> channel is used to control the audio buffer, if a previous
 ring buffer channel had been established and was still active, the driver must close that
 (ring buffer) channel and make every attempt to gracefully quiesce any on-going streaming
 operations in the process.</p>
@@ -232,8 +232,8 @@ operations in the process.</p>
 
 ### WatchGainState {#WatchGainState}
 
-<p>Get the gain state via a hanging get. The driver will reply to the first |WatchGainState|
-sent by the client. The driver will not respond to subsequent client |WatchGainState| calls
+<p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
+sent by the client. The driver will not respond to subsequent client <code>WatchGainState</code> calls
 until the gain state changes from what was most recently reported.</p>
 
 #### Request
@@ -271,8 +271,8 @@ until the gain state changes from what was most recently reported.</p>
 ### WatchPlugState {#WatchPlugState}
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
-|WatchPlugState| sent by the client. The driver will not respond to subsequent client
-|WatchPlugState| calls until the plug state changes from what was most recently reported.</p>
+<code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client
+<code>WatchPlugState</code> calls until the plug state changes from what was most recently reported.</p>
 
 #### Request
 <table>
@@ -329,7 +329,7 @@ until the gain state changes from what was most recently reported.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The driver's best estimate of the time at which the playback/capture pointer reached the
-position indicated by |position|.</p>
+position indicated by <code>position</code>.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -338,7 +338,7 @@ position indicated by |position|.</p>
                 <code>uint32</code>
             </td>
             <td><p>The playback/capture pointer position (in bytes) in the ring buffer at time
-|timestamp| as estimated by the driver.</p>
+<code>timestamp</code> as estimated by the driver.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -347,11 +347,11 @@ position indicated by |position|.</p>
 ### PcmSupportedFormats {#PcmSupportedFormats}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#43)*
 
-<p>Format supporting non-compressed PCM audio. Frames are made up of |number_of_channels| samples
-which have |valid_bits_per_sample| bits of left-justified data within |bytes_per_sample|
+<p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
+which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
 bytes. All values listed in each vector are supported. When not all combinations supported by
-the driver can be described with one |SupportedFormats| (and hence one |PcmSupportedFormats|),
-|GetSupportedFormats| returns more than one |SupportedFormats| in the returned vector.
+the driver can be described with one <code>SupportedFormats</code> (and hence one <code>PcmSupportedFormats</code>),
+<code>GetSupportedFormats</code> returns more than one <code>SupportedFormats</code> in the returned vector.
 For more detailed information see //zircon/driver_interfaces/audio_streaming.md.</p>
 
 
@@ -369,7 +369,7 @@ For more detailed information see //zircon/driver_interfaces/audio_streaming.md.
             <td>
                 <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
             </td>
-            <td><p>Vector of possible |SampleFormat|s supported.</p>
+            <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -378,7 +378,7 @@ For more detailed information see //zircon/driver_interfaces/audio_streaming.md.
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
             <td><p>Vector of possible number of bits allocated to hold a sample,
-equal or bigger than the actual sample size in |valid_bits_per_sample| in ascending order.</p>
+equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -387,7 +387,7 @@ equal or bigger than the actual sample size in |valid_bits_per_sample| in ascend
                 <code>vector&lt;uint8&gt;[8]</code>
             </td>
             <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
-than |bytes_per_channel| for samples to fit. If smaller, bits are left justified, and any
+than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are left justified, and any
 additional bits will be ignored.</p>
 </td>
             <td>No default</td>
@@ -405,8 +405,8 @@ additional bits will be ignored.</p>
 ### PcmFormat {#PcmFormat}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#71)*
 
-<p>Format supporting non-compressed PCM audio. Frames are made up of |number_of_channels| samples
-which have |valid_bits_per_sample| bits of left-justified data within |bytes_per_channel|.
+<p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
+which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_channel</code>.
 bytes. For more detailed information see //zircon/driver_interfaces/audio_streaming.md.</p>
 
 
@@ -442,7 +442,7 @@ The least significant bit corresponds to index 0.</p>
                 <code>uint8</code>
             </td>
             <td><p>Bytes allocated to hold a sample, equal or bigger than the valid sample size in
-|valid_bits_per_sample|.</p>
+<code>valid_bits_per_sample</code>.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -450,7 +450,7 @@ The least significant bit corresponds to index 0.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td><p>Number of valid bits in a sample, must be equal or smaller than bits in |bytes_per_sample|.
+            <td><p>Number of valid bits in a sample, must be equal or smaller than bits in <code>bytes_per_sample</code>.
 If smaller, bits are left justified, and any additional bits must be ignored by the
 receiver.</p>
 </td>
@@ -566,27 +566,27 @@ across multiple entities (e.g. devices), the external delay should be taken into
             </td>
             <td><p>Size (in bytes) representing a temporary buffer used by the driver in order to consume or
 generate the ring buffer contents. The ring buffer contents must be produced and consumed
-at the rate specified with the |CreateRingBuffer| command, however some amount of buffering
+at the rate specified with the <code>CreateRingBuffer</code> command, however some amount of buffering
 is required when the data is written into and read from the ring buffer. For playback the
-data is consumed by the driver by reading ahead up to |fifo_depth| bytes. For capture the
-data is produced by the driver holding up to |fifo_depth| bytes at the time before
-committing it to main system memory. Hence |fifo_depth| must be taken into account by the
+data is consumed by the driver by reading ahead up to <code>fifo_depth</code> bytes. For capture the
+data is produced by the driver holding up to <code>fifo_depth</code> bytes at the time before
+committing it to main system memory. Hence <code>fifo_depth</code> must be taken into account by the
 client when determining either the minimum lead time requirement (for playback) or the
 maximum capture delay (for capture).</p>
-<p>To convert |fifo_depth| to the corresponding number of audio frames, use the frame size
-returned by |CreateRingBuffer| in the |StreamConfig| protocol, note that the |fifo_depth|
+<p>To convert <code>fifo_depth</code> to the corresponding number of audio frames, use the frame size
+returned by <code>CreateRingBuffer</code> in the <code>StreamConfig</code> protocol, note that the <code>fifo_depth</code>
 is not necessarily a multiple size of an audio frame.</p>
 <p>The ring buffer data may be directly consumed/generated by hardware, in this case
-|fifo_depth| maps directly to the size of a hardware FIFO block, since the hardware FIFO
+<code>fifo_depth</code> maps directly to the size of a hardware FIFO block, since the hardware FIFO
 block determines the amount of data read ahead or held back.</p>
 <p>The ring buffer data may instead be consumed/generated by audio driver software that is
 conceptually situated between the ring buffer and the audio hardware. In this case, for
-playback the |fifo_depth| read ahead amount is set large enough such that the driver
+playback the <code>fifo_depth</code> read ahead amount is set large enough such that the driver
 guarantees no undetected underruns, this assuming the client is generating the data as
-determined by the |CreateRingBuffer| and |Start| commands. For capture, the
-|fifo_depth| held back amount is set large enough such that the driver guarantees no
-undetected underruns when generating the data as determined by the |CreateRingBuffer| and
-|Start| commands. The driver must set |fifo_depth| big enough such that the potential
+determined by the <code>CreateRingBuffer</code> and <code>Start</code> commands. For capture, the
+<code>fifo_depth</code> held back amount is set large enough such that the driver guarantees no
+undetected underruns when generating the data as determined by the <code>CreateRingBuffer</code> and
+<code>Start</code> commands. The driver must set <code>fifo_depth</code> big enough such that the potential
 delays added by any software interfacing with the audio hardware do not occur under most
 scenarios, and must detect and report underruns. How an underrun is reported is not defined
 in this API.</p>

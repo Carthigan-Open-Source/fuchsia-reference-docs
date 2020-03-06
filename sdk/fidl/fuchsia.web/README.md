@@ -715,7 +715,7 @@ should call this method before <a class='link' href='../fuchsia.web.Frame/'>fuch
 
 <p>Overrides the dimensions reported to web content. The devicePixelRatio reported to
 web content will be adjusted in response to changes in the pixel size of the View,
-rather than changing the size reported to the content. Call with null |web_dips| to
+rather than changing the size reported to the content. Call with null <code>web_dips</code> to
 remove any prior forced content dimensions.</p>
 
 #### Request

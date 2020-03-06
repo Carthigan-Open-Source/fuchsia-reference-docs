@@ -8,8 +8,8 @@
 ## InputDevice {#InputDevice}
 *Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#16)*
 
-<p>An |InputDevice| driver represents a single physical input device.
-The InputDevice maintains an internal FIFO of |MAX_DEVICE_REPORT_COUNT|
+<p>An <code>InputDevice</code> driver represents a single physical input device.
+The InputDevice maintains an internal FIFO of <code>MAX_DEVICE_REPORT_COUNT</code>
 reports for each client that connects. Reports are removed from the FIFO
 once they are read by the client. If the FIFO is full, it will drop the
 oldest report to make room for an incoming report.</p>
@@ -17,9 +17,9 @@ oldest report to make room for an incoming report.</p>
 ### GetReportsEvent {#GetReportsEvent}
 
 <p>Receive an event that will be signalled when there are reports in the
-Device's report FIFO. When there are events in the FIFO, |event| will have
-|DEV_STATE_READABLE| triggered. When the client has read all of the events,
-|DEV_STATE_READABLE| will be  cleared.</p>
+Device's report FIFO. When there are events in the FIFO, <code>event</code> will have
+<code>DEV_STATE_READABLE</code> triggered. When the client has read all of the events,
+<code>DEV_STATE_READABLE</code> will be  cleared.</p>
 
 #### Request
 <table>
@@ -168,7 +168,7 @@ assign sensible ids.</p>
 ### SensorAxis {#SensorAxis}
 *Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#44)*
 
-<p>A |SensorAxis| is a normal |Axis| with an additional |SensorType| to describe what the
+<p>A <code>SensorAxis</code> is a normal <code>Axis</code> with an additional <code>SensorType</code> to describe what the
 axis is measuring.</p>
 
 
@@ -193,7 +193,7 @@ axis is measuring.</p>
 ### Range {#Range}
 *Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#50)*
 
-<p>Describe a |Range| of values.</p>
+<p>Describe a <code>Range</code> of values.</p>
 
 
 <table>
@@ -217,7 +217,7 @@ axis is measuring.</p>
 ### Axis {#Axis}
 *Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#56)*
 
-<p>An |Axis| is defined as a |range| and a |unit|.</p>
+<p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
 
 
 <table>
@@ -572,7 +572,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 
 *Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#25)*
 
-<p>|DeviceDescriptor| describes a physical input device. Some physical devices may
+<p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
 stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).</p>
 
@@ -585,7 +585,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
             </td>
-            <td><p>|device_info| should always be present to help distinguish between physical devices.</p>
+            <td><p><code>device_info</code> should always be present to help distinguish between physical devices.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -593,7 +593,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#MouseDescriptor'>MouseDescriptor</a></code>
             </td>
-            <td><p>When |mouse| is present the device has a mouse.</p>
+            <td><p>When <code>mouse</code> is present the device has a mouse.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -601,7 +601,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#SensorDescriptor'>SensorDescriptor</a></code>
             </td>
-            <td><p>When |sensor| is present the device has a sensor.</p>
+            <td><p>When <code>sensor</code> is present the device has a sensor.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -609,7 +609,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#TouchDescriptor'>TouchDescriptor</a></code>
             </td>
-            <td><p>When |touch| is present the device has a touch device.
+            <td><p>When <code>touch</code> is present the device has a touch device.
 (E.g: Touchscreen, touchpad).</p>
 </td>
         </tr><tr>
@@ -618,7 +618,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#KeyboardDescriptor'>KeyboardDescriptor</a></code>
             </td>
-            <td><p>When |keyboard| is present the device has a keyboard.</p>
+            <td><p>When <code>keyboard</code> is present the device has a keyboard.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -626,7 +626,7 @@ stylus reports, so it will have both a TouchDescriptor and a StylusDescriptor).<
             <td>
                 <code><a class='link' href='#ConsumerControlDescriptor'>ConsumerControlDescriptor</a></code>
             </td>
-            <td><p>When |consumer_control| is present the device has a ConsumerControl
+            <td><p>When <code>consumer_control</code> is present the device has a ConsumerControl
 device.</p>
 </td>
         </tr></table>
@@ -871,7 +871,7 @@ to the device.</p>
 
 *Defined in [fuchsia.input.report/mouse.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/mouse.fidl#45)*
 
-<p>|MouseReport| gives the relative movement of the mouse and currently
+<p><code>MouseReport</code> gives the relative movement of the mouse and currently
 pressed buttons. Relative means the movement seen between the previous
 report and this report. The client is responsble for tracking this and
 converting it to absolute movement.</p>
@@ -942,7 +942,7 @@ converting it to absolute movement.</p>
 
 *Defined in [fuchsia.input.report/report.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/report.fidl#10)*
 
-<p>|InputReport| is a single report that is created by an input device.</p>
+<p><code>InputReport</code> is a single report that is created by an input device.</p>
 
 
 <table>
@@ -953,7 +953,7 @@ converting it to absolute movement.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>|event_time| is in nanoseconds when the event was recorded.</p>
+            <td><p><code>event_time</code> is in nanoseconds when the event was recorded.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -961,7 +961,7 @@ converting it to absolute movement.</p>
             <td>
                 <code><a class='link' href='#MouseInputReport'>MouseInputReport</a></code>
             </td>
-            <td><p>|mouse| is the report generated if the device contains a mouse.</p>
+            <td><p><code>mouse</code> is the report generated if the device contains a mouse.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -969,7 +969,7 @@ converting it to absolute movement.</p>
             <td>
                 <code><a class='link' href='#SensorInputReport'>SensorInputReport</a></code>
             </td>
-            <td><p>|sensor| is the report generated if the device contains a sensor.</p>
+            <td><p><code>sensor</code> is the report generated if the device contains a sensor.</p>
 </td>
         </tr><tr>
             <td>5</td>
@@ -977,7 +977,7 @@ converting it to absolute movement.</p>
             <td>
                 <code><a class='link' href='#TouchInputReport'>TouchInputReport</a></code>
             </td>
-            <td><p>|touch| is the report generated if the device contains a touch device.</p>
+            <td><p><code>touch</code> is the report generated if the device contains a touch device.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -985,7 +985,7 @@ converting it to absolute movement.</p>
             <td>
                 <code><a class='link' href='#KeyboardInputReport'>KeyboardInputReport</a></code>
             </td>
-            <td><p>|keyboard| is the report generated if the device contains a keyboard.</p>
+            <td><p><code>keyboard</code> is the report generated if the device contains a keyboard.</p>
 </td>
         </tr><tr>
             <td>7</td>
@@ -993,7 +993,7 @@ converting it to absolute movement.</p>
             <td>
                 <code><a class='link' href='#ConsumerControlInputReport'>ConsumerControlInputReport</a></code>
             </td>
-            <td><p>|consumer_controls| is the report generated if the device contains a
+            <td><p><code>consumer_controls</code> is the report generated if the device contains a
 ConsumerControl device.</p>
 </td>
         </tr><tr>
@@ -1044,8 +1044,8 @@ to the device.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
             </td>
-            <td><p>Each |SensorAxis| in |values| describes what a sensor is measuring and its range.
-These will directly correspond to the values in |SensorReport|.</p>
+            <td><p>Each <code>SensorAxis</code> in <code>values</code> describes what a sensor is measuring and its range.
+These will directly correspond to the values in <code>SensorReport</code>.</p>
 </td>
         </tr></table>
 
@@ -1073,7 +1073,7 @@ These will directly correspond to the values in |SensorReport|.</p>
 
 *Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#63)*
 
-<p>|SensorReport| gives the values measured by a sensor at a given point in time.</p>
+<p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
 
 <table>
@@ -1084,8 +1084,8 @@ These will directly correspond to the values in |SensorReport|.</p>
             <td>
                 <code>vector&lt;int64&gt;[100]</code>
             </td>
-            <td><p>The ordering of |values| will always directly correspond to the ordering of
-the values in |SensorDescriptor|.</p>
+            <td><p>The ordering of <code>values</code> will always directly correspond to the ordering of
+the values in <code>SensorDescriptor</code>.</p>
 </td>
         </tr></table>
 

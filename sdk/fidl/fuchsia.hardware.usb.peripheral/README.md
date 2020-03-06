@@ -79,7 +79,7 @@ At least one function descriptor must be provided.</p>
 
 <p>Tells the device to remove the child devices for the configuration's interfaces
 and reset the list of functions to empty.
-The caller should wait for the |FunctionsCleared| event.</p>
+The caller should wait for the <code>FunctionsCleared</code> event.</p>
 
 #### Request
 <table>

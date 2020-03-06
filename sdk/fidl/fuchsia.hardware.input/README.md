@@ -227,7 +227,7 @@ Multiple reports can be returned from this API at a time, it is up to the client
 to do the parsing of the reports with the correct sizes and offset.
 It is guaranteed that only whole reports will be sent.
 If there are no reports, this will return ZX_ERR_SHOULD_WAIT, and the client can
-wait on the event from |GetReportsEvent|.</p>
+wait on the event from <code>GetReportsEvent</code>.</p>
 
 #### Request
 <table>

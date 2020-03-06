@@ -93,9 +93,9 @@
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 <p>In this variant, the caller may register a request for focus management.
-The |view_focuser|'s client is coupled to the requested |session|, and
+The <code>view_focuser</code>'s client is coupled to the requested <code>session</code>, and
 this coupling acts as a security boundary: the ViewRef used as the basis
-for authority by |view_focuser| must come from |session|.</p>
+for authority by <code>view_focuser</code> must come from <code>session</code>.</p>
 
 #### Request
 <table>
@@ -329,17 +329,17 @@ preparation of the resources required to render the scene, two lists of
 fences, implemented as events, are passed.</p>
 <p>When a client calls Present2, they receive an immediate callback
 consisting of the same information they would get as if they had called
-|RequestPresentationTimes| with the equivalent
-|requested_prediction_span|. See its documentation below for more
+<code>RequestPresentationTimes</code> with the equivalent
+<code>requested_prediction_span</code>. See its documentation below for more
 information, as Present2's functionality is a superset of it.</p>
 <p>Then, when the commands flushed by Present2 make it to display, an
-|OnFramePresented| event is fired. This event includes information
+<code>OnFramePresented</code> event is fired. This event includes information
 pertaining to all Present2s that had content that were part of that
 frame.</p>
 <p>Clients may only use one of Present/Present2 per Session.
 Switching between both is an error that will result in the Session being
 closed.</p>
-<p>See |Present2Args| documentation above for more detailed information on
+<p>See <code>Present2Args</code> documentation above for more detailed information on
 what arguments are passed in and their role.</p>
 
 #### Request
@@ -385,10 +385,10 @@ presented simultaenously, and are therefore no longer in flight.</p>
 <p>Returns information about future presentation times, and their
 respective latch points. Clients can use the returned information to
 make informed scheduling decisions: if a client wants their frame to be
-displayed at a given |presentation_time|, they should aim to have all
-|acquire_fences| fired before the associated |latch_point|.</p>
+displayed at a given <code>presentation_time</code>, they should aim to have all
+<code>acquire_fences</code> fired before the associated <code>latch_point</code>.</p>
 <p>Scenic will attempt to return predictions that span a duration equal to
-|requested_prediction_span|, up to a limit.</p>
+<code>requested_prediction_span</code>, up to a limit.</p>
 <p>A value of 0 is guaranteed to give at least one future presentation info.</p>
 
 #### Request
@@ -522,21 +522,21 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
-            <td><p>|requested_presentation_time| specifies the time on or after which the
+            <td><p><code>requested_presentation_time</code> specifies the time on or after which the
 client would like the enqueued operations to take visible effect
 (light up pixels on the screen), expressed in nanoseconds in the
 <code>CLOCK_MONOTONIC</code> timebase.</p>
-<p>Using a |requested_presentation_time| in the present or past (such as 0)
+<p>Using a <code>requested_presentation_time</code> in the present or past (such as 0)
 schedules enqueued operations to take visible effect as soon as
 possible, during the next frame to be prepared. Requested presentation
 times must be monotonically increasing.</p>
-<p>Using a |requested_presentation_time| in the future schedules the enqueued
+<p>Using a <code>requested_presentation_time</code> in the future schedules the enqueued
 operations to take visible effect as closely as possible to or after
 the stated time, but no earlier.</p>
 <p>Each rendered frame has a target presentation time. This is when Scenic
 aims to have the frame presented to the user. Before rendering a frame,
 the scene manager applies all enqueued operations associated with all
-prior calls to Present2 whose |requested_presentation_time| is on or
+prior calls to Present2 whose <code>requested_presentation_time</code> is on or
 before the frame's target presentation time.</p>
 </td>
         </tr><tr>
@@ -545,7 +545,7 @@ before the frame's target presentation time.</p>
             <td>
                 <code>vector&lt;event&gt;</code>
             </td>
-            <td><p>Scenic will wait until all of a session's |acquire_fences| are ready
+            <td><p>Scenic will wait until all of a session's <code>acquire_fences</code> are ready
 before it will execute the presented commands.</p>
 </td>
         </tr><tr>
@@ -554,8 +554,8 @@ before it will execute the presented commands.</p>
             <td>
                 <code>vector&lt;event&gt;</code>
             </td>
-            <td><p>|release_fences| is the list of events that will be signalled by Scenic when
-the following Present2 call's |acquire_fences| has been signalled, and
+            <td><p><code>release_fences</code> is the list of events that will be signalled by Scenic when
+the following Present2 call's <code>acquire_fences</code> has been signalled, and
 the updated session state has been fully committed: future frames will be
 rendered using this state, and all frames generated using previous session
 states have been fully-rendered and presented to the display.</p>
@@ -566,7 +566,7 @@ states have been fully-rendered and presented to the display.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
-            <td><p>|requested_prediction_span| is the amount of time into the future Scenic
+            <td><p><code>requested_prediction_span</code> is the amount of time into the future Scenic
 will provide predictions for. A span of 0 is guaranteed to provide at
 least one future time.</p>
 </td>

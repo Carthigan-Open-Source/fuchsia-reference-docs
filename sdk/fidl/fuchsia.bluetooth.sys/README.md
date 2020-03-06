@@ -674,7 +674,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
 ### Ltk {#Ltk}
 *Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#34)*
 
-<p>Represents a LE Long-Term peer key used for link encyrption. The |ediv| and |rand|
+<p>Represents a LE Long-Term peer key used for link encyrption. The <code>ediv</code> and <code>rand</code>
 fields are zero if distributed using LE Secure Connections pairing.</p>
 
 
@@ -1249,7 +1249,7 @@ is consistent with that distributed to its bonded peers.</p>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
             </td>
             <td><p>Bluetooth device address that identifies this peer. Clients
-should display this field to the user when |name| is not available.</p>
+should display this field to the user when <code>name</code> is not available.</p>
 <p>This field is always present.</p>
 <p>NOTE: Clients should use the <code>identifier</code> field to keep track of peers instead of their
 address.</p>

@@ -14,7 +14,7 @@ used as the basis for request authority.</p>
 
 ### RequestFocus {#RequestFocus}
 
-<p>Asks the server to transfer focus to the view specified by |view_ref|,
+<p>Asks the server to transfer focus to the view specified by <code>view_ref</code>,
 with the authority of the requestor ViewRef. Such a request may be
 honored or denied.</p>
 <p>If the request was honored, and it triggers a focus change, a FocusEvent
@@ -25,11 +25,11 @@ It does not guarantee that the requested view actually received a
 FocusEvent in time.</p>
 <p>The request may be denied for many reasons, for example:</p>
 <ul>
-<li>if |view_ref| is invalid</li>
-<li>if there is no view backed by |view_ref|</li>
+<li>if <code>view_ref</code> is invalid</li>
+<li>if there is no view backed by <code>view_ref</code></li>
 <li>if there is no requestor ViewRef accessible to Focuser</li>
-<li>if the requestor ViewRef lacks authority over |view_ref|'s view</li>
-<li>if |view_ref|'s view is not hittable or may not receive focus
+<li>if the requestor ViewRef lacks authority over <code>view_ref</code>'s view</li>
+<li>if <code>view_ref</code>'s view is not hittable or may not receive focus
 etc. A denied request is indicated with a Error.</li>
 </ul>
 

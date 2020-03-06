@@ -19,7 +19,7 @@ transitions occuring through the Control protocol.</p>
 
 ### SetState {#SetState}
 
-<p>Sets the Activity Service's state to |state|.
+<p>Sets the Activity Service's state to <code>state</code>.
 All listeners registered through the Provider protocol will immediately
 be notified of the new state.</p>
 <p>Typically, state transitions should occur minutes apart (e.g.

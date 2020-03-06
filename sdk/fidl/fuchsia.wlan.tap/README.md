@@ -47,9 +47,9 @@ allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
 <p>Allow the test program to observe and control the behavior of the wlantap-phy device.
 A wlantap-phy device is a special vendor device and its driver (Fuchsia being the vendor)
 used for testing purpose.
-Implements a subset of |wlanmac_ifc_t| and |wlanmac_protocol_ops_t| in
+Implements a subset of <code>wlanmac_ifc_t</code> and <code>wlanmac_protocol_ops_t</code> in
 //garnet/lib/wlan/protocol/include/wlan/protocol/mac.h
-Implements a subset of |WlanphyImpl| protocol in
+Implements a subset of <code>WlanphyImpl</code> protocol in
 //zircon/system/banjo/ddk.protocol.wlanphyimpl/wlanphy-impl.banjo</p>
 
 ### Rx {#Rx}
@@ -388,7 +388,7 @@ See wlan_tx_info_t for details about each field.</p>
 ### WlanTxPacket {#WlanTxPacket}
 *Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#54)*
 
-<p>An outgoing packet that is to be &quot;sent&quot; by the wlantap device. |data| contains the packet
+<p>An outgoing packet that is to be &quot;sent&quot; by the wlantap device. <code>data</code> contains the packet
 in its wire format.</p>
 
 

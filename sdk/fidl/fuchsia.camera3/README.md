@@ -198,8 +198,8 @@ connections.</p>
 list of IDs, or when it is called by a client for the first time. The returned list may be
 empty, indicating no cameras are available. The IDs returned to the client will remain
 consistent with respect to the physical devices they represent for the duration of the
-client's connection. Events will be sorted first by event type - |existing|, |added|,
-|removed|. Within each event type range, IDs will be provided in ascending order. Events
+client's connection. Events will be sorted first by event type - <code>existing</code>, <code>added</code>,
+<code>removed</code>. Within each event type range, IDs will be provided in ascending order. Events
 are coalesced by the server, so a given ID will only appear once in each list of events.</p>
 
 #### Request
@@ -486,7 +486,7 @@ populating the buffer.</p>
 ### FrameRate {#FrameRate}
 *Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#85)*
 
-<p>The frequency at which a Stream produces frames. The value is |numerator| / |denominator|, with
+<p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
 
 

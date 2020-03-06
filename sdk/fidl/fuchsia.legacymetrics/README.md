@@ -162,7 +162,7 @@ empty.</p>
             </td>
             <td><p>The (inclusive) minimum and maximum values for the entire histogram,
 respectively. Required for all histogram types except ENUM, where
-they can be inferred from |num_buckets|.</p>
+they can be inferred from <code>num_buckets</code>.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -177,7 +177,7 @@ they can be inferred from |num_buckets|.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>|num_buckets| describes the number of buckets in the entire histogram.
+            <td><p><code>num_buckets</code> describes the number of buckets in the entire histogram.
 Required for all histogram types.</p>
 </td>
         </tr></table>
@@ -209,9 +209,9 @@ buffer serialized to its wire format.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>Event identifier required if it's not already included in binary |data|.
+            <td><p>Event identifier required if it's not already included in binary <code>data</code>.
 This field takes precedence over any equivalent name included in binary
-|data|, if both are provided.</p>
+<code>data</code>, if both are provided.</p>
 </td>
         </tr></table>
 

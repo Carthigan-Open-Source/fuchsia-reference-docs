@@ -13,7 +13,7 @@
 
 <p>Initialize the trace.
 This does not include allocating space for the trace buffers, that is
-done later by |AllocateBuffer()|.</p>
+done later by <code>AllocateBuffer()</code>.</p>
 
 #### Request
 <table>
@@ -271,7 +271,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
 ### Start {#Start}
 
 <p>Start tracing.
-Must be called after |Initialize()| + |AllocateBuffer()|,
+Must be called after <code>Initialize()</code> + <code>AllocateBuffer()</code>,
 with tracing off.</p>
 
 #### Request
@@ -288,8 +288,8 @@ with tracing off.</p>
 ### Stop {#Stop}
 
 <p>Stop tracing.
-May be called any time after |Allocate()| has been called and before
-|Free()|. If called at other times the call is ignored.
+May be called any time after <code>Allocate()</code> has been called and before
+<code>Free()</code>. If called at other times the call is ignored.
 May be called multiple times.</p>
 
 #### Request
@@ -419,8 +419,8 @@ May be called multiple times.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>A &quot;buffer&quot; is made up of |num_chunks| chunks with each chunk having
-size |1&lt;&lt;chunk_order| pages.</p>
+            <td><p>A &quot;buffer&quot; is made up of <code>num_chunks</code> chunks with each chunk having
+size <code>1&lt;&lt;chunk_order</code> pages.</p>
 </td>
             <td>No default</td>
         </tr><tr>

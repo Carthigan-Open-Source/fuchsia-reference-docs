@@ -57,9 +57,9 @@ correctly handle newly excepted processes and do its normal workflow.</p>
 
 ### SetActive {#SetActive}
 
-<p>Set the active state of the limbo. Will trigger the |WatchActive| event
+<p>Set the active state of the limbo. Will trigger the <code>WatchActive</code> event
 if there was a change, meaning that any listening components will receive
-a notification. This includes the caller of |SetActive|.</p>
+a notification. This includes the caller of <code>SetActive</code>.</p>
 <p>When a limbo is inactive, there will not be any processes waiting on it,
 meaning that any waiting processes will be freed upon deactivating the
 limbo.</p>
@@ -110,11 +110,11 @@ Pattern.</p>
 <p>Returns information on all the processes currently waiting on an exception.
 The information provided is intended to correctly identify an exception
 and determine whether the caller wants to actually handle it.
-To retrieve an exception, use the |GetException| call.</p>
+To retrieve an exception, use the <code>GetException</code> call.</p>
 <p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.
 Returns ZX_ERR_CANCELED if there was an outstanding call and the limbo
 becomes inactive.</p>
-<p>NOTE: The |process| and |thread| handle will only have the ZX_RIGHT_READ
+<p>NOTE: The <code>process</code> and <code>thread</code> handle will only have the ZX_RIGHT_READ
 right, so no modification will be able to be done on them.</p>
 
 #### Request
@@ -137,7 +137,7 @@ right, so no modification will be able to be done on them.</p>
 
 <p>Removes the process from limbo and retrieves the exception handle and
 associated metadata from an exception.</p>
-<p>Use |ListProcessesWaitingOnException| to choose a |process_koid| from the
+<p>Use <code>ListProcessesWaitingOnException</code> to choose a <code>process_koid</code> from the
 list of available exceptions.</p>
 <p>Returns ZX_ERR_NOT_FOUND if the process is not waiting on an exception.
 Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
@@ -203,7 +203,7 @@ Process = &quot;process&quot; won't match.
 Process = &quot;devcoordinator&quot; will match.</p>
 <p>Adding filters is transactional: either all of them go in, or none at
 all. The maximum amount of filters is determined by
-|MAX_FILTERS_PER_CALL|. If the maximum is exceeded, ZX_ERR_NO_RESOURCES
+<code>MAX_FILTERS_PER_CALL</code>. If the maximum is exceeded, ZX_ERR_NO_RESOURCES
 is returned.</p>
 <p>Changing filters have no effect on processes that are currently waiting
 on an exception, but rather which future processes that will remain in
@@ -485,7 +485,7 @@ given by an exception channel.</p>
 <p>Intended to be read only metadada associated with an exception waiting in
 limbo. The handles provided will only have read-only access to the resource,
 so no modification can be done to them.</p>
-<p>NOTE: Both |process| and |thread| will be valid if present.</p>
+<p>NOTE: Both <code>process</code> and <code>thread</code> will be valid if present.</p>
 
 
 <table>
@@ -632,7 +632,7 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum amount of exceptions that will be listed at any given time by a
-call to |ListProcessesWaitingOnException|.</p>
+call to <code>ListProcessesWaitingOnException</code>.</p>
 </td>
         </tr>
     <tr id="MAX_FILTER_LENGTH">

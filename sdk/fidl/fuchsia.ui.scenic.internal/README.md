@@ -314,7 +314,7 @@ objects that are not referenced by the new root.</p>
 <p>A Link is a connection between the objects authored in this Graph, and the objects in
 another process. The parent process has control over how the linked content is integrated
 into their Graph through this Link object, and the object's associated Link properties.</p>
-<p>|LinkProperties| must have logical_size set. This is the initial size that will drive the
+<p><code>LinkProperties</code> must have logical_size set. This is the initial size that will drive the
 layout of the child.</p>
 
 #### Request

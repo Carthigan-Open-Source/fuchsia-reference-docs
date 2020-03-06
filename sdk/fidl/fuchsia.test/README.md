@@ -118,9 +118,9 @@ available.</p>
 
 <p>Run the specified test cases. Results are returned over the results
 channel.</p>
-<p>|tests| may contain duplicate elements, in which case the same test is
+<p><code>tests</code> may contain duplicate elements, in which case the same test is
 run multiple times as indicated.
-Closing |test_listener| marks the end of this call.</p>
+Closing <code>test_listener</code> marks the end of this call.</p>
 
 #### Request
 <table>

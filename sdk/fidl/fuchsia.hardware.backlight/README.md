@@ -210,14 +210,14 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
             <td>
                 <code>float64</code>
             </td>
-            <td><p>|brightness| can either be:</p>
+            <td><p><code>brightness</code> can either be:</p>
 <ol>
 <li>The unitless brightness value on a linear scale where 0.0 is the minimum
 brightness and 1.0 is the maximum brightness - represents the current /
 desired brightness as a percentage within the supported range. Used
-by the |GetStateNormalized| / |SetStateNormalized| calls.</li>
-<li>Absolute brightness in nits. Used by the |GetStateAbsolute| /
-|SetStateAbsolute| calls.</li>
+by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.</li>
+<li>Absolute brightness in nits. Used by the <code>GetStateAbsolute</code> /
+<code>SetStateAbsolute</code> calls.</li>
 </ol>
 </td>
             <td>No default</td>

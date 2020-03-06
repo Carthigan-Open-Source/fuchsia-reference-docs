@@ -73,7 +73,7 @@ evidence to set the system's activity state.</p>
 ### ReportDiscreteActivity {#ReportDiscreteActivity}
 
 <p>Reports a discrete activity such as a keystroke.
-|event_time| is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+<code>event_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 
 #### Request
 <table>
@@ -99,9 +99,9 @@ evidence to set the system's activity state.</p>
 ### StartOngoingActivity {#StartOngoingActivity}
 
 <p>Reports the start of an ongoing activity such as media playback.
-|activity_id| is a unique identifier which is expected to be later
+<code>activity_id</code> is a unique identifier which is expected to be later
 passed to EndOngoingActivity.
-|start_time| is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+<code>start_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 
 #### Request
 <table>
@@ -132,8 +132,8 @@ passed to EndOngoingActivity.
 ### EndOngoingActivity {#EndOngoingActivity}
 
 <p>Reports the end of an ongoing activity such as media playback.
-|activity_id| is the nonce which was passed into StartOngoingActivity.
-|end_time| is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+<code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
+<code>end_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
 
 #### Request
 <table>

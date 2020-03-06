@@ -225,7 +225,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 ### Get {#Get}
 
-<p>Get the root |resource|.</p>
+<p>Get the root <code>resource</code>.</p>
 
 #### Request
 <table>

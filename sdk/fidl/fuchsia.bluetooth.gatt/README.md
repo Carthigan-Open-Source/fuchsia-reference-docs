@@ -121,10 +121,10 @@ d. The server does not support the long read procedure.</p>
 
 ### WriteCharacteristic {#WriteCharacteristic}
 
-<p>Writes |value| to the characteristic with |id|. This operation may return
+<p>Writes <code>value</code> to the characteristic with <code>id</code>. This operation may return
 an error if:
-a. The size of |value| exceeds the current MTU.
-b. The characteristic referred to by |id| does not have the 'write'
+a. The size of <code>value</code> exceeds the current MTU.
+b. The characteristic referred to by <code>id</code> does not have the 'write'
 property.</p>
 
 #### Request
@@ -155,11 +155,11 @@ property.</p>
 
 ### WriteLongCharacteristic {#WriteLongCharacteristic}
 
-<p>Writes |value| to the characteristic with |id|, beginning at |offset|.
+<p>Writes <code>value</code> to the characteristic with <code>id</code>, beginning at <code>offset</code>.
 This procedure should be used if the value to be written is too long to
 fit in a single request or needs to be written at an offset. This may
 return an error if:
-a. The |offset| is invalid;
+a. The <code>offset</code> is invalid;
 b. The server does not support the long write procedure.</p>
 <p>Long Writes require multiple messages to the remote service and take longer
 to execute than Short Writes. It is not recommended to send a short write
@@ -306,10 +306,10 @@ c. The server does not support the long read procedure.</p>
 
 ### WriteDescriptor {#WriteDescriptor}
 
-<p>Writes |value| to the characteristic descriptor with |id|. This operation
+<p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>. This operation
 may return an error if:
-a. The size of |value| exceeds the current MTU.
-b. |id| refers to an internally reserved descriptor type (e.g. the Client
+a. The size of <code>value</code> exceeds the current MTU.
+b. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
 Characteristic Configuration descriptor).</p>
 
 #### Request
@@ -340,13 +340,13 @@ Characteristic Configuration descriptor).</p>
 
 ### WriteLongDescriptor {#WriteLongDescriptor}
 
-<p>Writes |value| to the characteristic descriptor with |id|, beginning at
-|offset|. This procedure should be used if the value to be written is too
+<p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>, beginning at
+<code>offset</code>. This procedure should be used if the value to be written is too
 long to fit in a single request or needs to be written at an offset. This
 may return an error if:
-a. The |offset| is invalid;
+a. The <code>offset</code> is invalid;
 b. The server does not support the long write procedure.
-c. |id| refers to an internally reserved descriptor type (e.g. the Client
+c. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
 Characteristic Configuration descriptor).</p>
 <p>Long Writes require multiple messages to the remote service and take longer
 to execute than Short Writes. It is not recommended to send a short write

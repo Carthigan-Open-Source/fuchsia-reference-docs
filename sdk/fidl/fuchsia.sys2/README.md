@@ -1819,7 +1819,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the service relative to the component itself. Must
-be |realm| or |framework|.</p>
+be <code>realm</code> or <code>framework</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1863,7 +1863,7 @@ FIDL protocol.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the legacy service relative to the component itself.
-Must be |realm| or |framework|.</p>
+Must be <code>realm</code> or <code>framework</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1904,7 +1904,7 @@ component's environment.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the directory relative to the component itself. Must
-be |realm| or |framework|.</p>
+be <code>realm</code> or <code>framework</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>

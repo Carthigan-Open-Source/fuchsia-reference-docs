@@ -264,7 +264,7 @@ buffer.</p>
 
 ### OpenPipe {#OpenPipe}
 
-<p>Open pipe. A protocol request |pipe_request| provides an interface
+<p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
 to the pipe. Multiple pipes can be opened for a single device.
 Closing the device connection will also close all pipe connections.
 TODO(DX-1766): Unify <code>device</code> and <code>pipe</code>.</p>

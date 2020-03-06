@@ -66,7 +66,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 <p>Attempts to auto-discover the data sink where assets and volumes will get paved to.
 On devices with GPT, the partition must have a valid FVM partition in order for
 auto-discovery to find it. If multiple devices are found suitable, error is returned.</p>
-<p>|data_sink| will be closed on error, with an epitaph provided on failure reason.</p>
+<p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
 
 #### Request
 <table>
@@ -84,8 +84,8 @@ auto-discovery to find it. If multiple devices are found suitable, error is retu
 
 <p>Provide a block device to use as a data sink. Assets and volumes will be paved to
 partitions within this block device.</p>
-<p>It assumes that channel backing |block_device| also implements <code>fuchsia.io.Node</code> for now.</p>
-<p>|data_sink| will be closed on error, with an epitaph provided on failure reason.</p>
+<p>It assumes that channel backing <code>block_device</code> also implements <code>fuchsia.io.Node</code> for now.</p>
+<p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
 
 #### Request
 <table>
@@ -107,9 +107,9 @@ partitions within this block device.</p>
 ### FindBootManager {#FindBootManager}
 
 <p>Attempts to auto-discover the boot manager.</p>
-<p>|initialize| should only be set to true to initialize ABR metadata for the first time
+<p><code>initialize</code> should only be set to true to initialize ABR metadata for the first time
 (i.e. it should not be called every boot), or recover from corrupted ABR metadata.</p>
-<p>|boot_manager| will be closed on error, with an epitaph provided on failure reason.
+<p><code>boot_manager</code> will be closed on error, with an epitaph provided on failure reason.
 ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always booted from.</p>
 
 #### Request
@@ -136,7 +136,7 @@ ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always boo
 
 ### ReadAsset {#ReadAsset}
 
-<p>Reads partition corresponding to |configuration| and |asset| into a
+<p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
 vmo and returns it.</p>
 
 #### Request
@@ -295,9 +295,9 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
 <p>Notable use cases include recovering from corrupted FVM as well as setting device to a
 &quot;clean&quot; state for automation.</p>
-<p>If |block_device| is not provided, the paver will perform a search for the the FVM.
-If multiple block devices have valid GPT, |block_device| can be provided to specify
-which one to target. It assumed that channel backing |block_device| also implements
+<p>If <code>block_device</code> is not provided, the paver will perform a search for the the FVM.
+If multiple block devices have valid GPT, <code>block_device</code> can be provided to specify
+which one to target. It assumed that channel backing <code>block_device</code> also implements
 <code>fuchsia.io.Node</code> for now.</p>
 <p>On success, returns a channel to the initialized FVM volume.</p>
 
@@ -324,7 +324,7 @@ which one to target. It assumed that channel backing |block_device| also impleme
 
 ### ReadAsset {#ReadAsset}
 
-<p>Reads partition corresponding to |configuration| and |asset| into a
+<p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
 vmo and returns it.</p>
 
 #### Request
@@ -483,9 +483,9 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
 <p>Notable use cases include recovering from corrupted FVM as well as setting device to a
 &quot;clean&quot; state for automation.</p>
-<p>If |block_device| is not provided, the paver will perform a search for the the FVM.
-If multiple block devices have valid GPT, |block_device| can be provided to specify
-which one to target. It assumed that channel backing |block_device| also implements
+<p>If <code>block_device</code> is not provided, the paver will perform a search for the the FVM.
+If multiple block devices have valid GPT, <code>block_device</code> can be provided to specify
+which one to target. It assumed that channel backing <code>block_device</code> also implements
 <code>fuchsia.io.Node</code> for now.</p>
 <p>On success, returns a channel to the initialized FVM volume.</p>
 
@@ -575,8 +575,8 @@ the block device.</p>
 
 ### QueryConfigurationStatus {#QueryConfigurationStatus}
 
-<p>Queries status of |configuration|.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via |configuration|.</p>
+<p>Queries status of <code>configuration</code>.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
 #### Request
 <table>
@@ -604,7 +604,7 @@ the block device.</p>
 <p>Updates persistent metadata identifying which configuration should be selected as 'primary'
 for booting purposes. Should only be called after <code>KERNEL</code> as well as optional
 <code>VERIFIED_BOOT_METADATA</code> assets for specified <code>configuration</code> were written successfully.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via |configuration|.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
 #### Request
 <table>
@@ -629,18 +629,18 @@ for booting purposes. Should only be called after <code>KERNEL</code> as well as
 
 ### SetConfigurationUnbootable {#SetConfigurationUnbootable}
 
-<p>Updates persistent metadata identifying whether |configuration| is bootable.
+<p>Updates persistent metadata identifying whether <code>configuration</code> is bootable.
 Should only be called in the following situations:</p>
 <ul>
 <li>Before <code>KERNEL</code> as well as optional <code>VERIFIED_BOOT_METADATA</code> assets for specified
-|configuration| are written.</li>
+<code>configuration</code> are written.</li>
 <li>After successfully booting from a new configuration and marking it healthy. This method
 would be then called on the old configuration.</li>
 <li>After &quot;successfully&quot; booting from a new configuration, but encountering an unrecoverable
 error during health check. This method would be then called on the new configuration.</li>
 </ul>
 <p>If the configuration is unbootable, no action is taken.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via |configuration|.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>Configuration.RECOVERY</code> is passed in via <code>configuration</code>.</p>
 
 #### Request
 <table>

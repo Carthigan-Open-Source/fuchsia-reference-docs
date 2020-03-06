@@ -13,7 +13,7 @@
 ### RegisterWatcher {#RegisterWatcher}
 
 <p>Used to register for memory pressure level changes.
-|watcher|: memory pressure |Watcher| channel that the |Provider| will use to send
+<code>watcher</code>: memory pressure <code>Watcher</code> channel that the <code>Provider</code> will use to send
 level change messages to the client.</p>
 <p>The current memory pressure level is immediately sent to the watcher
 when this method is called.</p>
@@ -45,8 +45,8 @@ To be implemented by clients who wish to be notified on memory pressure level ch
 ### OnLevelChanged {#OnLevelChanged}
 
 <p>Sent to the registered client when the memory pressure level changes.
-|level|: indicates the current memory pressure level.</p>
-<p>Will also be invoked on initial connection via |RegisterWatcher|, so that a newly
+<code>level</code>: indicates the current memory pressure level.</p>
+<p>Will also be invoked on initial connection via <code>RegisterWatcher</code>, so that a newly
 registered client can discover the current memory pressure level.</p>
 <p>The watcher must immediately reply with a message to acknowledge that it has
 received the level change notification, and has initiated required actions as a

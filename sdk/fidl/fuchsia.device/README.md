@@ -254,7 +254,7 @@ Each set bit in <code>set_flags</code> will then be set in the log flags state.<
 ### RunCompatibilityTests {#RunCompatibilityTests}
 
 <p>Runs compatibility tests for the driver that binds to this device.
-The |hook_wait_time| is the time that the driver expects to take for
+The <code>hook_wait_time</code> is the time that the driver expects to take for
 each device hook in nanoseconds.
 Returns whether the driver passed the compatibility check.</p>
 

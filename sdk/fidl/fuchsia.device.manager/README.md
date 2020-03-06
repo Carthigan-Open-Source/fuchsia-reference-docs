@@ -141,8 +141,8 @@ interface channel will close instead of returning a result.</p>
 ### CompleteRemoval {#CompleteRemoval}
 
 <p>Ask the devhost to complete the removal of this device, which previously had
-invoked |ScheduleRemove|. This is a special case that can be removed
-once |device_remove| invokes |unbind|.</p>
+invoked <code>ScheduleRemove</code>. This is a special case that can be removed
+once <code>device_remove</code> invokes <code>unbind</code>.</p>
 
 #### Request
 <table>
@@ -525,7 +525,7 @@ visible (via MakeVisible).</p>
 
 <p>Requests the devcoordinator schedule the removal of this device,
 and the unbinding of its children.
-If |unbind_self| is true, the unbind hook for this device will also be called.</p>
+If <code>unbind_self</code> is true, the unbind hook for this device will also be called.</p>
 
 #### Request
 <table>

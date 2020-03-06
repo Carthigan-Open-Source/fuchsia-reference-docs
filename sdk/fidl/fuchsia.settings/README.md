@@ -875,8 +875,8 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>USER</code></td>
             <td><code>0</code></td>
-            <td><p>The volume is set by the user. When the |source| in AudioStreamSettings is
-set to this, the audio volume is set to |user_volume|.</p>
+            <td><p>The volume is set by the user. When the <code>source</code> in AudioStreamSettings is
+set to this, the audio volume is set to <code>user_volume</code>.</p>
 </td>
         </tr><tr>
             <td><code>SYSTEM</code></td>
@@ -1154,7 +1154,7 @@ curve in the setting service.</p>
                 <code>bool</code>
             </td>
             <td><p>True if the volume should be muted. If this is true, then the volume is silent,
-regardless of |level|.</p>
+regardless of <code>level</code>.</p>
 </td>
         </tr></table>
 
@@ -1181,7 +1181,7 @@ regardless of |level|.</p>
             <td>
                 <code><a class='link' href='#AudioStreamSettingSource'>AudioStreamSettingSource</a></code>
             </td>
-            <td><p>The volume of |stream| is set according to the volume settings from |source|.</p>
+            <td><p>The volume of <code>stream</code> is set according to the volume settings from <code>source</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -1189,8 +1189,8 @@ regardless of |level|.</p>
             <td>
                 <code><a class='link' href='#Volume'>Volume</a></code>
             </td>
-            <td><p>User level volume setting. If the |source| is USER, then the volume is set to
-|user_volume|.</p>
+            <td><p>User level volume setting. If the <code>source</code> is USER, then the volume is set to
+<code>user_volume</code>.</p>
 </td>
         </tr></table>
 

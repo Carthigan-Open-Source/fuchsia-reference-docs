@@ -99,7 +99,7 @@ and rewritten if applicable.</p>
 ### WriteBytes {#WriteBytes}
 
 <p>Erases and writes the specified bytes from the provided vmo. If offset
-and size in |op| are not aligned to |block_size_bytes| then the driver will
+and size in <code>op</code> are not aligned to <code>block_size_bytes</code> then the driver will
 first read the partitially written blocks and combine them with the
 provided vmo.</p>
 <p>In the event that bad block is grown, the partition will shrink and

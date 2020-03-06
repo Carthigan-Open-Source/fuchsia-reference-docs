@@ -330,7 +330,7 @@ truncated at 32 characters.</p>
             <td>
                 <code>vector&lt;string&gt;</code>
             </td>
-            <td><p>DEPRECATED. Use |env_services.service_dir| to pass through services from
+            <td><p>DEPRECATED. Use <code>env_services.service_dir</code> to pass through services from
 parent environment.</p>
 </td>
         </tr><tr>

@@ -70,7 +70,7 @@ gained more than once.</p>
 ## DisplayManager {#DisplayManager}
 *Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#63)*
 
-<p>|DisplayManager| is a service that informs the client of new or removed
+<p><code>DisplayManager</code> is a service that informs the client of new or removed
 displays and allows changing of display configuration. Every display is
 associated with a DisplayRef which can also be used as a parameter to other
 apis (e.g. Scenic).</p>

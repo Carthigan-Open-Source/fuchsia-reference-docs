@@ -13,7 +13,7 @@
 ### GetInspectVmo {#GetInspectVmo}
 
 <p>Retrives a VMO containining summarized kcounter data. The vmo returned
-in |buffer| is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
+in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
 
 #### Request
 <table>

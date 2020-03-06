@@ -14,8 +14,8 @@ notifications of state change.</p>
 ### GetState {#GetState}
 
 <p>Gets the state of the button requested.
-|type| : Button type.
-@Returns: |pressed| : True if button is pressed.</p>
+<code>type</code> : Button type.
+@Returns: <code>pressed</code> : True if button is pressed.</p>
 
 #### Request
 <table>
@@ -41,12 +41,12 @@ notifications of state change.</p>
 ### RegisterNotify {#RegisterNotify}
 
 <p>Registers to receive notifications of a state change for some buttons.
-|types| : Bitmask which indicates the interested buttons. 0 means not
+<code>types</code> : Bitmask which indicates the interested buttons. 0 means not
 interested, 1 means interested. Bit position corresponds to
 ButtonType, e.g. (1 &lt;&lt; VOLUME_UP) means notify only when
 the state of the VOLUME_UP button changes. Types not listed
 in subsequent calls are removed.
-@Returns: |status| : ZX_OK if succeeds.</p>
+@Returns: <code>status</code> : ZX_OK if succeeds.</p>
 
 #### Request
 <table>
@@ -72,8 +72,8 @@ in subsequent calls are removed.
 ### OnNotify {#OnNotify}
 
 <p>Notify event. Called when state of previously registered button changes.
-|type| : Button type.
-|pressed| : True if button is pressed.</p>
+<code>type</code> : Button type.
+<code>pressed</code> : True if button is pressed.</p>
 
 
 

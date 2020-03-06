@@ -40,8 +40,8 @@ change.</p>
 
 ### HandleRequest {#HandleRequest}
 
-<p>Called to handle a request to this setup API. The request |data| is JSON.
-The response |data| must be JSON.</p>
+<p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
+The response <code>data</code> must be JSON.</p>
 
 #### Request
 <table>
@@ -77,11 +77,11 @@ The response |data| must be JSON.</p>
 ### RegisterApi {#RegisterApi}
 
 <p>Registers an API that may accept incoming data.</p>
-<p>|path| identifies how to access the API. If multiple registrations occur with
+<p><code>path</code> identifies how to access the API. If multiple registrations occur with
 the same path, then the last registration is bound, and the rest are unbound.</p>
-<p>|accepts_data| indicates whether this API should allow callers to provide
+<p><code>accepts_data</code> indicates whether this API should allow callers to provide
 data in the form of a JSON string.</p>
-<p>|security_state| indicates what level of security the caller must
+<p><code>security_state</code> indicates what level of security the caller must
 adhere to.</p>
 
 #### Request

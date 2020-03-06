@@ -13,7 +13,7 @@ able to mark VMOs as executable.</p>
 
 ### Get {#Get}
 
-<p>Get a VMEX resource handle as |resource|.</p>
+<p>Get a VMEX resource handle as <code>resource</code>.</p>
 
 #### Request
 <table>

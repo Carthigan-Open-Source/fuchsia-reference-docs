@@ -40,11 +40,11 @@ and setting up a stream.</p>
 ### CreateStream {#CreateStream}
 
 <p>Set a particular configuration and create the requested stream.
-|config_index| : Configuration index from the vector which needs to be applied.
-|stream_index| : Stream index from the vector of streams provided within a config.
-|buffer_collection| : Buffer collections for the stream.
-|stream| : Stream channel for the stream requested
-|image_format_index| : Image format index which needs to be set up upon creation.
+<code>config_index</code> : Configuration index from the vector which needs to be applied.
+<code>stream_index</code> : Stream index from the vector of streams provided within a config.
+<code>buffer_collection</code> : Buffer collections for the stream.
+<code>stream</code> : Stream channel for the stream requested
+<code>image_format_index</code> : Image format index which needs to be set up upon creation.
 If there is already an active configuration which is different than the one
 which is requested to be set, then the HAL will be closing all existing streams
 and honor this new setup call.
@@ -146,7 +146,7 @@ the HAL will just be creating this new stream while the other stream still exist
             <td>
                 <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
             </td>
-            <td><p>|constraints| should allow for all the image formats listed in image_formats.</p>
+            <td><p><code>constraints</code> should allow for all the image formats listed in image_formats.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -164,7 +164,7 @@ the HAL will just be creating this new stream while the other stream still exist
             </td>
             <td><p>We need to specify both the constraints &amp; the image formats because
 there are fixed set of resolutions supported by the Camera Controller
-so a range within the |constraints| won't be sufficient.
+so a range within the <code>constraints</code> won't be sufficient.
 Some streams support multiple resolutions for same configuration
 We would need to change the resolution runtime, without stopping the
 streaming. This provides a list of resolutions a stream would be providing.

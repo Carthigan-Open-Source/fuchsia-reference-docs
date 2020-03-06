@@ -20,7 +20,7 @@ to modify the trace controller.</p>
 
 ### InitializeTracing {#InitializeTracing}
 
-<p>Requests to initialize tracing with the specified |config|.</p>
+<p>Requests to initialize tracing with the specified <code>config</code>.</p>
 <p>A bad request will terminate the connection.</p>
 <p>The trace controller emits trace data to <code>output</code> as a sequence of
 binary formatted trace records.  Traces obtained from different providers
@@ -47,7 +47,7 @@ are delimited by metadata records within the stream.</p>
 
 <p>Requests to terminate tracing.</p>
 <p>If tracing has not yet stopped it is stopped first.
-If |options.write_results| is true, then the trace controller
+If <code>options.write_results</code> is true, then the trace controller
 continues to transfer any remaining data to the output socket
 until finished, then closes the output.</p>
 
@@ -74,12 +74,12 @@ until finished, then closes the output.</p>
 
 ### StartTracing {#StartTracing}
 
-<p>Requests to start tracing with the specified |options|.</p>
+<p>Requests to start tracing with the specified <code>options</code>.</p>
 <p>If tracing has already started then the request is ignored,
 except to send back an error code.</p>
 <p>The trace controller acknowledges the request when all
 registered providers have been started or after
-|TraceConfig.start_timeout_milliseconds| milliseconds.
+<code>TraceConfig.start_timeout_milliseconds</code> milliseconds.
 One useful reason for the has-started acknowledgement is that the
 trace program can start a program to trace knowing that all the
 providers are started.</p>
@@ -199,7 +199,7 @@ start tracing again.</p>
 ### KnownCategory {#KnownCategory}
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#225)*
 
-<p>Result of |GetKnownCategories|.</p>
+<p>Result of <code>GetKnownCategories</code>.</p>
 
 
 <table>
@@ -230,7 +230,7 @@ Type: <code>uint32</code>
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#26)*
 
 <p>The state of the tracing session.
-A &quot;session&quot; is everything between |Initialize| and |Terminate|.</p>
+A &quot;session&quot; is everything between <code>Initialize</code> and <code>Terminate</code>.</p>
 
 
 <table>
@@ -504,7 +504,7 @@ If false then discard trace results.</p>
             <td><p>Whether and how to clear the buffer when starting data collection.
 This allows, for example, multiple Start/Stop trace runs to be
 collected in the same buffer.</p>
-<p>If the preceding |Stop()| request had |save_after_stopped=true|
+<p>If the preceding <code>Stop()</code> request had <code>save_after_stopped=true</code>
 then this value is overridden to CLEAR_ENTIRE_BUFFER to avoid
 duplicate data being saved.</p>
 </td>
@@ -515,7 +515,7 @@ duplicate data being saved.</p>
                 <code>vector&lt;string&gt;[100]</code>
             </td>
             <td><p>The trace categories to add to the initial set provided in
-|TraceConfig|. If the combined number of categories goes over the
+<code>TraceConfig</code>. If the combined number of categories goes over the
 limit then the extra categories past the limit are discarded.</p>
 </td>
         </tr></table>
@@ -548,7 +548,7 @@ trace and start a new one.</p>
 
 *Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#233)*
 
-<p>Result of |GetProviders|.</p>
+<p>Result of <code>GetProviders</code>.</p>
 
 
 <table>
