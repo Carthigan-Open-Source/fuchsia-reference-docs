@@ -1,0 +1,581 @@
+[TOC]
+
+# fuchsia.lowpan
+
+
+
+
+## **STRUCTS**
+
+### BeaconInfo {#BeaconInfo}
+*Defined in [fuchsia.lowpan/beacon_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/beacon_info.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>identity</code></td>
+            <td>
+                <code><a class='link' href='#Identity'>Identity</a></code>
+            </td>
+            <td><p>The identity of the network being advertised by
+this beacon.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rssi</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>RSSI of the beacon, measured in dBm.
+If unspecified, set to -128 (<code>RSSI_UNSPECIFIED</code>).</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>lqi</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Link Quality Index (LQI) of the beacon.</p>
+<ul>
+<li>A value of 0 (<code>LQI_UNSPECIFIED</code>) indicates that the LQI
+was not set.</li>
+<li>A value of 1 indicates the worst possible
+quality where the decoded beacon is still valid.</li>
+<li>A value of 255 indicates the best possible
+quality that can be recognized by the radio
+hardware.</li>
+<li>Values 2-254 are intended to represent relative
+quality levels evenly distributed between the
+worst and best, with lower values always
+indicating a worse quality than higher values.</li>
+</ul>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[16]</code>
+            </td>
+            <td><p>The MAC address associated with this beacon.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>vector&lt;int32&gt;[32]</code>
+            </td>
+            <td><p>A collection of integers representing any
+flags associated with this beacon, like
+<code>BEACON_INFO_FLAG_CAN_ASSIST</code>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ProvisioningParams {#ProvisioningParams}
+*Defined in [fuchsia.lowpan/provisioning_params.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/provisioning_params.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>identity</code></td>
+            <td>
+                <code><a class='link' href='#Identity'>Identity</a></code>
+            </td>
+            <td><p>The identity of the network.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>credential</code></td>
+            <td>
+                <code><a class='link' href='#Credential'>Credential</a>?</code>
+            </td>
+            <td><p>The credential used to authenticate to
+the network.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### Role {#Role}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.lowpan/role.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/role.fidl#10)*
+
+<p>LoWPAN Role Type.</p>
+<p>This type describes the role a device can assume on a network.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DETACHED</code></td>
+            <td><code>1</code></td>
+            <td><p>Detached role. The interface is not
+currently participating on the network,
+either because it cannot find a parent</p>
+</td>
+        </tr><tr>
+            <td><code>END_DEVICE</code></td>
+            <td><code>2</code></td>
+            <td><p>End-device role. End devices do not route
+traffic on behalf of other nodes.</p>
+</td>
+        </tr><tr>
+            <td><code>ROUTER</code></td>
+            <td><code>3</code></td>
+            <td><p>Router role. Routers help route traffic
+around the mesh network.</p>
+<p>Note that this role is independent of the
+device being a &quot;border router&quot;.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>SLEEPY_END_DEVICE</code></td>
+            <td><code>4</code></td>
+            <td><p>Sleepy End-Device role.</p>
+<p>End devices with this role are nominally asleep,
+waking up periodically to check in with their
+parent to see if there are packets destined for
+them. Such devices are capable of extraordinarily
+low power consumption, but packet latency can be
+on the order of dozens of seconds(depending on how
+the node is configured). Not all network types
+support this role.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>SLEEPY_ROUTER</code></td>
+            <td><code>5</code></td>
+            <td><p>Sleepy-router role.</p>
+<p>Routers with this role are nominally asleep,
+waking up periodically to check in with
+other routers and their children.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>LEADER</code></td>
+            <td><code>6</code></td>
+            <td><p>Leader role.</p>
+<p>On Thread networks, for each partition/fragment
+one router is designated as the &quot;leader&quot;, which
+means that it is considered authoritative for
+all network data. In most cases this role can be
+considered as a synonym to Role::ROUTER.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>COORDINATOR</code></td>
+            <td><code>7</code></td>
+            <td><p>Coordinator role.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr></table>
+
+### ConnectivityState {#ConnectivityState}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.lowpan/state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/state.fidl#11)*
+
+<p>LoWPAN Connectivity State</p>
+<p>This enum describes the level of connectivity being provided
+by a device.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INACTIVE</code></td>
+            <td><code>1</code></td>
+            <td><p>Inactive state.</p>
+<p>In this state the device is unprovisioned and administratively
+disabled (inactive).</p>
+<p>This state can always be explicitly entered by calling <code>Leave</code>
+followed by <code>SetActive(false)</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>READY</code></td>
+            <td><code>2</code></td>
+            <td><p>Ready state.</p>
+<p>In this state the device is provisioned for a network, but is
+administratively disabled (inactive).</p>
+<p>This state can be directly entered with the following actions
+based on the current connectivity state:</p>
+<ul>
+<li><code>INACTIVE</code>: by calling <code>ProvisionNetwork(...)</code>.</li>
+<li><code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>: by calling <code>SetActive(false)</code>.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>OFFLINE</code></td>
+            <td><code>3</code></td>
+            <td><p>Offline state.</p>
+<p>In this state the device is administratively enabled (active)
+but is not provisioned and thus has no network to attach to.</p>
+<p>This state can be directly entered with the following actions
+based on the current connectivity state:</p>
+<ul>
+<li><code>INACTIVE</code>: by calling <code>SetActive(true)</code>.</li>
+<li><code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>: by calling <code>Leave()</code>.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>ATTACHING</code></td>
+            <td><code>4</code></td>
+            <td><p>Attaching state.</p>
+<p>In this state the device is administratively enabled
+(active) and either provisioned for a network or shortly
+about to become provisioned for a network.</p>
+<p>The interface enters this state when it starts the process
+of trying to find other nodes so that it can attach to any
+pre-existing network fragment, or when it is in the process
+of calculating the optimal values for unspecified parameters
+when forming a new network.</p>
+<p>This state can be directly entered with the following actions
+based on the current connectivity state:</p>
+<ul>
+<li><code>READY</code>: by calling <code>SetActive(true)</code></li>
+<li><code>OFFLINE</code>, <code>ATTACHING</code>, <code>ATTACHED</code>, <code>ISOLATED</code>, <code>COMMISSIONING</code>:
+by calling <code>ProvisionNetwork(...)</code>, <code>FormNetwork(...)</code>, or <code>JoinNetwork(...)</code></li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>ATTACHED</code></td>
+            <td><code>5</code></td>
+            <td><p>Attached state.</p>
+<p>In this state the device is both administratively enabled
+(active) and provisioned for a network. The device is an
+active participant on the network and can communicate with
+peers.</p>
+<p>This state usually implies that peers are available, but that
+may not actually be the case due to current network conditions
+or privacy-protecting measures.</p>
+<p>This state cannot generally be entered directly, rather
+the device will enter this state automatically from the
+<code>ATTACHING</code> or <code>ISOLATED</code> states once connectivity has been
+(re)established.</p>
+</td>
+        </tr><tr>
+            <td><code>ISOLATED</code></td>
+            <td><code>6</code></td>
+            <td><p>Isolated state.</p>
+<p>In this state the device is both administratively enabled
+(active) and provisioned for a network. However, the device
+has no connectivity because there are no peers in range on
+the provisioned network.</p>
+<p>Once peer devices on the same network come into range
+the connectivity state will eventually switch back to
+<code>ATTACHED</code>, indicating restored connectivity with at least
+one peer.</p>
+<p>This state cannot generally be entered directly, rather
+the device may enter this state automatically from the
+<code>ATTACHING</code> or <code>ATTACHED</code> states.</p>
+</td>
+        </tr><tr>
+            <td><code>COMMISSIONING</code></td>
+            <td><code>7</code></td>
+            <td><p>Commissioning state.</p>
+<p>Currently unused, but will later be used to
+support in-band commissioning. It is usually appropriate
+to consider this as a synonym for the <code>ATTACHING</code> state
+except that the device remains unprovisioned.</p>
+</td>
+        </tr></table>
+
+
+
+## **TABLES**
+
+### ChannelInfo {#ChannelInfo}
+
+
+*Defined in [fuchsia.lowpan/channel_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/channel_info.fidl#7)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>index</code></td>
+            <td>
+                <code><a class='link' href='#ChannelIndex'>ChannelIndex</a></code>
+            </td>
+            <td><p>The index used by the interface to identify
+this channel.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>id</code></td>
+            <td>
+                <code>string[16]</code>
+            </td>
+            <td><p>Human-readable identifier for channel.</p>
+<p>For most network types, this is just
+the string representation of the index.
+However, some network types might have
+non-integer ways of identifying specific
+channels. This field allows the application
+to display the name of the channel correctly
+under such circumstances.</p>
+<p>The allowed characters include:</p>
+<ul>
+<li>Dash (<code>-</code>), Underscore (<code>_</code>), Plus(<code>+</code>), Semicolon(<code>:</code>)</li>
+<li>Numbers (<code>0</code>-<code>9</code>)</li>
+<li>Letters (<code>a</code>-<code>z</code>, <code>A</code>-<code>Z</code>)</li>
+</ul>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>max_transmit_power</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td><p>The maximum transmit power allowed on
+this channel, in dBm.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>spectrum_center_frequency</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The center RF frequency of this channel, in Hz.</p>
+<p>For example, 802.15.4 has the following values:</p>
+<p>Channel | Center Frequency (Hz)
+--------|----------------------
+11      | 2,405,000,000
+12      | 2,410,000,000
+13      | 2,415,000,000
+14      | 2,420,000,000
+15      | 2,425,000,000
+16      | 2,430,000,000
+17      | 2,435,000,000
+18      | 2,440,000,000
+19      | 2,445,000,000
+20      | 2,450,000,000
+21      | 2,455,000,000
+22      | 2,460,000,000
+23      | 2,465,000,000
+24      | 2,470,000,000
+25      | 2,475,000,000
+26      | 2,480,000,000</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>spectrum_bandwidth</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The RF spectrum bandwidth used by this
+channel where the power level is expected to
+be higher than -20dBr, in Hz.</p>
+<p>For example, 802.15.4 channels 11 thru 26 would
+have the value 2,000,000 (2 MHz).</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>masked_by_regulatory_domain</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates if this channel is masked by the
+current regulatory domain and is thus unable
+to be used.</p>
+</td>
+        </tr></table>
+
+### Identity {#Identity}
+
+
+*Defined in [fuchsia.lowpan/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/identity.fidl#7)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>raw_name</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[63]</code>
+            </td>
+            <td><p>The raw bytes for the network name.
+This is typically a <a href="https://tools.ietf.org/html/rfc3454">StringPrep'd</a> UTF8 encoding.</p>
+<p>Note that extra care must be taken when displaying
+this value to users, since there are many ways
+to make visually similar UTF8 strings that
+have differing bytecode representations.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>xpanid</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+            <td><p>Extended PANID.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>net_type</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>String identifying the type of network.</p>
+<p>Well-known protocol ids are associated with
+specific string values (like &quot;org.threadgroup.std.thread&quot;
+or &quot;org.zigbee.std.zigbee-ip&quot;). For unknown protocol ids,
+the string will map to something like
+<code>fuchsia.lowpan.net_type.802.15.4.pid.XX</code>, where <code>XX</code> is
+the value of the protocol id from a 802.14.5 beacon.
+This field is optional when joining, forming, or provisioning.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='#ChannelIndex'>ChannelIndex</a></code>
+            </td>
+            <td><p>Channel Index.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>panid</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>PANID for 802.14.5-based networks (or the equivalent).</p>
+</td>
+        </tr></table>
+
+
+
+## **UNIONS**
+
+### Credential {#Credential}
+*Defined in [fuchsia.lowpan/credential.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/credential.fidl#14)*
+
+<p>Describes a LoWPAN credential.</p>
+<p>Currently only supports a symmetric master key,
+but may be extended in the future to support other
+types of credentials, such as passwords, PAKE
+secrets, or a reference to a certificate/private-key
+pair.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>master_key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td><p>Describes a symmetric key credential.</p>
+<p>The size of the symmetric key is defined by the
+underlying network technology. For Thread this
+is a 16-byte value.</p>
+<p>Note that this value is not a password.</p>
+</td>
+        </tr></table>
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BEACON_INFO_FLAG_CAN_ASSIST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/beacon_info.fidl#7">BEACON_INFO_FLAG_CAN_ASSIST</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="LQI_UNSPECIFIED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#7">LQI_UNSPECIFIED</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="RSSI_UNSPECIFIED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#8">RSSI_UNSPECIFIED</a></td>
+            <td>
+                    <code>-128</code>
+                </td>
+                <td><code>int8</code></td>
+            <td></td>
+        </tr>
+    <tr id="CHANNEL_UNSPECIFIED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#9">CHANNEL_UNSPECIFIED</a></td>
+            <td>
+                    <code>65535</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_CHANNELS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#11">MAX_CHANNELS</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NET_TYPE_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#12">MAX_NET_TYPE_LEN</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="NET_TYPE_THREAD_1_X">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#14">NET_TYPE_THREAD_1_X</a></td>
+            <td><code>org.threadgroup.std.thread.1</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="NET_TYPE_ZIGBEE_IP_1_X">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#15">NET_TYPE_ZIGBEE_IP_1_X</a></td>
+            <td><code>org.zigbee.std.zigbee-ip.1</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="NET_TYPE_UNKNOWN_802_15_4_PID">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#16">NET_TYPE_UNKNOWN_802_15_4_PID</a></td>
+            <td><code>fuchsia.lowpan.net_type.802.15.4.pid</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="NET_TYPE_RAW_6LOWPAN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#17">NET_TYPE_RAW_6LOWPAN</a></td>
+            <td><code>fuchsia.lowpan.net_type.6lowpan</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    
+</table>
+
+
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NetworkType">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#19">NetworkType</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_NET_TYPE_LEN'>MAX_NET_TYPE_LEN</a></code>]</td>
+            <td></td>
+        </tr><tr id="ChannelIndex">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#21">ChannelIndex</a></td>
+            <td>
+                <code>uint16</code></td>
+            <td></td>
+        </tr></table>
+
