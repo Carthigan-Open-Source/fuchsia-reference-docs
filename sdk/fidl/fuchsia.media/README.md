@@ -124,7 +124,7 @@ device based on value passed for the loopback flag.</p>
         </tr></table>
 
 ## AudioCapturer {#AudioCapturer}
-*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#273)*
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#272)*
 
 <p>AudioCapturer</p>
 <p>An AudioCapturer is an interface returned from an fuchsia.media.Audio's
@@ -1332,7 +1332,7 @@ status to be changed simultaneously.</p>
 
 
 ## AudioRenderer {#AudioRenderer}
-*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#23)*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#22)*
 
 <p>AudioRenderers can be in one of two states at any time: <em>configurable</em> or <em>operational</em>. A
 renderer is considered operational whenever it has packets queued to be rendered; otherwise it
@@ -1979,7 +1979,7 @@ was selected. Returns 0 if no deadline profile was selected.</p>
         </tr></table>
 
 ## StreamBufferSet {#StreamBufferSet}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#15)*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#14)*
 
 <p>Manages a set of payload buffers for a stream. This interface is typically
 inherited along with <code>StreamSink</code> or <code>StreamSource</code> to enable the transport
@@ -2030,7 +2030,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamSink {#StreamSink}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#36)*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#34)*
 
 <p>Consumes a stream of packets. This interface is typically inherited along
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
@@ -2121,7 +2121,7 @@ and not yet released.</p>
 
 
 ## StreamSource {#StreamSource}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#70)*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#67)*
 
 <p>Produces a stream of packets. This interface is typically inherited along
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
@@ -2198,7 +2198,7 @@ via <code>OnPacketProduced</code>.</p>
 
 
 ## SimpleStreamSink {#SimpleStreamSink}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#97)*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#94)*
 
 <p>A StreamSink that uses StreamBufferSet for buffer management.</p>
 
@@ -3511,7 +3511,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### StreamPacket {#StreamPacket}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#103)*
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#100)*
 
 <p>Describes a packet consumed by <code>StreamSink</code> or produced by <code>StreamSource</code>.</p>
 
@@ -6782,7 +6782,7 @@ website.</p>
 </td>
         </tr>
     <tr id="NO_TIMESTAMP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#152">NO_TIMESTAMP</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#149">NO_TIMESTAMP</a></td>
             <td>
                     <code>9223372036854775807</code>
                 </td>
@@ -6793,7 +6793,7 @@ packet depends on the context in which the <code>StreamPacket</code> is used.</p
 </td>
         </tr>
     <tr id="STREAM_PACKET_FLAG_KEY_FRAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#159">STREAM_PACKET_FLAG_KEY_FRAME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#156">STREAM_PACKET_FLAG_KEY_FRAME</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -6804,7 +6804,7 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
     <tr id="STREAM_PACKET_FLAG_DROPPABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#165">STREAM_PACKET_FLAG_DROPPABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#162">STREAM_PACKET_FLAG_DROPPABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -6816,7 +6816,7 @@ other frames.</p>
 </td>
         </tr>
     <tr id="STREAM_PACKET_FLAG_DISCONTINUITY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#170">STREAM_PACKET_FLAG_DISCONTINUITY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#167">STREAM_PACKET_FLAG_DISCONTINUITY</a></td>
             <td>
                     <code>4</code>
                 </td>

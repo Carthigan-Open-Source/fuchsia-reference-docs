@@ -1558,7 +1558,7 @@ between operations.</p>
         </tr></table>
 
 ## Node {#Node}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#12)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#11)*
 
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
@@ -2262,7 +2262,7 @@ and empty set (<code>{}</code>) notations.</p>
 </table>
 
 ### Node_GetToken_Response {#Node_GetToken_Response}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#70)*
 
 
 
@@ -2278,7 +2278,7 @@ and empty set (<code>{}</code>) notations.</p>
 </table>
 
 ### Node_GetAttributes_Response {#Node_GetAttributes_Response}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 
 
@@ -2294,7 +2294,7 @@ and empty set (<code>{}</code>) notations.</p>
 </table>
 
 ### Node_UpdateAttributes_Response {#Node_UpdateAttributes_Response}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#91)*
 
 
 
@@ -2303,7 +2303,7 @@ and empty set (<code>{}</code>) notations.</p>
 </table>
 
 ### Node_Sync_Response {#Node_Sync_Response}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#102)*
 
 
 
@@ -3298,7 +3298,7 @@ directory.</p>
         </tr></table>
 
 ### Node_GetToken_Result {#Node_GetToken_Result}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#71)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#70)*
 
 
 <table>
@@ -3317,7 +3317,7 @@ directory.</p>
         </tr></table>
 
 ### Node_GetAttributes_Result {#Node_GetAttributes_Result}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#84)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#83)*
 
 
 <table>
@@ -3336,7 +3336,7 @@ directory.</p>
         </tr></table>
 
 ### Node_UpdateAttributes_Result {#Node_UpdateAttributes_Result}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#92)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#91)*
 
 
 <table>
@@ -3355,7 +3355,7 @@ directory.</p>
         </tr></table>
 
 ### Node_Sync_Result {#Node_Sync_Result}
-*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#103)*
+*Defined in [fuchsia.io2/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-io2/node.fidl#102)*
 
 
 <table>

@@ -154,7 +154,7 @@
         </tr></table>
 
 ## InspectVmoProvider {#InspectVmoProvider}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#11)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#10)*
 
 <p>It is treated as a separate protocol for extension if necessary.</p>
 
@@ -182,7 +182,7 @@
         </tr></table>
 
 ## Ftl {#Ftl}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#17)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#16)*
 
 
 ### GetVmo {#GetVmo}
@@ -344,7 +344,7 @@
 </table>
 
 ### InspectVmoProvider_GetVmo_Response {#InspectVmoProvider_GetVmo_Response}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#14)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#13)*
 
 
 
@@ -368,7 +368,7 @@
 ## **UNIONS**
 
 ### InspectVmoProvider_GetVmo_Result {#InspectVmoProvider_GetVmo_Result}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#14)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#13)*
 
 
 <table>

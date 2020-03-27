@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#57)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#56)*
 
 <p>Legacy synchronous device interface.
 New drivers should implement NewDevice instead.</p>
@@ -57,7 +57,7 @@ New drivers should implement NewDevice instead.</p>
         </tr></table>
 
 ## NewDevice {#NewDevice}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#68)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#67)*
 
 <p>FIDL device utilizing the new asynchronous serial driver
 instead of the synchronous FDIO-backed read/write interface.
@@ -154,7 +154,7 @@ New drivers should implement this instead of the Device interface above.</p>
         </tr></table>
 
 ## NewDeviceProxy {#NewDeviceProxy}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#78)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#77)*
 
 
 ### GetChannel {#GetChannel}
@@ -177,7 +177,7 @@ New drivers should implement this instead of the Device interface above.</p>
 ## **STRUCTS**
 
 ### NewDevice_Read_Response {#NewDevice_Read_Response}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#72)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#71)*
 
 
 
@@ -193,7 +193,7 @@ New drivers should implement this instead of the Device interface above.</p>
 </table>
 
 ### NewDevice_Write_Response {#NewDevice_Write_Response}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#75)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#74)*
 
 
 
@@ -370,7 +370,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### NewDevice_Read_Result {#NewDevice_Read_Result}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#72)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#71)*
 
 
 <table>
@@ -389,7 +389,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### NewDevice_Write_Result {#NewDevice_Write_Result}
-*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#75)*
+*Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#74)*
 
 
 <table>

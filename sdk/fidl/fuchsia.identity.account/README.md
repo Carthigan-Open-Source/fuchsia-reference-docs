@@ -461,7 +461,7 @@ changes.</p>
     </table>
 
 ## AuthTarget {#AuthTarget}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#37)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#36)*
 
 <p>A protocol that is extended by other protocols defining an entity
 (referred to as the &quot;target&quot;) with an authentication state, such as a
@@ -544,7 +544,7 @@ callback</p>
         </tr></table>
 
 ## Account {#Account}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#71)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#70)*
 
 <p>A protocol that exposes information about the personae and recovery account
 for a Fuchsia account and provides methods to manipulate these. It also
@@ -932,7 +932,7 @@ supported.</p>
         </tr></table>
 
 ## Persona {#Persona}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#180)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#179)*
 
 <p>A protocol that exposes basic information about a Fuchsia persona and access
 to the authentication tokens that are visible through it.</p>
@@ -1431,7 +1431,7 @@ be reported.</p>
 </table>
 
 ### AuthTarget_GetAuthState_Response {#AuthTarget_GetAuthState_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#43)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 
 
@@ -1447,7 +1447,7 @@ be reported.</p>
 </table>
 
 ### AuthTarget_RegisterAuthListener_Response {#AuthTarget_RegisterAuthListener_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#59)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 
 
@@ -1456,7 +1456,7 @@ be reported.</p>
 </table>
 
 ### Account_GetDefaultPersona_Response {#Account_GetDefaultPersona_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#96)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#95)*
 
 
 
@@ -1472,7 +1472,7 @@ be reported.</p>
 </table>
 
 ### Account_GetPersona_Response {#Account_GetPersona_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#103)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#102)*
 
 
 
@@ -1481,7 +1481,7 @@ be reported.</p>
 </table>
 
 ### Account_GetRecoveryAccount_Response {#Account_GetRecoveryAccount_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#113)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#112)*
 
 
 
@@ -1497,7 +1497,7 @@ be reported.</p>
 </table>
 
 ### Account_SetRecoveryAccount_Response {#Account_SetRecoveryAccount_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#122)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#121)*
 
 
 
@@ -1506,7 +1506,7 @@ be reported.</p>
 </table>
 
 ### Account_GetAuthMechanismEnrollments_Response {#Account_GetAuthMechanismEnrollments_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#126)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#125)*
 
 
 
@@ -1522,7 +1522,7 @@ be reported.</p>
 </table>
 
 ### Account_CreateAuthMechanismEnrollment_Response {#Account_CreateAuthMechanismEnrollment_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#139)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#138)*
 
 
 
@@ -1538,7 +1538,7 @@ be reported.</p>
 </table>
 
 ### Account_RemoveAuthMechanismEnrollment_Response {#Account_RemoveAuthMechanismEnrollment_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#146)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#145)*
 
 
 
@@ -1547,7 +1547,7 @@ be reported.</p>
 </table>
 
 ### Account_Lock_Response {#Account_Lock_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#156)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#155)*
 
 
 
@@ -1556,7 +1556,7 @@ be reported.</p>
 </table>
 
 ### Account_GetDataDirectory_Response {#Account_GetDataDirectory_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#170)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#169)*
 
 
 
@@ -1565,7 +1565,7 @@ be reported.</p>
 </table>
 
 ### Persona_GetTokenManager_Response {#Persona_GetTokenManager_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#201)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#200)*
 
 
 
@@ -1574,7 +1574,7 @@ be reported.</p>
 </table>
 
 ### Persona_GetKeyManager_Response {#Persona_GetKeyManager_Response}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#220)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#219)*
 
 
 
@@ -2010,7 +2010,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AuthTarget_GetAuthState_Result {#AuthTarget_GetAuthState_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#43)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#42)*
 
 
 <table>
@@ -2029,7 +2029,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### AuthTarget_RegisterAuthListener_Result {#AuthTarget_RegisterAuthListener_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#59)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#58)*
 
 
 <table>
@@ -2048,7 +2048,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetDefaultPersona_Result {#Account_GetDefaultPersona_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#96)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#95)*
 
 
 <table>
@@ -2067,7 +2067,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetPersona_Result {#Account_GetPersona_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#103)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#102)*
 
 
 <table>
@@ -2086,7 +2086,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetRecoveryAccount_Result {#Account_GetRecoveryAccount_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#113)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#112)*
 
 
 <table>
@@ -2105,7 +2105,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_SetRecoveryAccount_Result {#Account_SetRecoveryAccount_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#122)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#121)*
 
 
 <table>
@@ -2124,7 +2124,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetAuthMechanismEnrollments_Result {#Account_GetAuthMechanismEnrollments_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#126)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#125)*
 
 
 <table>
@@ -2143,7 +2143,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_CreateAuthMechanismEnrollment_Result {#Account_CreateAuthMechanismEnrollment_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#139)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#138)*
 
 
 <table>
@@ -2162,7 +2162,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_RemoveAuthMechanismEnrollment_Result {#Account_RemoveAuthMechanismEnrollment_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#146)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#145)*
 
 
 <table>
@@ -2181,7 +2181,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_Lock_Result {#Account_Lock_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#156)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#155)*
 
 
 <table>
@@ -2200,7 +2200,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Account_GetDataDirectory_Result {#Account_GetDataDirectory_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#170)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#169)*
 
 
 <table>
@@ -2219,7 +2219,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Persona_GetTokenManager_Result {#Persona_GetTokenManager_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#201)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#200)*
 
 
 <table>
@@ -2238,7 +2238,7 @@ attempt. User consent or input is required before any retry.</p>
         </tr></table>
 
 ### Persona_GetKeyManager_Result {#Persona_GetKeyManager_Result}
-*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#220)*
+*Defined in [fuchsia.identity.account/auth_target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.account/auth_target.fidl#219)*
 
 
 <table>
