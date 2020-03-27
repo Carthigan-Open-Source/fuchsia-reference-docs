@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Stack {#Stack}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#140)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#136)*
 
 
 ### AddEthernetInterface {#AddEthernetInterface}
@@ -392,7 +392,7 @@ table. If no entry for the subnet exists, an error is returned.</p>
         </tr></table>
 
 ## Log {#Log}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#214)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#210)*
 
 
 ### SetLogLevel {#SetLogLevel}
@@ -426,7 +426,7 @@ See syslog/logger.go for level definition.</p>
 ## **STRUCTS**
 
 ### Stack_AddEthernetInterface_Response {#Stack_AddEthernetInterface_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#143)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#139)*
 
 
 
@@ -442,7 +442,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DelEthernetInterface_Response {#Stack_DelEthernetInterface_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#146)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#142)*
 
 
 
@@ -451,7 +451,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_GetInterfaceInfo_Response {#Stack_GetInterfaceInfo_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#152)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#148)*
 
 
 
@@ -467,7 +467,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_EnableInterface_Response {#Stack_EnableInterface_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#155)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#151)*
 
 
 
@@ -476,7 +476,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DisableInterface_Response {#Stack_DisableInterface_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#158)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#154)*
 
 
 
@@ -485,7 +485,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_AddInterfaceAddress_Response {#Stack_AddInterfaceAddress_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#162)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#158)*
 
 
 
@@ -494,7 +494,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DelInterfaceAddress_Response {#Stack_DelInterfaceAddress_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#166)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#162)*
 
 
 
@@ -503,7 +503,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_AddForwardingEntry_Response {#Stack_AddForwardingEntry_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#175)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#171)*
 
 
 
@@ -512,7 +512,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DelForwardingEntry_Response {#Stack_DelForwardingEntry_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#180)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#176)*
 
 
 
@@ -521,7 +521,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_EnablePacketFilter_Response {#Stack_EnablePacketFilter_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#183)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#179)*
 
 
 
@@ -530,7 +530,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Stack_DisablePacketFilter_Response {#Stack_DisablePacketFilter_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#186)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#182)*
 
 
 
@@ -539,7 +539,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### Log_SetLogLevel_Response {#Log_SetLogLevel_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#217)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#213)*
 
 
 
@@ -548,7 +548,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### InterfaceAddress {#InterfaceAddress}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#51)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#47)*
 
 
 
@@ -573,7 +573,7 @@ See syslog/logger.go for level definition.</p>
 </table>
 
 ### InterfaceInfo {#InterfaceInfo}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#59)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#55)*
 
 
 
@@ -600,7 +600,7 @@ subsequently re-added. It is not stable across netstack instances.</p>
 </table>
 
 ### InterfaceProperties {#InterfaceProperties}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#69)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#65)*
 
 
 
@@ -608,9 +608,9 @@ subsequently re-added. It is not stable across netstack instances.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
             </td>
-            <td><p>Human friendly name of the interface. eg. eth001, wlanx35.</p>
+            <td><p>Human-readable name of the interface. eg. eth001, wlanx35.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -684,7 +684,7 @@ fuchsia.hardware.ethernet.<code>INFO_FEATURE_*</code>.</p>
 </table>
 
 ### ForwardingEntry {#ForwardingEntry}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#112)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#108)*
 
 <p>An entry in the forwarding table for the network stack.</p>
 
@@ -710,7 +710,7 @@ fuchsia.hardware.ethernet.<code>INFO_FEATURE_*</code>.</p>
 </table>
 
 ### InterfaceStatusChange {#InterfaceStatusChange}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#120)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#116)*
 
 
 
@@ -741,7 +741,7 @@ fuchsia.hardware.ethernet.<code>INFO_FEATURE_*</code>.</p>
 ### PresenceStatus {#PresenceStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#24)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#20)*
 
 
 
@@ -761,7 +761,7 @@ Type: <code>uint32</code>
 ### PhysicalStatus {#PhysicalStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#31)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#27)*
 
 
 
@@ -781,7 +781,7 @@ Type: <code>uint32</code>
 ### AdministrativeStatus {#AdministrativeStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#38)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#34)*
 
 
 
@@ -801,7 +801,7 @@ Type: <code>uint32</code>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#128)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#124)*
 
 
 
@@ -843,7 +843,7 @@ Type: <code>uint32</code>
 ### LogLevelFilter {#LogLevelFilter}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#204)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#200)*
 
 <p>Note LogLevelFilter and protocol Log is transient,
 and is planned to be deprecated by logger.fidl's LogLevelFilter.
@@ -884,7 +884,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
 ## **UNIONS**
 
 ### Stack_AddEthernetInterface_Result {#Stack_AddEthernetInterface_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#143)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#139)*
 
 
 <table>
@@ -903,7 +903,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DelEthernetInterface_Result {#Stack_DelEthernetInterface_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#146)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#142)*
 
 
 <table>
@@ -922,7 +922,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_GetInterfaceInfo_Result {#Stack_GetInterfaceInfo_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#152)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#148)*
 
 
 <table>
@@ -941,7 +941,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_EnableInterface_Result {#Stack_EnableInterface_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#155)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#151)*
 
 
 <table>
@@ -960,7 +960,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DisableInterface_Result {#Stack_DisableInterface_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#158)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#154)*
 
 
 <table>
@@ -979,7 +979,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_AddInterfaceAddress_Result {#Stack_AddInterfaceAddress_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#162)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#158)*
 
 
 <table>
@@ -998,7 +998,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DelInterfaceAddress_Result {#Stack_DelInterfaceAddress_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#166)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#162)*
 
 
 <table>
@@ -1017,7 +1017,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_AddForwardingEntry_Result {#Stack_AddForwardingEntry_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#175)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#171)*
 
 
 <table>
@@ -1036,7 +1036,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DelForwardingEntry_Result {#Stack_DelForwardingEntry_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#180)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#176)*
 
 
 <table>
@@ -1055,7 +1055,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_EnablePacketFilter_Result {#Stack_EnablePacketFilter_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#183)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#179)*
 
 
 <table>
@@ -1074,7 +1074,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Stack_DisablePacketFilter_Result {#Stack_DisablePacketFilter_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#186)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#182)*
 
 
 <table>
@@ -1093,7 +1093,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### Log_SetLogLevel_Result {#Log_SetLogLevel_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#217)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#213)*
 
 
 <table>
@@ -1112,7 +1112,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### InterfaceStatus {#InterfaceStatus}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#45)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#41)*
 
 
 <table>
@@ -1137,7 +1137,7 @@ This definition is to support syslog/logger.go and Netstack2.</p>
         </tr></table>
 
 ### ForwardingDestination {#ForwardingDestination}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#103)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#99)*
 
 <p>A ForwardingDestination represents either the device that should transmit a packet or the address
 of the next hop in the route.</p>
@@ -1169,28 +1169,22 @@ of the next hop in the route.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="interface_address_list">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#11">interface_address_list</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#12">interface_address_list</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>A list of IP addresses for an interface.</p>
 </td>
         </tr><tr id="device_path">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#14">device_path</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#15">device_path</a></td>
             <td>
                 <code>string</code></td>
             <td><p>A path to a device node.</p>
 </td>
         </tr><tr id="interface_list">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#17">interface_list</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#18">interface_list</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>A list of interface descriptors.</p>
-</td>
-        </tr><tr id="interface_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net-stack/stack.fidl#22">interface_name</a></td>
-            <td>
-                <code>string</code></td>
-            <td><p>An alias that may be used to refer to an interface.</p>
 </td>
         </tr></table>
 
