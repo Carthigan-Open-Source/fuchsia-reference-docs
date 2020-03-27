@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Loader {#Loader}
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#121)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#124)*
 
 <p>An HTTP loader.</p>
 <p>The loader can service many HTTP requests concurrently. The loader tracks
@@ -69,7 +69,7 @@ to the <code>LoaderClient</code>.</p>
 
 
 ## LoaderClient {#LoaderClient}
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#143)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#146)*
 
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
@@ -228,12 +228,19 @@ Content-Length header will automatically be added.</p>
             <td><p>Determines when to give up on waiting for a response from the server. If no deadline is
 provided, the implementation will provide a reasonable default.</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>url_as_bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### RedirectTarget {#RedirectTarget}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#79)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#82)*
 
 <p>A description of the redirect the server requested.</p>
 <p>The semantics of an HTTP redirect vary according to the status code use to
@@ -272,7 +279,7 @@ agree on the interpretation of the redirect response from the server.</p>
 ### Response {#Response}
 
 
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#91)*
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#94)*
 
 <p>A response to an HTTP request.</p>
 
