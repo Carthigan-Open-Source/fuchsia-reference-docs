@@ -462,6 +462,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.castwindow/index">fuchsia.castwindow</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.cobalt/index">fuchsia.cobalt</a></td>
     <td></td>
 </tr>
@@ -1456,6 +1460,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.ui.views.accessibility/index">fuchsia.ui.views.accessibility</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.ultrasound/index">fuchsia.ultrasound</a></td>
     <td></td>
 </tr>
 <tr>

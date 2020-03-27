@@ -264,8 +264,55 @@ interface can be used to inspect and modify the state of the store.</p>
 
 
 
-## SecureStore {#SecureStore}
+## Store2 {#Store2}
 *Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#116)*
+
+<p>A copy of |Store| in all but name. Behaves identically to |Store|.
+See: fxb/48802</p>
+
+### Identify {#Identify}
+
+<p>Identify should be called at the beginning of a connection to identify
+which client service's store is to be accessed. In the future this will
+be deprecated in favor of component monikers, and each client will only
+be able to access its own store.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateAccessor {#CreateAccessor}
+
+<p>Creates a accessor for interacting with the store. The resulting
+interface can be used to inspect and modify the state of the store.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>read_only</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>accessor_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#StoreAccessor'>StoreAccessor</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## SecureStore {#SecureStore}
+*Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#123)*
 
 <p>Interface used to interact with a given client's key/value store. The bytes
 type is disabled in this store.</p>

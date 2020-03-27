@@ -227,6 +227,8 @@ toc:
   path: /reference/fidl/fuchsia.castsetup
 - title: fuchsia.castsysteminfo
   path: /reference/fidl/fuchsia.castsysteminfo
+- title: fuchsia.castwindow
+  path: /reference/fidl/fuchsia.castwindow
 - title: fuchsia.cobalt
   path: /reference/fidl/fuchsia.cobalt
 - title: fuchsia.cobalt.test
@@ -719,6 +721,8 @@ toc:
   path: /reference/fidl/fuchsia.ui.views
 - title: fuchsia.ui.views.accessibility
   path: /reference/fidl/fuchsia.ui.views.accessibility
+- title: fuchsia.ultrasound
+  path: /reference/fidl/fuchsia.ultrasound
 - title: fuchsia.update
   path: /reference/fidl/fuchsia.update
 - title: fuchsia.update.channel
