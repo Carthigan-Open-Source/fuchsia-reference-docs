@@ -196,7 +196,7 @@
 </table>
 
 ### Ipv4Address {#Ipv4Address}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#12)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#14)*
 
 <p>Ipv4Address is expressed in network byte order, so the most significant byte
 (&quot;127&quot; in the address &quot;127.0.0.1&quot;) will be at index 0.</p>
@@ -214,7 +214,7 @@
 </table>
 
 ### Ipv6Address {#Ipv6Address}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#18)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#20)*
 
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
 (&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
@@ -232,7 +232,7 @@
 </table>
 
 ### InterfaceAddress {#InterfaceAddress}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#28)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#30)*
 
 
 
@@ -315,7 +315,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#40)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#43)*
 
 
 
@@ -323,6 +323,10 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>LIST_INTERFACES_FAILED</code></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>GET_DEVICE_NAME_FAILED</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr></table>
 
@@ -355,7 +359,7 @@ Type: <code>uint32</code>
 ### IdentifyHostResponse {#IdentifyHostResponse}
 
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#36)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#38)*
 
 
 
@@ -366,6 +370,13 @@ Type: <code>uint32</code>
             <td><code>addresses</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#InterfaceAddress'>InterfaceAddress</a>&gt;[255]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>nodename</code></td>
+            <td>
+                <code>string[255]</code>
             </td>
             <td></td>
         </tr></table>
@@ -394,7 +405,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### IpAddress {#IpAddress}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#23)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/remote-control/service/host-identification.fidl#25)*
 
 <p>Represents an IP address that may be either v4 or v6.</p>
 

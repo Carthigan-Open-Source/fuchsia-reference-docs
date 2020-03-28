@@ -239,7 +239,7 @@ should close the invalid handles once get <code>KEY_NOT_FOUND</code> error.</p>
         </tr></table>
 
 ## Key {#Key}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#126)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#125)*
 
 
 ### GetKeyOrigin {#GetKeyOrigin}
@@ -283,7 +283,7 @@ should close the invalid handles once get <code>KEY_NOT_FOUND</code> error.</p>
         </tr></table>
 
 ## AsymmetricPrivateKey {#AsymmetricPrivateKey}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#134)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#133)*
 
 
 ### GetKeyOrigin {#GetKeyOrigin}
@@ -506,7 +506,7 @@ different hardware keys.</p>
 </table>
 
 ### Key_GetKeyOrigin_Response {#Key_GetKeyOrigin_Response}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#128)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#127)*
 
 
 
@@ -522,7 +522,7 @@ different hardware keys.</p>
 </table>
 
 ### Key_GetKeyProvider_Response {#Key_GetKeyProvider_Response}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#131)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#130)*
 
 
 
@@ -538,7 +538,7 @@ different hardware keys.</p>
 </table>
 
 ### AsymmetricPrivateKey_Sign_Response {#AsymmetricPrivateKey_Sign_Response}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#138)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#137)*
 
 
 
@@ -554,7 +554,7 @@ different hardware keys.</p>
 </table>
 
 ### AsymmetricPrivateKey_GetPublicKey_Response {#AsymmetricPrivateKey_GetPublicKey_Response}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#140)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#139)*
 
 
 
@@ -570,7 +570,7 @@ different hardware keys.</p>
 </table>
 
 ### AsymmetricPrivateKey_GetKeyAlgorithm_Response {#AsymmetricPrivateKey_GetKeyAlgorithm_Response}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#142)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#141)*
 
 
 
@@ -909,7 +909,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### Key_GetKeyOrigin_Result {#Key_GetKeyOrigin_Result}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#128)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#127)*
 
 
 <table>
@@ -928,7 +928,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### Key_GetKeyProvider_Result {#Key_GetKeyProvider_Result}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#131)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#130)*
 
 
 <table>
@@ -947,7 +947,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### AsymmetricPrivateKey_Sign_Result {#AsymmetricPrivateKey_Sign_Result}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#138)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#137)*
 
 
 <table>
@@ -966,7 +966,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### AsymmetricPrivateKey_GetPublicKey_Result {#AsymmetricPrivateKey_GetPublicKey_Result}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#140)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#139)*
 
 
 <table>
@@ -985,7 +985,7 @@ asymmetric key operation.</p>
         </tr></table>
 
 ### AsymmetricPrivateKey_GetKeyAlgorithm_Result {#AsymmetricPrivateKey_GetKeyAlgorithm_Result}
-*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#142)*
+*Defined in [fuchsia.kms/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kms/key_manager.fidl#141)*
 
 
 <table>

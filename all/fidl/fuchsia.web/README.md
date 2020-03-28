@@ -292,7 +292,7 @@ service opening event.</p>
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#102)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#109)*
 
 
 ### CreateView {#CreateView}
@@ -622,22 +622,22 @@ log messages to the system logger using the console APIs (<code>debug()</code>, 
 
 ### ConfigureInputTypes {#ConfigureInputTypes}
 
-<p>Used at runtime to enable or disable user processing for specific types of input on
-a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
-<p>All input types are enabled by default.</p>
+<p>Enables or disables the processing of the specified <code>types</code> of user inputs.
+<code>enable</code> specifies whether to enable or disable the specified <code>types</code>.
+All input types are enabled by default.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>enable</code></td>
+            <td><code>types</code></td>
             <td>
                 <code><a class='link' href='#InputTypes'>InputTypes</a></code>
             </td>
         </tr><tr>
-            <td><code>disable</code></td>
+            <td><code>allow</code></td>
             <td>
-                <code><a class='link' href='#InputTypes'>InputTypes</a></code>
+                <code><a class='link' href='#AllowInputState'>AllowInputState</a></code>
             </td>
         </tr></table>
 
@@ -783,7 +783,7 @@ May be used, for example, to prevent loading media in frames that are not visibl
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#307)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#313)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -844,7 +844,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#333)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#339)*
 
 
 ### OnPopupFrameCreated {#OnPopupFrameCreated}
@@ -1042,7 +1042,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_ExecuteJavaScript_Response {#Frame_ExecuteJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#153)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#160)*
 
 
 
@@ -1058,7 +1058,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_ExecuteJavaScriptNoResult_Response {#Frame_ExecuteJavaScriptNoResult_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#160)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#167)*
 
 
 
@@ -1067,7 +1067,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Response {#Frame_AddBeforeLoadJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#183)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#190)*
 
 
 
@@ -1076,7 +1076,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_PostMessage_Response {#Frame_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#203)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#210)*
 
 
 
@@ -1085,7 +1085,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#315)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
 
 
 
@@ -1156,10 +1156,30 @@ Type: <code>int32</code>
 </td>
         </tr></table>
 
+### AllowInputState {#AllowInputState}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#59)*
+
+<p>Controls whether ConfigureInputTypes() should allow or deny processing of
+the specified <a class='link' href='#fuchsia.web.InputTypes'>fuchsia.web.InputTypes</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ALLOW</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DENY</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### FrameError {#FrameError}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#58)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#65)*
 
 <p>Represents the return status of a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> method.</p>
 
@@ -1190,7 +1210,7 @@ Type: <code>int32</code>
 ### PermissionType {#PermissionType}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#73)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#80)*
 
 <p>Identifies a type of permission that may be granted to a web origin.</p>
 
@@ -1221,7 +1241,7 @@ Type: <code>uint16</code>
 ### PermissionState {#PermissionState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#94)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#101)*
 
 <p>A state for a web permission.</p>
 
@@ -1581,7 +1601,7 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
 ### PermissionDescriptor {#PermissionDescriptor}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#89)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#96)*
 
 <p>Describes a web permission. In the future, it may be extended with
 type-specific fields.</p>
@@ -1601,7 +1621,7 @@ type-specific fields.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#283)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#289)*
 
 
 
@@ -1638,7 +1658,7 @@ client.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#324)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#330)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -1953,7 +1973,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### Frame_ExecuteJavaScript_Result {#Frame_ExecuteJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#153)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#160)*
 
 
 <table>
@@ -1972,7 +1992,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### Frame_ExecuteJavaScriptNoResult_Result {#Frame_ExecuteJavaScriptNoResult_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#160)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#167)*
 
 
 <table>
@@ -1991,7 +2011,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### Frame_AddBeforeLoadJavaScript_Result {#Frame_AddBeforeLoadJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#183)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#190)*
 
 
 <table>
@@ -2010,7 +2030,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### Frame_PostMessage_Result {#Frame_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#203)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#210)*
 
 
 <table>
@@ -2029,7 +2049,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#315)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
 
 
 <table>
@@ -2048,7 +2068,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#296)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#302)*
 
 
 <table>
@@ -2061,7 +2081,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#300)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#306)*
 
 
 <table>

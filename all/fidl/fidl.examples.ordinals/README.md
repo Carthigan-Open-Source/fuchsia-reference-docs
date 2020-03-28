@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Foo {#Foo}
-*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#10)*
+*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#9)*
 
 
 ### SomeMethod {#SomeMethod}
@@ -49,7 +49,7 @@
         </tr></table>
 
 ## Bar {#Bar}
-*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#17)*
+*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#15)*
 
 
 ### DoIt {#DoIt}
@@ -63,7 +63,7 @@
 
 
 ## FooAndBarWaitTheresMore {#FooAndBarWaitTheresMore}
-*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#21)*
+*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#19)*
 
 
 ### DoIt {#DoIt}

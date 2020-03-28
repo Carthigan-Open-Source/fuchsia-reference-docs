@@ -56,7 +56,8 @@ sessionmgr has been torn down.</p>
 
 ### Shutdown {#Shutdown}
 
-<p>Kills the running instance of basemgr.</p>
+<p>Kills the running instance of basemgr. Closes the channel with ZX_OK after
+successful shutdown.</p>
 
 #### Request
 <table>

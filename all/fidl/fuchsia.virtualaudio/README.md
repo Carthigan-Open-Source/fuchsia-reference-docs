@@ -1575,7 +1575,7 @@ default. This, in turn, is exposed to clients by the
 
 
 ## Device {#Device}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#97)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#96)*
 
 <p>This protocol represents the base functionality of active Input and Output
 audio devices -- methods that are common to both protocols. This protocol,
@@ -2297,7 +2297,7 @@ default. This, in turn, is exposed to clients by the
 
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#206)*
+*Defined in [fuchsia.virtualaudio/virtual_audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualaudio/virtual_audio.fidl#204)*
 
 <p>This protocol is conceptually a base protocol to Device. It exposes the
 methods used to specify the properties of a virtual audio device (its

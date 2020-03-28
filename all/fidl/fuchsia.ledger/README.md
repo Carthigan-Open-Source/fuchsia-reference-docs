@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Syncable {#Syncable}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#34)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#33)*
 
 <p>Base interface for all services offered by the Ledger.</p>
 <p>In case of an unexpected error on one of the service offered by the Ledger,
@@ -31,7 +31,7 @@ service.</p>
     </table>
 
 ## Ledger {#Ledger}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#39)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#38)*
 
 
 ### Sync {#Sync}
@@ -117,7 +117,7 @@ resolved until this method is called again.</p>
 
 
 ## Page {#Page}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#89)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#88)*
 
 <p>A page is the smallest unit of syncable data.</p>
 
@@ -466,7 +466,7 @@ gets executed right away.</p>
         </tr></table>
 
 ## PageSnapshot {#PageSnapshot}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#252)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#251)*
 
 <p>The content of a page at a given time. Closing the connection to a <code>Page</code>
 interface closes all <code>PageSnapshot</code> interfaces it created. The contents
@@ -735,7 +735,7 @@ everything.</p>
         </tr></table>
 
 ## PageWatcher {#PageWatcher}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#338)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#337)*
 
 <p>Interface to watch changes to a page. The client will receive changes made by
 itself, as well as other clients or synced from other devices. The contents
@@ -787,7 +787,7 @@ finished.</p>
         </tr></table>
 
 ## ConflictResolverFactory {#ConflictResolverFactory}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#362)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#361)*
 
 <p>This interface lets clients control the conflict resolution policy of the
 ledger. It allows them to either use pre-defined policies, or provide their
@@ -842,7 +842,7 @@ or <code>CUSTOM</code>.</p>
 
 
 ## MergeResultProvider {#MergeResultProvider}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#445)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#444)*
 
 <p>A merge result provider, obtained from <code>ConflictResolver.Resolve()</code>. Can be
 used to retrieve data about the conflict, and provide the merge result. When
@@ -992,7 +992,7 @@ called <code>MergeResultProvider</code> interface cannot be used any more.</p>
 
 
 ## ConflictResolver {#ConflictResolver}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#510)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#509)*
 
 <p>Custom conflict resolver. If a <code>ConflictResolverFactory</code> is registered, and
 <code>ConflictResolverFactory.GetPolicy()</code> returns <code>AUTOMATIC_WITH_FALLBACK</code> or
@@ -1042,7 +1042,7 @@ of differences, i.e. conflicting keys, between the two versions.</p>
 
 
 ## SyncWatcher {#SyncWatcher}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#544)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#543)*
 
 <p>Watcher interface to be implemented by clients who wish to follow the
 synchronization status of their ledger. SyncStateChanged callback must be
@@ -1077,7 +1077,7 @@ called for new state change calls to be sent.</p>
 ## **STRUCTS**
 
 ### Page_CreateReferenceFromSocket_Response {#Page_CreateReferenceFromSocket_Response}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#148)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#147)*
 
 
 
@@ -1093,7 +1093,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### Page_CreateReferenceFromBuffer_Response {#Page_CreateReferenceFromBuffer_Response}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#153)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#152)*
 
 
 
@@ -1109,7 +1109,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### PageSnapshot_Get_Response {#PageSnapshot_Get_Response}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#291)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#290)*
 
 
 
@@ -1125,7 +1125,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### PageSnapshot_GetInline_Response {#PageSnapshot_GetInline_Response}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#297)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#296)*
 
 
 
@@ -1141,7 +1141,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### PageSnapshot_Fetch_Response {#PageSnapshot_Fetch_Response}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#302)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#301)*
 
 
 
@@ -1157,7 +1157,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### PageSnapshot_FetchPartial_Response {#PageSnapshot_FetchPartial_Response}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#311)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#310)*
 
 
 
@@ -1190,7 +1190,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### Reference {#Reference}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#69)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#68)*
 
 <p>A reference to a value.</p>
 
@@ -1207,7 +1207,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### Token {#Token}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#74)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#73)*
 
 <p>A continuation token for paginated requests.</p>
 
@@ -1224,7 +1224,7 @@ called for new state change calls to be sent.</p>
 </table>
 
 ### Entry {#Entry}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#217)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#216)*
 
 <p>A pair of key and value.</p>
 
@@ -1258,7 +1258,7 @@ contents.</p>
 </table>
 
 ### InlinedValue {#InlinedValue}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#227)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#226)*
 
 <p>A value inlined in a message.</p>
 
@@ -1275,7 +1275,7 @@ contents.</p>
 </table>
 
 ### InlinedEntry {#InlinedEntry}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#232)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#231)*
 
 <p>A pair of key and an inlined value.</p>
 
@@ -1309,7 +1309,7 @@ contents.</p>
 </table>
 
 ### PageChange {#PageChange}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#321)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#320)*
 
 
 
@@ -1346,7 +1346,7 @@ the <code>timestamp</code> of a follow up change is greater than this one's.</p>
 </table>
 
 ### MergedValue {#MergedValue}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#412)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#411)*
 
 <p>A change in the page. If <code>source</code> is set to <code>NEW</code>, <code>new_value</code> must be set
 to the new value. If <code>source</code> is not <code>NEW</code>, <code>new_value</code> and <code>priority</code> are
@@ -1386,7 +1386,7 @@ ignored.</p>
 </table>
 
 ### DiffEntry {#DiffEntry}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#424)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#423)*
 
 <p>An entry in a diff, as returned by <code>MergeResultProvider</code>.</p>
 <p>If <code>base</code>, <code>left</code> or <code>right</code> are NULL, this means that the corresponding key
@@ -1427,7 +1427,7 @@ page.</p>
 </table>
 
 ### Value {#Value}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#436)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#435)*
 
 <p>A value in a DiffEntry.</p>
 <p>If the value is LAZY and is not present locally, <code>value</code> will be NULL. The
@@ -1459,7 +1459,7 @@ value can be retrieved using a <code>Fetch()</code> call on a corresponding snap
 ### ConflictResolutionWaitStatus {#ConflictResolutionWaitStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#80)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#79)*
 
 <p>The result of a wait for conflict resolution. See
 <code>Page.WaitForConflictResolution</code> for details.</p>
@@ -1482,7 +1482,7 @@ have been resolved.</p>
 ### Priority {#Priority}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#206)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#205)*
 
 <p>The synchronization priority of a reference.</p>
 
@@ -1506,7 +1506,7 @@ device has no internet connection at request time.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#242)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#241)*
 
 <p>Error returned by the different PageSnapshot methods.</p>
 
@@ -1529,7 +1529,7 @@ Type: <code>uint32</code>
 ### ResultState {#ResultState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#314)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#313)*
 
 
 
@@ -1555,7 +1555,7 @@ Type: <code>uint32</code>
 ### MergePolicy {#MergePolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#372)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#371)*
 
 <p>Strategy to be used when resolving conflicts.</p>
 
@@ -1592,7 +1592,7 @@ above, even when commits to be merged change a disjoined set of keys.</p>
 ### ValueSource {#ValueSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#403)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#402)*
 
 <p>Source of the value used to resolve a conflict.</p>
 <p><code>DELETE</code> deletes the key; <code>NEW</code> creates a new value; <code>RIGHT</code>
@@ -1619,7 +1619,7 @@ Used by <code>MergedValue</code>.</p>
 ### SyncState {#SyncState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#524)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#523)*
 
 <p>Synchronization state.</p>
 
@@ -1662,7 +1662,7 @@ setup)</li>
 ## **UNIONS**
 
 ### Page_CreateReferenceFromSocket_Result {#Page_CreateReferenceFromSocket_Result}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#148)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#147)*
 
 
 <table>
@@ -1681,7 +1681,7 @@ setup)</li>
         </tr></table>
 
 ### Page_CreateReferenceFromBuffer_Result {#Page_CreateReferenceFromBuffer_Result}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#153)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#152)*
 
 
 <table>
@@ -1700,7 +1700,7 @@ setup)</li>
         </tr></table>
 
 ### PageSnapshot_Get_Result {#PageSnapshot_Get_Result}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#291)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#290)*
 
 
 <table>
@@ -1719,7 +1719,7 @@ setup)</li>
         </tr></table>
 
 ### PageSnapshot_GetInline_Result {#PageSnapshot_GetInline_Result}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#297)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#296)*
 
 
 <table>
@@ -1738,7 +1738,7 @@ setup)</li>
         </tr></table>
 
 ### PageSnapshot_Fetch_Result {#PageSnapshot_Fetch_Result}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#302)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#301)*
 
 
 <table>
@@ -1757,7 +1757,7 @@ setup)</li>
         </tr></table>
 
 ### PageSnapshot_FetchPartial_Result {#PageSnapshot_FetchPartial_Result}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#311)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#310)*
 
 
 <table>
@@ -1776,7 +1776,7 @@ setup)</li>
         </tr></table>
 
 ### BytesOrReference {#BytesOrReference}
-*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#392)*
+*Defined in [fuchsia.ledger/ledger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ledger/fidl/fuchsia.ledger/ledger.fidl#391)*
 
 <p>A value that is either small enough to be directly embedded in <code>bytes</code> or
 that is referenced by <code>reference</code>.</p>

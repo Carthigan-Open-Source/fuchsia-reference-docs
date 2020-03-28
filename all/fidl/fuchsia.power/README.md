@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BatteryInfoProvider {#BatteryInfoProvider}
-*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#103)*
+*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#102)*
 
 <p>Provider interface used to obtain battery status details</p>
 
@@ -47,7 +47,7 @@
 
 
 ## BatteryInfoWatcher {#BatteryInfoWatcher}
-*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#112)*
+*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#111)*
 
 <p>Watcher on battery info</p>
 
@@ -72,7 +72,7 @@
     </table>
 
 ## BatteryManager {#BatteryManager}
-*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#119)*
+*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#118)*
 
 <p>General manager interface for battery management</p>
 
