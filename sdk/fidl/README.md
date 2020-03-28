@@ -20,6 +20,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.coding/index">fidl.test.coding</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
     <td></td>
 </tr>
