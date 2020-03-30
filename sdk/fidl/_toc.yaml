@@ -129,6 +129,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.acpi
 - title: fuchsia.hardware.audio
   path: /reference/fidl/fuchsia.hardware.audio
+- title: fuchsia.hardware.ax88179
+  path: /reference/fidl/fuchsia.hardware.ax88179
 - title: fuchsia.hardware.backlight
   path: /reference/fidl/fuchsia.hardware.backlight
 - title: fuchsia.hardware.block

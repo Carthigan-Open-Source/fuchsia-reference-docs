@@ -1,0 +1,52 @@
+[TOC]
+
+# fuchsia.hardware.ax88179
+
+
+## **PROTOCOLS**
+
+## Hooks {#Hooks}
+*Defined in [fuchsia.hardware.ax88179/hooks.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/ethernet/drivers/asix-88179/hooks.test.fidl#7)*
+
+<p>Test helper for asix-88179-function to explicitly control online.</p>
+
+### SetOnline {#SetOnline}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>online</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+
+
+
+
+
+
+
+
+
+
+
+
