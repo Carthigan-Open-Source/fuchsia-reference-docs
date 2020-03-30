@@ -5,7 +5,7 @@
 
 ## **PROTOCOLS**
 
-## EventSourceSync {#EventSourceSync}
+## EventSource {#EventSource}
 *Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#113)*
 
 <p>Subscribe to events in component manager.</p>
@@ -43,7 +43,49 @@ to some event in the requested <code>event_types</code>.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#EventSourceSync_Subscribe_Result'>EventSourceSync_Subscribe_Result</a></code>
+                <code><a class='link' href='#EventSource_Subscribe_Result'>EventSource_Subscribe_Result</a></code>
+            </td>
+        </tr></table>
+
+## EventSourceSync {#EventSourceSync}
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#128)*
+
+<p>Subscribe to events in component manager.</p>
+
+### Subscribe {#Subscribe}
+
+<p>Subscribes to the events of the provided EventTypes.</p>
+<p>Returns a EventStreamSync which can be used
+to expect the registered types.</p>
+<p>Errors:</p>
+<ul>
+<li><code>RESOURCE_UNAVAILABLE</code> when the component hasn't been granted the capability to subscribe
+to some event in the requested <code>event_types</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event_types</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#EventType'>EventType</a>&gt;[9]</code>
+            </td>
+        </tr><tr>
+            <td><code>stream</code></td>
+            <td>
+                <code><a class='link' href='#EventStream'>EventStream</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#EventSource_Subscribe_Result'>EventSource_Subscribe_Result</a></code>
             </td>
         </tr></table>
 
@@ -64,7 +106,7 @@ EventSourceSync.  This method is idempotent.</p>
     </table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#132)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#138)*
 
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
@@ -85,7 +127,7 @@ to handle the request before sending more events.</p>
 
 
 ## Handler {#Handler}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#137)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#143)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -105,7 +147,7 @@ to handle the request before sending more events.</p>
     </table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#144)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#150)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
@@ -164,7 +206,7 @@ Replacing the existing provider sets up Client &lt;---&gt; Interposer</p>
     </table>
 
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#164)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#170)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -193,7 +235,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 
 ## **STRUCTS**
 
-### EventSourceSync_Subscribe_Response {#EventSourceSync_Subscribe_Response}
+### EventSource_Subscribe_Response {#EventSource_Subscribe_Response}
 *Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#123)*
 
 
@@ -415,7 +457,7 @@ For a runner capability, this is the name.</p>
 
 ## **UNIONS**
 
-### EventSourceSync_Subscribe_Result {#EventSourceSync_Subscribe_Result}
+### EventSource_Subscribe_Result {#EventSource_Subscribe_Result}
 *Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#123)*
 
 
@@ -423,7 +465,7 @@ For a runner capability, this is the name.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#EventSourceSync_Subscribe_Response'>EventSourceSync_Subscribe_Response</a></code>
+                <code><a class='link' href='#EventSource_Subscribe_Response'>EventSource_Subscribe_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
