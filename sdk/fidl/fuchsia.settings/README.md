@@ -6,23 +6,17 @@
 ## **PROTOCOLS**
 
 ## Accessibility {#Accessibility}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#11)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#14)*
 
 <p>Modify or watch accessibility settings that are persisted.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>Gets the current value of all accessibility settings. Returns
-immediately on first call; subsequent calls return when any of the
-values change.</p>
-<ul>
-<li><code>settings</code> all current values of the accessibility settings.</li>
-</ul>
-<ul>
-<li>see <a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a> for their meaning.</li>
-</ul>
 <p>This call may fail if AccessibilitySettings are not accessible, possibly because of file
 system errors, not being supported on this product, or general service failures.</p>
+<p>DEPRECATED: new watches should use Watch2.</p>
 
 #### Request
 <table>
@@ -37,6 +31,36 @@ system errors, not being supported on this product, or general service failures.
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Accessibility_Watch_Result'>Accessibility_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#Watch2}
+
+<p>Gets the current value of all accessibility settings. Returns
+immediately on first call; subsequent calls return when any of the
+values change.</p>
+<ul>
+<li><code>settings</code> all current values of the accessibility settings.</li>
+</ul>
+<ul>
+<li>see <a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a> for their meaning.</li>
+</ul>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a></code>
             </td>
         </tr></table>
 
@@ -67,14 +91,15 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 ## Audio {#Audio}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#11)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#14)*
 
 <p>Settings related to audio.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>Gets the current [AudioSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
+<p>DEPRECATED: new watches should use Watch2.</p>
 
 #### Request
 <table>
@@ -89,6 +114,29 @@ subsequent calls return when the value changes.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Audio_Watch_Result'>Audio_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#Watch2}
+
+<p>Gets the current [AudioSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#AudioSettings'>AudioSettings</a></code>
             </td>
         </tr></table>
 
@@ -119,8 +167,11 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.settings/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/device.fidl#8)*
+*Defined in [fuchsia.settings/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/device.fidl#12)*
 
+<p>Settings related to device info.</p>
+<p>Supported SettingsEpitaph enums:
+FILE_READ_ERROR, INTERNAL_SERVICE_ERROR</p>
 
 ### Watch {#Watch}
 
@@ -128,6 +179,8 @@ no-op, and will not make any changes.</p>
 <p>On a given connection, the first call will return the current <code>settings</code> value while
 subsequent calls will only return the new <code>settings</code> value upon a value change. This
 follows the hanging get pattern.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
 
 #### Request
 <table>
@@ -146,14 +199,15 @@ follows the hanging get pattern.</p>
         </tr></table>
 
 ## Display {#Display}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#11)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#14)*
 
-<p>Settings related to display</p>
+<p>Settings related to display.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>Gets the current [DisplaySettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
+<p>DEPRECATED: new watches should use Watch2.</p>
 
 #### Request
 <table>
@@ -171,11 +225,32 @@ subsequent calls return when the value changes.</p>
             </td>
         </tr></table>
 
+### Watch2 {#Watch2}
+
+<p>Gets the current [DisplaySettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
+            </td>
+        </tr></table>
+
 ### WatchLightSensor {#WatchLightSensor}
 
-<p>Obtains the current data from the light sensor. Returns immediately on
-first call; subsequent calls return when the light sensor value changes
-by a certain amount measured in lux.</p>
+<p>DEPRECATED: new watches should use WatchLightSensor2.</p>
 
 #### Request
 <table>
@@ -195,6 +270,35 @@ by a certain amount measured in lux.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Display_WatchLightSensor_Result'>Display_WatchLightSensor_Result</a></code>
+            </td>
+        </tr></table>
+
+### WatchLightSensor2 {#WatchLightSensor2}
+
+<p>Obtains the current data from the light sensor. Returns immediately on
+first call; subsequent calls return when the light sensor value changes
+by a certain amount measured in lux.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>delta</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>light_sensor_data</code></td>
+            <td>
+                <code><a class='link' href='#LightSensorData'>LightSensorData</a></code>
             </td>
         </tr></table>
 
@@ -225,18 +329,22 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 ## DoNotDisturb {#DoNotDisturb}
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#13)*
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#16)*
 
 <p>Modify or watch do-not-disturb (DND) mode. While DND is active, distractions
 created by the device are reduced or eliminated. E.g. bootup is silent,
 incoming calls could be rejected or silent, and notifications could be
 paused, silent, or hidden. High-priority disruptions like alarms can be
 allowed.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
 <p>Gets the current <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a>. Returns immediately on first
 call; subsequent calls return when the values change.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
 
 #### Request
 <table>
@@ -281,15 +389,17 @@ the table performs a no-op, and will not make any changes.</p>
         </tr></table>
 
 ## Intl {#Intl}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#12)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#16)*
 
 <p>Settings related to internationalization such as locale, time zone, and
 temperature units.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR,
+FILE_READ_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>Gets the current [IntlSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
+<p>DEPRECATED: new watches should use Watch2.</p>
 
 #### Request
 <table>
@@ -304,6 +414,29 @@ subsequent calls return when the value changes.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Intl_Watch_Result'>Intl_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#Watch2}
+
+<p>Gets the current [IntlSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#IntlSettings'>IntlSettings</a></code>
             </td>
         </tr></table>
 
@@ -334,7 +467,7 @@ no-op, and will not make any changes.</p>
         </tr></table>
 
 ## NightMode {#NightMode}
-*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#15)*
+*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#18)*
 
 <p>Modify or watch Night Mode setting. Night mode puts the device in a
 restricted mode which can be overrided if the user prefers. During night
@@ -345,11 +478,15 @@ mode, the following settings apply as per night mode parameters:</p>
 <li>LED Brightness is set to an overridable maximum.</li>
 <li>Sleep mode is enabled/not.</li>
 </ol>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
 <p>Gets the current <a class='link' href='#NightModeSettings'>NightModeSettings</a>. Returns immediately on first
 call; subsequent calls return when the values change.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
 
 #### Request
 <table>
@@ -394,16 +531,15 @@ the table performs a no-op, and will not make any changes.</p>
         </tr></table>
 
 ## Privacy {#Privacy}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#8)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#12)*
 
+<p>Settings related to privacy.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>Notifies of a change in privacy settings.</p>
-<p>On a given connection, the server will return immediately if this is the first call made,
-if an error occurred or if the <code>settings</code> value has changed since a previous call.
-Otherwise, the server will wait on a value change or error before returning the new value
-or error. This follows the hanging get pattern.</p>
+<p>DEPRECATED: new watches should use Watch2.</p>
 
 #### Request
 <table>
@@ -418,6 +554,30 @@ or error. This follows the hanging get pattern.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Privacy_Watch_Result'>Privacy_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#Watch2}
+
+<p>Notifies of a change in privacy settings.</p>
+<p>On a given connection, the server will return immediately if this is the first call made,
+or if the <code>settings</code> value has changed since a previous call. Otherwise, the server will
+wait on a value change before returning the new value. This follows the hanging get pattern.</p>
+<p>If this call fails, it is considered a fatal error and the channel will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#PrivacySettings'>PrivacySettings</a></code>
             </td>
         </tr></table>
 
@@ -448,14 +608,18 @@ or error. This follows the hanging get pattern.</p>
         </tr></table>
 
 ## Setup {#Setup}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#9)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#12)*
 
 <p>Settings that influence the device's setup behavior.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
 <p>Gets the current [SetupSettings]. Returns immediately on first call;
 subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
 
 #### Request
 <table>
@@ -502,14 +666,15 @@ it is empty).</p>
         </tr></table>
 
 ## System {#System}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#9)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#12)*
 
 <p>Settings related to the general system.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>Gets the current [SystemSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
+<p>DEPRECATED: new watches should use Watch2.</p>
 
 #### Request
 <table>
@@ -524,6 +689,29 @@ subsequent calls return when the value changes.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#System_Watch_Result'>System_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#Watch2}
+
+<p>Gets the current [SystemSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SystemSettings'>SystemSettings</a></code>
             </td>
         </tr></table>
 
@@ -558,7 +746,7 @@ not perform any system operation.</p>
 ## **STRUCTS**
 
 ### Accessibility_Watch_Response {#Accessibility_Watch_Response}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#21)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
 
 
 
@@ -574,7 +762,7 @@ not perform any system operation.</p>
 </table>
 
 ### Accessibility_Set_Response {#Accessibility_Set_Response}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#25)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
 
 
 
@@ -583,7 +771,7 @@ not perform any system operation.</p>
 </table>
 
 ### Audio_Watch_Response {#Audio_Watch_Response}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#14)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#17)*
 
 
 
@@ -599,7 +787,7 @@ not perform any system operation.</p>
 </table>
 
 ### Audio_Set_Response {#Audio_Set_Response}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#18)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#29)*
 
 
 
@@ -608,7 +796,7 @@ not perform any system operation.</p>
 </table>
 
 ### Display_Watch_Response {#Display_Watch_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#14)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
 
 
 
@@ -624,7 +812,7 @@ not perform any system operation.</p>
 </table>
 
 ### Display_WatchLightSensor_Response {#Display_WatchLightSensor_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#19)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#28)*
 
 
 
@@ -640,7 +828,7 @@ not perform any system operation.</p>
 </table>
 
 ### Display_Set_Response {#Display_Set_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#23)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#40)*
 
 
 
@@ -649,7 +837,7 @@ not perform any system operation.</p>
 </table>
 
 ### DoNotDisturb_Set_Response {#DoNotDisturb_Set_Response}
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#20)*
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#26)*
 
 
 
@@ -658,7 +846,7 @@ not perform any system operation.</p>
 </table>
 
 ### Intl_Watch_Response {#Intl_Watch_Response}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#15)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#19)*
 
 
 
@@ -674,7 +862,7 @@ not perform any system operation.</p>
 </table>
 
 ### Intl_Set_Response {#Intl_Set_Response}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#19)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#31)*
 
 
 
@@ -683,7 +871,7 @@ not perform any system operation.</p>
 </table>
 
 ### NightMode_Set_Response {#NightMode_Set_Response}
-*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#22)*
+*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#28)*
 
 
 
@@ -708,7 +896,7 @@ not perform any system operation.</p>
 </table>
 
 ### Privacy_Set_Response {#Privacy_Set_Response}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#20)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#30)*
 
 
 
@@ -717,7 +905,7 @@ not perform any system operation.</p>
 </table>
 
 ### Setup_Set_Response {#Setup_Set_Response}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#18)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#24)*
 
 
 
@@ -726,7 +914,7 @@ not perform any system operation.</p>
 </table>
 
 ### System_Watch_Response {#System_Watch_Response}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#12)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#15)*
 
 
 
@@ -742,7 +930,7 @@ not perform any system operation.</p>
 </table>
 
 ### System_Set_Response {#System_Set_Response}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#16)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#27)*
 
 
 
@@ -757,7 +945,7 @@ not perform any system operation.</p>
 ### ColorBlindnessType {#ColorBlindnessType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#50)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#61)*
 
 
 
@@ -788,7 +976,7 @@ light.</p>
 ### CaptionFontFamily {#CaptionFontFamily}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#97)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#108)*
 
 <p>Font family groups for closed captions, specified by 47 CFR §79.102(k).</p>
 
@@ -831,7 +1019,7 @@ Type: <code>uint32</code>
 ### EdgeStyle {#EdgeStyle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#109)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#120)*
 
 <p>Edge style for fonts as specified in 47 CFR §79.103(c)(7)</p>
 
@@ -867,7 +1055,7 @@ Type: <code>uint32</code>
 ### AudioStreamSettingSource {#AudioStreamSettingSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#22)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#33)*
 
 <p>The source of the volume settings. The volume is set according to the source.</p>
 
@@ -890,7 +1078,7 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 ### HourCycle {#HourCycle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#24)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#36)*
 
 <p>Whether if the time format should be using 12 hour or 24 hour clock. H indicates the
 maximum number that the hour indicator will ever show.</p>
@@ -942,10 +1130,37 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### SettingsEpitaph {#SettingsEpitaph}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/settings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/settings.fidl#14)*
+
+<p>Common epitaph messages used across different settings.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>REQUEST_NOT_SUPPORTED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INTERNAL_SERVICE_ERROR</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>PERSISTENT_STORAGE_ERROR</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FILE_READ_ERROR</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
 ### LoginOverride {#LoginOverride}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#26)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#37)*
 
 <p>What preferred login behavior has been set.</p>
 
@@ -975,7 +1190,7 @@ Type: <code>uint32</code>
 ### AccessibilitySettings {#AccessibilitySettings}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#29)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#40)*
 
 <p>Supported accessibility settings.</p>
 
@@ -1036,7 +1251,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### CaptionsSettings {#CaptionsSettings}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#66)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#77)*
 
 <p>What kind of sources get closed captions, and how they look.</p>
 
@@ -1088,7 +1303,7 @@ that explains what is happening visually while there is no dialogue.</p>
 ### CaptionFontStyle {#CaptionFontStyle}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#84)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#95)*
 
 <p>Font, size, and color of closed captions text.</p>
 
@@ -1133,7 +1348,7 @@ establishes).</p>
 ### Volume {#Volume}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#33)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#44)*
 
 
 
@@ -1162,7 +1377,7 @@ regardless of <code>level</code>.</p>
 ### AudioStreamSettings {#AudioStreamSettings}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#43)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#54)*
 
 
 
@@ -1198,7 +1413,7 @@ regardless of <code>level</code>.</p>
 ### AudioSettings {#AudioSettings}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#55)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#66)*
 
 
 
@@ -1226,7 +1441,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### AudioInput {#AudioInput}
 
 
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#64)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#75)*
 
 
 
@@ -1245,7 +1460,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### DeviceSettings {#DeviceSettings}
 
 
-*Defined in [fuchsia.settings/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/device.fidl#18)*
+*Defined in [fuchsia.settings/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/device.fidl#25)*
 
 <p>Information about the device.</p>
 
@@ -1266,7 +1481,7 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#33)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#50)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
@@ -1308,7 +1523,7 @@ settings for either mode.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#59)*
 
 
 
@@ -1335,7 +1550,7 @@ settings for either mode.</p>
 ### DoNotDisturbSettings {#DoNotDisturbSettings}
 
 
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#24)*
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#30)*
 
 <p>Settings related to do-not-disturb (DND) mode.</p>
 
@@ -1376,7 +1591,7 @@ fields.</p>
 ### IntlSettings {#IntlSettings}
 
 
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#41)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#53)*
 
 <p>Collection of internationalization-related settings.</p>
 
@@ -1420,7 +1635,7 @@ fields.</p>
 ### NightModeSettings {#NightModeSettings}
 
 
-*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#26)*
+*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#32)*
 
 <p>Settings related to Night mode.</p>
 
@@ -1440,7 +1655,7 @@ fields.</p>
 ### PrivacySettings {#PrivacySettings}
 
 
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#23)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#33)*
 
 
 
@@ -1460,7 +1675,7 @@ metrics collection and crash reporting.</p>
 ### SetupSettings {#SetupSettings}
 
 
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#21)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#27)*
 
 
 
@@ -1480,7 +1695,7 @@ over during setup.</p>
 ### SystemSettings {#SystemSettings}
 
 
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#20)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#31)*
 
 <p>Settings related to the general system.</p>
 
@@ -1502,7 +1717,7 @@ over during setup.</p>
 ## **UNIONS**
 
 ### Accessibility_Watch_Result {#Accessibility_Watch_Result}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#21)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
 
 
 <table>
@@ -1521,7 +1736,7 @@ over during setup.</p>
         </tr></table>
 
 ### Accessibility_Set_Result {#Accessibility_Set_Result}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#25)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
 
 
 <table>
@@ -1540,7 +1755,7 @@ over during setup.</p>
         </tr></table>
 
 ### Audio_Watch_Result {#Audio_Watch_Result}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#14)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#17)*
 
 
 <table>
@@ -1559,7 +1774,7 @@ over during setup.</p>
         </tr></table>
 
 ### Audio_Set_Result {#Audio_Set_Result}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#18)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#29)*
 
 
 <table>
@@ -1578,7 +1793,7 @@ over during setup.</p>
         </tr></table>
 
 ### Display_Watch_Result {#Display_Watch_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#14)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
 
 
 <table>
@@ -1597,7 +1812,7 @@ over during setup.</p>
         </tr></table>
 
 ### Display_WatchLightSensor_Result {#Display_WatchLightSensor_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#19)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#28)*
 
 
 <table>
@@ -1616,7 +1831,7 @@ over during setup.</p>
         </tr></table>
 
 ### Display_Set_Result {#Display_Set_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#23)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#40)*
 
 
 <table>
@@ -1635,7 +1850,7 @@ over during setup.</p>
         </tr></table>
 
 ### DoNotDisturb_Set_Result {#DoNotDisturb_Set_Result}
-*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#20)*
+*Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#26)*
 
 
 <table>
@@ -1654,7 +1869,7 @@ over during setup.</p>
         </tr></table>
 
 ### Intl_Watch_Result {#Intl_Watch_Result}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#15)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#19)*
 
 
 <table>
@@ -1673,7 +1888,7 @@ over during setup.</p>
         </tr></table>
 
 ### Intl_Set_Result {#Intl_Set_Result}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#19)*
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#31)*
 
 
 <table>
@@ -1692,7 +1907,7 @@ over during setup.</p>
         </tr></table>
 
 ### NightMode_Set_Result {#NightMode_Set_Result}
-*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#22)*
+*Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#28)*
 
 
 <table>
@@ -1730,7 +1945,7 @@ over during setup.</p>
         </tr></table>
 
 ### Privacy_Set_Result {#Privacy_Set_Result}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#20)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#30)*
 
 
 <table>
@@ -1749,7 +1964,7 @@ over during setup.</p>
         </tr></table>
 
 ### Setup_Set_Result {#Setup_Set_Result}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#18)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#24)*
 
 
 <table>
@@ -1768,7 +1983,7 @@ over during setup.</p>
         </tr></table>
 
 ### System_Watch_Result {#System_Watch_Result}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#12)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#15)*
 
 
 <table>
@@ -1787,7 +2002,7 @@ over during setup.</p>
         </tr></table>
 
 ### System_Set_Result {#System_Set_Result}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#16)*
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#27)*
 
 
 <table>
