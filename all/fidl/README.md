@@ -132,6 +132,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.coding/index">fidl.test.coding</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.compatibility/index">fidl.test.compatibility</a></td>
     <td></td>
 </tr>
@@ -514,6 +518,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.device.instancelifecycle.test/index">fuchsia.device.instancelifecycle.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.device.lifecycle.test/index">fuchsia.device.lifecycle.test</a></td>
     <td></td>
 </tr>
@@ -627,6 +635,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.ax88179/index">fuchsia.hardware.ax88179</a></td>
     <td></td>
 </tr>
 <tr>

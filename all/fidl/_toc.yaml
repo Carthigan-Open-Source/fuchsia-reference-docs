@@ -63,6 +63,8 @@ toc:
   path: /reference/fidl/fidl.test.after
 - title: fidl.test.before
   path: /reference/fidl/fidl.test.before
+- title: fidl.test.coding
+  path: /reference/fidl/fidl.test.coding
 - title: fidl.test.compatibility
   path: /reference/fidl/fidl.test.compatibility
 - title: fidl.test.components
@@ -253,6 +255,8 @@ toc:
   path: /reference/fidl/fuchsia.device
 - title: fuchsia.device.devhost.test
   path: /reference/fidl/fuchsia.device.devhost.test
+- title: fuchsia.device.instancelifecycle.test
+  path: /reference/fidl/fuchsia.device.instancelifecycle.test
 - title: fuchsia.device.lifecycle.test
   path: /reference/fidl/fuchsia.device.lifecycle.test
 - title: fuchsia.device.manager
@@ -311,6 +315,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.acpi
 - title: fuchsia.hardware.audio
   path: /reference/fidl/fuchsia.hardware.audio
+- title: fuchsia.hardware.ax88179
+  path: /reference/fidl/fuchsia.hardware.ax88179
 - title: fuchsia.hardware.backlight
   path: /reference/fidl/fuchsia.hardware.backlight
 - title: fuchsia.hardware.block

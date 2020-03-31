@@ -11,7 +11,7 @@ correctness and memory-packing efficiency.)</p>
 ## **PROTOCOLS**
 
 ## Validate {#Validate}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#257)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#258)*
 
 
 ### Initialize {#Initialize}
@@ -782,7 +782,7 @@ The root VMO can be obtained via the returned Tree protocol.</p>
 </table>
 
 ### CreateLazyNode {#CreateLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#190)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#191)*
 
 
 
@@ -826,7 +826,7 @@ The root VMO can be obtained via the returned Tree protocol.</p>
 </table>
 
 ### ModifyLazyNode {#ModifyLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#209)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#210)*
 
 
 
@@ -849,7 +849,7 @@ The root VMO can be obtained via the returned Tree protocol.</p>
 </table>
 
 ### DeleteLazyNode {#DeleteLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#219)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#220)*
 
 
 
@@ -992,7 +992,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Action {#Action}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#225)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#226)*
 
 <p>Tells the puppet to do something to modify the VMO.</p>
 
@@ -1126,7 +1126,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### LazyAction {#LazyAction}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#250)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#251)*
 
 <p>Tells the puppet to do something to modify a lazy node.</p>
 
