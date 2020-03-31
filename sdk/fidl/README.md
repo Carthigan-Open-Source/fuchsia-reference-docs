@@ -518,19 +518,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.lowpan/index">fuchsia.lowpan</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.lowpan.device/index">fuchsia.lowpan.device</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.lowpan.spinel/index">fuchsia.lowpan.spinel</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.lowpan.test/index">fuchsia.lowpan.test</a></td>
     <td></td>
 </tr>
 <tr>

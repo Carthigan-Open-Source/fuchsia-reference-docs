@@ -249,14 +249,8 @@ toc:
   path: /reference/fidl/fuchsia.location.namedplace
 - title: fuchsia.logger
   path: /reference/fidl/fuchsia.logger
-- title: fuchsia.lowpan
-  path: /reference/fidl/fuchsia.lowpan
-- title: fuchsia.lowpan.device
-  path: /reference/fidl/fuchsia.lowpan.device
 - title: fuchsia.lowpan.spinel
   path: /reference/fidl/fuchsia.lowpan.spinel
-- title: fuchsia.lowpan.test
-  path: /reference/fidl/fuchsia.lowpan.test
 - title: fuchsia.math
   path: /reference/fidl/fuchsia.math
 - title: fuchsia.media
