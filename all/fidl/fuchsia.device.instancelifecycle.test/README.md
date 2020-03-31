@@ -79,13 +79,9 @@
     </table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 ## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#24)*
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#23)*
 
 
 ### OnOpen {#OnOpen}
