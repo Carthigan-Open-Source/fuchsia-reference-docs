@@ -93,24 +93,6 @@ namespace/environment for Modules.</p>
 
 
 
-### GetEntityReferenceFactory {#GetEntityReferenceFactory}
-
-<p>Connects to an EntityReferenceFactory for this Agent. Entity references
-obtained from this EntityReferenceFactory will be resolved back to this
-Agent.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EntityReferenceFactory'>EntityReferenceFactory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### GetTokenManager {#GetTokenManager}
 
 <p>The auth token manager this Agent may use for accessing external services.</p>
@@ -417,404 +399,6 @@ the agent (either specified or discovered)</li>
 
 
 
-### GetEntityResolver {#GetEntityResolver}
-
-<p>Gets the EntityResolver service, which can be used to resolve an entity
-reference to an Entity interface.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EntityResolver'>EntityResolver</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## Entity {#Entity}
-*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#10)*
-
-<p>A multi-typed data entity.</p>
-
-### GetTypes {#GetTypes}
-
-<p>Returns the types associated with this entity. Each entry in <code>types</code>
-references a well-known content type.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>types</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-### GetData {#GetData}
-
-<p>Given one of the types returned from <code>GetTypes()</code> above, returns
-associated short-form data, or null if the type is absent from
-<code>GetTypes()</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-        </tr></table>
-
-### WriteData {#WriteData}
-
-<p>Sets the data for a particular type. This will precipitate an <code>OnUpdated</code>
-event with the associated type.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#EntityWriteStatus'>EntityWriteStatus</a></code>
-            </td>
-        </tr></table>
-
-### GetReference {#GetReference}
-
-<p>Gets the entity reference for this entity, which can be persisted and
-then later used to locate this entity. These references are weak
-references and are not sufficient to keep the entity alive.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entity_reference</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-### Watch {#Watch}
-
-<p>Begins watching for data changes on a particular type. The watcher
-immediately fires <code>OnUpdated</code> with the current value for the requested
-type (or null if the type is not present). Closing the <code>Entity</code> interface
-does not close the watcher.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#EntityWatcher'>EntityWatcher</a></code>
-            </td>
-        </tr></table>
-
-
-
-## EntityWatcher {#EntityWatcher}
-*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#37)*
-
-
-### OnUpdated {#OnUpdated}
-
-<p>Fires on data updates for a particular type. If the type is initially not
-present, a null <code>data</code> pointer is produced. The type may only transition
-from absent to present at most once, as there is no deletion.</p>
-<p>No deduplication is performed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-        </tr></table>
-
-
-
-## EntityProvider {#EntityProvider}
-*Defined in [fuchsia.modular/entity_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_provider.fidl#21)*
-
-<p>EntityProviders (agents) must implement and provide the <code>EntityProvider</code>
-service if they create entity references (using <code>EntityReferenceFactory</code>).
-This service is used by the framework to provide data for an <code>Entity</code>
-interface for an entity. This interface is requested by the framework in
-the agent's <em>application</em> outgoing services, and is closed by the framework
-when there are no more <code>Entity</code>s that need to be provided.</p>
-<p>In the below methods, <code>cookie</code> will have been previously passed to
-<code>EntityReferenceFactory.CreateReference()</code>, though this may have been in an
-earlier or remote app instance. Entity providers should attempt to resolve
-unfamiliar cookies or else treat the entities as empty and read-only.</p>
-
-### GetTypes {#GetTypes}
-
-<p>Returns the types associated with the requested entity. Each entry in
-<code>type</code> references a well-known content type.</p>
-<p>If the cookie cannot be resolved, the provider should produce an empty
-vector.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>types</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-### GetData {#GetData}
-
-<p>Given one of the types returned from <code>GetTypes()</code> above, returns
-associated short-form data, or null if the type is absent from
-<code>GetTypes()</code>.</p>
-<p>If the cookie cannot be resolved, the provider should return null.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-        </tr></table>
-
-### WriteData {#WriteData}
-
-<p>Sets the data for a particular type. This must precipitate an <code>OnUpdate</code>
-event with the associated type.</p>
-<p>If the cookie cannot be resolved, the provider should no-op with
-<code>EntityWriteStatus::READ_ONLY</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#EntityWriteStatus'>EntityWriteStatus</a></code>
-            </td>
-        </tr></table>
-
-### Watch {#Watch}
-
-<p>Begins watching for data changes on a particular type. The watcher must
-immediately fire <code>OnUpdated</code> with the current value for the requested
-type (or null if the type is not present).</p>
-<p>No deduplication of events should be performed.</p>
-<p>At most one update may be in-flight at a time on a particular watcher;
-once a client is ready for another update, it will call the callback. At
-most one update should be queued for dispatch for a particular watcher;
-older updates should be dropped.</p>
-<p>If the cookie cannot be resolved, the provider should emit a single event
-with null data.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#EntityWatcher'>EntityWatcher</a></code>
-            </td>
-        </tr></table>
-
-
-
-## EntityReferenceFactory {#EntityReferenceFactory}
-*Defined in [fuchsia.modular/entity_reference_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_reference_factory.fidl#13)*
-
-<p>Agents use this interface to create Entity references that can subsequently
-be dereferenced into an <code>Entity</code> interface using <code>EntityResolver</code>.
-Agents that create entity references must also expose an <code>EntityProvider</code>
-service in their application's outgoing services, so that agents can provide
-data for <code>Entity</code>s that they create. This interface is available through an
-agent's <code>AgentContext</code>.</p>
-
-### CreateReference {#CreateReference}
-
-<p>Agents call this to manufacture a reference for an Entity they will
-provide. Returns an opaque, persistable <code>entity_reference</code> that components
-can resolve into an <code>Entity</code> interface using <code>EntityResolver</code>. When data is
-requested from an <code>Entity</code> interface resolved from this <code>entity_reference</code>,
-the <code>cookie</code> associated with this <code>entity_reference</code> will be passed back to
-the <code>EntityProvider</code> of the Agent that originally created this reference.</p>
-<p><code>cookie</code> should uniquely identify the <code>Entity</code> within the scope of the
-calling entity provider. For example, it may be used as the primary key
-value for a database.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entity_reference</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-## EntityResolver {#EntityResolver}
-*Defined in [fuchsia.modular/entity_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity_resolver.fidl#10)*
-
-<p>This interface is given to all components in their <code>ComponentContext</code>. Any
-component can resolve an entity reference into an <code>Entity</code>.</p>
-
-### ResolveEntity {#ResolveEntity}
-
-<p>Finds and binds <code>entity_request</code> to an Entity handle for the Entity
-referenced by <code>entity_reference</code>. If an error occurs, <code>entity_request</code>
-will be closed.</p>
-<p>This method is called by any component who wants to use an Entity using an
-entity reference. A component has to get an entity reference (directly or
-indirectly) from an agent, for example through some fidl interface. The
-agent will create an entity reference using EntityReferenceFactory. During
-entity resolution, that agent then provides data for the Entity
-through an EntityProvider service it exposes. Thus, any Agent that wishes
-to use EntityReferenceFactory to dispense entity references through its
-agent services MUST also implement the EntityProvider service.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entity_reference</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>entity_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Entity'>Entity</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## IntentHandler {#IntentHandler}
 *Defined in [fuchsia.modular/intent_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent_handler.fidl#17)*
 
@@ -864,7 +448,7 @@ may forcibly terminate the application.</p>
 
 
 ## ModuleContext {#ModuleContext}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#13)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#12)*
 
 <p>This interface is exposed to all Module instances in a story. It allows to
 create Link instances and run more Module instances.</p>
@@ -976,49 +560,8 @@ in the story the story will be deleted.</p>
 
 
 
-### CreateEntity {#CreateEntity}
-
-<p>Creates a [fuchsia.modular.Entity] with the given [type] and [data]. The
-lifetime of the created entity is tied to the lifetime of the current story,
-but can be dereferenced by modules and agents outside the scope of the story.</p>
-<p>[entity_request] will be connected to the created entity, or closed if the
-creation fails.</p>
-<p>The returned [reference] is the entity reference for the created entity, or
-null if the entity creation failed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr><tr>
-            <td><code>entity_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Entity'>Entity</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entity_reference</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr></table>
-
 ## OngoingActivity {#OngoingActivity}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#70)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#57)*
 
 <p>This interface defines the protocol over which a Module can communicate about
 an ongoing activity to the framework. It is provided to Modules via
@@ -2613,16 +2156,17 @@ module.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#IntentParameter'>IntentParameter</a>&gt;?</code>
             </td>
-            <td><p>The parameters that will be passed to the handler of <code>action</code>.</p>
+            <td><p>NON-FUNCTIONAL: <code>parameters</code> is no longer supported but must remain for ABI compatibility.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### IntentParameter {#IntentParameter}
-*Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#28)*
+*Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#29)*
 
-<p>A struct representing a parameter that is passed to the handler of an Intent's
+<p>NON-FUNCTIONAL: <code>IntentParameter</code> is no longer supported but must remain for ABI compatibility.
+A struct representing a parameter that is passed to the handler of an Intent's
 Action.</p>
 
 
@@ -3470,34 +3014,10 @@ can wait for a missing Module, but requires the Module's Story exist.</p>
 </td>
         </tr></table>
 
-### EntityWriteStatus {#EntityWriteStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.modular/entity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/entity/entity.fidl#46)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>OK</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ERROR</code></td>
-            <td><code>1</code></td>
-            <td><p>Indicates a failure of the entity provider to write the update.</p>
-</td>
-        </tr><tr>
-            <td><code>READ_ONLY</code></td>
-            <td><code>2</code></td>
-            <td><p>Entity providers are not necessarily required to support entity mutation.</p>
-</td>
-        </tr></table>
-
 ### StartModuleStatus {#StartModuleStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#62)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#49)*
 
 <p>Communicates the status of an Intent to a Module.</p>
 
@@ -3516,7 +3036,7 @@ Type: <code>uint32</code>
 ### OngoingActivityType {#OngoingActivityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#73)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#60)*
 
 
 
@@ -3800,7 +3320,7 @@ If parent is dismissed, child is dismissed as well.</p>
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#48)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#44)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 
@@ -4174,8 +3694,10 @@ user-defined, and not enforced by the framework.</p>
         </tr></table>
 
 ### IntentParameterData {#IntentParameterData}
-*Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#37)*
+*Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#40)*
 
+<p>NON-FUNCTIONAL: <code>IntentParameterData</code> is no longer supported but must remain defined for
+<code>IntentParameter</code>'s ABI compatibility.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
