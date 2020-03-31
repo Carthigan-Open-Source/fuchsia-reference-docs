@@ -1832,7 +1832,7 @@ independent of scheme.</p>
 ### UrlRequestRewriteAddHeaders {#UrlRequestRewriteAddHeaders}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#44)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#41)*
 
 <p>Adds <code>headers</code> to the URL request. If a header is already present in the original URL request,
 it will be overwritten.</p>
@@ -1857,7 +1857,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteRemoveHeader {#UrlRequestRewriteRemoveHeader}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#53)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#50)*
 
 <p>If <code>query_pattern</code> in the URL query, removes <code>header_name</code> from the list of headers. If
 <code>query_pattern</code> is not set, removes <code>header_name</code> from the list of headers unconditionally.</p>
@@ -1889,7 +1889,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteSubstituteQueryPattern {#UrlRequestRewriteSubstituteQueryPattern}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#62)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#59)*
 
 <p>If <code>pattern</code> is found in the URL request query, replaces it with <code>substitution</code>.</p>
 <ul>
@@ -1920,7 +1920,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteReplaceUrl {#UrlRequestRewriteReplaceUrl}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#72)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#69)*
 
 <p>If the URL in the URL request ends with <code>url_ends_with</code>, rewrites the URL to <code>new_url</code>.</p>
 <ul>
@@ -1943,30 +1943,6 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
         </tr><tr>
             <td>2</td>
             <td><code>new_url</code></td>
-            <td>
-                <code><a class='link' href='#Url'>Url</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### UrlRequestRewriteAddQuery {#UrlRequestRewriteAddQuery}
-
-
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#81)*
-
-<p>Adds the specified <code>query</code> parameters to the query section of the URL, creating a query section
-if none exists.</p>
-<ul>
-<li><code>query</code> must be set.</li>
-<li><code>query</code> must be a valid <a href="https://url.spec.whatwg.org/#url-query-string">URL-query string</a>.</li>
-</ul>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>query</code></td>
             <td>
                 <code><a class='link' href='#Url'>Url</a></code>
             </td>
@@ -2168,13 +2144,6 @@ if none exists.</p>
                 <code><a class='link' href='#UrlRequestRewriteReplaceUrl'>UrlRequestRewriteReplaceUrl</a></code>
             </td>
             <td><p>Replaces a URL if the original URL ends with a pattern.</p>
-</td>
-        </tr><tr>
-            <td><code>add_query</code></td>
-            <td>
-                <code><a class='link' href='#UrlRequestRewriteAddQuery'>UrlRequestRewriteAddQuery</a></code>
-            </td>
-            <td><p>Adds to the URL query.</p>
 </td>
         </tr></table>
 
