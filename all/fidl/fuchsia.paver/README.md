@@ -107,8 +107,6 @@ partitions within this block device.</p>
 ### FindBootManager {#FindBootManager}
 
 <p>Attempts to auto-discover the boot manager.</p>
-<p><code>initialize</code> should only be set to true to initialize ABR metadata for the first time
-(i.e. it should not be called every boot), or recover from corrupted ABR metadata.</p>
 <p><code>boot_manager</code> will be closed on error, with an epitaph provided on failure reason.
 ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always booted from.</p>
 
@@ -120,17 +118,12 @@ ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always boo
             <td>
                 <code>request&lt;<a class='link' href='#BootManager'>BootManager</a>&gt;</code>
             </td>
-        </tr><tr>
-            <td><code>initialize</code></td>
-            <td>
-                <code>bool</code>
-            </td>
         </tr></table>
 
 
 
 ## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#108)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#105)*
 
 <p>Protocol for reading and writing boot partitions.</p>
 
@@ -356,7 +349,7 @@ which one to target. It assumed that channel backing <code>block_device</code> a
         </tr></table>
 
 ## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#171)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#168)*
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
@@ -628,6 +621,8 @@ the block device.</p>
 *Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#186)*
 
 <p>Protocol for managing boot configurations.</p>
+<p>All functions will first check the A/B/R metadata and reset it to
+the default state if it's invalid.</p>
 
 ### QueryActiveConfiguration {#QueryActiveConfiguration}
 
@@ -768,7 +763,7 @@ configuration is currently unbootable.</p>
 ## **STRUCTS**
 
 ### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#112)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#109)*
 
 
 
@@ -784,7 +779,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#167)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#164)*
 
 
 
@@ -938,7 +933,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#112)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#109)*
 
 
 <table>
@@ -957,7 +952,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#167)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#164)*
 
 
 <table>
