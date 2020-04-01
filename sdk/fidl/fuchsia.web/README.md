@@ -584,13 +584,16 @@ section 9.4.3 for more details on how the target origin policy is applied.</p>
 
 <p>If set to a value other than <a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuchsia.web.ConsoleLogLevel</a>/<a class='link' href='../fuchsia.web.ConsoleLogLevel/#NONE'>NONE</a>, allows web content to
 log messages to the system logger using the console APIs (<code>debug()</code>, <code>log()</code>, <code>info()</code>,
-<code>warn()</code> and <code>error()</code>).</p>
+<code>warn()</code> and <code>error()</code>).
+The default value is <a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuchsia.web.ConsoleLogLevel</a>/<a class='link' href='../fuchsia.web.ConsoleLogLevel/#NONE'>NONE</a>.</p>
+<p>As the system log may be persisted, it is recommended that
+<a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuchsia.web.ConsoleLogLevel</a>/<a class='link' href='../fuchsia.web.ConsoleLogLevel/#NONE'>NONE</a> be used in Incognito and other private browsing modes.</p>
 <p>When logged to the system logger:</p>
 <ul>
 <li><code>debug()</code>, <code>log()</code> and <code>info()</code> logs are logged with
 <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#INFO'>INFO</a> severity level.</li>
-<li><code>warn()</code> logs are logged with <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#INFO'>INFO</a> severity level.</li>
-<li><code>error()</code> logs are logged with <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#INFO'>INFO</a> severity level.</li>
+<li><code>warn()</code> logs are logged with <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#WARNING'>WARNING</a> severity level.</li>
+<li><code>error()</code> logs are logged with <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#ERROR'>ERROR</a> severity level.</li>
 </ul>
 
 #### Request
@@ -761,14 +764,15 @@ permissions are denied.</p>
 
 <p>Sets whether to block all HTMLMediaElements in the frame from fetching and loading media
 resources.
-While blocked, elements with <code>autoplay</code> set to <code>true</code> will not start playback. The
-promises returned by calls to <code>play()</code> will remain unresolved until loading is unblocked
-by a call to this method.
-When unblock is called, resource fetching, loading and playback will begin.</p>
-<p>Any elements with fetching or loading media resources in progress before media loading was
-blocked will continue to fetch, load and start playback as appropriate. This includes calls
-to <code>play()</code> even after media loading is blocked.
 May be used, for example, to prevent loading media in frames that are not visible.</p>
+<p>While media loading is blocked, elements with <code>autoplay</code> set to <code>true</code> will not start
+playback. The promises returned by calls to <code>play()</code> will remain unresolved until loading is
+unblocked by a call to this method.
+When media loading is unblocked, elements will begin fetching, resource, loading, and
+playing as appropriate.</p>
+<p>Any elements that have begun fetching or loading media resources for the current source
+before media loading was blocked will continue to fetch, load, and start playback as
+appropriate. This includes calls to <code>play()</code> even after media loading is blocked.</p>
 
 #### Request
 <table>
@@ -783,7 +787,7 @@ May be used, for example, to prevent loading media in frames that are not visibl
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#313)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#319)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -844,7 +848,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#339)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#345)*
 
 
 ### OnPopupFrameCreated {#OnPopupFrameCreated}
@@ -1085,7 +1089,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#327)*
 
 
 
@@ -1621,7 +1625,7 @@ type-specific fields.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#289)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#295)*
 
 
 
@@ -1658,7 +1662,7 @@ client.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#330)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#336)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2073,7 +2077,7 @@ if none exists.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#327)*
 
 
 <table>
@@ -2092,7 +2096,7 @@ if none exists.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#302)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#308)*
 
 
 <table>
@@ -2105,7 +2109,7 @@ if none exists.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#306)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#312)*
 
 
 <table>
