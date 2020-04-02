@@ -1907,7 +1907,7 @@ caller to already be running, to update associated metadata.</p>
 
 
 ## StoryShellContext {#StoryShellContext}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#135)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#138)*
 
 <p>This interface provides the StoryShell instance with everything it needs to
 know or be able to do about the Story. Not much right now, but we expect this
@@ -1965,7 +1965,7 @@ StoryShell.ReconnectView().</p>
 
 
 ## StoryVisualStateWatcher {#StoryVisualStateWatcher}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#150)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#153)*
 
 <p>Implemented by StoryShell to get notified about visual state changes.</p>
 
@@ -3191,7 +3191,7 @@ Type: <code>int32</code>
 ### StoryVisualState {#StoryVisualState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#155)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#158)*
 
 <p>Defines the visual state of the Story shell.</p>
 
@@ -3673,6 +3673,14 @@ an external action.</p>
             </td>
             <td><p>Collection of user-defined key-value attributes that describe this surface (module).</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+            <td><p>The view ref associated with the surface, if one is present.</p>
 </td>
         </tr></table>
 
