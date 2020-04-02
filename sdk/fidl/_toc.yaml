@@ -371,8 +371,6 @@ toc:
   path: /reference/fidl/fuchsia.telephony.snoop
 - title: fuchsia.test
   path: /reference/fidl/fuchsia.test
-- title: fuchsia.test.events
-  path: /reference/fidl/fuchsia.test.events
 - title: fuchsia.test.manager
   path: /reference/fidl/fuchsia.test.manager
 - title: fuchsia.time
