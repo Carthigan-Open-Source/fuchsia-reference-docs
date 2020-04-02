@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Resolver {#Resolver}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#43)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#54)*
 
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 
@@ -51,7 +51,7 @@ unsuccessful resolution is indicated when both addresses are null.</p>
         </tr></table>
 
 ## Subscriber {#Subscriber}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#58)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#69)*
 
 <p>Discoverable protocol for finding service instances.</p>
 
@@ -77,8 +77,30 @@ unbound.</p>
 
 
 
+### SubscribeToService2 {#SubscribeToService2}
+
+<p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
+unbound.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#service_name'>service_name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>subscriber</code></td>
+            <td>
+                <code><a class='link' href='#ServiceSubscriber2'>ServiceSubscriber2</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## Publisher {#Publisher}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#66)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#81)*
 
 <p>Discoverable protocol for publishing service instances.</p>
 
@@ -129,8 +151,55 @@ be <code>true</code> unless the instance name is known to be unique.</p>
             </td>
         </tr></table>
 
+### PublishServiceInstance2 {#PublishServiceInstance2}
+
+<p>Publishes a service instance. <code>publication_responder</code> is consulted via its
+<code>OnPublication</code> method for initial announcements and to answer queries.
+The service is published until the <code>publication_responder</code> channel closes. In
+addition to announcements and queries for the service type, all queries
+for subtypes are answered subject to filtering through the responder.
+<code>perform_probe</code> indicates whether a probe for a conflicting instance
+should be performed before publishing the instance. This value should
+be <code>true</code> unless the instance name is known to be unique.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#service_name'>service_name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#instance_name'>instance_name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>perform_probe</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>publication_responder</code></td>
+            <td>
+                <code><a class='link' href='#PublicationResponder2'>PublicationResponder2</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Publisher_PublishServiceInstance2_Result'>Publisher_PublishServiceInstance2_Result</a></code>
+            </td>
+        </tr></table>
+
 ## ServiceSubscriber {#ServiceSubscriber}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#102)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#130)*
 
 <p>Client-implemented interface for subscribers. Method replies are used to
 throttle traffic. The service won't necessarily wait for a reply before
@@ -202,8 +271,101 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## ServiceSubscriber2 {#ServiceSubscriber2}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#145)*
+
+<p>Client-implemented interface for subscribers. Method replies are used to
+throttle traffic. The service won't necessarily wait for a reply before
+calling another method.</p>
+
+### OnInstanceDiscovered {#OnInstanceDiscovered}
+
+<p>Notifies the subscriber that a service instance has been discovered.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstance'>ServiceInstance</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnInstanceChanged {#OnInstanceChanged}
+
+<p>Notifies the subscriber that addresses or text for a known service
+instance have changed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#ServiceInstance'>ServiceInstance</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnInstanceLost {#OnInstanceLost}
+
+<p>Notifies the subscriber that a known service instance has been lost.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#service_name'>service_name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='#instance_name'>instance_name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnQuery {#OnQuery}
+
+<p>Notifies the subscriber that a PTR query has been sent.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>resource_type</code></td>
+            <td>
+                <code><a class='link' href='#ResourceType'>ResourceType</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## PublicationResponder {#PublicationResponder}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#139)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#193)*
 
 <p>Client-supplied publication responder interface.</p>
 
@@ -258,7 +420,86 @@ subtype collection is empty.</p>
     <tr>
             <td><code>subtypes</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string&gt;[256]</code>
+            </td>
+        </tr></table>
+
+### Reannounce {#Reannounce}
+
+<p>Initiates reannouncement of the service instance due to a change in the
+instance's port number or text strings. All announcements are filtered
+through <code>OnPublication</code>, which replies with the new port and text
+values.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## PublicationResponder2 {#PublicationResponder2}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#217)*
+
+<p>Client-supplied publication responder interface.</p>
+
+### OnPublication {#OnPublication}
+
+<p>Provides instance information for initial announcements and query
+responses relating to the service instance specified in
+<code>Publisher.PublishServiceInstance</code>. <code>query</code> indicates whether data is
+requested for an initial announcement (false) or in response to a query
+(true). If the publication relates to a subtype of the service,
+<code>subtype</code> contains the subtype, otherwise it is null. If <code>publication</code>
+is null, no announcement or response is transmitted. Strings in <code>text</code>
+are transmitted in the TXT record.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>query</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>subtype</code></td>
+            <td>
+                <code><a class='link' href='#subtype_name'>subtype_name</a></code>
+            </td>
+        </tr><tr>
+            <td><code>source_addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[64]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>publication</code></td>
+            <td>
+                <code><a class='link' href='#Publication'>Publication</a>?</code>
+            </td>
+        </tr></table>
+
+### SetSubtypes {#SetSubtypes}
+
+<p>Sets the subtypes for the service instance. The specified subtypes will
+be announced subject to filtering through the responder. The initial
+subtype collection is empty.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>subtypes</code></td>
+            <td>
+                <code>vector&lt;string&gt;[256]</code>
             </td>
         </tr></table>
 
@@ -281,7 +522,16 @@ values.</p>
 ## **STRUCTS**
 
 ### Publisher_PublishServiceInstance_Response {#Publisher_PublishServiceInstance_Response}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#78)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#93)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Publisher_PublishServiceInstance2_Response {#Publisher_PublishServiceInstance2_Response}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#106)*
 
 
 
@@ -290,7 +540,7 @@ values.</p>
 </table>
 
 ### ServiceInstance {#ServiceInstance}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#115)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#169)*
 
 <p>Describes a service instance.</p>
 
@@ -324,7 +574,7 @@ V4 and the other will be a V6.</p>
         </tr><tr>
             <td><code>text</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance.</p>
 </td>
@@ -351,7 +601,7 @@ V4 and the other will be a V6.</p>
 </table>
 
 ### Publication {#Publication}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#168)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#247)*
 
 <p>Describes an initial instance announcement or query response. In typical
 use, the default SRV priority, SRV weight and TTL values should be used. TTL
@@ -372,7 +622,7 @@ channel being closed.</p>
         </tr><tr>
             <td><code>text</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>vector&lt;string&gt;[256]</code>
             </td>
             <td><p>Text strings describing the instance.</p>
 </td>
@@ -429,7 +679,7 @@ channel being closed.</p>
 ### Error {#Error}
 Type: <code>int32</code>
 
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#82)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#110)*
 
 <p>Error values for instance publishing.</p>
 
@@ -460,6 +710,27 @@ a conflicting instance.</p>
 </td>
         </tr></table>
 
+### ResourceType {#ResourceType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#161)*
+
+<p>DNS resource types.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>PTR</code></td>
+            <td><code>12</code></td>
+            <td><p>Domain name pointer.</p>
+</td>
+        </tr><tr>
+            <td><code>ANY</code></td>
+            <td><code>255</code></td>
+            <td><p>Any (wildcard) type.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -467,7 +738,7 @@ a conflicting instance.</p>
 ## **UNIONS**
 
 ### Publisher_PublishServiceInstance_Result {#Publisher_PublishServiceInstance_Result}
-*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#78)*
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#93)*
 
 
 <table>
@@ -475,6 +746,25 @@ a conflicting instance.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Publisher_PublishServiceInstance_Response'>Publisher_PublishServiceInstance_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Publisher_PublishServiceInstance2_Result {#Publisher_PublishServiceInstance2_Result}
+*Defined in [fuchsia.net.mdns/mdns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#106)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Publisher_PublishServiceInstance2_Response'>Publisher_PublishServiceInstance2_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -493,7 +783,7 @@ a conflicting instance.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_SRV_PRIORITY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#193">DEFAULT_SRV_PRIORITY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#272">DEFAULT_SRV_PRIORITY</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -501,7 +791,7 @@ a conflicting instance.</p>
             <td></td>
         </tr>
     <tr id="DEFAULT_SRV_WEIGHT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#194">DEFAULT_SRV_WEIGHT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#273">DEFAULT_SRV_WEIGHT</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -509,7 +799,7 @@ a conflicting instance.</p>
             <td></td>
         </tr>
     <tr id="DEFAULT_PTR_TTL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#195">DEFAULT_PTR_TTL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#274">DEFAULT_PTR_TTL</a></td>
             <td>
                     <code>4500000000000</code>
                 </td>
@@ -517,7 +807,7 @@ a conflicting instance.</p>
             <td></td>
         </tr>
     <tr id="DEFAULT_SRV_TTL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#196">DEFAULT_SRV_TTL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#275">DEFAULT_SRV_TTL</a></td>
             <td>
                     <code>120000000000</code>
                 </td>
@@ -525,11 +815,27 @@ a conflicting instance.</p>
             <td></td>
         </tr>
     <tr id="DEFAULT_TXT_TTL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#197">DEFAULT_TXT_TTL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#276">DEFAULT_TXT_TTL</a></td>
             <td>
                     <code>4500000000000</code>
                 </td>
                 <td><code>int64</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_TEXT_STRINGS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#277">MAX_TEXT_STRINGS</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SUBTYPES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#278">MAX_SUBTYPES</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
             <td></td>
         </tr>
     
@@ -541,29 +847,48 @@ a conflicting instance.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="host_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#16">host_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#27">host_name</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td><p>Identifies a host. Host names consist of one or more labels separated by
+'.'s. A host name must not end with a '.'. Labels must each be 63 characters
+or less (not including the separator) and are UTF-8-encoded. A complete host
+name, including separators, must be 255 characters or less.</p>
+</td>
         </tr><tr id="service_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#24">service_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#35">service_name</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td><p>Identifies a (type of) service being published. Service names consist of
+two labels, both terminated with a '.'. The first label must start with an
+underscore and be 16 characters or less, including the underscore. The
+second label must be either '_tcp' or '_udp'. Labels do not contain '.'s.
+With underscores and terminators, that makes for a maximum of 22 characters.
+Service names are UTF-8-encoded.</p>
+</td>
         </tr><tr id="instance_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#29">instance_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#40">instance_name</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td><p>Identifies a specific instance of a service being published. Instance names
+consist of a single label, which is at most 63 characters long and which
+contains no '.'s. Instance names are UTF-8-encoded.</p>
+</td>
         </tr><tr id="subtype_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#34">subtype_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#45">subtype_name</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td><p>Identifies a subtype of a service. Subtype names consist of a single label,
+which is at most 63 characters long and which contains no '.'s. Subtype
+names are UTF-8-encoded.</p>
+</td>
         </tr><tr id="txt_string">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#39">txt_string</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#50">txt_string</a></td>
             <td>
                 <code>string</code></td>
-            <td></td>
+            <td><p>Provides description relating to a service instance. In typical use, TXT
+strings consist of a key and value separated by '='. TXT strings must be
+at most 255 characters long and are UTF-8-encoded.</p>
+</td>
         </tr></table>
 
