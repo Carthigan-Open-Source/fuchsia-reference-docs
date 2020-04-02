@@ -781,6 +781,23 @@ changes.</p>
 
 
 
+## SessionRestartController {#SessionRestartController}
+*Defined in [fuchsia.modular/session_restart_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_restart_controller.fidl#10)*
+
+<p>A capability, typically offered from <code>sessionmgr</code> to select child components,
+allowing them to request the session to be restarted.</p>
+
+### Restart {#Restart}
+
+<p>Requests to cleanly terminate and then immediately restart the session.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## SessionShell {#SessionShell}
 *Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#14)*
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#34)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#34)*
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
 
@@ -65,7 +65,7 @@ time these points are crossed within the normalized range. The vector must:
         </tr></table>
 
 ## Actor {#Actor}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#59)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#59)*
 
 <p>The protocol to receive thermal state updates from the fuchsia.thermal/Controller.</p>
 
@@ -118,7 +118,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
 ## **STRUCTS**
 
 ### Controller_Subscribe_Response {#Controller_Subscribe_Response}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#55)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#55)*
 
 
 
@@ -133,7 +133,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
 ### ActorType {#ActorType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#9)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#9)*
 
 <p>A value to indicate which type of subsystem an Actor connection represents. The Controller may
 leverage this extra information to thermally limit only specific subsystems as needed.</p>
@@ -153,7 +153,7 @@ leverage this extra information to thermally limit only specific subsystems as n
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#15)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#15)*
 
 <p>Error codes for the thermal protocol.</p>
 
@@ -178,7 +178,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Controller_Subscribe_Result {#Controller_Subscribe_Result}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#55)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#55)*
 
 
 <table>
@@ -204,7 +204,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRIP_POINT_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#25">MAX_TRIP_POINT_COUNT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#25">MAX_TRIP_POINT_COUNT</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -214,7 +214,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_THERMAL_LOAD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-thermal/thermal.fidl#30">MAX_THERMAL_LOAD</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#30">MAX_THERMAL_LOAD</a></td>
             <td>
                     <code>100</code>
                 </td>

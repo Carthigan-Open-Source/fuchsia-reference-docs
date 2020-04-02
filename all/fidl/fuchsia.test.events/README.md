@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EventSource {#EventSource}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#113)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#129)*
 
 <p>Subscribe to events in component manager.</p>
 
@@ -27,7 +27,7 @@ to some event in the requested <code>event_types</code>.</li>
     <tr>
             <td><code>event_types</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EventType'>EventType</a>&gt;[9]</code>
+                <code>vector&lt;<a class='link' href='#EventType'>EventType</a>&gt;[8]</code>
             </td>
         </tr><tr>
             <td><code>stream</code></td>
@@ -48,7 +48,7 @@ to some event in the requested <code>event_types</code>.</li>
         </tr></table>
 
 ## EventSourceSync {#EventSourceSync}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#128)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#144)*
 
 <p>Subscribe to events in component manager.</p>
 
@@ -69,7 +69,7 @@ to some event in the requested <code>event_types</code>.</li>
     <tr>
             <td><code>event_types</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#EventType'>EventType</a>&gt;[9]</code>
+                <code>vector&lt;<a class='link' href='#EventType'>EventType</a>&gt;[8]</code>
             </td>
         </tr><tr>
             <td><code>stream</code></td>
@@ -106,7 +106,7 @@ EventSourceSync.  This method is idempotent.</p>
     </table>
 
 ## EventStream {#EventStream}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#138)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#154)*
 
 <p>Listener for events on the component hierarchy. The server won't wait for the client
 to handle the request before sending more events.</p>
@@ -127,7 +127,7 @@ to handle the request before sending more events.</p>
 
 
 ## Handler {#Handler}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#143)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#159)*
 
 <p>Every Event supports this basic handler to allow resumption.</p>
 
@@ -147,7 +147,7 @@ to handle the request before sending more events.</p>
     </table>
 
 ## RoutingProtocol {#RoutingProtocol}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#150)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#166)*
 
 <p>Allows injecting capabilities over FIDL.
 Used by RouteFrameworkCapability and RouteBuiltinCapability</p>
@@ -206,7 +206,7 @@ Replacing the existing provider sets up Client &lt;---&gt; Interposer</p>
     </table>
 
 ## CapabilityProvider {#CapabilityProvider}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#170)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#186)*
 
 <p>A FIDL-based version of a CapabilityProvider</p>
 
@@ -236,7 +236,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 ## **STRUCTS**
 
 ### EventSource_Subscribe_Response {#EventSource_Subscribe_Response}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#123)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#139)*
 
 
 
@@ -251,7 +251,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
 ### EventType {#EventType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#20)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#21)*
 
 <p>These EventTypes are used for the EventStream protocol.
 They are FIDL versions of the EventType enum in hooks.rs and have
@@ -260,21 +260,26 @@ the same meaning.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CAPABILITY_ROUTED</code></td>
+            <td><code>CAPABILITY_READY</code></td>
             <td><code>1</code></td>
+            <td><p>A capability exposed to the framework by a component is available.</p>
+</td>
+        </tr><tr>
+            <td><code>CAPABILITY_ROUTED</code></td>
+            <td><code>2</code></td>
             <td><p>A capability is being requested by a component and its routing
 has also been determined.
 The event propagation system is used to supply the capability being requested.</p>
 </td>
         </tr><tr>
             <td><code>DESTROYED</code></td>
-            <td><code>2</code></td>
+            <td><code>3</code></td>
             <td><p>An instance was destroyed successfully. The instance is stopped and no longer
 exists in the parent's realm.</p>
 </td>
         </tr><tr>
             <td><code>DISCOVERED</code></td>
-            <td><code>3</code></td>
+            <td><code>4</code></td>
             <td><p>A component instance was discovered. This is the first stage in the lifecycle
 of components. Dispatched for dynamic children when they're created, for static
 children when their parent is resolved, and for the root when the component manager
@@ -282,25 +287,25 @@ starts.</p>
 </td>
         </tr><tr>
             <td><code>MARKED_FOR_DESTRUCTION</code></td>
-            <td><code>4</code></td>
+            <td><code>5</code></td>
             <td><p>Destruction of an instance has begun. The instance may/may not be stopped by this point.
 The instance still exists in the parent's realm but will soon be removed.
 TODO(fxb/39417): Ensure the instance is stopped before this event.</p>
 </td>
         </tr><tr>
             <td><code>RESOLVED</code></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td><p>An instance's declaration was resolved successfully for the first time.</p>
 </td>
         </tr><tr>
             <td><code>STARTED</code></td>
-            <td><code>6</code></td>
+            <td><code>7</code></td>
             <td><p>This instance has started, according to component manager. However, if this is an
 executable component, the runner has further work to do to launch the component.</p>
 </td>
         </tr><tr>
             <td><code>STOPPED</code></td>
-            <td><code>7</code></td>
+            <td><code>8</code></td>
             <td><p>An instance was stopped successfully.
 This event must occur before Destroyed.</p>
 </td>
@@ -313,7 +318,7 @@ This event must occur before Destroyed.</p>
 ### FrameworkCapability {#FrameworkCapability}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#64)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#68)*
 
 <p>Describes a capability provided by the framework</p>
 
@@ -333,7 +338,7 @@ This event must occur before Destroyed.</p>
 ### ComponentCapability {#ComponentCapability}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#70)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#74)*
 
 <p>Describes a capability provided by a component</p>
 
@@ -353,7 +358,7 @@ This event must occur before Destroyed.</p>
 ### EventPayload {#EventPayload}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#76)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#80)*
 
 <p>Encapsulates additional data/protocols for some event types.</p>
 
@@ -362,6 +367,14 @@ This event must occur before Destroyed.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
+            <td><code>capability_ready</code></td>
+            <td>
+                <code><a class='link' href='#CapabilityReadyPayload'>CapabilityReadyPayload</a></code>
+            </td>
+            <td><p>Payload for CapabilityReady events</p>
+</td>
+        </tr><tr>
+            <td>2</td>
             <td><code>routing_payload</code></td>
             <td>
                 <code><a class='link' href='#RoutingPayload'>RoutingPayload</a></code>
@@ -370,10 +383,38 @@ This event must occur before Destroyed.</p>
 </td>
         </tr></table>
 
+### CapabilityReadyPayload {#CapabilityReadyPayload}
+
+
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#89)*
+
+<p>Payload for CapabilityReady events</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The path of the capability.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>node</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Node'>Node</a></code>
+            </td>
+            <td><p>Channel to the node exposed by the event source at <code>path</code>.</p>
+</td>
+        </tr></table>
+
 ### RoutingPayload {#RoutingPayload}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#82)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#98)*
 
 <p>Payload for CapabilityRouted events</p>
 
@@ -412,7 +453,7 @@ For a runner capability, this is the name.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#97)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#113)*
 
 <p>Contains all information about a single event</p>
 
@@ -458,7 +499,7 @@ For a runner capability, this is the name.</p>
 ## **UNIONS**
 
 ### EventSource_Subscribe_Result {#EventSource_Subscribe_Result}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#123)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#139)*
 
 
 <table>
@@ -477,7 +518,7 @@ For a runner capability, this is the name.</p>
         </tr></table>
 
 ### CapabilitySource {#CapabilitySource}
-*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#54)*
+*Defined in [fuchsia.test.events/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#58)*
 
 <p>Describes the source of a routed capability.</p>
 
@@ -507,9 +548,9 @@ scoped down to a component.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_EVENT_TYPES_RECEIVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#11">MAX_NUM_EVENT_TYPES_RECEIVED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#12">MAX_NUM_EVENT_TYPES_RECEIVED</a></td>
             <td>
-                    <code>9</code>
+                    <code>8</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>The maximum number of event types that a receiver can listen to.
@@ -517,7 +558,7 @@ This capacity should match the actual number of event types.</p>
 </td>
         </tr>
     <tr id="MAX_CAPABILITY_ID_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#15">MAX_CAPABILITY_ID_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/fidl/events.fidl#16">MAX_CAPABILITY_ID_LENGTH</a></td>
             <td>
                     <code>50</code>
                 </td>
