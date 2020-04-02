@@ -389,7 +389,9 @@ objects that are not referenced by the new root.</p>
 another process. The parent process has control over how the linked content is integrated
 into their Graph through this Link object, and the object's associated Link properties.</p>
 <p><code>LinkProperties</code> must have logical_size set. This is the initial size that will drive the
-layout of the child.</p>
+layout of the child. The logical_size is also used as the default Content size, but
+subsequent changes to the logical_size will have no effect on the Content size.</p>
+<p>The logical_size must have positive X and Y components.</p>
 
 #### Request
 <table>
@@ -447,6 +449,7 @@ Transform.</p>
 <p>Transforms are usually sufficient to change how content is presented. Links, however, have
 special properties that are not part of the Transform hierarchy. Those properties can be set
 using this function.</p>
+<p>The logical_size must have positive X and Y components.</p>
 
 #### Request
 <table>
@@ -460,6 +463,30 @@ using this function.</p>
             <td><code>properties</code></td>
             <td>
                 <code><a class='link' href='#LinkProperties'>LinkProperties</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetLinkSize {#SetLinkSize}
+
+<p>The Content size for a Link is the size of the rectangle in the parent's space that the
+Link occupies. This effectively applies a scale to the Link Content equal to the ratio from
+its Content size to its logical_size.</p>
+<p>The Link Content size must have positive X and Y components.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>link_id</code></td>
+            <td>
+                <code><a class='link' href='#LinkId'>LinkId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code><a class='link' href='#Vec2'>Vec2</a></code>
             </td>
         </tr></table>
 
