@@ -812,7 +812,7 @@ not perform any system operation.</p>
 </table>
 
 ### Display_WatchLightSensor_Response {#Display_WatchLightSensor_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#28)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#29)*
 
 
 
@@ -828,7 +828,7 @@ not perform any system operation.</p>
 </table>
 
 ### Display_Set_Response {#Display_Set_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#40)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
 
 
 
@@ -1481,7 +1481,7 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#50)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#52)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
@@ -1523,7 +1523,7 @@ settings for either mode.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#59)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#61)*
 
 
 
@@ -1812,7 +1812,7 @@ over during setup.</p>
         </tr></table>
 
 ### Display_WatchLightSensor_Result {#Display_WatchLightSensor_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#28)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#29)*
 
 
 <table>
@@ -1831,7 +1831,7 @@ over during setup.</p>
         </tr></table>
 
 ### Display_Set_Result {#Display_Set_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#40)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
 
 
 <table>

@@ -1315,10 +1315,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.test.events/index">fuchsia.test.events</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.test.hub/index">fuchsia.test.hub</a></td>
     <td></td>
 </tr>
@@ -1638,6 +1634,10 @@
  commands, the Validator program will analyze the VMO contents for
  correctness and memory-packing efficiency.)
 </td>
+</tr>
+<tr>
+    <td><a href="test.log.stdio/index">test.log.stdio</a></td>
+    <td></td>
 </tr>
 <tr>
     <td><a href="test.mixer/index">test.mixer</a></td>

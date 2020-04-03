@@ -27,6 +27,47 @@ DDK APIs.</p>
 
 
 
+## Tester {#Tester}
+*Defined in [fuchsia.hardware.mediacodec/tester.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.mediacodec/tester.fidl#11)*
+
+<p>This protocol is used by a client to run the amlogic video decoder tests.</p>
+
+### SetOutputDirectoryHandle {#SetOutputDirectoryHandle}
+
+<p>Takes a directory handle from the client and installs that as /tmp in the driver so that debugging files can be written there.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handle</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### RunTests {#RunTests}
+
+<p>Runs the full suite of tests. Test output will go to klog.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**

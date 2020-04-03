@@ -1,0 +1,62 @@
+[TOC]
+
+# test.log.stdio
+
+
+## **PROTOCOLS**
+
+## StdioPuppet {#StdioPuppet}
+*Defined in [test.log.stdio/stdio.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/archivist/tests/logs/rust/fidl/stdio.test.fidl#11)*
+
+<p><code>StdioPuppet</code> is a test interface through which a test controller commands
+a puppet to write logs to stdio. This allows the controller to verify stdio
+piping.</p>
+
+### WritelnStdout {#WritelnStdout}
+
+<p>Writes |line| to stdout, appending a newline character.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>line</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+
+### WritelnStderr {#WritelnStderr}
+
+<p>Writes |line| to stderr, appending a newline character.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>line</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+
+
+
+## **STRUCTS**
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -647,8 +647,6 @@ toc:
   path: /reference/fidl/fuchsia.test.echofactory
 - title: fuchsia.test.echos
   path: /reference/fidl/fuchsia.test.echos
-- title: fuchsia.test.events
-  path: /reference/fidl/fuchsia.test.events
 - title: fuchsia.test.hub
   path: /reference/fidl/fuchsia.test.hub
 - title: fuchsia.test.manager
@@ -807,6 +805,8 @@ toc:
   path: /reference/fidl/test.fuchsia.service.foo
 - title: test.inspect.validate
   path: /reference/fidl/test.inspect.validate
+- title: test.log.stdio
+  path: /reference/fidl/test.log.stdio
 - title: test.mixer
   path: /reference/fidl/test.mixer
 - title: test.modular.agent
