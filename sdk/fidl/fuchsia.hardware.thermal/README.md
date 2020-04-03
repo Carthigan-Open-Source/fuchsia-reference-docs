@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#98)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#98)*
 
 
 ### GetInfo {#GetInfo}
@@ -312,7 +312,7 @@ device will notify on an event.</p>
 ## **STRUCTS**
 
 ### OperatingPoint {#OperatingPoint}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#31)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#31)*
 
 <p>scpi_opp_t is typedef'd to this.</p>
 
@@ -346,7 +346,7 @@ device will notify on an event.</p>
 </table>
 
 ### OperatingPointEntry {#OperatingPointEntry}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#41)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#41)*
 
 <p>scpi_opp_entry_t is typedef'd to this.</p>
 
@@ -372,7 +372,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalInfo {#ThermalInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#49)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#49)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -422,7 +422,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalTemperatureInfo {#ThermalTemperatureInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#63)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#63)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -480,7 +480,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalDeviceInfo {#ThermalDeviceInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#78)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#78)*
 
 
 
@@ -559,7 +559,7 @@ device will notify on an event.</p>
 ### PowerDomain {#PowerDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#25)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#25)*
 
 <p>Devices with big-little architecture may have different operating points for each cluster.
 Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the operating point.</p>
@@ -588,7 +588,7 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRIP_POINTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#10">MAX_TRIP_POINTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#10">MAX_TRIP_POINTS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -597,7 +597,7 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
 </td>
         </tr>
     <tr id="MAX_DVFS_DOMAINS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#14">MAX_DVFS_DOMAINS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#14">MAX_DVFS_DOMAINS</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -607,7 +607,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="MAX_DVFS_OPPS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#17">MAX_DVFS_OPPS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#17">MAX_DVFS_OPPS</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -616,7 +616,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_NORMAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#20">THERMAL_STATE_NORMAL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#20">THERMAL_STATE_NORMAL</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -625,7 +625,7 @@ architecture).</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_TRIP_VIOLATION">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-thermal/thermal.fidl#21">THERMAL_STATE_TRIP_VIOLATION</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#21">THERMAL_STATE_TRIP_VIOLATION</a></td>
             <td>
                     <code>1</code>
                 </td>
