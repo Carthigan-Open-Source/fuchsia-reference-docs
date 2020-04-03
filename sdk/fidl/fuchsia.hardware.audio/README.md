@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.audio/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/audio.fidl#10)*
+*Defined in [fuchsia.hardware.audio/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/audio.fidl#9)*
 
 
 ### GetChannel {#GetChannel}
@@ -25,7 +25,7 @@
     <tr>
             <td><code>channel</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;</code>
+                <code><a class='link' href='#StreamConfig'>StreamConfig</a></code>
             </td>
         </tr></table>
 
