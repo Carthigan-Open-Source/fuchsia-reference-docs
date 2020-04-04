@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ErrorMethods {#ErrorMethods}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#16)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#32)*
 
 <p>Protocol for testing methods with error types.
 In the implementation, each method is hardcoded to return either the
@@ -62,7 +62,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
         </tr></table>
 
 ## Frobinator {#Frobinator}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#21)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#37)*
 
 
 ### Frob {#Frob}
@@ -119,12 +119,78 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
+## HandleProvider {#HandleProvider}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#43)*
+
+
+### GetHandle {#GetHandle}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#HandleStruct'>HandleStruct</a></code>
+            </td>
+        </tr></table>
+
+### GetHandleVector {#GetHandleVector}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HandleStruct'>HandleStruct</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetHandleUnion {#GetHandleUnion}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#HandleUnionStruct'>HandleUnionStruct</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### ErrorMethods_NoArgsPrimitiveError_Response {#ErrorMethods_NoArgsPrimitiveError_Response}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#17)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#33)*
 
 
 
@@ -133,7 +199,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 </table>
 
 ### ErrorMethods_ManyArgsCustomError_Response {#ErrorMethods_ManyArgsCustomError_Response}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#18)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#34)*
 
 
 
@@ -156,6 +222,54 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             <td><code>c</code></td>
             <td>
                 <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### HandleStruct {#HandleStruct}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VectorStruct {#VectorStruct}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HandleStruct'>HandleStruct</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### HandleUnionStruct {#HandleUnionStruct}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#HandleUnion'>HandleUnion</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -191,7 +305,7 @@ Type: <code>int32</code>
 ## **UNIONS**
 
 ### ErrorMethods_NoArgsPrimitiveError_Result {#ErrorMethods_NoArgsPrimitiveError_Result}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#17)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#33)*
 
 
 <table>
@@ -210,7 +324,7 @@ Type: <code>int32</code>
         </tr></table>
 
 ### ErrorMethods_ManyArgsCustomError_Result {#ErrorMethods_ManyArgsCustomError_Result}
-*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#18)*
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#34)*
 
 
 <table>
@@ -224,6 +338,19 @@ Type: <code>int32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#MyError'>MyError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### HandleUnion {#HandleUnion}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
             </td>
             <td></td>
         </tr></table>
