@@ -140,6 +140,55 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### PointerDeviceType {#PointerDeviceType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input3/pointer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/pointer.fidl#8)*
+
+<p>A characterization of a device that issues pointer event streams.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>TOUCH</code></td>
+            <td><code>1</code></td>
+            <td><p>A device intended for manipulation by direct contact over its surface.</p>
+</td>
+        </tr></table>
+
+### PointerEventPhase {#PointerEventPhase}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input3/pointer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/pointer.fidl#17)*
+
+<p>The possible states of a pointer event stream's state machine.</p>
+<p>A typical pointer will move through this state machine:
+ADD - CHANGE* - REMOVE</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ADD</code></td>
+            <td><code>1</code></td>
+            <td><p>The device has started tracking the pointer.</p>
+</td>
+        </tr><tr>
+            <td><code>CHANGE</code></td>
+            <td><code>2</code></td>
+            <td><p>The device has reported an update to the pointer state.</p>
+</td>
+        </tr><tr>
+            <td><code>REMOVE</code></td>
+            <td><code>3</code></td>
+            <td><p>The device has stopped tracking the pointer.</p>
+</td>
+        </tr><tr>
+            <td><code>CANCEL</code></td>
+            <td><code>4</code></td>
+            <td><p>The event stream is no longer available.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
