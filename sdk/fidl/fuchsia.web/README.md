@@ -1538,6 +1538,17 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
 <code>ERR_INVALID_ARGS</code> if <code>remote_debugging_port</code> was not set in
 <a class='link' href='#fuchsia.web.CreateContextParams'>fuchsia.web.CreateContextParams</a>.</p>
 </td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>debug_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Set to give the Frame a name to help distinguish it in debug contexts , such as system log
+output. For example, the name may be added to messages from web content when they are logged
+to the system logger. The name does not affect user- or web-visible behavior.
+Popup Frames created by the Frame will have a name derived from the parent Frame's name.</p>
+</td>
         </tr></table>
 
 ### CookieId {#CookieId}
