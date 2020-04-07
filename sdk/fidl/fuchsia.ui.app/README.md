@@ -83,7 +83,7 @@ using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
 
 
 ## ViewProvider {#ViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.app/view_provider.fidl#19)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.app/view_provider.fidl#20)*
 
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
 of a shared eventpair token.  The shared token is a capability allowing the
@@ -129,6 +129,41 @@ inter-process scene graph.</p>
             <td><code>outgoing_services</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>?</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateViewWithViewRef {#CreateViewWithViewRef}
+
+<p>Creates a new View under the control of the ViewProvider.</p>
+<p><code>token</code> is one half of the shared eventpair which will bind the new View
+to its associated ViewHolder.  The ViewProvider will use <code>token</code> to
+create its internal View representation.  The caller is expected to use
+its half to create corresponding ViewHolder object.</p>
+<p><code>view_ref_control</code> and <code>view_ref</code> are two typed handles to each half of the
+same event pair. The <code>view_ref</code> can be cloned before passing it to this method,
+which will allow clients to track the view (e.g., in a focus chain update).</p>
+<p><code>view_ref_control</code> must not have the ZX_RIGHT_DUPLICATE set, or view creation
+will fail.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref_control</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefControl'>ViewRefControl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
         </tr></table>
 
