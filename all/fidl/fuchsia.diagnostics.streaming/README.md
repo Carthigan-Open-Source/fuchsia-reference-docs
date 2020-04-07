@@ -74,14 +74,14 @@
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>signed</code></td>
+            <td><code>signed_int</code></td>
             <td>
                 <code>int64</code>
             </td>
             <td><p>A signed integral argument.</p>
 </td>
         </tr><tr>
-            <td><code>unsigned</code></td>
+            <td><code>unsigned_int</code></td>
             <td>
                 <code>uint64</code>
             </td>
