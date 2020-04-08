@@ -275,8 +275,6 @@ toc:
   path: /reference/fidl/fuchsia.diagnostics
 - title: fuchsia.diagnostics.stream
   path: /reference/fidl/fuchsia.diagnostics.stream
-- title: fuchsia.diagnostics.streaming
-  path: /reference/fidl/fuchsia.diagnostics.streaming
 - title: fuchsia.example.fostr
   path: /reference/fidl/fuchsia.example.fostr
 - title: fuchsia.examples
@@ -825,3 +823,5 @@ toc:
   path: /reference/fidl/test.sysmgr
 - title: transformerintegration.test
   path: /reference/fidl/transformerintegration.test
+- title: zx
+  path: /reference/fidl/zx

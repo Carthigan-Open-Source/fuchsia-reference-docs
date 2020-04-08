@@ -419,11 +419,57 @@ expiration, renewal, or load of a persistent license session.</p>
             </td>
         </tr></table>
 
+## ProvisioningFetcher {#ProvisioningFetcher}
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#49)*
+
+<p>Fetches provisioning from a server.</p>
+<p>Some DRM systems require additional runtime provisioning (also known as
+individualization). This is a process by which a device receives DRM
+credentials (e.g. a certificate) to use for license acquisition for an
+individual content provider.</p>
+<p>DRM systems use the <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> to fetch the provisioning when
+the system determines that it is needed.</p>
+
+### Fetch {#Fetch}
+
+<p>Fetches provisioning from a server.</p>
+<p>Called by the DRM system when it is in need of provisioning.</p>
+<ul>
+<li>request <code>request</code> a <a class='link' href='#ProvisioningRequest'>ProvisioningRequest</a> message to be provided to
+a provisioning server.</li>
+</ul>
+<ul>
+<li>response <code>response</code> a <a class='link' href='#ProvisioningResponse'>ProvisioningResponse</a> message from the
+provisioning server.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#ProvisioningRequest'>ProvisioningRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ProvisioningResponse'>ProvisioningResponse</a></code>
+            </td>
+        </tr></table>
+
 ## Provisioner {#Provisioner}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#32)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#66)*
 
 <p>A protocol for exchanging messages pertaining to the establishment of a
 provisioning certificate.</p>
+<p>DEPRECATED: See <a class='link' href='#KeySystem.AddDataStore'>KeySystem.AddDataStore</a> instead.</p>
 
 ### GetStatus {#GetStatus}
 
@@ -559,8 +605,116 @@ usable without it. This does not impact any factory provisioning.</p>
 
 
 
+## KeySystem {#KeySystem}
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#13)*
+
+
+### AddDataStore {#AddDataStore}
+
+<p>Adds a client data store to the <code>KeySystem</code>.</p>
+<p>DRM systems generate data on behalf of clients as part of provisioning
+and license management. This data is only usable by the DRM system, but
+the client is the owner of the data. The client controls the lifetime of
+the data and can select which data set is to be used for a
+<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<ul>
+<li>request <code>data_store_id</code> a client-assigned identifier for the data
+store. The identifier is scoped to the <code>KeySystem</code> channel. It is
+invalid for the client to provide <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or an already
+added <code>data_store_id</code> and the server should close the channel.</li>
+<li>request <code>data_store_params</code> the parameters to be used for this data
+store.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>data_store_params</code></td>
+            <td>
+                <code><a class='link' href='#DataStoreParams'>DataStoreParams</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeySystem_AddDataStore_Result'>KeySystem_AddDataStore_Result</a></code>
+            </td>
+        </tr></table>
+
+### DestroyDataStore {#DestroyDataStore}
+
+<p>Destroys the client data store.</p>
+<p>This method permanently removes this data store and all of its contents.
+This means that all provisioning and license data will be removed and
+any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
+closed.</p>
+<ul>
+<li>request <code>data_store_id</code> the client-assigned identifier for the data
+store to be removed. It is invalid for the client to provide
+<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
+been added.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateContentDecryptionModule2 {#CreateContentDecryptionModule2}
+
+<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<p>Creates a <code>ContentDecryptionModule</code> that will use the associated data
+store, if provided. If <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> is provided for the
+<code>data_store_id</code>, then the created <code>ContentDecryptionModule</code> will only
+support <a class='link' href='#LicenseSession'>LicenseSession</a>s of <a class='link' href='#LicenseSessionType.TEMPORARY'>LicenseSessionType.TEMPORARY</a> type.
+If a <code>data_store_id</code> is provided, then the created
+<code>ContentDecryptionModule</code> will persist data to that data store. If the
+<code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
+the <code>KeySystem</code> does not support data stores and one was provided, then
+the server should close the <code>cdm</code>.</p>
+<ul>
+<li>request <code>data_store_id</code> the data store that should be used by the
+<code>ContentDecryptionModule</code>.</li>
+<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>cdm</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## ClearKey {#ClearKey}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#19)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#94)*
 
 <p>A service hub providing access to the ClearKey key system. This key system
 is defined by the <a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>. It uses plain-text
@@ -570,9 +724,114 @@ keys to decrypt the source.</p>
 <p><a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>:
 https://www.w3.org/TR/encrypted-media</p>
 
+### AddDataStore {#AddDataStore}
+
+<p>Adds a client data store to the <code>KeySystem</code>.</p>
+<p>DRM systems generate data on behalf of clients as part of provisioning
+and license management. This data is only usable by the DRM system, but
+the client is the owner of the data. The client controls the lifetime of
+the data and can select which data set is to be used for a
+<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<ul>
+<li>request <code>data_store_id</code> a client-assigned identifier for the data
+store. The identifier is scoped to the <code>KeySystem</code> channel. It is
+invalid for the client to provide <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or an already
+added <code>data_store_id</code> and the server should close the channel.</li>
+<li>request <code>data_store_params</code> the parameters to be used for this data
+store.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>data_store_params</code></td>
+            <td>
+                <code><a class='link' href='#DataStoreParams'>DataStoreParams</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeySystem_AddDataStore_Result'>KeySystem_AddDataStore_Result</a></code>
+            </td>
+        </tr></table>
+
+### DestroyDataStore {#DestroyDataStore}
+
+<p>Destroys the client data store.</p>
+<p>This method permanently removes this data store and all of its contents.
+This means that all provisioning and license data will be removed and
+any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
+closed.</p>
+<ul>
+<li>request <code>data_store_id</code> the client-assigned identifier for the data
+store to be removed. It is invalid for the client to provide
+<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
+been added.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateContentDecryptionModule2 {#CreateContentDecryptionModule2}
+
+<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<p>Creates a <code>ContentDecryptionModule</code> that will use the associated data
+store, if provided. If <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> is provided for the
+<code>data_store_id</code>, then the created <code>ContentDecryptionModule</code> will only
+support <a class='link' href='#LicenseSession'>LicenseSession</a>s of <a class='link' href='#LicenseSessionType.TEMPORARY'>LicenseSessionType.TEMPORARY</a> type.
+If a <code>data_store_id</code> is provided, then the created
+<code>ContentDecryptionModule</code> will persist data to that data store. If the
+<code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
+the <code>KeySystem</code> does not support data stores and one was provided, then
+the server should close the <code>cdm</code>.</p>
+<ul>
+<li>request <code>data_store_id</code> the data store that should be used by the
+<code>ContentDecryptionModule</code>.</li>
+<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>cdm</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### CreateContentDecryptionModule {#CreateContentDecryptionModule}
 
 <p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<p>DEPRECATED: See <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a> instead.</p>
 <ul>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
@@ -590,17 +849,122 @@ https://www.w3.org/TR/encrypted-media</p>
 
 
 ## Widevine {#Widevine}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#31)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#111)*
 
 <p>A service hub providing access to the Widevine key system.</p>
 <p>If the client closes the <code>Widevine</code> channel, derived
-<code>ContentDecryptionModule</code>s and <code>Provision</code>s will remain active.</p>
+<code>ContentDecryptionModule</code>s will remain active.</p>
+
+### AddDataStore {#AddDataStore}
+
+<p>Adds a client data store to the <code>KeySystem</code>.</p>
+<p>DRM systems generate data on behalf of clients as part of provisioning
+and license management. This data is only usable by the DRM system, but
+the client is the owner of the data. The client controls the lifetime of
+the data and can select which data set is to be used for a
+<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<ul>
+<li>request <code>data_store_id</code> a client-assigned identifier for the data
+store. The identifier is scoped to the <code>KeySystem</code> channel. It is
+invalid for the client to provide <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or an already
+added <code>data_store_id</code> and the server should close the channel.</li>
+<li>request <code>data_store_params</code> the parameters to be used for this data
+store.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>data_store_params</code></td>
+            <td>
+                <code><a class='link' href='#DataStoreParams'>DataStoreParams</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeySystem_AddDataStore_Result'>KeySystem_AddDataStore_Result</a></code>
+            </td>
+        </tr></table>
+
+### DestroyDataStore {#DestroyDataStore}
+
+<p>Destroys the client data store.</p>
+<p>This method permanently removes this data store and all of its contents.
+This means that all provisioning and license data will be removed and
+any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
+closed.</p>
+<ul>
+<li>request <code>data_store_id</code> the client-assigned identifier for the data
+store to be removed. It is invalid for the client to provide
+<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
+been added.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateContentDecryptionModule2 {#CreateContentDecryptionModule2}
+
+<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<p>Creates a <code>ContentDecryptionModule</code> that will use the associated data
+store, if provided. If <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> is provided for the
+<code>data_store_id</code>, then the created <code>ContentDecryptionModule</code> will only
+support <a class='link' href='#LicenseSession'>LicenseSession</a>s of <a class='link' href='#LicenseSessionType.TEMPORARY'>LicenseSessionType.TEMPORARY</a> type.
+If a <code>data_store_id</code> is provided, then the created
+<code>ContentDecryptionModule</code> will persist data to that data store. If the
+<code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
+the <code>KeySystem</code> does not support data stores and one was provided, then
+the server should close the <code>cdm</code>.</p>
+<ul>
+<li>request <code>data_store_id</code> the data store that should be used by the
+<code>ContentDecryptionModule</code>.</li>
+<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>cdm</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### CreateContentDecryptionModule {#CreateContentDecryptionModule}
 
 <p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
 <p>The <code>ContentDecryptionModule</code>s created will share their persistent
 state, but will not share active sessions.</p>
+<p>DEPRECATED: See <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a> instead.</p>
 <ul>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
@@ -621,6 +985,7 @@ state, but will not share active sessions.</p>
 
 <p>Creates a new <a class='link' href='#Provisioner'>Provisioner</a>.</p>
 <p>There can only be one active <code>Provisioner</code> for each service instance.</p>
+<p>DEPRECATED: See <a class='link' href='#KeySystem.AddDataStore'>KeySystem.AddDataStore</a> instead.</p>
 <ul>
 <li>request <code>provisioner</code> the server endpoint of the <code>Provisioner</code>.</li>
 </ul>
@@ -638,17 +1003,122 @@ state, but will not share active sessions.</p>
 
 
 ## PlayReady {#PlayReady}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#53)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#141)*
 
 <p>A service hub providing access to the PlayReady key system.</p>
 <p>If the client closes the <code>PlayReady</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
+
+### AddDataStore {#AddDataStore}
+
+<p>Adds a client data store to the <code>KeySystem</code>.</p>
+<p>DRM systems generate data on behalf of clients as part of provisioning
+and license management. This data is only usable by the DRM system, but
+the client is the owner of the data. The client controls the lifetime of
+the data and can select which data set is to be used for a
+<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<ul>
+<li>request <code>data_store_id</code> a client-assigned identifier for the data
+store. The identifier is scoped to the <code>KeySystem</code> channel. It is
+invalid for the client to provide <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or an already
+added <code>data_store_id</code> and the server should close the channel.</li>
+<li>request <code>data_store_params</code> the parameters to be used for this data
+store.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>data_store_params</code></td>
+            <td>
+                <code><a class='link' href='#DataStoreParams'>DataStoreParams</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeySystem_AddDataStore_Result'>KeySystem_AddDataStore_Result</a></code>
+            </td>
+        </tr></table>
+
+### DestroyDataStore {#DestroyDataStore}
+
+<p>Destroys the client data store.</p>
+<p>This method permanently removes this data store and all of its contents.
+This means that all provisioning and license data will be removed and
+any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
+closed.</p>
+<ul>
+<li>request <code>data_store_id</code> the client-assigned identifier for the data
+store to be removed. It is invalid for the client to provide
+<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
+been added.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateContentDecryptionModule2 {#CreateContentDecryptionModule2}
+
+<p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
+<p>Creates a <code>ContentDecryptionModule</code> that will use the associated data
+store, if provided. If <a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> is provided for the
+<code>data_store_id</code>, then the created <code>ContentDecryptionModule</code> will only
+support <a class='link' href='#LicenseSession'>LicenseSession</a>s of <a class='link' href='#LicenseSessionType.TEMPORARY'>LicenseSessionType.TEMPORARY</a> type.
+If a <code>data_store_id</code> is provided, then the created
+<code>ContentDecryptionModule</code> will persist data to that data store. If the
+<code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
+the <code>KeySystem</code> does not support data stores and one was provided, then
+the server should close the <code>cdm</code>.</p>
+<ul>
+<li>request <code>data_store_id</code> the data store that should be used by the
+<code>ContentDecryptionModule</code>.</li>
+<li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_store_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>cdm</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### CreateContentDecryptionModule {#CreateContentDecryptionModule}
 
 <p>Creates a new <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>.</p>
 <p>The <code>ContentDecryptionModule</code>s created will share their persistent
 state, but will not share active sessions.</p>
+<p>DEPRECATED: See <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a> instead.</p>
 <ul>
 <li>request <code>cdm</code> the server endpoint of the <code>ContentDecryptionModule</code>.</li>
 </ul>
@@ -766,7 +1236,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### Provisioner_SetServerCertificate_Response {#Provisioner_SetServerCertificate_Response}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#43)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#77)*
 
 
 
@@ -775,7 +1245,7 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### Provisioner_ProcessProvisioningResponse_Response {#Provisioner_ProcessProvisioningResponse_Response}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#68)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#102)*
 
 
 
@@ -784,9 +1254,9 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### ProvisioningRequest {#ProvisioningRequest}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#16)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#17)*
 
-<p>A message originating from the <a class='link' href='#Provisioner'>Provisioner</a> that the caller must route to
+<p>Message passed to a <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> by a DRM system, to pass on to
 the provisioning server.</p>
 
 
@@ -794,11 +1264,9 @@ the provisioning server.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>default_provisioning_server_url</code></td>
             <td>
-                <code>string?</code>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
-            <td><p>An optional server to send the <a class='link' href='#ProvisioningRequest'>ProvisioningRequest</a> to. This field is
-not required to be set and the client is not required to use it if one
-is provided.</p>
+            <td><p>A suggested server to send the <code>message</code> to.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -806,16 +1274,21 @@ is provided.</p>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td><p>The DRM system specific provisioning request message body to be
+delivered to the provisioning server. The VMO must at least have the
+following rights:
+ZX_RIGHT_READ
+ZX_RIGHT_TRANSFER</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### ProvisioningResponse {#ProvisioningResponse}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#26)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#31)*
 
-<p>A message originating from the provisioning server that the caller must
-provide to <a class='link' href='#Provisioner.ProcessProvisioningResponse'>Provisioner.ProcessProvisioningResponse</a>.</p>
+<p>Message originating from the provisioning server that the
+<a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> must pass back to the DRM system.</p>
 
 
 <table>
@@ -824,9 +1297,23 @@ provide to <a class='link' href='#Provisioner.ProcessProvisioningResponse'>Provi
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
+            <td><p>The DRM system specific provisioning response message body received from
+the provisioning server. The VMO must at least have the following
+rights:
+ZX_RIGHT_READ
+ZX_RIGHT_TRANSFER</p>
+</td>
             <td>No default</td>
         </tr>
+</table>
+
+### KeySystem_AddDataStore_Response {#KeySystem_AddDataStore_Response}
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -988,7 +1475,7 @@ may be usable for decryption with lower quality content.</p>
 ### ProvisioningStatus {#ProvisioningStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#9)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#10)*
 
 
 
@@ -1060,6 +1547,46 @@ to secure buffers.</p>
             <td></td>
         </tr></table>
 
+### DataStoreParams {#DataStoreParams}
+
+
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#66)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>data_directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>Directory into which this data store should write persistent
+provisioning and licenses, or their proxy. This field is required.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>provision_server_certificate</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td><p>Certificate to use for encrypting provisioning messages. This field is
+optional.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>provisioning_fetcher</code></td>
+            <td>
+                <code><a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a></code>
+            </td>
+            <td><p>The client endpoint of the <a class='link' href='#ProvisioningFetcher'>ProvisioningFetcher</a> to be used when this
+data store requires provisioning. If the DRM system requires data store
+provisioning, then this field is required to be set. Otherwise, it is
+optional.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -1122,7 +1649,7 @@ to secure buffers.</p>
         </tr></table>
 
 ### Provisioner_SetServerCertificate_Result {#Provisioner_SetServerCertificate_Result}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#43)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#77)*
 
 
 <table>
@@ -1141,7 +1668,7 @@ to secure buffers.</p>
         </tr></table>
 
 ### Provisioner_ProcessProvisioningResponse_Result {#Provisioner_ProcessProvisioningResponse_Result}
-*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#68)*
+*Defined in [fuchsia.media.drm/provisioning.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/provisioning.fidl#102)*
 
 
 <table>
@@ -1149,6 +1676,25 @@ to secure buffers.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provisioner_ProcessProvisioningResponse_Response'>Provisioner_ProcessProvisioningResponse_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### KeySystem_AddDataStore_Result {#KeySystem_AddDataStore_Result}
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#30)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#KeySystem_AddDataStore_Response'>KeySystem_AddDataStore_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1189,6 +1735,16 @@ to secure buffers.</p>
             <td><code>hls</code></td>
                     <td><code>String</code></td>
             <td></td>
+        </tr>
+    <tr id="NO_DATA_STORE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#11">NO_DATA_STORE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>A sentinel value for use with <a class='link' href='#KeySystem.CreateContentDecryptionModule2'>KeySystem.CreateContentDecryptionModule2</a>
+to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> without a client data store.</p>
+</td>
         </tr>
     
 </table>

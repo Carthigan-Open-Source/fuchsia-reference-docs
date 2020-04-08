@@ -558,10 +558,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.diagnostics.streaming/index">fuchsia.diagnostics.streaming</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.example.fostr/index">fuchsia.example.fostr</a></td>
     <td></td>
 </tr>
@@ -1673,6 +1669,10 @@
 </tr>
 <tr>
     <td><a href="transformerintegration.test/index">transformerintegration.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="zx/index">zx</a></td>
     <td></td>
 </tr>
 </tbody>

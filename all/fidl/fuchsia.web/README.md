@@ -1347,6 +1347,26 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### UrlRequestAction {#UrlRequestAction}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ALLOW</code></td>
+            <td><code>1</code></td>
+            <td><p>Allow the request to be processed.</p>
+</td>
+        </tr><tr>
+            <td><code>DENY</code></td>
+            <td><code>2</code></td>
+            <td><p>Block the request.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -1842,12 +1862,21 @@ independent of scheme.</p>
             </td>
             <td><p>URL request rewrites to apply.</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>action</code></td>
+            <td>
+                <code><a class='link' href='#UrlRequestAction'>UrlRequestAction</a></code>
+            </td>
+            <td><p>Specifies the action to take for requests matching the filter criteria.
+Requests are allowed by default.</p>
+</td>
         </tr></table>
 
 ### UrlRequestRewriteAddHeaders {#UrlRequestRewriteAddHeaders}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#44)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#56)*
 
 <p>Adds <code>headers</code> to the URL request. If a header is already present in the original URL request,
 it will be overwritten.</p>
@@ -1872,7 +1901,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteRemoveHeader {#UrlRequestRewriteRemoveHeader}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#53)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#65)*
 
 <p>If <code>query_pattern</code> in the URL query, removes <code>header_name</code> from the list of headers. If
 <code>query_pattern</code> is not set, removes <code>header_name</code> from the list of headers unconditionally.</p>
@@ -1904,7 +1933,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteSubstituteQueryPattern {#UrlRequestRewriteSubstituteQueryPattern}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#62)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#74)*
 
 <p>If <code>pattern</code> is found in the URL request query, replaces it with <code>substitution</code>.</p>
 <ul>
@@ -1935,7 +1964,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteReplaceUrl {#UrlRequestRewriteReplaceUrl}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#72)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#84)*
 
 <p>If the URL in the URL request ends with <code>url_ends_with</code>, rewrites the URL to <code>new_url</code>.</p>
 <ul>
@@ -1967,7 +1996,7 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
 ### UrlRequestRewriteAddQuery {#UrlRequestRewriteAddQuery}
 
 
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#81)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#93)*
 
 <p>Adds the specified <code>query</code> parameters to the query section of the URL, creating a query section
 if none exists.</p>
@@ -2152,7 +2181,7 @@ if none exists.</p>
         </tr></table>
 
 ### UrlRequestRewrite {#UrlRequestRewrite}
-*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#22)*
+*Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#34)*
 
 
 <table>
