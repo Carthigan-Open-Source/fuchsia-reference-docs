@@ -9,75 +9,6 @@
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#137)*
 
 
-### GetPortForService {#GetPortForService}
-
-<p>Finds the port number from a given service name and protocol. [service] can be a
-number like &quot;42&quot;, or a service name like &quot;http&quot;. If [protocol] is UNSPECIFIED,
-the service is checked for TCP first, then UDP.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#Protocol'>Protocol</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-### GetAddress {#GetAddress}
-
-<p>Finds the IP address for a given host name and port. This may issue network
-requests via DNS to look up domain names. E.g.
-GetAddress(&quot;example.com&quot;, 80) -&gt; [{142.42.42.1}]</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>address</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>port</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addresses</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SocketAddress'>SocketAddress</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#NetErr'>NetErr</a></code>
-            </td>
-        </tr></table>
-
 ### GetInterfaces {#GetInterfaces}
 
 <p>Returns the list of registered network interfaces.</p>
@@ -415,7 +346,7 @@ table.  Returns true if a transaction can be started.</p>
         </tr></table>
 
 ## ResolverAdmin {#ResolverAdmin}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#193)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#183)*
 
 
 ### SetNameServers {#SetNameServers}
@@ -434,7 +365,7 @@ table.  Returns true if a transaction can be started.</p>
 
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#198)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#188)*
 
 
 ### AddRoute {#AddRoute}
@@ -490,7 +421,7 @@ table.  Returns true if a transaction can be started.</p>
 ## **STRUCTS**
 
 ### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#183)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#173)*
 
 
 
@@ -923,7 +854,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#183)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#173)*
 
 
 <table>

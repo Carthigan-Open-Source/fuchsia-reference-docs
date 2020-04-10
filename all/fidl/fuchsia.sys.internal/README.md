@@ -91,9 +91,92 @@ and provides a handle to it.</p>
 
 
 
+## LogConnector {#LogConnector}
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#29)*
+
+<p><code>LogConnector</code> is implemented once per-realm by appmgr. Clients of this protocol call <code>TakeLogConnectionListener</code> to
+receive logs within the client's realm.</p>
+<p>When a component starts with this protocol in its sandbox, appmgr creates a matching
+<code>LogConnectionListener</code> for that component's realm, and will forward any <code>LogConnection</code>s in the realm to the
+LogConnectionListener.</p>
+<p>As a result, if a <code>LogConnectionListener</code> wishes to consume logs for another component in its realm, the
+consumer must be started before other components in the realm. The consumer does not need to
+begin executing, just have its namespace constructed.</p>
+
+### TakeLogConnectionListener {#TakeLogConnectionListener}
+
+<p>Removes the <code>LogConnectionListener</code> from this realm, returning the request-side if it had not already been taken.
+Clients should bind an implementation to the <code>LogConnectionListener</code> protocol in order to receive LogSinks.</p>
+<p>This method returns a <code>request&lt;LogConnectionListener&gt;</code> instead of accepting a <code>LogConnectionListener</code> directly
+in order to allow appmgr to construct and buffer <code>LogConnectionListener</code> with <code>LogConnection</code>s.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>consumer</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#LogConnectionListener'>LogConnectionListener</a>&gt;?</code>
+            </td>
+        </tr></table>
+
+## LogConnectionListener {#LogConnectionListener}
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#40)*
+
+<p><code>LogConnectorListener</code> receives attributed log connections from a consumer such as the Archivist.
+This protocol is meant to be used with a <code>LogConnector</code>.</p>
+
+### OnNewConnection {#OnNewConnection}
+
+<p>Adds a new connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>connection</code></td>
+            <td>
+                <code><a class='link' href='#LogConnection'>LogConnection</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
+
+### LogConnection {#LogConnection}
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#10)*
+
+<p>An incoming connection for logging from a component, attributed by appmgr.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>log_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a>&gt;</code>
+            </td>
+            <td><p>The incoming request for the LogSink.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>source_identity</code></td>
+            <td>
+                <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
+            </td>
+            <td><p>What we know about the identity of the requester.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 

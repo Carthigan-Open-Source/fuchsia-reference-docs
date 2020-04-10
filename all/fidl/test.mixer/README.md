@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#3)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#11)*
 
 
 
@@ -25,6 +25,22 @@
 
 
 
+## **ENUMS**
+
+### ExampleEnum {#ExampleEnum}
+Type: <code>uint8</code>
+
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>E</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -32,7 +48,7 @@
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#7)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#15)*
 
 
 
@@ -52,7 +68,7 @@
 ## **UNIONS**
 
 ### ExampleUnion {#ExampleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#11)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#19)*
 
 
 <table>
@@ -65,7 +81,7 @@
         </tr></table>
 
 ### ExampleXUnion {#ExampleXUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#15)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#23)*
 
 
 <table>
@@ -78,6 +94,19 @@
         </tr></table>
 
 
+
+## **BITS**
+
+### ExampleBits {#ExampleBits}
+Type: <code>uint8</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>B</td>
+            <td>1</td>
+            <td></td>
+        </tr></table>
 
 
 

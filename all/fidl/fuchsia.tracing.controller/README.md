@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#58)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#61)*
 
 <p>The controller interface used by the trace tool to initialize/start/stop/terminate tracing.</p>
 <p>The trace controller may lightly validate the structure of
@@ -183,12 +183,32 @@ start tracing again.</p>
             </td>
         </tr></table>
 
+### WatchAlert {#WatchAlert}
+
+<p>Returns the next alert when it arrives.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>alert_name</code></td>
+            <td>
+                <code>string[14]</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### Controller_StartTracing_Response {#Controller_StartTracing_Response}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#87)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#90)*
 
 
 
@@ -197,7 +217,7 @@ start tracing again.</p>
 </table>
 
 ### KnownCategory {#KnownCategory}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#225)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#231)*
 
 <p>Result of <code>GetKnownCategories</code>.</p>
 
@@ -227,7 +247,7 @@ start tracing again.</p>
 ### SessionState {#SessionState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#26)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#29)*
 
 <p>The state of the tracing session.
 A &quot;session&quot; is everything between <code>Initialize</code> and <code>Terminate</code>.</p>
@@ -277,7 +297,7 @@ to the READY state.</p>
 ### BufferingMode {#BufferingMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#107)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#113)*
 
 
 
@@ -299,7 +319,7 @@ Type: <code>uint8</code>
 ### BufferDisposition {#BufferDisposition}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#160)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#166)*
 
 <p>Choices for clearing/retaining trace buffer contents at Start.
 A brief summary of buffer contents:
@@ -344,7 +364,7 @@ preceding Stop and the current contents are to be retained.</p>
 ### StartErrorCode {#StartErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#186)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#192)*
 
 <p>Error codes from Start operations.</p>
 
@@ -379,7 +399,7 @@ Type: <code>uint32</code>
 ### ProviderSpec {#ProviderSpec}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#114)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#120)*
 
 
 
@@ -404,7 +424,7 @@ Type: <code>uint32</code>
 ### TraceConfig {#TraceConfig}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#120)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#126)*
 
 <p>Provides options for the trace.</p>
 
@@ -455,7 +475,7 @@ Type: <code>uint32</code>
 ### TerminateOptions {#TerminateOptions}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#140)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#146)*
 
 <p>Terminate options.</p>
 
@@ -476,7 +496,7 @@ If false then discard trace results.</p>
 ### TerminateResult {#TerminateResult}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#147)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#153)*
 
 <p>Result of a terminate request.</p>
 
@@ -488,7 +508,7 @@ If false then discard trace results.</p>
 ### StartOptions {#StartOptions}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#198)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#204)*
 
 <p>Additional options to control trace data collection.</p>
 
@@ -523,7 +543,7 @@ limit then the extra categories past the limit are discarded.</p>
 ### StopOptions {#StopOptions}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#216)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#222)*
 
 <p>Additional options to control stopping of a trace.</p>
 
@@ -546,7 +566,7 @@ trace and start a new one.</p>
 ### ProviderInfo {#ProviderInfo}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#233)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#239)*
 
 <p>Result of <code>GetProviders</code>.</p>
 
@@ -584,7 +604,7 @@ trace and start a new one.</p>
 ## **UNIONS**
 
 ### Controller_StartTracing_Result {#Controller_StartTracing_Result}
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#87)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#90)*
 
 
 <table>
@@ -652,6 +672,15 @@ trace and start a new one.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a category description.</p>
+</td>
+        </tr>
+    <tr id="MAX_ALERT_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#25">MAX_ALERT_NAME_LENGTH</a></td>
+            <td>
+                    <code>14</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of an alert name.</p>
 </td>
         </tr>
     

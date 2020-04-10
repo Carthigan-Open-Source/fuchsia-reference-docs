@@ -315,6 +315,102 @@
         </tr>
 </table>
 
+### StrictBitsStruct {#StrictBitsStruct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#StrictBits'>StrictBits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FlexibleBitsStruct {#FlexibleBitsStruct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleBits'>FlexibleBits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FlexibleBitsUint64Struct {#FlexibleBitsUint64Struct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleBitsUint64'>FlexibleBitsUint64</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumStruct {#StrictEnumStruct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnum'>StrictEnum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FlexibleEnumStruct {#FlexibleEnumStruct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleEnum'>FlexibleEnum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FlexibleEnumUint64Struct {#FlexibleEnumUint64Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleEnumUint64'>FlexibleEnumUint64</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### TestXUnionInTable {#TestXUnionInTable}
 *Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#15)*
 
@@ -2816,6 +2912,60 @@
 
 ## **ENUMS**
 
+### StrictEnum {#StrictEnum}
+Type: <code>uint32</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### FlexibleEnum {#FlexibleEnum}
+Type: <code>uint32</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### FlexibleEnumUint64 {#FlexibleEnumUint64}
+Type: <code>uint64</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### EnumUint32 {#EnumUint32}
 Type: <code>uint32</code>
 
@@ -4204,6 +4354,51 @@ Type: <code>uint8</code>
 
 
 ## **BITS**
+
+### StrictBits {#StrictBits}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
+### FlexibleBits {#FlexibleBits}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
+### FlexibleBitsUint64 {#FlexibleBitsUint64}
+Type: <code>uint64</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
 
 ### BitsUint32 {#BitsUint32}
 Type: <code>uint32</code>

@@ -11,7 +11,7 @@ correctness and memory-packing efficiency.)</p>
 ## **PROTOCOLS**
 
 ## Validate {#Validate}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#258)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#247)*
 
 
 ### Initialize {#Initialize}
@@ -825,31 +825,8 @@ The root VMO can be obtained via the returned Tree protocol.</p>
         </tr>
 </table>
 
-### ModifyLazyNode {#ModifyLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#210)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DeleteLazyNode {#DeleteLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#220)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#210)*
 
 
 
@@ -992,7 +969,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### Action {#Action}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#226)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#216)*
 
 <p>Tells the puppet to do something to modify the VMO.</p>
 
@@ -1126,7 +1103,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### LazyAction {#LazyAction}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#251)*
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#241)*
 
 <p>Tells the puppet to do something to modify a lazy node.</p>
 
@@ -1135,12 +1112,6 @@ Type: <code>uint8</code>
             <td><code>create_lazy_node</code></td>
             <td>
                 <code><a class='link' href='#CreateLazyNode'>CreateLazyNode</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>modify_lazy_node</code></td>
-            <td>
-                <code><a class='link' href='#ModifyLazyNode'>ModifyLazyNode</a></code>
             </td>
             <td></td>
         </tr><tr>
