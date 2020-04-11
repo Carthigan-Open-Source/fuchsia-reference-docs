@@ -823,5 +823,3 @@ toc:
   path: /reference/fidl/test.sysmgr
 - title: transformerintegration.test
   path: /reference/fidl/transformerintegration.test
-- title: zx
-  path: /reference/fidl/zx

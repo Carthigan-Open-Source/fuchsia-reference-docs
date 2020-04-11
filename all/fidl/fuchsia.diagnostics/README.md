@@ -5,7 +5,7 @@
 
 ## **PROTOCOLS**
 
-## Archive {#Archive}
+## ArchiveAccessor {#ArchiveAccessor}
 *Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#110)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
@@ -45,14 +45,14 @@ specifies how to configure the stream.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result_stream</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
-            </td>
-        </tr><tr>
             <td><code>stream_parameters</code></td>
             <td>
                 <code><a class='link' href='#StreamParameters'>StreamParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>result_stream</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#BatchIterator'>BatchIterator</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -70,7 +70,9 @@ complete file that can be concatenated with other results.</p>
 with a format dictated by the format_settings argument provided to the Reader protocol
 which spawned this BatchIterator.</p>
 <p>An empty vector implies that the data hierarchy has been fully iterated, and subsequent
-GetNext calls will return no data.</p>
+GetNext calls will always return the empty vector.</p>
+<p>When the BatchIterator is serving results via subscription model, calls to GetNext will
+hang until there is new data available, it will not return an empty vector.</p>
 <ul>
 <li>returns a vector of FormattedContent structs. Clients connected to a
 Batch are expected to call GetNext() until an empty vector
@@ -109,7 +111,7 @@ FormattedDataHierarchies.</li>
 ## **STRUCTS**
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#155)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#158)*
 
 
 
@@ -124,32 +126,70 @@ FormattedDataHierarchies.</li>
         </tr>
 </table>
 
-### Selector {#Selector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#86)*
+### SubtreeSelector {#SubtreeSelector}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#64)*
 
-<p>Structured selector containing all required information for pattern-matching onto
-string-named properties owned by nodes in a data hierarchy, where data hierarchies belong
-to specific components.</p>
+<p>A selector defining a set of nodes to match, for which the entire subtree including
+those nodes are selected.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>component_selector</code></td>
+            <td><code>node_path</code></td>
             <td>
-                <code><a class='link' href='#ComponentSelector'>ComponentSelector</a></code>
+                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
             </td>
-            <td><p>The selector defining a pattern of component monikers to match
-against.</p>
+            <td><p>A vector of StringSelectors which serve as a pattern matcher
+for paths through a hierarchy of named nodes. Each entry in the vector
+is a selector for a single named node in a data hierarchy. The vector
+of selectors for named nodes, then, defines a selector on paths through the
+data hierarchy.</p>
+<p>Node paths support wildcarding, which will glob a single level of a
+node hierarchy. eg:
+root/a/b/<em>/d
+will match all nodes named d which are below some child of node b.
+root/a/b/c</em>
+will match all nodes below b which start with the character &quot;c&quot;.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PropertySelector {#PropertySelector}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#82)*
+
+<p>A selector defining a set of nodes to match, and on those matched nodes a set of named
+propperties to match.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>node_path</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
+            </td>
+            <td><p>A vector of StringSelectors which serve as a pattern matcher
+for paths through a hierarchy of named nodes. Each entry in the vector
+is a selector for a single named node in a data hierarchy. The vector
+of selectors for named nodes, then, defines a selector on paths through the
+data hierarchy.</p>
+<p>Node paths support wildcarding, which will glob a single level of a
+node hierarchy. eg:
+root/a/b/<em>/d
+will match all nodes named d which are below some child of node b.
+root/a/b/c</em>
+will match all nodes below b which start with the character &quot;c&quot;.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>tree_selector</code></td>
+            <td><code>target_properties</code></td>
             <td>
-                <code><a class='link' href='#TreeSelector'>TreeSelector</a></code>
+                <code><a class='link' href='#StringSelector'>StringSelector</a></code>
             </td>
-            <td><p>The selector defining data hierarchy properties to match against
-within the data hierarchies owned by components matched by
-<code>component_selector</code>.</p>
+            <td><p>A StringSelector which serves as a pattern matcher for
+string-named properties on a node in a data hierarchy.</p>
+<p>target_properties supports wildcarding, which will match against all properties
+on any node matched by node_path.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -182,25 +222,10 @@ Schema specifications.</p>
 </td>
         </tr></table>
 
-### AccessorError {#AccessorError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#18)*
-
-<p>Enum describing the potential failure states of configuring diagnostics streams.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INVALID_SELECTOR</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
 ### ReaderError {#ReaderError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#27)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#19)*
 
 <p>Enum describing the potential failure states of the streaming protocol when serving results
 to the client over the result iterator.</p>
@@ -211,16 +236,12 @@ to the client over the result iterator.</p>
             <td><code>IO</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr><tr>
-            <td><code>BACKLOG_BUFFER_EXCEEDED</code></td>
-            <td><code>2</code></td>
-            <td></td>
         </tr></table>
 
 ### StreamMode {#StreamMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#66)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#54)*
 
 <p>Enum specifying the modes by which a user can connect to and stream diagnostics metrics.</p>
 
@@ -250,7 +271,7 @@ the stream, newly arrived data is buffered.</p>
 ### DataType {#DataType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#80)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#68)*
 
 
 
@@ -269,7 +290,7 @@ Type: <code>uint8</code>
 ### StreamParameters {#StreamParameters}
 
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#86)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
 
 <p>Parameters needed to configure a stream of diagnostics information.</p>
 
@@ -308,24 +329,29 @@ NOTE: REQUIRED</p>
 </td>
         </tr><tr>
             <td>4</td>
-            <td><code>selectors</code></td>
+            <td><code>client_selector_configuration</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+                <code><a class='link' href='#ClientSelectorConfiguration'>ClientSelectorConfiguration</a></code>
             </td>
-            <td><p>A vector of [fuchsia.diagnostics/SelectorArgument] which
-provide additional filters to scope data streams with. If the argument is not provided,
-or the vector is empty, all available results are returned.</p>
+            <td><p>Configuration specifying what results the client wants returned from their
+connection. The client can request a specific subset of data using a vector
+of provided selectors, or can specify that they want all available data.
+NOTE: REQUIRED</p>
 </td>
         </tr></table>
 
 ### ComponentSelector {#ComponentSelector}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#46)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#51)*
 
-<p>ComponentSelector encodes path to a component that is being selected for.
-The <code>component_moniker</code> specifies a pattern of component relative monikers which
+<p>Specifies a pattern of component relative monikers which
 identify components being selected for.</p>
+<p>Component selectors support wildcarding, which will glob a single &quot;level&quot; of a
+component moniker. eg:
+hub/*/echo.cmx
+will match all echo.cmx instances running only in realms directly under hub, but none
+nested further.</p>
 
 
 <table>
@@ -341,47 +367,49 @@ These monikers are child-monikers relative to a &quot;root&quot; hierarchy that 
 is aware of.</p>
 <p>There must be at least one StringSelector provided, which
 specifies the component names that are matched by
-the current selector.
-TODO(4601): Investigate options for introduction of recursive wildcards.</p>
+the current selector.</p>
 </td>
         </tr></table>
 
-### TreeSelector {#TreeSelector}
+### Selector {#Selector}
 
 
-*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#67)*
+*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#130)*
 
-<p>TreeSelector represents a selection request on a nested structure where each
-nested node has properties that can be retrieved. The node_path specifies which
-nodes we search through, and the target_properties specify which properties to
-look for on the matched nodes.</p>
-<p>Given that a Tree Selector has two sections, <object node selector>:<property selector>,
-in the absence of an optional property_selector, we return the subtree of all nodes specified
-by the object node selector.</p>
+<p>Structured selector containing all required information for pattern-matching onto
+string-named properties owned by nodes in a data hierarchy, where data hierarchies belong
+to specific components.</p>
+<p>These selectors are represented in text form as three segments, colon delimited,
+specifying:
+&lt;component_moniker&gt;:&lt;node_selector&gt;:&lt;property_selector&gt;
+Examples:
+Property selection:
+realm1/realm2/echo.cmx:root/active_users:user_count</p>
+<pre><code>Subtree selection:
+     realm1/realm2/echo.cmx:root/active_users
+</code></pre>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>node_path</code></td>
+            <td><code>component_selector</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
+                <code><a class='link' href='#ComponentSelector'>ComponentSelector</a></code>
             </td>
-            <td><p>A vector of StringSelectors which serve as a pattern matcher
-for paths through a hierarchy of named nodes.</p>
-<p>This field is required.</p>
+            <td><p>The selector defining a pattern of component monikers to match
+against.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>target_properties</code></td>
+            <td><code>tree_selector</code></td>
             <td>
-                <code><a class='link' href='#StringSelector'>StringSelector</a></code>
+                <code><a class='link' href='#TreeSelector'>TreeSelector</a></code>
             </td>
-            <td><p>A StringSelector which serves as a pattern matcher for
-string-named properties on a node in a data hierarchy.</p>
-<p>This field is optional. Without a property selector, the TreeSelector
-will select the entire subtree of all nodes selected by the node_path.</p>
+            <td><p>The selector defining data hierarchy properties to match against
+within the data hierarchies owned by components matched by
+<code>component_selector</code>.</p>
 </td>
         </tr></table>
 
@@ -390,7 +418,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
 ## **UNIONS**
 
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#155)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#158)*
 
 
 <table>
@@ -409,7 +437,7 @@ will select the entire subtree of all nodes selected by the node_path.</p>
         </tr></table>
 
 ### SelectorArgument {#SelectorArgument}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#39)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#27)*
 
 <p>Argument used for Archive selectors, can be either the pre-parsed
 fidl struct or string representation.</p>
@@ -438,7 +466,7 @@ TODO(4601): Link to in-tree documentation for raw selector strings.</p>
         </tr></table>
 
 ### FormattedContent {#FormattedContent}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#55)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#43)*
 
 <p>A fidl union containing a complete hierarchy of structured diagnostics
 data, such that the content can be parsed into a file by itself.</p>
@@ -462,10 +490,34 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 </td>
         </tr></table>
 
+### ClientSelectorConfiguration {#ClientSelectorConfiguration}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#73)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+            </td>
+            <td><p>A vector of [fuchsia.diagnostics/SelectorArgument] which
+provide additional filters to scope data streams with. An empty vector is considered
+a misconfiguration and will result in an epitaph signaling incorrect parameters.</p>
+</td>
+        </tr><tr>
+            <td><code>select_all</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>select_all must be true if set, and specifies that the client wants to retrieve
+all data that their connection is able to expose.</p>
+</td>
+        </tr></table>
+
 ### StringSelector {#StringSelector}
 *Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#20)*
 
-<p>StringSelector is an xunion defining different ways to describe a pattern to match
+<p>StringSelector is an union defining different ways to describe a pattern to match
 strings against.</p>
 
 <table>
@@ -498,6 +550,31 @@ characters are treated as special, or carry special syntax.</p>
 </td>
         </tr></table>
 
+### TreeSelector {#TreeSelector}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#107)*
+
+<p>TreeSelector represents a selection request on a hierarchy of named nodes, with
+named properties on those nodes.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>subtree_selector</code></td>
+            <td>
+                <code><a class='link' href='#SubtreeSelector'>SubtreeSelector</a></code>
+            </td>
+            <td><p>A selector defining a set of nodes to match, for which the entire subtree including
+those nodes are selected.</p>
+</td>
+        </tr><tr>
+            <td><code>property_selector</code></td>
+            <td>
+                <code><a class='link' href='#PropertySelector'>PropertySelector</a></code>
+            </td>
+            <td><p>A selector defining a set of nodes to match, and on those matched nodes a set of named
+propperties to match.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -525,24 +602,24 @@ canonical selectors we've ecountered.</p>
 VMOs and there is a limit of 64 handles per fidl message.</p>
 </td>
         </tr>
-    <tr id="MAXIMUM_STRING_SELECTOR_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#8">MAXIMUM_STRING_SELECTOR_LENGTH</a></td>
+    <tr id="MAX_STRING_SELECTOR_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#8">MAX_STRING_SELECTOR_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAXIMUM_MONIKER_SEGMENTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#12">MAXIMUM_MONIKER_SEGMENTS</a></td>
+    <tr id="MAX_MONIKER_SEGMENTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#12">MAX_MONIKER_SEGMENTS</a></td>
             <td>
                     <code>25</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAXIMUM_DATA_HIERARCHY_DEPTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#16">MAXIMUM_DATA_HIERARCHY_DEPTH</a></td>
+    <tr id="MAX_DATA_HIERARCHY_DEPTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#16">MAX_DATA_HIERARCHY_DEPTH</a></td>
             <td>
                     <code>100</code>
                 </td>
