@@ -3729,7 +3729,7 @@ kVector3, kNone and kVector2, then:</p>
 ### ShadowTechnique {#ShadowTechnique}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/renderer.fidl#17)*
+*Defined in [fuchsia.ui.gfx/renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/renderer.fidl#20)*
 
 <p>Represents the shadow algorithm that the <code>Renderer</code> should use when lighting
 the scene.</p>
@@ -3766,7 +3766,7 @@ the scene.</p>
 ### RenderFrequency {#RenderFrequency}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/renderer.fidl#30)*
+*Defined in [fuchsia.ui.gfx/renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/renderer.fidl#34)*
 
 
 
@@ -3774,14 +3774,11 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>WHEN_REQUESTED</code></td>
             <td><code>0</code></td>
-            <td><p>Render only on when requested (i.e. when something triggers it).
-Default behavior.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td><code>CONTINUOUSLY</code></td>
             <td><code>1</code></td>
-            <td><p>Render one frame after another regardless of it it's needed.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### ImportSpec {#ImportSpec}
@@ -4325,7 +4322,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
             </td>
             <td></td>
         </tr><tr>
-            <td><code>render_frequency</code></td>
+            <td><code>reserved</code></td>
             <td>
                 <code><a class='link' href='#RenderFrequency'>RenderFrequency</a></code>
             </td>

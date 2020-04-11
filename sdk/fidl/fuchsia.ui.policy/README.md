@@ -156,7 +156,7 @@ away. Used exclusively by Session Shells to test focus navigation.</p>
 
 
 ## Presenter {#Presenter}
-*Defined in [fuchsia.ui.policy/presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presenter.fidl#14)*
+*Defined in [fuchsia.ui.policy/presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presenter.fidl#13)*
 
 <p>The Presenter service provides a way for applications to ask that a view be
 added to a view tree, leaving any window management concerns up to the
@@ -205,29 +205,6 @@ PresentOrReplaceView or to PresentView.</p>
             <td><code>presentation_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Presentation'>Presentation</a>&gt;?</code>
-            </td>
-        </tr></table>
-
-
-
-### HACK_SetRendererParams {#HACK_SetRendererParams}
-
-<p>Sets new default renderer params and forces them on for the duration of the
-presenter's lifetime. Only applies to any subsequent calls to Present().
-Used for testing.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enable_clipping</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr><tr>
-            <td><code>params</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#RendererParam'>RendererParam</a>&gt;</code>
             </td>
         </tr></table>
 
