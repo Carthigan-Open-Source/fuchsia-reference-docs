@@ -665,6 +665,35 @@ it is empty).</p>
             </td>
         </tr></table>
 
+### Set2 {#Set2}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SetupSettings'>SetupSettings</a></code>
+            </td>
+        </tr><tr>
+            <td><code>reboot_device</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Setup_Set2_Result'>Setup_Set2_Result</a></code>
+            </td>
+        </tr></table>
+
 ## System {#System}
 *Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#12)*
 
@@ -905,7 +934,16 @@ not perform any system operation.</p>
 </table>
 
 ### Setup_Set_Response {#Setup_Set_Response}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#24)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Setup_Set2_Response {#Setup_Set2_Response}
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#28)*
 
 
 
@@ -1675,7 +1713,7 @@ metrics collection and crash reporting.</p>
 ### SetupSettings {#SetupSettings}
 
 
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#27)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#31)*
 
 
 
@@ -1964,7 +2002,7 @@ over during setup.</p>
         </tr></table>
 
 ### Setup_Set_Result {#Setup_Set_Result}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#24)*
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#25)*
 
 
 <table>
@@ -1972,6 +2010,25 @@ over during setup.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Setup_Set2_Result {#Setup_Set2_Result}
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#28)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Setup_Set2_Response'>Setup_Set2_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
