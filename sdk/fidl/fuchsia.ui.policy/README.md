@@ -138,23 +138,6 @@ The full KeyboardEvent is supplied to <code>listener</code>'s OnEvent.</p>
 
 
 
-### InjectPointerEventHACK {#InjectPointerEventHACK}
-
-<p>EXPERIMENTAL. Inject pointer events into input stream. This WILL go
-away. Used exclusively by Session Shells to test focus navigation.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#PointerEvent'>PointerEvent</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## Presenter {#Presenter}
 *Defined in [fuchsia.ui.policy/presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presenter.fidl#13)*
 
