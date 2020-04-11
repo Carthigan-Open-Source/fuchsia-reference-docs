@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.sysmem/allocator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/allocator.fidl#11)*
+*Defined in [fuchsia.sysmem/allocator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/allocator.fidl#13)*
 
 <p>Allocates system memory buffers.</p>
 
@@ -99,6 +99,65 @@ BufferCollection channel to the logical BufferCollection.</p>
 
 
 
+### ValidateBufferCollectionToken {#ValidateBufferCollectionToken}
+
+<p>Validate that a BufferCollectionToken is known to the sysmem server.</p>
+<p>This can be used in cases where BindSharedCollection() won't be called
+until after BufferCollectionToken.Duplicate() +
+BufferCollectionToken.Sync(), when the client code wants to know earlier
+whether an incoming token is valid (so far).</p>
+<p>Calling BufferCollectionToken.Sync() on a token that isn't known to
+sysmem risks the Sync() hanging forever.</p>
+<p>Given that an incoming token can become invalid at any time if any
+participant drops their BufferCollectionToken(s) or BufferCollection(s),
+authors of client code are encouraged to consider not calling
+ValidateBufferCollectionToken() and instead dealing with async failure
+of the BufferCollection.Sync() after all the
+BufferCollectionToken.Duplicate() and BindSharedCollection() (before
+sending any duplicate tokens to other processes).</p>
+<p>Regardless of the result of this call, this call has no effect on the
+token with the referenced koid.</p>
+<p>A true result from this call doesn't guarantee that the token remains
+valid for any duration afterwards.</p>
+<p>Client code will zx_object_get_info() on the client's token handle,
+passing ZX_INFO_HANDLE_BASIC and getting back the related_koid
+which then gets passed to ValidateBufferCollectionToken().</p>
+<p>If ValidateBufferCollectionToken() returns true, the token was known at
+the time the sysmem server processed the call, but may no longer be
+valid/known by the time the client code receives the response.</p>
+<p>If ValidateBufferCollectionToken() returns false, the token wasn't known
+at the time the sysmem server processed the call, but the token may
+become known by the time the client code receives the response.  However
+client code is not required to mitigate the possibility that the token
+may become known late, since the source of the token should have synced
+the token to sysmem before sending the token to the client code.</p>
+<p>If calling ValidateBufferCollectionToken() fails in some way, there will
+be a zx_status_t from the FIDL layer.</p>
+<p><code>token_server_koid</code> the koid of the server end of a channel that might
+be a BufferCollectionToken channel.  This can be obtained from
+zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token_server_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>is_known</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ## BufferCollectionToken {#BufferCollectionToken}
 *Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#17)*
 
@@ -189,9 +248,26 @@ so that it's safe to send the client end of token_request to another
 participant knowing the server will recognize the token when it's sent
 into BindSharedCollection by the other participant.</p>
 <p>Other options include waiting for each Duplicate() to complete
-individually, or calling Sync() on BufferCollection after this token has
+individually (using separate call to BufferCollectionToken.Sync() after
+each), or calling Sync() on BufferCollection after this token has
 been turned in via BindSharedCollection(), or noticing arrival of
 BufferCollectionEvents::OnDuplicatedTokensKnownByServer().</p>
+<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
+valid sysmem token risks the Sync() hanging forever.  See
+ValidateBufferCollectionToken() for one way to mitigate the possiblity
+of a hostile/fake BufferCollectionToken at the cost of one round trip.</p>
+<p>Another way to mitigate is to avoid calling Sync() on the token, and
+instead later deal with potential failure of BufferCollection.Sync() if
+the original token was invalid.  This option can be preferable from a
+performance point of view, but requires client code to delay sending
+tokens duplicated from this token until after client code has converted
+this token to a BufferCollection and received successful response from
+BufferCollection.Sync() (or received OnDuplicatedTokensKnownByServer()).</p>
+<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
+When BufferCollection.Sync() isn't feasible, the caller must already
+know that this token is/was valid, or BufferCollectionToken.Sync() may
+hang forever.  See ValidateBufferCollectionToken() to check token
+validity first if the token isn't already known to be (is/was) valid.</p>
 
 #### Request
 <table>
@@ -221,7 +297,7 @@ LogicalBufferCollection failure.</p>
 
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#134)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#154)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -531,7 +607,7 @@ LogicalBufferCollection will still go away.</p>
 
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#287)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#307)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
