@@ -268,6 +268,73 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
         </tr>
 </table>
 
+### Ipv4SocketAddress {#Ipv4SocketAddress}
+*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/socket.fidl#12)*
+
+<p>An IPv4 socket address, composed of an IPv4 address and a port.</p>
+<p>Inspired by the address definition in the <a href="https://pubs.opengroup.org/onlinepubs/9699919799/">POSIX specification</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+            <td><p>IPv4 Address.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Transport-layer port.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Ipv6SocketAddress {#Ipv6SocketAddress}
+*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/socket.fidl#24)*
+
+<p>An IPV6 socket address, composed of an IPv6 address, a port, and a scope identifier.</p>
+<p>Inspired by the address definition in the <a href="https://pubs.opengroup.org/onlinepubs/9699919799/">POSIX specification</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td><p>IPv6 Address.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Transport-layer port.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>zone_index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Provides a means to identify to which zone a non-global address belongs.</p>
+<p>A node may have interfaces attached to different zones of the same scope, for example
+different link-local zones are disambiguated by the use of a <code>zone_index</code> providing the
+interface identifier.</p>
+<p><code>zone_index</code> 0 is the default zone.</p>
+<p>See <a href="https://tools.ietf.org/html/rfc4007">RFC 4007</a> for terminology and examples.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -364,6 +431,26 @@ correctly, or was too long).</p>
             <td><code>ipv6</code></td>
             <td>
                 <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SocketAddress {#SocketAddress}
+*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/socket.fidl#44)*
+
+<p>Represents an IP socket address that may be either v4 or v6.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>ipv4</code></td>
+            <td>
+                <code><a class='link' href='#Ipv4SocketAddress'>Ipv4SocketAddress</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>ipv6</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
             </td>
             <td></td>
         </tr></table>
