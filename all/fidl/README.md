@@ -1423,6 +1423,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ui.pointerflow/index">fuchsia.ui.pointerflow</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.ui.policy/index">fuchsia.ui.policy</a></td>
     <td></td>
 </tr>

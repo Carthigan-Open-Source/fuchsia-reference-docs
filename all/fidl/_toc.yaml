@@ -701,6 +701,8 @@ toc:
   path: /reference/fidl/fuchsia.ui.input3
 - title: fuchsia.ui.lifecycle
   path: /reference/fidl/fuchsia.ui.lifecycle
+- title: fuchsia.ui.pointerflow
+  path: /reference/fidl/fuchsia.ui.pointerflow
 - title: fuchsia.ui.policy
   path: /reference/fidl/fuchsia.ui.policy
 - title: fuchsia.ui.policy.accessibility
