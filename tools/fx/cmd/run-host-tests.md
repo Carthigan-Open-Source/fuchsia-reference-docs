@@ -1,9 +1,13 @@
-# fx run-host-tests
+# DEPRECATED! fx run-host-tests
 
-build and run tests on host
+DEPRECATED! build and run tests on host
 
 ```none
 Usage: fx run-host-tests [-z] [host test names ...] [-- [test runner flags]]
+
+This command is being deprecated in favor of `fx test`. Read more at:
+  https://fuchsia.dev/fuchsia-src/development/testing/running_tests_as_components#running_tests\n
+
 Builds and runs the given host tests.
 With "-z" passed, only Zircon tests will be run - and
 without it only tests from Garnet and above.

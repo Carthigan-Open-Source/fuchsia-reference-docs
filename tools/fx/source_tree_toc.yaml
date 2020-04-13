@@ -1,8 +1,6 @@
 toc:
 - title: "cipd"
   path: /reference/tools/fx/cmd/cipd.md
-- title: "DEPRECATED! doctor"
-  path: /reference/tools/fx/cmd/doctor.md
 - title: "jiri"
   path: /reference/tools/fx/cmd/jiri.md
 - title: "clang-tidy"
@@ -21,7 +19,5 @@ toc:
   path: /reference/tools/fx/cmd/rustfmt.md
 - title: "set-petal"
   path: /reference/tools/fx/cmd/set-petal.md
-- title: "update-rustc-crate-map"
-  path: /reference/tools/fx/cmd/update-rustc-crate-map.md
 - title: "update-rustc-third-party"
   path: /reference/tools/fx/cmd/update-rustc-third-party.md

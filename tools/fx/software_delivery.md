@@ -12,6 +12,8 @@ Command | Description
 [push-package](cmd/push-package.md) | push packages to a device
 [serve](cmd/serve.md) | start `pave` and `serve-updates` in a single command
 [serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device
-[update](cmd/update.md) | perform a full update of a target system
+[update](cmd/update.md) | alias for fx ota
 [delta](cmd/delta.md) | compare all built Fuchsia packages with a prior package snapshot
+[gc](cmd/gc.md) | garbage collect packages on the target (reboots!)
+[mkinstaller](cmd/mkinstaller.md) | make a Fuchsia installer image
 [save-package-stats](cmd/save-package-stats.md) | take a snapshot of all built Fuchsia packages

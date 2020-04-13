@@ -23,5 +23,9 @@ toc:
   path: /reference/tools/fx/cmd/update.md
 - title: "delta"
   path: /reference/tools/fx/cmd/delta.md
+- title: "gc"
+  path: /reference/tools/fx/cmd/gc.md
+- title: "mkinstaller"
+  path: /reference/tools/fx/cmd/mkinstaller.md
 - title: "save-package-stats"
   path: /reference/tools/fx/cmd/save-package-stats.md

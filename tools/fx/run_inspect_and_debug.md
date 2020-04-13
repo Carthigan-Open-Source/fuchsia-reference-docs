@@ -7,17 +7,17 @@ Command | Description
 [klog](cmd/klog.md) | listen for kernel logs
 [log](cmd/log.md) | listen for logs from the on-device log\_listener
 [qemu](cmd/qemu.md) | start fuchsia in qemu with a FVM disk
-[run](cmd/run.md) | DEPRECATED! deprecated: use fx emu / fx qemu instead
-[run-host-tests](cmd/run-host-tests.md) | build and run tests on host
+[run](cmd/run.md) | run a component on the current target
+[run-host-tests](cmd/run-host-tests.md) | DEPRECATED! build and run tests on host
 [run-netboot](cmd/run-netboot.md) | start fuchsia in qemu via netboot
-[run-test](cmd/run-test.md) | build a test package and run on target.
+[run-test](cmd/run-test.md) | DEPRECATED! build a test package and run on target.
 [run-test-component](cmd/run-test-component.md) | DEPRECATED! build a test package and run on target.
 [symbolize](cmd/symbolize.md) | symbolize backtraces and program locations provided as input on stdin
 [syslog](cmd/syslog.md) | DEPRECATED! [deprecated] alias for fx log
 [test](cmd/test.md) | [EXPERIMENTAL] Entry point for all Fuchsia tests (host and target)
-[traceutil](cmd/traceutil.md) | Fuchsia tracing utility
 [zxdb](cmd/zxdb.md) | Fuchsia native debugger
 [bindc](cmd/bindc.md) | run the bind program compiler and debugger
+[binutils](cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
 [bugreport](cmd/bugreport.md) | Obtain and parse a bugreport from a connected target.
 [component-graph](cmd/component-graph.md) | start component graph server to map component topology
@@ -33,4 +33,5 @@ Command | Description
 [run-e2e-tests](cmd/run-e2e-tests.md) | run e2e tests
 [run-recovery](cmd/run-recovery.md) | start Fuchsia System Recovery in qemu
 [sniff](cmd/sniff.md) | packet capture and display tool
+[traceutil](cmd/traceutil.md) | Fuchsia tracing utility
 [triage](cmd/triage.md) | generate a report of error conditions

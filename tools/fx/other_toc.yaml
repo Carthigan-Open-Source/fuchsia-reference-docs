@@ -1,4 +1,6 @@
 toc:
+- title: "emu-remote"
+  path: /reference/tools/fx/cmd/emu-remote.md
 - title: "exec"
   path: /reference/tools/fx/cmd/exec.md
 - title: "list-usb-disks"
@@ -7,8 +9,12 @@ toc:
   path: /reference/tools/fx/cmd/metrics.md
 - title: "multi"
   path: /reference/tools/fx/cmd/multi.md
+- title: "pave-remote"
+  path: /reference/tools/fx/cmd/pave-remote.md
 - title: "self-test"
   path: /reference/tools/fx/cmd/self-test.md
+- title: "serve-remote"
+  path: /reference/tools/fx/cmd/serve-remote.md
 - title: "setup-macos"
   path: /reference/tools/fx/cmd/setup-macos.md
 - title: "setup-ufw"
@@ -47,8 +53,6 @@ toc:
   path: /reference/tools/fx/cmd/set-relay.md
 - title: "setup-usb-ethernet"
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
-- title: "update-rustc-crate-map"
-  path: /reference/tools/fx/cmd/update-rustc-crate-map.md
 - title: "wipe-partition-tables"
   path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zedmon"

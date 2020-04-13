@@ -6,9 +6,12 @@ Command | Description
 [build](cmd/build.md) | Run Ninja to build Fuchsia
 [clean](cmd/clean.md) | clean the current Fuchsia and Zircon build artifacts
 [clean-build](cmd/clean-build.md) | clean the build directory and then perform a full build
+[fargo](cmd/fargo.md) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [gen](cmd/gen.md) | run `gn gen` against the Zircon and Fuchsia build directories.
 [get-build-dir](cmd/get-build-dir.md) | print the current fuchsia build directory
 [gn](cmd/gn.md) | meta-build system that generates build files for Ninja
+[goma_auth](cmd/goma_auth.md) | set up authentication for the Goma distributed compilation client
+[goma_ctl](cmd/goma_ctl.md) | control the local Goma distributed compilation client
 [list-boards](cmd/list-boards.md) | list boards available for building
 [list-packages](cmd/list-packages.md) | list packages are built
 [list-products](cmd/list-products.md) | list products available for building
@@ -19,4 +22,4 @@ Command | Description
 [use](cmd/use.md) | re-use a previous build directory set up by `fx set`
 [check-deps](cmd/check-deps.md) | checks dependency graph in areas
 [compdb](cmd/compdb.md) | generate a compilation database for the current build configuration
-[verify-build-packages](cmd/verify-build-packages.md) | verify the structure of the build package directory in a layer
+[goma](cmd/goma.md) | manage Goma distributed compilation client

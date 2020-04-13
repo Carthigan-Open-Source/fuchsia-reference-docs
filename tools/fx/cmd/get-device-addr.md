@@ -1,9 +1,12 @@
 # fx get-device-addr
 
-print the Fuchsia IPv6 address of the current selected device
+print the Fuchsia address of the current selected device
 
 ```none
-No help found. Try `fx get-device-addr -h`
+usage: fx get-device-addr [--resource|--url]
+
+  --resource     print the address in resource format (encased in [] if IPv6)
+  --url          print the address in url format (encased in [] if IPv6 and url escaped)
 ```
 
 [get-device-addr source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/get-device-addr)

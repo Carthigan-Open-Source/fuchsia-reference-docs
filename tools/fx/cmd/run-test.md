@@ -1,9 +1,12 @@
-# fx run-test
+# DEPRECATED! fx run-test
 
-build a test package and run on target.
+DEPRECATED! build a test package and run on target.
 
 ```none
 usage: fx run-test PKG_TARGET [runtests flags]
+
+This command is being deprecated in favor of `fx test`. Read more at:
+  https://fuchsia.dev/fuchsia-src/development/testing/running_tests_as_components#converting_from_run-test_or_run-host-tests
 
 Builds the update package group, updates the device as necessary, and then
 executes the test as specified by [runtests flags] (or all tests in

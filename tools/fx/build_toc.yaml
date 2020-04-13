@@ -7,12 +7,18 @@ toc:
   path: /reference/tools/fx/cmd/clean.md
 - title: "clean-build"
   path: /reference/tools/fx/cmd/clean-build.md
+- title: "fargo"
+  path: /reference/tools/fx/cmd/fargo.md
 - title: "gen"
   path: /reference/tools/fx/cmd/gen.md
 - title: "get-build-dir"
   path: /reference/tools/fx/cmd/get-build-dir.md
 - title: "gn"
   path: /reference/tools/fx/cmd/gn.md
+- title: "goma_auth"
+  path: /reference/tools/fx/cmd/goma_auth.md
+- title: "goma_ctl"
+  path: /reference/tools/fx/cmd/goma_ctl.md
 - title: "list-boards"
   path: /reference/tools/fx/cmd/list-boards.md
 - title: "list-packages"
@@ -33,5 +39,5 @@ toc:
   path: /reference/tools/fx/cmd/check-deps.md
 - title: "compdb"
   path: /reference/tools/fx/cmd/compdb.md
-- title: "verify-build-packages"
-  path: /reference/tools/fx/cmd/verify-build-packages.md
+- title: "goma"
+  path: /reference/tools/fx/cmd/goma.md

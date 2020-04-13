@@ -3,6 +3,8 @@ toc:
   path: /reference/tools/fx/cmd/get-device.md
 - title: "get-device-addr"
   path: /reference/tools/fx/cmd/get-device-addr.md
+- title: "list-devices"
+  path: /reference/tools/fx/cmd/list-devices.md
 - title: "netaddr"
   path: /reference/tools/fx/cmd/netaddr.md
 - title: "netls"

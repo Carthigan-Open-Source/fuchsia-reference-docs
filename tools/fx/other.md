@@ -2,11 +2,14 @@
 
 Command | Description
 ------- | -----------
+[emu-remote](cmd/emu-remote.md) | Remotely run emulator
 [exec](cmd/exec.md) | read the current build config, then exec
 [list-usb-disks](cmd/list-usb-disks.md) | list attached usb disks
 [metrics](cmd/metrics.md) | manage collection of metrics in fx tools
 [multi](cmd/multi.md) | Run an `fx` command across multiple build directories.
+[pave-remote](cmd/pave-remote.md) | Remotely build, fetch and pave
 [self-test](cmd/self-test.md) | run tests of fx and subcommands
+[serve-remote](cmd/serve-remote.md) | serve from a remote workstation
 [setup-macos](cmd/setup-macos.md) | register Zircon tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [status](cmd/status.md) | print relevant information about the developer setup
@@ -26,6 +29,5 @@ Command | Description
 [rustfmt](cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
-[update-rustc-crate-map](cmd/update-rustc-crate-map.md) | Runs a Rust helper script inside the fx environment
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | run zedmon client
