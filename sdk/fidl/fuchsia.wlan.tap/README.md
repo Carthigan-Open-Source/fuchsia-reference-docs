@@ -568,7 +568,7 @@ See wlan_tx_status_t for details about each field.</p>
 
 <p>Country code the device is to switch to.
 These values are populated by the wlantap driver and should not be specified manually.
-See also phy.fidl SetCountryRequest/Response.</p>
+See also phy.fidl CountryCode.</p>
 
 
 <table>
