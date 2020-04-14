@@ -151,7 +151,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.cobalt/index">fuchsia.cobalt</a></td>
-    <td></td>
+    <td> Cobalt is the Fuchsia service used to log, collect and analyze metrics.
+ The two main pillars of Cobalt are protecting user privacy and providing
+ high-quality, aggregate metrics to serve system and component software
+ developers' needs.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.component/index">fuchsia.component</a></td>

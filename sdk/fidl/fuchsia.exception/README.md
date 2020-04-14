@@ -381,7 +381,7 @@ Maps to <code>zx_exception_info_t</code>.</p>
 ### ExceptionType {#ExceptionType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.exception/handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/handler.fidl#62)*
+*Defined in [fuchsia.exception/handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/handler.fidl#63)*
 
 <p>What type of exception was triggered.
 Maps to the types defined in <code>zx_excp_type_t</code>.
@@ -439,10 +439,11 @@ reflect that.</p>
 ### ProcessException {#ProcessException}
 
 
-*Defined in [fuchsia.exception/handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/handler.fidl#43)*
+*Defined in [fuchsia.exception/handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-exception/handler.fidl#44)*
 
 <p>Generic wrapper over a thread exception. Mirrors closely the information
-given by an exception channel.</p>
+given by an exception channel.
+Both |process| and |thread| will be valid if present.</p>
 
 
 <table>
@@ -453,7 +454,8 @@ given by an exception channel.</p>
             <td>
                 <code>handle&lt;exception&gt;</code>
             </td>
-            <td></td>
+            <td><p><code>exception</code> is guaranteed to be valid.</p>
+</td>
         </tr><tr>
             <td>2</td>
             <td><code>info</code></td>
@@ -467,14 +469,17 @@ given by an exception channel.</p>
             <td>
                 <code>handle&lt;process&gt;</code>
             </td>
-            <td></td>
+            <td><p>Both <code>process</code> and <code>thread</code> will be valid if present.</p>
+</td>
         </tr><tr>
             <td>4</td>
             <td><code>thread</code></td>
             <td>
                 <code>handle&lt;thread&gt;</code>
             </td>
-            <td></td>
+            <td><p>The thread that generated the exception.
+The process may have other threads that are not reflected here.</p>
+</td>
         </tr></table>
 
 ### ProcessExceptionMetadata {#ProcessExceptionMetadata}

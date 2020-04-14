@@ -8,9 +8,15 @@
 ## VolumeManager {#VolumeManager}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#50)*
 
+<p>VolumeManager controls a collection of Volumes.</p>
 
 ### AllocatePartition {#AllocatePartition}
 
+<p>Allocates a virtual partition with the requested features.</p>
+<p><code>slice_count</code> is the number of slices initially allocated to the partition, at
+offset zero. The number of slices allocated to a new partition must be at least one.
+<code>type</code> and <code>value</code> indicate type and instance GUIDs for the partition, respectively.
+<code>name</code> indicates the name of the new partition.</p>
 
 #### Request
 <table>
@@ -55,6 +61,7 @@
 
 ### Query {#Query}
 
+<p>Gets slice size information about all volumes.</p>
 
 #### Request
 <table>
@@ -79,6 +86,7 @@
 
 ### GetInfo {#GetInfo}
 
+<p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
 
 #### Request
 <table>
@@ -103,6 +111,18 @@
 
 ### Activate {#Activate}
 
+<p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
+another partition (by instance GUID) and marking it as active.</p>
+<p>If the &quot;old&quot; partition does not exist, the GUID is ignored.
+If the &quot;old&quot; partition is the same as the &quot;new&quot; partition, the &quot;old&quot;
+GUID is ignored.
+If the &quot;new&quot; partition does not exist, <code>ZX_ERR_NOT_FOUND</code> is returned.</p>
+<p>This function does not destroy the &quot;old&quot; partition, it just marks it as
+inactive -- to reclaim that space, the &quot;old&quot; partition must be explicitly
+destroyed.  This destruction can also occur automatically when the FVM driver
+is rebound (i.e., on reboot).</p>
+<p>This function may be useful for A/B updates within the FVM,
+since it will allow activating updated partitions.</p>
 
 #### Request
 <table>
@@ -133,9 +153,11 @@
 ## Volume {#Volume}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#103)*
 
+<p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
 
 ### GetInfo {#GetInfo}
 
+<p>Get information about the underlying block device.</p>
 
 #### Request
 <table>
@@ -160,6 +182,8 @@
 
 ### GetStats {#GetStats}
 
+<p>Returns stats about the block device on the provided buffer and optionally
+clears the counters.</p>
 
 #### Request
 <table>
@@ -189,6 +213,7 @@
 
 ### GetFifo {#GetFifo}
 
+<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
 #### Request
 <table>
@@ -213,6 +238,7 @@
 
 ### AttachVmo {#AttachVmo}
 
+<p>Attaches a VMO to the currently running FIFO server.</p>
 
 #### Request
 <table>
@@ -242,6 +268,14 @@
 
 ### CloseFifo {#CloseFifo}
 
+<p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
+<p>When this method returns, a client may safely invoke GetFifo to acquire
+a new connection to the block server, without being told that a server
+is already serving requests on a different fifo.</p>
+<p>If, instead of invoking &quot;CloseFifo&quot;, a client merely closes their fifo,
+the server automatically cleans up all resources anyway. In this case,
+however, the client will have no guarantee that the next invocation of
+&quot;GetFifo&quot; will return a connection successfully.</p>
 
 #### Request
 <table>
@@ -261,6 +295,9 @@
 
 ### RebindDevice {#RebindDevice}
 
+<p>Rebinds the block device (if supported).</p>
+<p>WARNING: This is only added for parity with block device ioctls;
+this is going to move into the device FIDL API.</p>
 
 #### Request
 <table>
@@ -280,6 +317,8 @@
 
 ### GetTypeGuid {#GetTypeGuid}
 
+<p>Gets the type GUID of the partition (if one exists).
+If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 #### Request
 <table>
@@ -304,6 +343,8 @@
 
 ### GetInstanceGuid {#GetInstanceGuid}
 
+<p>Gets the instance GUID of the partition (if one exists).
+If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 #### Request
 <table>
@@ -328,6 +369,8 @@
 
 ### GetName {#GetName}
 
+<p>Gets the name of the partition (if one exists).
+If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 #### Request
 <table>
@@ -352,6 +395,7 @@
 
 ### Query {#Query}
 
+<p>Gets slice size information about the parent volume.</p>
 
 #### Request
 <table>
@@ -376,6 +420,8 @@
 
 ### QuerySlices {#QuerySlices}
 
+<p>Returns the number of contiguous allocated (or unallocated) vslices
+starting from each vslice.</p>
 
 #### Request
 <table>
@@ -410,6 +456,7 @@
 
 ### Extend {#Extend}
 
+<p>Extends the mapping of this partition.</p>
 
 #### Request
 <table>
@@ -439,6 +486,8 @@
 
 ### Shrink {#Shrink}
 
+<p>Shrinks a virtual partition. Returns <code>ZX_OK</code> if ANY slices are
+freed, even if part of the requested range contains unallocated slices.</p>
 
 #### Request
 <table>
@@ -468,6 +517,8 @@
 
 ### Destroy {#Destroy}
 
+<p>Destroys the current partition, removing it from the VolumeManager, and
+freeing all underlying storage. The connection to the volume is also closed.</p>
 
 #### Request
 <table>
@@ -492,6 +543,8 @@
 ### VolumeInfo {#VolumeInfo}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#11)*
 
+<p>VolumeInfo describes characteristics of either a single Volume, or all
+Volumes combined.</p>
 
 
 <table>
@@ -500,28 +553,32 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Size of a single slice, in bytes.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>vslice_count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Number of addressable slices.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>pslice_total_count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Total number of allocatable slices.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>pslice_allocated_count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Total number of currently allocated slices.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -529,6 +586,9 @@
 ### VolumeManagerInfo {#VolumeManagerInfo}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#28)*
 
+<p>VolumeManagerInfo describes the properties of the existing volume manager.
+This properties are specific for the VolumeManager and are not specific
+to each Volume.</p>
 
 
 <table>
@@ -537,21 +597,29 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Size of a single slice, in bytes.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>current_slice_count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Size in bytes of the partition the VolumeManager is able to address with respect to the available space.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>maximum_slice_count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>The maximum capacity which the Volume Manager could grow to utilize, if the
+partition containing the Volume Manager itself expands (i.e., the Volume Manager
+is initialized on a GPT partition that has extended beyond the originally allocated
+capacity).
+This resize occurs automatically on initialization of the Volume Manager,
+and adjusts the result of <code>current_slice_count</code> to reflect the currently usable size.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -559,6 +627,9 @@
 ### VsliceRange {#VsliceRange}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#93)*
 
+<p>VsliceRange describes a range of virtual slices: start, length, and allocated status.</p>
+<p>These ranges are returned in an ordered container, which implicitly describes the
+starting offset, starting from the &quot;index zero&quot; slice.</p>
 
 
 <table>
@@ -567,14 +638,16 @@
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the virtual slices are allocated, false otherwise.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>count</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>The number of contiguous virtual slices.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -598,7 +671,9 @@
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>Indicates that the partition should be created as inactive, implying that it
+will be destroyed on reboot (unless activated by a call to &quot;Activate&quot;).</p>
+</td>
         </tr>
     <tr id="MAX_SLICE_REQUESTS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-volume/volume.fidl#87">MAX_SLICE_REQUESTS</a></td>
@@ -606,7 +681,9 @@
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>An arbitrary cap on the number of slices which may be requested when querying
+for allocation information from a volume.</p>
+</td>
         </tr>
     
 </table>

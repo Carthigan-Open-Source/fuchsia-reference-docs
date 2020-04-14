@@ -11,6 +11,7 @@
 
 ### GetProfile {#GetProfile}
 
+<p>Obtain a profile handle.</p>
 
 #### Request
 <table>
@@ -45,6 +46,7 @@
 
 ### GetDeadlineProfile {#GetDeadlineProfile}
 
+<p>Obtain a deadline profile handle.</p>
 
 #### Request
 <table>

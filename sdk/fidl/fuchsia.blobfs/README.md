@@ -11,6 +11,7 @@
 
 ### GetAllocatedRegions {#GetAllocatedRegions}
 
+<p>Retrieve information about allocated regions on the filesystem.</p>
 
 #### Request
 <table>
@@ -40,6 +41,8 @@
 
 ### SetCorruptBlobHandler {#SetCorruptBlobHandler}
 
+<p>Assign the handler for blob corruption callbacks. Only one handler will receive callbacks at
+any given time.</p>
 
 #### Request
 <table>
@@ -68,6 +71,14 @@
 
 ### CorruptBlob {#CorruptBlob}
 
+<p>A corruption handler may determine that a blob is sufficiently critical that returning errors
+to clients may lead to undesirable system configuration or behavior. In this case the handler
+may return DELETE_AND_HANG to prevent such an event. As this behavior effectively leaks
+resources, it is expected that the corruption handler otherwise arranges that the system will
+be restarted/recovered.
+For non critical blobs, CorruptBlob will return with a DELETE_AND_RETURN_ERROR or
+RETURN_ERROR, and the read may &quot;continue&quot; i.e an error will be observed by the blobfs
+client that is reading.</p>
 
 #### Request
 <table>
@@ -97,6 +108,7 @@
 ### BlockRegion {#BlockRegion}
 *Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#10)*
 
+<p>Describes contiguous run of allocated blocks.</p>
 
 
 <table>
@@ -126,21 +138,27 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#28)*
 
+<p>Action to be taken on blob corruption.
+Depending on the &quot;type&quot; of blob (i.e system critical/non critical),
+CorruptBlobHandler can instruct blobfs to take appropriate action on the blob.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>RETURN_ERROR</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p>Return error without deleting.</p>
+</td>
         </tr><tr>
             <td><code>DELETE_AND_HANG</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>Delete the blob and hang execution.</p>
+</td>
         </tr><tr>
             <td><code>DELETE_AND_RETURN_ERROR</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>Delete the blob and return error.</p>
+</td>
         </tr></table>
 
 

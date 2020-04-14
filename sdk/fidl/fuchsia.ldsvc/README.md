@@ -8,9 +8,14 @@
 ## Loader {#Loader}
 *Defined in [fuchsia.ldsvc/ldsvc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-ldsvc/ldsvc.fidl#18)*
 
+<p>See ///docs/zircon/program_loading.md for a more complete
+description of this and related process bootstrapping protocols, and
+for specifics about the default global loader service's
+interpretation of names, paths, and configurations.</p>
 
 ### Done {#Done}
 
+<p>Cleanly shutdown the connection to the Loader service.</p>
 
 #### Request
 <table>
@@ -21,6 +26,8 @@
 
 ### LoadObject {#LoadObject}
 
+<p>The dynamic linker sends <code>object_name</code> and gets back a VMO
+handle containing the file.</p>
 
 #### Request
 <table>
@@ -50,6 +57,10 @@
 
 ### Config {#Config}
 
+<p>The dynamic linker sends a <code>config</code> identifying its load
+configuration.  This is intended to affect how later
+<code>LoadObject</code> requests decide what particular implementation
+file to supply for a given name.</p>
 
 #### Request
 <table>
@@ -74,6 +85,7 @@
 
 ### Clone {#Clone}
 
+<p>Obtain a new loader service connection.</p>
 
 #### Request
 <table>

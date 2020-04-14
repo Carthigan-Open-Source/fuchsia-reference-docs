@@ -6,11 +6,12 @@
 ## **PROTOCOLS**
 
 ## Minfs {#Minfs}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#53)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#55)*
 
 
 ### GetMetrics {#GetMetrics}
 
+<p>Acquires metrics about the currently running filesystem.</p>
 
 #### Request
 <table>
@@ -35,6 +36,7 @@
 
 ### ToggleMetrics {#ToggleMetrics}
 
+<p>Toggle the metrics collection system on or off.</p>
 
 #### Request
 <table>
@@ -59,6 +61,7 @@
 
 ### GetAllocatedRegions {#GetAllocatedRegions}
 
+<p>Retrieve information about allocated regions on the filesystem.</p>
 
 #### Request
 <table>
@@ -88,6 +91,7 @@
 
 ### GetMountState {#GetMountState}
 
+<p>Get mount state.</p>
 
 #### Request
 <table>
@@ -117,6 +121,7 @@
 ### Metrics {#Metrics}
 *Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#11)*
 
+<p>Describes metrics about the running Minfs instance.</p>
 
 
 <table>
@@ -132,21 +137,25 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Minfs initializes entire VMOs at once.
+The following fields track this information.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>init_dnum_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Top-level direct blocks only</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>init_inum_count</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Top-level indirect blocks only</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>init_dinum_count</code></td>
@@ -174,13 +183,15 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Minfs looks up Vnodes by ino internally (using &quot;VnodeGet&quot;).
+The following fields track this information.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### MountState {#MountState}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#28)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#30)*
 
 
 
@@ -190,42 +201,49 @@
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the fileystem is operational in readonly state. There may have been
+writes during mount or during replaying journal.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>collect_metrics</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the mounted filesystem is collecting metrics.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>verbose</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the mounted filesystem is in verbose mode.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>repair_filesystem</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the journalled writes were allowed during mount.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>use_journal</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the journaling is enabled.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
 ### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#47)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-minfs/minfs.fidl#49)*
 
+<p>Describes a contiguous run of allocated blocks.</p>
 
 
 <table>

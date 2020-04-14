@@ -29,6 +29,7 @@ and request / response message bits.</p>
 
 ### GetInfo {#GetInfo}
 
+<p>Obtain information about device</p>
 
 #### Request
 <table>
@@ -48,6 +49,7 @@ and request / response message bits.</p>
 
 ### GetFifos {#GetFifos}
 
+<p>Obtain a pair of fifos for queueing tx and rx operations</p>
 
 #### Request
 <table>
@@ -72,6 +74,7 @@ and request / response message bits.</p>
 
 ### SetIOBuffer {#SetIOBuffer}
 
+<p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
 
 #### Request
 <table>
@@ -96,6 +99,9 @@ and request / response message bits.</p>
 
 ### Start {#Start}
 
+<p>Start transferring packets
+Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
+obtained and an io buffer vmo has been registered.</p>
 
 #### Request
 <table>
@@ -115,6 +121,7 @@ and request / response message bits.</p>
 
 ### Stop {#Stop}
 
+<p>Stop transferring packets</p>
 
 #### Request
 <table>
@@ -129,6 +136,8 @@ and request / response message bits.</p>
 
 ### ListenStart {#ListenStart}
 
+<p>Start listening to the packets that we're transmitting
+as well as the packets we're receiving.</p>
 
 #### Request
 <table>
@@ -148,6 +157,7 @@ and request / response message bits.</p>
 
 ### ListenStop {#ListenStop}
 
+<p>Stop listening to the packets that we're transmitting.</p>
 
 #### Request
 <table>
@@ -186,6 +196,9 @@ and request / response message bits.</p>
 
 ### GetStatus {#GetStatus}
 
+<p>Obtain the device status bits
+When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
+When these are read, the signal is deasserted.</p>
 
 #### Request
 <table>
@@ -467,7 +480,9 @@ and request / response message bits.</p>
                     <code>16777216</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>Signal that is asserted on the RX fifo whenever the Device has a status
+change.  This is ZX_USER_SIGNAL_0.</p>
+</td>
         </tr>
     <tr id="DEVICE_STATUS_ONLINE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#40">DEVICE_STATUS_ONLINE</a></td>
@@ -483,7 +498,8 @@ and request / response message bits.</p>
                     <code>15</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>Max client name length</p>
+</td>
         </tr>
     <tr id="SET_CLIENT_NAME_MAX_LEN">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#47">SET_CLIENT_NAME_MAX_LEN</a></td>
@@ -491,7 +507,9 @@ and request / response message bits.</p>
                     <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>For compatibility with a past revision, allow one extra byte for an optional
+null-terminator.</p>
+</td>
         </tr>
     
 </table>

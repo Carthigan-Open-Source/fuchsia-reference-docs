@@ -266,7 +266,9 @@ each batch in order to continue receiving future messages.</p>
             <td>
                 <code>uint8</code>
             </td>
-            <td></td>
+            <td><p>If more than zero, logs would be filtered based on verbosity and
+<code>min_severity</code> would be ignored.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>min_severity</code></td>
@@ -280,7 +282,12 @@ each batch in order to continue receiving future messages.</p>
             <td>
                 <code>vector&lt;string&gt;[5]</code>
             </td>
-            <td></td>
+            <td><p>If non-empty, return all messages which contain at least one specified
+tag.  If empty, messages will not be filtered by tag.
+Passed tags should not be more than <code>MAX_TAG_LEN_BYTES</code> bytes in length
+and max tags can be <code>MAX_TAGS</code>.
+Listener would be discarded if the limit is not followed.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
