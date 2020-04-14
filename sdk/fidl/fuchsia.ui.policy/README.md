@@ -49,29 +49,8 @@ registered media buttons event occurs.</p>
 
 
 
-## KeyboardCaptureListenerHACK {#KeyboardCaptureListenerHACK}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presentation.fidl#11)*
-
-<p><code>Presentation.CaptureKeyboardEvent</code> will consume this listener interface and
-call <code>OnEvent</code> when the registered keyboard event occurs.</p>
-
-### OnEvent {#OnEvent}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#KeyboardEvent'>KeyboardEvent</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## PointerCaptureListenerHACK {#PointerCaptureListenerHACK}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presentation.fidl#17)*
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presentation.fidl#11)*
 
 <p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
 call <code>OnEvent</code> when a pointer event occurs.</p>
@@ -92,35 +71,10 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 
 
 ## Presentation {#Presentation}
-*Defined in [fuchsia.ui.policy/presentation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presentation.fidl#24)*
+*Defined in [fuchsia.ui.policy/presentation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/presentation.fidl#18)*
 
 <p>Allows clients of Presenter.Present() to control a presentation.
 Experimental.</p>
-
-### CaptureKeyboardEventHACK {#CaptureKeyboardEventHACK}
-
-<p>This call exists so that base shell can capture hotkeys and do special
-things with it (e.g., switch a session shell). Phase and modifiers are always
-matched, and valid (non-zero) code points are matched. If there is no
-valid code point, the filter will match against the hid usage value.
-The full KeyboardEvent is supplied to <code>listener</code>'s OnEvent.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event_to_capture</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#KeyboardEvent'>KeyboardEvent</a></code>
-            </td>
-        </tr><tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#KeyboardCaptureListenerHACK'>KeyboardCaptureListenerHACK</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### CapturePointerEventsHACK {#CapturePointerEventsHACK}
 
