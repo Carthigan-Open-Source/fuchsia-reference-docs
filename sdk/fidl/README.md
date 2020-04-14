@@ -617,6 +617,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.name/index">fuchsia.net.name</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.oldhttp/index">fuchsia.net.oldhttp</a></td>
     <td></td>
 </tr>
