@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#72)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#72)*
 
 <p>Operation</p>
 <p>Packets are transmitted by writing data into the IO buffer and writing
@@ -342,7 +342,7 @@ and request / response message bits.</p>
 ## **STRUCTS**
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#9)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#9)*
 
 
 
@@ -358,7 +358,7 @@ and request / response message bits.</p>
 </table>
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#18)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#18)*
 
 
 
@@ -388,7 +388,7 @@ and request / response message bits.</p>
 </table>
 
 ### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#24)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#24)*
 
 
 
@@ -438,7 +438,7 @@ and request / response message bits.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INFO_FEATURE_WLAN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#14">INFO_FEATURE_WLAN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#14">INFO_FEATURE_WLAN</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -446,7 +446,7 @@ and request / response message bits.</p>
             <td></td>
         </tr>
     <tr id="INFO_FEATURE_SYNTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#15">INFO_FEATURE_SYNTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#15">INFO_FEATURE_SYNTH</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -454,7 +454,7 @@ and request / response message bits.</p>
             <td></td>
         </tr>
     <tr id="INFO_FEATURE_LOOPBACK">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#16">INFO_FEATURE_LOOPBACK</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#16">INFO_FEATURE_LOOPBACK</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -462,7 +462,7 @@ and request / response message bits.</p>
             <td></td>
         </tr>
     <tr id="SIGNAL_STATUS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#37">SIGNAL_STATUS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#37">SIGNAL_STATUS</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -470,7 +470,7 @@ and request / response message bits.</p>
             <td></td>
         </tr>
     <tr id="DEVICE_STATUS_ONLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#40">DEVICE_STATUS_ONLINE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#40">DEVICE_STATUS_ONLINE</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -478,7 +478,7 @@ and request / response message bits.</p>
             <td></td>
         </tr>
     <tr id="MAX_CLIENT_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#43">MAX_CLIENT_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#43">MAX_CLIENT_NAME_LEN</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -486,7 +486,7 @@ and request / response message bits.</p>
             <td></td>
         </tr>
     <tr id="SET_CLIENT_NAME_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-ethernet/ethernet.fidl#47">SET_CLIENT_NAME_MAX_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#47">SET_CLIENT_NAME_MAX_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
