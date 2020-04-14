@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#35)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#35)*
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
@@ -42,7 +42,7 @@ power state 'state'.</p>
 ## **STRUCTS**
 
 ### Admin_Suspend_Response {#Admin_Suspend_Response}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#39)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#39)*
 
 
 
@@ -57,7 +57,7 @@ power state 'state'.</p>
 ### SystemPowerState {#SystemPowerState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#22)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#22)*
 
 
 
@@ -99,7 +99,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Admin_Suspend_Result {#Admin_Suspend_Result}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#39)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#39)*
 
 
 <table>
@@ -125,7 +125,7 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SUSPEND_FLAG_REBOOT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#12">SUSPEND_FLAG_REBOOT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#12">SUSPEND_FLAG_REBOOT</a></td>
             <td>
                     <code>3705405696</code>
                 </td>
@@ -134,7 +134,7 @@ Type: <code>uint8</code>
 </td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_BOOTLOADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#13">SUSPEND_FLAG_REBOOT_BOOTLOADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#13">SUSPEND_FLAG_REBOOT_BOOTLOADER</a></td>
             <td>
                     <code>3705405697</code>
                 </td>
@@ -142,7 +142,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_RECOVERY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#14">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#14">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
             <td>
                     <code>3705405698</code>
                 </td>
@@ -150,7 +150,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_POWEROFF">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#15">SUSPEND_FLAG_POWEROFF</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#15">SUSPEND_FLAG_POWEROFF</a></td>
             <td>
                     <code>3705405952</code>
                 </td>
@@ -158,7 +158,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_MEXEC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#16">SUSPEND_FLAG_MEXEC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#16">SUSPEND_FLAG_MEXEC</a></td>
             <td>
                     <code>3705406208</code>
                 </td>
@@ -166,7 +166,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_SUSPEND_RAM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#17">SUSPEND_FLAG_SUSPEND_RAM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#17">SUSPEND_FLAG_SUSPEND_RAM</a></td>
             <td>
                     <code>3705406464</code>
                 </td>
@@ -174,7 +174,7 @@ Type: <code>uint8</code>
             <td></td>
         </tr>
     <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-power-statecontrol/admin.fidl#31">MAX_SYSTEM_POWER_STATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#31">MAX_SYSTEM_POWER_STATES</a></td>
             <td>
                     <code>7</code>
                 </td>

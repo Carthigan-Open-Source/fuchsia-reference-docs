@@ -12,7 +12,7 @@
 
 ### Run {#Run}
 
-<p>Triggers some action.</p>
+<p>Triggers some action, returning a string encoding the result.</p>
 
 #### Request
 <table>
@@ -23,9 +23,16 @@
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
 
 
+
+## **STRUCTS**
 
 
 
