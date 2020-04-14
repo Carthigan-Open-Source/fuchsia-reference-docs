@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Blobfs {#Blobfs}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#16)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#16)*
 
 
 ### GetAllocatedRegions {#GetAllocatedRegions}
@@ -66,7 +66,7 @@ any given time.</p>
         </tr></table>
 
 ## CorruptBlobHandler {#CorruptBlobHandler}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#40)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#40)*
 
 
 ### CorruptBlob {#CorruptBlob}
@@ -106,7 +106,7 @@ client that is reading.</p>
 ## **STRUCTS**
 
 ### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#10)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#10)*
 
 <p>Describes contiguous run of allocated blocks.</p>
 
@@ -136,7 +136,7 @@ client that is reading.</p>
 ### TakeAction {#TakeAction}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-blobfs/blobfs.fidl#28)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#28)*
 
 <p>Action to be taken on blob corruption.
 Depending on the &quot;type&quot; of blob (i.e system critical/non critical),
