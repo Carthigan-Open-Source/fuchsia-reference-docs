@@ -399,35 +399,6 @@ the agent (either specified or discovered)</li>
 
 
 
-## IntentHandler {#IntentHandler}
-*Defined in [fuchsia.modular/intent_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent_handler.fidl#17)*
-
-<p>The IntentHandler interface is exposed by modules which wish to handle
-intents on the behalf of other modules or agents.</p>
-<p>The modular framework expects any module which declares support for intent
-handling in its module manifest to expose IntentHandler in its outgoing
-services.</p>
-<p>Any time the framework receives an intent which is to be handled by a specific
-module its <code>IntentHandler</code> will be called with the intent it is meant to handle.</p>
-
-### HandleIntent {#HandleIntent}
-
-<p>Handles the provided intent. Any links referenced in the intent parameters
-will be in the namespace of the handling component, and can be retrieved via
-<code>ModuleContext.GetLink</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>intent</code></td>
-            <td>
-                <code><a class='link' href='#Intent'>Intent</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## Lifecycle {#Lifecycle}
 *Defined in [fuchsia.modular/lifecycle.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/lifecycle/lifecycle.fidl#9)*
 
