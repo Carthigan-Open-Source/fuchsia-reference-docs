@@ -226,6 +226,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.diagnostics.test/index">fuchsia.diagnostics.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.exception/index">fuchsia.exception</a></td>
     <td></td>
 </tr>

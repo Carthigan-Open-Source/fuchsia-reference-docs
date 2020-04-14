@@ -109,6 +109,8 @@ toc:
   path: /reference/fidl/fuchsia.diagnostics
 - title: fuchsia.diagnostics.stream
   path: /reference/fidl/fuchsia.diagnostics.stream
+- title: fuchsia.diagnostics.test
+  path: /reference/fidl/fuchsia.diagnostics.test
 - title: fuchsia.exception
   path: /reference/fidl/fuchsia.exception
 - title: fuchsia.factory
