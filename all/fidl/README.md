@@ -471,7 +471,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.cobalt/index">fuchsia.cobalt</a></td>
-    <td></td>
+    <td> Cobalt is the Fuchsia service used to log, collect and analyze metrics.
+ The two main pillars of Cobalt are protecting user privacy and providing
+ high-quality, aggregate metrics to serve system and component software
+ developers' needs.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.cobalt.test/index">fuchsia.cobalt.test</a></td>
@@ -555,6 +558,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.diagnostics.stream/index">fuchsia.diagnostics.stream</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.diagnostics.test/index">fuchsia.diagnostics.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1059,6 +1066,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net.mdns/index">fuchsia.net.mdns</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.name/index">fuchsia.net.name</a></td>
     <td></td>
 </tr>
 <tr>

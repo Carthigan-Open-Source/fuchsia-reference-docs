@@ -399,7 +399,9 @@ wide power manager to manage power for this device.</p>
 ### Suspend {#Suspend}
 
 <p>Transition this device from a working to a sleep state or from a sleep state to a deeper sleep
-state.</p>
+state.
+On success, the out_state is same as requested_state.
+On failure, the out_state is the state the device is currently in.</p>
 
 #### Request
 <table>

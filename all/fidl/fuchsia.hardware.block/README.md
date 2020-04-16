@@ -8,9 +8,12 @@
 ## Block {#Block}
 *Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#80)*
 
+<p>Defines access to a device which is accessible in block-granularity chunks
+for reading and writing.</p>
 
 ### GetInfo {#GetInfo}
 
+<p>Get information about the underlying block device.</p>
 
 #### Request
 <table>
@@ -35,6 +38,8 @@
 
 ### GetStats {#GetStats}
 
+<p>Returns stats about the block device on the provided buffer and optionally
+clears the counters.</p>
 
 #### Request
 <table>
@@ -64,6 +69,7 @@
 
 ### GetFifo {#GetFifo}
 
+<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
 #### Request
 <table>
@@ -88,6 +94,7 @@
 
 ### AttachVmo {#AttachVmo}
 
+<p>Attaches a VMO to the currently running FIFO server.</p>
 
 #### Request
 <table>
@@ -117,6 +124,14 @@
 
 ### CloseFifo {#CloseFifo}
 
+<p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
+<p>When this method returns, a client may safely invoke GetFifo to acquire
+a new connection to the block server, without being told that a server
+is already serving requests on a different fifo.</p>
+<p>If, instead of invoking &quot;CloseFifo&quot;, a client merely closes their fifo,
+the server automatically cleans up all resources anyway. In this case,
+however, the client will have no guarantee that the next invocation of
+&quot;GetFifo&quot; will return a connection successfully.</p>
 
 #### Request
 <table>
@@ -136,6 +151,9 @@
 
 ### RebindDevice {#RebindDevice}
 
+<p>Rebinds the block device (if supported).</p>
+<p>WARNING: This is only added for parity with block device ioctls;
+this is going to move into the device FIDL API.</p>
 
 #### Request
 <table>
@@ -235,6 +253,7 @@
 ### BlockInfo {#BlockInfo}
 *Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#26)*
 
+<p>Describes metatadata about a block device.</p>
 
 
 <table>
@@ -243,28 +262,33 @@
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>The number of blocks in this block device.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>block_size</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The size of a single block.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>max_transfer_size</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>The maximum size, in bytes, of a transfer.
+Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Identifiers about the device; refer to the &quot;FLAG_*&quot; documentation above.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>reserved</code></td>
@@ -279,6 +303,9 @@
 ### BlockStats {#BlockStats}
 *Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#46)*
 
+<p>Describes statistics about the operations on the block device since boot.
+storage_metrics.CallStat.bytes_transferred is number of bytes requested
+to be transferred.</p>
 
 
 <table>
@@ -287,42 +314,48 @@
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
-            <td></td>
+            <td><p>The stats about read from the device.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>write</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
-            <td></td>
+            <td><p>The stats about write to the device.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>trim</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
-            <td></td>
+            <td><p>The stats about trim commands.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>flush</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
-            <td></td>
+            <td><p>The stats about flush commands.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>barrier_before</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
-            <td></td>
+            <td><p>The stats about barrier before commands.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>barrier_after</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.storage.metrics/'>fuchsia.storage.metrics</a>/<a class='link' href='../fuchsia.storage.metrics/#CallStat'>CallStat</a></code>
             </td>
-            <td></td>
+            <td><p>The stats about barrier after commands.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -330,6 +363,9 @@
 ### VmoId {#VmoId}
 *Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#69)*
 
+<p>A client-identifier to a VMO.
+This value may be utilized by clients to refer to a VMO which is being held
+by a block device server.</p>
 
 
 <table>
@@ -399,7 +435,8 @@
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>All writes to the block device will fail.</p>
+</td>
         </tr>
     <tr id="FLAG_REMOVABLE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#13">FLAG_REMOVABLE</a></td>
@@ -407,7 +444,8 @@
                     <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>The block device may be removed from the device during operation.</p>
+</td>
         </tr>
     <tr id="FLAG_BOOTPART">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#16">FLAG_BOOTPART</a></td>
@@ -415,7 +453,8 @@
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>The device has a bootdata partition map.</p>
+</td>
         </tr>
     <tr id="FLAG_TRIM_SUPPORT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#19">FLAG_TRIM_SUPPORT</a></td>
@@ -423,7 +462,8 @@
                     <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>The device provides trim support.</p>
+</td>
         </tr>
     <tr id="MAX_TRANSFER_UNBOUNDED">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#23">MAX_TRANSFER_UNBOUNDED</a></td>
@@ -431,7 +471,9 @@
                     <code>4294967295</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
+            <td><p>The maximum value for a transfer size, identifying that there
+effectively exists no maximum for a single operation.</p>
+</td>
         </tr>
     <tr id="VMOID_INVALID">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#75">VMOID_INVALID</a></td>
@@ -439,7 +481,9 @@
                     <code>0</code>
                 </td>
                 <td><code>uint16</code></td>
-            <td></td>
+            <td><p>Dummy value reserved for &quot;invalid&quot; VmoId. Will never be allocated by the server,
+and may be utilized as a local value for an unallocated ID.</p>
+</td>
         </tr>
     
 </table>

@@ -85,7 +85,7 @@
     <tr>
             <td><code>req</code></td>
             <td>
-                <code><a class='link' href='#SetCountryRequest'>SetCountryRequest</a></code>
+                <code><a class='link' href='#CountryCode'>CountryCode</a></code>
             </td>
         </tr></table>
 
@@ -100,8 +100,46 @@
             </td>
         </tr></table>
 
+### GetCountry {#GetCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Phy_GetCountry_Result'>Phy_GetCountry_Result</a></code>
+            </td>
+        </tr></table>
+
+### ClearCountry {#ClearCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#124)*
+*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#126)*
 
 <p>This protocol is used to connect to the real Phy protocol underlying this device.</p>
 
@@ -123,6 +161,22 @@
 
 
 ## **STRUCTS**
+
+### Phy_GetCountry_Response {#Phy_GetCountry_Response}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#118)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#CountryCode'>CountryCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### HtCapabilities {#HtCapabilities}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#32)*
@@ -431,7 +485,7 @@
         </tr>
 </table>
 
-### SetCountryRequest {#SetCountryRequest}
+### CountryCode {#CountryCode}
 *Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#109)*
 
 <p>The country code for a target WLAN PHY device.
@@ -538,6 +592,27 @@ Type: <code>uint32</code>
 
 
 
+
+## **UNIONS**
+
+### Phy_GetCountry_Result {#Phy_GetCountry_Result}
+*Defined in [fuchsia.wlan.device/phy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device/phy.fidl#118)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Phy_GetCountry_Response'>Phy_GetCountry_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 

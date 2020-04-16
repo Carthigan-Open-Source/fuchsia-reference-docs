@@ -275,6 +275,8 @@ toc:
   path: /reference/fidl/fuchsia.diagnostics
 - title: fuchsia.diagnostics.stream
   path: /reference/fidl/fuchsia.diagnostics.stream
+- title: fuchsia.diagnostics.test
+  path: /reference/fidl/fuchsia.diagnostics.test
 - title: fuchsia.example.fostr
   path: /reference/fidl/fuchsia.example.fostr
 - title: fuchsia.examples
@@ -521,6 +523,8 @@ toc:
   path: /reference/fidl/fuchsia.net.icmp
 - title: fuchsia.net.mdns
   path: /reference/fidl/fuchsia.net.mdns
+- title: fuchsia.net.name
+  path: /reference/fidl/fuchsia.net.name
 - title: fuchsia.net.oldhttp
   path: /reference/fidl/fuchsia.net.oldhttp
 - title: fuchsia.net.ppp

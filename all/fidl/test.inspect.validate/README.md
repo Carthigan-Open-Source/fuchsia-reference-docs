@@ -75,6 +75,48 @@ The root VMO can be obtained via the returned Tree protocol.</p>
             </td>
         </tr></table>
 
+### Publish {#Publish}
+
+<p>Instruct the puppet to expose its current data in its out/diagnostics directory.</p>
+<p>Note: It is an error for more than one Validate connection to
+Publish at once. Unpublish must be called to cleanup.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestResult'>TestResult</a></code>
+            </td>
+        </tr></table>
+
+### Unpublish {#Unpublish}
+
+<p>Instruct the puppet to unpublish any data it currently has present in out/diagnostics.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestResult'>TestResult</a></code>
+            </td>
+        </tr></table>
+
 ### Act {#Act}
 
 <p>Modifies the contents of the VMO.</p>

@@ -8,9 +8,12 @@
 ## Partition {#Partition}
 *Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-partition/partition.fidl#21)*
 
+<p>Partition describes a region of one or more block devices, labelled
+with distinguishing identifiers.</p>
 
 ### GetInfo {#GetInfo}
 
+<p>Get information about the underlying block device.</p>
 
 #### Request
 <table>
@@ -35,6 +38,8 @@
 
 ### GetStats {#GetStats}
 
+<p>Returns stats about the block device on the provided buffer and optionally
+clears the counters.</p>
 
 #### Request
 <table>
@@ -64,6 +69,7 @@
 
 ### GetFifo {#GetFifo}
 
+<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
 #### Request
 <table>
@@ -88,6 +94,7 @@
 
 ### AttachVmo {#AttachVmo}
 
+<p>Attaches a VMO to the currently running FIFO server.</p>
 
 #### Request
 <table>
@@ -117,6 +124,14 @@
 
 ### CloseFifo {#CloseFifo}
 
+<p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
+<p>When this method returns, a client may safely invoke GetFifo to acquire
+a new connection to the block server, without being told that a server
+is already serving requests on a different fifo.</p>
+<p>If, instead of invoking &quot;CloseFifo&quot;, a client merely closes their fifo,
+the server automatically cleans up all resources anyway. In this case,
+however, the client will have no guarantee that the next invocation of
+&quot;GetFifo&quot; will return a connection successfully.</p>
 
 #### Request
 <table>
@@ -136,6 +151,9 @@
 
 ### RebindDevice {#RebindDevice}
 
+<p>Rebinds the block device (if supported).</p>
+<p>WARNING: This is only added for parity with block device ioctls;
+this is going to move into the device FIDL API.</p>
 
 #### Request
 <table>
@@ -155,6 +173,8 @@
 
 ### GetTypeGuid {#GetTypeGuid}
 
+<p>Gets the type GUID of the partition (if one exists).
+If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 #### Request
 <table>
@@ -179,6 +199,8 @@
 
 ### GetInstanceGuid {#GetInstanceGuid}
 
+<p>Gets the instance GUID of the partition (if one exists).
+If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 #### Request
 <table>
@@ -203,6 +225,8 @@
 
 ### GetName {#GetName}
 
+<p>Gets the name of the partition (if one exists).
+If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 
 #### Request
 <table>
@@ -232,6 +256,8 @@
 ### GUID {#GUID}
 *Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-partition/partition.fidl#14)*
 
+<p>A Globally Unique IDentifier, which may be utilized to identify
+a partition.</p>
 
 
 <table>

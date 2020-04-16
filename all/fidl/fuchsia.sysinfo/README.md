@@ -111,6 +111,7 @@
 
 ### GetInterruptControllerInfo {#GetInterruptControllerInfo}
 
+<p>Return interrupt controller information.</p>
 
 #### Request
 <table>

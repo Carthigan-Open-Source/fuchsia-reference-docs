@@ -11,6 +11,7 @@
 
 ### Get {#Get}
 
+<p>Get the current RTC time</p>
 
 #### Request
 <table>
@@ -30,6 +31,7 @@
 
 ### Set {#Set}
 
+<p>Set the RTC time</p>
 
 #### Request
 <table>

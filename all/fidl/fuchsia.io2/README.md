@@ -3584,7 +3584,8 @@ Type: <code>uint64</code>
         </tr><tr>
             <td>EXECUTE</td>
             <td>4</td>
-            <td></td>
+            <td><p>Request that the VMO be executable.</p>
+</td>
         </tr><tr>
             <td>PRIVATE_CLONE</td>
             <td>65536</td>

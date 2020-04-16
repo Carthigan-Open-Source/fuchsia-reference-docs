@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#68)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#72)*
 
 
 ### OnPhyAdded {#OnPhyAdded}
@@ -70,7 +70,7 @@
         </tr></table>
 
 ## DeviceService {#DeviceService}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#76)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#80)*
 
 
 ### ListPhys {#ListPhys}
@@ -440,6 +440,30 @@
             </td>
         </tr></table>
 
+### ClearCountry {#ClearCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#ClearCountryRequest'>ClearCountryRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -668,6 +692,22 @@
             <td><code>alpha2</code></td>
             <td>
                 <code>uint8[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ClearCountryRequest {#ClearCountryRequest}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#68)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>

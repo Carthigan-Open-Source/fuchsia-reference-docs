@@ -11,6 +11,7 @@
 
 ### GetPowerInfo {#GetPowerInfo}
 
+<p>Get device info.</p>
 
 #### Request
 <table>
@@ -35,6 +36,9 @@
 
 ### GetStateChangeEvent {#GetStateChangeEvent}
 
+<p>Get an event to receive state change notifications on. ZX_USER_SIGNAL_0 is
+asserted when power_info_t.state is changed. It is deasserted when the
+state is read via <code>GetPowerInfo</code>.</p>
 
 #### Request
 <table>
@@ -59,6 +63,7 @@
 
 ### GetBatteryInfo {#GetBatteryInfo}
 
+<p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
 
 #### Request
 <table>
@@ -119,63 +124,76 @@
             <td>
                 <code><a class='link' href='#BatteryUnit'>BatteryUnit</a></code>
             </td>
-            <td></td>
+            <td><p>capacity unit. all voltage fields are in millivolts</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>design_capacity</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>nominal capacity of a new battery</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>last_full_capacity</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>predicted battery capacity when fully charged</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>design_voltage</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>nominal voltage of a new battery</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>capacity_warning</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>capacity when the device will generate a warning notification</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>capacity_low</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>capacity when the device will generate a low battery notification</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>capacity_granularity_low_warning</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>the smallest increment the battery is capable of measuring between the
+low and warning capacities</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>capacity_granularity_warning_full</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>the smallest increment the battery is capable of measuring between the low
+and warning capacities</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>present_rate</code></td>
             <td>
                 <code>int32</code>
             </td>
-            <td></td>
+            <td><p>below fields are in units specified the <code>unit</code> field.
+charging/discharging rate in the capacity unit. positive is charging,
+negative is discharging</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>remaining_capacity</code></td>
@@ -227,11 +245,13 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>MW</code></td>
             <td><code>0</code></td>
-            <td></td>
+            <td><p>Milliwatts</p>
+</td>
         </tr><tr>
             <td><code>MA</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>Milliamps</p>
+</td>
         </tr></table>
 
 

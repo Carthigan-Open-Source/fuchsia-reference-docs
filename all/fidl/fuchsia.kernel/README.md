@@ -203,7 +203,10 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
             <td>
                 <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>This is the total number of CPUs on the actual device. This may not be the same as the length
+of the vector <code>per_cpu_stats</code> as it is possible the underlying syscall will not return stats
+for all CPUs.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>per_cpu_stats</code></td>
