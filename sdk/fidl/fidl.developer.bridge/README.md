@@ -176,6 +176,26 @@ structure here.</p>
             </td>
         </tr></table>
 
+### Quit {#Quit}
+
+<p>Make the daemon exit.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>success</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
