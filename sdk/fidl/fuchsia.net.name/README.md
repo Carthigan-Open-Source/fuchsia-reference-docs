@@ -15,7 +15,8 @@
 <p>Sets the default DNS servers to <code>servers</code>.
 + request <code>servers</code> The list of servers to use for domain name resolution, in priority
 order. An empty list means no default servers will be used. Only valid unicast addresses
-will be accepted.</p>
+will be accepted. Servers obtained at runtime via DHCP or NDP will be preferred over the
+ones specified here.</p>
 <ul>
 <li>error Returns <code>ZX_ERR_INVALID_ARGS</code> if any of the provided addresses does not meet the
 conditions above.</li>
@@ -47,7 +48,7 @@ conditions above.</li>
 ## **STRUCTS**
 
 ### LookupAdmin_SetDefaultDnsServers_Response {#LookupAdmin_SetDefaultDnsServers_Response}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#19)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#20)*
 
 
 
@@ -64,7 +65,7 @@ conditions above.</li>
 ## **UNIONS**
 
 ### LookupAdmin_SetDefaultDnsServers_Result {#LookupAdmin_SetDefaultDnsServers_Result}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#19)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#20)*
 
 
 <table>
