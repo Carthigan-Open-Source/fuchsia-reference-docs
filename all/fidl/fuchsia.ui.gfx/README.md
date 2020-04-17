@@ -3152,8 +3152,9 @@ embedded in another clients <code>ViewHolder</code>.</p>
 </table>
 
 ### ColorRgba {#ColorRgba}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#31)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#32)*
 
+<p>sRGB color space and nonlinear transfer function.</p>
 
 
 <table>
@@ -3189,7 +3190,7 @@ embedded in another clients <code>ViewHolder</code>.</p>
 </table>
 
 ### ColorRgb {#ColorRgb}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#38)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#39)*
 
 
 
@@ -3219,7 +3220,7 @@ embedded in another clients <code>ViewHolder</code>.</p>
 </table>
 
 ### Quaternion {#Quaternion}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#44)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#45)*
 
 
 
@@ -3256,7 +3257,7 @@ embedded in another clients <code>ViewHolder</code>.</p>
 </table>
 
 ### Plane3 {#Plane3}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#53)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#54)*
 
 <p>Oriented plane described by a normal vector and a distance
 from the origin along that vector.</p>
@@ -3281,7 +3282,7 @@ from the origin along that vector.</p>
 </table>
 
 ### FactoredTransform {#FactoredTransform}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#58)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#59)*
 
 
 
@@ -3319,7 +3320,7 @@ from the origin along that vector.</p>
 </table>
 
 ### FloatValue {#FloatValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#87)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#88)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3346,7 +3347,7 @@ resource must be a float32, and <code>value</code> is ignored.</p>
 </table>
 
 ### Vector2Value {#Vector2Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#96)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#97)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3373,7 +3374,7 @@ resource must be a vec2, and <code>value</code> is ignored.</p>
 </table>
 
 ### Vector3Value {#Vector3Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#105)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#106)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3400,7 +3401,7 @@ resource must be a vec3, and <code>value</code> is ignored.</p>
 </table>
 
 ### Vector4Value {#Vector4Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#114)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#115)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3427,7 +3428,7 @@ resource must be a vec4, and <code>value</code> is ignored.</p>
 </table>
 
 ### Matrix4Value {#Matrix4Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#123)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#124)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3454,7 +3455,7 @@ resource must be a vec4, and <code>value</code> is ignored.</p>
 </table>
 
 ### ColorRgbValue {#ColorRgbValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#132)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#133)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3481,7 +3482,7 @@ resource must be a ColorRgb, and <code>value</code> is ignored.</p>
 </table>
 
 ### ColorRgbaValue {#ColorRgbaValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#141)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#142)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3508,7 +3509,7 @@ resource must be a ColorRgba, and <code>value</code> is ignored.</p>
 </table>
 
 ### QuaternionValue {#QuaternionValue}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#150)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#151)*
 
 <p>A value that is specified explicitly by <code>value</code> if <code>variable_id</code> is zero,
 or is the value produced by the resource identified by <code>variable_id</code>, e.g.
@@ -3535,7 +3536,7 @@ resource must be a Quaternion, and <code>value</code> is ignored.</p>
 </table>
 
 ### Metrics {#Metrics}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#179)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#180)*
 
 <p>Rendering target metrics associated with a node.
 See also <code>MetricsEvent</code>.</p>
@@ -3583,7 +3584,7 @@ area of physical pixels (half the size in each dimension) will be rendered.</p>
 </table>
 
 ### BoundingBox {#BoundingBox}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#207)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#208)*
 
 <p>Represents an axis-aligned bounding box.  If any of the dimensions has a
 negative extent (e.g. max.x &lt; min.x) then the bounding box is treated as
@@ -3609,7 +3610,7 @@ empty.</p>
 </table>
 
 ### ViewProperties {#ViewProperties}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#213)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#214)*
 
 <p>Represents the properties for a View.</p>
 
@@ -3665,7 +3666,7 @@ underlying Views.</p>
 </table>
 
 ### ViewState {#ViewState}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#240)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#241)*
 
 <p>Represents the state of a View in Scenic.</p>
 
@@ -3802,7 +3803,7 @@ expanded to express concepts like &quot;meshes with a particular vertex format&q
 ### ValueType {#ValueType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#155)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#156)*
 
 
 
@@ -3852,7 +3853,7 @@ Type: <code>uint32</code>
 ### HitTestBehavior {#HitTestBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#169)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#170)*
 
 <p>Describes how nodes interact with hit testings.</p>
 
@@ -4537,7 +4538,7 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
         </tr></table>
 
 ### Value {#Value}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#66)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#67)*
 
 
 <table>

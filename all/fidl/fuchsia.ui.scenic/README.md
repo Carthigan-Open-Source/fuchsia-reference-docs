@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Scenic {#Scenic}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#19)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#21)*
 
 
 ### CreateSession {#CreateSession}
@@ -418,9 +418,11 @@ Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>
 ## **STRUCTS**
 
 ### ScreenshotData {#ScreenshotData}
-*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#13)*
+*Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#15)*
 
-<p>Scenic.TakeScreenshot() returns a raw BGRA formatted image in this struct.</p>
+<p>Scenic.TakeScreenshot() returns a raw BGRA formatted image in
+sRGB color space and with a non-linear transfer function in this
+struct.</p>
 
 
 <table>
@@ -581,7 +583,7 @@ least one future time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayOwnedSignal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#48">displayOwnedSignal</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#50">displayOwnedSignal</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -589,7 +591,7 @@ least one future time.</p>
             <td></td>
         </tr>
     <tr id="displayNotOwnedSignal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#49">displayNotOwnedSignal</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#51">displayNotOwnedSignal</a></td>
             <td>
                     <code>16777216</code>
                 </td>

@@ -1610,6 +1610,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="measuretape/index">measuretape</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.appmgr.integration/index">test.appmgr.integration</a></td>
     <td></td>
 </tr>

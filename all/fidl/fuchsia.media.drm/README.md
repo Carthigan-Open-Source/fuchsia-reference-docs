@@ -113,7 +113,7 @@ session later (if persistent).</li>
     <tr>
             <td><code>session_id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#SessionId'>SessionId</a></code>
             </td>
         </tr></table>
 
@@ -134,7 +134,7 @@ loaded from storage.</li>
     <tr>
             <td><code>session_id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#SessionId'>SessionId</a></code>
             </td>
         </tr><tr>
             <td><code>license_session</code></td>
@@ -196,7 +196,7 @@ hypothetical key would be for this device if one could be licensed.</li>
     <tr>
             <td><code>hdcp_version</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#HdcpVersion'>HdcpVersion</a></code>
             </td>
         </tr></table>
 
@@ -218,7 +218,7 @@ hypothetical key would be for this device if one could be licensed.</li>
 <code>ContentDecryptionModule</code> supports, such as 'cenc' or 'cbcs'. If the
 implementation supports passing unencrypted frames through decryption
 prior to license arrival, it should also report
-<code>fuchsia.media.UNECNRYPTED</code> as a supported scheme.</p>
+<code>fuchsia.media.UNENCRYPTED</code> as a supported scheme.</p>
 <ul>
 <li>response <code>encryption_schemes</code> a list of the supported encryption
 schemes.</li>
@@ -1175,7 +1175,7 @@ state, but will not share active sessions.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>type</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#LicenseInitDataType'>LicenseInitDataType</a></code>
             </td>
             <td><p>The type is a string that indicates the format of the accompanying init
 data. Common types include &quot;cenc&quot;, &quot;keyids&quot;, &quot;webm&quot;, and &quot;hls&quot;. CDMs may
@@ -1746,8 +1746,57 @@ optional.</p>
 to create a <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> without a client data store.</p>
 </td>
         </tr>
+    <tr id="MAX_SESSION_ID_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#9">MAX_SESSION_ID_SIZE</a></td>
+            <td>
+                    <code>512</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_LICENSE_INIT_DATA_TYPE_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#10">MAX_LICENSE_INIT_DATA_TYPE_SIZE</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_HDCP_VERSION_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#11">MAX_HDCP_VERSION_SIZE</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="SessionId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#13">SessionId</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_SESSION_ID_SIZE'>MAX_SESSION_ID_SIZE</a></code>]</td>
+            <td></td>
+        </tr><tr id="LicenseInitDataType">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#14">LicenseInitDataType</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_LICENSE_INIT_DATA_TYPE_SIZE'>MAX_LICENSE_INIT_DATA_TYPE_SIZE</a></code>]</td>
+            <td></td>
+        </tr><tr id="HdcpVersion">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#15">HdcpVersion</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_HDCP_VERSION_SIZE'>MAX_HDCP_VERSION_SIZE</a></code>]</td>
+            <td></td>
+        </tr><tr id="EncryptionScheme">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/types.fidl#16">EncryptionScheme</a></td>
+            <td>
+                <code>string</code></td>
+            <td></td>
+        </tr></table>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceManager {#DeviceManager}
-*Defined in [fuchsia.hardware.block.encrypted/devicemanager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-encrypted/devicemanager.fidl#21)*
+*Defined in [fuchsia.hardware.block.encrypted/devicemanager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl#21)*
 
 <p>An interface to the zxcrypt driver, as bound to a single block device with
 a zxcrypt superblock.  zxcrypt devices are encrypted, and before their
@@ -121,7 +121,7 @@ Returns other errors if operations on the underlying block device return errors.
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-encrypted/devicemanager.fidl#12">MAX_KEY_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.encrypted/devicemanager.fidl#12">MAX_KEY_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
