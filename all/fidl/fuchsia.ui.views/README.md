@@ -162,7 +162,7 @@ with an error.</p>
 </table>
 
 ### ViewRef {#ViewRef}
-*Defined in [fuchsia.ui.views/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view.fidl#120)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#28)*
 
 <p>A ViewRef is a handle to a kernel object which identifies a unique View
 across the system. Two ViewRefs to the same View have the same KOID.</p>
@@ -194,7 +194,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 </table>
 
 ### ViewRefControl {#ViewRefControl}
-*Defined in [fuchsia.ui.views/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view.fidl#138)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#46)*
 
 <p>A ViewRefControl is the peer to a ViewRef. Their <code>reference</code>s are linked.</p>
 <p>Like ViewRef, a ViewRefControl is a typed handle to an eventpair.  Unlike

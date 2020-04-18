@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SkipBlock {#SkipBlock}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#46)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#46)*
 
 
 ### GetPartitionInfo {#GetPartitionInfo}
@@ -139,7 +139,7 @@ and rewritten if applicable.</p>
 ## **STRUCTS**
 
 ### PartitionInfo {#PartitionInfo}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#12)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#12)*
 
 
 
@@ -172,7 +172,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### ReadWriteOperation {#ReadWriteOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#21)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#21)*
 
 
 
@@ -213,7 +213,7 @@ and rewritten if applicable.</p>
 </table>
 
 ### WriteBytesOperation {#WriteBytesOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#32)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#32)*
 
 
 
@@ -269,7 +269,7 @@ Must be flash page aligned.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-skipblock/skip-block.fidl#10">GUID_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#10">GUID_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>

@@ -94,15 +94,14 @@ callers might want to block on it before changing the view.</p>
         </tr></table>
 
 ## ComponentDataRegister {#ComponentDataRegister}
-*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#20)*
+*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#19)*
 
 <p>Registers data useful to attach in feedback reports (crash, user feedback or bug reports).</p>
-<p>This can be used by components to augment the data attached to feedback reports. This is
-useful for component-specific data in certain products that is not exposed to the rest of the
-system and that the Feedback service already fetches.</p>
-<p>The epitaph ZX_ERR_INVALID_ARGS indicates that the client is attempting to update platform
-data that are attached by default in feedback reports. The client should use a different
-namespace or data keys.</p>
+<p>This can be used by components to augment the data attached to all feedback reports. By default
+the Feedback service attaches data exposed to the platform. This protocol is  useful for data
+known by certain components in certain products, but that is not exposed to the platform.</p>
+<p>The epitaph ZX_ERR_INVALID_ARGS indicates that the client is sending invalid requests. See
+below for each request why they might be invalid.</p>
 <p>The epitaph ZX_ERR_NO_RESOURCES indicates that the server can no longer store additional
 component data and will not service new connections.</p>
 
@@ -115,26 +114,26 @@ update the value, otherwise insert the annotation with that key under that names
 <p>For instance, assuming these are the data already held by the server (from previous calls
 to Upsert()):
 {
-&quot;chromium&quot;: { # namespace
+&quot;bar&quot;: { # namespace
 &quot;channel&quot;: &quot;stable&quot;,
 },
-&quot;build&quot;: { # namespace
+&quot;foo&quot;: { # namespace
 &quot;version&quot;: &quot;0.2&quot;,
 },
 }</p>
 <p>then Upsert({
-&quot;namespace&quot;: &quot;chromium&quot;,
+&quot;namespace&quot;: &quot;bar&quot;,
 &quot;annotations&quot;: [
 &quot;version&quot;: &quot;1.2.3.45&quot;,
 &quot;channel&quot;: &quot;beta&quot;,
 ]
 }) would result in the server now holding:
 {
-&quot;chromium&quot;: { # namespace
+&quot;bar&quot;: { # namespace
 &quot;channel&quot;: &quot;beta&quot;, # updated
 &quot;version&quot;: &quot;1.2.3.45&quot; # inserted
 },
-&quot;build&quot;: { # namespace
+&quot;foo&quot;: { # namespace
 &quot;version&quot;: &quot;0.2&quot;, # untouched
 },
 }</p>
@@ -539,9 +538,9 @@ could be a ZIP archive bundling a vector of Attachment objects.</p>
 ### ComponentData {#ComponentData}
 
 
-*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#64)*
+*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#63)*
 
-<p>Component-specific data to attach to feedback reports.</p>
+<p>Data known to a component, but not exposed to the platform, to attach to feedback reports.</p>
 
 
 <table>
@@ -552,13 +551,22 @@ could be a ZIP archive bundling a vector of Attachment objects.</p>
             <td>
                 <code>string[32]</code>
             </td>
-            <td><p>The top-level namespace associated with the data, e.g., &quot;chromium&quot; or &quot;build&quot;:</p>
+            <td><p>The top-level namespace associated with the data:</p>
 <ul>
-<li>intended to group related data together and reduce key collisions across namespaces</li>
-<li>prefixed to every data key passed within that namespace</li>
+<li>Is intended to group related data together and reduce data key collisions across
+namespaces.</li>
+<li>May be shared by multiple clients, e.g., there could be multiple clients within the same
+component or across components that want to expose related data and they would all use
+the same namespace.</li>
+<li>Will be prefixed to every data key passed within that namespace in all feedback reports,
+e.g., the annotation &quot;version&quot; would appear as &quot;foo.version&quot; in all feedback reports if
+the namespace is &quot;foo&quot;.</li>
+<li>Must match [a-z-]+, i.e. only lowercase letters and hyphens or this will result in a
+ZX_ERR_INVALID_ARGS epitaph.</li>
+<li>Must not match a reserved namespace used internally for platform data, e.g., &quot;build&quot;, or
+this will result in a ZX_ERR_INVALID_ARGS epitaph. The list of reserved namespaces is
+internal and subject to change for now.</li>
 </ul>
-<p>Multiple clients may share the same namespace, e.g., there could be multiple Chromium
-components that want to expose Chromium-related data and they would all use &quot;chromium&quot;.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -567,8 +575,14 @@ components that want to expose Chromium-related data and they would all use &quo
                 <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[16]</code>
             </td>
             <td><p>A vector of key-value string pairs, e.g., <code>&lt;&quot;version&quot;, &quot;1.2.3.45&quot;&gt;</code>.</p>
-<p>Keys should be unique as only the latest value for a given key in the vector will be
-considered.</p>
+<p>Keys:</p>
+<ul>
+<li>Should be unique as only the latest value for a given key in the vector will be
+considered.</li>
+<li>Must match [a-z-.]+, i.e. only lowercase letters, hyphens and periods. Use periods for
+sub-namespacing, e.g., &quot;build.label&quot; and &quot;build.type&quot;, so that related annotations are
+grouped together (here related to &quot;build&quot;) when sorted lexicographically.</li>
+</ul>
 </td>
         </tr></table>
 
@@ -736,7 +750,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NAMESPACE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#60">MAX_NAMESPACE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#59">MAX_NAMESPACE_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -744,7 +758,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_NAMESPACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#61">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#60">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
             <td>
                     <code>16</code>
                 </td>
