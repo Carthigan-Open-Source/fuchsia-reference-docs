@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#31)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#31)*
 
 <p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
 
@@ -22,7 +22,7 @@
 
 
 ## Harness {#Harness}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#45)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#45)*
 
 <p>Launches a test that implements the <code>fuchsia.test.Suite</code> protocol
 (either directly or via a runner adapter). The test must be a
@@ -75,7 +75,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ## **STRUCTS**
 
 ### Harness_LaunchSuite_Response {#Harness_LaunchSuite_Response}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#47)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#47)*
 
 
 
@@ -90,7 +90,7 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
 ### LaunchError {#LaunchError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#16)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#16)*
 
 <p>Error for <code>LaunchSuite</code> call.</p>
 
@@ -125,7 +125,7 @@ Type: <code>uint32</code>
 ### LaunchOptions {#LaunchOptions}
 
 
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#12)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#12)*
 
 <p>Options to run particular test suite.
 Reserved for future</p>
@@ -140,7 +140,7 @@ Reserved for future</p>
 ## **UNIONS**
 
 ### Harness_LaunchSuite_Result {#Harness_LaunchSuite_Result}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/test_manager/fidl/test_manager.fidl#47)*
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#47)*
 
 
 <table>

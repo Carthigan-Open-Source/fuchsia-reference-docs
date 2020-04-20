@@ -1,8 +1,6 @@
 toc:
 - title: Overview
   path: /reference/fidl/README.md
-- title: fidl.developer.bridge
-  path: /reference/fidl/fidl.developer.bridge
 - title: fidl.examples.echo
   path: /reference/fidl/fidl.examples.echo
 - title: fidl.service.test
@@ -83,6 +81,8 @@ toc:
   path: /reference/fidl/fuchsia.debugdata
 - title: fuchsia.deprecatedtimezone
   path: /reference/fidl/fuchsia.deprecatedtimezone
+- title: fuchsia.developer.bridge
+  path: /reference/fidl/fuchsia.developer.bridge
 - title: fuchsia.developer.remotecontrol
   path: /reference/fidl/fuchsia.developer.remotecontrol
 - title: fuchsia.developer.tiles

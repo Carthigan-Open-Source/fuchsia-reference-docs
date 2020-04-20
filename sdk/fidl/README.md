@@ -8,10 +8,6 @@
 <thead><tr><th>Name</th><th>Description</th></tr></thead>
 <tbody class="list">
 <tr>
-    <td><a href="fidl.developer.bridge/index">fidl.developer.bridge</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.echo/index">fidl.examples.echo</a></td>
     <td></td>
 </tr>
@@ -174,6 +170,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.deprecatedtimezone/index">fuchsia.deprecatedtimezone</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.developer.bridge/index">fuchsia.developer.bridge</a></td>
     <td></td>
 </tr>
 <tr>
