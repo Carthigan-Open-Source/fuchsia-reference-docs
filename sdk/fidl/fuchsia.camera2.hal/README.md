@@ -12,12 +12,10 @@
 which allows setting up a given configuration
 and setting up a stream.</p>
 
-### GetConfigs {#GetConfigs}
+### GetNextConfig {#GetNextConfig}
 
-<p>of a vector of Configs.
-Get an available configurations which the camera driver supports.
-Clients need to keep calling GetConfigs() to get all available configurations.
-Returns |nullptr| if no new configurations are supported.</p>
+<p>Returns the next available configuration which the camera driver supports.
+Returns ZX_ERR_STOP if no new configurations are available.</p>
 
 #### Request
 <table>
@@ -29,9 +27,9 @@ Returns |nullptr| if no new configurations are supported.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>configs</code></td>
+            <td><code>config</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Config'>Config</a>&gt;[256]?</code>
+                <code><a class='link' href='#Config'>Config</a>?</code>
             </td>
         </tr><tr>
             <td><code>status</code></td>
