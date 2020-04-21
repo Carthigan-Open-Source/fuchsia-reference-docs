@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-spi/spi.fidl#12)*
+*Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#12)*
 
 
 ### Transmit {#Transmit}
@@ -113,7 +113,7 @@ buffer.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-spi/spi.fidl#9">MAX_TRANSFER_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#9">MAX_TRANSFER_SIZE</a></td>
             <td>
                     <code>8196</code>
                 </td>
