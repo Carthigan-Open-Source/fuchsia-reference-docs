@@ -1,12 +1,12 @@
 [TOC]
 
-# fidl.developer.bridge
+# fuchsia.developer.bridge
 
 
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
-*Defined in [fidl.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/development-bridge/fidl/daemon.fidl#9)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#9)*
 
 
 ### StartComponent {#StartComponent}

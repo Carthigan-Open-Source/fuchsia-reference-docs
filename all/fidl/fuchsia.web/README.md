@@ -1993,13 +1993,13 @@ per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  
             <td></td>
         </tr></table>
 
-### UrlRequestRewriteAddQuery {#UrlRequestRewriteAddQuery}
+### UrlRequestRewriteAppendToQuery {#UrlRequestRewriteAppendToQuery}
 
 
 *Defined in [fuchsia.web/url_request_rewrite_rules.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/url_request_rewrite_rules.fidl#93)*
 
-<p>Adds the specified <code>query</code> parameters to the query section of the URL, creating a query section
-if none exists.</p>
+<p>Appends <code>query</code> to the URL query. If the URL request already has a query, <code>query</code> will be
+appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will be set to <code>query</code>.</p>
 <ul>
 <li><code>query</code> must be set.</li>
 <li><code>query</code> must be a valid <a href="https://url.spec.whatwg.org/#url-query-string">URL-query string</a>.</li>
@@ -2214,11 +2214,11 @@ if none exists.</p>
             <td><p>Replaces a URL if the original URL ends with a pattern.</p>
 </td>
         </tr><tr>
-            <td><code>add_query</code></td>
+            <td><code>append_to_query</code></td>
             <td>
-                <code><a class='link' href='#UrlRequestRewriteAddQuery'>UrlRequestRewriteAddQuery</a></code>
+                <code><a class='link' href='#UrlRequestRewriteAppendToQuery'>UrlRequestRewriteAppendToQuery</a></code>
             </td>
-            <td><p>Adds to the URL query.</p>
+            <td><p>Appends to the URL query.</p>
 </td>
         </tr></table>
 

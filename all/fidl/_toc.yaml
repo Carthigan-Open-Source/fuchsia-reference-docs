@@ -5,8 +5,6 @@ toc:
   path: /reference/fidl/conformance
 - title: example
   path: /reference/fidl/example
-- title: fidl.developer.bridge
-  path: /reference/fidl/fidl.developer.bridge
 - title: fidl.examples.alignment
   path: /reference/fidl/fidl.examples.alignment
 - title: fidl.examples.bindingstest
@@ -247,6 +245,8 @@ toc:
   path: /reference/fidl/fuchsia.debugdata
 - title: fuchsia.deprecatedtimezone
   path: /reference/fidl/fuchsia.deprecatedtimezone
+- title: fuchsia.developer.bridge
+  path: /reference/fidl/fuchsia.developer.bridge
 - title: fuchsia.developer.remotecontrol
   path: /reference/fidl/fuchsia.developer.remotecontrol
 - title: fuchsia.developer.tiles

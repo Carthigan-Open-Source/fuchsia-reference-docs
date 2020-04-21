@@ -16,10 +16,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.developer.bridge/index">fidl.developer.bridge</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.alignment/index">fidl.examples.alignment</a></td>
     <td></td>
 </tr>
@@ -502,6 +498,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.deprecatedtimezone/index">fuchsia.deprecatedtimezone</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.developer.bridge/index">fuchsia.developer.bridge</a></td>
     <td></td>
 </tr>
 <tr>
