@@ -148,6 +148,59 @@ with an error.</p>
 
 
 
+## ViewRefInstalled {#ViewRefInstalled}
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl#25)*
+
+<p>A method of enabling ViewRef holders to determine if a ViewRef has been
+&quot;installed&quot; in the view tree: the time it is first connected, transitively,
+to the root view.  Typically, after installation, view focus may be
+transferred to that ViewRef.</p>
+<p>Note: It's important to distinguish between a ViewRef's installed status and
+current connected-to-view-tree status.  The former undergoes a state
+change once, from &quot;no&quot; to &quot;yes&quot;.  The latter may change continuously,
+depending on view tree topology.  As such, &quot;installed&quot; cannot imply
+&quot;currently connected to view tree&quot;; even a hypothetical
+&quot;ViewRefConnected&quot; protocol is fundamentally racy.</p>
+
+### Watch {#Watch}
+
+<p>Sets up a callback to fire when the requested |view_ref| is installed.</p>
+<ul>
+<li>If |view_ref| has not already been installed, the |Watch| response
+will fire when it is.</li>
+<li>If |view_ref| has already been installed, the |Watch| response will
+fire immediately.</li>
+<li>If |view_ref| is invalid, or becomes invalid (perhaps because the view
+was destroyed), the |Watch| call returns with an error.  The error is
+not guaranteed to be immediate, but a ViewRef holder can itself
+determine ViewRef validity by listening for ZX_ERR_PEER_CLOSED.</li>
+</ul>
+<p>Flow control: The caller is allowed multiple |Watch| calls on multiple
+ViewRefs. There is at most one response per call back to the client.</p>
+<p>Note: Prior to installation, this |Watch| call is kept alive as long as
+the ViewRef is valid.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='#ViewRef'>ViewRef</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ViewRefInstalled_Watch_Result'>ViewRefInstalled_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -221,6 +274,15 @@ is not created.</p>
         </tr>
 </table>
 
+### ViewRefInstalled_Watch_Response {#ViewRefInstalled_Watch_Response}
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### ViewHolderToken {#ViewHolderToken}
 *Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#14)*
 
@@ -285,6 +347,22 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### ViewRefInstalledError {#ViewRefInstalledError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl#8)*
+
+<p>A collection of error codes related to |ViewRefInstalled|.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID_VIEW_REF</code></td>
+            <td><code>1</code></td>
+            <td><p>The ViewRef being watched is invalid, or has become invalid.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -321,6 +399,25 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ViewRefInstalled_Watch_Result {#ViewRefInstalled_Watch_Result}
+*Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl#41)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ViewRefInstalled_Watch_Response'>ViewRefInstalled_Watch_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ViewRefInstalledError'>ViewRefInstalledError</a></code>
             </td>
             <td></td>
         </tr></table>
