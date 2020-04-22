@@ -112,7 +112,7 @@ namespace/environment for Modules.</p>
 ## AgentController {#AgentController}
 *Defined in [fuchsia.modular/agent_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent_controller/agent_controller.fidl#12)*
 
-<p>This interface is used by the caller of ComponentContext::ConnectToAgent() to
+<p>This interface is used by the caller of ComponentContext::DeprecatedConnectToAgent() to
 tell the framework that it is still interested in keeping this Agent running.</p>
 <p>The system counts AgentController connections and terminates this Agent if
 the count goes to zero.</p>
