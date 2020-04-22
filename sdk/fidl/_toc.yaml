@@ -207,22 +207,6 @@ toc:
   path: /reference/fidl/fuchsia.hardware.virtioconsole
 - title: fuchsia.hwinfo
   path: /reference/fidl/fuchsia.hwinfo
-- title: fuchsia.identity.account
-  path: /reference/fidl/fuchsia.identity.account
-- title: fuchsia.identity.authentication
-  path: /reference/fidl/fuchsia.identity.authentication
-- title: fuchsia.identity.external
-  path: /reference/fidl/fuchsia.identity.external
-- title: fuchsia.identity.internal
-  path: /reference/fidl/fuchsia.identity.internal
-- title: fuchsia.identity.keys
-  path: /reference/fidl/fuchsia.identity.keys
-- title: fuchsia.identity.prototype
-  path: /reference/fidl/fuchsia.identity.prototype
-- title: fuchsia.identity.tokens
-  path: /reference/fidl/fuchsia.identity.tokens
-- title: fuchsia.identity.transfer
-  path: /reference/fidl/fuchsia.identity.transfer
 - title: fuchsia.images
   path: /reference/fidl/fuchsia.images
 - title: fuchsia.input
@@ -241,8 +225,6 @@ toc:
   path: /reference/fidl/fuchsia.io2
 - title: fuchsia.kernel
   path: /reference/fidl/fuchsia.kernel
-- title: fuchsia.kms
-  path: /reference/fidl/fuchsia.kms
 - title: fuchsia.ldsvc
   path: /reference/fidl/fuchsia.ldsvc
 - title: fuchsia.legacymetrics
