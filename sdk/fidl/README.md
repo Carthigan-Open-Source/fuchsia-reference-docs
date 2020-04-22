@@ -24,6 +24,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.accessibility.gesture/index">fuchsia.accessibility.gesture</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.accessibility.semantics/index">fuchsia.accessibility.semantics</a></td>
     <td></td>
 </tr>

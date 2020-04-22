@@ -9,6 +9,8 @@ toc:
   path: /reference/fidl/fidl.test.coding
 - title: fidl.test.simple
   path: /reference/fidl/fidl.test.simple
+- title: fuchsia.accessibility.gesture
+  path: /reference/fidl/fuchsia.accessibility.gesture
 - title: fuchsia.accessibility.semantics
   path: /reference/fidl/fuchsia.accessibility.semantics
 - title: fuchsia.auth
