@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#182)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#181)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
@@ -122,7 +122,7 @@ independent from an execution context. However, if one or several execution cont
 running when this method is called, the value of the variable is just a snapshot value (it
 may be modified later by the running code).</p>
 <p>The return value is a set of nodes; the node ids are assumed to be their index in the
-vector.</p>
+vector + 1 (node id 0 is reserved for null).</p>
 <ul>
 <li><code>name</code> the name of the variable to load.</li>
 </ul>
@@ -407,8 +407,7 @@ There is no negative zero. That means that, for zero, negative should be false.<
             <td>
                 <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
             </td>
-            <td><p>A list of nodes of type ObjectField corresponding to the fields of this object
-object.</p>
+            <td><p>A list of nodes of type ObjectFieldDefinition corresponding to the fields of this object.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -422,7 +421,7 @@ object.</p>
 </table>
 
 ### VariableDefinition {#VariableDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#114)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#113)*
 
 <p>Defines a variable.</p>
 
@@ -464,7 +463,7 @@ object.</p>
 </table>
 
 ### Addition {#Addition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#126)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#125)*
 
 
 
@@ -497,7 +496,7 @@ object.</p>
 </table>
 
 ### NodeDefinition {#NodeDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#159)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#158)*
 
 <p>Defines a node which has to be inserted in the AST. The node will stay pending until it is used
 by another node.</p>
@@ -714,7 +713,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Node {#Node}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#136)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#135)*
 
 <p>Defines a node (expression, instruction, ...).</p>
 

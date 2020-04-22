@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InjectorRegistry {#InjectorRegistry}
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#52)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#61)*
 
 <p>A coordination mechanism to clearly define the <em>injecting</em> of pointer events
 into the scene (injection policy, injection context, etc), for <em>dispatching</em>
@@ -19,32 +19,40 @@ difference between a real user and an injector.
 gains access to a sensitive context will operate in that scope.
 (3) The injected events may be arbitrary. An injector can inject whatever
 it wants to the clients it can reach.</p>
-<p>This protocol sets up the defined context for an |Injector|, and places it
-on a target. These parameters are set up in the |InjectorConfig|. An
-|Injector| may <em>inject</em> pointer events on the specified target in the scene,
-but the <em>dispatch</em> of pointer events to UI clients will depend on the
+<p>This protocol sets up the defined context for an |Injector|, and directs the
+|Injector| at a target. These parameters are set up in the |InjectorConfig|.
+An |Injector| may <em>inject</em> pointer events on the specified target in the
+scene, but the <em>dispatch</em> of pointer events to UI clients will depend on the
 dispatch policy and the scene topology.</p>
 <p>An |Injector| operates within a defined context; it serves two purposes:
 (1) Scoping. It confirms the |Injector|'s ability to inject pointer events
 on the specified target.
 (2) Coordinate System. It provides the reference coordinate space to
 interpret injected pointer events.</p>
-<p>An |Injector| is placed on the specified target in the scene, and it is
-afforded some guarantees against snooping and interference from UI clients
-outside the target's view tree (&quot;non-target clients&quot;).  Non-target clients
-never have injected events dispatched to them: an |Injector| preserves
-<em>confidentiality</em> for target clients.  Non-target clients never block
-injected events from reaching the target on injection, or from reaching
-target clients on dispatch: an |Injector| preserves <em>integrity</em> and
-<em>availability</em> for target clients.</p>
+<p>Guarantees. An |Injector| is directed at a specified target in the scene,
+and such a target is afforded some guarantees against snooping and
+interference from UI clients outside the target's view tree (&quot;non-target
+clients&quot;).  Non-target clients never have injected events dispatched to
+them: an |Injector| preserves <em>confidentiality</em> for target clients.
+Non-target clients never block injected events from reaching the target on
+injection, or from reaching target clients on dispatch: an |Injector|
+preserves <em>integrity</em> and <em>availability</em> for target clients.  However, the
+|Injector| itself is subject to disruption by ancestor views of the target
+(see connectivity invariant, below).</p>
 <p>Note. This protocol, and its policies, are <em>not</em> a sufficient guard against
 UI redress attacks! The confidentiality, integrity, and availability
 guarantees apply only with respect to non-target clients. Within a
 target, UI redress attacks can still happen, between target clients.</p>
+<p>Connectivity invariant.  An |Injector| operates in a stable view tree that
+is connected to the root view.  When either the target, or both context and
+target, are disconnected from the view tree by a UI client, the |Injector|
+channel is closed.  If an event stream was in flight, the server dispatches
+a final CANCEL event following channel closure; this CANCEL event is then
+propagated according to dispatch policy.</p>
 
 ### Register {#Register}
 
-<p>Sets up a defined context for an |Injector|, and places it on a target.
+<p>Sets up a defined context for an |Injector|, and directs it at a target.
 These parameters are specified in an |InjectorConfig|.</p>
 <p>If |config| is invalid (e.g., missing important data), the |injector|
 request will be denied (i.e., the channel will be closed).</p>
@@ -73,17 +81,17 @@ call, and (2) the |injector| is connected.</p>
     </table>
 
 ## Injector {#Injector}
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#70)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#79)*
 
-<p>The channel for injecting pointer events on a target.
+<p>The channel for injecting pointer events into a target.
 The associated |InjectorConfig| applies to injected pointer events.</p>
-<p>An |Injector| may <em>inject</em> pointer events on a target in the scene, but the
-<em>dispatch</em> of pointer events to UI clients will depend on the dispatch
-policy and the scene topology.</p>
+<p>An |Injector| may <em>inject</em> pointer events into a target in the scene, but
+the <em>dispatch</em> of pointer events to UI clients within that target's view
+tree will depend on the dispatch policy and the scene topology.</p>
 
 ### Inject {#Inject}
 
-<p>Injects events on a target.</p>
+<p>Injects events into a target.</p>
 <p>Batching: The caller is expected to batch-inject all events that share the
 same timestamp (e.g., multiple finger samples). There may be multiple such
 batches per injection call.</p>
@@ -118,7 +126,7 @@ returns.  Non-compliance results in channel closure.</p>
 ### DispatchPolicy {#DispatchPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#153)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#168)*
 
 <p>A specification of the UI clients that may have injected events dispatched
 to them in an |InjectorTarget|. One is specified in |InjectorConfig|.</p>
@@ -157,7 +165,7 @@ Note: The client may be told that it owns exclusive dispatch.</p>
             <td><p>A single client may latch onto a pointer stream, where:</p>
 <ul>
 <li>the pointer stream starts in the clip region of |InjectorTarget|,</li>
-<li>the latch attempt is on the DOWN phase of the pointer stream,</li>
+<li>the latch attempt is on the ADD phase of the pointer stream,</li>
 <li>the latch attempt hits one or more surfaces owned by a client,</li>
 <li>one of those surfaces is top-most (in Z or paint order) in the view
 tree rooted at |InjectorTarget|, and</li>
@@ -172,7 +180,7 @@ surface in any sub-view of |InjectorTarget|.</p>
             <td><p>Multiple clients may latch onto a pointer stream, where:</p>
 <ul>
 <li>the pointer stream starts in the clip region of |InjectorTarget|,</li>
-<li>the latch attempt is on the DOWN phase of the pointer stream,</li>
+<li>the latch attempt is on the ADD phase of the pointer stream,</li>
 <li>the latch attempt hits one or more surfaces owned by multiple clients,</li>
 <li>each client is a sub-view of the |InjectorTarget| (inclusive).</li>
 </ul>
@@ -190,7 +198,7 @@ surface in any sub-view of |InjectorTarget|.</p>
 ### InjectorConfig {#InjectorConfig}
 
 
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#84)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#93)*
 
 <p>A specification for an |Injector|.</p>
 
@@ -212,6 +220,8 @@ surface in any sub-view of |InjectorTarget|.</p>
                 <code><a class='link' href='#InjectorContext'>InjectorContext</a></code>
             </td>
             <td><p>The scope and coordinate system of the injector.</p>
+<p>Note: To avoid circular injection scenarios, |context| must be a
+strict ancestor of |target|.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -220,6 +230,8 @@ surface in any sub-view of |InjectorTarget|.</p>
                 <code><a class='link' href='#InjectorTarget'>InjectorTarget</a></code>
             </td>
             <td><p>The region where dispatch is attempted for injected events.</p>
+<p>Note: To avoid circular injection scenarios, |target| must be a strict
+descendant of |context|.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -238,7 +250,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 ### DeviceConfig {#DeviceConfig}
 
 
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#104)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#119)*
 
 <p>A specification of the pointer device.</p>
 
@@ -266,7 +278,7 @@ as surface occlusion by clients inside and outside of |target|.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#192)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#207)*
 
 <p>A description of each sampled data point for a pointer device.</p>
 
@@ -337,7 +349,7 @@ component boundaries or abstraction layers.</p>
 ## **UNIONS**
 
 ### InjectorContext {#InjectorContext}
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#121)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#136)*
 
 <p>The region from which injection is attempted for injected events.  As the
 context, it serves two purposes:
@@ -364,7 +376,7 @@ the target's coordinate system).</p>
         </tr></table>
 
 ### InjectorTarget {#InjectorTarget}
-*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#130)*
+*Defined in [fuchsia.ui.pointerflow/inject.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerflow/inject.fidl#145)*
 
 <p>The region in which dispatch is attempted for injected events.
 The particular dispatch policy is specified in |InjectorConfig|.</p>

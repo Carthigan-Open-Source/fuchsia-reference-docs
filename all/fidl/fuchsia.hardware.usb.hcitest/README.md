@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-hcitest/usb-hci.test.fidl#17)*
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl#17)*
 
 
 ### Run {#Run}
@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### Device_Run_Response {#Device_Run_Response}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-hcitest/usb-hci.test.fidl#19)*
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl#19)*
 
 
 
@@ -50,7 +50,7 @@
 </table>
 
 ### TestResults {#TestResults}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-hcitest/usb-hci.test.fidl#9)*
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl#9)*
 
 
 
@@ -102,7 +102,7 @@
 ## **UNIONS**
 
 ### Device_Run_Result {#Device_Run_Result}
-*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-hcitest/usb-hci.test.fidl#19)*
+*Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl#19)*
 
 
 <table>

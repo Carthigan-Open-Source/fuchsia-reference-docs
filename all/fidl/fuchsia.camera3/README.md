@@ -374,6 +374,28 @@ callbacks received after receiving this callback apply to the newly negotiated c
             </td>
         </tr></table>
 
+### WatchOrientation {#WatchOrientation}
+
+<p>Returns the orientation if it has changed from a previously returned value, or is called by
+a client for the first time. Frame callbacks received after receiving this callback reflect
+the new orientation.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>orientation</code></td>
+            <td>
+                <code><a class='link' href='#Orientation'>Orientation</a></code>
+            </td>
+        </tr></table>
+
 ### GetNextFrame {#GetNextFrame}
 
 <p>Request the next available frame for this stream. Returns when the stream has completed
@@ -438,7 +460,7 @@ operations to different coordinated clients.</p>
 </table>
 
 ### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#65)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#70)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -484,7 +506,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#85)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#90)*
 
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -511,7 +533,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#94)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#99)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -545,6 +567,61 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 
+
+## **ENUMS**
+
+### Orientation {#Orientation}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#113)*
+
+<p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
+the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
+illustrating the orientation of the stream's encoded data.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UP</code></td>
+            <td><code>1</code></td>
+            <td><p>⮬: The content is already in the correct orientation.</p>
+</td>
+        </tr><tr>
+            <td><code>DOWN</code></td>
+            <td><code>2</code></td>
+            <td><p>⮯: The content must be rotated 180 degrees to appear correct.</p>
+</td>
+        </tr><tr>
+            <td><code>LEFT</code></td>
+            <td><code>3</code></td>
+            <td><p>⮫: The content must be rotated 90 degrees left (counter-clockwise) to appear correct.</p>
+</td>
+        </tr><tr>
+            <td><code>RIGHT</code></td>
+            <td><code>4</code></td>
+            <td><p>⮨: The content must be rotated 90 degrees right (clockwise) to appear correct.</p>
+</td>
+        </tr><tr>
+            <td><code>UP_FLIPPED</code></td>
+            <td><code>5</code></td>
+            <td><p>⮭: The content must be flipped horizontally to appear correct.</p>
+</td>
+        </tr><tr>
+            <td><code>DOWN_FLIPPED</code></td>
+            <td><code>6</code></td>
+            <td><p>⮮: The content must be flipped horizontally then rotated 180 degrees to appear correct.</p>
+</td>
+        </tr><tr>
+            <td><code>LEFT_FLIPPED</code></td>
+            <td><code>7</code></td>
+            <td><p>⮪: The content must be flipped horizontally then rotated 90 degrees left (counter-clockwise) to appear correct.</p>
+</td>
+        </tr><tr>
+            <td><code>RIGHT_FLIPPED</code></td>
+            <td><code>8</code></td>
+            <td><p>⮩: The content must be flipped horizontally then rotated 90 degrees right (clockwise) to appear correct.</p>
+</td>
+        </tr></table>
 
 
 

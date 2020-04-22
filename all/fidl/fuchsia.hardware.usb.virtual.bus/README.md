@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-virtual-bus/usb-virtual-bus.fidl#10)*
+*Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl#10)*
 
 
 ### Enable {#Enable}

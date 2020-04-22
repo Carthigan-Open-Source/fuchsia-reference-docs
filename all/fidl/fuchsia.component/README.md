@@ -62,7 +62,7 @@ performing the operation.</p>
         </tr><tr>
             <td><code>RESOURCE_UNAVAILABLE</code></td>
             <td><code>9</code></td>
-            <td><p>There was insufficient resources to perform the operation.</p>
+            <td><p>There were insufficient resources to perform the operation.</p>
 </td>
         </tr><tr>
             <td><code>INSTANCE_DIED</code></td>
