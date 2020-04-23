@@ -117,8 +117,26 @@ received over the socket.</p>
 
 
 
+### ConnectStructured {#ConnectStructured}
+
+<p>Send this socket to be drained, using the structured logs format.</p>
+<p>See //docs/development/logs/encodings.md for what is expected to be recieved over the
+socket.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#100)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#107)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
@@ -163,7 +181,7 @@ received over the socket.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#107)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#114)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -436,7 +454,7 @@ Type: <code>int8</code>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#96">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#103">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
