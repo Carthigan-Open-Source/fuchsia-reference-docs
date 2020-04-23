@@ -824,6 +824,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.ultrasound/index">fuchsia.ultrasound</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.update/index">fuchsia.update</a></td>
     <td></td>
 </tr>
