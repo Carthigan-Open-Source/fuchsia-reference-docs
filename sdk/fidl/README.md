@@ -900,6 +900,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.product.deprecatedconfiguration/index">fuchsia.wlan.product.deprecatedconfiguration</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.service/index">fuchsia.wlan.service</a></td>
     <td></td>
 </tr>
