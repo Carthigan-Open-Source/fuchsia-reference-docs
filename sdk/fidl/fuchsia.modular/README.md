@@ -217,14 +217,8 @@ user database).</p>
 
 ### AddUser {#AddUser}
 
-<p>Adds information of a user that can be used to authenticate her/him to this
-device. Once successfully added, the user can login to the same device via
-Login().</p>
-<p><code>identity_provider</code> is the identity provider to use for identification.</p>
-<p><code>device_name</code> is what the user wants to name the device. If null or empty
-the device's current hostname will be used.</p>
-<p><code>account</code> is NULL if there was an error during identification and
-<code>error_code</code> is set.</p>
+<p>DEPRECATED: This method is not supported. Calling it will always return
+an error.</p>
 
 #### Request
 <table>
@@ -254,8 +248,7 @@ the device's current hostname will be used.</p>
 
 ### RemoveUser {#RemoveUser}
 
-<p>Removes information of a user from the local user database.</p>
-<p><code>account_id</code> is received from either AddUser() or PreviousUsers().</p>
+<p>DEPRECATED: This method is not supported. Calling it will have no effect.</p>
 
 #### Request
 <table>
@@ -280,9 +273,7 @@ the device's current hostname will be used.</p>
 
 ### Login {#Login}
 
-<p>Uses the credentials provided in AddUser() to start a user session. This
-would mean syncing with the user's ledger instance and displaying a user
-shell with all of the user's stories.</p>
+<p>DEPRECATED: For transitional purposes only.</p>
 
 #### Request
 <table>
@@ -312,9 +303,28 @@ shell with all of the user's stories.</p>
 
 
 
+### Login3 {#Login3}
+
+<p>Starts a new user session, either using a random ephemeral account or
+the only persistent account on the current device, creating this
+persistent account if necessary.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>is_ephemeral_account</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
 ### PreviousUsers {#PreviousUsers}
 
-<p>List of all users who have authenticated to this device in the past.</p>
+<p>DEPRECATED: This method is not supported. If called it will always
+return an empty vector.</p>
 
 #### Request
 <table>
@@ -2091,9 +2101,9 @@ This will be called before the story is stopped.</p>
 </table>
 
 ### UserLoginParams {#UserLoginParams}
-*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#48)*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#45)*
 
-<p>Used to specify arguments to log into a user session.</p>
+<p>DEPRECATED, for backwards compatibility only</p>
 
 
 <table>
@@ -2110,7 +2120,7 @@ can be NULL which means logging-in using incognito mode.</p>
 </table>
 
 ### UserLoginParams2 {#UserLoginParams2}
-*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#55)*
+*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#52)*
 
 <p>DEPRECATED, for backwards compatibility only</p>
 
