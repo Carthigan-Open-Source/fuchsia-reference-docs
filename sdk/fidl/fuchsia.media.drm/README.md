@@ -609,6 +609,33 @@ usable without it. This does not impact any factory provisioning.</p>
 *Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#13)*
 
 
+### GetProperties {#GetProperties}
+
+<p>Get various static properties of the <code>KeySystem</code> implementation.</p>
+<p>The properties include the capabilities and requirements of the
+<code>KeySystem</code>, such as whether the implementation is hardware-based or
+whether it requires client-provided data stores to operate.</p>
+<ul>
+<li>response <code>properties</code> the properties of the <code>KeySystem</code>
+implementation.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#KeySystemProperties'>KeySystemProperties</a></code>
+            </td>
+        </tr></table>
+
 ### AddDataStore {#AddDataStore}
 
 <p>Adds a client data store to the <code>KeySystem</code>.</p>
@@ -714,7 +741,7 @@ the server should close the <code>cdm</code>.</p>
 
 
 ## ClearKey {#ClearKey}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#94)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#105)*
 
 <p>A service hub providing access to the ClearKey key system. This key system
 is defined by the <a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>. It uses plain-text
@@ -723,6 +750,33 @@ keys to decrypt the source.</p>
 <code>ContentDecryptionModule</code>s will remain active.</p>
 <p><a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>:
 https://www.w3.org/TR/encrypted-media</p>
+
+### GetProperties {#GetProperties}
+
+<p>Get various static properties of the <code>KeySystem</code> implementation.</p>
+<p>The properties include the capabilities and requirements of the
+<code>KeySystem</code>, such as whether the implementation is hardware-based or
+whether it requires client-provided data stores to operate.</p>
+<ul>
+<li>response <code>properties</code> the properties of the <code>KeySystem</code>
+implementation.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#KeySystemProperties'>KeySystemProperties</a></code>
+            </td>
+        </tr></table>
 
 ### AddDataStore {#AddDataStore}
 
@@ -849,11 +903,38 @@ the server should close the <code>cdm</code>.</p>
 
 
 ## Widevine {#Widevine}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#111)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#122)*
 
 <p>A service hub providing access to the Widevine key system.</p>
 <p>If the client closes the <code>Widevine</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
+
+### GetProperties {#GetProperties}
+
+<p>Get various static properties of the <code>KeySystem</code> implementation.</p>
+<p>The properties include the capabilities and requirements of the
+<code>KeySystem</code>, such as whether the implementation is hardware-based or
+whether it requires client-provided data stores to operate.</p>
+<ul>
+<li>response <code>properties</code> the properties of the <code>KeySystem</code>
+implementation.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#KeySystemProperties'>KeySystemProperties</a></code>
+            </td>
+        </tr></table>
 
 ### AddDataStore {#AddDataStore}
 
@@ -1003,11 +1084,38 @@ state, but will not share active sessions.</p>
 
 
 ## PlayReady {#PlayReady}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#141)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#152)*
 
 <p>A service hub providing access to the PlayReady key system.</p>
 <p>If the client closes the <code>PlayReady</code> channel, derived
 <code>ContentDecryptionModule</code>s will remain active.</p>
+
+### GetProperties {#GetProperties}
+
+<p>Get various static properties of the <code>KeySystem</code> implementation.</p>
+<p>The properties include the capabilities and requirements of the
+<code>KeySystem</code>, such as whether the implementation is hardware-based or
+whether it requires client-provided data stores to operate.</p>
+<ul>
+<li>response <code>properties</code> the properties of the <code>KeySystem</code>
+implementation.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#KeySystemProperties'>KeySystemProperties</a></code>
+            </td>
+        </tr></table>
 
 ### AddDataStore {#AddDataStore}
 
@@ -1308,7 +1416,7 @@ ZX_RIGHT_TRANSFER</p>
 </table>
 
 ### KeySystem_AddDataStore_Response {#KeySystem_AddDataStore_Response}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#30)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#41)*
 
 
 
@@ -1472,6 +1580,28 @@ may be usable for decryption with lower quality content.</p>
 </td>
         </tr></table>
 
+### Requirement {#Requirement}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media.drm/properties.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/properties.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NOT_SUPPORTED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>OPTIONAL</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>REQUIRED</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 ### ProvisioningStatus {#ProvisioningStatus}
 Type: <code>uint32</code>
 
@@ -1547,10 +1677,67 @@ to secure buffers.</p>
             <td></td>
         </tr></table>
 
+### KeySystemProperties {#KeySystemProperties}
+
+
+*Defined in [fuchsia.media.drm/properties.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/properties.fidl#22)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>features</code></td>
+            <td>
+                <code><a class='link' href='#Features'>Features</a></code>
+            </td>
+            <td><p>Various flags indicating supported features of the <a class='link' href='#KeySystem'>KeySystem</a>. This
+field is required.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>data_store_requirement</code></td>
+            <td>
+                <code><a class='link' href='#Requirement'>Requirement</a></code>
+            </td>
+            <td><p>Indicates the data store requirements of the <a class='link' href='#KeySystem'>KeySystem</a>.</p>
+<p>See <a class='link' href='#KeySystem.ContentDecryptionModule2'>KeySystem.ContentDecryptionModule2</a> for implications of different
+values. This field is required.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>license_session_types</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LicenseSessionType'>LicenseSessionType</a>&gt;</code>
+            </td>
+            <td><p>Indicates the supported license session types. This field is required
+and the list must not be empty.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>init_data_types</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>Indicates the supported init data types. This field is required and the
+list must not be empty.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>encryption_schemes</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>Indicates the supported encryption schemes. This field is required and
+the list must not be empty.</p>
+</td>
+        </tr></table>
+
 ### DataStoreParams {#DataStoreParams}
 
 
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#66)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#77)*
 
 
 
@@ -1687,7 +1874,7 @@ optional.</p>
         </tr></table>
 
 ### KeySystem_AddDataStore_Result {#KeySystem_AddDataStore_Result}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#30)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#41)*
 
 
 <table>
@@ -1706,6 +1893,27 @@ optional.</p>
         </tr></table>
 
 
+
+## **BITS**
+
+### Features {#Features}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>HARDWARE_CRYPTO</td>
+            <td>1</td>
+            <td><p>All key management and crypto operations are performed in a hardware
+based trusted execution environment. If not set, a software
+implementation is used.</p>
+</td>
+        </tr><tr>
+            <td>SECURE_OUTPUT</td>
+            <td>2</td>
+            <td><p>Decrypted data can be written to hardware secure buffers.</p>
+</td>
+        </tr></table>
 
 
 
