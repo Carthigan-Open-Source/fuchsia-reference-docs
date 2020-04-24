@@ -329,6 +329,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.i2c/index">fuchsia.hardware.i2c</a></td>
     <td></td>
 </tr>

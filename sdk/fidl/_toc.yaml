@@ -159,6 +159,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
+- title: fuchsia.hardware.gpio
+  path: /reference/fidl/fuchsia.hardware.gpio
 - title: fuchsia.hardware.i2c
   path: /reference/fidl/fuchsia.hardware.i2c
 - title: fuchsia.hardware.input

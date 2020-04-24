@@ -13,8 +13,28 @@
 
 <p>Creates a new <code>fuchsia.media.AudioCapturer</code> that is capable of capturing audio in
 the ultrasonic frequency range.</p>
+<p>The capturer will be suitible for capturing audio at ultrasound frequencies. The
+channelization and sample rate of the capturer will be fixed to whatever the underlying
+device is configured for. The <code>fuchsia.media.AudioSampleFormat</code> will be <code>FLOAT</code>.</p>
 <p>See <code>fuchsia.media.AudioCore</code> for more information on the operation of a
-<code>fuchsia.media.AudioCapturer</code>.</p>
+<code>fuchsia.media.AudioCapturer</code>, with the following differences:</p>
+<ul>
+<li>
+<p><code>SetUsage</code> is disallowed. Ultrasound capturers do not have an associated
+<code>fuchsia.media.AudioCaptureUsage</code>.</p>
+</li>
+<li>
+<p><code>BindGainControl</code> is disallowed. Ultrasound capturers will always have unity gain.</p>
+</li>
+<li>
+<p><code>SetPcmStreamType</code> is disallowed. The stream type of an ultrasound capturer is not
+configurable, but instead returned from <code>CreateCapturer</code>.</p>
+</li>
+<li>
+<p><code>SetReferenceClock</code> is disallowed. The reference clock of an ultrasound capturer is not
+configurable, but instead returned from <code>CreateCapturer</code>.</p>
+</li>
+</ul>
 
 #### Request
 <table>
@@ -46,8 +66,28 @@ the ultrasonic frequency range.</p>
 
 <p>Creates a new <code>fuchsia.media.AudioRenderer</code> that is capable of producing audio in
 the ultrasonic frequency range.</p>
+<p>The renderer will be suitible for producing audio at ultrasound frequencies. The
+channelization and sample rate of the renderer will be fixed to whatever the underlying
+device is configured for. The <code>fuchsia.media.AudioSampleFormat</code> will be <code>FLOAT</code>.</p>
 <p>See <code>fuchsia.media.AudioCore</code> for more information on the operation of a
-<code>fuchsia.media.AudioRenderer</code>.</p>
+<code>fuchsia.media.AudioRenderer</code>, with the following differences:</p>
+<ul>
+<li>
+<p><code>SetUsage</code> is disallowed. Ultrasound renderers do not have an associated
+<code>fuchsia.media.AudioRenderUsage</code>.</p>
+</li>
+<li>
+<p><code>BindGainControl</code> is disallowed. Ultrasound renderers will always have unity gain.</p>
+</li>
+<li>
+<p><code>SetPcmStreamType</code> is disallowed. The stream type of an ultrasound renderer is not
+configurable, but instead returned from <code>CreateRenderer</code>.</p>
+</li>
+<li>
+<p><code>SetReferenceClock</code> is disallowed. The reference clock of an ultrasound renderer is not
+configurable, but instead returned from <code>CreateRenderer</code>.</p>
+</li>
+</ul>
 
 #### Request
 <table>
