@@ -522,7 +522,9 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 ### SetPlaybackRate {#SetPlaybackRate}
 
-<p>Sets the playback rate of the media. This will not change the playback mode.</p>
+<p>Sets the playback rate of the media. This will not change the playback mode. If this method
+is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -538,13 +540,13 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 ### SetRepeatMode {#SetRepeatMode}
 
-<p>Sets repeat mode to any of the supported repeat modes. If this method is called with a
-<code>repeat_mode</code> value of <code>OFF</code>, the repeat mode is changed to <code>OFF</code> if it's not already off.
-If this method is called with a <code>repeat_mode</code> value of <code>GROUP</code>, and group repeat is not
-supported as indicated by the absence of the <code>REPEAT_GROUPS</code> flag in <code>PlayerCapabilities</code>,
-this method does nothing. If this method is called with a <code>repeat_mode</code> value of <code>SINGLE</code>,
-and single repeat is not supported as indicated by the absence of the <code>REPEAT_SINGLE</code> flag
-in <code>PlayerCapabilities</code>, this method does nothing.</p>
+<p>Sets repeat mode to any of the supported repeat modes.
+Whether this method takes effect depends on the <code>PlayerCapabilities</code> and <code>repeat_mode</code>:</p>
+<ul>
+<li><a class='link' href='#OFF'>OFF</a> is always supported.</li>
+<li><a class='link' href='#GROUP'>GROUP</a> requires the <code>REPEAT_GROUPS</code> capability, and is otherwise ignored.</li>
+<li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
+</ul>
 
 #### Request
 <table>
@@ -595,7 +597,7 @@ by the service.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#296)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#299)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -709,7 +711,9 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 ### SetPlaybackRate {#SetPlaybackRate}
 
-<p>Sets the playback rate of the media. This will not change the playback mode.</p>
+<p>Sets the playback rate of the media. This will not change the playback mode. If this method
+is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -725,13 +729,13 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 ### SetRepeatMode {#SetRepeatMode}
 
-<p>Sets repeat mode to any of the supported repeat modes. If this method is called with a
-<code>repeat_mode</code> value of <code>OFF</code>, the repeat mode is changed to <code>OFF</code> if it's not already off.
-If this method is called with a <code>repeat_mode</code> value of <code>GROUP</code>, and group repeat is not
-supported as indicated by the absence of the <code>REPEAT_GROUPS</code> flag in <code>PlayerCapabilities</code>,
-this method does nothing. If this method is called with a <code>repeat_mode</code> value of <code>SINGLE</code>,
-and single repeat is not supported as indicated by the absence of the <code>REPEAT_SINGLE</code> flag
-in <code>PlayerCapabilities</code>, this method does nothing.</p>
+<p>Sets repeat mode to any of the supported repeat modes.
+Whether this method takes effect depends on the <code>PlayerCapabilities</code> and <code>repeat_mode</code>:</p>
+<ul>
+<li><a class='link' href='#OFF'>OFF</a> is always supported.</li>
+<li><a class='link' href='#GROUP'>GROUP</a> requires the <code>REPEAT_GROUPS</code> capability, and is otherwise ignored.</li>
+<li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
+</ul>
 
 #### Request
 <table>
@@ -1037,7 +1041,7 @@ Type: <code>uint32</code>
 ### InterruptionBehavior {#InterruptionBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#240)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#243)*
 
 <p>The behavior enforced on the player when it is
 interrupted, such as by an alarm.</p>
@@ -1292,7 +1296,7 @@ be rescinded.</p>
 ### PlayerCapabilities {#PlayerCapabilities}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#228)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#231)*
 
 <p>Describes the capabilities of a player.</p>
 
@@ -1313,7 +1317,7 @@ details.</p>
 ### PlayerInfoDelta {#PlayerInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#253)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#256)*
 
 <p>When emitted, fields that have changed should be set.
 The first emission to a new client should be a snapshot.</p>
@@ -1480,6 +1484,11 @@ Type: <code>uint32</code>
             <td>REPEAT_SINGLE</td>
             <td>2048</td>
             <td><p>If set, the player can repeat single media items.</p>
+</td>
+        </tr><tr>
+            <td>SET_PLAYBACK_RATE</td>
+            <td>4096</td>
+            <td><p>If set, the player can accept playback rate changes.</p>
 </td>
         </tr></table>
 
