@@ -43,6 +43,41 @@ conditions above.</li>
             </td>
         </tr></table>
 
+## DnsServerWatcher {#DnsServerWatcher}
+*Defined in [fuchsia.net.name/server_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/server_watcher.fidl#8)*
+
+<p>Provides a hanging get interface to watch for DNS servers configuration.</p>
+
+### WatchServers {#WatchServers}
+
+<p>Returns a list of DNS servers.</p>
+<p>First call always returns a snapshot of the current list of servers or blocks if an empty
+list would be returned. Subsequent calls will block until the list of servers changes.</p>
+<p>The list of servers changes over time by configuration or network topology changes,
+expiration, etc. Callers must repeatedly call <code>WatchServers</code> and replace any previously
+returned <code>servers</code> with new ones to avoid using stale or expired entries.</p>
+<p>It is invalid to call <code>WatchServers</code> while a previous call is still pending. Doing so will
+cause the <code>DnsServerWatcher</code> channel to be closed.</p>
+<ul>
+<li>response <code>servers</code> The list of servers to use for DNS resolution, in priority order.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>servers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DnsServer'>DnsServer</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -60,9 +95,122 @@ conditions above.</li>
 
 
 
+## **TABLES**
+
+### StaticDnsServerSource {#StaticDnsServerSource}
+
+
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#10)*
+
+<p>Extra information about statically set DNS servers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### DhcpDnsServerSource {#DhcpDnsServerSource}
+
+
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#14)*
+
+<p>Extra information about DNS servers discovered through DHCP.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source_interface</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The interface index over which this server was discovered.</p>
+</td>
+        </tr></table>
+
+### NdpDnsServerSource {#NdpDnsServerSource}
+
+
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#20)*
+
+<p>Extra information about DNS servers discovered through NDP.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source_interface</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The interface index over which this server was discovered.</p>
+</td>
+        </tr></table>
+
+### DnsServer {#DnsServer}
+
+
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#37)*
+
+<p>A DNS server configuration.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a></code>
+            </td>
+            <td><p>The server's address, must be provided.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#DnsServerSource'>DnsServerSource</a></code>
+            </td>
+            <td><p>The configuration source for this server. Defaults to
+<a class='link' href='#DnsServerSource.static_source'>DnsServerSource.static_source</a>.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
+
+### DnsServerSource {#DnsServerSource}
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#26)*
+
+<p>The configuration source for a <a class='link' href='#DnsServer'>DnsServer</a>.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>static_source</code></td>
+            <td>
+                <code><a class='link' href='#StaticDnsServerSource'>StaticDnsServerSource</a></code>
+            </td>
+            <td><p>The server is statically configured through
+<a class='link' href='#LookupAdmin.SetDefaultServers'>LookupAdmin.SetDefaultServers</a>.</p>
+</td>
+        </tr><tr>
+            <td><code>dhcp</code></td>
+            <td>
+                <code><a class='link' href='#DhcpDnsServerSource'>DhcpDnsServerSource</a></code>
+            </td>
+            <td><p>The server was discovered through DHCP.</p>
+</td>
+        </tr><tr>
+            <td><code>ndp</code></td>
+            <td>
+                <code><a class='link' href='#NdpDnsServerSource'>NdpDnsServerSource</a></code>
+            </td>
+            <td><p>The server was discovered through an NDP Router Advertisement.</p>
+</td>
+        </tr></table>
 
 ### LookupAdmin_SetDefaultDnsServers_Result {#LookupAdmin_SetDefaultDnsServers_Result}
 *Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#20)*
