@@ -3,8 +3,6 @@ toc:
   path: /reference/fidl/README.md
 - title: conformance
   path: /reference/fidl/conformance
-- title: example
-  path: /reference/fidl/example
 - title: fidl.examples.alignment
   path: /reference/fidl/fidl.examples.alignment
 - title: fidl.examples.bindingstest
@@ -51,10 +49,6 @@ toc:
   path: /reference/fidl/fidl.examples.types
 - title: fidl.examples.xunion
   path: /reference/fidl/fidl.examples.xunion
-- title: fidl.llcpp.types.test
-  path: /reference/fidl/fidl.llcpp.types.test
-- title: fidl.rust.test.compilation
-  path: /reference/fidl/fidl.rust.test.compilation
 - title: fidl.service.test
   path: /reference/fidl/fidl.service.test
 - title: fidl.test.after
@@ -157,14 +151,12 @@ toc:
   path: /reference/fidl/fidl.test.llcpp.controlflow
 - title: fidl.test.llcpp.dirent
   path: /reference/fidl/fidl.test.llcpp.dirent
-- title: fidl.test.misc
-  path: /reference/fidl/fidl.test.misc
 - title: fidl.test.simple
   path: /reference/fidl/fidl.test.simple
-- title: fidl.test.unionmigration
-  path: /reference/fidl/fidl.test.unionmigration
 - title: fuchsia.accessibility
   path: /reference/fidl/fuchsia.accessibility
+- title: fuchsia.accessibility.gesture
+  path: /reference/fidl/fuchsia.accessibility.gesture
 - title: fuchsia.accessibility.semantics
   path: /reference/fidl/fuchsia.accessibility.semantics
 - title: fuchsia.accessibility.tts
@@ -345,6 +337,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.ftdi
 - title: fuchsia.hardware.goldfish
   path: /reference/fidl/fuchsia.hardware.goldfish
+- title: fuchsia.hardware.gpio
+  path: /reference/fidl/fuchsia.hardware.gpio
 - title: fuchsia.hardware.i2c
   path: /reference/fidl/fuchsia.hardware.i2c
 - title: fuchsia.hardware.input
@@ -777,6 +771,8 @@ toc:
   path: /reference/fidl/fuchsia.wlan.mlme
 - title: fuchsia.wlan.policy
   path: /reference/fidl/fuchsia.wlan.policy
+- title: fuchsia.wlan.product.deprecatedconfiguration
+  path: /reference/fidl/fuchsia.wlan.product.deprecatedconfiguration
 - title: fuchsia.wlan.service
   path: /reference/fidl/fuchsia.wlan.service
 - title: fuchsia.wlan.sme
@@ -787,14 +783,6 @@ toc:
   path: /reference/fidl/fuchsia.wlan.tap
 - title: fuchsia.zircon.benchmarks
   path: /reference/fidl/fuchsia.zircon.benchmarks
-- title: llcpptest.flexible.test
-  path: /reference/fidl/llcpptest.flexible.test
-- title: llcpptest.protocol.test
-  path: /reference/fidl/llcpptest.protocol.test
-- title: llcpptest.transitional.test
-  path: /reference/fidl/llcpptest.transitional.test
-- title: measuretape
-  path: /reference/fidl/measuretape
 - title: test.appmgr.integration
   path: /reference/fidl/test.appmgr.integration
 - title: test.component.mockrunner
@@ -813,8 +801,6 @@ toc:
   path: /reference/fidl/test.inspect.validate
 - title: test.log.stdio
   path: /reference/fidl/test.log.stdio
-- title: test.mixer
-  path: /reference/fidl/test.mixer
 - title: test.modular.agent
   path: /reference/fidl/test.modular.agent
 - title: test.modular.dart
@@ -829,5 +815,5 @@ toc:
   path: /reference/fidl/test.processbuilder
 - title: test.sysmgr
   path: /reference/fidl/test.sysmgr
-- title: transformerintegration.test
-  path: /reference/fidl/transformerintegration.test
+- title: zx
+  path: /reference/fidl/zx

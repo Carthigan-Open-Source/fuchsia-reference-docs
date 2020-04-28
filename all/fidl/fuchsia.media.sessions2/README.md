@@ -406,13 +406,18 @@ a reply when the active session changes.</p>
         </tr></table>
 
 ## PlayerControl {#PlayerControl}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#21)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#25)*
 
-<p>Controls for a media player.</p>
+<p>Controls for a media player. <code>PlayerCapabilities</code> expresses which of the methods in this
+protocol are supported by the player. Because capabilties are dynamic, and a client cannot
+always know what capabilities will be supported when the method call reaches the service,
+calling a method that is not supported is simply ignored. In general, clients should not
+expect methods to work unless the player indicates sustained support.</p>
 
 ### Play {#Play}
 
-<p>Plays media.</p>
+<p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
+flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -423,7 +428,8 @@ a reply when the active session changes.</p>
 
 ### Pause {#Pause}
 
-<p>Pauses playback and retains position in media</p>
+<p>Pauses playback and retains position in media. If this method is not supported as indicated
+by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -447,7 +453,8 @@ a reply when the active session changes.</p>
 
 <p>Seeks to a specific position in media. Implementations are free to
 enter an error state if the position is out of bounds. <code>position</code>
-is an offset from the beginning of the media.</p>
+is an offset from the beginning of the media. If this method is not supported as indicated
+by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -463,7 +470,9 @@ is an offset from the beginning of the media.</p>
 
 ### SkipForward {#SkipForward}
 
-<p>Skips forward in media by the player's default skip amount.</p>
+<p>Skips forward in media by the player's default skip amount. If this method is not supported
+as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
+does nothing.</p>
 
 #### Request
 <table>
@@ -474,7 +483,9 @@ is an offset from the beginning of the media.</p>
 
 ### SkipReverse {#SkipReverse}
 
-<p>Skips in reverse in media by the player's default skip amount.</p>
+<p>Skips in reverse in media by the player's default skip amount. If this method is not
+supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
+this method does nothing.</p>
 
 #### Request
 <table>
@@ -485,7 +496,9 @@ is an offset from the beginning of the media.</p>
 
 ### NextItem {#NextItem}
 
-<p>Changes media to the next item (e.g. next song in playlist).</p>
+<p>Changes media to the next item (e.g. next song in playlist). If this method is not
+supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -496,7 +509,9 @@ is an offset from the beginning of the media.</p>
 
 ### PrevItem {#PrevItem}
 
-<p>Changes media to the previous item.</p>
+<p>Changes media to the previous item. If this method is not
+supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -507,8 +522,9 @@ is an offset from the beginning of the media.</p>
 
 ### SetPlaybackRate {#SetPlaybackRate}
 
-<p>Sets the playback rate of the media. This will not change the
-playback mode.</p>
+<p>Sets the playback rate of the media. This will not change the playback mode. If this method
+is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -524,7 +540,13 @@ playback mode.</p>
 
 ### SetRepeatMode {#SetRepeatMode}
 
-<p>Sets repeat mode to any of the supported repeat modes.</p>
+<p>Sets repeat mode to any of the supported repeat modes.
+Whether this method takes effect depends on the <code>PlayerCapabilities</code> and <code>repeat_mode</code>:</p>
+<ul>
+<li><a class='link' href='#OFF'>OFF</a> is always supported.</li>
+<li><a class='link' href='#GROUP'>GROUP</a> requires the <code>REPEAT_GROUPS</code> capability, and is otherwise ignored.</li>
+<li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
+</ul>
 
 #### Request
 <table>
@@ -540,7 +562,8 @@ playback mode.</p>
 
 ### SetShuffleMode {#SetShuffleMode}
 
-<p>Sets shuffle mode.</p>
+<p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
+<code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -556,7 +579,10 @@ playback mode.</p>
 
 ### BindVolumeControl {#BindVolumeControl}
 
-<p>Binds to the session's volume control for control and notifications.</p>
+<p>Binds to the session's volume control for control and notifications. If this method is not
+supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag in
+<code>PlayerCapabilities</code>, the channel handle passed as <code>volume_control_request</code> is closed
+by the service.</p>
 
 #### Request
 <table>
@@ -571,7 +597,7 @@ playback mode.</p>
 
 
 ## Player {#Player}
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#219)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#299)*
 
 <p><code>Player</code> is a handle for a media player. Unsupported commands are
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
@@ -579,7 +605,8 @@ commands are supported.</p>
 
 ### Play {#Play}
 
-<p>Plays media.</p>
+<p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
+flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -590,7 +617,8 @@ commands are supported.</p>
 
 ### Pause {#Pause}
 
-<p>Pauses playback and retains position in media</p>
+<p>Pauses playback and retains position in media. If this method is not supported as indicated
+by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -614,7 +642,8 @@ commands are supported.</p>
 
 <p>Seeks to a specific position in media. Implementations are free to
 enter an error state if the position is out of bounds. <code>position</code>
-is an offset from the beginning of the media.</p>
+is an offset from the beginning of the media. If this method is not supported as indicated
+by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -630,7 +659,9 @@ is an offset from the beginning of the media.</p>
 
 ### SkipForward {#SkipForward}
 
-<p>Skips forward in media by the player's default skip amount.</p>
+<p>Skips forward in media by the player's default skip amount. If this method is not supported
+as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
+does nothing.</p>
 
 #### Request
 <table>
@@ -641,7 +672,9 @@ is an offset from the beginning of the media.</p>
 
 ### SkipReverse {#SkipReverse}
 
-<p>Skips in reverse in media by the player's default skip amount.</p>
+<p>Skips in reverse in media by the player's default skip amount. If this method is not
+supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
+this method does nothing.</p>
 
 #### Request
 <table>
@@ -652,7 +685,9 @@ is an offset from the beginning of the media.</p>
 
 ### NextItem {#NextItem}
 
-<p>Changes media to the next item (e.g. next song in playlist).</p>
+<p>Changes media to the next item (e.g. next song in playlist). If this method is not
+supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -663,7 +698,9 @@ is an offset from the beginning of the media.</p>
 
 ### PrevItem {#PrevItem}
 
-<p>Changes media to the previous item.</p>
+<p>Changes media to the previous item. If this method is not
+supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -674,8 +711,9 @@ is an offset from the beginning of the media.</p>
 
 ### SetPlaybackRate {#SetPlaybackRate}
 
-<p>Sets the playback rate of the media. This will not change the
-playback mode.</p>
+<p>Sets the playback rate of the media. This will not change the playback mode. If this method
+is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
+<code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -691,7 +729,13 @@ playback mode.</p>
 
 ### SetRepeatMode {#SetRepeatMode}
 
-<p>Sets repeat mode to any of the supported repeat modes.</p>
+<p>Sets repeat mode to any of the supported repeat modes.
+Whether this method takes effect depends on the <code>PlayerCapabilities</code> and <code>repeat_mode</code>:</p>
+<ul>
+<li><a class='link' href='#OFF'>OFF</a> is always supported.</li>
+<li><a class='link' href='#GROUP'>GROUP</a> requires the <code>REPEAT_GROUPS</code> capability, and is otherwise ignored.</li>
+<li><a class='link' href='#SINGLE'>SINGLE</a> requires the <code>REPEAT_SINGLE</code> capability, and is otherwise ignored.</li>
+</ul>
 
 #### Request
 <table>
@@ -707,7 +751,8 @@ playback mode.</p>
 
 ### SetShuffleMode {#SetShuffleMode}
 
-<p>Sets shuffle mode.</p>
+<p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
+<code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 #### Request
 <table>
@@ -723,7 +768,10 @@ playback mode.</p>
 
 ### BindVolumeControl {#BindVolumeControl}
 
-<p>Binds to the session's volume control for control and notifications.</p>
+<p>Binds to the session's volume control for control and notifications. If this method is not
+supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag in
+<code>PlayerCapabilities</code>, the channel handle passed as <code>volume_control_request</code> is closed
+by the service.</p>
 
 #### Request
 <table>
@@ -739,8 +787,7 @@ playback mode.</p>
 
 ### WatchInfoChange {#WatchInfoChange}
 
-<p>Leave hanging to receive a response when the player's
-status changes.</p>
+<p>Gets the net player info change using the hanging get pattern.</p>
 
 #### Request
 <table>
@@ -876,7 +923,7 @@ streaming service).</p>
 ### ContentType {#ContentType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#54)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#89)*
 
 <p>The type of content playing back, which should be set to the largest
 applicable value.</p>
@@ -886,33 +933,39 @@ applicable value.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>OTHER</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>Content does not qualify for any of the other values.</p>
+</td>
         </tr><tr>
             <td><code>AUDIO</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>Audio-only content that does not qualify as music.</p>
+</td>
         </tr><tr>
             <td><code>VIDEO</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>Video-only or audio-video content that does not qualify as a TV show or a movie.</p>
+</td>
         </tr><tr>
             <td><code>MUSIC</code></td>
             <td><code>4</code></td>
-            <td></td>
+            <td><p>Audio-only content generally recognized as music.</p>
+</td>
         </tr><tr>
             <td><code>TV_SHOW</code></td>
             <td><code>5</code></td>
-            <td></td>
+            <td><p>Audio-video content that is part of a television or streaming series.</p>
+</td>
         </tr><tr>
             <td><code>MOVIE</code></td>
             <td><code>6</code></td>
-            <td></td>
+            <td><p>Audio-video content consisting of a feature film.</p>
+</td>
         </tr></table>
 
 ### PlayerState {#PlayerState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#104)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#158)*
 
 <p>State of a media player.</p>
 
@@ -926,15 +979,18 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>PLAYING</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>The player is playing.</p>
+</td>
         </tr><tr>
             <td><code>PAUSED</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>The player is paused.</p>
+</td>
         </tr><tr>
             <td><code>BUFFERING</code></td>
             <td><code>3</code></td>
-            <td></td>
+            <td><p>The player would be playing, but is temporarily paused for buffering.</p>
+</td>
         </tr><tr>
             <td><code>ERROR</code></td>
             <td><code>4</code></td>
@@ -945,7 +1001,7 @@ Type: <code>uint32</code>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#116)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#176)*
 
 
 
@@ -959,7 +1015,7 @@ Type: <code>uint32</code>
 ### RepeatMode {#RepeatMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#121)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#181)*
 
 <p>Modes of repeating playback of the current media.</p>
 
@@ -985,7 +1041,7 @@ Type: <code>uint32</code>
 ### InterruptionBehavior {#InterruptionBehavior}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#167)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#243)*
 
 <p>The behavior enforced on the player when it is
 interrupted, such as by an alarm.</p>
@@ -1152,7 +1208,7 @@ session is not active.</p>
 ### PlayerStatus {#PlayerStatus}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#65)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#111)*
 
 <p>Status of a media player.</p>
 
@@ -1166,7 +1222,8 @@ session is not active.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
             </td>
             <td><p>Total duration of playing media.</p>
-<p>Omit if not known or not applicable.</p>
+<p>If this value is omitted, the duration is unknown, not applicable or unchanged. Initially,
+the duration is assumed to be unknown.</p>
 </td>
         </tr><tr>
             <td>8</td>
@@ -1174,9 +1231,8 @@ session is not active.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Whether the playing media is live (such as television or a
-live stream).</p>
-<p>If omitted, the default is false.</p>
+            <td><p>Whether the playing media is live (such as television or a live stream).</p>
+<p>If this field is omitted, the value is unchanged. Initially, the value is false.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1185,7 +1241,7 @@ live stream).</p>
                 <code><a class='link' href='#PlayerState'>PlayerState</a></code>
             </td>
             <td><p>State of the player.</p>
-<p>Will always be present.</p>
+<p>If this field is omitted, the value is unchanged. Initially, the value is <code>IDLE</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -1195,8 +1251,8 @@ live stream).</p>
             </td>
             <td><p>A playback function that describes the position and rate of
 play through the media as a function of <code>CLOCK_MONOTONIC</code>.</p>
-<p>Include in order to render a position in media timeline
-for users. Optional.</p>
+<p>If this field is omitted, the value is unchanged. Initially, <code>reference_delta</code> is 1 and
+the remaining constituent fields are 0.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -1205,7 +1261,7 @@ for users. Optional.</p>
                 <code><a class='link' href='#RepeatMode'>RepeatMode</a></code>
             </td>
             <td><p>Repeat mode of the player.</p>
-<p>Will always be present.</p>
+<p>If this field is omitted, the value is unchanged. Initially, the value is <code>NONE</code>.</p>
 </td>
         </tr><tr>
             <td>5</td>
@@ -1214,7 +1270,7 @@ for users. Optional.</p>
                 <code>bool</code>
             </td>
             <td><p>Shuffle mode of the player.</p>
-<p>Will always be present.</p>
+<p>If this field is omitted, the value is unchanged. Initially, the value is false.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -1223,7 +1279,7 @@ for users. Optional.</p>
                 <code><a class='link' href='#ContentType'>ContentType</a></code>
             </td>
             <td><p>The type of content playing back.</p>
-<p>Will always be present.</p>
+<p>If this field is omitted, the value is unchanged. Initially, the value is <code>OTHER</code>.</p>
 </td>
         </tr><tr>
             <td>7</td>
@@ -1232,17 +1288,17 @@ for users. Optional.</p>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td><p>An error the player may have encountered.</p>
-<p>Should only be present in case of error.</p>
+<p>This field is omitted unless there is an error. Once an error is indicated, it cannot
+be rescinded.</p>
 </td>
         </tr></table>
 
 ### PlayerCapabilities {#PlayerCapabilities}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#157)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#231)*
 
-<p><code>PlaybackCapabilities</code> enumerates the capabilities of a media player, and
-corresponds to the control commands it can execute.</p>
+<p>Describes the capabilities of a player.</p>
 
 
 <table>
@@ -1253,13 +1309,15 @@ corresponds to the control commands it can execute.</p>
             <td>
                 <code><a class='link' href='#PlayerCapabilityFlags'>PlayerCapabilityFlags</a></code>
             </td>
-            <td></td>
+            <td><p>Indicates which capabilities are supported by the player. See <code>PlayerControl</code> for
+details.</p>
+</td>
         </tr></table>
 
 ### PlayerInfoDelta {#PlayerInfoDelta}
 
 
-*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#179)*
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#256)*
 
 <p>When emitted, fields that have changed should be set.
 The first emission to a new client should be a snapshot.</p>
@@ -1277,8 +1335,7 @@ The first emission to a new client should be a snapshot.</p>
 local machine; this should be true if this is the device streaming
 from a music service, but false or omitted if this machine is just
 receiving an audio stream to act as a speaker.</p>
-<p>If omitted, the previous value is retained. If no value is ever
-sent, the default is <code>true</code>.</p>
+<p>If omitted, the value is unchanged. Initially, this value is <code>true</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1287,8 +1344,9 @@ sent, the default is <code>true</code>.</p>
                 <code><a class='link' href='#PlayerStatus'>PlayerStatus</a></code>
             </td>
             <td><p>The status of the player.</p>
-<p>If omitted, the previous status is retained. This must be included
-at least once.</p>
+<p>If omitted, all constituent values are unchanged. If a field within <code>PlayerStatus</code> is
+omitted, its value is unchanged. Initial values are indicated for each field in
+<code>player_status</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -1297,8 +1355,7 @@ at least once.</p>
                 <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Metadata'>Metadata</a></code>
             </td>
             <td><p>The metadata of the playing media.</p>
-<p>If omitted, the previous metadata is retained. Including this at
-least once for each new media is highly recommended.</p>
+<p>If omitted, the metadata is unchanged. Initially, there is no metadata.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -1307,8 +1364,8 @@ least once for each new media is highly recommended.</p>
                 <code>vector&lt;<a class='link' href='#MediaImage'>MediaImage</a>&gt;[16]</code>
             </td>
             <td><p>The images associated with the playing media.</p>
-<p>If omitted, the previous media images are retained. Send an empty
-vector to clear media images.</p>
+<p>If omitted, the media images are unchanged. An empty
+vector indicates that there are no media images, which is also the initial state.</p>
 </td>
         </tr><tr>
             <td>5</td>
@@ -1317,8 +1374,8 @@ vector to clear media images.</p>
                 <code><a class='link' href='#PlayerCapabilities'>PlayerCapabilities</a></code>
             </td>
             <td><p>The capabilities of the player.</p>
-<p>If omitted, the previous capabilities are retained. This must be
-sent at least once.</p>
+<p>If omitted, the capabilities are unchanged. Initially, the player is assumed to have no
+capabilities.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -1328,8 +1385,7 @@ sent at least once.</p>
             </td>
             <td><p>The behavior the player would like to engage in when interrupted
 by something, such as an alarm.</p>
-<p>If omitted, the previous behavior is retained. If no value is ever
-sent, the default is <code>NONE</code>.</p>
+<p>If omitted, the behavior is unchanged. Initially, the value is <code>NONE</code>.</p>
 </td>
         </tr></table>
 
@@ -1428,6 +1484,11 @@ Type: <code>uint32</code>
             <td>REPEAT_SINGLE</td>
             <td>2048</td>
             <td><p>If set, the player can repeat single media items.</p>
+</td>
+        </tr><tr>
+            <td>SET_PLAYBACK_RATE</td>
+            <td>4096</td>
+            <td><p>If set, the player can accept playback rate changes.</p>
 </td>
         </tr></table>
 

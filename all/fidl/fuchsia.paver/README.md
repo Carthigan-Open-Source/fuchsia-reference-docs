@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## PayloadStream {#PayloadStream}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#68)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#68)*
 
 <p>Protocol for streaming the FVM payload.</p>
 
@@ -58,7 +58,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
         </tr></table>
 
 ## Paver {#Paver}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#80)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#80)*
 
 
 ### FindDataSink {#FindDataSink}
@@ -123,7 +123,7 @@ ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always boo
 
 
 ## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#105)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#105)*
 
 <p>Protocol for reading and writing boot partitions.</p>
 
@@ -349,7 +349,7 @@ which one to target. It assumed that channel backing <code>block_device</code> a
         </tr></table>
 
 ## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#168)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#168)*
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
@@ -618,7 +618,7 @@ the block device.</p>
         </tr></table>
 
 ## BootManager {#BootManager}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#186)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
 
 <p>Protocol for managing boot configurations.</p>
 <p>All functions will first check the A/B/R metadata and reset it to
@@ -763,7 +763,7 @@ configuration is currently unbootable.</p>
 ## **STRUCTS**
 
 ### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#109)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#109)*
 
 
 
@@ -779,7 +779,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#164)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#164)*
 
 
 
@@ -795,7 +795,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#188)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#188)*
 
 
 
@@ -811,7 +811,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#194)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#194)*
 
 
 
@@ -827,7 +827,7 @@ configuration is currently unbootable.</p>
 </table>
 
 ### ReadInfo {#ReadInfo}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#39)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#39)*
 
 
 
@@ -858,7 +858,7 @@ configuration is currently unbootable.</p>
 ### Configuration {#Configuration}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#14)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#14)*
 
 <p>Describes the version of an asset.</p>
 
@@ -881,7 +881,7 @@ Type: <code>uint32</code>
 ### Asset {#Asset}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#22)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#22)*
 
 <p>Describes assets which may be updated. Each asset has 3 versions, each tied to a particular
 configuration.</p>
@@ -903,7 +903,7 @@ configuration.</p>
 ### ConfigurationStatus {#ConfigurationStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#30)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#30)*
 
 <p>Set of states configuration may be in.</p>
 
@@ -933,7 +933,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#109)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#109)*
 
 
 <table>
@@ -952,7 +952,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#164)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#164)*
 
 
 <table>
@@ -971,7 +971,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#188)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#188)*
 
 
 <table>
@@ -990,7 +990,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#194)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#194)*
 
 
 <table>
@@ -1009,7 +1009,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### ReadResult {#ReadResult}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#46)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#46)*
 
 
 <table>
@@ -1037,7 +1037,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### WriteFirmwareResult {#WriteFirmwareResult}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-paver/paver.fidl#55)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#55)*
 
 
 <table>

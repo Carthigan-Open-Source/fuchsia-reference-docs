@@ -30,7 +30,7 @@
         </tr></table>
 
 ## RingBuffer {#RingBuffer}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#90)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#72)*
 
 
 ### GetProperties {#GetProperties}
@@ -153,7 +153,7 @@ parameter.</p>
     </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#158)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#176)*
 
 
 ### GetProperties {#GetProperties}
@@ -295,7 +295,7 @@ until the gain state changes from what was most recently reported.</p>
 ## **STRUCTS**
 
 ### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#113)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#95)*
 
 
 
@@ -318,7 +318,7 @@ until the gain state changes from what was most recently reported.</p>
 </table>
 
 ### RingBufferPositionInfo {#RingBufferPositionInfo}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#72)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#54)*
 
 
 
@@ -345,7 +345,7 @@ position indicated by <code>position</code>.</p>
 </table>
 
 ### PcmSupportedFormats {#PcmSupportedFormats}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#43)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#47)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
@@ -403,7 +403,7 @@ additional bits will be ignored.</p>
 </table>
 
 ### PcmFormat {#PcmFormat}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#71)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#75)*
 
 <p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
 which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_channel</code>.
@@ -473,7 +473,7 @@ receiver.</p>
 ### GetVmoError {#GetVmoError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#82)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#64)*
 
 
 
@@ -493,7 +493,7 @@ Type: <code>uint32</code>
 ### SampleFormat {#SampleFormat}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#21)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#25)*
 
 
 
@@ -518,7 +518,7 @@ Type: <code>uint8</code>
 ### PlugDetectCapabilities {#PlugDetectCapabilities}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#117)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#121)*
 
 
 
@@ -542,7 +542,7 @@ Type: <code>uint32</code>
 ### RingBufferProperties {#RingBufferProperties}
 
 
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#15)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#11)*
 
 
 
@@ -593,24 +593,6 @@ in this API.</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>clock_domain</code></td>
-            <td>
-                <code><a class='link' href='#clock_domain'>clock_domain</a></code>
-            </td>
-            <td><p>An identifier for the clock domain in which this hardware operates. If the hardware is
-operating in CLOCK_DOMAIN_MONOTONIC, its nominal rate is locked to that of the
-ZX_CLOCK_MONOTONIC time reference. Given the start time, and a nominal rate, the position
-of the playback/capture pointer may always be calculated using a clock monotonic timestamp
-as the pointer's movement is locked to that of ZX_CLOCK_MONOTONIC.</p>
-<p>Other values indicate that playback/capture is not locked to ZX_CLOCK_MONOTONIC, and moves
-at its own rate depending on a number of factors. Client will need to make use of the
-timing information present in the position notification updates in order to recover the
-clock of the audio stream. The clock_domain comes from an system wide entity (or instance a
-platform bus or clock tree/global driver). Audio drivers retrieve clock_domain from such
-system wide entity.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
             <td><code>needs_cache_flush_or_invalidate</code></td>
             <td>
                 <code>bool</code>
@@ -624,7 +606,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### SupportedFormats {#SupportedFormats}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#32)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#36)*
 
 
 
@@ -643,7 +625,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### Format {#Format}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#63)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#67)*
 
 
 
@@ -662,7 +644,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### GainState {#GainState}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#96)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#100)*
 
 <p>Gain state requested by the client or returned a current by the driver.</p>
 
@@ -698,7 +680,7 @@ buffer will need to be invalidated before read (in the case of capture).</p>
 ### PlugState {#PlugState}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#108)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#112)*
 
 <p>Plug state as returned by the driver.</p>
 
@@ -727,7 +709,7 @@ Must be included.</p>
 ### StreamProperties {#StreamProperties}
 
 
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#125)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#129)*
 
 
 
@@ -814,6 +796,24 @@ effectively continuous range of values. Must be included.</p>
             </td>
             <td><p>UI string for the product name. If not included, the product name is unspecified.</p>
 </td>
+        </tr><tr>
+            <td>11</td>
+            <td><code>clock_domain</code></td>
+            <td>
+                <code><a class='link' href='#clock_domain'>clock_domain</a></code>
+            </td>
+            <td><p>An identifier for the clock domain in which this hardware operates. If the hardware is
+operating in CLOCK_DOMAIN_MONOTONIC, its nominal rate is locked to that of the
+ZX_CLOCK_MONOTONIC time reference. Given the start time, and a nominal rate, the position
+of the playback/capture pointer may always be calculated using a clock monotonic timestamp
+as the pointer's movement is locked to that of ZX_CLOCK_MONOTONIC.</p>
+<p>Other values indicate that playback/capture is not locked to ZX_CLOCK_MONOTONIC, and moves
+at its own rate depending on a number of factors. Client will need to make use of the
+timing information present in the position notification updates in order to recover the
+clock of the audio stream. The clock_domain comes from an system wide entity (or instance a
+platform bus or clock tree/global driver). Audio drivers retrieve clock_domain from such
+system wide entity. Must be included.</p>
+</td>
         </tr></table>
 
 
@@ -821,7 +821,7 @@ effectively continuous range of values. Must be included.</p>
 ## **UNIONS**
 
 ### RingBuffer_GetVmo_Result {#RingBuffer_GetVmo_Result}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#113)*
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#95)*
 
 
 <table>
@@ -846,23 +846,7 @@ effectively continuous range of values. Must be included.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOCK_DOMAIN_MONOTONIC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#12">CLOCK_DOMAIN_MONOTONIC</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="CLOCK_DOMAIN_EXTERNAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#13">CLOCK_DOMAIN_EXTERNAL</a></td>
-            <td>
-                    <code>4294967295</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="UNIQUE_ID_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="UNIQUE_ID_SIZE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#11">UNIQUE_ID_SIZE</a></td>
             <td>
                     <code>16</code>
@@ -934,6 +918,22 @@ effectively continuous range of values. Must be included.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="CLOCK_DOMAIN_MONOTONIC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#22">CLOCK_DOMAIN_MONOTONIC</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="CLOCK_DOMAIN_EXTERNAL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#23">CLOCK_DOMAIN_EXTERNAL</a></td>
+            <td>
+                    <code>4294967295</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     
 </table>
 
@@ -943,7 +943,7 @@ effectively continuous range of values. Must be included.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="clock_domain">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#11">clock_domain</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#21">clock_domain</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>

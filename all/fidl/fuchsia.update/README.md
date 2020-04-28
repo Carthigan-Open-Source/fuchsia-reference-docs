@@ -11,7 +11,7 @@
 <p>The Manager protocol is used by a client that wishes to either check for an
 update, or follow the status of ongoing updates.</p>
 <p>The Manager provides a mechanism for checking for updates via the
-[fuchisa.update2/Manager.CheckNow] message.</p>
+[fuchsia.update2/Manager.CheckNow] message.</p>
 
 ### CheckNow {#CheckNow}
 

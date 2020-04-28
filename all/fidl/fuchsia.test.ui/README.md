@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [fuchsia.test.ui/response_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.fidl#9)*
+*Defined in [fuchsia.test.ui/response_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.fidl#18)*
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
@@ -17,15 +17,52 @@
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>pointer_data</code></td>
+            <td>
+                <code><a class='link' href='#PointerData'>PointerData</a></code>
+            </td>
+        </tr></table>
 
 
 
 
 
+## **STRUCTS**
 
 
 
+
+
+## **TABLES**
+
+### PointerData {#PointerData}
+
+
+*Defined in [fuchsia.test.ui/response_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.fidl#8)*
+
+<p>A set of pointer event-related data that is returned to the test for verification.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>local_x</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The horizontal coordinate reported in the client's coordinate system.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>local_y</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The vertical coordinate reported in the client's coordinate system.</p>
+</td>
+        </tr></table>
 
 
 

@@ -44,8 +44,7 @@ crash report to a remote crash server depending on the FIDL server's configurati
 
 ### GetData {#GetData}
 
-<p>Returns all the feedback data except the screenshot, which is provided
-separately.</p>
+<p>Returns all the feedback data except the screenshot, which is provided separately.</p>
 
 #### Request
 <table>
@@ -63,14 +62,41 @@ separately.</p>
             </td>
         </tr></table>
 
+### GetBugreport {#GetBugreport}
+
+<p>Returns a bugreport containing all the feedback data except the screenshot, which is
+provided separately.</p>
+<p><code>bugreport</code> may be empty if there was an issue generating the bugreport.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#GetBugreportParameters'>GetBugreportParameters</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bugreport</code></td>
+            <td>
+                <code><a class='link' href='#Bugreport'>Bugreport</a></code>
+            </td>
+        </tr></table>
+
 ### GetScreenshot {#GetScreenshot}
 
 <p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
-<p><code>screenshot</code> may be null if the encoding is not supported, the device
-does not have a display, or there is not enough memory to allocate the
-screenshot image.</p>
-<p>The screenshot is provided separately from the rest of the data as
-callers might want to block on it before changing the view.</p>
+<p><code>screenshot</code> may be null if the encoding is not supported, the device does not have a
+display, or there is not enough memory to allocate the screenshot image.</p>
+<p>The screenshot is provided separately from the bugreport as callers might want to block on
+this call before changing the view while collecting a bugreport in the background is fine.
+There are also a lot of clients that are not interested in the screenshot.</p>
 
 #### Request
 <table>
@@ -264,7 +290,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot {#Screenshot}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#57)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#98)*
 
 <p>An encoded image of the screen.</p>
 
@@ -310,7 +336,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#52)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#93)*
 
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
@@ -499,7 +525,7 @@ asked the same request.</p>
 ### Data {#Data}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#36)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#43)*
 
 <p>Data to attach to feedback reports.</p>
 <p>Clients typically upload the data straight to servers without expecting some
@@ -533,6 +559,68 @@ could be a ZIP archive bundling a vector of Attachment objects.</p>
                 <code></code>
             </td>
             <td></td>
+        </tr></table>
+
+### GetBugreportParameters {#GetBugreportParameters}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#56)*
+
+<p>Parameters for the DataProvider::GetBugreport() method.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>collection_timeout_per_data</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>A bugreport aggregates various data from the platform (device uptime, logs, Inspect data,
+etc.) that are collected in parallel. Internally, each data collection is done within a
+timeout.</p>
+<p><code>collection_timeout_per_data</code> allows clients to control how much time is given to each data
+collection. It enables clients to get a partial yet valid bugreport under a certain time.</p>
+<p>Note that this does not control how much total time the bugreport generation may take,
+which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
+the total time by using a timeout on the call to GetBugreport() on their side.</p>
+</td>
+        </tr></table>
+
+### Bugreport {#Bugreport}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#74)*
+
+<p>Represents a bugreport.</p>
+<p>Clients typically upload the data straight to servers. So the data comes in the form of
+arbitrary key-value pairs that clients can directly forward to the servers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>bugreport</code></td>
+            <td>
+                <code><a class='link' href='#Attachment'>Attachment</a></code>
+            </td>
+            <td><p>A &lt;filename, ZIP archive&gt; pair.</p>
+<p>The ZIP archive contains several files corresponding to the various data it collected from
+the platform. There is typically one file for all the annotations (device uptime, build
+version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
+            </td>
+            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+<p>While the annotations are included in the ZIP archive itself, some clients also want them
+separately to index or augment them so we provide them separately as well.</p>
+</td>
         </tr></table>
 
 ### ComponentData {#ComponentData}
@@ -742,7 +830,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#29">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#36">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
             <td>
                     <code>64</code>
                 </td>

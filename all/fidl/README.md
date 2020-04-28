@@ -12,10 +12,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="example/index">example</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.alignment/index">fidl.examples.alignment</a></td>
     <td></td>
 </tr>
@@ -105,14 +101,6 @@
 </tr>
 <tr>
     <td><a href="fidl.examples.xunion/index">fidl.examples.xunion</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.llcpp.types.test/index">fidl.llcpp.types.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.rust.test.compilation/index">fidl.rust.test.compilation</a></td>
     <td></td>
 </tr>
 <tr>
@@ -320,19 +308,15 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.misc/index">fidl.test.misc</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.unionmigration/index">fidl.test.unionmigration</a></td>
+    <td><a href="fuchsia.accessibility/index">fuchsia.accessibility</a></td>
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.accessibility/index">fuchsia.accessibility</a></td>
+    <td><a href="fuchsia.accessibility.gesture/index">fuchsia.accessibility.gesture</a></td>
     <td></td>
 </tr>
 <tr>
@@ -698,6 +682,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.goldfish/index">fuchsia.hardware.goldfish</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.gpio/index">fuchsia.hardware.gpio</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1578,6 +1566,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.wlan.product.deprecatedconfiguration/index">fuchsia.wlan.product.deprecatedconfiguration</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.wlan.service/index">fuchsia.wlan.service</a></td>
     <td></td>
 </tr>
@@ -1595,22 +1587,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.zircon.benchmarks/index">fuchsia.zircon.benchmarks</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.flexible.test/index">llcpptest.flexible.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.protocol.test/index">llcpptest.protocol.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="llcpptest.transitional.test/index">llcpptest.transitional.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="measuretape/index">measuretape</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1655,10 +1631,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="test.mixer/index">test.mixer</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="test.modular.agent/index">test.modular.agent</a></td>
     <td></td>
 </tr>
@@ -1687,7 +1659,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="transformerintegration.test/index">transformerintegration.test</a></td>
+    <td><a href="zx/index">zx</a></td>
     <td></td>
 </tr>
 </tbody>

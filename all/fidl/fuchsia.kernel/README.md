@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Counter {#Counter}
-*Defined in [fuchsia.kernel/kernel-counter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-counter.fidl#12)*
+*Defined in [fuchsia.kernel/kernel-counter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-counter.fidl#12)*
 
 <p>Protocol for retrieving kcounter information.</p>
 
@@ -59,7 +59,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
         </tr></table>
 
 ## DebugBroker {#DebugBroker}
-*Defined in [fuchsia.kernel/kernel-debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-debug.fidl#14)*
+*Defined in [fuchsia.kernel/kernel-debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-debug.fidl#14)*
 
 <p>Acts on behalf of the caller to interact with privileged debug system calls.</p>
 
@@ -115,7 +115,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## MexecBroker {#MexecBroker}
-*Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-mexec.fidl#9)*
+*Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-mexec.fidl#9)*
 
 <p>Acts on behalf of the caller to interact with privileged mexec system call.</p>
 
@@ -142,7 +142,7 @@ See ZX-2069 for the thoughts on deprecating mexec.</p>
 
 
 ## Stats {#Stats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-stats.fidl#57)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#57)*
 
 <p>Protocol for providing kernel stats. This is roughly a wrapper around zx_object_get_info for
 the ZX_INFO_KMEM_STATS and ZX_INFO_CPU_STATS topics, which today require the very powerful
@@ -193,7 +193,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
 ## **STRUCTS**
 
 ### CpuStats {#CpuStats}
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-stats.fidl#43)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#43)*
 
 
 
@@ -227,7 +227,7 @@ for all CPUs.</p>
 ### MemoryStats {#MemoryStats}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-stats.fidl#11)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#11)*
 
 
 
@@ -301,7 +301,7 @@ for all CPUs.</p>
 ### PerCpuStats {#PerCpuStats}
 
 
-*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-stats.fidl#25)*
+*Defined in [fuchsia.kernel/kernel-stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-stats.fidl#25)*
 
 
 
@@ -424,7 +424,7 @@ for all CPUs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEBUG_COMMAND_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-kernel/kernel-debug.fidl#10">DEBUG_COMMAND_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-debug.fidl#10">DEBUG_COMMAND_MAX</a></td>
             <td>
                     <code>1024</code>
                 </td>
