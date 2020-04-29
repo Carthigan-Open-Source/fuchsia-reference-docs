@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SysInfo {#SysInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#24)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#24)*
 
 
 ### GetHypervisorResource {#GetHypervisorResource}
@@ -139,7 +139,7 @@
 ## **STRUCTS**
 
 ### InterruptControllerInfo {#InterruptControllerInfo}
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#19)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#19)*
 
 
 
@@ -161,7 +161,7 @@
 ### InterruptControllerType {#InterruptControllerType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#12)*
+*Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#12)*
 
 
 
@@ -196,7 +196,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BOARD_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#9">BOARD_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#9">BOARD_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -204,7 +204,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="BOOTLOADER_VENDOR_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysinfo/sysinfo.fidl#10">BOOTLOADER_VENDOR_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#10">BOOTLOADER_VENDOR_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
