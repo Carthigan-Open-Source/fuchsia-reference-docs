@@ -2356,7 +2356,7 @@ and not yet released.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#931)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#915)*
 
 <p>Overview of operation:</p>
 <ol>
@@ -5418,29 +5418,12 @@ output, regardless of stream processor type.</p>
             <td><p>If true, the buffers need to be physically contiguous pages, such as those
 allocated using zx_vmo_create_contiguous().</p>
 </td>
-        </tr><tr>
-            <td>14</td>
-            <td><code>very_temp_kludge_bti_handle</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td><p>VERY TEMPORARY HACK / KLUDGE - we want the BufferAllocator (or one of
-the participant drivers that needs physically contiguous buffers) to
-call zx_vmo_create_contiguous(), definitely not the StreamProcessor
-client, but until the BufferAllocator can be reached from a driver, this
-is to grant the client special powers it really shouldn't have, very
-temporarily until BufferAllocator is hooked up properly at which point
-this can be removed. Strictly speaking we could reverse which end
-allocates buffers in the StreamProcessor interface to avoid this hack
-even before BufferAllocator, but the overall path seems shorter if we
-jump directly from this to using BufferAllocator.</p>
-</td>
         </tr></table>
 
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#222)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#206)*
 
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
@@ -5510,7 +5493,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat {#StreamOutputFormat}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#270)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#254)*
 
 
 
@@ -5598,7 +5581,7 @@ have a mid-stream format change.</p>
 ### StreamOutputConfig {#StreamOutputConfig}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#345)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#329)*
 
 
 
@@ -5637,7 +5620,7 @@ have a mid-stream format change.</p>
 ### StreamBufferSettings {#StreamBufferSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#407)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#391)*
 
 <p>See relevant corresponding constraints in StreamBufferConstraints.  The
 settings must satisfy the constraints.</p>
@@ -5766,7 +5749,7 @@ efficient for that case since only one mapping is created.</p>
 ### StreamBufferPartialSettings {#StreamBufferPartialSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#509)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#493)*
 
 <p>This struct is used instead of StreamBufferSettings when sysmem is used to
 allocate buffers.  The settings in StreamBufferSettings that are missing from
@@ -5872,7 +5855,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBuffer {#StreamBuffer}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#601)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#585)*
 
 <p>The StreamBuffer struct represents a pre-configured buffer.</p>
 <p>Both input and output uses StreamBuffer(s), but the two sets of buffers are
@@ -5933,7 +5916,7 @@ optimizations, it's not expected to be particularly common.</p>
 ### StreamBufferDataVmo {#StreamBufferDataVmo}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#645)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#629)*
 
 <p>StreamBufferDataVmo</p>
 <p>Details for a buffer backed by a VMO.</p>
@@ -5976,7 +5959,7 @@ vmo_usable_start).</p>
 ### PacketHeader {#PacketHeader}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#669)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#653)*
 
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
@@ -6029,7 +6012,7 @@ behavior.</p>
 ### Packet {#Packet}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#722)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#706)*
 
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
@@ -6539,7 +6522,7 @@ formats.</p>
         </tr></table>
 
 ### StreamBufferData {#StreamBufferData}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#636)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#620)*
 
 <p>For the moment, a VMO per buffer is the only type of buffer.</p>
 <p>This is extremely likely to change significantly when adding gralloc stuff,
@@ -6928,7 +6911,7 @@ the <code>StreamPacket</code> is used.</p>
             <td></td>
         </tr>
     <tr id="kDefaultInputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#381">kDefaultInputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#365">kDefaultInputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -6960,7 +6943,7 @@ only intended to be plausible for some clients, not all clients.</p>
 </td>
         </tr>
     <tr id="kDefaultOutputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#383">kDefaultOutputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#367">kDefaultOutputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -6969,7 +6952,7 @@ only intended to be plausible for some clients, not all clients.</p>
 </td>
         </tr>
     <tr id="kDefaultInputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#390">kDefaultInputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#374">kDefaultInputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -6978,7 +6961,7 @@ only intended to be plausible for some clients, not all clients.</p>
 </td>
         </tr>
     <tr id="kDefaultOutputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#391">kDefaultOutputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#375">kDefaultOutputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
