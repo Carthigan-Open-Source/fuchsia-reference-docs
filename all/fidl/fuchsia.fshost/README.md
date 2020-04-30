@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Registry {#Registry}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-fshost/fshost.fidl#12)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#12)*
 
 <p>Manages filesystems which wish to be globally exposed under the filesystem host.</p>
 
@@ -40,7 +40,7 @@ if the server end of the connection is closed.</p>
         </tr></table>
 
 ## Filesystems {#Filesystems}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-fshost/fshost.fidl#24)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#24)*
 
 <p>A collection of all registered filesystems.</p>
 
@@ -603,7 +603,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## Admin {#Admin}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-fshost/fshost.fidl#30)*
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#30)*
 
 <p>Manages fshost lifecycle</p>
 

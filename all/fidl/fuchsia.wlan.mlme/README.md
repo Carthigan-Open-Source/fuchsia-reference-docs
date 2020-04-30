@@ -724,6 +724,21 @@
             </td>
         </tr></table>
 
+### OnPmkAvailable {#OnPmkAvailable}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#PmkInfo'>PmkInfo</a></code>
+            </td>
+        </tr></table>
+
 ### FinalizeAssociationReq {#FinalizeAssociationReq}
 
 
@@ -740,7 +755,7 @@
 
 
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#757)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#759)*
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
@@ -2557,6 +2572,29 @@ This value is specifically meant for beacon reception.</p>
             <td><code>vht_cap</code></td>
             <td>
                 <code><a class='link' href='#VhtCapabilities'>VhtCapabilities</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PmkInfo {#PmkInfo}
+*Defined in [fuchsia.wlan.mlme/wlan_mlme_ext.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme_ext.fidl#142)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>pmk</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>pmkid</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
