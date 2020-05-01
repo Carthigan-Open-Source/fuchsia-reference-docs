@@ -28,7 +28,7 @@ conditions above.</li>
     <tr>
             <td><code>servers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;[256]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -40,6 +40,29 @@ conditions above.</li>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#LookupAdmin_SetDefaultDnsServers_Result'>LookupAdmin_SetDefaultDnsServers_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetDnsServers {#GetDnsServers}
+
+<p>Gets the DNS servers currently in use to resolve name lookups.</p>
+<ul>
+<li>response <code>servers</code> The list of servers in use by <code>LookupAdmin</code>, in priority order.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>servers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DnsServer'>DnsServer</a>&gt;</code>
             </td>
         </tr></table>
 
