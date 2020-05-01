@@ -2420,14 +2420,6 @@ execute specified [action].</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The id of the device.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
             <td><code>focused_story_id</code></td>
             <td>
                 <code>string?</code>

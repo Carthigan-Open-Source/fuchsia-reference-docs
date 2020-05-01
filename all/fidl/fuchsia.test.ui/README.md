@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [fuchsia.test.ui/response_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.fidl#18)*
+*Defined in [fuchsia.test.ui/response_listener.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.test.fidl#23)*
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
@@ -39,7 +39,7 @@
 ### PointerData {#PointerData}
 
 
-*Defined in [fuchsia.test.ui/response_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.fidl#8)*
+*Defined in [fuchsia.test.ui/response_listener.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.test.fidl#10)*
 
 <p>A set of pointer event-related data that is returned to the test for verification.</p>
 
@@ -61,6 +61,14 @@
                 <code>float64</code>
             </td>
             <td><p>The vertical coordinate reported in the client's coordinate system.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>time_received</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The monotonic time (ns) the pointer data was received by the client.</p>
 </td>
         </tr></table>
 
