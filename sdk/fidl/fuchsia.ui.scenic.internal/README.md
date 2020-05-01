@@ -494,6 +494,10 @@ use (see ReleaseImage() for more details).</p>
 as long as the Transform is visible from the root Transform. The contents of the Link will
 be rendered before, and therefore &quot;behind&quot;, any content attached to the descendants of the
 Transform.</p>
+<p>Note that setting a Link on a Transform will remove any other content currently attached to
+that Transform.</p>
+<p>Calling this function with a Link id of zero will remove any content currently attached to
+the given Transform id, including other non-Link Content.</p>
 
 #### Request
 <table>
@@ -502,6 +506,34 @@ Transform.</p>
             <td><code>link_id</code></td>
             <td>
                 <code><a class='link' href='#LinkId'>LinkId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>transform_id</code></td>
+            <td>
+                <code><a class='link' href='#TransformId'>TransformId</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetImageOnTransform {#SetImageOnTransform}
+
+<p>Setting an Image on a Transform makes the contents of the Image visible in the render tree
+as long as the Transform is visible from the root Transfrm. The contents of the Image will
+be rendered before, and therefore &quot;behind&quot;, any content attached to the descendants of the
+Transform.</p>
+<p>Note that setting an Image on a Transform will remove any other content currently attached
+to that Transform.</p>
+<p>Calling this function with a Image id of zero will remove any content currently attached to
+the given Transform id, including other non-Image content.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
             </td>
         </tr><tr>
             <td><code>transform_id</code></td>
