@@ -153,7 +153,7 @@ parameter.</p>
     </table>
 
 ## StreamConfig {#StreamConfig}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#176)*
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#177)*
 
 
 ### GetProperties {#GetProperties}
@@ -770,7 +770,8 @@ Must be included.</p>
                 <code>float32</code>
             </td>
             <td><p>Gain step in decibels, this value must not be negative, but may be zero to convey an
-effectively continuous range of values. Must be included.</p>
+effectively continuous range of values. Must not exceed <code>max_gain_db</code> - <code>min_gain_db</code>.
+Must be included.</p>
 </td>
         </tr><tr>
             <td>8</td>
