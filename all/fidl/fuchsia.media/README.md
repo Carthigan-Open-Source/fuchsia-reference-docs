@@ -5106,12 +5106,55 @@ Currently, there is no additional format details for decrypted output.</p>
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr>
+            <td>1</td>
+            <td><code>bit_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
+omitted.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>frame_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>gop_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>variable_frame_rate</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether to enable frame rate adjustments in order to meet target bitrate.
+False if omitted.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>min_frame_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. Defaults
+to 10 if omitted.</p>
+</td>
+        </tr></table>
 
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#600)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#613)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -6495,7 +6538,7 @@ permit fairly fast random access to image data.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#569)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#582)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>

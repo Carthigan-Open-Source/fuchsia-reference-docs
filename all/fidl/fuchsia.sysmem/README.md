@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Allocator {#Allocator}
-*Defined in [fuchsia.sysmem/allocator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/allocator.fidl#13)*
+*Defined in [fuchsia.sysmem/allocator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/allocator.fidl#13)*
 
 <p>Allocates system memory buffers.</p>
 
@@ -159,7 +159,7 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
         </tr></table>
 
 ## BufferCollectionToken {#BufferCollectionToken}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#17)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#17)*
 
 <p>A BufferCollectionToken is not a BufferCollection, but rather a way to
 identify a potential shared BufferCollection prior to the BufferCollection
@@ -297,7 +297,7 @@ LogicalBufferCollection failure.</p>
 
 
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#154)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#154)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -607,7 +607,7 @@ LogicalBufferCollection will still go away.</p>
 
 
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collection.fidl#307)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#307)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
@@ -704,7 +704,7 @@ perhaps due to hardware limitations.</p>
 
 
 ## DriverConnector {#DriverConnector}
-*Defined in [fuchsia.sysmem/driver_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/driver_connector.fidl#26)*
+*Defined in [fuchsia.sysmem/driver_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/driver_connector.fidl#26)*
 
 <p>Once a channel with this interface is established to a driver (typically in
 advance), this interface allows asynchronously sending the server end of an
@@ -740,7 +740,7 @@ will close).</p>
 
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/heap.fidl#13)*
+*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#13)*
 
 <p>Manages resources on a specific sysmem heap.</p>
 <p>Needs Layout = &quot;Simple&quot; because used with &quot;FIDL Simple C Bindings&quot;.</p>
@@ -854,7 +854,7 @@ the heap can get the vmo's koid for the heap's mapping.</p>
     </table>
 
 ## SecureMem {#SecureMem}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#27)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#27)*
 
 <p>SecureMem</p>
 <p>The client is sysmem.  The server is securemem driver.</p>
@@ -965,7 +965,7 @@ server propagation of zx_status_t failures</li>
 ## **STRUCTS**
 
 ### BufferCollectionInfo {#BufferCollectionInfo}
-*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/collections_deprecated.fidl#9)*
+*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#9)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1016,7 +1016,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 </table>
 
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#16)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#16)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -1160,7 +1160,7 @@ BufferCollectionConstraints) are retained.</p>
 </table>
 
 ### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#111)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#111)*
 
 
 
@@ -1190,7 +1190,7 @@ before the end of the VMO.</p>
 </table>
 
 ### BufferCollectionInfo_2 {#BufferCollectionInfo_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#127)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#127)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1236,7 +1236,7 @@ to BufferCollectionToken.Duplicate() calls.</p>
 </table>
 
 ### SingleBufferInfo {#SingleBufferInfo}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#153)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#153)*
 
 
 
@@ -1259,7 +1259,7 @@ to BufferCollectionToken.Duplicate() calls.</p>
 </table>
 
 ### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#162)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#162)*
 
 <p>After the initial buffer allocation, it's allowed to close old buffers and
 allocate new buffers.  When a new buffer is allocated its settings can differ
@@ -1298,7 +1298,7 @@ buffers.</p>
 </table>
 
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#191)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#191)*
 
 
 
@@ -1382,7 +1382,7 @@ memory is allocated on should leave this field 0.</p>
 </table>
 
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#233)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#233)*
 
 
 
@@ -1428,7 +1428,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ImageFormatConstraints {#ImageFormatConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#245)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#245)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1676,7 +1676,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 </table>
 
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#372)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#372)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1787,7 +1787,7 @@ pixel_aspect_ratio.</p>
 </table>
 
 ### FormatModifier {#FormatModifier}
-*Defined in [fuchsia.sysmem/format_modifier.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#7)*
+*Defined in [fuchsia.sysmem/format_modifier.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#7)*
 
 
 
@@ -1807,7 +1807,7 @@ compatibility reasons.</p>
 </table>
 
 ### BufferFormat {#BufferFormat}
-*Defined in [fuchsia.sysmem/formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/formats_deprecated.fidl#9)*
+*Defined in [fuchsia.sysmem/formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/formats_deprecated.fidl#9)*
 
 <p>Describes how the contents of buffers are represented.
 Buffers of each type are described by their own tables.</p>
@@ -1835,7 +1835,7 @@ no other value is correct.</p>
 </table>
 
 ### PixelFormat {#PixelFormat}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#11)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#11)*
 
 <p>Describes how the pixels within an image are represented.
 Simple formats need only a type.
@@ -1870,7 +1870,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#97)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#97)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -1889,7 +1889,7 @@ Parametric color spaces may require additional properties.</p>
 </table>
 
 ### ImageFormat {#ImageFormat}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats_deprecated.fidl#9)*
+*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#9)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1947,7 +1947,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### ImagePlane {#ImagePlane}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats_deprecated.fidl#29)*
+*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#29)*
 
 
 
@@ -1973,7 +1973,7 @@ Only meaningful for linear buffer formats.</p>
 </table>
 
 ### ImageSpec {#ImageSpec}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats_deprecated.fidl#40)*
+*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#40)*
 
 <p>Describes constraints for allocating images of some desired form.</p>
 
@@ -2024,7 +2024,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### SecureMem_GetPhysicalSecureHeaps_Response {#SecureMem_GetPhysicalSecureHeaps_Response}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#49)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#49)*
 
 
 
@@ -2040,7 +2040,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### SecureMem_SetPhysicalSecureHeaps_Response {#SecureMem_SetPhysicalSecureHeaps_Response}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#85)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#85)*
 
 
 
@@ -2049,7 +2049,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### PhysicalSecureHeap {#PhysicalSecureHeap}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#88)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#88)*
 
 
 
@@ -2082,7 +2082,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### PhysicalSecureHeaps {#PhysicalSecureHeaps}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#104)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#104)*
 
 
 
@@ -2107,7 +2107,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### BufferUsage {#BufferUsage}
-*Defined in [fuchsia.sysmem/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#9)*
+*Defined in [fuchsia.sysmem/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#9)*
 
 
 
@@ -2157,7 +2157,7 @@ Defaults to 1 if not specified.</p>
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#178)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#178)*
 
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
@@ -2189,7 +2189,7 @@ and should not be set.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/constraints.fidl#227)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#227)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -2218,7 +2218,7 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### PixelFormatType {#PixelFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#28)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#28)*
 
 <p>The ordering of the channels in the format name reflects how
 the actual layout of the channel.</p>
@@ -2320,7 +2320,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/image_formats.fidl#127)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#127)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -2401,7 +2401,7 @@ insufficiently-defined combos).</p>
 ## **UNIONS**
 
 ### SecureMem_GetPhysicalSecureHeaps_Result {#SecureMem_GetPhysicalSecureHeaps_Result}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#49)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#49)*
 
 
 <table>
@@ -2420,7 +2420,7 @@ insufficiently-defined combos).</p>
         </tr></table>
 
 ### SecureMem_SetPhysicalSecureHeaps_Result {#SecureMem_SetPhysicalSecureHeaps_Result}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#85)*
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#85)*
 
 
 <table>
@@ -2446,7 +2446,7 @@ insufficiently-defined combos).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FORMAT_MODIFIER_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#16">FORMAT_MODIFIER_NONE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#16">FORMAT_MODIFIER_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2454,7 +2454,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#18">FORMAT_MODIFIER_VENDOR_NONE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#18">FORMAT_MODIFIER_VENDOR_NONE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2462,7 +2462,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
             <td>
                     <code>72057594037927936</code>
                 </td>
@@ -2470,7 +2470,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_AMD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_AMD</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_AMD</a></td>
             <td>
                     <code>144115188075855872</code>
                 </td>
@@ -2478,7 +2478,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
             <td>
                     <code>216172782113783808</code>
                 </td>
@@ -2486,7 +2486,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
             <td>
                     <code>288230376151711744</code>
                 </td>
@@ -2494,7 +2494,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
             <td>
                     <code>360287970189639680</code>
                 </td>
@@ -2502,7 +2502,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#24">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#24">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
             <td>
                     <code>432345564227567616</code>
                 </td>
@@ -2510,7 +2510,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#25">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#25">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
             <td>
                     <code>504403158265495552</code>
                 </td>
@@ -2518,7 +2518,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VENDOR_ARM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#26">FORMAT_MODIFIER_VENDOR_ARM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#26">FORMAT_MODIFIER_VENDOR_ARM</a></td>
             <td>
                     <code>576460752303423488</code>
                 </td>
@@ -2526,7 +2526,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#28">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#28">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
             <td>
                     <code>72057594037927935</code>
                 </td>
@@ -2534,7 +2534,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INVALID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#30">FORMAT_MODIFIER_INVALID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#30">FORMAT_MODIFIER_INVALID</a></td>
             <td>
                     <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
                 </td>
@@ -2542,7 +2542,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_LINEAR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#32">FORMAT_MODIFIER_LINEAR</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#32">FORMAT_MODIFIER_LINEAR</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -2550,7 +2550,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#39">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#39">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
             <td>
                     <code>72057594037927937</code>
                 </td>
@@ -2558,7 +2558,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#40">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#40">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
             <td>
                     <code>72057594037927938</code>
                 </td>
@@ -2566,7 +2566,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#41">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#41">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
             <td>
                     <code>72057594037927939</code>
                 </td>
@@ -2574,7 +2574,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16x16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_AFBC_16x16</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_AFBC_16x16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
@@ -2582,7 +2582,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32x8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_32x8</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_32x8</a></td>
             <td>
                     <code>576460752303423490</code>
                 </td>
@@ -2590,7 +2590,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="MAX_HEAPS_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/secure_mem.fidl#101">MAX_HEAPS_COUNT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#101">MAX_HEAPS_COUNT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2598,7 +2598,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="noneUsage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#21">noneUsage</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#21">noneUsage</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2606,7 +2606,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="cpuUsageRead">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#25">cpuUsageRead</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#25">cpuUsageRead</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2614,7 +2614,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="cpuUsageReadOften">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#26">cpuUsageReadOften</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#26">cpuUsageReadOften</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2622,7 +2622,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="cpuUsageWrite">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#27">cpuUsageWrite</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#27">cpuUsageWrite</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2630,7 +2630,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="cpuUsageWriteOften">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#28">cpuUsageWriteOften</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#28">cpuUsageWriteOften</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2638,7 +2638,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransferSrc">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#32">vulkanUsageTransferSrc</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#32">vulkanUsageTransferSrc</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2646,7 +2646,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransferDst">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#33">vulkanUsageTransferDst</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#33">vulkanUsageTransferDst</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2654,7 +2654,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageSampled">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#34">vulkanUsageSampled</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#34">vulkanUsageSampled</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2662,7 +2662,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageStorage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#35">vulkanUsageStorage</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#35">vulkanUsageStorage</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2670,7 +2670,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageColorAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#36">vulkanUsageColorAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#36">vulkanUsageColorAttachment</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2678,7 +2678,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageStencilAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#37">vulkanUsageStencilAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#37">vulkanUsageStencilAttachment</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2686,7 +2686,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransientAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#38">vulkanUsageTransientAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#38">vulkanUsageTransientAttachment</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -2694,7 +2694,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageInputAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#39">vulkanUsageInputAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#39">vulkanUsageInputAttachment</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -2702,7 +2702,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="displayUsageLayer">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#42">displayUsageLayer</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#42">displayUsageLayer</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2710,7 +2710,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="displayUsageCursor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#43">displayUsageCursor</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#43">displayUsageCursor</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2718,7 +2718,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwDecoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#47">videoUsageHwDecoder</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#47">videoUsageHwDecoder</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2726,7 +2726,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwEncoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#48">videoUsageHwEncoder</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#48">videoUsageHwEncoder</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2734,7 +2734,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwProtected">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#51">videoUsageHwProtected</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#51">videoUsageHwProtected</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2742,7 +2742,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="videoUsageCapture">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#52">videoUsageCapture</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#52">videoUsageCapture</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2750,7 +2750,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="videoUsageDecryptorOutput">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#65">videoUsageDecryptorOutput</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#65">videoUsageDecryptorOutput</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2758,7 +2758,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwDecoderInternal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-sysmem/usages.fidl#69">videoUsageHwDecoderInternal</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#69">videoUsageHwDecoderInternal</a></td>
             <td>
                     <code>32</code>
                 </td>

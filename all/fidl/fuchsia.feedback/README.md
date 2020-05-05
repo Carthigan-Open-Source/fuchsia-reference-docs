@@ -210,6 +210,32 @@ e.g., not intended to be used for telemetry.</p>
             </td>
         </tr></table>
 
+## LastRebootInfoProvider {#LastRebootInfoProvider}
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#11)*
+
+<p>Get information about why a device last shutdown. The term reboot is used instead of shutdown
+since many developers phrase their questions about shutdowns in terms of reboots and most
+components are interested in knowing why the system just rebooted.</p>
+
+### Get {#Get}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>last_reboot</code></td>
+            <td>
+                <code><a class='link' href='#LastReboot'>LastReboot</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -365,6 +391,61 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### RebootReason {#RebootReason}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#33)*
+
+<p>Reasons why a device last rebooted.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>GENERIC_GRACEFUL</code></td>
+            <td><code>1</code></td>
+            <td><p>The device rebooted gracefully, e.g. because the user rebooted the device or the system
+software was updated.</p>
+<p>In the future, additional, more granular reasons for graceful reboots may be added when the
+platform can distinguish between them.</p>
+</td>
+        </tr><tr>
+            <td><code>COLD</code></td>
+            <td><code>2</code></td>
+            <td><p>The device booted from a cold state.</p>
+<p>This is most likely the result of an extended period of time without power or a device
+booting with Fuchsia for the first time.</p>
+</td>
+        </tr><tr>
+            <td><code>BRIEF_POWER_LOSS</code></td>
+            <td><code>3</code></td>
+            <td><p>The device rebooted due to a brief loss of power.</p>
+<p>On some hardware this could be the result of a user disconnecting, then reconnecting their
+device's power supply in rapid succession.</p>
+</td>
+        </tr><tr>
+            <td><code>BROWNOUT</code></td>
+            <td><code>4</code></td>
+            <td><p>The device rebooted because its voltage dipped below an allowable level
+without going to 0.</p>
+</td>
+        </tr><tr>
+            <td><code>KERNEL_PANIC</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_OUT_OF_MEMORY</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HARDWARE_WATCHDOG_TIMEOUT</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
+            <td><code>8</code></td>
             <td></td>
         </tr></table>
 
@@ -671,6 +752,46 @@ considered.</li>
 sub-namespacing, e.g., &quot;build.label&quot; and &quot;build.type&quot;, so that related annotations are
 grouped together (here related to &quot;build&quot;) when sorted lexicographically.</li>
 </ul>
+</td>
+        </tr></table>
+
+### LastReboot {#LastReboot}
+
+
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#16)*
+
+<p>Information about why a device last rebooted.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>graceful</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the last reboot was graceful, i.e. the device didn't reboot in response to an error
+and rebooted in a controlled manner. This can be determined from |reason|, however
+|graceful| is provided for clients that care don't need the detail |reason| provides.</p>
+<p>For instance, a reboot after a software update is graceful while a reboot due to the system
+running out of memory is not.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>reason</code></td>
+            <td>
+                <code><a class='link' href='#RebootReason'>RebootReason</a></code>
+            </td>
+            <td><p>Why a device last rebooted.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>uptime</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The uptime of the device before it rebooted.</p>
 </td>
         </tr></table>
 

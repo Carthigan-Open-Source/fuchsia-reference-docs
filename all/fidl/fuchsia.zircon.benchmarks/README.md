@@ -5,6 +5,20 @@
 
 ## **PROTOCOLS**
 
+## Notification {#Notification}
+*Defined in [fuchsia.zircon.benchmarks/async_loop.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/microbenchmarks/async_loop.fidl#8)*
+
+
+### Notify {#Notify}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## RoundTripService {#RoundTripService}
 *Defined in [fuchsia.zircon.benchmarks/round_trip_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/microbenchmarks/round_trip_service.fidl#8)*
 

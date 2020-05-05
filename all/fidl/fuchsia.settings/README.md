@@ -16,7 +16,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 <p>This call may fail if AccessibilitySettings are not accessible, possibly because of file
 system errors, not being supported on this product, or general service failures.</p>
-<p>DEPRECATED: new watches should use Watch2.</p>
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
 
 #### Request
 <table>
@@ -99,7 +99,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>DEPRECATED: new watches should use Watch2.</p>
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
 
 #### Request
 <table>
@@ -207,7 +207,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>DEPRECATED: new watches should use Watch2.</p>
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
 
 #### Request
 <table>
@@ -399,7 +399,7 @@ FILE_READ_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>DEPRECATED: new watches should use Watch2.</p>
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
 
 #### Request
 <table>
@@ -539,7 +539,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>DEPRECATED: new watches should use Watch2.</p>
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
 
 #### Request
 <table>
@@ -703,7 +703,7 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
-<p>DEPRECATED: new watches should use Watch2.</p>
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
 
 #### Request
 <table>
