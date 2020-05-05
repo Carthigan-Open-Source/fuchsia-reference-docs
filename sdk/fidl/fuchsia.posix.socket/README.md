@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BaseSocket {#BaseSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#33)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#36)*
 
 <p>A network socket.</p>
 <p>Once a socket has been retrieved from a <code>Provider</code>, this interface is then used to further
@@ -415,7 +415,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 ## DatagramSocket {#DatagramSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#56)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#59)*
 
 <p>A datagram socket.</p>
 <p>This type's <a class='link' href='../fuchsia.io.Node/'>fuchsia.io.Node</a>/<a class='link' href='../fuchsia.io.Node/#Describe'>Describe</a> method returns an eventpair which is used to signal
@@ -965,7 +965,7 @@ meant as an in-progress replacement.</p>
         </tr></table>
 
 ## StreamSocket {#StreamSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#77)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#80)*
 
 <p>A stream socket.</p>
 <p>This type's <a class='link' href='../fuchsia.io.Node/'>fuchsia.io.Node</a>/<a class='link' href='../fuchsia.io.Node/#Describe'>Describe</a> method returns a socket which is used to transfer data
@@ -1423,7 +1423,7 @@ buffered.</p>
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#89)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#92)*
 
 <p>Provider implements the POSIX sockets API.</p>
 
@@ -1519,7 +1519,7 @@ specified name doesn't exist.</p>
 ## **STRUCTS**
 
 ### BaseSocket_Bind_Response {#BaseSocket_Bind_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#37)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#40)*
 
 
 
@@ -1528,7 +1528,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### BaseSocket_Connect_Response {#BaseSocket_Connect_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#39)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#42)*
 
 
 
@@ -1537,7 +1537,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### BaseSocket_GetSockName_Response {#BaseSocket_GetSockName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#41)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#44)*
 
 
 
@@ -1553,7 +1553,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### BaseSocket_GetPeerName_Response {#BaseSocket_GetPeerName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#43)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#46)*
 
 
 
@@ -1569,7 +1569,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### BaseSocket_SetSockOpt_Response {#BaseSocket_SetSockOpt_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#45)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#48)*
 
 
 
@@ -1578,7 +1578,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### BaseSocket_GetSockOpt_Response {#BaseSocket_GetSockOpt_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#47)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#50)*
 
 
 
@@ -1594,7 +1594,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### DatagramSocket_Shutdown_Response {#DatagramSocket_Shutdown_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#60)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#63)*
 
 
 
@@ -1603,7 +1603,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### DatagramSocket_RecvMsg_Response {#DatagramSocket_RecvMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#62)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#65)*
 
 
 
@@ -1640,7 +1640,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### DatagramSocket_SendMsg_Response {#DatagramSocket_SendMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#67)*
 
 
 
@@ -1656,7 +1656,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### DatagramSocket_SendMsg2_Response {#DatagramSocket_SendMsg2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#69)*
 
 
 
@@ -1672,7 +1672,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### StreamSocket_Listen_Response {#StreamSocket_Listen_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#82)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#85)*
 
 
 
@@ -1681,7 +1681,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### StreamSocket_Accept_Response {#StreamSocket_Accept_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#84)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#87)*
 
 
 
@@ -1697,7 +1697,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### Provider_Socket2_Response {#Provider_Socket2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#91)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#94)*
 
 
 
@@ -1713,7 +1713,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#95)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#98)*
 
 
 
@@ -1729,7 +1729,7 @@ specified name doesn't exist.</p>
 </table>
 
 ### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#98)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#101)*
 
 
 
@@ -1753,7 +1753,7 @@ specified name doesn't exist.</p>
 ## **UNIONS**
 
 ### BaseSocket_Bind_Result {#BaseSocket_Bind_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#37)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#40)*
 
 
 <table>
@@ -1772,7 +1772,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### BaseSocket_Connect_Result {#BaseSocket_Connect_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#39)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#42)*
 
 
 <table>
@@ -1791,7 +1791,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### BaseSocket_GetSockName_Result {#BaseSocket_GetSockName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#41)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#44)*
 
 
 <table>
@@ -1810,7 +1810,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### BaseSocket_GetPeerName_Result {#BaseSocket_GetPeerName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#43)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#46)*
 
 
 <table>
@@ -1829,7 +1829,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### BaseSocket_SetSockOpt_Result {#BaseSocket_SetSockOpt_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#45)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#48)*
 
 
 <table>
@@ -1848,7 +1848,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### BaseSocket_GetSockOpt_Result {#BaseSocket_GetSockOpt_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#47)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#50)*
 
 
 <table>
@@ -1867,7 +1867,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### DatagramSocket_Shutdown_Result {#DatagramSocket_Shutdown_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#60)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#63)*
 
 
 <table>
@@ -1886,7 +1886,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### DatagramSocket_RecvMsg_Result {#DatagramSocket_RecvMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#62)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#65)*
 
 
 <table>
@@ -1905,7 +1905,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### DatagramSocket_SendMsg_Result {#DatagramSocket_SendMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#64)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#67)*
 
 
 <table>
@@ -1924,7 +1924,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### DatagramSocket_SendMsg2_Result {#DatagramSocket_SendMsg2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#66)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#69)*
 
 
 <table>
@@ -1943,7 +1943,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### StreamSocket_Listen_Result {#StreamSocket_Listen_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#82)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#85)*
 
 
 <table>
@@ -1962,7 +1962,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### StreamSocket_Accept_Result {#StreamSocket_Accept_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#84)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#87)*
 
 
 <table>
@@ -1981,7 +1981,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### Provider_Socket2_Result {#Provider_Socket2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#91)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#94)*
 
 
 <table>
@@ -2000,7 +2000,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#95)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#98)*
 
 
 <table>
@@ -2019,7 +2019,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#98)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#101)*
 
 
 <table>
@@ -2041,6 +2041,21 @@ specified name doesn't exist.</p>
 
 
 
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#20">INTERFACE_NAME_LENGTH</a></td>
+            <td>
+                    <code>15</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The maximum length of an interface name.</p>
+</td>
+        </tr>
+    
+</table>
+
 
 
 ## **TYPE ALIASES**
@@ -2060,9 +2075,9 @@ specified name doesn't exist.</p>
 socket options, we don't have a good sense of what we might want to send as payload.</p>
 </td>
         </tr><tr id="interface_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#20">interface_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-posix-socket/socket.fidl#23">interface_name</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
             <td><p>An interface name as a sequence of bytes.</p>
 </td>
         </tr></table>
