@@ -179,6 +179,8 @@ toc:
   path: /reference/fidl/fuchsia.hardware.power.statecontrol
 - title: fuchsia.hardware.pty
   path: /reference/fidl/fuchsia.hardware.pty
+- title: fuchsia.hardware.ram.metrics
+  path: /reference/fidl/fuchsia.hardware.ram.metrics
 - title: fuchsia.hardware.rtc
   path: /reference/fidl/fuchsia.hardware.rtc
 - title: fuchsia.hardware.sdio
