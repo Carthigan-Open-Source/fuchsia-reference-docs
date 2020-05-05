@@ -6,8 +6,13 @@
 ## **PROTOCOLS**
 
 ## SkipBlock {#SkipBlock}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#46)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#52)*
 
+<p>SkipBlock is a layer on top of a raw NAND device that skips bad blocks, but provides no
+higher-level processing like wear leveling.</p>
+<p>Skip-block partitions are used when data needs to be accessible by the bootloader. The
+bootloader doesn't understand the more advanced FTL partitions and this data isn't written
+frequently enough for performance or wear-leveling to be an issue.</p>
 
 ### GetPartitionInfo {#GetPartitionInfo}
 
