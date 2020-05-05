@@ -295,6 +295,14 @@ toc:
   path: /reference/fidl/fuchsia.net.ppp
 - title: fuchsia.net.stack
   path: /reference/fidl/fuchsia.net.stack
+- title: fuchsia.netemul.environment
+  path: /reference/fidl/fuchsia.netemul.environment
+- title: fuchsia.netemul.network
+  path: /reference/fidl/fuchsia.netemul.network
+- title: fuchsia.netemul.sandbox
+  path: /reference/fidl/fuchsia.netemul.sandbox
+- title: fuchsia.netemul.sync
+  path: /reference/fidl/fuchsia.netemul.sync
 - title: fuchsia.netstack
   path: /reference/fidl/fuchsia.netstack
 - title: fuchsia.overnet
