@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#72)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#73)*
 
 <p>Operation</p>
 <p>Packets are transmitted by writing data into the IO buffer and writing
@@ -212,7 +212,7 @@ When these are read, the signal is deasserted.</p>
     <tr>
             <td><code>device_status</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#DeviceStatus'>DeviceStatus</a></code>
             </td>
         </tr></table>
 
@@ -445,6 +445,19 @@ When these are read, the signal is deasserted.</p>
 
 
 
+## **BITS**
+
+### DeviceStatus {#DeviceStatus}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>ONLINE</td>
+            <td>1</td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -484,16 +497,8 @@ When these are read, the signal is deasserted.</p>
 change.  This is ZX_USER_SIGNAL_0.</p>
 </td>
         </tr>
-    <tr id="DEVICE_STATUS_ONLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#40">DEVICE_STATUS_ONLINE</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     <tr id="MAX_CLIENT_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#43">MAX_CLIENT_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#44">MAX_CLIENT_NAME_LEN</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -502,7 +507,7 @@ change.  This is ZX_USER_SIGNAL_0.</p>
 </td>
         </tr>
     <tr id="SET_CLIENT_NAME_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#47">SET_CLIENT_NAME_MAX_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#48">SET_CLIENT_NAME_MAX_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
