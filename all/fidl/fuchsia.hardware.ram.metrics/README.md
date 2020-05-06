@@ -1,0 +1,205 @@
+[TOC]
+
+# fuchsia.hardware.ram.metrics
+
+
+## **PROTOCOLS**
+
+## Device {#Device}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#49)*
+
+<p>Interface to obtain memory bandwidth usage measurements from hardware
+cycle counters. The interface supports up to 6 hardware counters
+(called channels) which aggregate up to 64 unique buses (called ports).</p>
+<p>An example of a possible configuration:
+channel[0] &lt;- A53x4 + M3x1
+channel[1] &lt;- gpu
+channel[2] &lt;- vpu + h264_decoder + hdmi
+channel[3] &lt;- image_isp + h264_encoder</p>
+<p>The number of channels and which bit patterns to use for each port
+are hardware specific. Proper estimation of actual bandwidth and
+bandwidth percentage utilization also requires knowledge of the memory
+configuration and possibly clock rates.</p>
+
+### MeasureBandwidth {#MeasureBandwidth}
+
+<p>Trigger one measurement. This can be called again before the reply
+arrives but it won't be serviced until previous requests are completed.</p>
+<p>The return on success is the measurement.</p>
+<p>The return on failure are as follows:
+ZX_ERR_INVALID_ARGS : The BandwidthMeasurementConfig values are incorrect.
+ZX_ERR_NOT_SUPPORTED : The BandwidthMeasurementConfig values are not supported
+by the hardware.
+ZX_ERR_SHOULD_WAIT : Too many requests pending. A future request might succeed.
+Other errors indicate internal failure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#BandwidthMeasurementConfig'>BandwidthMeasurementConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_MeasureBandwidth_Result'>Device_MeasureBandwidth_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#61)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BandwidthInfo'>BandwidthInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BandwidthMeasurementConfig {#BandwidthMeasurementConfig}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#12)*
+
+<p>Configures bus hardware to make one measurement.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>cycles_to_measure</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>How many bus cycles to perform the measurement over.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channels</code></td>
+            <td>
+                <code>uint64[8]</code>
+            </td>
+            <td><p>Contains which ports to aggregate for each channel.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GrantedCyclesResult {#GrantedCyclesResult}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#22)*
+
+<p>Contains the actual buys cycles granted to each channel. Not all hardware
+supports all 3 counters. If a counter is not supported the value
+returned is zero.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>read_cycles</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>write_cycles</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>readwrite_cycles</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BandwidthInfo {#BandwidthInfo}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channels</code></td>
+            <td>
+                <code>[8]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+## **UNIONS**
+
+### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#61)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_MeasureBandwidth_Response'>Device_MeasureBandwidth_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_CHANNELS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#9">MAX_COUNT_CHANNELS</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    
+</table>
+
+
+

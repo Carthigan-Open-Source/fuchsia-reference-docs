@@ -65,6 +65,49 @@ value in case new errors are returned in the future.</p>
 
 <p>Provides methods for DHCP Server configuration.</p>
 
+### StartServing {#StartServing}
+
+<p>Starts serving DHCP leases.</p>
+<p>Starts the DHCP server with the current set of parameters.</p>
+<p>On error the server remains in the stopped state. If the server is
+already serving, <code>StartServing</code> is a no-op.</p>
+<p>*error a zx.status indicating why the server could not be started.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_StartServing_Result'>Server_StartServing_Result</a></code>
+            </td>
+        </tr></table>
+
+### StopServing {#StopServing}
+
+<p>Stops serving DHCP leases.</p>
+<p>Stopping causes all the listening ports to be closed.</p>
+<p>Configuring parameters on the DHCP server is only allowed when the
+server is stopped.</p>
+<p>If the server is not currently serving, <code>StopServing</code> is a no-op.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### GetOption {#GetOption}
 
 <p>Returns the requested Option if it is supported.</p>
@@ -171,9 +214,9 @@ argument.</li>
 <p>Sets the Parameter to the argument. On success, the new parameter value
 can be queried by GetParameter or ListParameter immediately. However,
 the server may require a restart in order for the new Parameter value to
-take effect. To ensure expected operation, administrators should restart
-the server after mutating its parameters with SetParameter or
-ResetParameters.</p>
+take effect.</p>
+<p>Setting parameters is only allowed if the server is stopped.
+<code>ZX_ERR_BAD_STATE</code> is returned otherwise.</p>
 <ul>
 <li>request <code>value</code> a Parameter whose value will be set to the value of
 this argument.</li>
@@ -294,9 +337,9 @@ take effect immediately.</p>
 <p>Resets all DHCP server parameters to their default value. On success,
 the reset parameter values can be queried immediately with GetParameter
 or ListParameters. However, the server must be restarted before all new
-parameter values take effect. To ensure expected operation,
-administrators should restart the server after mutating its parameters
-with SetParameter or ResetParameters.</p>
+parameter values take effect.</p>
+<p>Setting parameters is only allowed if the server is stopped.
+<code>ZX_ERR_BAD_STATE</code> is returned otherwise.</p>
 <ul>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
@@ -365,8 +408,17 @@ which a Server can notify a client that its lease has been cleared.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Server_StartServing_Response {#Server_StartServing_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#103)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Server_GetOption_Response {#Server_GetOption_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#100)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#120)*
 
 
 
@@ -382,7 +434,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_GetParameter_Response {#Server_GetParameter_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#107)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#127)*
 
 
 
@@ -398,7 +450,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_SetOption_Response {#Server_SetOption_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#115)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#135)*
 
 
 
@@ -407,7 +459,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_SetParameter_Response {#Server_SetParameter_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#127)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#148)*
 
 
 
@@ -416,7 +468,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_ListOptions_Response {#Server_ListOptions_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#159)*
 
 
 
@@ -432,7 +484,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_ListParameters_Response {#Server_ListParameters_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#149)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#170)*
 
 
 
@@ -448,7 +500,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_ResetOptions_Response {#Server_ResetOptions_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#155)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#176)*
 
 
 
@@ -457,7 +509,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_ResetParameters_Response {#Server_ResetParameters_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#165)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#187)*
 
 
 
@@ -466,7 +518,7 @@ which a Server can notify a client that its lease has been cleared.</p>
 </table>
 
 ### Server_ClearLeases_Response {#Server_ClearLeases_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#173)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#195)*
 
 
 
@@ -1564,8 +1616,27 @@ to the Rebinding state.</p>
 </td>
         </tr></table>
 
+### Server_StartServing_Result {#Server_StartServing_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#103)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_StartServing_Response'>Server_StartServing_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Server_GetOption_Result {#Server_GetOption_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#100)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#120)*
 
 
 <table>
@@ -1584,7 +1655,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_GetParameter_Result {#Server_GetParameter_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#107)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#127)*
 
 
 <table>
@@ -1603,7 +1674,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_SetOption_Result {#Server_SetOption_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#115)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#135)*
 
 
 <table>
@@ -1622,7 +1693,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_SetParameter_Result {#Server_SetParameter_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#127)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#148)*
 
 
 <table>
@@ -1641,7 +1712,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_ListOptions_Result {#Server_ListOptions_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#159)*
 
 
 <table>
@@ -1660,7 +1731,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_ListParameters_Result {#Server_ListParameters_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#149)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#170)*
 
 
 <table>
@@ -1679,7 +1750,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_ResetOptions_Result {#Server_ResetOptions_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#155)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#176)*
 
 
 <table>
@@ -1698,7 +1769,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_ResetParameters_Result {#Server_ResetParameters_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#165)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#187)*
 
 
 <table>
@@ -1717,7 +1788,7 @@ to the Rebinding state.</p>
         </tr></table>
 
 ### Server_ClearLeases_Result {#Server_ClearLeases_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#173)*
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#195)*
 
 
 <table>

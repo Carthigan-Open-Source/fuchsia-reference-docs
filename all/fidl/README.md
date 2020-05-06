@@ -736,6 +736,10 @@
  by calling `OpenClient`.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.ram.metrics/index">fuchsia.hardware.ram.metrics</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.rtc/index">fuchsia.hardware.rtc</a></td>
     <td></td>
 </tr>
