@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#41)*
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#40)*
 
 
 ### GetBootProtocol {#GetBootProtocol}
@@ -50,26 +50,6 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             </td>
         </tr></table>
 
-### GetReportDescSize {#GetReportDescSize}
-
-<p>Get the size of the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
 ### GetReportDesc {#GetReportDesc}
 
 <p>Get the report descriptor</p>
@@ -87,101 +67,6 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             <td><code>desc</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr></table>
-
-### GetNumReports {#GetNumReports}
-
-<p>Get the number of reports in the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-### GetReportIds {#GetReportIds}
-
-<p>Get the report ids that are used in the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ids</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[256]</code>
-            </td>
-        </tr></table>
-
-### GetReportSize {#GetReportSize}
-
-<p>Get the size of a single report for the given (type, id) pair.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ReportType'>ReportType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ReportId'>ReportId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-### GetMaxInputReportSize {#GetMaxInputReportSize}
-
-<p>Get the maximum size of a single input report.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
             </td>
         </tr></table>
 
@@ -371,7 +256,7 @@ to be used for continuous polling of the reports.</p>
 ## **STRUCTS**
 
 ### DeviceIds {#DeviceIds}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#33)*
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#32)*
 
 <p>DeviceIds lets a clients determine the vendor and product id for a device.
 If the device is real HID device, then the id information
@@ -434,7 +319,7 @@ Type: <code>uint32</code>
 ### ReportType {#ReportType}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#22)*
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#21)*
 
 
 
@@ -484,14 +369,6 @@ Type: <code>uint8</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#19">MAX_REPORT_DATA</a></td>
             <td>
                     <code>8192</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_REPORT_IDS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#20">MAX_REPORT_IDS</a></td>
-            <td>
-                    <code>256</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
