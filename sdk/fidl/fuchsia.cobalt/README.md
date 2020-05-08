@@ -2207,6 +2207,34 @@ is the empty vector, then an empty vector is returned.</p>
             </td>
         </tr></table>
 
+### ListenForInitialized {#ListenForInitialized}
+
+<p>Requests that the caller be notified after the Cobalt FIDL service
+is in the fully-initialized state.</p>
+<p>Cobalt starts serving requests before it is fully initialized. In this
+pre-initialized state it will buffer incoming log events in memory
+but not complete their processing. After Cobalt becomes fully
+initialized the events in the bufer are fully processed.</p>
+<p>A partial list of things that must happen before Cobalt enters the
+fully-initialized state are:</p>
+<ul>
+<li>Cobalt must by notified by the timekeeper service that the system
+clock has become accurate--usually because the time has been
+fetched from a trusted network resource.</li>
+</ul>
+<p>The callback to this method will be invoked after Cobalt transistions</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
