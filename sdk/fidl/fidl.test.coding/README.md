@@ -62,6 +62,64 @@
             </td>
         </tr></table>
 
+## Example {#Example}
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#11)*
+
+
+### TwoWay {#TwoWay}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>in</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>out</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+### OneWay {#OneWay}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>in</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### OnEvent {#OnEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>out</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
 ## Handles {#Handles}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#10)*
 
