@@ -1047,7 +1047,15 @@ LE physical channels.</p>
             <td>
                 <code><a class='link' href='#Ltk'>Ltk</a></code>
             </td>
-            <td><p>The LE long-term key. Present if the link was encrypted.</p>
+            <td><p>The LE long-term key. Present if the link was encrypted. This field is superseded by the
+<code>peer_ltk</code> and <code>local_ltk</code> fields. It is invalid for the <code>ltk</code> field to be present
+simultaneously with the <code>peer_ltk</code> and <code>local_ltk</code> fields. In particular:</p>
+<ul>
+<li>LeData generated and notified by the Bluetooth system no longer populates this field.</li>
+<li>LeData supplied by a client of the Bluetooth system (e.g.
+<a class='link' href='#Bootstrap'>Bootstrap</a>) can continue to use this field but is encouraged to
+migrate to the new fields.</li>
+</ul>
 </td>
         </tr><tr>
             <td>5</td>
@@ -1065,12 +1073,38 @@ LE physical channels.</p>
             </td>
             <td><p>Connection Signature Resolving RemoteKey used for data signing without encryption.</p>
 </td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>peer_ltk</code></td>
+            <td>
+                <code><a class='link' href='#Ltk'>Ltk</a></code>
+            </td>
+            <td><p>LE long-term key used to encrypt a connection when the peer is in the LE
+Peripheral role.</p>
+<p>In legacy pairing (<code>peer_ltk.security.secure_connections</code> is false),
+this key corresponds to the key distributed by the peer. In Secure
+Connections pairing there is only one LTK and <code>peer_ltk</code> is the same as
+<code>local_ltk</code>.</p>
+</td>
+        </tr><tr>
+            <td>8</td>
+            <td><code>local_ltk</code></td>
+            <td>
+                <code><a class='link' href='#Ltk'>Ltk</a></code>
+            </td>
+            <td><p>LE long-term key used to encrypt a connection when the peer is in the LE
+Central role.</p>
+<p>In legacy pairing (<code>local_ltk.security.secure_connections</code> is false),
+this key corresponds to the key distributed by the local device. In Secure
+Connections pairing there is only one LTK and <code>local_ltk</code> is the same as
+<code>peer_ltk</code>.</p>
+</td>
         </tr></table>
 
 ### BredrData {#BredrData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#67)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#94)*
 
 
 
@@ -1116,7 +1150,7 @@ Simple Pairing or stronger.</p>
 ### BondingData {#BondingData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#85)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#113)*
 
 <p>Represents the bonding data for a single peer.</p>
 
@@ -1163,12 +1197,20 @@ Simple Pairing or stronger.</p>
             </td>
             <td><p>Bonding data that is present when this peer is paired on the BR/EDR transport.</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td><p>The identity address of the peer.</p>
+</td>
         </tr></table>
 
 ### HostData {#HostData}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#103)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#134)*
 
 <p>Represents persistent local host data.</p>
 
@@ -1193,7 +1235,7 @@ care to assign an IRK that consistent with the local bt-host identity.</p>
 ### Identity {#Identity}
 
 
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#125)*
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#156)*
 
 <p>Represents the persistent configuration of a single host-subsystem instance. This is used for
 identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
