@@ -1350,7 +1350,7 @@ status to be changed simultaneously.</p>
         </tr><tr>
             <td><code>channel</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#StreamConfig'>StreamConfig</a>&gt;</code>
+                <code><a class='link' href='../fuchsia.hardware.audio/'>fuchsia.hardware.audio</a>/<a class='link' href='../fuchsia.hardware.audio/#StreamConfig'>StreamConfig</a></code>
             </td>
         </tr></table>
 
