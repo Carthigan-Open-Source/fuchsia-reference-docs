@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Arguments {#Arguments}
-*Defined in [fuchsia.boot/arguments.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#20)*
+*Defined in [fuchsia.boot/arguments.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#20)*
 
 <p>Protocol for retrieving boot arguments.</p>
 
@@ -148,7 +148,7 @@ TODO(fxb/33460) - remove Collect once boot arguments have been componentised.</p
         </tr></table>
 
 ## FactoryItems {#FactoryItems}
-*Defined in [fuchsia.boot/factory-items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/factory-items.fidl#9)*
+*Defined in [fuchsia.boot/factory-items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/factory-items.fidl#9)*
 
 <p>Protocol for retrieving factory boot item payloads.</p>
 
@@ -185,7 +185,7 @@ extra field set to <code>extra</code>.</p>
         </tr></table>
 
 ## Items {#Items}
-*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/items.fidl#9)*
+*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/items.fidl#9)*
 
 <p>Protocol for retrieving boot item payloads.</p>
 
@@ -228,7 +228,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## ReadOnlyLog {#ReadOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/log.fidl#9)*
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#9)*
 
 <p>Protocol for providing the kernel log, readable.</p>
 
@@ -253,7 +253,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## WriteOnlyLog {#WriteOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/log.fidl#16)*
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#16)*
 
 <p>Protocol for providing the kernel log, writable.</p>
 
@@ -278,7 +278,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## RootJob {#RootJob}
-*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/root-job.fidl#11)*
+*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#11)*
 
 <p>Protocol for providing the root job.</p>
 <p>TODO(ZX-4072): Do not use this without first consulting the Zircon team.</p>
@@ -304,7 +304,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## RootJobForInspect {#RootJobForInspect}
-*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/root-job.fidl#19)*
+*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#19)*
 
 <p>Protocol for providing the root job with restricted rights, specifically:
 INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
@@ -330,7 +330,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr></table>
 
 ## RootResource {#RootResource}
-*Defined in [fuchsia.boot/root-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/root-resource.fidl#9)*
+*Defined in [fuchsia.boot/root-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-resource.fidl#9)*
 
 <p>Protocol for providing the root resource.</p>
 
@@ -359,7 +359,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 ## **STRUCTS**
 
 ### BoolPair {#BoolPair}
-*Defined in [fuchsia.boot/arguments.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#13)*
+*Defined in [fuchsia.boot/arguments.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#13)*
 
 
 
@@ -395,7 +395,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARGS_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#7">MAX_ARGS_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#7">MAX_ARGS_NAME_LENGTH</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -403,7 +403,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             <td></td>
         </tr>
     <tr id="MAX_ARGS_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#8">MAX_ARGS_VALUE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#8">MAX_ARGS_VALUE_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -411,7 +411,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             <td></td>
         </tr>
     <tr id="MAX_ARGS_COLLECT_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#10">MAX_ARGS_COLLECT_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#10">MAX_ARGS_COLLECT_LENGTH</a></td>
             <td>
                     <code>193</code>
                 </td>
@@ -419,7 +419,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             <td></td>
         </tr>
     <tr id="MAX_ARGS_VECTOR_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-boot/arguments.fidl#11">MAX_ARGS_VECTOR_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#11">MAX_ARGS_VECTOR_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
