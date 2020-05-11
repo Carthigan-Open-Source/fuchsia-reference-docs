@@ -606,8 +606,31 @@ LogicalBufferCollection will still go away.</p>
 
 
 
+### SetName {#SetName}
+
+<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
+only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
+multiple clients set different names then the larger priority value will win.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#307)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#312)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
