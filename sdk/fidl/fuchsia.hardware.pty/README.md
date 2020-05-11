@@ -14,7 +14,7 @@ Controlling PTY.</p>
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.pty/pty.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#41)*
+*Defined in [fuchsia.hardware.pty/pty.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#41)*
 
 
 ### Clone {#Clone}
@@ -735,7 +735,7 @@ Reads will simply block on non-active PTYs.</p>
 ## **STRUCTS**
 
 ### WindowSize {#WindowSize}
-*Defined in [fuchsia.hardware.pty/pty.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#23)*
+*Defined in [fuchsia.hardware.pty/pty.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#23)*
 
 
 
@@ -771,7 +771,7 @@ Reads will simply block on non-active PTYs.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FEATURE_RAW">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#21">FEATURE_RAW</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#21">FEATURE_RAW</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -781,7 +781,7 @@ Instead the character is read from the read() input path.</p>
 </td>
         </tr>
     <tr id="EVENT_HANGUP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#29">EVENT_HANGUP</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#29">EVENT_HANGUP</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -790,7 +790,7 @@ Instead the character is read from the read() input path.</p>
 </td>
         </tr>
     <tr id="EVENT_INTERRUPT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#31">EVENT_INTERRUPT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#31">EVENT_INTERRUPT</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -799,7 +799,7 @@ Instead the character is read from the read() input path.</p>
 </td>
         </tr>
     <tr id="EVENT_SUSPEND">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#33">EVENT_SUSPEND</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#33">EVENT_SUSPEND</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -808,7 +808,7 @@ Instead the character is read from the read() input path.</p>
 </td>
         </tr>
     <tr id="EVENT_MASK">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#35">EVENT_MASK</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#35">EVENT_MASK</a></td>
             <td>
                     <code>7</code>
                 </td>
@@ -817,7 +817,7 @@ Instead the character is read from the read() input path.</p>
 </td>
         </tr>
     <tr id="SIGNAL_EVENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-pty/pty.fidl#38">SIGNAL_EVENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.pty/pty.fidl#38">SIGNAL_EVENT</a></td>
             <td>
                     <code>33554432</code>
                 </td>
