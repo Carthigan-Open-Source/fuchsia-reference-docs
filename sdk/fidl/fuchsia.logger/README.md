@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#67)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#98)*
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
@@ -95,7 +95,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#87)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#118)*
 
 <p>Drains a program's logs.</p>
 
@@ -136,7 +136,7 @@ socket.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#107)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#138)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
@@ -181,7 +181,7 @@ socket.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#114)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#145)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -246,7 +246,7 @@ each batch in order to continue receiving future messages.</p>
 ## **STRUCTS**
 
 ### LogFilterOptions {#LogFilterOptions}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#23)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#53)*
 
 
 
@@ -293,7 +293,8 @@ each batch in order to continue receiving future messages.</p>
             <td>
                 <code><a class='link' href='#LogLevelFilter'>LogLevelFilter</a></code>
             </td>
-            <td></td>
+            <td><p>Severity used as threshold to determine logging level.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>tags</code></td>
@@ -311,7 +312,7 @@ Listener would be discarded if the limit is not followed.</p>
 </table>
 
 ### LogMessage {#LogMessage}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#50)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#81)*
 
 
 
@@ -379,30 +380,67 @@ count.</p>
 ### LogLevelFilter {#LogLevelFilter}
 Type: <code>int8</code>
 
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#9)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#14)*
 
+<p>Log levels used with log related filtering.
+Filtering uses a heuristic based on a threshold of
+minimum severity level - with any log equal to or
+greater than the threshold being included in the
+printable logs.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
+            <td><code>DEPRECATED_NONE</code></td>
             <td><code>-1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>INFO</code></td>
+            <td><code>DEPRECATED_INFO</code></td>
             <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>WARN</code></td>
+            <td><code>DEPRECATED_WARN</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>ERROR</code></td>
+            <td><code>DEPRECATED_ERROR</code></td>
             <td><code>2</code></td>
             <td></td>
         </tr><tr>
-            <td><code>FATAL</code></td>
+            <td><code>DEPRECATED_FATAL</code></td>
             <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ALL</code></td>
+            <td><code>-127</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>TRACE</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DEBUG</code></td>
+            <td><code>32</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INFO</code></td>
+            <td><code>48</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WARN</code></td>
+            <td><code>64</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ERROR</code></td>
+            <td><code>80</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FATAL</code></td>
+            <td><code>96</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>127</code></td>
             <td></td>
         </tr></table>
 
@@ -417,8 +455,44 @@ Type: <code>int8</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TAGS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#18">MAX_TAGS</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LOG_SEVERITY_STEP_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#36">LOG_SEVERITY_STEP_SIZE</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The interval between discrete log severity levels</p>
+</td>
+        </tr>
+    <tr id="LOG_SEVERITY_MAX_STEP">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#39">LOG_SEVERITY_MAX_STEP</a></td>
+            <td>
+                    <code>6</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Maximum available log severity.</p>
+</td>
+        </tr>
+    <tr id="LOG_VERBOSITY_STEP_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#42">LOG_VERBOSITY_STEP_SIZE</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The interval between discrete log verbosity levels</p>
+</td>
+        </tr>
+    <tr id="LOG_LEVEL_DEFAULT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#45">LOG_LEVEL_DEFAULT</a></td>
+            <td>
+                    <code>48</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Default log level used to initialize loggers.</p>
+</td>
+        </tr>
+    <tr id="MAX_TAGS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#48">MAX_TAGS</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -427,7 +501,7 @@ Type: <code>int8</code>
 </td>
         </tr>
     <tr id="MAX_TAG_LEN_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#21">MAX_TAG_LEN_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#51">MAX_TAG_LEN_BYTES</a></td>
             <td>
                     <code>63</code>
                 </td>
@@ -436,7 +510,7 @@ Type: <code>int8</code>
 </td>
         </tr>
     <tr id="MAX_TAGS_PER_LOG_MESSAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#45">MAX_TAGS_PER_LOG_MESSAGE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#76">MAX_TAGS_PER_LOG_MESSAGE</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -445,7 +519,7 @@ Type: <code>int8</code>
 </td>
         </tr>
     <tr id="MAX_DATAGRAM_LEN_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#48">MAX_DATAGRAM_LEN_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#79">MAX_DATAGRAM_LEN_BYTES</a></td>
             <td>
                     <code>2032</code>
                 </td>
@@ -454,7 +528,7 @@ Type: <code>int8</code>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#103">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-logger/logger.fidl#134">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
