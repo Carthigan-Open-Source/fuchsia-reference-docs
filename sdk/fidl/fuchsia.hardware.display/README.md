@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Provider {#Provider}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#187)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#183)*
 
 <p>Provider for display controllers.</p>
 <p>The driver supports two simultaneous clients - a primary client and a virtcon
@@ -85,7 +85,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
         </tr></table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#225)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#221)*
 
 <p>Interface for accessing the display hardware.</p>
 <p>A display configuration can be separated into two parts: the layer layout and
@@ -899,7 +899,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 ## **STRUCTS**
 
 ### Controller_IsCaptureSupported_Response {#Controller_IsCaptureSupported_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#494)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#490)*
 
 
 
@@ -915,7 +915,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#503)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#499)*
 
 
 
@@ -931,7 +931,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_StartCapture_Response {#Controller_StartCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#510)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#506)*
 
 
 
@@ -940,7 +940,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 </table>
 
 ### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#514)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#510)*
 
 
 
@@ -1097,21 +1097,11 @@ If this value is not available, set to a best guess value and set the flag</p>
 to actual values reported by the display.</p>
 </td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>vsync_acknowledge_rate</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Maximum number of vsync messages sent by driver before acknowledge is needed
-To acknowledge, client needs to use AcknowledgeVsync API and provide the cookie
-that was provided as part of the receive vsync message</p>
-</td>
-            <td>No default</td>
         </tr>
 </table>
 
 ### ImageConfig {#ImageConfig}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#86)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#82)*
 
 
 
@@ -1148,7 +1138,7 @@ that was provided as part of the receive vsync message</p>
 </table>
 
 ### Frame {#Frame}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#125)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#121)*
 
 
 
@@ -1185,7 +1175,7 @@ that was provided as part of the receive vsync message</p>
 </table>
 
 ### ClientCompositionOp {#ClientCompositionOp}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#176)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#172)*
 
 
 
@@ -1243,7 +1233,7 @@ Type: <code>uint8</code>
 ### Transform {#Transform}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#105)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#101)*
 
 
 
@@ -1285,7 +1275,7 @@ Type: <code>uint8</code>
 ### AlphaMode {#AlphaMode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#116)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#112)*
 
 
 
@@ -1307,7 +1297,7 @@ Type: <code>uint8</code>
 ### ClientCompositionOpcode {#ClientCompositionOpcode}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#134)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#130)*
 
 
 
@@ -1349,7 +1339,7 @@ Type: <code>uint8</code>
 ### ConfigResult {#ConfigResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#162)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#158)*
 
 
 
@@ -1383,7 +1373,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#494)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#490)*
 
 
 <table>
@@ -1402,7 +1392,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_ImportImageForCapture_Result {#Controller_ImportImageForCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#503)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#499)*
 
 
 <table>
@@ -1421,7 +1411,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_StartCapture_Result {#Controller_StartCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#510)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#506)*
 
 
 <table>
@@ -1440,7 +1430,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_ReleaseCapture_Result {#Controller_ReleaseCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#514)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#510)*
 
 
 <table>
@@ -1490,7 +1480,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="TYPE_SIMPLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#100">TYPE_SIMPLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#96">TYPE_SIMPLE</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1498,7 +1488,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="TYPE_CAPTURE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#102">TYPE_CAPTURE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#98">TYPE_CAPTURE</a></td>
             <td>
                     <code>10</code>
                 </td>
