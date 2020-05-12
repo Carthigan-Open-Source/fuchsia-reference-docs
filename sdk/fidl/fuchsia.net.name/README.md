@@ -137,7 +137,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 
 *Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#14)*
 
-<p>Extra information about DNS servers discovered through DHCP.</p>
+<p>Extra information about DNS servers discovered through DHCPv4.</p>
 
 
 <table>
@@ -172,10 +172,30 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 </td>
         </tr></table>
 
+### Dhcpv6DnsServerSource {#Dhcpv6DnsServerSource}
+
+
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#26)*
+
+<p>Extra information about DNS servers discovered through DHCPv6.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source_interface</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The interface index over which this server was discovered.</p>
+</td>
+        </tr></table>
+
 ### DnsServer {#DnsServer}
 
 
-*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#37)*
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#45)*
 
 <p>A DNS server configuration.</p>
 
@@ -206,7 +226,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 ## **UNIONS**
 
 ### DnsServerSource {#DnsServerSource}
-*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#26)*
+*Defined in [fuchsia.net.name/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/dns.fidl#32)*
 
 <p>The configuration source for a <a class='link' href='#DnsServer'>DnsServer</a>.</p>
 
@@ -224,7 +244,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
             <td>
                 <code><a class='link' href='#DhcpDnsServerSource'>DhcpDnsServerSource</a></code>
             </td>
-            <td><p>The server was discovered through DHCP.</p>
+            <td><p>The server was discovered through DHCPv4.</p>
 </td>
         </tr><tr>
             <td><code>ndp</code></td>
@@ -232,6 +252,13 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
                 <code><a class='link' href='#NdpDnsServerSource'>NdpDnsServerSource</a></code>
             </td>
             <td><p>The server was discovered through an NDP Router Advertisement.</p>
+</td>
+        </tr><tr>
+            <td><code>dhcpv6</code></td>
+            <td>
+                <code><a class='link' href='#Dhcpv6DnsServerSource'>Dhcpv6DnsServerSource</a></code>
+            </td>
+            <td><p>The server was discovered through DHCPv6.</p>
 </td>
         </tr></table>
 
