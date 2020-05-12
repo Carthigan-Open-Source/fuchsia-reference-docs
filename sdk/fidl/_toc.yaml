@@ -235,8 +235,14 @@ toc:
   path: /reference/fidl/fuchsia.ldsvc
 - title: fuchsia.legacymetrics
   path: /reference/fidl/fuchsia.legacymetrics
+- title: fuchsia.location
+  path: /reference/fidl/fuchsia.location
 - title: fuchsia.location.namedplace
   path: /reference/fidl/fuchsia.location.namedplace
+- title: fuchsia.location.position
+  path: /reference/fidl/fuchsia.location.position
+- title: fuchsia.location.sensor
+  path: /reference/fidl/fuchsia.location.sensor
 - title: fuchsia.logger
   path: /reference/fidl/fuchsia.logger
 - title: fuchsia.lowpan.spinel

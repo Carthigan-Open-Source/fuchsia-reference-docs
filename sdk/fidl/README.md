@@ -484,10 +484,25 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.location/index">fuchsia.location</a></td>
+    <td> Types which are useful across multiple location libraries.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.location.namedplace/index">fuchsia.location.namedplace</a></td>
     <td> Protocols and types related to named places. Named places include cities,
  countries, regions, etc. This specifically excludes protocols and types
  related to latitude and longitude.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.position/index">fuchsia.location.position</a></td>
+    <td> Protocols and types related to positions.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.sensor/index">fuchsia.location.sensor</a></td>
+    <td> Protocols and types related to sensors.
 </td>
 </tr>
 <tr>

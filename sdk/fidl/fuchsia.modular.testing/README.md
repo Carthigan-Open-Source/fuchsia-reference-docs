@@ -203,7 +203,7 @@ is sent, and this InterceptedComponent handle is closed.</p>
 ## **STRUCTS**
 
 ### ComponentService {#ComponentService}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#183)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#182)*
 
 <p>Describes a service to be provided by a component instance.</p>
 
@@ -238,7 +238,7 @@ The service is retrieved from this component's /out/svc namespace.</p>
 ### TestHarnessSpec {#TestHarnessSpec}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#110)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#109)*
 
 <p>Defines the setup of an environment running an instance of the modular
 framework used for testing purposes. This table is supplied to
@@ -247,7 +247,6 @@ connection to close with an epitaph of <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>By default, the following services are made available to the hermetic
 environment:</p>
 <ul>
-<li>fuchsia.identity.account.AccountManager</li>
 <li>fuchsia.devicesettings.DeviceSettingsManager</li>
 </ul>
 <p>Additional services may be supplied using using
@@ -345,7 +344,7 @@ parent environment.</p>
 ### EnvironmentServicesSpec {#EnvironmentServicesSpec}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#165)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#164)*
 
 <p>Options for configuring the test harness environment with services.</p>
 <p>If the same service is provided in more than one place, <code>TestHarness</code>
@@ -382,7 +381,7 @@ environment's life.</p>
 ### InterceptSpec {#InterceptSpec}
 
 
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#194)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#193)*
 
 <p>Describes a component to intercept. Malformed parameters result in closing
 <code>TestHarness</code> with a <code>ZX_ERR_INVALID_ARGS</code> epitaph.</p>
