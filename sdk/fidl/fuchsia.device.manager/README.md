@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Administrator {#Administrator}
-*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#35)*
+*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#20)*
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
@@ -1034,6 +1034,46 @@ and bytes <code>available</code> to write.</p>
             </td>
         </tr></table>
 
+## SystemStateTransition {#SystemStateTransition}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/system-state-transition.fidl#27)*
+
+<p>Provides protocol for managing driver manager and all the devices during a
+system state transition.</p>
+
+### SetTerminationSystemState {#SetTerminationSystemState}
+
+<p>Sets and updates the termination SystemPowerState of driver_manager.
+On Success, the system power state is cached. The next time
+driver_manager's stop event is triggered, driver_manager suspends
+the system to &quot;state&quot;.
+Returns ZX_ERR_INVALID_ARGS if the system power state is not a shutdown/reboot
+state(SYSTEM_POWER_STATE_POWEROFF, SYSTEM_POWER_STATE_REBOOT,
+SYSTEM_POWER_STATE_REBOOT_BOOTLOADER,
+SYSTEM_POWER_STATE_REBOOT_RECOVERY, SYSTEM_POWER_STATE_MEXEC)
+Returns ZX_ERR_BAD_STATE if driver_manager is unable to save the state.
+Each time the api is called the termination state is updated and cached.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#SystemPowerState'>SystemPowerState</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SystemStateTransition_SetTerminationSystemState_Result'>SystemStateTransition_SetTerminationSystemState_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -1428,47 +1468,18 @@ and bytes <code>available</code> to write.</p>
         </tr>
 </table>
 
-
-
-## **ENUMS**
-
-### SystemPowerState {#SystemPowerState}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#22)*
+### SystemStateTransition_SetTerminationSystemState_Response {#SystemStateTransition_SetTerminationSystemState_Response}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/system-state-transition.fidl#38)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SYSTEM_POWER_STATE_FULLY_ON</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT_BOOTLOADER</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT_RECOVERY</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_POWEROFF</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_MEXEC</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_SUSPEND_RAM</code></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr></table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
+
+## **ENUMS**
 
 ### CompatibilityTestStatus {#CompatibilityTestStatus}
 Type: <code>uint32</code>
@@ -1505,6 +1516,44 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr>
             <td><code>ERR_INTERNAL</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr></table>
+
+### SystemPowerState {#SystemPowerState}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/system-state-transition.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SYSTEM_POWER_STATE_FULLY_ON</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_REBOOT</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_REBOOT_BOOTLOADER</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_REBOOT_RECOVERY</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_POWEROFF</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_MEXEC</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_SUSPEND_RAM</code></td>
             <td><code>7</code></td>
             <td></td>
         </tr></table>
@@ -1838,6 +1887,25 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### SystemStateTransition_SetTerminationSystemState_Result {#SystemStateTransition_SetTerminationSystemState_Result}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/system-state-transition.fidl#38)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SystemStateTransition_SetTerminationSystemState_Response'>SystemStateTransition_SetTerminationSystemState_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **BITS**
@@ -1860,7 +1928,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SUSPEND_FLAG_REBOOT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#12">SUSPEND_FLAG_REBOOT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#11">SUSPEND_FLAG_REBOOT</a></td>
             <td>
                     <code>3705405696</code>
                 </td>
@@ -1869,7 +1937,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_BOOTLOADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#13">SUSPEND_FLAG_REBOOT_BOOTLOADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#12">SUSPEND_FLAG_REBOOT_BOOTLOADER</a></td>
             <td>
                     <code>3705405697</code>
                 </td>
@@ -1877,7 +1945,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_RECOVERY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#14">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#13">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
             <td>
                     <code>3705405698</code>
                 </td>
@@ -1885,7 +1953,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_POWEROFF">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#15">SUSPEND_FLAG_POWEROFF</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#14">SUSPEND_FLAG_POWEROFF</a></td>
             <td>
                     <code>3705405952</code>
                 </td>
@@ -1893,7 +1961,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_MEXEC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#16">SUSPEND_FLAG_MEXEC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#15">SUSPEND_FLAG_MEXEC</a></td>
             <td>
                     <code>3705406208</code>
                 </td>
@@ -1901,17 +1969,9 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_SUSPEND_RAM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#17">SUSPEND_FLAG_SUSPEND_RAM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#16">SUSPEND_FLAG_SUSPEND_RAM</a></td>
             <td>
                     <code>3705406464</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#31">MAX_SYSTEM_POWER_STATES</a></td>
-            <td>
-                    <code>7</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -2001,6 +2061,14 @@ Type: <code>uint32</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#62">BIND_PROGRAM_INSTRUCTIONS_MAX</a></td>
             <td>
                     <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SYSTEM_POWER_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/system-state-transition.fidl#22">MAX_SYSTEM_POWER_STATES</a></td>
+            <td>
+                    <code>7</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
