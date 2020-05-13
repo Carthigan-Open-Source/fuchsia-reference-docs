@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#49)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#51)*
 
 <p>Interface to obtain memory bandwidth usage measurements from hardware
 cycle counters. The interface supports up to 6 hardware counters
@@ -59,7 +59,7 @@ Other errors indicate internal failure.</p>
 ## **STRUCTS**
 
 ### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#61)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#63)*
 
 
 
@@ -147,6 +147,13 @@ returned is zero.</p>
             <td></td>
             <td>No default</td>
         </tr><tr>
+            <td><code>frequency</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>channels</code></td>
             <td>
                 <code>[8]</code>
@@ -165,7 +172,7 @@ returned is zero.</p>
 ## **UNIONS**
 
 ### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#61)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#63)*
 
 
 <table>
