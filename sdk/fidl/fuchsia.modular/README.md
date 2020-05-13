@@ -349,7 +349,7 @@ return an empty vector.</p>
 information by the framework. For example, a Module gets it from its
 ModuleContext and an Agent gets it from its AgentContext.</p>
 
-### ConnectToAgent {#ConnectToAgent}
+### DeprecatedConnectToAgent {#DeprecatedConnectToAgent}
 
 <p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
 to connect to services provided by agents. See
@@ -379,32 +379,7 @@ connect to it.</p>
 
 
 
-### DeprecatedConnectToAgent {#DeprecatedConnectToAgent}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>incoming_services</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AgentController'>AgentController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ConnectToAgentService {#ConnectToAgentService}
+### DeprecatedConnectToAgentService {#DeprecatedConnectToAgentService}
 
 <p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
 to connect to services provided by agents. See
@@ -421,21 +396,6 @@ specified, and an agent for the <code>request.service_name</code> is not found</
 <li><code>ZX_ERR_PEER_CLOSED</code> -- if <code>request.service_name</code> is not available from
 the agent (either specified or discovered)</li>
 </ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#AgentServiceRequest'>AgentServiceRequest</a></code>
-            </td>
-        </tr></table>
-
-
-
-### DeprecatedConnectToAgentService {#DeprecatedConnectToAgentService}
-
 
 #### Request
 <table>
@@ -3350,7 +3310,7 @@ If parent is dismissed, child is dismissed as well.</p>
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#51)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#45)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 

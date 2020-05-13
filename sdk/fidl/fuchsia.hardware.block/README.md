@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Block {#Block}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#80)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#80)*
 
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
@@ -172,7 +172,7 @@ this is going to move into the device FIDL API.</p>
         </tr></table>
 
 ## InspectVmoProvider {#InspectVmoProvider}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#10)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#10)*
 
 <p>It is treated as a separate protocol for extension if necessary.</p>
 
@@ -200,7 +200,7 @@ this is going to move into the device FIDL API.</p>
         </tr></table>
 
 ## Ftl {#Ftl}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#16)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#16)*
 
 
 ### GetVmo {#GetVmo}
@@ -251,7 +251,7 @@ this is going to move into the device FIDL API.</p>
 ## **STRUCTS**
 
 ### BlockInfo {#BlockInfo}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#26)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#26)*
 
 <p>Describes metatadata about a block device.</p>
 
@@ -301,7 +301,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 </table>
 
 ### BlockStats {#BlockStats}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#46)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#46)*
 
 <p>Describes statistics about the operations on the block device since boot.
 storage_metrics.CallStat.bytes_transferred is number of bytes requested
@@ -361,7 +361,7 @@ to be transferred.</p>
 </table>
 
 ### VmoId {#VmoId}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#69)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#69)*
 
 <p>A client-identifier to a VMO.
 This value may be utilized by clients to refer to a VMO which is being held
@@ -380,7 +380,7 @@ by a block device server.</p>
 </table>
 
 ### InspectVmoProvider_GetVmo_Response {#InspectVmoProvider_GetVmo_Response}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#13)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#13)*
 
 
 
@@ -404,7 +404,7 @@ by a block device server.</p>
 ## **UNIONS**
 
 ### InspectVmoProvider_GetVmo_Result {#InspectVmoProvider_GetVmo_Result}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/ftl.fidl#13)*
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#13)*
 
 
 <table>
@@ -430,7 +430,7 @@ by a block device server.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FLAG_READONLY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#10">FLAG_READONLY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#10">FLAG_READONLY</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -439,7 +439,7 @@ by a block device server.</p>
 </td>
         </tr>
     <tr id="FLAG_REMOVABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#13">FLAG_REMOVABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#13">FLAG_REMOVABLE</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -448,7 +448,7 @@ by a block device server.</p>
 </td>
         </tr>
     <tr id="FLAG_BOOTPART">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#16">FLAG_BOOTPART</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#16">FLAG_BOOTPART</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -457,7 +457,7 @@ by a block device server.</p>
 </td>
         </tr>
     <tr id="FLAG_TRIM_SUPPORT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#19">FLAG_TRIM_SUPPORT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#19">FLAG_TRIM_SUPPORT</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -466,7 +466,7 @@ by a block device server.</p>
 </td>
         </tr>
     <tr id="MAX_TRANSFER_UNBOUNDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#23">MAX_TRANSFER_UNBOUNDED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#23">MAX_TRANSFER_UNBOUNDED</a></td>
             <td>
                     <code>4294967295</code>
                 </td>
@@ -476,7 +476,7 @@ effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
     <tr id="VMOID_INVALID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block/block.fidl#75">VMOID_INVALID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#75">VMOID_INVALID</a></td>
             <td>
                     <code>0</code>
                 </td>
