@@ -376,6 +376,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.rpmb/index">fuchsia.hardware.rpmb</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.rtc/index">fuchsia.hardware.rtc</a></td>
     <td></td>
 </tr>
