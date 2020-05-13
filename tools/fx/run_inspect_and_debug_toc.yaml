@@ -57,6 +57,8 @@ toc:
   path: /reference/tools/fx/cmd/run-dart-action.md
 - title: "run-e2e-tests"
   path: /reference/tools/fx/cmd/run-e2e-tests.md
+- title: "run-in-build"
+  path: /reference/tools/fx/cmd/run-in-build.md
 - title: "run-recovery"
   path: /reference/tools/fx/cmd/run-recovery.md
 - title: "sniff"

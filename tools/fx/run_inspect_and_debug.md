@@ -31,6 +31,7 @@ Command | Description
 [overnet](cmd/overnet.md) | start an overnet host-pipe to target device
 [run-dart-action](cmd/run-dart-action.md) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | run e2e tests
+[run-in-build](cmd/run-in-build.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | start Fuchsia System Recovery in qemu
 [sniff](cmd/sniff.md) | packet capture and display tool
 [traceutil](cmd/traceutil.md) | Fuchsia tracing utility

@@ -39,6 +39,7 @@ Command | Category | Description
 [goma_auth](cmd/goma_auth.md) | [Build](build) | set up authentication for the Goma distributed compilation client
 [goma_ctl](cmd/goma_ctl.md) | [Build](build) | control the local Goma distributed compilation client
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation) | create markdown docs for fx subcommands
+[is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
@@ -87,6 +88,7 @@ Command | Category | Description
 [test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | [EXPERIMENTAL] Entry point for all Fuchsia tests (host and target)
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery) | unset the default device to interact with
 [update](cmd/update.md) | [Software delivery](software_delivery) | alias for fx ota
+[update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery) | check if packages are in base and update the device if needed
 [use](cmd/use.md) | [Build](build) | re-use a previous build directory set up by `fx set`
 [vendor](cmd/vendor.md) | [Other](other) | forward commands to vendor/\*/scripts/devshell
 [wait](cmd/wait.md) | [Device management](device_management) | wait for a shell to become available
@@ -122,7 +124,7 @@ Command | Category | Description
 [flutter-attach](cmd/flutter-attach.md) | [Run, inspect and debug](run_inspect_and_debug) | attach to a running flutter module to enable hot reload and debugging
 [format-code](cmd/format-code.md) | [Source tree](source_tree) | runs source formatters on modified files
 [fuzz](cmd/fuzz.md) | [Run, inspect and debug](run_inspect_and_debug) | run a fuzz test on target a device
-[gc](cmd/gc.md) | [Software Delivery](software_delivery) | garbage collect packages on the target (reboots!)
+[gc](cmd/gc.md) | [Software delivery](software_delivery) | garbage collect packages on the target (reboots!)
 [gce](cmd/gce.md) | [Other](other) | Google Compute Engine commands
 [gen-cargo](cmd/gen-cargo.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree) | generate symlinks to Rust Cargo.toml output files
@@ -139,6 +141,7 @@ Command | Category | Description
 [roll-compiler](cmd/roll-compiler.md) | [Other](other) | 
 [run-dart-action](cmd/run-dart-action.md) | [Run, inspect and debug](run_inspect_and_debug) | Run Dart actions (analysis, test, target-test)
 [run-e2e-tests](cmd/run-e2e-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run e2e tests
+[run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug) | start Fuchsia System Recovery in qemu
 [rustdoc](cmd/rustdoc.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation) | generate documentation for Rust code

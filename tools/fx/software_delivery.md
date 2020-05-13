@@ -4,6 +4,7 @@ Command | Description
 ------- | -----------
 [add-update-source](cmd/add-update-source.md) | register dev host as target's update source
 [build-push](cmd/build-push.md) | build Fuchsia and push to device
+[is-package-server-running](cmd/is-package-server-running.md) | check if the package server is running
 [mkzedboot](cmd/mkzedboot.md) | make a zedboot USB key
 [netboot](cmd/netboot.md) | run bootserver for netbooting
 [ota](cmd/ota.md) | perform a system OTA on a connected device
@@ -13,6 +14,7 @@ Command | Description
 [serve](cmd/serve.md) | start `pave` and `serve-updates` in a single command
 [serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device
 [update](cmd/update.md) | alias for fx ota
+[update-if-in-base](cmd/update-if-in-base.md) | check if packages are in base and update the device if needed
 [delta](cmd/delta.md) | compare all built Fuchsia packages with a prior package snapshot
 [gc](cmd/gc.md) | garbage collect packages on the target (reboots!)
 [mkinstaller](cmd/mkinstaller.md) | make a Fuchsia installer image

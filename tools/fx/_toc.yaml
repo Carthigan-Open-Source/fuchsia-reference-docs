@@ -31,10 +31,6 @@ toc:
   path: /reference/tools/fx/software_delivery
   section:
   - include: /reference/tools/fx/software_delivery_toc.yaml
-- title: "Software Delivery commands"
-  path: /reference/tools/fx/software_delivery
-  section:
-  - include: /reference/tools/fx/software_delivery_toc.yaml
 - title: "Source tree commands"
   path: /reference/tools/fx/source_tree
   section:

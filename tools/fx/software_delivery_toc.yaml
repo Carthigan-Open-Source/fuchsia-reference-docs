@@ -3,6 +3,8 @@ toc:
   path: /reference/tools/fx/cmd/add-update-source.md
 - title: "build-push"
   path: /reference/tools/fx/cmd/build-push.md
+- title: "is-package-server-running"
+  path: /reference/tools/fx/cmd/is-package-server-running.md
 - title: "mkzedboot"
   path: /reference/tools/fx/cmd/mkzedboot.md
 - title: "netboot"
@@ -21,6 +23,8 @@ toc:
   path: /reference/tools/fx/cmd/serve-updates.md
 - title: "update"
   path: /reference/tools/fx/cmd/update.md
+- title: "update-if-in-base"
+  path: /reference/tools/fx/cmd/update-if-in-base.md
 - title: "delta"
   path: /reference/tools/fx/cmd/delta.md
 - title: "gc"

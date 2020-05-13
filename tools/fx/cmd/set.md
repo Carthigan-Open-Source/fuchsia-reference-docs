@@ -96,6 +96,7 @@ optional arguments:
                         Multiple labels can be provided delimited by commas
                         or the --with-base argument can be provided multiple
                         times.
+  --cargo-toml-gen      Enable generation of Cargo.toml files
 
 Example:
 
