@@ -5,6 +5,39 @@
 
 ## **PROTOCOLS**
 
+## CrashReportingProductRegister {#CrashReportingProductRegister}
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#13)*
+
+<p>Allows a component to choose a different crash reporting product to file crashes for that
+component under.</p>
+<p>By default, all crashes detected by the platform are filed under a single product on the crash
+server. This API allows components to choose their own product while still benefiting from the
+platform's exception handling and crash reporting.</p>
+
+### Upsert {#Upsert}
+
+<p>Updates or inserts a crash reporting product for a given component URL.</p>
+<p>Upsert() may be called multiple times for the same |component_url|, e.g., once for each
+launch of the component, in which case only the most recent call's product information
+will be used in crash reports.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>product</code></td>
+            <td>
+                <code><a class='link' href='#CrashReportingProduct'>CrashReportingProduct</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## CrashReporter {#CrashReporter}
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#12)*
 
@@ -452,6 +485,47 @@ without going to 0.</p>
 
 
 ## **TABLES**
+
+### CrashReportingProduct {#CrashReportingProduct}
+
+
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#23)*
+
+<p>Product release information to report to the crash server.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The product name on the crash server.</p>
+<ul>
+<li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>version</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional product version of the component.</p>
+<p>If no version is specified then none is reported to the crash server.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>channel</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional product release channel for the component, e.g., &quot;canary&quot;, &quot;beta&quot;, &quot;stable&quot;.</p>
+<p>If no channel is specified then none is reported to the crash server.</p>
+</td>
+        </tr></table>
 
 ### CrashReport {#CrashReport}
 
