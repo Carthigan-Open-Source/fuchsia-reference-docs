@@ -297,6 +297,8 @@ toc:
   path: /reference/fidl/fuchsia.net.mdns
 - title: fuchsia.net.name
   path: /reference/fidl/fuchsia.net.name
+- title: fuchsia.net.neighbor
+  path: /reference/fidl/fuchsia.net.neighbor
 - title: fuchsia.net.oldhttp
   path: /reference/fidl/fuchsia.net.oldhttp
 - title: fuchsia.net.ppp

@@ -614,6 +614,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.neighbor/index">fuchsia.net.neighbor</a></td>
+    <td> # Overview of fuchsia.net.neighbor</td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.oldhttp/index">fuchsia.net.oldhttp</a></td>
     <td></td>
 </tr>
