@@ -6,13 +6,14 @@
 ## **PROTOCOLS**
 
 ## TimeService {#TimeService}
-*Defined in [fuchsia.deprecatedtimezone/deprecated_time_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_service.fidl#9)*
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_service.fidl#16)*
 
 <p>Interface to allow manual updates of the system time.</p>
 
 ### Update {#Update}
 
-<p>Requests an immediate update of the time from network.</p>
+<p>Requests an immediate update of the time from network,
+returing the updated time if successful.</p>
 
 #### Request
 <table>
@@ -29,9 +30,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>successful</code></td>
+            <td><code>new_time</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#UpdatedTime'>UpdatedTime</a>?</code>
             </td>
         </tr></table>
 
@@ -155,6 +156,23 @@ non-zero DST offset when appropriate.</p>
 
 
 ## **STRUCTS**
+
+### UpdatedTime {#UpdatedTime}
+*Defined in [fuchsia.deprecatedtimezone/deprecated_time_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_service.fidl#10)*
+
+<p>The updated time as returned from <a class='link' href='#TimeService::Update'>TimeService::Update</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>utc_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
