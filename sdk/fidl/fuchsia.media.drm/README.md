@@ -741,7 +741,7 @@ the server should close the <code>cdm</code>.</p>
 
 
 ## ClearKey {#ClearKey}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#105)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#101)*
 
 <p>A service hub providing access to the ClearKey key system. This key system
 is defined by the <a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>. It uses plain-text
@@ -903,7 +903,7 @@ the server should close the <code>cdm</code>.</p>
 
 
 ## Widevine {#Widevine}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#122)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#118)*
 
 <p>A service hub providing access to the Widevine key system.</p>
 <p>If the client closes the <code>Widevine</code> channel, derived
@@ -1084,7 +1084,7 @@ state, but will not share active sessions.</p>
 
 
 ## PlayReady {#PlayReady}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#152)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#148)*
 
 <p>A service hub providing access to the PlayReady key system.</p>
 <p>If the client closes the <code>PlayReady</code> channel, derived
@@ -1416,7 +1416,7 @@ ZX_RIGHT_TRANSFER</p>
 </table>
 
 ### KeySystem_AddDataStore_Response {#KeySystem_AddDataStore_Response}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#41)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#39)*
 
 
 
@@ -1737,7 +1737,7 @@ the list must not be empty.</p>
 ### DataStoreParams {#DataStoreParams}
 
 
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#77)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#73)*
 
 
 
@@ -1874,7 +1874,7 @@ optional.</p>
         </tr></table>
 
 ### KeySystem_AddDataStore_Result {#KeySystem_AddDataStore_Result}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#41)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#39)*
 
 
 <table>
