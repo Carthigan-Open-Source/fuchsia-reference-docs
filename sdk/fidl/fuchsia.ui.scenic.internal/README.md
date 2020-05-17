@@ -594,14 +594,13 @@ its Content size to its logical_size.</p>
 
 ### ReleaseTransform {#ReleaseTransform}
 
-<p>Released Transforms and Content will be garbage collected by the system once they are no
-longer necessary for rendering (i.e., there is no path from the Root Transform to the
-object, all pending rendering has completed, and new Content is available). The only
-exceptions are Link objects (see ReleaseLink() for more details).</p>
-<p>However, once released, the id immediately goes out of scope for future function calls, and
-can be reused by the client when creating new Transforms and Content.</p>
-<p>It is an error to call Graph functions on a released id (unless that id has been reused to
-construct a new object).</p>
+<p>Released Transforms will be garbage collected by the system once they are no longer
+necessary for rendering. For Transforms, this means there is no path from any unreleased
+Transform to the newly-released Transform.</p>
+<p>Once released, the id immediately goes out of scope for future function calls and can be
+reused when creating new Transforms.</p>
+<p>It is an error to call functions with a released id (unless that id has been reused to
+construct a new Transform).</p>
 
 #### Request
 <table>
@@ -618,11 +617,11 @@ construct a new object).</p>
 ### ReleaseLink {#ReleaseLink}
 
 <p>Releasing a Link removes the attached sub-Graph from the scene, even if the Link is still
-connected to a Transform. Unlike other Content, Links are garbage collected by the system
+connected to a Transform. Unlike other resources, Links are garbage collected by the system
 during the next Present() because a released Link is guaranteed to provide no renderable
 content.</p>
 <p>Use SetLinkOnTransform(transform_id, 0) to clean up references to deleted Links.</p>
-<p>Despite having a return type, this function is still feed-forward Like LinkToParent() and
+<p>Despite having a return type, this function is still feed-forward like LinkToParent() and
 requires a call to Present() to be executed. The ContentLinkToken will be returned after the
 presented operations have been executed.</p>
 
@@ -646,6 +645,29 @@ presented operations have been executed.</p>
                 <code><a class='link' href='#ContentLinkToken'>ContentLinkToken</a></code>
             </td>
         </tr></table>
+
+### ReleaseImage {#ReleaseImage}
+
+<p>Released Images will be garbage collected by the system once they are no longer necessary
+for rendering. For Images, this means the Image is no longer attached to any Transform and
+any pending rendering that references the Image is complete.</p>
+<p>Use SetImageOnTransform(transform_id, 0) to clean up references to released Images.</p>
+<p>Once released, the id immediately goes out of scope for future function calls and can be
+reused when creating new Images.</p>
+<p>It is an error to call functions with a released id (unless that id has been reused to
+construct a new Image).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#ImageId'>ImageId</a></code>
+            </td>
+        </tr></table>
+
+
 
 ## Snapshot {#Snapshot}
 *Defined in [fuchsia.ui.scenic.internal/snapshot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/snapshot.fidl#20)*
