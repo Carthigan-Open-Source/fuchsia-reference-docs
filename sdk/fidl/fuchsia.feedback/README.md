@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CrashReportingProductRegister {#CrashReportingProductRegister}
-*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#13)*
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#15)*
 
 <p>Allows a component to choose a different crash reporting product to file crashes for that
 component under.</p>
@@ -27,7 +27,7 @@ will be used in crash reports.</p>
     <tr>
             <td><code>component_url</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
             </td>
         </tr><tr>
             <td><code>product</code></td>
@@ -489,7 +489,7 @@ without going to 0.</p>
 ### CrashReportingProduct {#CrashReportingProduct}
 
 
-*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#23)*
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#25)*
 
 <p>Product release information to report to the crash server.</p>
 
