@@ -160,7 +160,7 @@ receive records outside the scope of their interest.</p>
 ## **ENUMS**
 
 ### Severity {#Severity}
-Type: <code>uint32</code>
+Type: <code>int8</code>
 
 *Defined in [fuchsia.diagnostics.stream/source.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/source.fidl#67)*
 
@@ -169,36 +169,34 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>FATAL</code></td>
-            <td><code>5</code></td>
-            <td><p>Components should only record fatal records prior to terminating operation. Fatal
-records are informative only, and front-end libraries which trigger an exit in response
-to them should clearly document this behavior to their users.</p>
+            <td><code>ALL</code></td>
+            <td><code>-127</code></td>
+            <td><p>Components should include all records.</p>
 </td>
         </tr><tr>
-            <td><code>ERROR</code></td>
-            <td><code>4</code></td>
-            <td><p>Components should include error records as well as more severe records.</p>
-</td>
-        </tr><tr>
-            <td><code>WARN</code></td>
-            <td><code>3</code></td>
-            <td><p>Components should include warning records as well as more severe records.</p>
-</td>
-        </tr><tr>
-            <td><code>INFO</code></td>
-            <td><code>2</code></td>
-            <td><p>Components should include informative records as well as more severe records. (default)</p>
+            <td><code>TRACE</code></td>
+            <td><code>16</code></td>
+            <td><p>Components should include trace records as well as more severe records.</p>
 </td>
         </tr><tr>
             <td><code>DEBUG</code></td>
-            <td><code>1</code></td>
+            <td><code>32</code></td>
             <td><p>Components should include developer-facing debug records as well as more severe records.</p>
 </td>
         </tr><tr>
-            <td><code>ANY</code></td>
-            <td><code>0</code></td>
-            <td><p>Components should include all records.</p>
+            <td><code>INFO</code></td>
+            <td><code>48</code></td>
+            <td><p>Components should include informative records as well as more severe records. (default)</p>
+</td>
+        </tr><tr>
+            <td><code>WARN</code></td>
+            <td><code>64</code></td>
+            <td><p>Components should include warning records as well as more severe records.</p>
+</td>
+        </tr><tr>
+            <td><code>ERROR</code></td>
+            <td><code>80</code></td>
+            <td><p>Components should include error records as well as more severe records.</p>
 </td>
         </tr></table>
 
