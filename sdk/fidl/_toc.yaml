@@ -307,6 +307,8 @@ toc:
     path: /reference/fidl/fuchsia.net.ppp
   - title: fuchsia.net.stack
     path: /reference/fidl/fuchsia.net.stack
+  - title: fuchsia.net.tun
+    path: /reference/fidl/fuchsia.net.tun
   - title: fuchsia.netemul.environment
     path: /reference/fidl/fuchsia.netemul.environment
   - title: fuchsia.netemul.network

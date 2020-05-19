@@ -630,6 +630,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.tun/index">fuchsia.net.tun</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.netemul.environment/index">fuchsia.netemul.environment</a></td>
     <td></td>
 </tr>
