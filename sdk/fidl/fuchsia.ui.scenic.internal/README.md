@@ -96,7 +96,7 @@ returned ContentLinkStatus.</p>
         </tr></table>
 
 ## Flatland {#Flatland}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#146)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#144)*
 
 <p>Each Flatland instance contains a Graph, which consists of a set of objects, and the
 relationships between those objects. The client can specify a subset of those objects
@@ -386,14 +386,14 @@ objects that are not referenced by the new root.</p>
 ### CreateLink {#CreateLink}
 
 <p>A Link is a connection between the objects authored in this Graph, and the objects in
-another process. The parent process has control over how the linked content is integrated
+another process. The parent process has control over how the linked Content is integrated
 into their Graph through this Link object, and the object's associated Link properties.</p>
 <p><code>LinkProperties</code> must have logical_size set. This is the initial size that will drive the
 layout of the child. The logical_size is also used as the default Content size, but
 subsequent changes to the logical_size will have no effect on the Content size.</p>
 <p>The logical_size must have positive X and Y components.</p>
-<p>Zero is not a valid link id. All other values are valid, assuming they are not already
-in use (see ReleaseLink() for more details).</p>
+<p>Zero is not a valid Link id. All other values are valid, assuming they are not already
+in use for another piece of Content (see ReleaseLink() for more details).</p>
 
 #### Request
 <table>
@@ -401,7 +401,7 @@ in use (see ReleaseLink() for more details).</p>
     <tr>
             <td><code>link_id</code></td>
             <td>
-                <code><a class='link' href='#LinkId'>LinkId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr><tr>
             <td><code>token</code></td>
@@ -458,8 +458,8 @@ clients of the specified BufferCollection have set their constraints.</p>
 <p>The Image must reference a valid VMO index and must have ImageProperties that fall within
 the constraints specified by the backing BufferCollection (i.e. width and height within a
 valid range, accepted pixel format, etc.)</p>
-<p>Zero is not a valid image id. All other values are valid, assuming they are not already in
-use (see ReleaseImage() for more details).</p>
+<p>Zero is not a valid Image id. All other values are valid, assuming they are not already in
+use for another piece of Content (see ReleaseImage() for more details).</p>
 
 #### Request
 <table>
@@ -467,7 +467,7 @@ use (see ReleaseImage() for more details).</p>
     <tr>
             <td><code>image_id</code></td>
             <td>
-                <code><a class='link' href='#ImageId'>ImageId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr><tr>
             <td><code>buffer_id</code></td>
@@ -488,52 +488,23 @@ use (see ReleaseImage() for more details).</p>
 
 
 
-### SetLinkOnTransform {#SetLinkOnTransform}
+### SetContentOnTransform {#SetContentOnTransform}
 
-<p>Setting a Link on a Transform makes the content from the Link visible in the render tree
-as long as the Transform is visible from the root Transform. The contents of the Link will
-be rendered before, and therefore &quot;behind&quot;, any content attached to the descendants of the
+<p>Setting a piece of Content on a Transform makes that Content visible in the render tree as
+long as the Transform is visible from the root Transform. The Content will be rendered
+before, and therefore &quot;behind&quot;, any Content attached to the descendants of the Transform.</p>
+<p>Because each Transform can have, at most, a single piece of Content on it, calling this
+function on a Transform that already has Content will replace that Content.</p>
+<p>Calling this function with a Content id of 0 will remove any Content currently on the
 Transform.</p>
-<p>Note that setting a Link on a Transform will remove any other content currently attached to
-that Transform.</p>
-<p>Calling this function with a Link id of zero will remove any content currently attached to
-the given Transform id, including other non-Link Content.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>link_id</code></td>
+            <td><code>content_id</code></td>
             <td>
-                <code><a class='link' href='#LinkId'>LinkId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>transform_id</code></td>
-            <td>
-                <code><a class='link' href='#TransformId'>TransformId</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetImageOnTransform {#SetImageOnTransform}
-
-<p>Setting an Image on a Transform makes the contents of the Image visible in the render tree
-as long as the Transform is visible from the root Transfrm. The contents of the Image will
-be rendered before, and therefore &quot;behind&quot;, any content attached to the descendants of the
-Transform.</p>
-<p>Note that setting an Image on a Transform will remove any other content currently attached
-to that Transform.</p>
-<p>Calling this function with a Image id of zero will remove any content currently attached to
-the given Transform id, including other non-Image content.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code><a class='link' href='#ImageId'>ImageId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr><tr>
             <td><code>transform_id</code></td>
@@ -546,7 +517,7 @@ the given Transform id, including other non-Image content.</p>
 
 ### SetLinkProperties {#SetLinkProperties}
 
-<p>Transforms are usually sufficient to change how content is presented. Links, however, have
+<p>Transforms are usually sufficient to change how Content is presented. Links, however, have
 special properties that are not part of the Transform hierarchy. Those properties can be set
 using this function.</p>
 <p>The logical_size must have positive X and Y components.</p>
@@ -557,7 +528,7 @@ using this function.</p>
     <tr>
             <td><code>link_id</code></td>
             <td>
-                <code><a class='link' href='#LinkId'>LinkId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr><tr>
             <td><code>properties</code></td>
@@ -581,7 +552,7 @@ its Content size to its logical_size.</p>
     <tr>
             <td><code>link_id</code></td>
             <td>
-                <code><a class='link' href='#LinkId'>LinkId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr><tr>
             <td><code>size</code></td>
@@ -631,7 +602,7 @@ presented operations have been executed.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#LinkId'>LinkId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr></table>
 
@@ -663,7 +634,7 @@ construct a new Image).</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#ImageId'>ImageId</a></code>
+                <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
         </tr></table>
 
@@ -702,7 +673,7 @@ with an empty array being returned if no compositors were found at all.</p>
 ## **STRUCTS**
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#164)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#162)*
 
 
 
@@ -973,7 +944,7 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#164)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#162)*
 
 
 <table>
@@ -1007,24 +978,19 @@ uses the backing BufferCollection. See CreateImage() for more information.</p>
             <td><p>A user-defined identifier for a particular transform. See CreateTransform() and
 ReleaseTransform() for more information.</p>
 </td>
-        </tr><tr id="LinkId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#126">LinkId</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td><p>A user-defined identifier for a particular Link. See CreateLink() for more information.</p>
-</td>
         </tr><tr id="BufferCollectionId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#130">BufferCollectionId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#127">BufferCollectionId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>A user-defined identifier for a particular BufferCollection. See RegisterBufferCollection()
 for more information.</p>
 </td>
-        </tr><tr id="ImageId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#133">ImageId</a></td>
+        </tr><tr id="ContentId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#131">ContentId</a></td>
             <td>
                 <code>uint64</code></td>
-            <td><p>A user-defined identifier for a particular Image. See CreateImage() for more information.</p>
+            <td><p>A user-defined identifier for a particular piece of Content. See Content creation functions
+(e.g. CreateLink(), CreateImage()) for more information.</p>
 </td>
         </tr></table>
 
