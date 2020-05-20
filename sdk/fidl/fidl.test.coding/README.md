@@ -120,6 +120,55 @@
             </td>
         </tr></table>
 
+## Simple {#Simple}
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#17)*
+
+
+### Echo {#Echo}
+
+<p>Replies with the value requested.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reply</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+### Close {#Close}
+
+<p>Never actually replies.  Just closes instead.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>v</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
 ## Handles {#Handles}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#10)*
 
