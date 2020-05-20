@@ -1033,6 +1033,22 @@
         </tr>
 </table>
 
+### RecursiveOptional {#RecursiveOptional}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#216)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### NonnullableHandleArray {#NonnullableHandleArray}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#19)*
 
@@ -1687,6 +1703,24 @@ Type: <code>uint64</code>
             <td><code>b</code></td>
             <td>
                 <code><a class='link' href='#StructWithManyHandles'>StructWithManyHandles</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RecursiveTable {#RecursiveTable}
+
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#220)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a></code>
             </td>
             <td></td>
         </tr></table>
