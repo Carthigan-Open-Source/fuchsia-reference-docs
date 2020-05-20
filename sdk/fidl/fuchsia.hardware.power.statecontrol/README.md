@@ -69,8 +69,7 @@ get into a low power state, that corresponds to the system power state 'request.
 <p>Allows components to register a callback that will be executed when Suspend or
 Suspend2 is called. The main purpose of this protocol is to be able to track reboot reasons.
 Consider relying Component Framework's orderly shutdown if you're looking at using this
-protocol.
-[Discoverable]</p>
+protocol.</p>
 
 ### Register {#Register}
 
@@ -184,7 +183,7 @@ Type: <code>uint8</code>
 ### RebootReason {#RebootReason}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#83)*
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#85)*
 
 <p>Reasons why components instruct a device to reboot.</p>
 
