@@ -766,7 +766,7 @@ will close).</p>
 *Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#13)*
 
 <p>Manages resources on a specific sysmem heap.</p>
-<p>Needs Layout = &quot;Simple&quot; because used with &quot;FIDL Simple C Bindings&quot;.</p>
+<p>Needs ForDeprecatedCBindings because used with &quot;FIDL Simple C Bindings&quot;.</p>
 
 ### AllocateVmo {#AllocateVmo}
 
@@ -1879,7 +1879,7 @@ Parametric pixel formats may require additional properties.</p>
                 <code>bool</code>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
-'Layout = &quot;Simple&quot;', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
+'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
 </td>
             <td>No default</td>
         </tr><tr>
