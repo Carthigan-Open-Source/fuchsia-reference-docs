@@ -249,6 +249,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.factory.wlan/index">fuchsia.factory.wlan</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.feedback/index">fuchsia.feedback</a></td>
     <td></td>
 </tr>
