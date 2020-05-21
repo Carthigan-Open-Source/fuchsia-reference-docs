@@ -148,6 +148,60 @@ with an error.</p>
 
 
 
+## ViewRefFocused {#ViewRefFocused}
+*Defined in [fuchsia.ui.views/view_ref_focused.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl#23)*
+
+<p>A method of enabling a ViewRef creator to determine if its ViewRef has
+gained or lost focus in the view tree.</p>
+<p>The protocol client has implicit access to the ViewRef it created; the
+protocol itself does not accept a ViewRef parameter. Clients, both trusted
+or otherwise, need access to view-focus state, so the protocol is
+deliberately minimal. Possession of a ViewRef (and this protocol) does not
+grant the power to learn about a ViewRef's focus state.</p>
+
+### Watch {#Watch}
+
+<p>Sets up a callback to fire when the implicit ViewRef has gained or lost
+focus. Typically, focus changes happen at a slow pace, such that every
+transition is captured by the callback. However, focus changes can
+happen rapidly, so the callback may &quot;compress&quot; focus change history into
+just the latest known focus state.</p>
+<p>The callback reports the last focus change spanning the duration from
+its issuance to the previous callback's issuance. The client may observe
+any of the following four transitions:</p>
+<ul>
+<li>true -&gt; true: The ViewRef has lost focus at least once, and has gained
+focus by the time of callback issuance.</li>
+<li>true -&gt; false: The ViewRef has lost focus at least once, and has lost
+focus by the time of callback issuance.</li>
+<li>false -&gt; true: The ViewRef has gained focus at least once, and has
+gained focus by the time of callback issuance.</li>
+<li>false -&gt; false: The ViewRef has gained focus at least once, and has
+lost focus by the time of callback issuance.</li>
+</ul>
+<p>The client avoids &quot;focus flapping&quot; and always sees the latest state.
+Every callback issuance is meaningful, and the client should renegotiate
+focus-related services appropriately, such as IME.</p>
+<p>Flow control: The caller is allowed at most one in-flight |Watch| call
+at at time: subsequent |Watch| calls must wait until the acknowledgment
+returns. Non-compliance results in channel closure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#FocusState'>FocusState</a></code>
+            </td>
+        </tr></table>
+
 ## ViewRefInstalled {#ViewRefInstalled}
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl#25)*
 
@@ -364,6 +418,29 @@ Type: <code>uint32</code>
         </tr></table>
 
 
+
+## **TABLES**
+
+### FocusState {#FocusState}
+
+
+*Defined in [fuchsia.ui.views/view_ref_focused.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl#8)*
+
+<p>A ViewRef's state of focus.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>focused</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Describes if a ViewRef has gained focus (true), or lost focus (false).</p>
+<p>Required field.</p>
+</td>
+        </tr></table>
 
 
 
