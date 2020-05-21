@@ -427,12 +427,15 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
             </td>
         </tr></table>
 
-### Call {#Call}
+### DoCall {#DoCall}
 
 <p>Writes count bytes from the IO buffer at specified write
 offset. Blocks if pipe device is not writable. Subsequently reads
 read_count bytes into the IO buffer at specified read offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
+<p>The name &quot;DoCall&quot; (instead of &quot;Call&quot;) is to avoid collision with LLCPP
+generated code &quot;class Call&quot; (generated per protocol).  We don't want
+this method attempting to compile as if it were a constructor.</p>
 
 #### Request
 <table>
