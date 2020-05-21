@@ -2217,48 +2217,6 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
         </tr>
 </table>
 
-### ModuleParameterMap {#ModuleParameterMap}
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#66)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>entries</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ModuleParameterMapEntry'>ModuleParameterMapEntry</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ModuleParameterMapEntry {#ModuleParameterMapEntry}
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#70)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>A null [name] is allowed for backwards compatibility with default links.
-TODO(thatguy); When no modules use null link names any more, make this
-required.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>link_path</code></td>
-            <td>
-                <code><a class='link' href='#LinkPath'>LinkPath</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ModuleManifest {#ModuleManifest}
 *Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#8)*
 
@@ -3048,7 +3006,7 @@ Type: <code>uint32</code>
 ### ModuleSource {#ModuleSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#55)*
+*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#54)*
 
 
 
@@ -3383,12 +3341,11 @@ instance calling StartModule().</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>parameter_map</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#ModuleParameterMap'>ModuleParameterMap</a></code>
+                <code></code>
             </td>
-            <td><p>Contains the mapping of Mod parameter name to Link instances for this mod.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>4</td>
             <td><code>module_source</code></td>
