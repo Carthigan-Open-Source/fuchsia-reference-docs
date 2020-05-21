@@ -296,8 +296,53 @@ LogicalBufferCollection failure.</p>
 
 
 
+### SetDebugClientInfo {#SetDebugClientInfo}
+
+<p>Set information about the current client that can be used by sysmem to
+help debug leaking memory and hangs waiting for constraints. |name| can
+be an arbitrary string, but the current process name (see
+fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
+id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
+good default.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### SetDebugTimeoutLogDeadline {#SetDebugTimeoutLogDeadline}
+
+<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
+after creating a collection. Clients can call this method to change
+when the log is printed. If multiple client set the deadline, it's
+unspecified which deadline will take effect.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#154)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#168)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -629,8 +674,29 @@ multiple clients set different names then the larger priority value will win.</p
 
 
 
+### SetDebugClientInfo {#SetDebugClientInfo}
+
+<p>See BufferCollectionToken.SetClientDebugInfo.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#312)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#329)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
