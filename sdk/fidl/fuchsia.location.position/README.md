@@ -69,14 +69,14 @@ within <code>extras</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>latitude</code></td>
             <td>
-                <code>float32</code>
+                <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>longitude</code></td>
             <td>
-                <code>float32</code>
+                <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -115,14 +115,14 @@ motion compensation.</p>
             <td>1</td>
             <td><code>accuracy_meters</code></td>
             <td>
-                <code>float32</code>
+                <code>float64</code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
             <td><code>altitude_meters</code></td>
             <td>
-                <code>float32</code>
+                <code>float64</code>
             </td>
             <td></td>
         </tr></table>
