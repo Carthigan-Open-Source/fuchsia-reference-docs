@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Control {#Control}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#14)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#15)*
 
 <p>Control provides an interface to manage the brightness component.</p>
 
@@ -193,7 +193,7 @@ to the screen's color adjustment matrix.</p>
 ## **STRUCTS**
 
 ### BrightnessPoint {#BrightnessPoint}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#57)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#58)*
 
 <p>A tuple representing a point on the auto-brightness curve
 Ambient_lux and nits must be positive values.</p>
@@ -218,7 +218,7 @@ Ambient_lux and nits must be positive values.</p>
 </table>
 
 ### BrightnessTable {#BrightnessTable}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#64)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#65)*
 
 <p>A set of points defining the auto-brightness curve.
 The ambient_lux values must be monotonically increasing.</p>
@@ -275,7 +275,7 @@ This field may be omitted to disable color adjustment.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="brightness">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#9">brightness</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#11">brightness</a></td>
             <td>
                 <code>float32</code></td>
             <td><p>A normalized relative brightness adjustment in the range
