@@ -63,7 +63,7 @@
         </tr></table>
 
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#45)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#28)*
 
 
 ### StartComponent {#StartComponent}
@@ -310,7 +310,7 @@
 </table>
 
 ### RemoteControl_StartComponent_Response {#RemoteControl_StartComponent_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#59)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#42)*
 
 
 
@@ -319,7 +319,7 @@
 </table>
 
 ### RemoteControl_IdentifyHost_Response {#RemoteControl_IdentifyHost_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#61)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#44)*
 
 
 
@@ -335,7 +335,7 @@
 </table>
 
 ### RemoteControl_LaunchSuite_Response {#RemoteControl_LaunchSuite_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#73)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#56)*
 
 
 
@@ -344,7 +344,7 @@
 </table>
 
 ### RemoteControl_Connect_Response {#RemoteControl_Connect_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#78)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#61)*
 
 
 
@@ -353,7 +353,7 @@
 </table>
 
 ### RemoteControl_Select_Response {#RemoteControl_Select_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#82)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#65)*
 
 
 
@@ -361,7 +361,37 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>matches</code></td>
             <td>
-                <code>vector&lt;string&gt;[250]</code>
+                <code>vector&lt;<a class='link' href='#ServiceMatch'>ServiceMatch</a>&gt;[250]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ServiceMatch {#ServiceMatch}
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#29)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>moniker</code></td>
+            <td>
+                <code>vector&lt;string&gt;[25]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>subdir</code></td>
+            <td>
+                <code>string[10]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>service</code></td>
+            <td>
+                <code>string[150]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -411,7 +441,7 @@ Type: <code>uint32</code>
 ### RebootType {#RebootType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#19)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#18)*
 
 
 
@@ -433,7 +463,7 @@ Type: <code>uint32</code>
 ### ConnectError {#ConnectError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#28)*
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#13)*
 
 
 
@@ -459,7 +489,7 @@ Type: <code>uint32</code>
 ### SelectError {#SelectError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#39)*
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#24)*
 
 
 
@@ -543,7 +573,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_StartComponent_Result {#RemoteControl_StartComponent_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#59)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#42)*
 
 
 <table>
@@ -562,7 +592,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_IdentifyHost_Result {#RemoteControl_IdentifyHost_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#61)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#44)*
 
 
 <table>
@@ -581,7 +611,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_LaunchSuite_Result {#RemoteControl_LaunchSuite_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#73)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#56)*
 
 
 <table>
@@ -600,7 +630,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Connect_Result {#RemoteControl_Connect_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#78)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#61)*
 
 
 <table>
@@ -619,7 +649,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Select_Result {#RemoteControl_Select_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#82)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#65)*
 
 
 <table>
@@ -652,18 +682,34 @@ Type: <code>uint32</code>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_MATCH_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#16">MAX_MATCH_LENGTH</a></td>
+    <tr id="MAX_NUM_MATCHES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#16">MAX_NUM_MATCHES</a></td>
             <td>
-                    <code>200</code>
+                    <code>250</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_NUM_MATCHES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#17">MAX_NUM_MATCHES</a></td>
+    <tr id="MAX_COMPONENT_SUBDIR_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#9">MAX_COMPONENT_SUBDIR_LEN</a></td>
             <td>
-                    <code>250</code>
+                    <code>10</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SERVICE_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#10">MAX_SERVICE_NAME_LEN</a></td>
+            <td>
+                    <code>150</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_MONIKER_SEGMENT_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#11">MAX_MONIKER_SEGMENT_LENGTH</a></td>
+            <td>
+                    <code>100</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
