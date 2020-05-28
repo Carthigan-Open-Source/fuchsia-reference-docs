@@ -119,6 +119,14 @@ receive records outside the scope of their interest.</p>
 </td>
             <td>No default</td>
         </tr><tr>
+            <td><code>severity</code></td>
+            <td>
+                <code><a class='link' href='#Severity'>Severity</a></code>
+            </td>
+            <td><p>Severity of the record.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Argument'>Argument</a>&gt;[15]</code>
@@ -130,7 +138,7 @@ receive records outside the scope of their interest.</p>
 </table>
 
 ### Argument {#Argument}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#31)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#33)*
 
 <p>A named key-value pair in the diagnostic record.</p>
 
@@ -231,7 +239,7 @@ should assume a default interest specifier, as documented for each field in this
 ## **UNIONS**
 
 ### Value {#Value}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#40)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#42)*
 
 <p>An argument value which can be one of several types.</p>
 
