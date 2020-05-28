@@ -1113,6 +1113,32 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 </td>
         </tr></table>
 
+### LowLightMode {#LowLightMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#71)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DISABLE</code></td>
+            <td><code>0</code></td>
+            <td><p>Device should not be in low-light mode.</p>
+</td>
+        </tr><tr>
+            <td><code>DISABLE_IMMEDIATELY</code></td>
+            <td><code>1</code></td>
+            <td><p>Device should not be in low-light mode and should transition
+out of it immediately.</p>
+</td>
+        </tr><tr>
+            <td><code>ENABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>Device should be in low-light mode.</p>
+</td>
+        </tr></table>
+
 ### HourCycle {#HourCycle}
 Type: <code>uint32</code>
 
@@ -1556,12 +1582,20 @@ settings for either mode.</p>
             </td>
             <td><p>User defined offset to the total auto brightness output [-1.0 - 1.0]</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>low_light_mode</code></td>
+            <td>
+                <code><a class='link' href='#LowLightMode'>LowLightMode</a></code>
+            </td>
+            <td><p>The low light mode state of the device.</p>
+</td>
         </tr></table>
 
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#61)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#63)*
 
 
 
