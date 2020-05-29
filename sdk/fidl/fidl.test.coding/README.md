@@ -1098,6 +1098,22 @@
         </tr>
 </table>
 
+### BoolStruct {#BoolStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#224)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### NonnullableHandleArray {#NonnullableHandleArray}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#19)*
 
