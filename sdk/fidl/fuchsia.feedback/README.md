@@ -430,7 +430,7 @@ Type: <code>uint32</code>
 ### RebootReason {#RebootReason}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#33)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#37)*
 
 <p>Reasons why a device last rebooted.</p>
 
@@ -846,10 +846,13 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
                 <code>bool</code>
             </td>
             <td><p>Whether the last reboot was graceful, i.e. the device didn't reboot in response to an error
-and rebooted in a controlled manner. This can be determined from |reason|, however
-|graceful| is provided for clients that care don't need the detail |reason| provides.</p>
-<p>For instance, a reboot after a software update is graceful while a reboot due to the system
-running out of memory is not.</p>
+and rebooted in a controlled manner.</p>
+<p>This field allows clients to know whether the last reboot was graceful without having to
+parse the optional |reason| field. This is useful when |reason| is not set, i.e. because
+the system doesn't know more than the fact that the reboot was graceful, or when the API
+evolves to support new RebootReason values and the clients hasn't been updated yet.</p>
+<p>This field is always has a value if |reason| is provided. However, |reason| might not
+always have a value this field is provided.</p>
 </td>
         </tr><tr>
             <td>2</td>
