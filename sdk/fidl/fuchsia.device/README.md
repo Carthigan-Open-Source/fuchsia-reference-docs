@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#132)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#132)*
 
 <p>Interface for manipulating a device in a devhost</p>
 
@@ -542,7 +542,7 @@ is the state that the device is currently in.</p>
         </tr></table>
 
 ## NameProvider {#NameProvider}
-*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#17)*
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#17)*
 
 <p>Interface for getting device names.</p>
 
@@ -571,7 +571,7 @@ is the state that the device is currently in.</p>
 ## **STRUCTS**
 
 ### Controller_Bind_Response {#Controller_Bind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#134)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#134)*
 
 
 
@@ -580,7 +580,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_Rebind_Response {#Controller_Rebind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#139)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
 
 
 
@@ -589,7 +589,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_UnbindChildren_Response {#Controller_UnbindChildren_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#143)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
 
 
 
@@ -598,7 +598,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_ScheduleUnbind_Response {#Controller_ScheduleUnbind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#147)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
 
 
 
@@ -607,7 +607,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_GetTopologicalPath_Response {#Controller_GetTopologicalPath_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#155)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#155)*
 
 
 
@@ -623,7 +623,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_GetDevicePowerCaps_Response {#Controller_GetDevicePowerCaps_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#175)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
 
 
 
@@ -639,7 +639,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_UpdatePowerStateMapping_Response {#Controller_UpdatePowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#189)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#189)*
 
 
 
@@ -648,7 +648,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### Controller_GetPowerStateMapping_Response {#Controller_GetPowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#193)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
 
 
 
@@ -664,7 +664,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### DevicePowerStateInfo {#DevicePowerStateInfo}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#90)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#90)*
 
 
 
@@ -712,7 +712,7 @@ is the state that the device is currently in.</p>
 </table>
 
 ### DevicePerformanceStateInfo {#DevicePerformanceStateInfo}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#108)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#108)*
 
 <p>Performance state info for a device. A performance state is relevant only
 when the device is in non-sleeping working device power state.</p>
@@ -746,7 +746,7 @@ when the device is in non-sleeping working device power state.</p>
 </table>
 
 ### SystemPowerStateInfo {#SystemPowerStateInfo}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#118)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#118)*
 
 
 
@@ -787,7 +787,7 @@ Only applicable, if the dev_state is a working state (DEVICE_POWER_STATE_D0).</p
 </table>
 
 ### NameProvider_GetDeviceName_Response {#NameProvider_GetDeviceName_Response}
-*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#19)*
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#19)*
 
 
 
@@ -809,7 +809,7 @@ Only applicable, if the dev_state is a working state (DEVICE_POWER_STATE_D0).</p
 ### DevicePowerState {#DevicePowerState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#42)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#42)*
 
 
 
@@ -879,7 +879,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 ## **UNIONS**
 
 ### Controller_Bind_Result {#Controller_Bind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#134)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#134)*
 
 
 <table>
@@ -898,7 +898,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_Rebind_Result {#Controller_Rebind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#139)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
 
 
 <table>
@@ -917,7 +917,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UnbindChildren_Result {#Controller_UnbindChildren_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#143)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
 
 
 <table>
@@ -936,7 +936,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_ScheduleUnbind_Result {#Controller_ScheduleUnbind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#147)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
 
 
 <table>
@@ -955,7 +955,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetTopologicalPath_Result {#Controller_GetTopologicalPath_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#155)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#155)*
 
 
 <table>
@@ -974,7 +974,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetDevicePowerCaps_Result {#Controller_GetDevicePowerCaps_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#175)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
 
 
 <table>
@@ -993,7 +993,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_UpdatePowerStateMapping_Result {#Controller_UpdatePowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#189)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#189)*
 
 
 <table>
@@ -1012,7 +1012,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### Controller_GetPowerStateMapping_Result {#Controller_GetPowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#193)*
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
 
 
 <table>
@@ -1031,7 +1031,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
         </tr></table>
 
 ### NameProvider_GetDeviceName_Result {#NameProvider_GetDeviceName_Result}
-*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#19)*
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#19)*
 
 
 <table>
@@ -1057,7 +1057,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DEVICE_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#11">MAX_DEVICE_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#11">MAX_DEVICE_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1066,7 +1066,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 </td>
         </tr>
     <tr id="MAX_DEVICE_PATH_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#13">MAX_DEVICE_PATH_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#13">MAX_DEVICE_PATH_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -1075,7 +1075,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 </td>
         </tr>
     <tr id="MAX_DRIVER_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#15">MAX_DRIVER_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#15">MAX_DRIVER_NAME_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1084,7 +1084,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 </td>
         </tr>
     <tr id="MAX_DRIVER_PATH_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#17">MAX_DRIVER_PATH_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#17">MAX_DRIVER_PATH_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -1093,7 +1093,7 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 </td>
         </tr>
     <tr id="MAX_DEVICE_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#20">MAX_DEVICE_POWER_STATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#20">MAX_DEVICE_POWER_STATES</a></td>
             <td>
                     <code>5</code>
                 </td>
@@ -1103,7 +1103,7 @@ for performance states.</p>
 </td>
         </tr>
     <tr id="MIN_DEVICE_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#21">MIN_DEVICE_POWER_STATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#21">MIN_DEVICE_POWER_STATES</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1111,7 +1111,7 @@ for performance states.</p>
             <td></td>
         </tr>
     <tr id="MAX_DEVICE_PERFORMANCE_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#22">MAX_DEVICE_PERFORMANCE_STATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#22">MAX_DEVICE_PERFORMANCE_STATES</a></td>
             <td>
                     <code>20</code>
                 </td>
@@ -1119,7 +1119,7 @@ for performance states.</p>
             <td></td>
         </tr>
     <tr id="MIN_DEVICE_PERFORMANCE_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#23">MIN_DEVICE_PERFORMANCE_STATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#23">MIN_DEVICE_PERFORMANCE_STATES</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1127,7 +1127,7 @@ for performance states.</p>
             <td></td>
         </tr>
     <tr id="DEVICE_SIGNAL_READABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#27">DEVICE_SIGNAL_READABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#27">DEVICE_SIGNAL_READABLE</a></td>
             <td>
                     <code>16777216</code>
                 </td>
@@ -1137,7 +1137,7 @@ will return data.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_OOB">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#31">DEVICE_SIGNAL_OOB</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#31">DEVICE_SIGNAL_OOB</a></td>
             <td>
                     <code>33554432</code>
                 </td>
@@ -1148,7 +1148,7 @@ This is primarily used by the PTY support.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_WRITABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#34">DEVICE_SIGNAL_WRITABLE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#34">DEVICE_SIGNAL_WRITABLE</a></td>
             <td>
                     <code>67108864</code>
                 </td>
@@ -1158,7 +1158,7 @@ will accept data.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_ERROR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#37">DEVICE_SIGNAL_ERROR</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#37">DEVICE_SIGNAL_ERROR</a></td>
             <td>
                     <code>134217728</code>
                 </td>
@@ -1168,7 +1168,7 @@ This is primarily used by the PTY support.</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_HANGUP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#40">DEVICE_SIGNAL_HANGUP</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#40">DEVICE_SIGNAL_HANGUP</a></td>
             <td>
                     <code>268435456</code>
                 </td>
@@ -1178,7 +1178,7 @@ This is primarily used by the PTY support.</p>
 </td>
         </tr>
     <tr id="DEVICE_PERFORMANCE_STATE_P0">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/controller.fidl#87">DEVICE_PERFORMANCE_STATE_P0</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#87">DEVICE_PERFORMANCE_STATE_P0</a></td>
             <td>
                     <code>0</code>
                 </td>
@@ -1187,13 +1187,13 @@ This is primarily used by the PTY support.</p>
 </td>
         </tr>
     <tr id="DEFAULT_DEVICE_NAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#9">DEFAULT_DEVICE_NAME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#9">DEFAULT_DEVICE_NAME</a></td>
             <td><code>fuchsia</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
     <tr id="DEVICE_NAME_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device/name-provider.fidl#13">DEVICE_NAME_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#13">DEVICE_NAME_MAX</a></td>
             <td>
                     <code>255</code>
                 </td>
