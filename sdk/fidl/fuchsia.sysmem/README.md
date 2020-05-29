@@ -2662,16 +2662,16 @@ insufficiently-defined combos).</p>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16x16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_AFBC_16x16</a></td>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_32x8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_32x8</a></td>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
                 </td>
