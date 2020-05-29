@@ -6,16 +6,20 @@
 ## **PROTOCOLS**
 
 ## MetricsRecorder {#MetricsRecorder}
-*Defined in [fuchsia.legacymetrics/metrics_recorder.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/metrics_recorder.fidl#12)*
+*Defined in [fuchsia.legacymetrics/metrics_recorder.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/metrics_recorder.fidl#13)*
 
 <p>Accepts metrics events and uploads them to UMA servers for analysis. Metrics
-events are batched and uploaded at a regular interval. For similar behavior,
-see Chromium's MetricsService:
+events are batched and uploaded at a regular interval. If this service is
+unable to upload events, it will try persisting them for later re-upload.
+For similar behavior, see Chromium's MetricsService:
 https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/components/metrics/metrics_service.cc</p>
 
 ### Record {#Record}
 
-<p>Processes and enqueues a batch of events for upload.</p>
+<p>Processes and enqueues a batch of events for upload. Returns after the
+provided metrics are successfully processed by the service. Clients
+should wait for a completion callback before sending subsequent Record()
+requests.</p>
 
 #### Request
 <table>
@@ -26,6 +30,21 @@ https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/component
                 <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;</code>
             </td>
         </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnCloseSoon {#OnCloseSoon}
+
+<p>Indicates that this service will close all connections soon. Upon
+receiving this event, each client should call Record() once for any
+available metrics and close its connection to this sevice. Otherwise,
+this service will close all incoming connections after a predefined
+timeout starting from the moment it broadcasts this event.</p>
+
 
 
 #### Response

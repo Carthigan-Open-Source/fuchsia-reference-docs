@@ -973,7 +973,7 @@ or it is explicitly destroyed.</p>
 ### EnvironmentExtends {#EnvironmentExtends}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#28)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#35)*
 
 <p>Specifies how a declared environment's initial set of properties are assigned.</p>
 
@@ -1369,6 +1369,16 @@ contains the resolver capability.</p>
 </td>
         </tr><tr>
             <td>3</td>
+            <td><code>runners</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RunnerRegistration'>RunnerRegistration</a>&gt;</code>
+            </td>
+            <td><p>List of runners available in this environment.</p>
+<p>This list determines the total set of runners that are available for any
+component in the environment to use.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
             <td><code>resolvers</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ResolverRegistration'>ResolverRegistration</a>&gt;</code>
@@ -1379,7 +1389,7 @@ If the component URL scheme does not match any of these resolvers, URL resolutio
 is delegated to the parent environment, if this environment <code>extends</code> from <code>REALM</code>.</p>
 </td>
         </tr><tr>
-            <td>4</td>
+            <td>5</td>
             <td><code>stop_timeout_ms</code></td>
             <td>
                 <code>uint32</code>
@@ -1389,10 +1399,48 @@ it is killed.</p>
 </td>
         </tr></table>
 
+### RunnerRegistration {#RunnerRegistration}
+
+
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#44)*
+
+<p>A repository of the runners available in an environment.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+            </td>
+            <td><p>The name of the runner capability as it's exposed to, offered, or
+defined by this component.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#Ref'>Ref</a></code>
+            </td>
+            <td><p>The provider of the capability relative to the component itself. Must be
+<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>target_name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+            </td>
+            <td><p>The name by which the runner is made available in this environment.</p>
+</td>
+        </tr></table>
+
 ### ResolverRegistration {#ResolverRegistration}
 
 
-*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#37)*
+*Defined in [fuchsia.sys2/environment_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/environment_decl.fidl#58)*
 
 <p>A mapping of URL scheme to resolver name.</p>
 
