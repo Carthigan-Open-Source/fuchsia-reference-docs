@@ -2663,7 +2663,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
@@ -2671,9 +2671,33 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td>
+                    <code>576460752303427584</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#61">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td>
+                    <code>576460752303427585</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td>
+                    <code>576460752303427586</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
