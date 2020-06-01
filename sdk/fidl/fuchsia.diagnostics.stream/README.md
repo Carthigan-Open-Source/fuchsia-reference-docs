@@ -206,6 +206,11 @@ Type: <code>int8</code>
             <td><code>80</code></td>
             <td><p>Components should include error records as well as more severe records.</p>
 </td>
+        </tr><tr>
+            <td><code>FATAL</code></td>
+            <td><code>96</code></td>
+            <td><p>Components should include fatal records as well as more severe records.</p>
+</td>
         </tr></table>
 
 
