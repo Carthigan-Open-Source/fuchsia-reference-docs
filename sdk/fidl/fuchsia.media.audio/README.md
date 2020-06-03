@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## EffectsController {#EffectsController}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#14)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#15)*
 
 
 ### UpdateEffect {#UpdateEffect}
@@ -238,7 +238,7 @@ following unmute.</p>
 ## **STRUCTS**
 
 ### EffectsController_UpdateEffect_Response {#EffectsController_UpdateEffect_Response}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#33)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#34)*
 
 
 
@@ -291,7 +291,7 @@ Type: <code>uint16</code>
 ## **UNIONS**
 
 ### EffectsController_UpdateEffect_Result {#EffectsController_UpdateEffect_Result}
-*Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#33)*
+*Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#34)*
 
 
 <table>
