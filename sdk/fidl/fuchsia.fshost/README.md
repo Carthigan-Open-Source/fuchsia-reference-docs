@@ -602,8 +602,57 @@ Options must be zero; it is reserved.</p>
             </td>
         </tr></table>
 
-## Admin {#Admin}
+## BlockWatcher {#BlockWatcher}
 *Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#30)*
+
+<p>Manages the block watcher.</p>
+
+### Pause {#Pause}
+
+<p>Pauses the block watcher. This causes the block watcher to drop all
+new block device events.
+Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Resume {#Resume}
+
+<p>Resumes the block watcher. The block watcher won't resume until every
+Pause() call has had a corresponding Resume().
+Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+## Admin {#Admin}
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#44)*
 
 <p>Manages fshost lifecycle</p>
 
