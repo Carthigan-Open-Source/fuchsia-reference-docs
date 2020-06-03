@@ -686,6 +686,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.power.manager/index">fuchsia.power.manager</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.process/index">fuchsia.process</a></td>
     <td></td>
 </tr>
@@ -792,6 +796,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.test.manager/index">fuchsia.test.manager</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.thermal/index">fuchsia.thermal</a></td>
     <td></td>
 </tr>
 <tr>

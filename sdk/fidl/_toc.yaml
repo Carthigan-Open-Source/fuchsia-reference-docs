@@ -335,6 +335,8 @@ toc:
     path: /reference/fidl/fuchsia.pkg.rewrite
   - title: fuchsia.posix.socket
     path: /reference/fidl/fuchsia.posix.socket
+  - title: fuchsia.power.manager
+    path: /reference/fidl/fuchsia.power.manager
   - title: fuchsia.process
     path: /reference/fidl/fuchsia.process
   - title: fuchsia.process.lifecycle
@@ -389,6 +391,8 @@ toc:
     path: /reference/fidl/fuchsia.test
   - title: fuchsia.test.manager
     path: /reference/fidl/fuchsia.test.manager
+  - title: fuchsia.thermal
+    path: /reference/fidl/fuchsia.thermal
   - title: fuchsia.time
     path: /reference/fidl/fuchsia.time
   - title: fuchsia.tracing.controller
