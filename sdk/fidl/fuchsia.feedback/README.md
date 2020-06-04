@@ -437,14 +437,6 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>GENERIC_GRACEFUL</code></td>
-            <td><code>1</code></td>
-            <td><p>The device rebooted gracefully, e.g. because the user rebooted the device or the system
-software was updated.</p>
-<p>In the future, additional, more granular reasons for graceful reboots may be added when the
-platform can distinguish between them.</p>
-</td>
-        </tr><tr>
             <td><code>COLD</code></td>
             <td><code>2</code></td>
             <td><p>The device booted from a cold state.</p>
