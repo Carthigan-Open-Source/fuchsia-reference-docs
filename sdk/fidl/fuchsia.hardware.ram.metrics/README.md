@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#51)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#50)*
 
 <p>Interface to obtain memory bandwidth usage measurements from hardware
 cycle counters. The interface supports up to 6 hardware counters
@@ -17,9 +17,7 @@ channel[1] &lt;- gpu
 channel[2] &lt;- vpu + h264_decoder + hdmi
 channel[3] &lt;- image_isp + h264_encoder</p>
 <p>The number of channels and which bit patterns to use for each port
-are hardware specific. Proper estimation of actual bandwidth and
-bandwidth percentage utilization also requires knowledge of the memory
-configuration and possibly clock rates.</p>
+are hardware specific.</p>
 
 ### MeasureBandwidth {#MeasureBandwidth}
 
@@ -59,7 +57,7 @@ Other errors indicate internal failure.</p>
 ## **STRUCTS**
 
 ### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#63)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#62)*
 
 
 
@@ -160,6 +158,13 @@ returned is zero.</p>
             </td>
             <td></td>
             <td>No default</td>
+        </tr><tr>
+            <td><code>total</code></td>
+            <td>
+                <code><a class='link' href='#GrantedCyclesResult'>GrantedCyclesResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
         </tr>
 </table>
 
@@ -172,7 +177,7 @@ returned is zero.</p>
 ## **UNIONS**
 
 ### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#63)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#62)*
 
 
 <table>
