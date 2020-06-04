@@ -12,7 +12,7 @@
 ### CloudProvider {#CloudProvider}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#152)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#149)*
 
 
 
@@ -264,14 +264,11 @@ Default: true</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>enable_story_shell_preload</code></td>
+            <td><code>reserved</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>When set to false, StoryShell instances are not warmed up as a startup
-latency optimization. This is used for testing.
-Default: true</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>4</td>
             <td><code>use_memfs_for_ledger</code></td>
@@ -350,7 +347,7 @@ restart it individually, preserving the session.</p>
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#135)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#132)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -379,7 +376,7 @@ session shell, story shell, and agents.</p>
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#144)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#141)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -407,7 +404,7 @@ session shell, story shell, and agents.</p>
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#165)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#162)*
 
 <p>Contains the configurations for the modular framework components.</p>
 
