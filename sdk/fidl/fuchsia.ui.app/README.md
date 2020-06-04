@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## View {#View}
-*Defined in [fuchsia.ui.app/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.app/view.fidl#45)*
+*Defined in [fuchsia.ui.app/view.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.app/view.fidl#47)*
 
 <p>A View is an interface that a component implements to offer a Scenic
 view to its clients.  A Scenic view is container of Scenic graph nodes,
@@ -83,7 +83,7 @@ using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
 
 
 ## ViewProvider {#ViewProvider}
-*Defined in [fuchsia.ui.app/view_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.app/view_provider.fidl#20)*
+*Defined in [fuchsia.ui.app/view_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.app/view_provider.fidl#21)*
 
 <p>ViewProvider is the standard mechanism for two modules to each obtain half
 of a shared eventpair token.  The shared token is a capability allowing the

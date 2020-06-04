@@ -269,7 +269,7 @@ the ViewRef is valid.</p>
 </table>
 
 ### ViewRef {#ViewRef}
-*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#28)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#30)*
 
 <p>A ViewRef is a handle to a kernel object which identifies a unique View
 across the system. Two ViewRefs to the same View have the same KOID.</p>
@@ -301,7 +301,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 </table>
 
 ### ViewRefControl {#ViewRefControl}
-*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#46)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#48)*
 
 <p>A ViewRefControl is the peer to a ViewRef. Their <code>reference</code>s are linked.</p>
 <p>Like ViewRef, a ViewRefControl is a typed handle to an eventpair.  Unlike
@@ -338,7 +338,7 @@ is not created.</p>
 </table>
 
 ### ViewHolderToken {#ViewHolderToken}
-*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#14)*
+*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#16)*
 
 <p>Token that uniquely identifies an attachment point for a <code>View</code> in the
 global scene graph.  Each <code>ViewHolderToken</code> has exactly one corresponding
@@ -360,7 +360,7 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 </table>
 
 ### ViewToken {#ViewToken}
-*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#25)*
+*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#27)*
 
 <p>Token that uniquely identifies a <code>View</code>, which is the root point for a
 subgraph in the global scene graph. Each <code>ViewToken</code> has exactly one

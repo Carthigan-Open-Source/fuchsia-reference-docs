@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ServiceConsumer {#ServiceConsumer}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#14)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#15)*
 
 <p>Interfaces applicable to consuming services from other devices</p>
 
@@ -60,7 +60,7 @@ Concurrent calls to ListPeers will result in channel closure.</p>
 
 
 ## ServicePublisher {#ServicePublisher}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#28)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#29)*
 
 <p>Interfaces applicable to sharing services with ServiceConsumer's</p>
 
@@ -87,7 +87,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 
 ## MeshController {#MeshController}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#37)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#38)*
 
 <p>Interfaces applicable to controlling an Overnet mesh</p>
 
@@ -113,7 +113,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 
 
 ## ServiceProvider {#ServiceProvider}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#43)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#44)*
 
 <p>A ServiceProvider is a factory for one service.</p>
 
@@ -144,7 +144,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 ## **STRUCTS**
 
 ### Peer {#Peer}
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#50)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#51)*
 
 <p>A <code>Peer</code> describes one device on the Overnet mesh.</p>
 
@@ -186,7 +186,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 ### SocketLinkOptions {#SocketLinkOptions}
 
 
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#60)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#61)*
 
 <p>Extra arguments for attaching a socket link to an Overnet mesh.</p>
 
@@ -217,7 +217,7 @@ If set, must not be 0, or else the receiving MeshController service will close t
 ### ConnectionInfo {#ConnectionInfo}
 
 
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#71)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#72)*
 
 <p>Information provided to a ServiceProvider about an incoming connection.</p>
 

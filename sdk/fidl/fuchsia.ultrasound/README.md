@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Factory {#Factory}
-*Defined in [fuchsia.ultrasound/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ultrasound/factory.fidl#10)*
+*Defined in [fuchsia.ultrasound/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ultrasound/factory.fidl#11)*
 
 
 ### CreateCapturer {#CreateCapturer}

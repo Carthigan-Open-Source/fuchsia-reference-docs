@@ -1120,7 +1120,7 @@ server propagation of zx_status_t failures</li>
 ## **STRUCTS**
 
 ### BufferCollectionInfo {#BufferCollectionInfo}
-*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#9)*
+*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#11)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1171,7 +1171,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 </table>
 
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#21)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#23)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -1315,7 +1315,7 @@ BufferCollectionConstraints) are retained.</p>
 </table>
 
 ### BufferCollectionConstraintsAuxBuffers {#BufferCollectionConstraintsAuxBuffers}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#116)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#118)*
 
 
 
@@ -1355,7 +1355,7 @@ need_clear_aux_buffers_for_secure true.</p>
 </table>
 
 ### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#142)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#144)*
 
 
 
@@ -1385,7 +1385,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 </table>
 
 ### BufferCollectionInfo_2 {#BufferCollectionInfo_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#158)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#160)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1429,7 +1429,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
 </table>
 
 ### SingleBufferInfo {#SingleBufferInfo}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#182)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#184)*
 
 
 
@@ -1452,7 +1452,7 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
 </table>
 
 ### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#192)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#194)*
 
 <p>After the initial buffer allocation, it's allowed to close old buffers and
 allocate new buffers.  When a new buffer is allocated its settings can
@@ -1492,7 +1492,7 @@ buffers.</p>
 </table>
 
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#221)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#223)*
 
 
 
@@ -1576,7 +1576,7 @@ memory is allocated on should leave this field 0.</p>
 </table>
 
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#263)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#265)*
 
 
 
@@ -1622,7 +1622,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ImageFormatConstraints {#ImageFormatConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#275)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#277)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1870,7 +1870,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 </table>
 
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#402)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#404)*
 
 <p>Describes how an image is represented.</p>
 
@@ -2351,7 +2351,7 @@ Defaults to 1 if not specified.</p>
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#208)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#210)*
 
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
@@ -2383,7 +2383,7 @@ and should not be set.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#257)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#259)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -2641,7 +2641,7 @@ insufficiently-defined combos).</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#7">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#9">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2649,7 +2649,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#8">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#10">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2657,7 +2657,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#9">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#11">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2665,7 +2665,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#10">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#12">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
             <td>
                     <code>64</code>
                 </td>

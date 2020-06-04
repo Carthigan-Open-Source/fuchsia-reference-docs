@@ -300,7 +300,7 @@ mode is not <code>MULTICAST_FILTER</code>, the list of multicast addresses is ig
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#12)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#14)*
 
 <p>Represents a session with a Network device.
 A session has a data plane and a control plane. The <code>Session</code> protocol represents the control
@@ -553,7 +553,7 @@ parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW
 </table>
 
 ### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#45)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#47)*
 
 <p>Data-plane FIFOs.</p>
 
@@ -582,7 +582,7 @@ Clients write 16-bit descriptor indexes to this FIFO to enqueue outgoing frames.
 </table>
 
 ### SessionInfo {#SessionInfo}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#56)*
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#58)*
 
 <p>Session configuration.</p>
 

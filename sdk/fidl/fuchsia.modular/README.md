@@ -118,7 +118,7 @@ tell the framework that it is still interested in keeping this Agent running.</p
 the count goes to zero.</p>
 
 ## ComponentContext {#ComponentContext}
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#13)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#14)*
 
 <p>Provided to all component instances in their respective initialization
 information by the framework. For example, a Module gets it from its
@@ -2989,7 +2989,7 @@ If parent is dismissed, child is dismissed as well.</p>
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#45)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#46)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 

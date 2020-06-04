@@ -115,7 +115,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
         </tr></table>
 
 ## MexecBroker {#MexecBroker}
-*Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-mexec.fidl#9)*
+*Defined in [fuchsia.kernel/kernel-mexec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.kernel/kernel-mexec.fidl#11)*
 
 <p>Acts on behalf of the caller to interact with privileged mexec system call.</p>
 

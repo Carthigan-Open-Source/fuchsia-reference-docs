@@ -148,7 +148,7 @@ TODO(fxb/33460) - remove Collect once boot arguments have been componentised.</p
         </tr></table>
 
 ## FactoryItems {#FactoryItems}
-*Defined in [fuchsia.boot/factory-items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/factory-items.fidl#9)*
+*Defined in [fuchsia.boot/factory-items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/factory-items.fidl#11)*
 
 <p>Protocol for retrieving factory boot item payloads.</p>
 
@@ -185,7 +185,7 @@ extra field set to <code>extra</code>.</p>
         </tr></table>
 
 ## Items {#Items}
-*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/items.fidl#9)*
+*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/items.fidl#11)*
 
 <p>Protocol for retrieving boot item payloads.</p>
 
@@ -228,7 +228,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## ReadOnlyLog {#ReadOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#9)*
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#11)*
 
 <p>Protocol for providing the kernel log, readable.</p>
 
@@ -253,7 +253,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## WriteOnlyLog {#WriteOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#16)*
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#18)*
 
 <p>Protocol for providing the kernel log, writable.</p>
 
@@ -278,7 +278,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## RootJob {#RootJob}
-*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#11)*
+*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#13)*
 
 <p>Protocol for providing the root job.</p>
 <p>TODO(ZX-4072): Do not use this without first consulting the Zircon team.</p>
@@ -304,7 +304,7 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
         </tr></table>
 
 ## RootJobForInspect {#RootJobForInspect}
-*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#19)*
+*Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#21)*
 
 <p>Protocol for providing the root job with restricted rights, specifically:
 INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
@@ -330,7 +330,7 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
         </tr></table>
 
 ## RootResource {#RootResource}
-*Defined in [fuchsia.boot/root-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-resource.fidl#9)*
+*Defined in [fuchsia.boot/root-resource.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-resource.fidl#11)*
 
 <p>Protocol for providing the root resource.</p>
 

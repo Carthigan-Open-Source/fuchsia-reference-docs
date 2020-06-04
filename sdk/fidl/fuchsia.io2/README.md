@@ -7,7 +7,7 @@
 ## **PROTOCOLS**
 
 ## Debuglog {#Debuglog}
-*Defined in [fuchsia.io2/debuglog.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/debuglog.fidl#10)*
+*Defined in [fuchsia.io2/debuglog.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/debuglog.fidl#12)*
 
 <p>A node for interacting with the kernel debug log.
 It may be manipulated via the debuglog object returned from
@@ -1788,7 +1788,7 @@ between operations.</p>
         </tr></table>
 
 ## Pipe {#Pipe}
-*Defined in [fuchsia.io2/pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/pipe.fidl#11)*
+*Defined in [fuchsia.io2/pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/pipe.fidl#13)*
 
 <p>A node for streaming unstructured data.
 No pipe-specific methods are provided by this protocol. The client should
@@ -2596,7 +2596,7 @@ server at a path, including ones that do not compose <a class='link' href='#Node
 ### DebuglogInfo {#DebuglogInfo}
 
 
-*Defined in [fuchsia.io2/debuglog.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/debuglog.fidl#17)*
+*Defined in [fuchsia.io2/debuglog.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/debuglog.fidl#19)*
 
 <p>The debuglog representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -2618,7 +2618,7 @@ connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p
 ### DeviceInfo {#DeviceInfo}
 
 
-*Defined in [fuchsia.io2/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/deprecated.fidl#23)*
+*Defined in [fuchsia.io2/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/deprecated.fidl#25)*
 
 <p>The object may be cast to the shared interface of devices.</p>
 
@@ -2639,7 +2639,7 @@ connection speaks the <a class='link' href='#Debuglog'>Debuglog</a> protocol.</p
 ### TtyInfo {#TtyInfo}
 
 
-*Defined in [fuchsia.io2/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/deprecated.fidl#32)*
+*Defined in [fuchsia.io2/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/deprecated.fidl#34)*
 
 <p>The object may be cast to a Tty interface.</p>
 
@@ -2921,7 +2921,7 @@ This <code>id</code> should be unique among all entries of a directory.</p>
 ### PipeInfo {#PipeInfo}
 
 
-*Defined in [fuchsia.io2/pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/pipe.fidl#20)*
+*Defined in [fuchsia.io2/pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/pipe.fidl#22)*
 
 <p>The pipe representation of a node.
 A pipe is a data streaming interface, commonly used for standard in/out.
@@ -2947,7 +2947,7 @@ node connection.</p>
 ### PosixSocketInfo {#PosixSocketInfo}
 
 
-*Defined in [fuchsia.io2/posix-socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/posix-socket.fidl#10)*
+*Defined in [fuchsia.io2/posix-socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/posix-socket.fidl#12)*
 
 <p>Auxiliary data for the POSIX socket representation of a node.
 The selection of this variant in <a class='link' href='#Representation'>Representation</a> implies that the
@@ -3756,7 +3756,7 @@ byte vectors.</p>
 </td>
         </tr>
     <tr id="MAX_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#25">MAX_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#27">MAX_NAME_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -3765,7 +3765,7 @@ byte vectors.</p>
 </td>
         </tr>
     <tr id="MAX_PATH_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#46">MAX_PATH_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#48">MAX_PATH_LENGTH</a></td>
             <td>
                     <code>4095</code>
                 </td>
@@ -3788,7 +3788,7 @@ byte vectors.</p>
             <td><p>The byte vector type used for read/write operations.</p>
 </td>
         </tr><tr id="Name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#22">Name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#24">Name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_NAME_LENGTH'>MAX_NAME_LENGTH</a></code>]</td>
             <td><p>The type for the name of a node, i.e. a single path component.
@@ -3805,7 +3805,7 @@ E.g. <code>foo</code></p>
 </ul>
 </td>
         </tr><tr id="Path">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#43">Path</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#45">Path</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_PATH_LENGTH'>MAX_PATH_LENGTH</a></code>]</td>
             <td><p>A path is a string of one or more components, separated by &quot;/&quot;.
@@ -3824,14 +3824,14 @@ For example, a client should convert <code>&quot;foo/bar/.././baz/&quot;</code> 
 before using it as a path.</p>
 </td>
         </tr><tr id="Token">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#50">Token</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#52">Token</a></td>
             <td>
                 <code>handle</code></td>
             <td><p>The type to identify a connection to a node.
 It represents a capability: a reference to a node with associated rights.</p>
 </td>
         </tr><tr id="Id">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#69">Id</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/io2.fidl#71">Id</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>The type to identify a node, if the implementation supports some notion of

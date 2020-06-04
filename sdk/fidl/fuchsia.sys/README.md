@@ -79,7 +79,7 @@ serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
     </table>
 
 ## Environment {#Environment}
-*Defined in [fuchsia.sys/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#32)*
+*Defined in [fuchsia.sys/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#34)*
 
 <p>An interface for managing a set of applications.</p>
 <p>Applications run inside environments, which provide ambient services and
@@ -244,7 +244,7 @@ this interface is closed.</p>
     </table>
 
 ## JobProvider {#JobProvider}
-*Defined in [fuchsia.sys/job_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/job_provider.fidl#11)*
+*Defined in [fuchsia.sys/job_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/job_provider.fidl#13)*
 
 <p>An interface for providing a job handle. Instances of this interface are
 created in the context of an already-identified realm, so there is no need
@@ -271,7 +271,7 @@ to explicitly identify the realm below.</p>
         </tr></table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#78)*
+*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#80)*
 
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
@@ -337,7 +337,7 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
         </tr></table>
 
 ## Runner {#Runner}
-*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#64)*
+*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#65)*
 
 <p>An interface for running components.</p>
 <p>Typically exposed by components that provide execution environments for
@@ -377,7 +377,7 @@ started.</p>
 
 
 ## ServiceProvider {#ServiceProvider}
-*Defined in [fuchsia.sys/service_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/service_provider.fidl#15)*
+*Defined in [fuchsia.sys/service_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/service_provider.fidl#17)*
 
 <p>An interface through which a client may request services from a host.
 Instances of this interface are created within the context of an
@@ -414,7 +414,7 @@ or able to provide the requested service, it should close the <code>channel</cod
 ## **STRUCTS**
 
 ### EnvironmentOptions {#EnvironmentOptions}
-*Defined in [fuchsia.sys/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#10)*
+*Defined in [fuchsia.sys/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#12)*
 
 
 
@@ -461,7 +461,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FlatNamespace {#FlatNamespace}
-*Defined in [fuchsia.sys/flat_namespace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/flat_namespace.fidl#7)*
+*Defined in [fuchsia.sys/flat_namespace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/flat_namespace.fidl#9)*
 
 
 
@@ -487,7 +487,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### FileDescriptor {#FileDescriptor}
-*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#9)*
+*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#11)*
 
 <p>An FDIO file descriptor.</p>
 
@@ -541,7 +541,7 @@ be persistent, and instead be deleted when this environment is killed.</p>
 </table>
 
 ### LaunchInfo {#LaunchInfo}
-*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#23)*
+*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#25)*
 
 <p>Information used to create an instance of a component and obtain
 services from it.</p>
@@ -620,7 +620,7 @@ services are in addition to those coming from Environment.</p>
 </table>
 
 ### ServiceList {#ServiceList}
-*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#61)*
+*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#63)*
 
 
 
@@ -653,7 +653,7 @@ services are in addition to those coming from Environment.</p>
 </table>
 
 ### StartupInfo {#StartupInfo}
-*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#13)*
+*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#14)*
 
 <p>Information given to components at startup.</p>
 <p>For ELF binaries, this information is provided in the initialization
@@ -690,7 +690,7 @@ obtained from its component manifest.</p>
 </table>
 
 ### ProgramMetadata {#ProgramMetadata}
-*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#29)*
+*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#30)*
 
 <p>Program information about a component.</p>
 
@@ -718,7 +718,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### Package {#Package}
-*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#42)*
+*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#43)*
 
 <p>A binary representation of a component.</p>
 <p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
@@ -828,7 +828,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kLabelMaxLength">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#8">kLabelMaxLength</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#10">kLabelMaxLength</a></td>
             <td>
                     <code>32</code>
                 </td>

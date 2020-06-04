@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DisplayListener {#DisplayListener}
-*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#42)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#43)*
 
 <p>Display Listener protocol implemented by clients.</p>
 
@@ -68,7 +68,7 @@ gained more than once.</p>
 
 
 ## DisplayManager {#DisplayManager}
-*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#63)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#64)*
 
 <p><code>DisplayManager</code> is a service that informs the client of new or removed
 displays and allows changing of display configuration. Every display is
@@ -95,7 +95,7 @@ apis (e.g. Scenic).</p>
 ## **STRUCTS**
 
 ### DisplayRef {#DisplayRef}
-*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#13)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#14)*
 
 <p>Unique identifier for a display.
 Also serves as a capability, enabling the owner to perform certain
@@ -123,7 +123,7 @@ operations on displays in the DisplayManager protocol and other protocols
 ### Info {#Info}
 
 
-*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#27)*
+*Defined in [fuchsia.ui.display/display_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#28)*
 
 
 
@@ -169,7 +169,7 @@ operations on displays in the DisplayManager protocol and other protocols
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MODES_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#19">MODES_MAX_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#20">MODES_MAX_LEN</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -177,7 +177,7 @@ operations on displays in the DisplayManager protocol and other protocols
             <td></td>
         </tr>
     <tr id="MODE_INTERLACED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#22">MODE_INTERLACED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#23">MODE_INTERLACED</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -185,7 +185,7 @@ operations on displays in the DisplayManager protocol and other protocols
             <td></td>
         </tr>
     <tr id="IDENTIFIER_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#24">IDENTIFIER_MAX_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#25">IDENTIFIER_MAX_LEN</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -193,7 +193,7 @@ operations on displays in the DisplayManager protocol and other protocols
             <td></td>
         </tr>
     <tr id="DISPLAYS_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#39">DISPLAYS_MAX_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#40">DISPLAYS_MAX_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -209,7 +209,7 @@ operations on displays in the DisplayManager protocol and other protocols
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisplayIdentifier">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#25">DisplayIdentifier</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#26">DisplayIdentifier</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#IDENTIFIER_MAX_LEN'>IDENTIFIER_MAX_LEN</a></code>]</td>
             <td></td>
