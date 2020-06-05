@@ -283,8 +283,6 @@ toc:
     path: /reference/fidl/fuchsia.minfs
   - title: fuchsia.modular
     path: /reference/fidl/fuchsia.modular
-  - title: fuchsia.modular.auth
-    path: /reference/fidl/fuchsia.modular.auth
   - title: fuchsia.modular.session
     path: /reference/fidl/fuchsia.modular.session
   - title: fuchsia.modular.testing
