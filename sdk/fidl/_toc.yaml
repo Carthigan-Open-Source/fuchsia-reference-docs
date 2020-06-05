@@ -381,6 +381,8 @@ toc:
     path: /reference/fidl/fuchsia.sysinfo
   - title: fuchsia.sysmem
     path: /reference/fidl/fuchsia.sysmem
+  - title: fuchsia.sysmem2
+    path: /reference/fidl/fuchsia.sysmem2
   - title: fuchsia.tee
     path: /reference/fidl/fuchsia.tee
   - title: fuchsia.tee.manager

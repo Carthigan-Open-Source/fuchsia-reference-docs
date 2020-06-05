@@ -779,6 +779,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.sysmem2/index">fuchsia.sysmem2</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tee/index">fuchsia.tee</a></td>
     <td></td>
 </tr>
