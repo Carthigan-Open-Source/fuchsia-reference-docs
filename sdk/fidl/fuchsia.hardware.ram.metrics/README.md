@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#50)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#52)*
 
 <p>Interface to obtain memory bandwidth usage measurements from hardware
 cycle counters. The interface supports up to 6 hardware counters
@@ -57,7 +57,7 @@ Other errors indicate internal failure.</p>
 ## **STRUCTS**
 
 ### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#62)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#64)*
 
 
 
@@ -101,7 +101,7 @@ Other errors indicate internal failure.</p>
 ### GrantedCyclesResult {#GrantedCyclesResult}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#22)*
 
-<p>Contains the actual buys cycles granted to each channel. Not all hardware
+<p>Contains the actual cycles granted to each channel. Not all hardware
 supports all 3 counters. If a counter is not supported the value
 returned is zero.</p>
 
@@ -152,6 +152,13 @@ returned is zero.</p>
             <td></td>
             <td>No default</td>
         </tr><tr>
+            <td><code>bytes_per_cycle</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>channels</code></td>
             <td>
                 <code>[8]</code>
@@ -177,7 +184,7 @@ returned is zero.</p>
 ## **UNIONS**
 
 ### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#62)*
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#64)*
 
 
 <table>

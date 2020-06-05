@@ -388,7 +388,7 @@ will be greater than 0xFFFF, which is the max HID ProductId.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ASTRO_FOCALTECH_TOUCHSCREEN</code></td>
+            <td><code>FOCALTECH_TOUCHSCREEN</code></td>
             <td><code>65537</code></td>
             <td><p>Below are the non-HID VendorIds</p>
 </td>
