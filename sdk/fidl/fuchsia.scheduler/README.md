@@ -91,6 +91,7 @@
 
 ### GetCpuAffinityProfile {#GetCpuAffinityProfile}
 
+<p>Obtain a handle for a profile that sets CPU affinity.</p>
 
 #### Request
 <table>
