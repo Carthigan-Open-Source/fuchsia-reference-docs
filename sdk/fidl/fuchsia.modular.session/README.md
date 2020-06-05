@@ -7,34 +7,6 @@
 
 
 
-## **ENUMS**
-
-### CloudProvider {#CloudProvider}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#149)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>LET_LEDGER_DECIDE</code></td>
-            <td><code>1</code></td>
-            <td><p>Use a cloud provider configured by Ledger.</p>
-</td>
-        </tr><tr>
-            <td><code>FROM_ENVIRONMENT</code></td>
-            <td><code>2</code></td>
-            <td><p>Use a cloud provider available in the incoming namespace, rather than
-initializing and instance within sessionmgr. This can be used to inject
-a custom cloud provider.</p>
-</td>
-        </tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr></table>
-
 
 
 ## **TABLES**
@@ -247,9 +219,9 @@ Default: false</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>cloud_provider</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#CloudProvider'>CloudProvider</a></code>
+                <code></code>
             </td>
             <td></td>
         </tr><tr>
@@ -271,15 +243,11 @@ Default: true</p>
             <td></td>
         </tr><tr>
             <td>4</td>
-            <td><code>use_memfs_for_ledger</code></td>
+            <td><code></code></td>
             <td>
-                <code>bool</code>
+                <code></code>
             </td>
-            <td><p>Tells the sessionmgr whether it should host+pass a memfs-backed
-directory to the ledger for the user's repository, or to use
-/data/LEDGER.
-Default: false</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>5</td>
             <td><code>startup_agents</code></td>
@@ -316,12 +284,11 @@ startup with PuppetMaster and FocusProvider services.</p>
 </td>
         </tr><tr>
             <td>9</td>
-            <td><code>use_parent_runner_for_story_realm</code></td>
+            <td><code></code></td>
             <td>
-                <code>bool</code>
+                <code></code>
             </td>
-            <td><p>Deprecated</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>10</td>
             <td><code>agent_service_index</code></td>
@@ -347,7 +314,7 @@ restart it individually, preserving the session.</p>
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#132)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#127)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -376,7 +343,7 @@ session shell, story shell, and agents.</p>
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#141)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#136)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -404,7 +371,7 @@ session shell, story shell, and agents.</p>
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#162)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#145)*
 
 <p>Contains the configurations for the modular framework components.</p>
 
