@@ -37,7 +37,7 @@ service.</li>
 
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#162)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#179)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of
 <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
@@ -1051,7 +1051,7 @@ empty entry if no content is being displayed.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#185)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#202)*
 
 
 
@@ -1558,12 +1558,37 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
             <td><p>Specifies a set of header names for which <a href="https://www.w3.org/TR/cors/">Cross-Origin Resource Sharing
 (CORS)</a> checks should not be enforced.</p>
 </td>
+        </tr><tr>
+            <td>11</td>
+            <td><code>cdm_data_directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>Specifies the storage to use to persistent content licensing related
+data (e.g. provisioning data, persistent session data). By default these
+data will be placed under the |data_directory|, if specified.</p>
+<p>If neither |data_directory| nor |cdm_data_directory| are specified, then
+content licensing features requiring persistent storage (e.g. persistent
+licensing sessions) will not be available to the Context.</p>
+<p>Note that not all content licensing systems support persistent sessions,
+regardless of whether persistent storage is provided.</p>
+</td>
+        </tr><tr>
+            <td>12</td>
+            <td><code>cdm_data_quota_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Specifies a target maximum size for |cdm_data_directory| contents, in
+bytes. If the amount of persisted CDM data exceeds this threshold, then
+the Context will attempt to purge some data to meet the specified quota.</p>
+</td>
         </tr></table>
 
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#188)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#205)*
 
 
 
@@ -2043,7 +2068,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#185)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#202)*
 
 
 <table>
