@@ -19,7 +19,7 @@ Runs and generate a report from the selected components.
                              register and stack traces for all threads.
                              False by default.
    -d|--display              Whether to trigger display mode.
-                             When display mode is set for text output, node 
+                             When display mode is set for text output, node
                              names only include the full path for the root
                              of the hierarchy.
 

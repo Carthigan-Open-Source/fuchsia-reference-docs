@@ -11,6 +11,7 @@ file. If no bugreport output is specified (no '--inspect') it runs a new
 
    --config <config-file-or-dir>      Path to config file or dir
    --bugreport <dir>                  Directory to get an inspect.json file from
+   --inspect <file>                   Path to inspect.json
    --tag <tag>                        Adds an action tag to include
    --exclude-tag <tag>                Adds an action tag to exclude
    --test                             (deprecated) Run self-tests (only)
@@ -30,9 +31,14 @@ file. If no bugreport output is specified (no '--inspect') it runs a new
 If no --tag values or --exclude-tag values are included then all of the
   actions will be included.
 
-0 or more --bugreport paths may be given. Path is relative to CWD, or
-  absolute. Each path is a directory containing an unpacked "bugreport.zip".
-  If no --bugreport is given, `fx bugreport` will be invoked and analyzed.
+0 or more --bugreport or --inspect paths may be given. 
+  --bugreport is path to a directory containing an unpacked "bugreport.zip".
+  For this path, 'fx triage' will analyze all supported filetypes.
+  Currently, the only supported filetype is inspect.json.
+  Future versions will add support for different files.
+  --inspect is a path to an Inspect tree output dump file (e.g. "inspect.json" from bugreport).
+  If no --bugreport and no --inspect is given,
+  --bugreport with the result of `fx bugreport` will be invoked and analyzed.
 ```
 
 [triage source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/triage)

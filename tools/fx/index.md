@@ -108,6 +108,7 @@ Command | Category | Description
 [bt-snoop-from-bugreport](cmd/bt-snoop-from-bugreport.md) | [Other](other) | extract a snoop log from a bugreport as pcap formatted data
 [bugreport](cmd/bugreport.md) | [Run, inspect and debug](run_inspect_and_debug) | Obtain and parse a bugreport from a connected target.
 [check-deps](cmd/check-deps.md) | [Build](build) | checks dependency graph in areas
+[check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
 [compdb](cmd/compdb.md) | [Build](build) | generate a compilation database for the current build configuration
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
@@ -133,7 +134,7 @@ Command | Category | Description
 [iquery](cmd/iquery.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report with component exposed data
 [lint](cmd/lint.md) | [Source tree](source_tree) | runs source linters on modified files
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other) | build a fuchsia persistent disk
-[make-integration-patch](cmd/make-integration-patch.md) | [Source tree](source_tree) | Creates an integration CL to test other CLs in the global integration commit queue.
+[make-integration-patch](cmd/make-integration-patch.md) | [Source tree](source_tree) | DEPRECATED! deprecated: This command was used to creates an integration CL to test other CLs in the global
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery) | make a Fuchsia installer image
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree) | view commits not yet published to global integration

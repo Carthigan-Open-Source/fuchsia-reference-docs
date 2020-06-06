@@ -5,7 +5,7 @@ start fuchsia in an emulator
 ```none
 usage: fx emu [-a <mode>] [-c <text>] [-N [-I <ifname>]] [-u <path>] [-g <port> [-r <fps>] [-t <cmd>]] [-x <port> [-X <directory>]] [-e <directory>] [-w <size>] [-s <cpus>] [-m <mb>] [-k <authorized_keys_file>] [-K <kernel_image>] [-z <zbi_image>] [-f <fvm_image>] [--audio] [--headless] [--software-gpu] [--debugger]
   -a <mode> acceleration mode (auto, off, kvm, hvf, hax), default is auto
-  -c <text> add item to kernel command line
+  -c <text> append item to kernel command line
   -ds <size> extends the fvm image size to <size> bytes. Default is twice the original size
   -N run with emulated nic via tun/tap
   -I <ifname> uses the tun/tap interface named ifname
