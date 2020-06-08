@@ -262,8 +262,33 @@ axis is measuring.</p>
         </tr>
 </table>
 
+### Unit {#Unit}
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#56)*
+
+<p>Describes a given unit by giving the unit and the unit's exponent.
+E.g: Nanometers would have type METERS and exponent -9.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#UnitType'>UnitType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>exponent</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Range {#Range}
-*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#53)*
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#62)*
 
 <p>Describe a <code>Range</code> of values.</p>
 
@@ -287,7 +312,7 @@ axis is measuring.</p>
 </table>
 
 ### Axis {#Axis}
-*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#59)*
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#68)*
 
 <p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
 
@@ -538,15 +563,17 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Unit {#Unit}
+### UnitType {#UnitType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#11)*
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#13)*
 
 <p>This provides an easy, standardized way to specify units. New units can
-be added as needed. There should not be ambiguity between units, so no
-new units should be added that can be converted from the old units.
-(e.g: Please don't add DISTANCE_METERS since there is already DISTANCE).</p>
+be added as needed. Each UnitType should be named after a specific unit that
+should be fully distinguished by the name (E.g: Use METERS instead of
+DISTANCE). More complicated units that need to be differentiated should
+begin with SI_ (for Internation System of Units) or ENGLISH_ (for English
+System of Units).</p>
 
 
 <table>
@@ -561,56 +588,56 @@ new units should be added that can be converted from the old units.
             <td><p>The device specified units that are not convertible to any of the other units.</p>
 </td>
         </tr><tr>
-            <td><code>DISTANCE</code></td>
+            <td><code>METERS</code></td>
             <td><code>2</code></td>
-            <td><p>A measurement of distance in 10^-6 meter units.</p>
+            <td><p>A measurement of distance in meters.</p>
 </td>
         </tr><tr>
-            <td><code>WEIGHT</code></td>
+            <td><code>GRAMS</code></td>
             <td><code>3</code></td>
-            <td><p>A measurement of weight in 10^-3 gram units.</p>
+            <td><p>A measurement of mass in grams.</p>
 </td>
         </tr><tr>
-            <td><code>ROTATION</code></td>
+            <td><code>DEGREES</code></td>
             <td><code>4</code></td>
-            <td><p>A measurement of rotation is 10^-3 degrees.</p>
+            <td><p>A measurement of rotation in degrees.</p>
 </td>
         </tr><tr>
-            <td><code>ANGULAR_VELOCITY</code></td>
+            <td><code>ENGLISH_ANGULAR_VELOCITY</code></td>
             <td><code>5</code></td>
-            <td><p>A measurement of angular velocity is 10^-3 deg/s.</p>
+            <td><p>A measurement of angular velocity in degrees per second.</p>
 </td>
         </tr><tr>
-            <td><code>LINEAR_VELOCITY</code></td>
+            <td><code>SI_LINEAR_VELOCITY</code></td>
             <td><code>6</code></td>
-            <td><p>A measurement of linear velocity is 10^-3 m/s</p>
+            <td><p>A measurement of linear velocity in meters per second.</p>
 </td>
         </tr><tr>
-            <td><code>ACCELERATION</code></td>
+            <td><code>SI_LINEAR_ACCELERATION</code></td>
             <td><code>7</code></td>
-            <td><p>A measurement of acceleration is 10^-3 Gs</p>
+            <td><p>A measurement of acceleration in meters per second squared.</p>
 </td>
         </tr><tr>
-            <td><code>MAGNETIC_FLUX</code></td>
+            <td><code>WEBERS</code></td>
             <td><code>8</code></td>
-            <td><p>A measurement of magnetic_flux is 10^-6 T</p>
+            <td><p>A measure of magnetic flux in webers.</p>
 </td>
         </tr><tr>
-            <td><code>LUMINOUS_FLUX</code></td>
+            <td><code>CANDELAS</code></td>
             <td><code>9</code></td>
-            <td><p>A measurement of light is 1 Candela</p>
+            <td><p>A measurement of luminous intensity in candelas.</p>
 </td>
         </tr><tr>
-            <td><code>PRESSURE</code></td>
+            <td><code>PASCALS</code></td>
             <td><code>10</code></td>
-            <td><p>A measurement of pressure is 10^-3 Pascal</p>
+            <td><p>A measurement of pressure in pascals.</p>
 </td>
         </tr><tr>
             <td><code>LUX</code></td>
             <td><code>11</code></td>
             <td></td>
         </tr><tr>
-            <td><code>TIME</code></td>
+            <td><code>SECONDS</code></td>
             <td><code>12</code></td>
             <td></td>
         </tr></table>
