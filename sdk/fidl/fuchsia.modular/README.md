@@ -947,39 +947,6 @@ deleted if new value is null.</p>
             </td>
         </tr></table>
 
-### AnnotateModule {#AnnotateModule}
-
-<p>Attach the <code>annotations</code> to the module with the given <code>id</code>.
-The module can be annotated before being added to the story, but if the
-story does not yet exist, AnnotationError.NOT_FOUND is returned.</p>
-<p>Existing annotations with the same key will be overwritten.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>module_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[50]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_AnnotateModule_Result'>StoryPuppetMaster_AnnotateModule_Result</a></code>
-            </td>
-        </tr></table>
-
 ## StoryController {#StoryController}
 *Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#12)*
 
@@ -2163,15 +2130,6 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 
 ### StoryPuppetMaster_Annotate_Response {#StoryPuppetMaster_Annotate_Response}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### StoryPuppetMaster_AnnotateModule_Response {#StoryPuppetMaster_AnnotateModule_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
 
 
 
@@ -3437,25 +3395,6 @@ the Module for the constraint to be considered satisfied.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_Annotate_Response'>StoryPuppetMaster_Annotate_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StoryPuppetMaster_AnnotateModule_Result {#StoryPuppetMaster_AnnotateModule_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_AnnotateModule_Response'>StoryPuppetMaster_AnnotateModule_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
