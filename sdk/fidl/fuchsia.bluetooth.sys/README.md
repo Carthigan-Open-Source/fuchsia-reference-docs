@@ -267,6 +267,55 @@ instances.</p>
             </td>
         </tr></table>
 
+### Pair {#Pair}
+
+<p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>.
+This call completes only once the pairing procedure has completed or aborted.
+Returns an error if no connected peer with <code>id</code> is found or the pairing procedure fails.
+If the named peer is already paired, this returns immediately with a success value - unless
+the pairing is over LE and the PairingOptions.le_security_level is more secure than the
+current security level, in which case we will attempt to raise security to the requested
+level.</p>
+<p>Pairing will take place over whichever transport is indicated by <code>options.transport</code>. If
+that transport isn't currently connected, the pairing will fail with <code>Error.PEER_NOT_FOUND</code>.
+Currently, if DUAL_MODE is requested, we will attempt to pair over the LE transport.</p>
+<ul>
+<li>request <code>id</code> The id of the peer to initiate pairing with</li>
+<li>request <code>options</code> The configuration options to use for this pairing request</li>
+</ul>
+<ul>
+<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized, or the peer is not
+connected on the requested transport.</li>
+<li>error Reports <code>Error.INVALID_ARGUMENTS</code> if ill-formed options are passed</li>
+<li>error Reports <code>Error.FAILED</code> if an error occurs during pairing</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#PairingOptions'>PairingOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Access_Pair_Result'>Access_Pair_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Forget {#Forget}
 
 <p>Removes all bonding information and disconnects any existing links with the peer with the
@@ -571,8 +620,17 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Access_Pair_Response {#Access_Pair_Response}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#136)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Access_Forget_Response {#Access_Forget_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#123)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
 
 
 
@@ -905,6 +963,51 @@ Type: <code>uint32</code>
             <td><code>PASSKEY_ENTERED</code></td>
             <td><code>4</code></td>
             <td><p>The user has finished entering the passkey.</p>
+</td>
+        </tr></table>
+
+### PairingSecurityLevel {#PairingSecurityLevel}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl#9)*
+
+<p>The security level required for this pairing - corresponds to the security
+levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ENCRYPTED</code></td>
+            <td><code>1</code></td>
+            <td><p>Encrypted without MITM protection (unauthenticated)</p>
+</td>
+        </tr><tr>
+            <td><code>AUTHENTICATED</code></td>
+            <td><code>2</code></td>
+            <td><p>Encrypted with MITM protection (authenticated), although this level of security does not
+fully protect against passive eavesdroppers</p>
+</td>
+        </tr></table>
+
+### BondableMode {#BondableMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl#20)*
+
+<p>Whether or not the device should form a bluetooth bond during the pairing prodecure.
+As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>BONDABLE</code></td>
+            <td><code>1</code></td>
+            <td><p>The device will form a bond during pairing with peers</p>
+</td>
+        </tr><tr>
+            <td><code>NON_BONDABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>The device will not form a bond during pairing with peers</p>
 </td>
         </tr></table>
 
@@ -1265,6 +1368,50 @@ is consistent with that distributed to its bonded peers.</p>
 </td>
         </tr></table>
 
+### PairingOptions {#PairingOptions}
+
+
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl#29)*
+
+<p>Parameters that give a caller more fine-grained control over the pairing process. All of the
+fields of this table are optional and pairing can still succeed if none of them are set.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>le_security_level</code></td>
+            <td>
+                <code><a class='link' href='#PairingSecurityLevel'>PairingSecurityLevel</a></code>
+            </td>
+            <td><p>Only relevant for LE. If present, determines the Security Manager security level to pair
+with. If not present, defaults to PairingSecurityLevel.AUTHENTICATED.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>bondable_mode</code></td>
+            <td>
+                <code><a class='link' href='#BondableMode'>BondableMode</a></code>
+            </td>
+            <td><p>If transport is LOW_ENERGY or DUAL_MODE, whether the device should form a bond or not during
+pairing. If not present, the pairing will default to bondable mode.</p>
+<p>If transport is CLASSIC, this option must be absent or otherwise the value BONDABLE.
+NON_BONDABLE mode is not currently supported for the CLASSIC transport</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>transport</code></td>
+            <td>
+                <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
+            </td>
+            <td><p>If transport is LOW_ENERGY, indicate a desire to pair over the LE transport.
+If transport is CLASSIC, indicate a desire to pair over the Br/Edr transport.
+If transport is DUAL_MODE, indicate a desire to pair over both transports.
+If absent, shall be interpreted as DUAL_MODE</p>
+</td>
+        </tr></table>
+
 ### Peer {#Peer}
 
 
@@ -1454,8 +1601,27 @@ appearance information was obtained over advertising and/or GATT.</p>
             <td></td>
         </tr></table>
 
+### Access_Pair_Result {#Access_Pair_Result}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#136)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Access_Pair_Response'>Access_Pair_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Access_Forget_Result {#Access_Forget_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#123)*
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
 
 
 <table>
