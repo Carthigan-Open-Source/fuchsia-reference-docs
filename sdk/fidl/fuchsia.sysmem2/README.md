@@ -801,15 +801,6 @@ cropping on the bottom (not top).</p>
 </td>
         </tr><tr>
             <td>7</td>
-            <td><code>layers</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of layers within a multi-layered image.</p>
-<p>un-set means 1.</p>
-</td>
-        </tr><tr>
-            <td>8</td>
             <td><code>color_space</code></td>
             <td>
                 <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
@@ -817,43 +808,31 @@ cropping on the bottom (not top).</p>
             <td><p>Color space.</p>
 </td>
         </tr><tr>
-            <td>9</td>
-            <td><code>has_pixel_aspect_ratio</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>The pixel_aspect_ratio_width : pixel_aspect_ratio_height is the
-pixel aspect ratio (AKA sample aspect ratio aka SAR) for the luma
-(AKA Y) samples. A pixel_aspect_ratio of 1:1 mean square pixels. A
-pixel_aspect_ratio of 2:1 would mean pixels that are displayed twice
-as wide as they are tall. Codec implementation should ensure these
-two values are relatively prime by reducing the fraction (dividing
-both by GCF) if necessary.</p>
-<p>When has_pixel_aspect_ratio == false, pixel_aspect_ratio_width and
-pixel_aspect_ratio_height will both be 1, but in that case the
-pixel_aspect_ratio_width : pixel_aspect_ratio_height of 1:1 is just
-a very weak suggestion re. reasonable-ish handling, not in any way
-authoritative. In this case (or in any case really) the receiver of
-this message may have other OOB means to determine the actual
-pixel_aspect_ratio.</p>
-<p>un-set is false</p>
-</td>
-        </tr><tr>
-            <td>10</td>
+            <td>8</td>
             <td><code>pixel_aspect_ratio_width</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>un-set is 1</p>
+            <td><p>The pixel_aspect_ratio_width : pixel_aspect_ratio_height is the pixel
+aspect ratio (AKA sample aspect ratio aka SAR) for the luma (AKA Y)
+samples. A pixel_aspect_ratio of 1:1 mean square pixels. A
+pixel_aspect_ratio of 2:1 would mean pixels that are displayed twice as
+wide as they are tall. Codec implementation should ensure these two
+values are relatively prime by reducing the fraction (dividing both by
+GCF) if necessary.</p>
+<p>A producer should set both these fields, or neither of them.</p>
+<p>A consumer should interpret either of these fields being un-set as an
+unknown pixel_aspect_ratio.  A default of 1:1 can be appropriate in some
+cases, but a consumer may determine the actual pixel_aspect_ratio by OOB
+means.</p>
 </td>
         </tr><tr>
-            <td>11</td>
+            <td>9</td>
             <td><code>pixel_aspect_ratio_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>un-set is 1</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### PixelFormat {#PixelFormat}
