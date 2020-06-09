@@ -915,7 +915,7 @@ Parametric color spaces may require additional properties.</p>
 ### VmoBuffer {#VmoBuffer}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#19)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#21)*
 
 
 
@@ -962,7 +962,7 @@ cases that |vmo| can be un-set.</p>
 ### BufferCollectionInfo {#BufferCollectionInfo}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#49)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#51)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1005,7 +1005,7 @@ use to the participant.</p>
 ### SingleBufferSettings {#SingleBufferSettings}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#77)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#79)*
 
 <p>These settings and constraints apply to all the buffers in the collection.</p>
 
@@ -1037,7 +1037,7 @@ buffers.</p>
 ### BufferMemorySettings {#BufferMemorySettings}
 
 
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#92)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#94)*
 
 <p>These are memory-related settings for all buffers of a buffer collection.</p>
 
@@ -1335,7 +1335,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#44">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#46">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
             <td>
                     <code>128</code>
                 </td>
