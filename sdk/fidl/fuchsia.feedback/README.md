@@ -453,8 +453,7 @@ device's power supply in rapid succession.</p>
         </tr><tr>
             <td><code>BROWNOUT</code></td>
             <td><code>4</code></td>
-            <td><p>The device rebooted because its voltage dipped below an allowable level
-without going to 0.</p>
+            <td><p>The device rebooted because its voltage dipped below an allowable level without going to 0.</p>
 </td>
         </tr><tr>
             <td><code>KERNEL_PANIC</code></td>
@@ -472,6 +471,28 @@ without going to 0.</p>
             <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>8</code></td>
             <td></td>
+        </tr><tr>
+            <td><code>USER_REQUEST</code></td>
+            <td><code>9</code></td>
+            <td><p>The device rebooted because a user of the device initiated the reboot. A user can be a
+human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
+</td>
+        </tr><tr>
+            <td><code>SYSTEM_UPDATE</code></td>
+            <td><code>10</code></td>
+            <td><p>The device rebooted because of an OTA.</p>
+</td>
+        </tr><tr>
+            <td><code>HIGH_TEMPERATURE</code></td>
+            <td><code>11</code></td>
+            <td><p>The device rebooted because it was determined to be too hot.</p>
+</td>
+        </tr><tr>
+            <td><code>SESSION_FAILURE</code></td>
+            <td><code>12</code></td>
+            <td><p>The device rebooted becuase of an issue with a session or because the session manager was
+unable to  recover from an error.</p>
+</td>
         </tr></table>
 
 
