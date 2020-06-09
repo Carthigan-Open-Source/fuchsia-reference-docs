@@ -116,8 +116,28 @@
 
 
 
+### GetUnitTestStatus {#GetUnitTestStatus}
+
+<p>For testing only - on non-test drivers this will close the channel.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#41)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#44)*
 
 
 ### ImportBuffer {#ImportBuffer}
@@ -400,7 +420,7 @@ buffer are backed by physical memory.</p>
 ## **STRUCTS**
 
 ### Resource {#Resource}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#30)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#33)*
 
 
 
@@ -430,7 +450,7 @@ buffer are backed by physical memory.</p>
 </table>
 
 ### CommandBuffer {#CommandBuffer}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#36)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#39)*
 
 
 
@@ -466,7 +486,7 @@ buffer are backed by physical memory.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kReceiveBufferSize">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#28">kReceiveBufferSize</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#31">kReceiveBufferSize</a></td>
             <td>
                     <code>2048</code>
                 </td>
