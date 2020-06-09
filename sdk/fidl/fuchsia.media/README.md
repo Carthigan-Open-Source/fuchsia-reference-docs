@@ -1100,7 +1100,7 @@ does not provide a config.</p>
 
 
 ## AudioDeviceEnumerator {#AudioDeviceEnumerator}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#37)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#41)*
 
 
 ### GetDevices {#GetDevices}
@@ -1257,9 +1257,9 @@ status to be changed simultaneously.</p>
                 <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
             </td>
         </tr><tr>
-            <td><code>set_flags</code></td>
+            <td><code>valid_flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#AudioGainValidFlags'>AudioGainValidFlags</a></code>
             </td>
         </tr></table>
 
@@ -3423,7 +3423,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioGainInfo {#AudioGainInfo}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#14)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#16)*
 
 
 
@@ -3438,7 +3438,7 @@ events will eventually be disconnected.</p>
         </tr><tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#AudioGainInfoFlags'>AudioGainInfoFlags</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3446,7 +3446,7 @@ events will eventually be disconnected.</p>
 </table>
 
 ### AudioDeviceInfo {#AudioDeviceInfo}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#19)*
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#21)*
 
 
 
@@ -6664,6 +6664,44 @@ flag is not set, packets arrive on demand.</p>
 </td>
         </tr></table>
 
+### AudioGainInfoFlags {#AudioGainInfoFlags}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>MUTE</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>AGC_SUPPORTED</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr>
+            <td>AGC_ENABLED</td>
+            <td>4</td>
+            <td></td>
+        </tr></table>
+
+### AudioGainValidFlags {#AudioGainValidFlags}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>GAIN_VALID</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>MUTE_VALID</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr>
+            <td>AGC_VALID</td>
+            <td>4</td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -6716,54 +6754,6 @@ flag is not set, packets arrive on demand.</p>
                     <code>4</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-    <tr id="AudioGainInfoFlag_Mute">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#10">AudioGainInfoFlag_Mute</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="AudioGainInfoFlag_AgcSupported">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#11">AudioGainInfoFlag_AgcSupported</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="AudioGainInfoFlag_AgcEnabled">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#12">AudioGainInfoFlag_AgcEnabled</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="SetAudioGainFlag_GainValid">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#32">SetAudioGainFlag_GainValid</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="SetAudioGainFlag_MuteValid">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#33">SetAudioGainFlag_MuteValid</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="SetAudioGainFlag_AgcValid">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#34">SetAudioGainFlag_AgcValid</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
             <td></td>
         </tr>
     <tr id="METADATA_LABEL_TITLE">
