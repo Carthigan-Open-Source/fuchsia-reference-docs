@@ -294,6 +294,8 @@ starting it.</li>
 
 <p>Creates a child component instance dynamically. When this function
 returns successfully, the instance exists, but it may not be running.</p>
+<p>The environment of the child instance is determined by the environment
+of the collection. <code>decl</code> must not set <code>environment</code>.</p>
 <p>Errors:</p>
 <ul>
 <li><code>INVALID_ARGUMENTS</code>: <code>collection</code> is not a valid reference or <code>child</code>
@@ -404,7 +406,7 @@ won't be observed by the iterator after this method returns.</p>
         </tr></table>
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#82)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#85)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -843,7 +845,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### Realm_CreateChild_Response {#Realm_CreateChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#53)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#56)*
 
 
 
@@ -852,7 +854,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### Realm_DestroyChild_Response {#Realm_DestroyChild_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#66)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#69)*
 
 
 
@@ -861,7 +863,7 @@ a component declaration. Optional.</p>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#77)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#80)*
 
 
 
@@ -928,7 +930,7 @@ a component declaration. Optional.</p>
 ### StartupMode {#StartupMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#41)*
+*Defined in [fuchsia.sys2/child_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/child_decl.fidl#40)*
 
 <p>Describes under what conditions the component may be started.</p>
 
@@ -951,7 +953,7 @@ started by binding to it.</p>
 ### Durability {#Durability}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/collection_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl#20)*
+*Defined in [fuchsia.sys2/collection_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/collection_decl.fidl#27)*
 
 <p>The durability of component instances created in a collection.</p>
 
@@ -1158,8 +1160,7 @@ following characters: [a-z0-9-_.].</p>
             <td>
                 <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
             </td>
-            <td><p>The environment assigned to the child. This environment will be used
-when resolving the child's <code>url</code>.</p>
+            <td><p>The environment assigned to this child.</p>
 <p>Must be non-empty, reference an environment defined in the containing
 <code>ComponentDecl</code>, and contain only the following characters:
 [a-z0-9-_.].</p>
@@ -1192,6 +1193,17 @@ scoped to this name.</p>
                 <code><a class='link' href='#Durability'>Durability</a></code>
             </td>
             <td><p>The durability of instances in the collection.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>environment</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
+            </td>
+            <td><p>The environment assigned to child instances in this collection.</p>
+<p>Must be non-empty, reference an environment defined in the containing
+<code>ComponentDecl</code>, and contain only the following characters:
+[a-z0-9-_.].</p>
 </td>
         </tr></table>
 
@@ -3303,7 +3315,7 @@ fail.</p>
         </tr></table>
 
 ### Realm_CreateChild_Result {#Realm_CreateChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#53)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#56)*
 
 
 <table>
@@ -3322,7 +3334,7 @@ fail.</p>
         </tr></table>
 
 ### Realm_DestroyChild_Result {#Realm_DestroyChild_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#66)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#69)*
 
 
 <table>
@@ -3341,7 +3353,7 @@ fail.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#77)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#80)*
 
 
 <table>
