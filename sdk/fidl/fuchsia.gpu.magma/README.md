@@ -415,6 +415,70 @@ buffer are backed by physical memory.</p>
 
 
 
+### AccessPerformanceCounters {#AccessPerformanceCounters}
+
+<p>Tries to enable performance counter FIDL messages. To be successful, |access_token| must
+have been returned by PerformanceCounterAccess.GetPerformanceCountToken() from the matching
+device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>access_token</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### IsPerformanceCounterAccessEnabled {#IsPerformanceCounterAccessEnabled}
+
+<p>Returns true if any AccessPerformanceCounters message has succeeded.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+## PerformanceCounterAccess {#PerformanceCounterAccess}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#103)*
+
+<p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
+
+### GetPerformanceCountToken {#GetPerformanceCountToken}
+
+<p>This access token is not used as an event, but is instead passed to
+Primary.EnablePerformanceCounterAccess.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>access_token</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
