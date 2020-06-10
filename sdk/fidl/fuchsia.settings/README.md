@@ -388,6 +388,62 @@ the table performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
+## Input {#Input}
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#12)*
+
+<p>Settings related to input to the device.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
+
+### Watch {#Watch}
+
+<p>Gets the current [InputDeviceSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+            </td>
+        </tr></table>
+
+### Set {#Set}
+
+<p>Sets [InputDeviceSettings]. Any field not explicitly set in the table
+performs a no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Input_Set_Result'>Input_Set_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Intl {#Intl}
 *Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#16)*
 
@@ -867,6 +923,15 @@ not perform any system operation.</p>
 
 ### DoNotDisturb_Set_Response {#DoNotDisturb_Set_Response}
 *Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Input_Set_Response {#Input_Set_Response}
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#22)*
 
 
 
@@ -1498,7 +1563,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
             <td>
                 <code><a class='link' href='#AudioInput'>AudioInput</a></code>
             </td>
-            <td><p>Settings related to the audio input.</p>
+            <td><p>To be deprecated in favor of fuchsia.settings.InputDeviceSettings.</p>
 </td>
         </tr></table>
 
@@ -1657,6 +1722,50 @@ set that field to <code>false</code> unless you're directly responding to a
 user-initiated event.</p>
 <p>To know whether DND is enabled, you need to do a boolean OR of both
 fields.</p>
+</td>
+        </tr></table>
+
+### InputDeviceSettings {#InputDeviceSettings}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#26)*
+
+<p>Settings related to audio input. Replacement for fuchsia.settings.AudioSettings.input.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>microphone</code></td>
+            <td>
+                <code><a class='link' href='#Microphone'>Microphone</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Microphone {#Microphone}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#31)*
+
+<p>Settings related to the microphone.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the microphone is muted.</p>
+<p>This is only tracking the software mute state. The service will pick up the hardware state
+and combine the two states to find the overall state. If either software or hardware is
+muted, the overall state is muted. The two may be different if the device should not
+listen regardless of hardware state, or if the software state is unmuted and the user
+turns the microphone off.</p>
 </td>
         </tr></table>
 
@@ -1930,6 +2039,25 @@ over during setup.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DoNotDisturb_Set_Response'>DoNotDisturb_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Input_Set_Result {#Input_Set_Result}
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#22)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Input_Set_Response'>Input_Set_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
