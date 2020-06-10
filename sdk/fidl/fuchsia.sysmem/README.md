@@ -2796,8 +2796,48 @@ insufficiently-defined combos).</p>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
+    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#64">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td>
+                    <code>2048</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
@@ -2805,7 +2845,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
                 </td>
@@ -2813,7 +2853,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
             <td>
                     <code>576460752303427584</code>
                 </td>
@@ -2821,7 +2861,7 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#61">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
             <td>
                     <code>576460752303427585</code>
                 </td>
@@ -2829,9 +2869,25 @@ insufficiently-defined combos).</p>
             <td></td>
         </tr>
     <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
             <td>
                     <code>576460752303427586</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#77">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td>
+                    <code>576460752303423601</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#78">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td>
+                    <code>576460752303427697</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
