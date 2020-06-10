@@ -28,7 +28,7 @@ true.</p>
         </tr></table>
 
 ## NameLookup {#NameLookup}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#42)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#52)*
 
 
 ### LookupIp {#LookupIp}
@@ -42,7 +42,7 @@ true.</p>
     <tr>
             <td><code>hostname</code></td>
             <td>
-                <code>string[255]</code>
+                <code><a class='link' href='#Hostname'>Hostname</a></code>
             </td>
         </tr><tr>
             <td><code>options</code></td>
@@ -92,7 +92,7 @@ true.</p>
 ## **STRUCTS**
 
 ### NameLookup_LookupIp_Response {#NameLookup_LookupIp_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#46)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#56)*
 
 
 
@@ -108,7 +108,7 @@ true.</p>
 </table>
 
 ### NameLookup_LookupHostname_Response {#NameLookup_LookupHostname_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#48)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#58)*
 
 
 
@@ -116,7 +116,7 @@ true.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>hostname</code></td>
             <td>
-                <code>string[255]</code>
+                <code><a class='link' href='#Hostname'>Hostname</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -378,7 +378,7 @@ correctly, or was too long).</p>
 ## **UNIONS**
 
 ### NameLookup_LookupIp_Result {#NameLookup_LookupIp_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#46)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#56)*
 
 
 <table>
@@ -397,7 +397,7 @@ correctly, or was too long).</p>
         </tr></table>
 
 ### NameLookup_LookupHostname_Result {#NameLookup_LookupHostname_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#48)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#58)*
 
 
 <table>
@@ -487,15 +487,32 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HOSTNAME_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#38">MAX_HOSTNAME_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#39">MAX_HOSTNAME_SIZE</a></td>
             <td>
                     <code>255</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td><p>The maximum length of a hostname, as per <a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.</p>
+</td>
         </tr>
     
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Hostname">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#48">Hostname</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_HOSTNAME_SIZE'>MAX_HOSTNAME_SIZE</a></code>]</td>
+            <td><p>A hostname.</p>
+<p>Although the maximum length of a domain or hostname is 255 characters,
+each label within a name must not be longer than 63 characters as per
+<a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.
+A label in a host name is the alphanumeric characters or hyphens, seperated
+by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
+</td>
+        </tr></table>
 
