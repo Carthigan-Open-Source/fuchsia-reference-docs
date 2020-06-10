@@ -133,6 +133,14 @@ advertised service <code>service_name</code>.</p>
 </td>
             <td>No default</td>
         </tr><tr>
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
+            </td>
+            <td><p>The channel rights for this connection.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#ConnectToServiceOptions'>ConnectToServiceOptions</a></code>
@@ -144,7 +152,7 @@ advertised service <code>service_name</code>.</p>
 </table>
 
 ### OpenTransfer {#OpenTransfer}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#77)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#79)*
 
 <p>Create a new stream, labelled <code>stream_id</code>, to finalize the transfer
 labelled <code>transfer_key</code>.</p>
@@ -171,7 +179,7 @@ labelled <code>transfer_key</code>.</p>
 </table>
 
 ### LinkStatus {#LinkStatus}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#100)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#102)*
 
 <p>Status packet for a single link. A link is a unidirectional connection
 between two peers, and is owned by the first peer. The target node is
@@ -209,7 +217,7 @@ for each of it's held links.</p>
 </table>
 
 ### BeginTransfer {#BeginTransfer}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#131)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#133)*
 
 <p>Body for <a class='link' href='#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
 
@@ -235,7 +243,7 @@ for each of it's held links.</p>
 </table>
 
 ### TransferInitiator {#TransferInitiator}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#154)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#156)*
 
 <p>Body for <a class='link' href='#StreamRef.transfer_initiator'>StreamRef.transfer_initiator</a>.</p>
 
@@ -272,7 +280,7 @@ Note that this <em>may</em> be the same node that receives this message.</p>
 </table>
 
 ### TransferWaiter {#TransferWaiter}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#167)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#169)*
 
 <p>Body for <a class='link' href='#StreamRef.transfer_waiter'>StreamRef.transfer_waiter</a>.</p>
 
@@ -333,6 +341,14 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
+            </td>
+            <td><p>The handle rights that are given to this handle.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>stream_ref</code></td>
             <td>
                 <code><a class='link' href='#StreamRef'>StreamRef</a></code>
@@ -345,13 +361,21 @@ The protocol over said stream will be a <code>ZirconChannel</code>.</p>
 </table>
 
 ### SocketHandle {#SocketHandle}
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#42)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#44)*
 
 <p>A proxied socket.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='#SocketRights'>SocketRights</a></code>
+            </td>
+            <td><p>The handle rights that are given to this handle.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>stream_ref</code></td>
             <td>
                 <code><a class='link' href='#StreamRef'>StreamRef</a></code>
@@ -435,7 +459,7 @@ Type: <code>uint32</code>
 ### SocketType {#SocketType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#34)*
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#36)*
 
 <p>The type of socket being communicated via <a class='link' href='#SocketHandle'>SocketHandle</a>.</p>
 
@@ -806,7 +830,7 @@ message on the connection stream.</p>
 ### ConnectToServiceOptions {#ConnectToServiceOptions}
 
 
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#72)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#74)*
 
 <p>Options for service connection formation.</p>
 
@@ -818,7 +842,7 @@ message on the connection stream.</p>
 ### PeerDescription {#PeerDescription}
 
 
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#85)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#87)*
 
 <p>Description of a single node.</p>
 
@@ -838,7 +862,7 @@ message on the connection stream.</p>
 ### LinkMetrics {#LinkMetrics}
 
 
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#92)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#94)*
 
 <p>Metrics associated with a link.
 Note that a link is a uni-directional connection between two nodes.</p>
@@ -966,7 +990,7 @@ The ConfigResponse message must have been sent already.</p>
         </tr></table>
 
 ### StreamControl {#StreamControl}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#115)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#117)*
 
 <p>Stream control message: sent instead of usual stream frames if the frame
 type is 1 (StreamControl).
@@ -1008,7 +1032,7 @@ This should be the last message sent on a drain stream.</p>
         </tr></table>
 
 ### StreamRef {#StreamRef}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#140)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#142)*
 
 <p>A StreamRef identifies a new proxied stream, and details how that stream
 will come to be on the receiving node.</p>
@@ -1088,6 +1112,36 @@ Type: <code>uint64</code>
             <td>4</td>
             <td><p>Request ProbeResult.links is present in the result</p>
 </td>
+        </tr></table>
+
+### ChannelRights {#ChannelRights}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>READ</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>WRITE</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
+### SocketRights {#SocketRights}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>READ</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>WRITE</td>
+            <td>2</td>
+            <td></td>
         </tr></table>
 
 
