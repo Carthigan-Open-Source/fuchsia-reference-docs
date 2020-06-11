@@ -28,10 +28,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.examples.bindingstest/index">fidl.examples.bindingstest</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.echo/index">fidl.examples.echo</a></td>
     <td></td>
 </tr>
