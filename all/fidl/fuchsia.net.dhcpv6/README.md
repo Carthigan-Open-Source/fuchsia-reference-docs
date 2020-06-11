@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#39)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#76)*
 
 <p>Provides a method to create new clients.</p>
 
@@ -14,9 +14,7 @@
 
 <p>Provides a DHCPv6 client.</p>
 <ul>
-<li>request <code>interface_id</code> the id of the interface the client will run on.</li>
-<li>request <code>models</code> the <code>OperationalModels</code> the client will start in.
-Empty or unsupported <code>models</code> will cause client creation to fail.</li>
+<li>request <code>params</code> the parameters to create the client with.</li>
 <li>request <code>request</code> the channel handle that can be used to control the
 newly created client. Will be closed if a client cannot be created,
 with an epitaph explaining the reason.</li>
@@ -26,14 +24,9 @@ with an epitaph explaining the reason.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>interface_id</code></td>
+            <td><code>params</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>models</code></td>
-            <td>
-                <code><a class='link' href='#OperationalModels'>OperationalModels</a></code>
+                <code><a class='link' href='#NewClientParams'>NewClientParams</a></code>
             </td>
         </tr><tr>
             <td><code>request</code></td>
@@ -45,7 +38,7 @@ with an epitaph explaining the reason.</li>
 
 
 ## Client {#Client}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#52)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#87)*
 
 <p>Provides methods to watch for discovered network configurations.</p>
 
@@ -90,7 +83,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 ### RequestableOptionCode {#RequestableOptionCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#14)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#19)*
 
 <p>Supported DHCPv6 option codes that can be included in the client's
 <a href="https://tools.ietf.org/html/rfc8415#section-21.7">Option Request Option</a>.</p>
@@ -112,7 +105,7 @@ Type: <code>uint32</code>
 ### Stateless {#Stateless}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#21)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#26)*
 
 <p>A DHCPv6 operational model where the client only sends information
 requests and handles corresponding replies, as defined in
@@ -135,7 +128,7 @@ requests and handles corresponding replies, as defined in
 ### OperationalModels {#OperationalModels}
 
 
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#33)*
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#38)*
 
 <p>Operational models for a client.</p>
 <p>The client will run all the provided models in parallel.</p>
@@ -154,11 +147,77 @@ requests and handles corresponding replies, as defined in
             <td></td>
         </tr></table>
 
+### NewClientParams {#NewClientParams}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#43)*
+
+<p>Parameters for calling <a class='link' href='#ClientProvider.NewClient'>ClientProvider.NewClient</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>interface_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The ID of the interface the client will run on.</p>
+<p>Required.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6SocketAddress'>Ipv6SocketAddress</a></code>
+            </td>
+            <td><p>The socket address to use when communicating with servers.</p>
+<p>DHCPv6 servers listen for link-local multicasts, so not using a
+link-local address here may cause interoperability issues.</p>
+<p>Client creation will fail with <code>INVALID_ARGS</code> if:</p>
+<ul>
+<li>a multicast address is provided;</li>
+<li>or a link-local address is provided, and its zone index doesn't match
+<code>interface_id</code> (Fuchsia has a 1:1 mapping from zone index to interface
+ID).</li>
+</ul>
+<p>Client creation will fail if it fails to bind a socket to this address.</p>
+<p>Required.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>models</code></td>
+            <td>
+                <code><a class='link' href='#OperationalModels'>OperationalModels</a></code>
+            </td>
+            <td><p>The <a class='link' href='#OperationalModels'>OperationalModels</a> the client will start in.</p>
+<p>Client creation will fail if <code>models</code> is empty or unsupported.</p>
+<p>Required.</p>
+</td>
+        </tr></table>
 
 
 
 
 
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_CLIENT_PORT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#12">DEFAULT_CLIENT_PORT</a></td>
+            <td>
+                    <code>546</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>Default port a DHCPv6 client should listen to according to <a href="https://tools.ietf.org/html/rfc8415#section-7.2">RFC 8415,
+Section 7.2</a>.</p>
+</td>
+        </tr>
+    
+</table>
 
 
 
