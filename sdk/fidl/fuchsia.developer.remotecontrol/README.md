@@ -5,110 +5,9 @@
 
 ## **PROTOCOLS**
 
-## ComponentController {#ComponentController}
-*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/component-control.fidl#16)*
-
-
-### OnTerminated {#OnTerminated}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>exit_code</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr></table>
-
-### Ping {#Ping}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### Kill {#Kill}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ComponentController_Kill_Result'>ComponentController_Kill_Result</a></code>
-            </td>
-        </tr></table>
-
 ## RemoteControl {#RemoteControl}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#29)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#25)*
 
-
-### StartComponent {#StartComponent}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>component_url</code></td>
-            <td>
-                <code>string[2083]</code>
-            </td>
-        </tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>component_stdout</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>component_stderr</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#RemoteControl_StartComponent_Result'>RemoteControl_StartComponent_Result</a></code>
-            </td>
-        </tr></table>
 
 ### IdentifyHost {#IdentifyHost}
 
@@ -220,15 +119,6 @@
 
 ## **STRUCTS**
 
-### ComponentController_Kill_Response {#ComponentController_Kill_Response}
-*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/component-control.fidl#26)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### Ipv4Address {#Ipv4Address}
 *Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#14)*
 
@@ -290,17 +180,8 @@
         </tr>
 </table>
 
-### RemoteControl_StartComponent_Response {#RemoteControl_StartComponent_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#43)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### RemoteControl_IdentifyHost_Response {#RemoteControl_IdentifyHost_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#45)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#26)*
 
 
 
@@ -316,7 +197,7 @@
 </table>
 
 ### RemoteControl_LaunchSuite_Response {#RemoteControl_LaunchSuite_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#51)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#32)*
 
 
 
@@ -325,7 +206,7 @@
 </table>
 
 ### RemoteControl_Connect_Response {#RemoteControl_Connect_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#56)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
 
 
 
@@ -334,7 +215,7 @@
 </table>
 
 ### RemoteControl_Select_Response {#RemoteControl_Select_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#60)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#41)*
 
 
 
@@ -383,24 +264,6 @@
 
 ## **ENUMS**
 
-### ComponentControlError {#ComponentControlError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/component-control.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>COMPONENT_CONTROL_FAILURE</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CONTROLLER_SETUP_FAILURE</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
@@ -422,7 +285,7 @@ Type: <code>uint32</code>
 ### RebootType {#RebootType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#19)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#15)*
 
 
 
@@ -514,25 +377,6 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### ComponentController_Kill_Result {#ComponentController_Kill_Result}
-*Defined in [fuchsia.developer.remotecontrol/component-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/component-control.fidl#26)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ComponentController_Kill_Response'>ComponentController_Kill_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ComponentControlError'>ComponentControlError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### IpAddress {#IpAddress}
 *Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#25)*
 
@@ -553,27 +397,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RemoteControl_StartComponent_Result {#RemoteControl_StartComponent_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#43)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RemoteControl_StartComponent_Response'>RemoteControl_StartComponent_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ComponentControlError'>ComponentControlError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### RemoteControl_IdentifyHost_Result {#RemoteControl_IdentifyHost_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#45)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#26)*
 
 
 <table>
@@ -592,7 +417,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_LaunchSuite_Result {#RemoteControl_LaunchSuite_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#51)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#32)*
 
 
 <table>
@@ -611,7 +436,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Connect_Result {#RemoteControl_Connect_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#56)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
 
 
 <table>
@@ -630,7 +455,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### RemoteControl_Select_Result {#RemoteControl_Select_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#60)*
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#41)*
 
 
 <table>
@@ -655,16 +480,8 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_URL_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#16">MAX_URL_LENGTH</a></td>
-            <td>
-                    <code>2083</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_NUM_MATCHES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#17">MAX_NUM_MATCHES</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_MATCHES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#13">MAX_NUM_MATCHES</a></td>
             <td>
                     <code>250</code>
                 </td>
