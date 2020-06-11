@@ -104,7 +104,7 @@
 
 
 ## ShadertoyFactory {#ShadertoyFactory}
-*Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl#12)*
+*Defined in [fuchsia.examples.shadertoy/shadertoy_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/examples/shadertoy/service/services/shadertoy_factory.fidl#13)*
 
 
 ### NewImagePipeShadertoy {#NewImagePipeShadertoy}

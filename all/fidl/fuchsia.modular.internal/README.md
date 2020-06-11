@@ -13,9 +13,10 @@ state within the <code>basemgr</code> process.</p>
 
 ### RestartSession {#RestartSession}
 
-<p>Restarts the current session. If a user was logged in, this will return
-when the same user is logged back in. Otherwise, this will return when
-sessionmgr has been torn down.</p>
+<p>Restarts the current session. If the original session was started with
+a random session ID the new session will use a different random ID. If
+the original session was started with a stable ID the new session will
+use the same ID.</p>
 
 #### Request
 <table>
@@ -28,24 +29,10 @@ sessionmgr has been torn down.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SelectNextSessionShell {#SelectNextSessionShell}
+### StartSessionWithRandomId {#StartSessionWithRandomId}
 
-<p>Toggles to the next session defined in the basemgr.config file.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### LoginAsGuest {#LoginAsGuest}
-
-<p>Logs in as a guest user.</p>
+<p>Starts a new session using a randomly generated session ID. This has no
+effect if a session is already running.</p>
 
 #### Request
 <table>
@@ -56,8 +43,8 @@ sessionmgr has been torn down.</p>
 
 ### Shutdown {#Shutdown}
 
-<p>Kills the running instance of basemgr. Closes the channel with ZX_OK after
-successful shutdown.</p>
+<p>Kills the running instance of basemgr. Closes the channel with ZX_OK
+after successful shutdown.</p>
 
 #### Request
 <table>

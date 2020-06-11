@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## MockComponent {#MockComponent}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#15)*
+*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#16)*
 
 
 ### Kill {#Kill}
@@ -98,7 +98,7 @@
         </tr></table>
 
 ## MockRunner {#MockRunner}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#31)*
+*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#32)*
 
 
 ### Crash {#Crash}
@@ -162,7 +162,7 @@
         </tr></table>
 
 ## MockRunnerRegistry {#MockRunnerRegistry}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#44)*
+*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#45)*
 
 
 ### Register {#Register}
@@ -185,7 +185,7 @@
 ## **STRUCTS**
 
 ### ComponentInfo {#ComponentInfo}
-*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#9)*
+*Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#10)*
 
 
 

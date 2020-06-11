@@ -170,6 +170,15 @@ performing the operation.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_NUM_EVENTS_RECEIVED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component/constants.fidl#20">MAX_NUM_EVENTS_RECEIVED</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum number of events that a receiver can listen to.</p>
+</td>
+        </tr>
     
 </table>
 

@@ -874,7 +874,7 @@ controlled by clients who have permission to do so.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>url</code></td>
             <td>
-                <code><a class='link' href='#Url'>Url</a></code>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1503,11 +1503,6 @@ Type: <code>uint32</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#11">SessionId</a></td>
             <td>
                 <code>uint64</code></td>
-            <td></td>
-        </tr><tr id="Url">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/images.fidl#7">Url</a></td>
-            <td>
-                <code>string</code></td>
             <td></td>
         </tr><tr id="Domain">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#18">Domain</a></td>

@@ -1,0 +1,43 @@
+[TOC]
+
+# fuchsia.intl.test
+
+
+
+
+
+
+## **ENUMS**
+
+### MessageIds {#MessageIds}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.intl.test/strings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/lib/intl/lookup/rust/strings.fidl#5)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>STRING_NAME</code></td>
+            <td><code>2873628059656615389</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STRING_NAME_2</code></td>
+            <td><code>3826929244932939200</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STRING_NAME_3</code></td>
+            <td><code>10195500725288929845</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+
+
+

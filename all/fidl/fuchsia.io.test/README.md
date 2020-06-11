@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1HarnessReceiver {#Io1HarnessReceiver}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#39)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#40)*
 
 <p>Conformance test harnesses will implement this protocol to setup its
 associated filesystem servers with the described directory layout,
@@ -45,7 +45,7 @@ once available.</p>
 
 
 ## Io2HarnessReceiver {#Io2HarnessReceiver}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#50)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#51)*
 
 <p>Temporary protocol for child components of the test suite component to
 expose their io2 harness protocol to prevent race conditions by just having
@@ -70,7 +70,7 @@ once available.</p>
 
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#75)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#76)*
 
 
 ### GetConfig {#GetConfig}
@@ -300,7 +300,7 @@ request to the remote.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#152)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#153)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxb/46082): Add separate io2 test harness api once we come up with a
@@ -349,7 +349,7 @@ and directory entires should be read-only.</p>
 ### Io1Config {#Io1Config}
 
 
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#60)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#61)*
 
 <p><code>Io1Config</code> lets the test harness modulate the set of expected outcomes and
 behaviors validated by the test suite, by declaring specific properties

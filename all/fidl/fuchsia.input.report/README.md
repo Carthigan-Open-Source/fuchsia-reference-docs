@@ -109,6 +109,53 @@ if the output report does not follow the OutputDescriptor.</p>
             </td>
         </tr></table>
 
+### GetFeatureReport {#GetFeatureReport}
+
+<p>Get the feature report for a given device. This requests the state of
+the device's features.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#InputDevice_GetFeatureReport_Result'>InputDevice_GetFeatureReport_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetFeatureReport {#SetFeatureReport}
+
+<p>Set the feature report for a given device. This sets the state of
+the device's features.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='#FeatureReport'>FeatureReport</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#InputDevice_SetFeatureReport_Result'>InputDevice_SetFeatureReport_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -165,6 +212,31 @@ assign sensible ids.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### InputDevice_GetFeatureReport_Response {#InputDevice_GetFeatureReport_Response}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='#FeatureReport'>FeatureReport</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InputDevice_SetFeatureReport_Response {#InputDevice_SetFeatureReport_Response}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### SensorAxis {#SensorAxis}
 *Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#44)*
 
@@ -190,8 +262,33 @@ axis is measuring.</p>
         </tr>
 </table>
 
+### Unit {#Unit}
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#56)*
+
+<p>Describes a given unit by giving the unit and the unit's exponent.
+E.g: Nanometers would have type METERS and exponent -9.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#UnitType'>UnitType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>exponent</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Range {#Range}
-*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#50)*
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#62)*
 
 <p>Describe a <code>Range</code> of values.</p>
 
@@ -215,7 +312,7 @@ axis is measuring.</p>
 </table>
 
 ### Axis {#Axis}
-*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#56)*
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#68)*
 
 <p>An <code>Axis</code> is defined as a <code>range</code> and a <code>unit</code>.</p>
 
@@ -281,6 +378,44 @@ the host's configuration.</p>
             <td><code>REBOOT</code></td>
             <td><code>6</code></td>
             <td><p>This button represents rebooting the host.</p>
+</td>
+        </tr></table>
+
+### VendorId {#VendorId}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.report/device_ids.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device_ids.fidl#11)*
+
+<p>The VendorId represents the vendor that created this Input device. If the
+Input device is a HID device, the VendorId maps directly to the HID
+VendorId. If the Input device is not a HID device, then the VendorId
+will be greater than 0xFFFF, which is the max HID VendorId.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>GOOGLE</code></td>
+            <td><code>6353</code></td>
+            <td><p>Below are the HID VendorIds, range 0x0000 - 0xFFFF.</p>
+</td>
+        </tr></table>
+
+### VendorGoogleProductId {#VendorGoogleProductId}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.report/device_ids.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device_ids.fidl#20)*
+
+<p>Below are ProductIds which represents which product this Input device represents. If the
+Input device is a HID device, the ProductId maps directly to the HID
+ProductId. If the Input device is not a HID device, then the ProductId
+will be greater than 0xFFFF, which is the max HID ProductId.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FOCALTECH_TOUCHSCREEN</code></td>
+            <td><code>65537</code></td>
+            <td><p>Below are the non-HID VendorIds</p>
 </td>
         </tr></table>
 
@@ -407,6 +542,33 @@ value is measuring in the world.</p>
 </td>
         </tr></table>
 
+### SensorReportingState {#SensorReportingState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#58)*
+
+<p><code>SensorReportingState</code> determines when a sensor will send reports.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>REPORT_NO_EVENTS</code></td>
+            <td><code>1</code></td>
+            <td><p>No events will be sent from the sensor.</p>
+</td>
+        </tr><tr>
+            <td><code>REPORT_ALL_EVENTS</code></td>
+            <td><code>2</code></td>
+            <td><p>All events will be sent from the sensor. For most sensors, this
+frequency can be set by <code>report_interval</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>REPORT_THRESHOLD_EVENTS</code></td>
+            <td><code>3</code></td>
+            <td><p>Only events that cross a threshold will be reported.</p>
+</td>
+        </tr></table>
+
 ### TouchType {#TouchType}
 Type: <code>uint32</code>
 
@@ -428,15 +590,17 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### Unit {#Unit}
+### UnitType {#UnitType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#11)*
+*Defined in [fuchsia.input.report/units.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/units.fidl#13)*
 
 <p>This provides an easy, standardized way to specify units. New units can
-be added as needed. There should not be ambiguity between units, so no
-new units should be added that can be converted from the old units.
-(e.g: Please don't add DISTANCE_METERS since there is already DISTANCE).</p>
+be added as needed. Each UnitType should be named after a specific unit that
+should be fully distinguished by the name (E.g: Use METERS instead of
+DISTANCE). More complicated units that need to be differentiated should
+begin with SI_ (for Internation System of Units) or ENGLISH_ (for English
+System of Units).</p>
 
 
 <table>
@@ -451,53 +615,57 @@ new units should be added that can be converted from the old units.
             <td><p>The device specified units that are not convertible to any of the other units.</p>
 </td>
         </tr><tr>
-            <td><code>DISTANCE</code></td>
+            <td><code>METERS</code></td>
             <td><code>2</code></td>
-            <td><p>A measurement of distance in 10^-6 meter units.</p>
+            <td><p>A measurement of distance in meters.</p>
 </td>
         </tr><tr>
-            <td><code>WEIGHT</code></td>
+            <td><code>GRAMS</code></td>
             <td><code>3</code></td>
-            <td><p>A measurement of weight in 10^-3 gram units.</p>
+            <td><p>A measurement of mass in grams.</p>
 </td>
         </tr><tr>
-            <td><code>ROTATION</code></td>
+            <td><code>DEGREES</code></td>
             <td><code>4</code></td>
-            <td><p>A measurement of rotation is 10^-3 degrees.</p>
+            <td><p>A measurement of rotation in degrees.</p>
 </td>
         </tr><tr>
-            <td><code>ANGULAR_VELOCITY</code></td>
+            <td><code>ENGLISH_ANGULAR_VELOCITY</code></td>
             <td><code>5</code></td>
-            <td><p>A measurement of angular velocity is 10^-3 deg/s.</p>
+            <td><p>A measurement of angular velocity in degrees per second.</p>
 </td>
         </tr><tr>
-            <td><code>LINEAR_VELOCITY</code></td>
+            <td><code>SI_LINEAR_VELOCITY</code></td>
             <td><code>6</code></td>
-            <td><p>A measurement of linear velocity is 10^-3 m/s</p>
+            <td><p>A measurement of linear velocity in meters per second.</p>
 </td>
         </tr><tr>
-            <td><code>ACCELERATION</code></td>
+            <td><code>SI_LINEAR_ACCELERATION</code></td>
             <td><code>7</code></td>
-            <td><p>A measurement of acceleration is 10^-3 Gs</p>
+            <td><p>A measurement of acceleration in meters per second squared.</p>
 </td>
         </tr><tr>
-            <td><code>MAGNETIC_FLUX</code></td>
+            <td><code>WEBERS</code></td>
             <td><code>8</code></td>
-            <td><p>A measurement of magnetic_flux is 10^-6 T</p>
+            <td><p>A measure of magnetic flux in webers.</p>
 </td>
         </tr><tr>
-            <td><code>LUMINOUS_FLUX</code></td>
+            <td><code>CANDELAS</code></td>
             <td><code>9</code></td>
-            <td><p>A measurement of light is 1 Candela</p>
+            <td><p>A measurement of luminous intensity in candelas.</p>
 </td>
         </tr><tr>
-            <td><code>PRESSURE</code></td>
+            <td><code>PASCALS</code></td>
             <td><code>10</code></td>
-            <td><p>A measurement of pressure is 10^-3 Pascal</p>
+            <td><p>A measurement of pressure in pascals.</p>
 </td>
         </tr><tr>
             <td><code>LUX</code></td>
             <td><code>11</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECONDS</code></td>
+            <td><code>12</code></td>
             <td></td>
         </tr></table>
 
@@ -1031,12 +1199,34 @@ Output information typically represents device output to the user
             <td></td>
         </tr></table>
 
+### FeatureReport {#FeatureReport}
+
+
+*Defined in [fuchsia.input.report/report.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/report.fidl#40)*
+
+<p>A single report containing the feature information for an input device.
+Feature reports obtained from the device show the current state of the
+device. Sending a feature report to the device sets the device in that
+state.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>sensor</code></td>
+            <td>
+                <code><a class='link' href='#SensorFeatureReport'>SensorFeatureReport</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### SensorInputDescriptor {#SensorInputDescriptor}
 
 
 *Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#51)*
 
-<p>Describes the format of the input report that will be sent from the keyboard
+<p>Describes the format of the input report that will be sent from the sensor
 to the device.</p>
 
 
@@ -1053,10 +1243,65 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 </td>
         </tr></table>
 
+### SensorFeatureDescriptor {#SensorFeatureDescriptor}
+
+
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#70)*
+
+<p>Describes the format of the sensor's feature report. Feature reports can be
+requested from the sensor, or sent to the sensor.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>report_interval</code></td>
+            <td>
+                <code><a class='link' href='#Axis'>Axis</a></code>
+            </td>
+            <td><p>Describes the minimum and maximum reporting interval this sensor
+supports.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>supports_reporting_state</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true then SensorFeatureReport supports setting a
+SensorReportingState.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>sensitivity</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+            </td>
+            <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>threshold_high</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+            </td>
+            <td><p>Sets the high threshold values for the given <code>SensorType</code>.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>threshold_low</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+            </td>
+            <td><p>Sets the low threshold values for the given <code>SensorType</code>.</p>
+</td>
+        </tr></table>
+
 ### SensorDescriptor {#SensorDescriptor}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#58)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#86)*
 
 <p>The capabilities of a sensor device.</p>
 
@@ -1070,12 +1315,19 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
                 <code><a class='link' href='#SensorInputDescriptor'>SensorInputDescriptor</a></code>
             </td>
             <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>feature</code></td>
+            <td>
+                <code><a class='link' href='#SensorFeatureDescriptor'>SensorFeatureDescriptor</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### SensorInputReport {#SensorInputReport}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#63)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#92)*
 
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
@@ -1090,6 +1342,64 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
             </td>
             <td><p>The ordering of <code>values</code> will always directly correspond to the ordering of
 the values in <code>SensorDescriptor</code>.</p>
+</td>
+        </tr></table>
+
+### SensorFeatureReport {#SensorFeatureReport}
+
+
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#102)*
+
+<p>A SensorFeatureReport describes the features of a given sensor. If a
+FeatureReport is sent to the Input Device it sets the configuration of the device.
+If a FeatureReport is requested from the Input Device it shows the device's
+current configuration.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>report_interval</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The time between reports sent by the sensor.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>reporting_state</code></td>
+            <td>
+                <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
+            </td>
+            <td><p>This determines when the sensor will send reports.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>sensitivity</code></td>
+            <td>
+                <code>vector&lt;int64&gt;[100]</code>
+            </td>
+            <td><p>The sensitivity for various <code>SensorType</code>. This vector must be given in
+the order of the descriptor's <code>sensitivity</code> vector.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>threshold_high</code></td>
+            <td>
+                <code>vector&lt;int64&gt;[100]</code>
+            </td>
+            <td><p>The high thresholds for various <code>SensorType</code>. This vector must be given in
+the order of the descriptor's <code>threshold_high</code> vector.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>threshold_low</code></td>
+            <td>
+                <code>vector&lt;int64&gt;[100]</code>
+            </td>
+            <td><p>The low thresholds for various <code>SensorType</code>. This vector must be given in
+the order of the descriptor's <code>threshold_low</code> vector.</p>
 </td>
         </tr></table>
 
@@ -1316,6 +1626,44 @@ and they should be in the same units as <code>position_x</code> and <code>positi
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SendOutputReport_Response'>InputDevice_SendOutputReport_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InputDevice_GetFeatureReport_Result {#InputDevice_GetFeatureReport_Result}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#36)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#InputDevice_GetFeatureReport_Response'>InputDevice_GetFeatureReport_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InputDevice_SetFeatureReport_Result {#InputDevice_SetFeatureReport_Result}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#40)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#InputDevice_SetFeatureReport_Response'>InputDevice_SetFeatureReport_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

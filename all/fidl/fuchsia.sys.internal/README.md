@@ -91,6 +91,34 @@ and provides a handle to it.</p>
 
 
 
+## Introspect {#Introspect}
+*Defined in [fuchsia.sys.internal/introspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/introspect.fidl#11)*
+
+
+### FindComponentByProcessKoid {#FindComponentByProcessKoid}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>process_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Introspect_FindComponentByProcessKoid_Result'>Introspect_FindComponentByProcessKoid_Result</a></code>
+            </td>
+        </tr></table>
+
 ## LogConnector {#LogConnector}
 *Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#29)*
 
@@ -152,6 +180,22 @@ This protocol is meant to be used with a <code>LogConnector</code>.</p>
 
 ## **STRUCTS**
 
+### Introspect_FindComponentByProcessKoid_Response {#Introspect_FindComponentByProcessKoid_Response}
+*Defined in [fuchsia.sys.internal/introspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/introspect.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>component_info</code></td>
+            <td>
+                <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### LogConnection {#LogConnection}
 *Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#10)*
 
@@ -187,11 +231,11 @@ This protocol is meant to be used with a <code>LogConnector</code>.</p>
 ### SourceIdentity {#SourceIdentity}
 
 
-*Defined in [fuchsia.sys.internal/source_identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#18)*
+*Defined in [fuchsia.sys.internal/source_identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#13)*
 
 <p>Identifies a component uniquely within the observing realm.
 Example: hub/r/sys/4566/c/http.cmx/19226
-moniker: [root, sys, http.cmx]
+realm_path: [root, sys]
 component_url: &quot;fuchsia-pkg://fuchsia.com/http#meta/http.cmx&quot;
 component_name: &quot;http.cmx&quot;
 instance_id: 19226</p>
@@ -203,7 +247,7 @@ instance_id: 19226</p>
             <td>1</td>
             <td><code>realm_path</code></td>
             <td>
-                <code>vector&lt;string&gt;[25]</code>
+                <code><a class='link' href='#realm_segments'>realm_segments</a></code>
             </td>
             <td><p>The path to the component from the observing realm.</p>
 </td>
@@ -211,7 +255,7 @@ instance_id: 19226</p>
             <td>2</td>
             <td><code>component_url</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='#component_url'>component_url</a></code>
             </td>
             <td><p>The URL from which the component was loaded.</p>
 </td>
@@ -227,13 +271,34 @@ instance_id: 19226</p>
             <td>4</td>
             <td><code>instance_id</code></td>
             <td>
-                <code>string[100]</code>
+                <code>string[32]</code>
             </td>
             <td><p>The ID of the component.</p>
 </td>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### Introspect_FindComponentByProcessKoid_Result {#Introspect_FindComponentByProcessKoid_Result}
+*Defined in [fuchsia.sys.internal/introspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/introspect.fidl#17)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Introspect_FindComponentByProcessKoid_Response'>Introspect_FindComponentByProcessKoid_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
@@ -243,39 +308,47 @@ instance_id: 19226</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_REALM_PATH_SEGMENTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#7">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#9">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
             <td>
-                    <code>25</code>
+                    <code>50</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
     <tr id="COMPONENT_NAME_MAX_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#8">COMPONENT_NAME_MAX_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#10">COMPONENT_NAME_MAX_LENGTH</a></td>
             <td>
                     <code>255</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="STRING_MAX_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#9">STRING_MAX_LENGTH</a></td>
+    <tr id="LABEL_MAX_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#13">LABEL_MAX_LENGTH</a></td>
             <td>
-                    <code>100</code>
+                    <code>32</code>
                 </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_URL_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/source_identity.fidl#10">MAX_URL_LENGTH</a></td>
-            <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum length for an environment label.</p>
+</td>
         </tr>
     
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="component_url">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#15">component_url</a></td>
+            <td>
+                <code>string</code></td>
+            <td></td>
+        </tr><tr id="realm_segments">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#16">realm_segments</a></td>
+            <td>
+                <code>vector</code>[<code><a class='link' href='#MAXIMUM_REALM_PATH_SEGMENTS'>MAXIMUM_REALM_PATH_SEGMENTS</a></code>]</td>
+            <td></td>
+        </tr></table>
 

@@ -1,0 +1,37 @@
+[TOC]
+
+# fuchsia.location
+
+<p>Types which are useful across multiple location libraries.</p>
+
+
+
+
+
+## **ENUMS**
+
+### Error {#Error}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.location/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location/types.fidl#9)*
+
+<p>Describes possible errors.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>GENERAL_ERROR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+
+
+

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ManagedEnvironment {#ManagedEnvironment}
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#72)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#73)*
 
 <p>Managed environment is made available on netemul runners.
 Typically this interface will be used by the root runner
@@ -107,7 +107,7 @@ to setup the testing environment.</p>
 ## **STRUCTS**
 
 ### LaunchService {#LaunchService}
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#11)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#12)*
 
 <p>A single service to be launched in managed environment.</p>
 
@@ -141,7 +141,7 @@ to setup the testing environment.</p>
 </table>
 
 ### VirtualDevice {#VirtualDevice}
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#22)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#23)*
 
 <p>A single virtual device to make available for child processes.
 Virtual devices are mounted on /vdev.</p>
@@ -176,7 +176,7 @@ Virtual devices are mounted on /vdev.</p>
 ### LoggerOptions {#LoggerOptions}
 
 
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#30)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#31)*
 
 <p>Logger specific options for a created environment</p>
 
@@ -226,7 +226,7 @@ environment logs are printed to stdout.</p>
 ### EnvironmentOptions {#EnvironmentOptions}
 
 
-*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#48)*
+*Defined in [fuchsia.netemul.environment/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/environment.fidl#49)*
 
 <p>Options used to create environment.</p>
 

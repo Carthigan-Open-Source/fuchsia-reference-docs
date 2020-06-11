@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestHarness {#TestHarness}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#29)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#30)*
 
 <p>The <code>TestHarness</code> service is used to run the modular runtime under a
 hermetic environment and drive integration tests under it. Tests may use
@@ -156,7 +156,7 @@ SessionmgrConfig. This method may be called before <code>Run()</code> is called.
         </tr></table>
 
 ## InterceptedComponent {#InterceptedComponent}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#84)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#85)*
 
 <p>InterceptedComponent represents an intercepted component's lifecycle.
 Closing this connection causes the component to be killed, and is
@@ -247,7 +247,6 @@ connection to close with an epitaph of <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>By default, the following services are made available to the hermetic
 environment:</p>
 <ul>
-<li>fuchsia.identity.account.AccountManager</li>
 <li>fuchsia.devicesettings.DeviceSettingsManager</li>
 </ul>
 <p>Additional services may be supplied using using
@@ -425,7 +424,7 @@ override the default constructed manifest, which only has the required
 ## **UNIONS**
 
 ### ModularService {#ModularService}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#75)*
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#76)*
 
 <p>Describes which service to connect to using <code>ConnectToModularService()</code>.</p>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ColorTransformHandler {#ColorTransformHandler}
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#42)*
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#55)*
 
 <p>Handler implemented by the owner of the presentation. Accessibility manager uses this protocol
 to make changes to the screen's color transform.</p>
@@ -32,7 +32,7 @@ to make changes to the screen's color transform.</p>
     </table>
 
 ## ColorTransform {#ColorTransform}
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#50)*
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#63)*
 
 <p>Allows a presentation owner to register a handler for color transforms. This API is implemented
 by the Accessibility manager and called by Root Presenter.</p>
@@ -160,11 +160,15 @@ Type: <code>uint32</code>
 ### ColorTransformConfiguration {#ColorTransformConfiguration}
 
 
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#25)*
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#30)*
 
 <p>The current configuration for accessibility color transforms, which includes color inversion and
 color correction. This always includes the matrix required to apply the appropriate transforms.
 Color correction and color inversion may be active simultaneously.</p>
+<p>For original RGB value (r, g, b) (each component ranged between 0 and 1), the RGB value of
+corrected color (r', g', b') is
+(r', g', b') = color_adjustment_post_offset
++ color_adjustment_matrix . ((r, g, b) + color_adjustment_pre_offset).</p>
 
 
 <table>
@@ -196,6 +200,24 @@ of color blindness. If this field is omitted behavior should remain unchanged.</
             </td>
             <td><p>3x3 Matrix in row-major form which will be used by root presenter to apply color correction
 and color inversion, or a combination fo the two. This field should always be set.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>color_adjustment_pre_offset</code></td>
+            <td>
+                <code>float32[3]</code>
+            </td>
+            <td><p>3x1 vector which is used by root presenter as an offset added to the original RGB color,
+before it multiplies with the |color_adjustment_matrix|. This field should always be set.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>color_adjustment_post_offset</code></td>
+            <td>
+                <code>float32[3]</code>
+            </td>
+            <td><p>3x1 vector which is used by root presenter as an offset added to the multiplied result
+of |color_adjustment_matrix| and original RGB color. This field should always be set.</p>
 </td>
         </tr></table>
 

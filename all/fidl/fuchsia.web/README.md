@@ -37,7 +37,7 @@ service.</li>
 
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#162)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#179)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of
 <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
@@ -310,6 +310,37 @@ the token to <a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/'>fuchsia.ui
             <td><code>view_token</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewToken'>ViewToken</a></code>
+            </td>
+        </tr></table>
+
+
+
+### CreateViewWithViewRef {#CreateViewWithViewRef}
+
+<p>Creates a new view using the specified <code>view_token</code>. Caller should pass the other end of
+the token to <a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/'>fuchsia.ui.gfx.ViewHolderArgs</a>/<a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/#token'>token</a> to attach the new view to a view tree.
+<code>view_ref</code> can be cloned before passing it to this method, which will allow clients to
+track the view.
+<code>view_ref_control</code> must not have the ZX_RIGHT_DUPLICATE set, or view creation will fail
+and <code>view_token</code> will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>view_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewToken'>ViewToken</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref_control</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRefControl'>ViewRefControl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
         </tr></table>
 
@@ -786,8 +817,29 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 
 
 
+### GetPrivateMemorySize {#GetPrivateMemorySize}
+
+<p>Returns the amount of private (non-shared) physical memory used by the Frame's main
+document. The returned size might not reflect the memory usage of embedded iframes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>size_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#319)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#335)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -848,7 +900,7 @@ on the sender's side and bounded by its available resources.</p>
         </tr></table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#345)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#361)*
 
 
 ### OnPopupFrameCreated {#OnPopupFrameCreated}
@@ -1030,7 +1082,7 @@ empty entry if no content is being displayed.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#185)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#202)*
 
 
 
@@ -1046,7 +1098,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_ExecuteJavaScript_Response {#Frame_ExecuteJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#160)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#171)*
 
 
 
@@ -1062,7 +1114,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_ExecuteJavaScriptNoResult_Response {#Frame_ExecuteJavaScriptNoResult_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#167)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#178)*
 
 
 
@@ -1071,7 +1123,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Response {#Frame_AddBeforeLoadJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#190)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#201)*
 
 
 
@@ -1080,7 +1132,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### Frame_PostMessage_Response {#Frame_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#210)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#221)*
 
 
 
@@ -1089,7 +1141,7 @@ empty entry if no content is being displayed.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#327)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#343)*
 
 
 
@@ -1537,12 +1589,37 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
             <td><p>Specifies a set of header names for which <a href="https://www.w3.org/TR/cors/">Cross-Origin Resource Sharing
 (CORS)</a> checks should not be enforced.</p>
 </td>
+        </tr><tr>
+            <td>11</td>
+            <td><code>cdm_data_directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>Specifies the storage to use to persistent content licensing related
+data (e.g. provisioning data, persistent session data). By default these
+data will be placed under the |data_directory|, if specified.</p>
+<p>If neither |data_directory| nor |cdm_data_directory| are specified, then
+content licensing features requiring persistent storage (e.g. persistent
+licensing sessions) will not be available to the Context.</p>
+<p>Note that not all content licensing systems support persistent sessions,
+regardless of whether persistent storage is provided.</p>
+</td>
+        </tr><tr>
+            <td>12</td>
+            <td><code>cdm_data_quota_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Specifies a target maximum size for |cdm_data_directory| contents, in
+bytes. If the amount of persisted CDM data exceeds this threshold, then
+the Context will attempt to purge some data to meet the specified quota.</p>
+</td>
         </tr></table>
 
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#188)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#205)*
 
 
 
@@ -1656,7 +1733,7 @@ type-specific fields.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#295)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#311)*
 
 
 
@@ -1693,7 +1770,7 @@ client.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#336)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#352)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -2022,7 +2099,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#185)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#202)*
 
 
 <table>
@@ -2041,7 +2118,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### Frame_ExecuteJavaScript_Result {#Frame_ExecuteJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#160)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#171)*
 
 
 <table>
@@ -2060,7 +2137,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### Frame_ExecuteJavaScriptNoResult_Result {#Frame_ExecuteJavaScriptNoResult_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#167)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#178)*
 
 
 <table>
@@ -2079,7 +2156,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### Frame_AddBeforeLoadJavaScript_Result {#Frame_AddBeforeLoadJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#190)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#201)*
 
 
 <table>
@@ -2098,7 +2175,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### Frame_PostMessage_Result {#Frame_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#210)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#221)*
 
 
 <table>
@@ -2117,7 +2194,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#327)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#343)*
 
 
 <table>
@@ -2136,7 +2213,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#308)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#324)*
 
 
 <table>
@@ -2149,7 +2226,7 @@ appended to it, preceded by <code>&amp;</code>. Otherwise, the URL's query will 
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#312)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#328)*
 
 
 <table>

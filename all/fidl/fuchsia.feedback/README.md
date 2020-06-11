@@ -5,6 +5,39 @@
 
 ## **PROTOCOLS**
 
+## CrashReportingProductRegister {#CrashReportingProductRegister}
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#16)*
+
+<p>Allows a component to choose a different crash reporting product to file crashes for that
+component under.</p>
+<p>By default, all crashes detected by the platform are filed under a single product on the crash
+server. This API allows components to choose their own product while still benefiting from the
+platform's exception handling and crash reporting.</p>
+
+### Upsert {#Upsert}
+
+<p>Updates or inserts a crash reporting product for a given component URL.</p>
+<p>Upsert() may be called multiple times for the same |component_url|, e.g., once for each
+launch of the component, in which case only the most recent call's product information
+will be used in crash reports.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+        </tr><tr>
+            <td><code>product</code></td>
+            <td>
+                <code><a class='link' href='#CrashReportingProduct'>CrashReportingProduct</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## CrashReporter {#CrashReporter}
 *Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#12)*
 
@@ -397,21 +430,13 @@ Type: <code>uint32</code>
 ### RebootReason {#RebootReason}
 Type: <code>uint16</code>
 
-*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#33)*
+*Defined in [fuchsia.feedback/last_reboot_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/last_reboot_info.fidl#37)*
 
 <p>Reasons why a device last rebooted.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>GENERIC_GRACEFUL</code></td>
-            <td><code>1</code></td>
-            <td><p>The device rebooted gracefully, e.g. because the user rebooted the device or the system
-software was updated.</p>
-<p>In the future, additional, more granular reasons for graceful reboots may be added when the
-platform can distinguish between them.</p>
-</td>
-        </tr><tr>
             <td><code>COLD</code></td>
             <td><code>2</code></td>
             <td><p>The device booted from a cold state.</p>
@@ -428,8 +453,7 @@ device's power supply in rapid succession.</p>
         </tr><tr>
             <td><code>BROWNOUT</code></td>
             <td><code>4</code></td>
-            <td><p>The device rebooted because its voltage dipped below an allowable level
-without going to 0.</p>
+            <td><p>The device rebooted because its voltage dipped below an allowable level without going to 0.</p>
 </td>
         </tr><tr>
             <td><code>KERNEL_PANIC</code></td>
@@ -447,11 +471,74 @@ without going to 0.</p>
             <td><code>SOFTWARE_WATCHDOG_TIMEOUT</code></td>
             <td><code>8</code></td>
             <td></td>
+        </tr><tr>
+            <td><code>USER_REQUEST</code></td>
+            <td><code>9</code></td>
+            <td><p>The device rebooted because a user of the device initiated the reboot. A user can be a
+human or a program that interacts with the device on behalf of a human, such as SL4F or RCS.</p>
+</td>
+        </tr><tr>
+            <td><code>SYSTEM_UPDATE</code></td>
+            <td><code>10</code></td>
+            <td><p>The device rebooted because of an OTA.</p>
+</td>
+        </tr><tr>
+            <td><code>HIGH_TEMPERATURE</code></td>
+            <td><code>11</code></td>
+            <td><p>The device rebooted because it was determined to be too hot.</p>
+</td>
+        </tr><tr>
+            <td><code>SESSION_FAILURE</code></td>
+            <td><code>12</code></td>
+            <td><p>The device rebooted becuase of an issue with a session or because the session manager was
+unable to  recover from an error.</p>
+</td>
         </tr></table>
 
 
 
 ## **TABLES**
+
+### CrashReportingProduct {#CrashReportingProduct}
+
+
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#26)*
+
+<p>Product release information to report to the crash server.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The product name on the crash server.</p>
+<ul>
+<li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>version</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional product version of the component.</p>
+<p>If no version is specified then none is reported to the crash server.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>channel</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional product release channel for the component, e.g., &quot;canary&quot;, &quot;beta&quot;, &quot;stable&quot;.</p>
+<p>If no channel is specified then none is reported to the crash server.</p>
+</td>
+        </tr></table>
 
 ### CrashReport {#CrashReport}
 
@@ -772,10 +859,13 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
                 <code>bool</code>
             </td>
             <td><p>Whether the last reboot was graceful, i.e. the device didn't reboot in response to an error
-and rebooted in a controlled manner. This can be determined from |reason|, however
-|graceful| is provided for clients that care don't need the detail |reason| provides.</p>
-<p>For instance, a reboot after a software update is graceful while a reboot due to the system
-running out of memory is not.</p>
+and rebooted in a controlled manner.</p>
+<p>This field allows clients to know whether the last reboot was graceful without having to
+parse the optional |reason| field. This is useful when |reason| is not set, i.e. because
+the system doesn't know more than the fact that the reboot was graceful, or when the API
+evolves to support new RebootReason values and the clients hasn't been updated yet.</p>
+<p>This field is always has a value if |reason| is provided. However, |reason| might not
+always have a value this field is provided.</p>
 </td>
         </tr><tr>
             <td>2</td>

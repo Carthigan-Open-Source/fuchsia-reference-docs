@@ -727,6 +727,185 @@
         </tr>
 </table>
 
+### Uint8Struct {#Uint8Struct}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Uint16Struct {#Uint16Struct}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Uint32Struct {#Uint32Struct}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#44)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Uint64Struct {#Uint64Struct}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#48)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLinePaddingZeroed7 {#OutOfLinePaddingZeroed7}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#52)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Uint8Struct'>Uint8Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#Uint64Struct'>Uint64Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLinePaddingZeroed6 {#OutOfLinePaddingZeroed6}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Uint16Struct'>Uint16Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#Uint64Struct'>Uint64Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLinePaddingZeroed4 {#OutOfLinePaddingZeroed4}
+*Defined in [conformance/optionals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/optionals.test.fidl#62)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Uint32Struct'>Uint32Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#Uint64Struct'>Uint64Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Persistent1Message {#Persistent1Message}
+*Defined in [conformance/persistent.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/persistent.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code><a class='link' href='#PersistentHeader'>PersistentHeader</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>body</code></td>
+            <td>
+                <code><a class='link' href='#Table_PersistentMessage'>Table_PersistentMessage</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PersistentHeader {#PersistentHeader}
+*Defined in [conformance/persistent.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/persistent.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint8[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>magic_number</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### MyBool {#MyBool}
 *Defined in [conformance/primitives.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/primitives.test.fidl#7)*
 
@@ -913,6 +1092,109 @@
             <td><code>value</code></td>
             <td>
                 <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptionalStruct {#RecursiveOptionalStruct}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptionalStructArrayWrapper {#RecursiveOptionalStructArrayWrapper}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>arr</code></td>
+            <td>
+                <code>[1]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptionalAndUnionStruct {#RecursiveOptionalAndUnionStruct}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptionalAndUnion'>RecursiveOptionalAndUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptionalAndTableStruct {#RecursiveOptionalAndTableStruct}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptionalAndTable'>RecursiveOptionalAndTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptionalAndVectorStruct {#RecursiveOptionalAndVectorStruct}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>vec</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptionalStructWithString {#RecursiveOptionalStructWithString}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptionalStructWithString'>RecursiveOptionalStructWithString</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>str</code></td>
+            <td>
+                <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2924,6 +3206,38 @@
         </tr>
 </table>
 
+### RecursiveVectorUnionStruct {#RecursiveVectorUnionStruct}
+*Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/union.test.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveVectorUnion'>RecursiveVectorUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MutualRecursionUnionStruct {#MutualRecursionUnionStruct}
+*Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/union.test.fidl#51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#MutualRecursionUnion'>MutualRecursionUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -3060,6 +3374,42 @@ Type: <code>uint8</code>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#EmptyStruct'>EmptyStruct</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Table_PersistentMessage {#Table_PersistentMessage}
+
+
+*Defined in [conformance/persistent.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/persistent.test.fidl#17)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>i</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RecursiveOptionalAndTable {#RecursiveOptionalAndTable}
+
+
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>recursive_optional</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -3815,6 +4165,19 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
+### RecursiveOptionalAndUnion {#RecursiveOptionalAndUnion}
+*Defined in [conformance/recursive_depth.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/recursive_depth.test.fidl#20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>recursive_optional</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptionalStruct'>RecursiveOptionalStruct</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### UnionSize8Align4 {#UnionSize8Align4}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/transformer.test.fidl#14)*
 
@@ -4376,6 +4739,32 @@ Type: <code>uint8</code>
             <td><code>z</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RecursiveVectorUnion {#RecursiveVectorUnion}
+*Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/union.test.fidl#36)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>vec</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RecursiveVectorUnion'>RecursiveVectorUnion</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### MutualRecursionUnion {#MutualRecursionUnion}
+*Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/union.test.fidl#46)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#MutualRecursionUnionStruct'>MutualRecursionUnionStruct</a></code>
             </td>
             <td></td>
         </tr></table>

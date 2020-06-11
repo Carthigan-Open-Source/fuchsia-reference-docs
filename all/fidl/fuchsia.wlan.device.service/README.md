@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DeviceWatcher {#DeviceWatcher}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#73)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#77)*
 
 
 ### OnPhyAdded {#OnPhyAdded}
@@ -70,7 +70,7 @@
         </tr></table>
 
 ## DeviceService {#DeviceService}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#81)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#85)*
 
 
 ### ListPhys {#ListPhys}
@@ -416,6 +416,30 @@
 
 
 
+### GetCountry {#GetCountry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>phy_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceService_GetCountry_Result'>DeviceService_GetCountry_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetCountry {#SetCountry}
 
 
@@ -467,6 +491,22 @@
 
 
 ## **STRUCTS**
+
+### DeviceService_GetCountry_Response {#DeviceService_GetCountry_Response}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#107)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#GetCountryResponse'>GetCountryResponse</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### PhyListItem {#PhyListItem}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#12)*
@@ -682,8 +722,24 @@
         </tr>
 </table>
 
-### SetCountryRequest {#SetCountryRequest}
+### GetCountryResponse {#GetCountryResponse}
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#64)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>alpha2</code></td>
+            <td>
+                <code>uint8[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SetCountryRequest {#SetCountryRequest}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#68)*
 
 
 
@@ -706,7 +762,7 @@
 </table>
 
 ### ClearCountryRequest {#ClearCountryRequest}
-*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#69)*
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#73)*
 
 
 
@@ -726,6 +782,27 @@
 
 
 
+
+## **UNIONS**
+
+### DeviceService_GetCountry_Result {#DeviceService_GetCountry_Result}
+*Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#107)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceService_GetCountry_Response'>DeviceService_GetCountry_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 

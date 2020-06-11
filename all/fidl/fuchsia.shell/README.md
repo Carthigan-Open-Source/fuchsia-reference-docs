@@ -124,7 +124,15 @@ may be modified later by the running code).</p>
 <p>The return value is a set of nodes; the node ids are assumed to be their index in the
 vector + 1 (node id 0 is reserved for null).</p>
 <ul>
-<li><code>name</code> the name of the variable to load.</li>
+<li>
+<p><code>name</code> the name of the variable to load.</p>
+</li>
+<li>
+<p><code>nodes</code> all the node needed to reconstruct the value. The last node in the vector is the
+root node. All nodes are implicitly numbered starting at one for the first node in the
+vector.
+if the vector is empty, the value is undefined.</p>
+</li>
 </ul>
 
 #### Request
@@ -145,6 +153,30 @@ vector + 1 (node id 0 is reserved for null).</p>
             <td><code>nodes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### Shutdown {#Shutdown}
+
+<p>Delete the current interpreter. The server will close the other side of the channel.</p>
+<ul>
+<li><code>errors</code> all the errors found by the interpreter during the shutdown (it should be
+empty).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>errors</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
             </td>
         </tr></table>
 

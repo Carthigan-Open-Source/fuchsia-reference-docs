@@ -117,239 +117,14 @@ tell the framework that it is still interested in keeping this Agent running.</p
 <p>The system counts AgentController connections and terminates this Agent if
 the count goes to zero.</p>
 
-## BaseShell {#BaseShell}
-*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#18)*
-
-<p>This interface is implemented by a base shell. Dependencies are passed to it
-in Initialize() on startup. The base shell is also expected to implement
-Lifecycle in order to receive a Terminate() call on teardown.</p>
-<p>In one component instance there can only be one BaseShell service instance.
-The ViewOwner request is sent to the separate ViewProvider service. This way,
-the base shell may be implemented as a flutter component.</p>
-
-### Initialize {#Initialize}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>base_shell_context</code></td>
-            <td>
-                <code><a class='link' href='#BaseShellContext'>BaseShellContext</a></code>
-            </td>
-        </tr><tr>
-            <td><code>base_shell_params</code></td>
-            <td>
-                <code><a class='link' href='#BaseShellParams'>BaseShellParams</a></code>
-            </td>
-        </tr></table>
-
-
-
-### GetAuthenticationUIContext {#GetAuthenticationUIContext}
-
-<p>This method may be invoked by the basemgr to request an
-AuthenticationUIContext. <code>request</code> will then be used to request the base
-shell to show login screen during a UserProvider.AddUser() or if a token
-needs to be refreshed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.auth/'>fuchsia.auth</a>/<a class='link' href='../fuchsia.auth/#AuthenticationUIContext'>AuthenticationUIContext</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## BaseShellContext {#BaseShellContext}
-*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#32)*
-
-<p>This interface allows the <code>BaseShell</code> to request capabilities from the
-<code>Basemgr</code> in a way that is more explicit about the services that are
-offered than a generic <code>ServiceProvider</code>.</p>
-
-### GetUserProvider {#GetUserProvider}
-
-<p>Acquires the user provider service, which is used to add/remove/list and
-authenticate users.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#UserProvider'>UserProvider</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### GetPresentation {#GetPresentation}
-
-<p>Acquires the presentation service, which is assumed to already be
-connected to the presenter.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>presentation</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#Presentation'>Presentation</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## UserProvider {#UserProvider}
-*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#13)*
-
-<p>Given by the <code>Basemgr</code> to the <code>BaseShell</code> at Initialize() so the
-<code>BaseShell</code> can get information about the users of this device from the
-<code>Basemgr</code>, and act on the provided information (including extending the
-user database).</p>
-
-### AddUser {#AddUser}
-
-<p>DEPRECATED: This method is not supported. Calling it will always return
-an error.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>identity_provider</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.auth/'>fuchsia.modular.auth</a>/<a class='link' href='../fuchsia.modular.auth/#IdentityProvider'>IdentityProvider</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>account</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.auth/'>fuchsia.modular.auth</a>/<a class='link' href='../fuchsia.modular.auth/#Account'>Account</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error_code</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr></table>
-
-### RemoveUser {#RemoveUser}
-
-<p>DEPRECATED: This method is not supported. Calling it will have no effect.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>account_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error_code</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr></table>
-
-### Login {#Login}
-
-<p>DEPRECATED: For transitional purposes only.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>user_login_params</code></td>
-            <td>
-                <code><a class='link' href='#UserLoginParams'>UserLoginParams</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Login2 {#Login2}
-
-<p>DEPRECATED: For transitional purposes only.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>user_login_params</code></td>
-            <td>
-                <code><a class='link' href='#UserLoginParams2'>UserLoginParams2</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Login3 {#Login3}
-
-<p>Starts a new user session, either using a random ephemeral account or
-the only persistent account on the current device, creating this
-persistent account if necessary.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>is_ephemeral_account</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-
-### PreviousUsers {#PreviousUsers}
-
-<p>DEPRECATED: This method is not supported. If called it will always
-return an empty vector.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>accounts</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.modular.auth/'>fuchsia.modular.auth</a>/<a class='link' href='../fuchsia.modular.auth/#Account'>Account</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ## ComponentContext {#ComponentContext}
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#13)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#14)*
 
 <p>Provided to all component instances in their respective initialization
 information by the framework. For example, a Module gets it from its
 ModuleContext and an Agent gets it from its AgentContext.</p>
 
-### ConnectToAgent {#ConnectToAgent}
+### DeprecatedConnectToAgent {#DeprecatedConnectToAgent}
 
 <p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
 to connect to services provided by agents. See
@@ -379,32 +154,7 @@ connect to it.</p>
 
 
 
-### DeprecatedConnectToAgent {#DeprecatedConnectToAgent}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>incoming_services</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceProvider'>ServiceProvider</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AgentController'>AgentController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ConnectToAgentService {#ConnectToAgentService}
+### DeprecatedConnectToAgentService {#DeprecatedConnectToAgentService}
 
 <p>DEPRECATED: use the component's incoming namespace (for C++, see sys.ComponentContext)
 to connect to services provided by agents. See
@@ -421,21 +171,6 @@ specified, and an agent for the <code>request.service_name</code> is not found</
 <li><code>ZX_ERR_PEER_CLOSED</code> -- if <code>request.service_name</code> is not available from
 the agent (either specified or discovered)</li>
 </ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#AgentServiceRequest'>AgentServiceRequest</a></code>
-            </td>
-        </tr></table>
-
-
-
-### DeprecatedConnectToAgentService {#DeprecatedConnectToAgentService}
-
 
 #### Request
 <table>
@@ -582,7 +317,7 @@ in the story the story will be deleted.</p>
 
 
 ## OngoingActivity {#OngoingActivity}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#57)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#58)*
 
 <p>This interface defines the protocol over which a Module can communicate about
 an ongoing activity to the framework. It is provided to Modules via
@@ -1209,39 +944,6 @@ deleted if new value is null.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_Annotate_Result'>StoryPuppetMaster_Annotate_Result</a></code>
-            </td>
-        </tr></table>
-
-### AnnotateModule {#AnnotateModule}
-
-<p>Attach the <code>annotations</code> to the module with the given <code>id</code>.
-The module can be annotated before being added to the story, but if the
-story does not yet exist, AnnotationError.NOT_FOUND is returned.</p>
-<p>Existing annotations with the same key will be overwritten.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>module_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[50]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_AnnotateModule_Result'>StoryPuppetMaster_AnnotateModule_Result</a></code>
             </td>
         </tr></table>
 
@@ -2084,60 +1786,6 @@ This will be called before the story is stopped.</p>
         </tr>
 </table>
 
-### BaseShellParams {#BaseShellParams}
-*Defined in [fuchsia.modular/base_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/base_shell.fidl#43)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>presentation</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#Presentation'>Presentation</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### UserLoginParams {#UserLoginParams}
-*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#45)*
-
-<p>DEPRECATED, for backwards compatibility only</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>account_id</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p><code>account_id</code> is received from either AddUser() or PreviousUsers(). It
-can be NULL which means logging-in using incognito mode.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### UserLoginParams2 {#UserLoginParams2}
-*Defined in [fuchsia.modular/user_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/basemgr/user_provider.fidl#52)*
-
-<p>DEPRECATED, for backwards compatibility only</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>account_id</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p><code>account_id</code> is received from either AddUser() or PreviousUsers(). It
-can be NULL which means logging-in in an incognito mode.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### AppConfig {#AppConfig}
 *Defined in [fuchsia.modular/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/config/config.fidl#9)*
 
@@ -2251,48 +1899,6 @@ TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021<
             <td><code>link_name</code></td>
             <td>
                 <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ModuleParameterMap {#ModuleParameterMap}
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#66)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>entries</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ModuleParameterMapEntry'>ModuleParameterMapEntry</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ModuleParameterMapEntry {#ModuleParameterMapEntry}
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#70)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>A null [name] is allowed for backwards compatibility with default links.
-TODO(thatguy); When no modules use null link names any more, make this
-required.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>link_path</code></td>
-            <td>
-                <code><a class='link' href='#LinkPath'>LinkPath</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2560,15 +2166,6 @@ one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> r
 
 ### StoryPuppetMaster_Annotate_Response {#StoryPuppetMaster_Annotate_Response}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### StoryPuppetMaster_AnnotateModule_Response {#StoryPuppetMaster_AnnotateModule_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
 
 
 
@@ -3047,7 +2644,7 @@ can wait for a missing Module, but requires the Module's Story exist.</p>
 ### StartModuleStatus {#StartModuleStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#49)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#50)*
 
 <p>Communicates the status of an Intent to a Module.</p>
 
@@ -3066,7 +2663,7 @@ Type: <code>uint32</code>
 ### OngoingActivityType {#OngoingActivityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#60)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#61)*
 
 
 
@@ -3088,7 +2685,7 @@ Type: <code>uint32</code>
 ### ModuleSource {#ModuleSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#55)*
+*Defined in [fuchsia.modular/module_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_data.fidl#54)*
 
 
 
@@ -3350,7 +2947,7 @@ If parent is dismissed, child is dismissed as well.</p>
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#51)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#46)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 
@@ -3423,12 +3020,11 @@ instance calling StartModule().</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>parameter_map</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#ModuleParameterMap'>ModuleParameterMap</a></code>
+                <code></code>
             </td>
-            <td><p>Contains the mapping of Mod parameter name to Link instances for this mod.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>4</td>
             <td><code>module_source</code></td>
@@ -3822,25 +3418,6 @@ the Module for the constraint to be considered satisfied.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#StoryPuppetMaster_Annotate_Response'>StoryPuppetMaster_Annotate_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StoryPuppetMaster_AnnotateModule_Result {#StoryPuppetMaster_AnnotateModule_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#115)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_AnnotateModule_Response'>StoryPuppetMaster_AnnotateModule_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

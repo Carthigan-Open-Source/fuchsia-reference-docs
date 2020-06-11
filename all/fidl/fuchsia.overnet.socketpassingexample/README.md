@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Example {#Example}
-*Defined in [fuchsia.overnet.socketpassingexample/socket_passing.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/overnet/examples/socket_passing/service/socket_passing.test.fidl#8)*
+*Defined in [fuchsia.overnet.socketpassingexample/socket_passing.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/overnet/examples/socket_passing/service/socket_passing.test.fidl#10)*
 
 
 ### Pass {#Pass}

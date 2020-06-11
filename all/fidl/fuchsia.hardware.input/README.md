@@ -5,8 +5,39 @@
 
 ## **PROTOCOLS**
 
+## DeviceReportsReader {#DeviceReportsReader}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#50)*
+
+<p>Each <code>DeviceReportsReader</code> has its own FIFO of reports in the driver.
+Calling <code>ReadReports</code> drains the Report FIFO. If the Report FIFO
+fills up between calls to <code>ReadReports</code> the channel will be closed.</p>
+
+### ReadReports {#ReadReports}
+
+<p>This is a Hanging-Get function to read the reports in the
+Report FIFO. This will block until there is at least one
+report available.
+If there is already one outstanding Hanging-Get, calling this
+again will return ZX_ERR_ALREADY_BOUND.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceReportsReader_ReadReports_Result'>DeviceReportsReader_ReadReports_Result</a></code>
+            </td>
+        </tr></table>
+
 ## Device {#Device}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#41)*
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#61)*
 
 
 ### GetBootProtocol {#GetBootProtocol}
@@ -50,26 +81,6 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             </td>
         </tr></table>
 
-### GetReportDescSize {#GetReportDescSize}
-
-<p>Get the size of the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
 ### GetReportDesc {#GetReportDesc}
 
 <p>Get the report descriptor</p>
@@ -90,62 +101,18 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             </td>
         </tr></table>
 
-### GetNumReports {#GetNumReports}
+### GetDeviceReportsReader {#GetDeviceReportsReader}
 
-<p>Get the number of reports in the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-### GetReportIds {#GetReportIds}
-
-<p>Get the report ids that are used in the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ids</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[256]</code>
-            </td>
-        </tr></table>
-
-### GetReportSize {#GetReportSize}
-
-<p>Get the size of a single report for the given (type, id) pair.</p>
+<p>Open a new DeviceReportsReader on this device. Opening a DeviceReportsReader
+allocates a new FIFO for receiving input reports.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>type</code></td>
+            <td><code>reader</code></td>
             <td>
-                <code><a class='link' href='#ReportType'>ReportType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ReportId'>ReportId</a></code>
+                <code>request&lt;<a class='link' href='#DeviceReportsReader'>DeviceReportsReader</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -154,34 +121,9 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-### GetMaxInputReportSize {#GetMaxInputReportSize}
-
-<p>Get the maximum size of a single input report.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint16</code>
+                <code><a class='link' href='#Device_GetDeviceReportsReader_Result'>Device_GetDeviceReportsReader_Result</a></code>
             </td>
         </tr></table>
 
@@ -370,6 +312,31 @@ to be used for continuous polling of the reports.</p>
 
 ## **STRUCTS**
 
+### DeviceReportsReader_ReadReports_Response {#DeviceReportsReader_ReadReports_Response}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>reports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Report'>Report</a>&gt;[50]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetDeviceReportsReader_Response {#Device_GetDeviceReportsReader_Response}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#74)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### DeviceIds {#DeviceIds}
 *Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#33)*
 
@@ -401,6 +368,32 @@ will be used instead.</p>
                 <code>uint32</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Report {#Report}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#40)*
+
+<p>A single HID Report.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time the report was created, from the view of the monotonic clock.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+            <td><p>The HID report data. This is guaranteed to always be a full HID report.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -457,6 +450,46 @@ Type: <code>uint8</code>
 
 
 
+## **UNIONS**
+
+### DeviceReportsReader_ReadReports_Result {#DeviceReportsReader_ReadReports_Result}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#56)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DeviceReportsReader_ReadReports_Response'>DeviceReportsReader_ReadReports_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_GetDeviceReportsReader_Result {#Device_GetDeviceReportsReader_Result}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#74)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetDeviceReportsReader_Response'>Device_GetDeviceReportsReader_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -488,12 +521,12 @@ Type: <code>uint8</code>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_REPORT_IDS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#20">MAX_REPORT_IDS</a></td>
+    <tr id="MAX_REPORTS_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#20">MAX_REPORTS_COUNT</a></td>
             <td>
-                    <code>256</code>
+                    <code>50</code>
                 </td>
-                <td><code>uint16</code></td>
+                <td><code>uint32</code></td>
             <td></td>
         </tr>
     

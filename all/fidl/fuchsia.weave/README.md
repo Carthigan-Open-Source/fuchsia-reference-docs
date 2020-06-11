@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Signer {#Signer}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#18)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#10)*
 
 <p>This protocol is used for signing operations with the factory-provisioned
 Weave key.</p>
@@ -45,7 +45,7 @@ encoded ECDSA P521 signature.</p>
         </tr></table>
 
 ## FactoryDataManager {#FactoryDataManager}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#35)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#27)*
 
 <p>This protocol is used to retrieve factory data that may be encrypted at
 rest.</p>
@@ -70,12 +70,167 @@ rest.</p>
             </td>
         </tr></table>
 
+## SvcDirectoryWatcher {#SvcDirectoryWatcher}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#74)*
+
+<p>Watches for changes in Weave Service Directory entries for a particular endpoint
+ID. The endpoint ID is specified in, and this protocol retrieved from
+<a class='link' href='#Stack.GetServiceDirectoryWatcher'>Stack.GetServiceDirectoryWatcher</a>.</p>
+
+### WatchServiceDirectory {#WatchServiceDirectory}
+
+<p>Returns a vector of HostPorts for the watched endpoint ID.</p>
+<p>First call returns the current list of HostPorts or blocks until the list
+is available from the service. Subsequent calls will block until a new
+ServiceDirectory lookup is made and will return the list associated with
+the watched endpoint ID, which may or may not be the same as prior values.</p>
+<p>Calling WatchServiceDirectory when a previous call is still pending will
+cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>host_port_list</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HostPort'>HostPort</a>&gt;[256]</code>
+            </td>
+        </tr></table>
+
+## PairingStateWatcher {#PairingStateWatcher}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#89)*
+
+<p>Watches for changes in pairing state in Weave. Retrieved from
+<a class='link' href='#Stack.GetPairingStateWatcher'>Stack.GetPairingStateWatcher</a>.</p>
+
+### WatchPairingState {#WatchPairingState}
+
+<p>Returns the state of pairing.</p>
+<p>First call returns the current pairing state or blocks until the pairing
+state is available. Subsequent calls will block until the pairing state
+changes.</p>
+<p>Calling WatchPairingState when a previous call is still pending will cause
+the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#PairingState'>PairingState</a></code>
+            </td>
+        </tr></table>
+
+## Stack {#Stack}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#106)*
+
+<p>Calls and services available from WeaveStack. These calls are designed to
+wrap the Weave adaptation and provide information or capabilities to Weave
+applications or components that are interested in information that Weave
+exposes.</p>
+
+### GetPairingStateWatcher {#GetPairingStateWatcher}
+
+<p>Returns a PairingStateWatcher to watch for changes in pairing state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>watcher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#PairingStateWatcher'>PairingStateWatcher</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetSvcDirectoryWatcher {#GetSvcDirectoryWatcher}
+
+<p>Returns a SvcDirectoryWatcher to watch changes in the Weave service
+directory for a particular endpoint.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>endpoint_id</code></td>
+            <td>
+                <code><a class='link' href='#ServiceEndpointId'>ServiceEndpointId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>watcher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#SvcDirectoryWatcher'>SvcDirectoryWatcher</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetQrCode {#GetQrCode}
+
+<p>Returns a QR code that can be used in the pairing process.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Stack_GetQrCode_Result'>Stack_GetQrCode_Result</a></code>
+            </td>
+        </tr></table>
+
+### ResetConfig {#ResetConfig}
+
+<p>Reset the Weave configuration.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#ResetConfigFlags'>ResetConfigFlags</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Stack_ResetConfig_Result'>Stack_ResetConfig_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### Signer_SignHash_Response {#Signer_SignHash_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#29)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#21)*
 
 
 
@@ -91,7 +246,7 @@ rest.</p>
 </table>
 
 ### FactoryDataManager_GetPairingCode_Response {#FactoryDataManager_GetPairingCode_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#37)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#29)*
 
 
 
@@ -106,6 +261,74 @@ rest.</p>
         </tr>
 </table>
 
+### Stack_GetQrCode_Response {#Stack_GetQrCode_Response}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#114)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>qr_code</code></td>
+            <td>
+                <code><a class='link' href='#QrCode'>QrCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Stack_ResetConfig_Response {#Stack_ResetConfig_Response}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#116)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### QrCode {#QrCode}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#53)*
+
+<p>QR Code data for pairing.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>QR code data in string format, supplying this string in a QR
+code should be sufficient for pairing.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### HostPort {#HostPort}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#66)*
+
+<p>A tuple of host and port to represent a connectable endpoint.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>host</code></td>
+            <td>
+                <code><a class='link' href='#Host'>Host</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>port</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -113,9 +336,8 @@ rest.</p>
 ### ErrorCode {#ErrorCode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#8)*
+*Defined in [fuchsia.weave/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/common.fidl#7)*
 
-<p>Error codes for WeaveKeyStore operations.</p>
 
 
 <table>
@@ -129,16 +351,89 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>Error occurred during cryptographic operations.</p>
 </td>
+        </tr><tr>
+            <td><code>INVALID_ARGUMENT</code></td>
+            <td><code>3</code></td>
+            <td><p>An invalid argument was supplied.</p>
+</td>
+        </tr><tr>
+            <td><code>INVALID_STATE</code></td>
+            <td><code>4</code></td>
+            <td><p>Weave is in an invalid state to support the operation.</p>
+</td>
+        </tr><tr>
+            <td><code>UNSPECIFIED_ERROR</code></td>
+            <td><code>2147483647</code></td>
+            <td><p>An unknown or non-specific error occurred.</p>
+</td>
         </tr></table>
 
 
+
+## **TABLES**
+
+### PairingState {#PairingState}
+
+
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#23)*
+
+<p>Current state of pairing/provisioning. At the point of a completely unprovisioned
+or factory reset device, all states will be <code>false</code>. Outside of an explicit
+ResetConfig call or factory reset, the provisioning states will only transition
+from <code>false</code> to <code>true</code> as Weave profiles are provisioned.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>is_weave_fully_provisioned</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Has Weave been fully provisioned? This implies that all provisioning
+has been completed as expected as specified in the configuration.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>is_wlan_provisioned</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Has WiFi been provisioned? Defaults to false.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>is_thread_provisioned</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Has Thread been provisioned? Defaults to false.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>is_fabric_provisioned</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Has the fabric been provisioned? Defaults to false.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>is_service_provisioned</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Has the service been provisioned? Defaults to false.</p>
+</td>
+        </tr></table>
 
 
 
 ## **UNIONS**
 
 ### Signer_SignHash_Result {#Signer_SignHash_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#29)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#21)*
 
 
 <table>
@@ -157,7 +452,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### FactoryDataManager_GetPairingCode_Result {#FactoryDataManager_GetPairingCode_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#37)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#29)*
 
 
 <table>
@@ -175,9 +470,142 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Stack_GetQrCode_Result {#Stack_GetQrCode_Result}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#114)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Stack_GetQrCode_Response'>Stack_GetQrCode_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Stack_ResetConfig_Result {#Stack_ResetConfig_Result}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#116)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Stack_ResetConfig_Response'>Stack_ResetConfig_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Host {#Host}
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#60)*
+
+<p>Representation of a host either in the form of a hostname or IP address.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>hostname</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>ip_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
+## **BITS**
+
+### ResetConfigFlags {#ResetConfigFlags}
+Type: <code>uint32</code>
 
 
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>NETWORK_CONFIG</td>
+            <td>1</td>
+            <td><p>Reset network configuration information.</p>
+</td>
+        </tr><tr>
+            <td>FABRIC_CONFIG</td>
+            <td>2</td>
+            <td><p>Reset fabric configuration information.</p>
+</td>
+        </tr><tr>
+            <td>SERVICE_CONFIG</td>
+            <td>4</td>
+            <td><p>Reset service configuration information.</p>
+</td>
+        </tr><tr>
+            <td>OPERATIONAL_CREDENTIALS</td>
+            <td>8</td>
+            <td><p>Reset device operational credentials.</p>
+</td>
+        </tr></table>
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HOST_PORTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#11">MAX_HOST_PORTS</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of HostPorts that Weave can return in a HostPortList, as
+weave indexes HostPortLists by a uint8.</p>
+</td>
+        </tr>
+    <tr id="MAX_QR_CODE_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#13">MAX_QR_CODE_SIZE</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The largest supported size of a QR code encoded in string format may be.</p>
+</td>
+        </tr>
+    <tr id="RESET_CONFIG_ALL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#50">RESET_CONFIG_ALL</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Reset all device configuration information.</p>
+</td>
+        </tr>
+    
+</table>
+
+
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ServiceEndpointId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#17">ServiceEndpointId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>An endpoint ID used for identifying which service endpoints are of interest when
+looking up endpoints in the Weave Service Directory.</p>
+</td>
+        </tr></table>
 

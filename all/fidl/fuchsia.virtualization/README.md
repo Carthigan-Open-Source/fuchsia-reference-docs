@@ -76,7 +76,7 @@ the memory balloon.</p>
         </tr></table>
 
 ## Guest {#Guest}
-*Defined in [fuchsia.virtualization/guest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest.fidl#9)*
+*Defined in [fuchsia.virtualization/guest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/guest.fidl#11)*
 
 <p>A <code>Guest</code> provides access to services of a guest instance.</p>
 
@@ -174,7 +174,7 @@ naming resources and dumping debug info.</p>
 
 
 ## WaylandDispatcher {#WaylandDispatcher}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#120)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#121)*
 
 <p>An interface that will receive channels for Wayland connections.</p>
 
@@ -201,7 +201,7 @@ contain 1 or more complete Wayland messages.</p>
 
 
 ## Realm {#Realm}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#184)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#185)*
 
 
 ### LaunchInstance {#LaunchInstance}
@@ -688,7 +688,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### BlockDevice {#BlockDevice}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#32)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#33)*
 
 <p>Properties describing a single block device in the system.</p>
 
@@ -730,7 +730,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### BlockSpec {#BlockSpec}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#43)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#44)*
 
 
 
@@ -760,7 +760,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### MemorySpec {#MemorySpec}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#65)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#66)*
 
 
 
@@ -790,7 +790,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### NetSpec {#NetSpec}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#71)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#72)*
 
 
 
@@ -806,7 +806,7 @@ or, if it was the null, the <code>url</code></p>
 </table>
 
 ### WaylandDevice {#WaylandDevice}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#133)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#134)*
 
 <p>Properties describing a virtio_wl device.</p>
 
@@ -834,7 +834,7 @@ buffers.</p>
 </table>
 
 ### MagmaDevice {#MagmaDevice}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#145)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#146)*
 
 <p>Properties describing a virtio_magma device.</p>
 
@@ -854,7 +854,7 @@ buffers.</p>
 </table>
 
 ### LaunchInfo {#LaunchInfo}
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#153)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#154)*
 
 
 
@@ -929,7 +929,7 @@ process.</p>
 ### BlockMode {#BlockMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#12)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#13)*
 
 <p>Mode of the file backing a block device.</p>
 
@@ -955,7 +955,7 @@ Type: <code>uint32</code>
 ### BlockFormat {#BlockFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#22)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#23)*
 
 <p>Data format of the file backing a block device.</p>
 
@@ -976,7 +976,7 @@ Type: <code>uint32</code>
 ### Kernel {#Kernel}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#49)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#50)*
 
 
 
@@ -994,7 +994,7 @@ Type: <code>uint32</code>
 ### MemoryPolicy {#MemoryPolicy}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#54)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#55)*
 
 
 
@@ -1025,7 +1025,7 @@ the guest physical address space.</p>
 ### GuestConfig {#GuestConfig}
 
 
-*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#76)*
+*Defined in [fuchsia.virtualization/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#77)*
 
 <p>The configuration required to start up a guest.</p>
 
@@ -1189,7 +1189,7 @@ command-line.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_BLOCK_DEVICE_ID_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#29">MAX_BLOCK_DEVICE_ID_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization/realm.fidl#30">MAX_BLOCK_DEVICE_ID_SIZE</a></td>
             <td>
                     <code>20</code>
                 </td>

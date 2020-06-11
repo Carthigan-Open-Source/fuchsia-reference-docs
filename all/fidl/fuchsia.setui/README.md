@@ -178,7 +178,7 @@ has completed.</p>
 ## **STRUCTS**
 
 ### StringMutation {#StringMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#13)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#15)*
 
 <p>Configuration for string mutations.</p>
 
@@ -202,7 +202,7 @@ has completed.</p>
 </table>
 
 ### WirelessMutation {#WirelessMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#37)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#39)*
 
 <p>Configuration for wireless mutations.</p>
 
@@ -233,7 +233,7 @@ has completed.</p>
 </table>
 
 ### TimeZoneMutation {#TimeZoneMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#44)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#46)*
 
 <p>Configuration for time zone mutation.</p>
 
@@ -250,7 +250,7 @@ has completed.</p>
 </table>
 
 ### LocalesMutation {#LocalesMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#49)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#51)*
 
 <p>Mutation that replaces the existing list of locales with a new list.</p>
 
@@ -268,7 +268,7 @@ has completed.</p>
 </table>
 
 ### HourCycleMutation {#HourCycleMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#55)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#57)*
 
 <p>Mutation that changes the <code>HourCycle</code>.</p>
 
@@ -285,7 +285,7 @@ has completed.</p>
 </table>
 
 ### TemperatureUnitMutation {#TemperatureUnitMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#60)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#62)*
 
 <p>Mutation that changes the <code>TemperatureUnit</code>.</p>
 
@@ -302,7 +302,7 @@ has completed.</p>
 </table>
 
 ### AccountMutationHandles {#AccountMutationHandles}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#75)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#77)*
 
 
 
@@ -598,7 +598,7 @@ Supports language-Script-REGION-variant.</p>
 ### StringOperation {#StringOperation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#8)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#10)*
 
 <p>operations supported by string settings.</p>
 
@@ -613,7 +613,7 @@ Type: <code>uint32</code>
 ### AccountOperation {#AccountOperation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#19)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#21)*
 
 <p>Operations supported by account settings.</p>
 
@@ -632,7 +632,7 @@ Type: <code>uint32</code>
 ### WirelessOperation {#WirelessOperation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#31)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#33)*
 
 <p>Operations supported by wireless settings.</p>
 
@@ -926,7 +926,7 @@ Type: <code>uint32</code>
 ### AccountMutation {#AccountMutation}
 
 
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#25)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#27)*
 
 <p>Configuration for account mutations.</p>
 
@@ -973,7 +973,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Mutation {#Mutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#65)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#67)*
 
 <p>Container for setting mutations.</p>
 
@@ -1023,7 +1023,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### MutationHandles {#MutationHandles}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#79)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#81)*
 
 
 <table>

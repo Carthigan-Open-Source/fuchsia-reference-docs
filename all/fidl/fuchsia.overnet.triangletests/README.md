@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Conscript {#Conscript}
-*Defined in [fuchsia.overnet.triangletests/triangle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/overnet/lib/integration_tests/triangle.test.fidl#10)*
+*Defined in [fuchsia.overnet.triangletests/triangle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/overnet/lib/core/src/integration_tests/triangle.test.fidl#10)*
 
 
 ### Serve {#Serve}

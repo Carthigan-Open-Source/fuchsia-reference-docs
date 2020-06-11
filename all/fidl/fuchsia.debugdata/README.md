@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DebugData {#DebugData}
-*Defined in [fuchsia.debugdata/debugdata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-debugdata/debugdata.fidl#14)*
+*Defined in [fuchsia.debugdata/debugdata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.debugdata/debugdata.fidl#16)*
 
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>
@@ -90,7 +90,7 @@ strings.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-debugdata/debugdata.fidl#9">MAX_NAME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.debugdata/debugdata.fidl#11">MAX_NAME</a></td>
             <td>
                     <code>1024</code>
                 </td>

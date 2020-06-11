@@ -148,6 +148,60 @@ with an error.</p>
 
 
 
+## ViewRefFocused {#ViewRefFocused}
+*Defined in [fuchsia.ui.views/view_ref_focused.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl#23)*
+
+<p>A method of enabling a ViewRef creator to determine if its ViewRef has
+gained or lost focus in the view tree.</p>
+<p>The protocol client has implicit access to the ViewRef it created; the
+protocol itself does not accept a ViewRef parameter. Clients, both trusted
+or otherwise, need access to view-focus state, so the protocol is
+deliberately minimal. Possession of a ViewRef (and this protocol) does not
+grant the power to learn about a ViewRef's focus state.</p>
+
+### Watch {#Watch}
+
+<p>Sets up a callback to fire when the implicit ViewRef has gained or lost
+focus. Typically, focus changes happen at a slow pace, such that every
+transition is captured by the callback. However, focus changes can
+happen rapidly, so the callback may &quot;compress&quot; focus change history into
+just the latest known focus state.</p>
+<p>The callback reports the last focus change spanning the duration from
+its issuance to the previous callback's issuance. The client may observe
+any of the following four transitions:</p>
+<ul>
+<li>true -&gt; true: The ViewRef has lost focus at least once, and has gained
+focus by the time of callback issuance.</li>
+<li>true -&gt; false: The ViewRef has lost focus at least once, and has lost
+focus by the time of callback issuance.</li>
+<li>false -&gt; true: The ViewRef has gained focus at least once, and has
+gained focus by the time of callback issuance.</li>
+<li>false -&gt; false: The ViewRef has gained focus at least once, and has
+lost focus by the time of callback issuance.</li>
+</ul>
+<p>The client avoids &quot;focus flapping&quot; and always sees the latest state.
+Every callback issuance is meaningful, and the client should renegotiate
+focus-related services appropriately, such as IME.</p>
+<p>Flow control: The caller is allowed at most one in-flight |Watch| call
+at at time: subsequent |Watch| calls must wait until the acknowledgment
+returns. Non-compliance results in channel closure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#FocusState'>FocusState</a></code>
+            </td>
+        </tr></table>
+
 ## ViewRefInstalled {#ViewRefInstalled}
 *Defined in [fuchsia.ui.views/view_ref_installed.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_installed.fidl#25)*
 
@@ -215,7 +269,7 @@ the ViewRef is valid.</p>
 </table>
 
 ### ViewRef {#ViewRef}
-*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#28)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#30)*
 
 <p>A ViewRef is a handle to a kernel object which identifies a unique View
 across the system. Two ViewRefs to the same View have the same KOID.</p>
@@ -247,7 +301,7 @@ Scenic signals to all FocusChain holders that the ViewRef is now invalid.</p>
 </table>
 
 ### ViewRefControl {#ViewRefControl}
-*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#46)*
+*Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#48)*
 
 <p>A ViewRefControl is the peer to a ViewRef. Their <code>reference</code>s are linked.</p>
 <p>Like ViewRef, a ViewRefControl is a typed handle to an eventpair.  Unlike
@@ -284,7 +338,7 @@ is not created.</p>
 </table>
 
 ### ViewHolderToken {#ViewHolderToken}
-*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#14)*
+*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#16)*
 
 <p>Token that uniquely identifies an attachment point for a <code>View</code> in the
 global scene graph.  Each <code>ViewHolderToken</code> has exactly one corresponding
@@ -306,7 +360,7 @@ a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
 </table>
 
 ### ViewToken {#ViewToken}
-*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#25)*
+*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#27)*
 
 <p>Token that uniquely identifies a <code>View</code>, which is the root point for a
 subgraph in the global scene graph. Each <code>ViewToken</code> has exactly one
@@ -364,6 +418,29 @@ Type: <code>uint32</code>
         </tr></table>
 
 
+
+## **TABLES**
+
+### FocusState {#FocusState}
+
+
+*Defined in [fuchsia.ui.views/view_ref_focused.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref_focused.fidl#8)*
+
+<p>A ViewRef's state of focus.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>focused</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Describes if a ViewRef has gained focus (true), or lost focus (false).</p>
+<p>Required field.</p>
+</td>
+        </tr></table>
 
 
 

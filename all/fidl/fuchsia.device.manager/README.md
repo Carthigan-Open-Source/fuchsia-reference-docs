@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Administrator {#Administrator}
-*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#35)*
+*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#20)*
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
@@ -37,7 +37,7 @@ combination of <code>DEVICE_SUSPEND_FLAG_*</code> from the DDK.</p>
         </tr></table>
 
 ## DeviceController {#DeviceController}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#114)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#114)*
 
 <p>Protocol for controlling devices in a devhost process from the devcoordinator</p>
 
@@ -229,7 +229,7 @@ fail or complete successfully.</p>
 
 
 ## DevhostController {#DevhostController}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#155)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#155)*
 
 <p>Protocol for controlling a devhost process from the devcoordinator</p>
 
@@ -374,7 +374,7 @@ the resulting composite device.</p>
         </tr></table>
 
 ## Coordinator {#Coordinator}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#194)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#194)*
 
 <p>Interface for the devices in devhosts to coordinate with the devcoordinator.</p>
 
@@ -859,7 +859,7 @@ anything about the status of the test.</p>
         </tr></table>
 
 ## BindDebugger {#BindDebugger}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#290)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#290)*
 
 <p>Protocol for getting the information needed to debug bind programs from the devcoordinator.</p>
 
@@ -921,7 +921,7 @@ or that the device has more than the maximum number of properties (PROPERTIES_MA
         </tr></table>
 
 ## DebugDumper {#DebugDumper}
-*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/debug.fidl#15)*
+*Defined in [fuchsia.device.manager/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/debug.fidl#15)*
 
 <p>Dumps text debug information.</p>
 <p>All methods dump ascii text into a VMO, this allows the caller the flexibility to decide
@@ -1034,12 +1034,52 @@ and bytes <code>available</code> to write.</p>
             </td>
         </tr></table>
 
+## SystemStateTransition {#SystemStateTransition}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#27)*
+
+<p>Provides protocol for managing driver manager and all the devices during a
+system state transition.</p>
+
+### SetTerminationSystemState {#SetTerminationSystemState}
+
+<p>Sets and updates the termination SystemPowerState of driver_manager.
+On Success, the system power state is cached. The next time
+driver_manager's stop event is triggered, driver_manager suspends
+the system to &quot;state&quot;.
+Returns ZX_ERR_INVALID_ARGS if the system power state is not a shutdown/reboot
+state(SYSTEM_POWER_STATE_POWEROFF, SYSTEM_POWER_STATE_REBOOT,
+SYSTEM_POWER_STATE_REBOOT_BOOTLOADER,
+SYSTEM_POWER_STATE_REBOOT_RECOVERY, SYSTEM_POWER_STATE_MEXEC)
+Returns ZX_ERR_BAD_STATE if driver_manager is unable to save the state.
+Each time the api is called the termination state is updated and cached.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#SystemPowerState'>SystemPowerState</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#SystemStateTransition_SetTerminationSystemState_Result'>SystemStateTransition_SetTerminationSystemState_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### DeviceController_Unbind_Response {#DeviceController_Unbind_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#132)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#132)*
 
 
 
@@ -1048,7 +1088,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceController_CompleteRemoval_Response {#DeviceController_CompleteRemoval_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#137)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#137)*
 
 
 
@@ -1057,7 +1097,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddDevice_Response {#Coordinator_AddDevice_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#208)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#208)*
 
 
 
@@ -1073,7 +1113,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddDeviceInvisible_Response {#Coordinator_AddDeviceInvisible_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#219)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#219)*
 
 
 
@@ -1089,7 +1129,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_MakeVisible_Response {#Coordinator_MakeVisible_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#230)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#230)*
 
 
 
@@ -1098,7 +1138,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_BindDevice_Response {#Coordinator_BindDevice_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#236)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#236)*
 
 
 
@@ -1107,7 +1147,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_GetTopologicalPath_Response {#Coordinator_GetTopologicalPath_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#239)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#239)*
 
 
 
@@ -1123,7 +1163,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_LoadFirmware_Response {#Coordinator_LoadFirmware_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#243)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#243)*
 
 
 
@@ -1146,7 +1186,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_GetMetadata_Response {#Coordinator_GetMetadata_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#247)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#247)*
 
 
 
@@ -1162,7 +1202,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_GetMetadataSize_Response {#Coordinator_GetMetadataSize_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#251)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#251)*
 
 
 
@@ -1178,7 +1218,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddMetadata_Response {#Coordinator_AddMetadata_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#258)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#258)*
 
 
 
@@ -1187,7 +1227,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_PublishMetadata_Response {#Coordinator_PublishMetadata_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#266)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#266)*
 
 
 
@@ -1196,7 +1236,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_AddCompositeDevice_Response {#Coordinator_AddCompositeDevice_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#272)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#272)*
 
 
 
@@ -1205,7 +1245,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_DirectoryWatch_Response {#Coordinator_DirectoryWatch_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#278)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#278)*
 
 
 
@@ -1214,7 +1254,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### Coordinator_RunCompatibilityTests_Response {#Coordinator_RunCompatibilityTests_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#285)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#285)*
 
 
 
@@ -1223,7 +1263,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### BindDebugger_GetBindProgram_Response {#BindDebugger_GetBindProgram_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#296)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#296)*
 
 
 
@@ -1239,7 +1279,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### BindDebugger_GetDeviceProperties_Response {#BindDebugger_GetDeviceProperties_Response}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#305)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#305)*
 
 
 
@@ -1255,7 +1295,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceProperty {#DeviceProperty}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#12)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#12)*
 
 <p>This has the same structure as zx_device_prop_t.</p>
 
@@ -1286,7 +1326,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### BindInstruction {#BindInstruction}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#20)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#20)*
 
 
 
@@ -1319,7 +1359,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceFragmentPart {#DeviceFragmentPart}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#71)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#71)*
 
 <p>A part of a description of a DeviceFragment</p>
 
@@ -1343,7 +1383,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceFragment {#DeviceFragment}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#80)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#80)*
 
 <p>A piece of a composite device</p>
 
@@ -1367,7 +1407,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### DeviceMetadata {#DeviceMetadata}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#89)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#89)*
 
 <p>Metadata that can be added to a device</p>
 
@@ -1391,7 +1431,7 @@ and bytes <code>available</code> to write.</p>
 </table>
 
 ### CompositeDeviceDescriptor {#CompositeDeviceDescriptor}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#95)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#95)*
 
 <p>Composite device parts and properties</p>
 
@@ -1428,52 +1468,23 @@ and bytes <code>available</code> to write.</p>
         </tr>
 </table>
 
-
-
-## **ENUMS**
-
-### SystemPowerState {#SystemPowerState}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.device.manager/administrator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#22)*
+### SystemStateTransition_SetTerminationSystemState_Response {#SystemStateTransition_SetTerminationSystemState_Response}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#38)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SYSTEM_POWER_STATE_FULLY_ON</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT_BOOTLOADER</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT_RECOVERY</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_POWEROFF</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_MEXEC</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_SUSPEND_RAM</code></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr></table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
+
+## **ENUMS**
 
 ### CompatibilityTestStatus {#CompatibilityTestStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#103)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#103)*
 
 <p>A enum of CompatibilityTestStatus</p>
 
@@ -1509,6 +1520,44 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### SystemPowerState {#SystemPowerState}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SYSTEM_POWER_STATE_FULLY_ON</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_REBOOT</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_REBOOT_BOOTLOADER</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_REBOOT_RECOVERY</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_POWEROFF</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_MEXEC</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_POWER_STATE_SUSPEND_RAM</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -1516,7 +1565,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DeviceController_Unbind_Result {#DeviceController_Unbind_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#132)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#132)*
 
 
 <table>
@@ -1535,7 +1584,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DeviceController_CompleteRemoval_Result {#DeviceController_CompleteRemoval_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#137)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#137)*
 
 
 <table>
@@ -1554,7 +1603,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddDevice_Result {#Coordinator_AddDevice_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#208)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#208)*
 
 
 <table>
@@ -1573,7 +1622,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddDeviceInvisible_Result {#Coordinator_AddDeviceInvisible_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#219)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#219)*
 
 
 <table>
@@ -1592,7 +1641,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_MakeVisible_Result {#Coordinator_MakeVisible_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#230)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#230)*
 
 
 <table>
@@ -1611,7 +1660,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_BindDevice_Result {#Coordinator_BindDevice_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#236)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#236)*
 
 
 <table>
@@ -1630,7 +1679,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetTopologicalPath_Result {#Coordinator_GetTopologicalPath_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#239)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#239)*
 
 
 <table>
@@ -1649,7 +1698,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_LoadFirmware_Result {#Coordinator_LoadFirmware_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#243)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#243)*
 
 
 <table>
@@ -1668,7 +1717,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetMetadata_Result {#Coordinator_GetMetadata_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#247)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#247)*
 
 
 <table>
@@ -1687,7 +1736,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_GetMetadataSize_Result {#Coordinator_GetMetadataSize_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#251)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#251)*
 
 
 <table>
@@ -1706,7 +1755,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddMetadata_Result {#Coordinator_AddMetadata_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#258)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#258)*
 
 
 <table>
@@ -1725,7 +1774,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_PublishMetadata_Result {#Coordinator_PublishMetadata_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#266)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#266)*
 
 
 <table>
@@ -1744,7 +1793,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_AddCompositeDevice_Result {#Coordinator_AddCompositeDevice_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#272)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#272)*
 
 
 <table>
@@ -1763,7 +1812,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_DirectoryWatch_Result {#Coordinator_DirectoryWatch_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#278)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#278)*
 
 
 <table>
@@ -1782,7 +1831,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Coordinator_RunCompatibilityTests_Result {#Coordinator_RunCompatibilityTests_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#285)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#285)*
 
 
 <table>
@@ -1801,7 +1850,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BindDebugger_GetBindProgram_Result {#BindDebugger_GetBindProgram_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#296)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#296)*
 
 
 <table>
@@ -1820,7 +1869,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BindDebugger_GetDeviceProperties_Result {#BindDebugger_GetDeviceProperties_Result}
-*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#305)*
+*Defined in [fuchsia.device.manager/coordinator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#305)*
 
 
 <table>
@@ -1828,6 +1877,25 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BindDebugger_GetDeviceProperties_Response'>BindDebugger_GetDeviceProperties_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SystemStateTransition_SetTerminationSystemState_Result {#SystemStateTransition_SetTerminationSystemState_Result}
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#38)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#SystemStateTransition_SetTerminationSystemState_Response'>SystemStateTransition_SetTerminationSystemState_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1860,7 +1928,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SUSPEND_FLAG_REBOOT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#12">SUSPEND_FLAG_REBOOT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#11">SUSPEND_FLAG_REBOOT</a></td>
             <td>
                     <code>3705405696</code>
                 </td>
@@ -1869,7 +1937,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_BOOTLOADER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#13">SUSPEND_FLAG_REBOOT_BOOTLOADER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#12">SUSPEND_FLAG_REBOOT_BOOTLOADER</a></td>
             <td>
                     <code>3705405697</code>
                 </td>
@@ -1877,7 +1945,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_REBOOT_RECOVERY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#14">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#13">SUSPEND_FLAG_REBOOT_RECOVERY</a></td>
             <td>
                     <code>3705405698</code>
                 </td>
@@ -1885,7 +1953,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_POWEROFF">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#15">SUSPEND_FLAG_POWEROFF</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#14">SUSPEND_FLAG_POWEROFF</a></td>
             <td>
                     <code>3705405952</code>
                 </td>
@@ -1893,7 +1961,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_MEXEC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#16">SUSPEND_FLAG_MEXEC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#15">SUSPEND_FLAG_MEXEC</a></td>
             <td>
                     <code>3705406208</code>
                 </td>
@@ -1901,23 +1969,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="SUSPEND_FLAG_SUSPEND_RAM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#17">SUSPEND_FLAG_SUSPEND_RAM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/administrator.fidl#16">SUSPEND_FLAG_SUSPEND_RAM</a></td>
             <td>
                     <code>3705406464</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/administrator.fidl#31">MAX_SYSTEM_POWER_STATES</a></td>
-            <td>
-                    <code>7</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     <tr id="DEVICE_NAME_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#34">DEVICE_NAME_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#34">DEVICE_NAME_MAX</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -1926,7 +1986,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEVICE_PATH_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#38">DEVICE_PATH_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#38">DEVICE_PATH_MAX</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -1935,7 +1995,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEVICE_ARGS_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#41">DEVICE_ARGS_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#41">DEVICE_ARGS_MAX</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -1944,7 +2004,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="METADATA_BYTES_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#44">METADATA_BYTES_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#44">METADATA_BYTES_MAX</a></td>
             <td>
                     <code>8192</code>
                 </td>
@@ -1953,7 +2013,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="METADATA_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#47">METADATA_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#47">METADATA_MAX</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1962,7 +2022,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="PROPERTIES_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#50">PROPERTIES_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#50">PROPERTIES_MAX</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -1971,7 +2031,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="FRAGMENTS_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#53">FRAGMENTS_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#53">FRAGMENTS_MAX</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1980,7 +2040,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEVICE_FRAGMENT_PARTS_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#56">DEVICE_FRAGMENT_PARTS_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#56">DEVICE_FRAGMENT_PARTS_MAX</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1989,7 +2049,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="DEVICE_FRAGMENT_PART_INSTRUCTIONS_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#59">DEVICE_FRAGMENT_PART_INSTRUCTIONS_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#59">DEVICE_FRAGMENT_PART_INSTRUCTIONS_MAX</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1998,9 +2058,17 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="BIND_PROGRAM_INSTRUCTIONS_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#62">BIND_PROGRAM_INSTRUCTIONS_MAX</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#62">BIND_PROGRAM_INSTRUCTIONS_MAX</a></td>
             <td>
                     <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SYSTEM_POWER_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#22">MAX_SYSTEM_POWER_STATES</a></td>
+            <td>
+                    <code>7</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -2014,7 +2082,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="LocalDeviceId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-device-manager/coordinator.fidl#31">LocalDeviceId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#31">LocalDeviceId</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>

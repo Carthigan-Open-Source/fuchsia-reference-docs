@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Events {#Events}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#42)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#42)*
 
 <p>Events protocol that is used as a callback to inform the client
 of the completion of various server-side events.
@@ -40,7 +40,7 @@ method on the Device protocol.</p>
 
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#49)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#49)*
 
 
 ### SetConfiguration {#SetConfiguration}
@@ -113,7 +113,7 @@ The caller should wait for the <code>FunctionsCleared</code> event.</p>
 ## **STRUCTS**
 
 ### Device_SetConfiguration_Response {#Device_SetConfiguration_Response}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#55)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#55)*
 
 
 
@@ -122,7 +122,7 @@ The caller should wait for the <code>FunctionsCleared</code> event.</p>
 </table>
 
 ### FunctionDescriptor {#FunctionDescriptor}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#14)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#14)*
 
 
 
@@ -152,7 +152,7 @@ The caller should wait for the <code>FunctionsCleared</code> event.</p>
 </table>
 
 ### DeviceDescriptor {#DeviceDescriptor}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#22)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#22)*
 
 <p>The fields in DeviceDescriptor match those in usb_descriptor_t in the USB specification,
 except for the string fields.</p>
@@ -255,7 +255,7 @@ except for the string fields.</p>
 ## **UNIONS**
 
 ### Device_SetConfiguration_Result {#Device_SetConfiguration_Result}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#55)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#55)*
 
 
 <table>
@@ -281,7 +281,7 @@ except for the string fields.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FUNCTION_DESCRIPTORS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#9">MAX_FUNCTION_DESCRIPTORS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#9">MAX_FUNCTION_DESCRIPTORS</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -289,7 +289,7 @@ except for the string fields.</p>
             <td></td>
         </tr>
     <tr id="MAX_STRING_DESCRIPTORS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#10">MAX_STRING_DESCRIPTORS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#10">MAX_STRING_DESCRIPTORS</a></td>
             <td>
                     <code>255</code>
                 </td>
@@ -297,7 +297,7 @@ except for the string fields.</p>
             <td></td>
         </tr>
     <tr id="MAX_STRING_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-usb-peripheral/usb-peripheral.fidl#12">MAX_STRING_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#12">MAX_STRING_LENGTH</a></td>
             <td>
                     <code>127</code>
                 </td>

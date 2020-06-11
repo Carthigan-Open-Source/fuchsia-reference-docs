@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#20)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#22)*
 
 
 ### GetStateNormalized {#GetStateNormalized}
@@ -78,7 +78,8 @@ and 1.0</p>
 
 ### SetStateAbsolute {#SetStateAbsolute}
 
-<p>Sets the current backlight brightness in nits</p>
+<p>Sets the current backlight brightness in nits. Not affected by the scale
+set by SetNormalizedBrightnessScale.</p>
 
 #### Request
 <table>
@@ -122,12 +123,62 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
             </td>
         </tr></table>
 
+### SetNormalizedBrightnessScale {#SetNormalizedBrightnessScale}
+
+<p>Scales the maximum normalized brightness by a percentage value in
+[0.0, 1.0], if supported. Otherwise returns error ZX_ERR_NOT_SUPPORTED.
+Values passed to SetStateNormalized will correspond to a maximum
+brightness of scale * GetMaxAbsoluteBrightness(). Calling this may
+change the current absolute brightness.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>scale</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_SetNormalizedBrightnessScale_Result'>Device_SetNormalizedBrightnessScale_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetNormalizedBrightnessScale {#GetNormalizedBrightnessScale}
+
+<p>Gets the current normalized brightness scale as a percentage value in
+[0.0, 1.0].</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetNormalizedBrightnessScale_Result'>Device_GetNormalizedBrightnessScale_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### Device_GetStateNormalized_Response {#Device_GetStateNormalized_Response}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#23)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#25)*
 
 
 
@@ -143,7 +194,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 </table>
 
 ### Device_SetStateNormalized_Response {#Device_SetStateNormalized_Response}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#27)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#29)*
 
 
 
@@ -152,7 +203,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 </table>
 
 ### Device_GetStateAbsolute_Response {#Device_GetStateAbsolute_Response}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#30)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#32)*
 
 
 
@@ -168,7 +219,7 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 </table>
 
 ### Device_SetStateAbsolute_Response {#Device_SetStateAbsolute_Response}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#33)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#36)*
 
 
 
@@ -177,13 +228,38 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 </table>
 
 ### Device_GetMaxAbsoluteBrightness_Response {#Device_GetMaxAbsoluteBrightness_Response}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#37)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#40)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>max_brightness</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_SetNormalizedBrightnessScale_Response {#Device_SetNormalizedBrightnessScale_Response}
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#47)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Device_GetNormalizedBrightnessScale_Response {#Device_GetNormalizedBrightnessScale_Response}
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>scale</code></td>
             <td>
                 <code>float64</code>
             </td>
@@ -215,7 +291,9 @@ Otherwise returns error ZX_ERR_NOT_SUPPORTED.</p>
 <li>The unitless brightness value on a linear scale where 0.0 is the minimum
 brightness and 1.0 is the maximum brightness - represents the current /
 desired brightness as a percentage within the supported range. Used
-by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.</li>
+by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls. The maximum
+brightness that can be set using <code>SetStateNormalized</code> is
+GetBrightnessScale() * GetMaxAbsoluteBrightness().</li>
 <li>Absolute brightness in nits. Used by the <code>GetStateAbsolute</code> /
 <code>SetStateAbsolute</code> calls.</li>
 </ol>
@@ -233,7 +311,7 @@ by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.<
 ## **UNIONS**
 
 ### Device_GetStateNormalized_Result {#Device_GetStateNormalized_Result}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#23)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#25)*
 
 
 <table>
@@ -252,7 +330,7 @@ by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.<
         </tr></table>
 
 ### Device_SetStateNormalized_Result {#Device_SetStateNormalized_Result}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#27)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#29)*
 
 
 <table>
@@ -271,7 +349,7 @@ by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.<
         </tr></table>
 
 ### Device_GetStateAbsolute_Result {#Device_GetStateAbsolute_Result}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#30)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#32)*
 
 
 <table>
@@ -290,7 +368,7 @@ by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.<
         </tr></table>
 
 ### Device_SetStateAbsolute_Result {#Device_SetStateAbsolute_Result}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#33)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#36)*
 
 
 <table>
@@ -309,7 +387,7 @@ by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.<
         </tr></table>
 
 ### Device_GetMaxAbsoluteBrightness_Result {#Device_GetMaxAbsoluteBrightness_Result}
-*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#37)*
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#40)*
 
 
 <table>
@@ -317,6 +395,44 @@ by the <code>GetStateNormalized</code> / <code>SetStateNormalized</code> calls.<
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_GetMaxAbsoluteBrightness_Response'>Device_GetMaxAbsoluteBrightness_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_SetNormalizedBrightnessScale_Result {#Device_SetNormalizedBrightnessScale_Result}
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#47)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_SetNormalizedBrightnessScale_Response'>Device_SetNormalizedBrightnessScale_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_GetNormalizedBrightnessScale_Result {#Device_GetNormalizedBrightnessScale_Result}
+*Defined in [fuchsia.hardware.backlight/backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.backlight/backlight.fidl#51)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetNormalizedBrightnessScale_Response'>Device_GetNormalizedBrightnessScale_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

@@ -7,34 +7,6 @@
 
 
 
-## **ENUMS**
-
-### CloudProvider {#CloudProvider}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#147)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>LET_LEDGER_DECIDE</code></td>
-            <td><code>1</code></td>
-            <td><p>Use a cloud provider configured by Ledger.</p>
-</td>
-        </tr><tr>
-            <td><code>FROM_ENVIRONMENT</code></td>
-            <td><code>2</code></td>
-            <td><p>Use a cloud provider available in the incoming namespace, rather than
-initializing and instance within sessionmgr. This can be used to inject
-a custom cloud provider.</p>
-</td>
-        </tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr></table>
-
 
 
 ## **TABLES**
@@ -61,13 +33,11 @@ Default: true</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>use_minfs</code></td>
+            <td><code></code></td>
             <td>
-                <code>bool</code>
+                <code></code>
             </td>
-            <td><p>When set to true, wait for persistent data to initialize.
-Default: true</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>3</td>
             <td><code>use_session_shell_for_story_shell_factory</code></td>
@@ -117,7 +87,7 @@ removed with the completion of MF-10.</p>
 ### BaseShellConfig {#BaseShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#42)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#40)*
 
 
 
@@ -147,7 +117,7 @@ Default: false</p>
 ### SessionShellMapEntry {#SessionShellMapEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#53)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#51)*
 
 
 
@@ -174,7 +144,7 @@ Default: false</p>
 ### SessionShellConfig {#SessionShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#61)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#59)*
 
 
 
@@ -220,7 +190,7 @@ Default: false</p>
 ### StoryShellConfig {#StoryShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#81)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#79)*
 
 
 
@@ -239,7 +209,7 @@ Default: false</p>
 ### SessionmgrConfig {#SessionmgrConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#86)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#84)*
 
 
 
@@ -247,9 +217,9 @@ Default: false</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>cloud_provider</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#CloudProvider'>CloudProvider</a></code>
+                <code></code>
             </td>
             <td></td>
         </tr><tr>
@@ -264,25 +234,18 @@ Default: true</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>enable_story_shell_preload</code></td>
+            <td><code>reserved</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>When set to false, StoryShell instances are not warmed up as a startup
-latency optimization. This is used for testing.
-Default: true</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>4</td>
-            <td><code>use_memfs_for_ledger</code></td>
+            <td><code></code></td>
             <td>
-                <code>bool</code>
+                <code></code>
             </td>
-            <td><p>Tells the sessionmgr whether it should host+pass a memfs-backed
-directory to the ledger for the user's repository, or to use
-/data/LEDGER.
-Default: false</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>5</td>
             <td><code>startup_agents</code></td>
@@ -319,12 +282,11 @@ startup with PuppetMaster and FocusProvider services.</p>
 </td>
         </tr><tr>
             <td>9</td>
-            <td><code>use_parent_runner_for_story_realm</code></td>
+            <td><code></code></td>
             <td>
-                <code>bool</code>
+                <code></code>
             </td>
-            <td><p>Deprecated</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>10</td>
             <td><code>agent_service_index</code></td>
@@ -335,12 +297,22 @@ startup with PuppetMaster and FocusProvider services.</p>
 that service. Used by the Session Manager to implement
 <code>ComponentContext</code> method ConnectToAgentService().</p>
 </td>
+        </tr><tr>
+            <td>11</td>
+            <td><code>restart_session_on_agent_crash</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>A list of agent URLs that will cause the session to be restarted
+when they terminate. If an agent is not in this list, sessionmgr will
+restart it individually, preserving the session.</p>
+</td>
         </tr></table>
 
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#130)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#125)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -369,7 +341,7 @@ session shell, story shell, and agents.</p>
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#139)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#134)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -397,7 +369,7 @@ session shell, story shell, and agents.</p>
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#160)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#143)*
 
 <p>Contains the configurations for the modular framework components.</p>
 

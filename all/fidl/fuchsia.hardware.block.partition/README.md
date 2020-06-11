@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Partition {#Partition}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-partition/partition.fidl#21)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#21)*
 
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
@@ -254,7 +254,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
 ## **STRUCTS**
 
 ### GUID {#GUID}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-partition/partition.fidl#14)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#14)*
 
 <p>A Globally Unique IDentifier, which may be utilized to identify
 a partition.</p>
@@ -285,7 +285,7 @@ a partition.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUID_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-partition/partition.fidl#9">GUID_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#9">GUID_LENGTH</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -293,7 +293,7 @@ a partition.</p>
             <td></td>
         </tr>
     <tr id="NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-hardware-block-partition/partition.fidl#10">NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#10">NAME_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>

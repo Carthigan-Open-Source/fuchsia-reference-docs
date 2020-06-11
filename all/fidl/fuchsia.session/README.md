@@ -599,7 +599,7 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td>1</td>
             <td><code>session_url</code></td>
             <td>
-                <code>string[2083]</code>
+                <code>string[4096]</code>
             </td>
             <td><p>The component URL of the session.</p>
 </td>

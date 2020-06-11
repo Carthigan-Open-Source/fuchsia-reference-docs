@@ -139,6 +139,44 @@ and rewritten if applicable.</p>
             </td>
         </tr></table>
 
+### WriteBytesWithoutErase {#WriteBytesWithoutErase}
+
+<p>Similar to WriteBytes except that it does not erase before writing
+to a block, and it will simply abort when any error, including bad block
+grown, occurs. The service is intended to be used for fine-tune optimization to reduce
+NAND PE cycles.</p>
+<p>It should be noted that the caller must follow the requirements of the NAND chip.
+Not all chips support write-without-erase, and those that do usually require writing
+only to empty pages and in order (i.e. from the LSB page to MSB page within a block)
+Failure to follow these requirements is undefined behavior, and may result in unexpected
+changes to the NAND even outside the given write range and crc errors that leave the
+storage in an unreadable state.</p>
+<p>The safe way of using this method is to first back up the data in the minimal
+block range that covers the write range. If the method returns failure, fall back and
+re-write the backed-up data (can be updated with the new data) to the minimal block
+range using either WriteBytes or Write method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>op</code></td>
+            <td>
+                <code><a class='link' href='#WriteBytesOperation'>WriteBytesOperation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Connectivity {#Connectivity}
-*Defined in [fuchsia.net/connectivity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/connectivity.fidl#8)*
+*Defined in [fuchsia.net/connectivity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/connectivity.fidl#8)*
 
 
 ### OnNetworkReachable {#OnNetworkReachable}
@@ -28,7 +28,7 @@ true.</p>
         </tr></table>
 
 ## NameLookup {#NameLookup}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#42)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#52)*
 
 
 ### LookupIp {#LookupIp}
@@ -42,7 +42,7 @@ true.</p>
     <tr>
             <td><code>hostname</code></td>
             <td>
-                <code>string[255]</code>
+                <code><a class='link' href='#Hostname'>Hostname</a></code>
             </td>
         </tr><tr>
             <td><code>options</code></td>
@@ -92,7 +92,7 @@ true.</p>
 ## **STRUCTS**
 
 ### NameLookup_LookupIp_Response {#NameLookup_LookupIp_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#46)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#56)*
 
 
 
@@ -108,7 +108,7 @@ true.</p>
 </table>
 
 ### NameLookup_LookupHostname_Response {#NameLookup_LookupHostname_Response}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#48)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#58)*
 
 
 
@@ -116,7 +116,7 @@ true.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>hostname</code></td>
             <td>
-                <code>string[255]</code>
+                <code><a class='link' href='#Hostname'>Hostname</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -124,7 +124,7 @@ true.</p>
 </table>
 
 ### IpAddressInfo {#IpAddressInfo}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#7)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#7)*
 
 
 
@@ -157,7 +157,7 @@ true.</p>
 </table>
 
 ### Ipv4Address {#Ipv4Address}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/net.fidl#9)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#9)*
 
 <p>Ipv4Address is expressed in network byte order, so the most significant byte
 (&quot;127&quot; in the address &quot;127.0.0.1&quot;) will be at index 0.</p>
@@ -175,7 +175,7 @@ true.</p>
 </table>
 
 ### Ipv6Address {#Ipv6Address}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/net.fidl#15)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#15)*
 
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
 (&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
@@ -193,7 +193,7 @@ true.</p>
 </table>
 
 ### Endpoint {#Endpoint}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/net.fidl#28)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#28)*
 
 <p>Endpoint describes an IP address and port. The network protocol associated
 with the Endpoint will be known from context or communicated through
@@ -221,7 +221,7 @@ additional structures.</p>
 </table>
 
 ### Subnet {#Subnet}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/net.fidl#38)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#38)*
 
 <p>Subnet describes an IP subnetwork, where all host IP addresses share the same most significant
 bits.</p>
@@ -252,7 +252,7 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
 </table>
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/net.fidl#51)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#51)*
 
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
@@ -269,7 +269,7 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
 </table>
 
 ### Ipv4SocketAddress {#Ipv4SocketAddress}
-*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/socket.fidl#12)*
+*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/socket.fidl#12)*
 
 <p>An IPv4 socket address, composed of an IPv4 address and a port.</p>
 <p>Inspired by the address definition in the <a href="https://pubs.opengroup.org/onlinepubs/9699919799/">POSIX specification</a>.</p>
@@ -296,7 +296,7 @@ For Ipv6, prefix_len must be in the range [0, 128].</p>
 </table>
 
 ### Ipv6SocketAddress {#Ipv6SocketAddress}
-*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/socket.fidl#24)*
+*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/socket.fidl#24)*
 
 <p>An IPV6 socket address, composed of an IPv6 address, a port, and a scope identifier.</p>
 <p>Inspired by the address definition in the <a href="https://pubs.opengroup.org/onlinepubs/9699919799/">POSIX specification</a>.</p>
@@ -342,7 +342,7 @@ interface identifier.</p>
 ### LookupError {#LookupError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#16)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#16)*
 
 
 
@@ -378,7 +378,7 @@ correctly, or was too long).</p>
 ## **UNIONS**
 
 ### NameLookup_LookupIp_Result {#NameLookup_LookupIp_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#46)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#56)*
 
 
 <table>
@@ -397,7 +397,7 @@ correctly, or was too long).</p>
         </tr></table>
 
 ### NameLookup_LookupHostname_Result {#NameLookup_LookupHostname_Result}
-*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#48)*
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#58)*
 
 
 <table>
@@ -416,7 +416,7 @@ correctly, or was too long).</p>
         </tr></table>
 
 ### IpAddress {#IpAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/net.fidl#20)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#20)*
 
 <p>Represents an IP address that may be either v4 or v6.</p>
 
@@ -436,7 +436,7 @@ correctly, or was too long).</p>
         </tr></table>
 
 ### SocketAddress {#SocketAddress}
-*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/socket.fidl#44)*
+*Defined in [fuchsia.net/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/socket.fidl#44)*
 
 <p>Represents an IP socket address that may be either v4 or v6.</p>
 
@@ -487,15 +487,32 @@ Type: <code>uint8</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HOSTNAME_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/fidl/fuchsia-net/namelookup.fidl#38">MAX_HOSTNAME_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#39">MAX_HOSTNAME_SIZE</a></td>
             <td>
                     <code>255</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td></td>
+            <td><p>The maximum length of a hostname, as per <a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.</p>
+</td>
         </tr>
     
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Hostname">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#48">Hostname</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_HOSTNAME_SIZE'>MAX_HOSTNAME_SIZE</a></code>]</td>
+            <td><p>A hostname.</p>
+<p>Although the maximum length of a domain or hostname is 255 characters,
+each label within a name must not be longer than 63 characters as per
+<a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.
+A label in a host name is the alphanumeric characters or hyphens, seperated
+by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
+</td>
+        </tr></table>
 

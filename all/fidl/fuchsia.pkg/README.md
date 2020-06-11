@@ -61,6 +61,8 @@ the system, and the ability to write those blobs to blobfs. If all the missing b
 downloaded and written to by the client, the <code>dir</code> directory will be resolved. This method
 will return <code>ZX_OK</code> when the package has been fully resolved, or an error if the client
 closes <code>needed_blobs</code> or <code>dir</code> handle before the package has been resolved.</p>
+<p>This method does not guarantee the missing blobs have been persisted. In order to guarantee
+missing blobs are persisted, clients should call ['Sync'].</p>
 <p>Arguments:</p>
 <ul>
 <li><code>meta_far_blob</code> is the blob info for the package's meta.far.</li>
@@ -181,8 +183,33 @@ successfully cached.</li>
 
 
 
+### Sync {#Sync}
+
+<p>Synchronizes updates to the cached packages to the underlying persistent storage.</p>
+<p>Return Values:</p>
+<ul>
+<li><code>ZX_OK</code> if the sync succeeds.</li>
+<li><code>ZX_ERR_INTERNAL</code> if the sync fails.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ## NeededBlobs {#NeededBlobs}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#70)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#80)*
 
 <p>The <code>NeededBlobs</code> is an abstract interface that is provided by a <code>PackageCache</code> to the
 <code>PackageResolver</code> to fetch one or more blobs that are not present on the local system for a
@@ -255,7 +282,7 @@ caller.</li>
         </tr></table>
 
 ## PackageIndexIterator {#PackageIndexIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#97)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#107)*
 
 <p>The <code>PackageIndexIterator</code> is a chunk iterator for the package index. This is required because
 it is possible for the package index to be too large to send over in a single request
@@ -1006,7 +1033,7 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PACKAGE_INDEX_CHUNK_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#92">PACKAGE_INDEX_CHUNK_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#102">PACKAGE_INDEX_CHUNK_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>

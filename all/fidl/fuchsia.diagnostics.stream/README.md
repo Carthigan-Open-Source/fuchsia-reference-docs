@@ -5,6 +5,33 @@
 
 ## **PROTOCOLS**
 
+## Controller {#Controller}
+*Defined in [fuchsia.diagnostics.stream/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/controller.fidl#12)*
+
+<p>A component which allows clients to control its generation of diagnostics data.</p>
+<p>If an implementer of this protocol receives multiple connections, it should generate diagnostics
+based on a union of the <code>Interest</code> registrations.</p>
+
+### Register {#Register}
+
+<p>Notifies the component of interest in a subset of diagnostic records.</p>
+<p>Before the component receives this request it should filter according to a default interest
+specifier.</p>
+<p>Implementers should respect the <code>Interest</code> last sent by the client for the lifetime of the
+client's connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>desired</code></td>
+            <td>
+                <code><a class='link' href='#Interest'>Interest</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## Source {#Source}
 *Defined in [fuchsia.diagnostics.stream/source.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/source.fidl#29)*
 
@@ -77,28 +104,6 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 
-### RegisterInterest {#RegisterInterest}
-
-<p>Notifies the component of interest in a subset of diagnostic records.</p>
-<p>Before the component receives this request it should filter according to a default interest
-specifier.</p>
-<p>After receiving this message components begin writing records according to the new
-specifier. <code>Source</code> components must be prepared to handle multiple client connections,
-and may filter records according to the union of all interest specifiers. Clients may
-receive records outside the scope of their interest.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>desired</code></td>
-            <td>
-                <code><a class='link' href='#Interest'>Interest</a></code>
-            </td>
-        </tr></table>
-
-
-
 
 
 ## **STRUCTS**
@@ -119,6 +124,14 @@ receive records outside the scope of their interest.</p>
 </td>
             <td>No default</td>
         </tr><tr>
+            <td><code>severity</code></td>
+            <td>
+                <code><a class='link' href='#Severity'>Severity</a></code>
+            </td>
+            <td><p>Severity of the record.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>arguments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Argument'>Argument</a>&gt;[15]</code>
@@ -130,7 +143,7 @@ receive records outside the scope of their interest.</p>
 </table>
 
 ### Argument {#Argument}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#31)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#33)*
 
 <p>A named key-value pair in the diagnostic record.</p>
 
@@ -160,45 +173,43 @@ receive records outside the scope of their interest.</p>
 ## **ENUMS**
 
 ### Severity {#Severity}
-Type: <code>uint32</code>
+Type: <code>uint8</code>
 
-*Defined in [fuchsia.diagnostics.stream/source.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/source.fidl#67)*
+*Defined in [fuchsia.diagnostics.stream/severity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/severity.fidl#8)*
 
 <p>The severity of a given record.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>FATAL</code></td>
-            <td><code>5</code></td>
-            <td><p>Components should only record fatal records prior to terminating operation. Fatal
-records are informative only, and front-end libraries which trigger an exit in response
-to them should clearly document this behavior to their users.</p>
-</td>
-        </tr><tr>
-            <td><code>ERROR</code></td>
-            <td><code>4</code></td>
-            <td><p>Components should include error records as well as more severe records.</p>
-</td>
-        </tr><tr>
-            <td><code>WARN</code></td>
-            <td><code>3</code></td>
-            <td><p>Components should include warning records as well as more severe records.</p>
-</td>
-        </tr><tr>
-            <td><code>INFO</code></td>
-            <td><code>2</code></td>
-            <td><p>Components should include informative records as well as more severe records. (default)</p>
+            <td><code>TRACE</code></td>
+            <td><code>16</code></td>
+            <td><p>Trace records include detailed information about program execution.</p>
 </td>
         </tr><tr>
             <td><code>DEBUG</code></td>
-            <td><code>1</code></td>
-            <td><p>Components should include developer-facing debug records as well as more severe records.</p>
+            <td><code>32</code></td>
+            <td><p>Debug records include development-facing information about program execution.</p>
 </td>
         </tr><tr>
-            <td><code>ANY</code></td>
-            <td><code>0</code></td>
-            <td><p>Components should include all records.</p>
+            <td><code>INFO</code></td>
+            <td><code>48</code></td>
+            <td><p>Info records include general information about program execution. (default)</p>
+</td>
+        </tr><tr>
+            <td><code>WARN</code></td>
+            <td><code>64</code></td>
+            <td><p>Warning records include information about potentially problematic operations.</p>
+</td>
+        </tr><tr>
+            <td><code>ERROR</code></td>
+            <td><code>80</code></td>
+            <td><p>Error records include information about failed operations.</p>
+</td>
+        </tr><tr>
+            <td><code>FATAL</code></td>
+            <td><code>96</code></td>
+            <td><p>Fatal records convey information about operations which cause a program's termination.</p>
 </td>
         </tr></table>
 
@@ -209,9 +220,9 @@ to them should clearly document this behavior to their users.</p>
 ### Interest {#Interest}
 
 
-*Defined in [fuchsia.diagnostics.stream/source.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/source.fidl#61)*
+*Defined in [fuchsia.diagnostics.stream/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/controller.fidl#27)*
 
-<p>The system's current interest in records.</p>
+<p>The clients's current interest in stream records.</p>
 <p>Without having received an interest specifier or receiving one with empty fields, components
 should assume a default interest specifier, as documented for each field in this table.</p>
 
@@ -224,7 +235,8 @@ should assume a default interest specifier, as documented for each field in this
             <td>
                 <code><a class='link' href='#Severity'>Severity</a></code>
             </td>
-            <td><p>Minimum desired severity. The default is <code>INFO</code>.</p>
+            <td><p>Minimum desired severity. Components should include records at or above this severity.</p>
+<p>The default is <code>INFO</code>.</p>
 </td>
         </tr></table>
 
@@ -233,7 +245,7 @@ should assume a default interest specifier, as documented for each field in this
 ## **UNIONS**
 
 ### Value {#Value}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#40)*
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#42)*
 
 <p>An argument value which can be one of several types.</p>
 

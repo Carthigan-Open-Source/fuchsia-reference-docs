@@ -164,7 +164,7 @@ or an error occurred.</p>
         </tr></table>
 
 ## Manager {#Manager}
-*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#45)*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#46)*
 
 <p>The Camera Manager grants access to individual or sets of cameras</p>
 <ol>
@@ -462,7 +462,7 @@ or an error occurred.</p>
 </table>
 
 ### VideoStream {#VideoStream}
-*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#13)*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#14)*
 
 <p>A stream that the camera manager can provide.  Video streams reference a
 a camera, but may have additional hardware and bandwidth restrictions
@@ -494,7 +494,7 @@ When calling CreateStream, format.format should match buffer_info.format.</p>
 </table>
 
 ### VideoStreamV2 {#VideoStreamV2}
-*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#29)*
+*Defined in [fuchsia.camera/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/manager.fidl#30)*
 
 <p>Preferred version of stream.
 A version of stream that relies on definition of VideoFormat coming out of

@@ -20,21 +20,20 @@ participant to specify its constraints.</p>
 <p>Real clients are encouraged to use AllocateSharedCollection() instead,
 and to let relevant participants directly convey their own constraints to
 sysmem.</p>
-<p><code>constraints</code> indicates constraints on the buffer collection, such as how
-many buffers to allocate, buffer size constraints, etc.</p>
-<p><code>collection</code> is the server end of the BufferCollection FIDL channel.  The
-client can call SetConstraints() and then WaitForBuffersAllocated() on
-the client end of this channel to specify constraints and then determine
-success/failure and get the BufferCollectionInfo_2 for the
-BufferCollection.  The client should also keep the client end of
-this channel open while using the BufferCollection, and should notice
-when this channel closes and stop using the BufferCollection ASAP.</p>
+<p><code>collection_request</code> is the server end of the BufferCollection FIDL
+channel.  The client can call SetConstraints() and then
+WaitForBuffersAllocated() on the client end of this channel to specify
+constraints and then determine success/failure and get the
+BufferCollectionInfo_2 for the BufferCollection.  The client should also
+keep the client end of this channel open while using the
+BufferCollection, and should notice when this channel closes and stop
+using the BufferCollection ASAP.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>collection</code></td>
+            <td><code>collection_request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#BufferCollection'>BufferCollection</a>&gt;</code>
             </td>
@@ -76,11 +75,11 @@ will be populated with buffers.</p>
 sysmem using AllocateSharedCollection or whose server end was sent to
 sysmem using BufferCollectionToken.Duplicate().  The token is being
 &quot;exchanged&quot; for a channel to the logical BufferCollection.</p>
-<p><code>buffer_collection</code> the server end of a BufferCollection channel.  The
-sender retains the client end as usual.  The BufferCollection channel
-is a single participant's connection to the logical BufferCollection.
-There typically will be other participants with their own
-BufferCollection channel to the logical BufferCollection.</p>
+<p><code>buffer_collection_request</code> the server end of a BufferCollection
+channel.  The sender retains the client end as usual.  The
+BufferCollection channel is a single participant's connection to the
+logical BufferCollection.  There typically will be other participants
+with their own BufferCollection channel to the logical BufferCollection.</p>
 
 #### Request
 <table>
@@ -296,8 +295,53 @@ LogicalBufferCollection failure.</p>
 
 
 
+### SetDebugClientInfo {#SetDebugClientInfo}
+
+<p>Set information about the current client that can be used by sysmem to
+help debug leaking memory and hangs waiting for constraints. |name| can
+be an arbitrary string, but the current process name (see
+fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
+id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
+good default.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### SetDebugTimeoutLogDeadline {#SetDebugTimeoutLogDeadline}
+
+<p>Sysmem logs a warning if not all clients have set constraints 5 seconds
+after creating a collection. Clients can call this method to change
+when the log is printed. If multiple client set the deadline, it's
+unspecified which deadline will take effect.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>deadline</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#154)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#168)*
 
 <p>BufferCollection is a connection directly from a participant to sysmem re.
 a logical BufferCollection; typically the logical BufferCollection is shared
@@ -606,8 +650,119 @@ LogicalBufferCollection will still go away.</p>
 
 
 
+### SetName {#SetName}
+
+<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
+only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
+multiple clients set different names then the larger priority value will win.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+
+### SetDebugClientInfo {#SetDebugClientInfo}
+
+<p>See BufferCollectionToken.SetClientDebugInfo.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### SetConstraintsAuxBuffers {#SetConstraintsAuxBuffers}
+
+<p>Optionally sent before SetConstraints() to set constraints related to
+clear (not encrypted, not in protected/secure memory) aux buffers.  This
+is only valid when sent before SetConstraints().  Invalid settings may
+not result in channel closure until SetConstraints() is received by
+sysmem.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>constraints</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionConstraintsAuxBuffers'>BufferCollectionConstraintsAuxBuffers</a></code>
+            </td>
+        </tr></table>
+
+
+
+### GetAuxBuffers {#GetAuxBuffers}
+
+<p>Allows getting any aux buffers allocated after using
+SetConstraintsAuxBuffers().</p>
+<p>Sending this message is not permitted until at least one of the
+following has occurred:</p>
+<ul>
+<li>WaitForBuffersAllocated() completing</li>
+<li>OnBuffersAllocated() being received</li>
+</ul>
+<p>On failure, status will be a failing status and
+buffer_collection_info_aux_buffers won't be filled out, and won't have
+any handles.</p>
+<p>On success, status will be ZX_OK, and buffer_count will be the same as
+the main buffer_count from WaitForBuffersAllocated() or
+OnBuffersAllocated().</p>
+<p>If a participant specified &quot;allow_clear_aux_buffers_for_secure&quot; true but
+&quot;need_clear_aux_buffers_for_secure&quot; false (or not set), the participant
+can determine if aux buffers were allocated by looking at buffer[0].vmo.
+If buffer 0 has no vmo, aux VMOs were not allocated.  The resulting
+status will still be ZX_OK in this case, and buffer_count will still be
+filled out to match the main buffer_count.</p>
+<p>It's legal for a participant that set
+&quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
+which case buffer[0].vmo will not be set.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_collection_info_aux_buffers</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
+            </td>
+        </tr></table>
+
 ## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#307)*
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#367)*
 
 <p>This interface intentionally doesn't include any event for
 OnOldBufferClosed(), because such an event could arrive at a participant too
@@ -743,7 +898,7 @@ will close).</p>
 *Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#13)*
 
 <p>Manages resources on a specific sysmem heap.</p>
-<p>Needs Layout = &quot;Simple&quot; because used with &quot;FIDL Simple C Bindings&quot;.</p>
+<p>Needs ForDeprecatedCBindings because used with &quot;FIDL Simple C Bindings&quot;.</p>
 
 ### AllocateVmo {#AllocateVmo}
 
@@ -965,7 +1120,7 @@ server propagation of zx_status_t failures</li>
 ## **STRUCTS**
 
 ### BufferCollectionInfo {#BufferCollectionInfo}
-*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#9)*
+*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#11)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1016,7 +1171,7 @@ This property is only present when the buffers are backed by VMOs.</p>
 </table>
 
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#16)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#23)*
 
 <p>Constraints on BufferCollection parameters.  These constraints can be
 specified per-participant.  The sysmem service implements aggregation of
@@ -1100,9 +1255,9 @@ accounted for in min_buffer_count_for_camping.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>A particularly-picky participant may unfortunately need to demand a tight
-range of buffer_count, or even a specific buffer_count.  This field
-should remain 0 unless a participant really must set this field to
+            <td><p>A particularly-picky participant may unfortunately need to demand a
+tight range of buffer_count, or even a specific buffer_count.  This
+field should remain 0 unless a participant really must set this field to
 constrain the overall BufferCollectionInfo_2.buffer_count.  Any such
 participant should still fill out the min_buffer_count_for_* fields
 above.</p>
@@ -1159,8 +1314,48 @@ BufferCollectionConstraints) are retained.</p>
         </tr>
 </table>
 
+### BufferCollectionConstraintsAuxBuffers {#BufferCollectionConstraintsAuxBuffers}
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#118)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>need_clear_aux_buffers_for_secure</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, a secure heap may only be selected if all participants with
+BufferMemoryConstraints specify allow_clear_aux_buffers_for_secure.  If
+&quot;need&quot; is true, &quot;allow&quot; must also be true.</p>
+<p>If false, the participant can still work, potentially even with secure
+memory (depending on supported heaps), without clear aux buffers.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>allow_clear_aux_buffers_for_secure</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the participant will use clear aux buffers, if they are
+allocated, as appropriate to the participant's role.  If the participant
+is a producer, then the participant producer will populate the clear aux
+buffers with the clear (not-encrypted, not-DRM-protected) bytes, and
+fill protected bytes with data that does not emulate start codes, such
+as 0xFF.</p>
+<p>If BufferCollectionConstraintsAuxBuffers is never sent by a
+participant, then &quot;allow&quot; is true iff the participant specifies usage
+which is read only.</p>
+<p>If unspecified by a participant with write usage, or false, the
+buffer collection won't be able to allocate if any participant specifies
+need_clear_aux_buffers_for_secure true.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#111)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#144)*
 
 
 
@@ -1171,7 +1366,7 @@ BufferCollectionConstraints) are retained.</p>
                 <code>handle&lt;vmo&gt;?</code>
             </td>
             <td><p>The same VMO can be used by more than one CodecBuffer (only of the same
-buffer_lifetime_ordinal), but each vmo_handle must be a separate handle.</p>
+buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
 <p>The vmo field can be 0 if this is a VmoBuffer in BufferCollectionInfo_2
 that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
 </td>
@@ -1181,16 +1376,16 @@ that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's size
-in bytes, and leave sufficient room for BufferMemorySettings.size_bytes
-before the end of the VMO.</p>
+            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's
+size in bytes, and leave sufficient room for
+BufferMemorySettings.size_bytes before the end of the VMO.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### BufferCollectionInfo_2 {#BufferCollectionInfo_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#127)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#160)*
 
 <p>Information about a buffer collection and its buffers.</p>
 
@@ -1201,9 +1396,7 @@ before the end of the VMO.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>If this is the initial buffer collection allocation, this is the total
-number of buffers.  If this is a single buffer allocation, this is zero,
-and the rest of the fields only apply to the single buffer.</p>
+            <td><p>The total number of buffers.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -1221,22 +1414,22 @@ and the rest of the fields only apply to the single buffer.</p>
             </td>
             <td><p>VMO handles (and vmo_usable_start offset) for each buffer in the
 collection.</p>
-<p>If present, all the VMOs at or after index <code>buffer_count</code> are invalid (0)
-handles.</p>
+<p>If present, all the VMOs at or after index <code>buffer_count</code> are invalid
+(0) handles.</p>
 <p>All buffer VMO handles have identical size and access rights.  The size
 is in settings.buffer_settings.size_bytes.</p>
 <p>The VMO access rights are determined based on the usages which the
 client specified when allocating the buffer collection.  For example,
 a client which expressed a read-only usage will receive VMOs without
-write rights.  In addition, the rights can be attenuated by the parameter
-to BufferCollectionToken.Duplicate() calls.</p>
+write rights.  In addition, the rights can be attenuated by the
+parameter to BufferCollectionToken.Duplicate() calls.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### SingleBufferInfo {#SingleBufferInfo}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#153)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#184)*
 
 
 
@@ -1259,12 +1452,13 @@ to BufferCollectionToken.Duplicate() calls.</p>
 </table>
 
 ### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#162)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#194)*
 
 <p>After the initial buffer allocation, it's allowed to close old buffers and
-allocate new buffers.  When a new buffer is allocated its settings can differ
-from the rest of the buffers in the collection, and the single buffer's
-settings are delivered via OnSingleBufferAllocated() using this struct:</p>
+allocate new buffers.  When a new buffer is allocated its settings can
+differ from the rest of the buffers in the collection, and the single
+buffer's settings are delivered via OnSingleBufferAllocated() using this
+struct:</p>
 
 
 <table>
@@ -1298,7 +1492,7 @@ buffers.</p>
 </table>
 
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#191)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#223)*
 
 
 
@@ -1382,7 +1576,7 @@ memory is allocated on should leave this field 0.</p>
 </table>
 
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#233)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#265)*
 
 
 
@@ -1428,7 +1622,7 @@ See above in this file for heap identifier values.</p>
 </table>
 
 ### ImageFormatConstraints {#ImageFormatConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#245)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#277)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1676,7 +1870,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 </table>
 
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#372)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#404)*
 
 <p>Describes how an image is represented.</p>
 
@@ -1760,13 +1954,9 @@ pixel_aspect_ratio of 2:1 would mean pixels that are displayed twice
 as wide as they are tall. Codec implementation should ensure these
 two values are relatively prime by reducing the fraction (dividing
 both by GCF) if necessary.</p>
-<p>When has_pixel_aspect_ratio == false, pixel_aspect_ratio_width and
-pixel_aspect_ratio_height will both be 1, but in that case the
-pixel_aspect_ratio_width : pixel_aspect_ratio_height of 1:1 is just
-a very weak suggestion re. reasonable-ish handling, not in any way
-authoritative. In this case (or in any case really) the receiver of
-this message may have other OOB means to determine the actual
-pixel_aspect_ratio.</p>
+<p>When has_pixel_aspect_ratio == false, the pixel_aspect_ratio is unknown.
+A default of 1:1 can be appropriate in some cases, but as always, a
+consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
 </td>
             <td>false</td>
         </tr><tr>
@@ -1856,7 +2046,7 @@ Parametric pixel formats may require additional properties.</p>
                 <code>bool</code>
             </td>
             <td><p>This bool effectively makes format_modifier optional, to satisfy
-'Layout = &quot;Simple&quot;', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
+'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -1870,7 +2060,7 @@ Parametric pixel formats may require additional properties.</p>
 </table>
 
 ### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#97)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#99)*
 
 <p>Describes how the pixels within an image are meant to be presented.
 Simple color spaces need only a type.
@@ -2157,7 +2347,7 @@ Defaults to 1 if not specified.</p>
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#178)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#210)*
 
 <p>Known heap types.
 Device specific types should have bit 60 set. Top order bit is reserved
@@ -2189,7 +2379,7 @@ and should not be set.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#227)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#259)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -2218,12 +2408,13 @@ data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
 ### PixelFormatType {#PixelFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#28)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#30)*
 
 <p>The ordering of the channels in the format name reflects how
 the actual layout of the channel.</p>
 <p>Each of these values is opinionated re. the color spaces that can be
 contained within (in contrast with Vulkan).</p>
+<p>This should be kept in sync with fuchsia.sysmem2.PixelFormatType.</p>
 
 
 <table>
@@ -2320,7 +2511,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
 ### ColorSpaceType {#ColorSpaceType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#127)*
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#129)*
 
 <p>This list has a separate entry for each variant of a color space standard.</p>
 <p>For this reason, should we ever add support for the RGB variant of 709, for
@@ -2445,7 +2636,39 @@ insufficiently-defined combos).</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FORMAT_MODIFIER_NONE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#9">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#10">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#11">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#12">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_NONE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#16">FORMAT_MODIFIER_NONE</a></td>
             <td>
                     <code>0</code>
@@ -2573,18 +2796,98 @@ insufficiently-defined combos).</p>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16x16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_AFBC_16x16</a></td>
+    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#64">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td>
+                    <code>2048</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_32x8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#57">FORMAT_MODIFIER_ARM_AFBC_32x8</a></td>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
             <td>
                     <code>576460752303423490</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td>
+                    <code>576460752303427584</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td>
+                    <code>576460752303427585</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td>
+                    <code>576460752303427586</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#77">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td>
+                    <code>576460752303423601</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#78">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td>
+                    <code>576460752303427697</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>

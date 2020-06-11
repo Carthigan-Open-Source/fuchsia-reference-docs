@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ImagePipe {#ImagePipe}
-*Defined in [fuchsia.images/image_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe.fidl#64)*
+*Defined in [fuchsia.images/image_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe.fidl#66)*
 
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
@@ -208,7 +208,7 @@ and future frames (see presentation_info.fidl).</p>
         </tr></table>
 
 ## ImagePipe2 {#ImagePipe2}
-*Defined in [fuchsia.images/image_pipe2.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe2.fidl#71)*
+*Defined in [fuchsia.images/image_pipe2.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe2.fidl#72)*
 
 <p>ImagePipe is a mechanism for streaming shared images between a producer
 and a consumer which may be running in different processes.</p>
@@ -469,7 +469,7 @@ This sequence works as a cancellation mechanism.</p>
 ## **STRUCTS**
 
 ### EncodedImage {#EncodedImage}
-*Defined in [fuchsia.images/encoded_image.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/encoded_image.fidl#7)*
+*Defined in [fuchsia.images/encoded_image.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/encoded_image.fidl#9)*
 
 
 
@@ -494,7 +494,7 @@ This sequence works as a cancellation mechanism.</p>
 </table>
 
 ### ImageInfo {#ImageInfo}
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#117)*
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#127)*
 
 <p>Information about a graphical image (texture) including its format and size.</p>
 
@@ -673,12 +673,22 @@ Offset height * stride + uv_stride * height / 2:
 <p>Y plane has line stride &gt;= width.</p>
 <p>Both width and height are required to be even.</p>
 </td>
+        </tr><tr>
+            <td><code>R8G8B8A8</code></td>
+            <td><code>4</code></td>
+            <td><p>R8G8B8A8</p>
+<p>A 32-bit four-component unsigned integer format.
+Byte order: R, G, B, A (little-endian ABGR packed 32-bit word).
+Equivalent to Skia <code>kRGBA_8888_SkColorType</code> color type.
+Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.</p>
+<p>This format can only be used with VK_DEVICE_MEMORY.</p>
+</td>
         </tr></table>
 
 ### ColorSpace {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#74)*
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#84)*
 
 <p>Specifies how pixel color information should be interpreted.</p>
 
@@ -693,7 +703,7 @@ Type: <code>uint32</code>
 ### Tiling {#Tiling}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#79)*
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#89)*
 
 <p>Specifies how pixels are arranged in memory.</p>
 
@@ -716,7 +726,7 @@ Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
 ### AlphaFormat {#AlphaFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#90)*
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#100)*
 
 <p>Specifies how alpha information should be interpreted.</p>
 
@@ -745,7 +755,7 @@ Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
 ### Transform {#Transform}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#102)*
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#112)*
 
 
 
@@ -806,7 +816,7 @@ VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACQUIRE_RELEASE_FENCE_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe2.fidl#10">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe2.fidl#11">MAX_ACQUIRE_RELEASE_FENCE_COUNT</a></td>
             <td>
                     <code>16</code>
                 </td>

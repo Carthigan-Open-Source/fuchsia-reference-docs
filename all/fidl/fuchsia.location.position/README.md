@@ -1,0 +1,158 @@
+[TOC]
+
+# fuchsia.location.position
+
+<p>Protocols and types related to positions.</p>
+
+## **PROTOCOLS**
+
+## EmergencyProvider {#EmergencyProvider}
+*Defined in [fuchsia.location.position/position.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.position/position.fidl#42)*
+
+<p>Provides access to position data for emergency purposes. Implementations
+of this service are expected to be subject to different power and privacy
+controls than more general location services.</p>
+
+### GetCurrent {#GetCurrent}
+
+<p>Returns the current position, if available.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#EmergencyProvider_GetCurrent_Result'>EmergencyProvider_GetCurrent_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### EmergencyProvider_GetCurrent_Response {#EmergencyProvider_GetCurrent_Response}
+*Defined in [fuchsia.location.position/position.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.position/position.fidl#44)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Position {#Position}
+*Defined in [fuchsia.location.position/position.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.position/position.fidl#19)*
+
+<p>Describes a position on Earth.</p>
+<p>A fully-specified position includes latitude and longitude,
+as well a radius of accuracy of the current position in
+the horizontal plane, and the current altitude.</p>
+<p>Note that only the latitude and longitude are guaranteed
+to be present. The remaining fields, if present, are contained
+within <code>extras</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>latitude</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>longitude</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>extras</code></td>
+            <td>
+                <code><a class='link' href='#PositionExtras'>PositionExtras</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+## **TABLES**
+
+### PositionExtras {#PositionExtras}
+
+
+*Defined in [fuchsia.location.position/position.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.position/position.fidl#33)*
+
+<p>Extra information about a position on Earth.</p>
+<p>The radius of accuracy may incorporate any sources of
+uncertainty available to the positioning system. This may include,
+for example, radio propagation models, triangulation error, and
+motion compensation.</p>
+<p>Note that all extras are optional.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>accuracy_meters</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>altitude_meters</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+## **UNIONS**
+
+### EmergencyProvider_GetCurrent_Result {#EmergencyProvider_GetCurrent_Result}
+*Defined in [fuchsia.location.position/position.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.position/position.fidl#44)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#EmergencyProvider_GetCurrent_Response'>EmergencyProvider_GetCurrent_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.location/'>fuchsia.location</a>/<a class='link' href='../fuchsia.location/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+

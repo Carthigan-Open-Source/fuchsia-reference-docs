@@ -100,8 +100,10 @@ the VMO required to store the uncompressed sound.</p>
 
 <p>Plays the existing sound identified by <code>id</code> using a renderer with usage <code>usage</code>. The
 sound is played as soon as possible. The reply is sent when the sound is finished playing.
-If <code>id</code> doesn't identify an existing sound in the collection, the method return
-<code>PlaySoundError.NO_SUCH_SOUND</code>.</p>
+If <code>id</code> doesn't identify an existing sound in the collection, the method returns
+<code>PlaySoundError.NO_SUCH_SOUND</code>. The most recent <code>PlaySound</code> call for a given valid id can
+be stopped using <code>StopPlayingSound</code>, in which case, this method returns
+<code>PlaySoundError.STOPPED</code>.</p>
 
 #### Request
 <table>
@@ -129,6 +131,25 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
             </td>
         </tr></table>
 
+### StopPlayingSound {#StopPlayingSound}
+
+<p>Stops playback of the sound identified by <code>id</code> invoked by the the most recent call to
+<code>PlaySound</code> for that sound. If <code>id</code> doesn't identify an existing sound in the collection
+or if the sound is not currently playing, this method does nothing. If more than one
+<code>PlaySound</code> method is currently pending for that sound, only the most recent is stopped.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
@@ -150,7 +171,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 </table>
 
 ### Player_PlaySound_Response {#Player_PlaySound_Response}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#46)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#48)*
 
 
 
@@ -165,7 +186,7 @@ If <code>id</code> doesn't identify an existing sound in the collection, the met
 ### PlaySoundError {#PlaySoundError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#50)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#59)*
 
 <p>Error type for <code>Player.PlaySound</code>.</p>
 
@@ -180,6 +201,11 @@ Type: <code>uint32</code>
             <td><code>RENDERER_FAILED</code></td>
             <td><code>2</code></td>
             <td><p>Underlying audio renderer failed.</p>
+</td>
+        </tr><tr>
+            <td><code>STOPPED</code></td>
+            <td><code>3</code></td>
+            <td><p>Playback of the sound was interrupted by a |StopPlayingSound| method call.</p>
 </td>
         </tr></table>
 
@@ -209,7 +235,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Player_PlaySound_Result {#Player_PlaySound_Result}
-*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#46)*
+*Defined in [fuchsia.media.sounds/sound_player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sounds/sound_player.fidl#48)*
 
 
 <table>

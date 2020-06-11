@@ -1,0 +1,196 @@
+[TOC]
+
+# fuchsia.hardware.rpmb
+
+
+## **PROTOCOLS**
+
+## Rpmb {#Rpmb}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#48)*
+
+
+### GetDeviceInfo {#GetDeviceInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
+            </td>
+        </tr></table>
+
+### Request {#Request}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#Request'>Request</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Rpmb_Request_Result'>Rpmb_Request_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### Rpmb_Request_Response {#Rpmb_Request_Response}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#50)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### EmmcDeviceInfo {#EmmcDeviceInfo}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>cid</code></td>
+            <td>
+                <code>uint8[16]</code>
+            </td>
+            <td><p>The device's CID register.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rpmb_size</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>RPMB_SIZE_MULT from the device's EXT_CSD register.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>reliable_write_sector_count</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>REL_WR_SEC_C from the device's EXT_CSD register.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Request {#Request}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#38)*
+
+<p>Represents an RPMB operation, which consists of sending one or more frames then receiving zero
+or more frames. The tx_frames and rx_frames VMOs will be transferred to the protocol
+implementation, so clients should keep duplicates of them if access is needed after the call to
+Request().
+The request will be aborted as soon as an error is encountered, meaning the read operation will
+not be performed if the write operation failed. Invalid parameters passed through tx_frames or
+rx_frames will cause an error to be returned immediately, without either operation having been
+performed.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>tx_frames</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
+            </td>
+            <td><p>May not be null as all operations involve sending at least one frame. tx_frames.size must be
+a multiple of and at least FRAME_SIZE.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rx_frames</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a>?</code>
+            </td>
+            <td><p>May be null if no frames need to be received. rx_frames.size must be a multiple of
+FRAME_SIZE if rx_frames is not null.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+## **UNIONS**
+
+### Rpmb_Request_Result {#Rpmb_Request_Result}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#50)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Rpmb_Request_Response'>Rpmb_Request_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DeviceInfo {#DeviceInfo}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#26)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>emmc_info</code></td>
+            <td>
+                <code><a class='link' href='#EmmcDeviceInfo'>EmmcDeviceInfo</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FRAME_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#15">FRAME_SIZE</a></td>
+            <td>
+                    <code>512</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The RPMB frame size in bytes.</p>
+</td>
+        </tr>
+    
+</table>
+
+
+

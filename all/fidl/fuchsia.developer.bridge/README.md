@@ -36,8 +36,8 @@
 
 ### ListTargets {#ListTargets}
 
-<p>Lists targets by nodename. TODO(awdavies) respond with an actual
-structure here.</p>
+<p>Lists targets by nodename.
+TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
 
 #### Request
 <table>
@@ -56,7 +56,7 @@ structure here.</p>
     <tr>
             <td><code>response</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>vector&lt;<a class='link' href='#Target'>Target</a>&gt;[512]</code>
             </td>
         </tr></table>
 
@@ -117,6 +117,29 @@ structure here.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### TargetIp {#TargetIp}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/target.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ip</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#IpAddress'>IpAddress</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>scope_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -143,7 +166,113 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### TargetState {#TargetState}
+Type: <code>uint32</code>
 
+*Defined in [fuchsia.developer.bridge/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/target.fidl#20)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### TargetType {#TargetType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/target.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### RemoteControlState {#RemoteControlState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/target.fidl#30)*
+
+<p>Current known state of the remote control</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UP</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DOWN</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+## **TABLES**
+
+### Target {#Target}
+
+
+*Defined in [fuchsia.developer.bridge/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/target.fidl#36)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>nodename</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TargetAddrInfo'>TargetAddrInfo</a>&gt;[256]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>age_ms</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>rcs_state</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControlState'>RemoteControlState</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>target_type</code></td>
+            <td>
+                <code><a class='link' href='#TargetType'>TargetType</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>target_state</code></td>
+            <td>
+                <code><a class='link' href='#TargetState'>TargetState</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
@@ -164,6 +293,19 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TargetAddrInfo {#TargetAddrInfo}
+*Defined in [fuchsia.developer.bridge/target.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/target.fidl#15)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>ip</code></td>
+            <td>
+                <code><a class='link' href='#TargetIp'>TargetIp</a></code>
             </td>
             <td></td>
         </tr></table>

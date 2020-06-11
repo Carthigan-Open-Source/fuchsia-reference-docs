@@ -8,7 +8,19 @@
 <thead><tr><th>Name</th><th>Description</th></tr></thead>
 <tbody class="list">
 <tr>
+    <td><a href="benchmarkfidl/index">benchmarkfidl</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="bindingstest/index">bindingstest</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="conformance/index">conformance</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.benchmarks/index">fidl.benchmarks</a></td>
     <td></td>
 </tr>
 <tr>
@@ -101,6 +113,22 @@
 </tr>
 <tr>
     <td><a href="fidl.examples.xunion/index">fidl.examples.xunion</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.llcpp.linearized.test/index">fidl.llcpp.linearized.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.llcpp.types.test/index">fidl.llcpp.types.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.rust.test.compilation/index">fidl.rust.test.compilation</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.rust.test.compilation.compose/index">fidl.rust.test.compilation.compose</a></td>
     <td></td>
 </tr>
 <tr>
@@ -284,6 +312,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.dart.benchmark/index">fidl.test.dart.benchmark</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.during/index">fidl.test.during</a></td>
     <td></td>
 </tr>
@@ -308,7 +340,19 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.misc/index">fidl.test.misc</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.test.unionmigration/index">fidl.test.unionmigration</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fidl.types.test/index">fidl.types.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -593,6 +637,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.factory.wlan/index">fuchsia.factory.wlan</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.feedback/index">fuchsia.feedback</a></td>
     <td></td>
 </tr>
@@ -740,6 +788,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.rpmb/index">fuchsia.hardware.rpmb</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.rtc/index">fuchsia.hardware.rtc</a></td>
     <td></td>
 </tr>
@@ -858,10 +910,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.input.inject/index">fuchsia.input.inject</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.input.report/index">fuchsia.input.report</a></td>
     <td></td>
 </tr>
@@ -879,6 +927,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.intl.merge/index">fuchsia.intl.merge</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.intl.test/index">fuchsia.intl.test</a></td>
     <td></td>
 </tr>
 <tr>
@@ -906,34 +958,29 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.ledger/index">fuchsia.ledger</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ledger.cloud/index">fuchsia.ledger.cloud</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ledger.internal/index">fuchsia.ledger.internal</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ledger.syncabletest/index">fuchsia.ledger.syncabletest</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.ledger.testing/index">fuchsia.ledger.testing</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.legacymetrics/index">fuchsia.legacymetrics</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location/index">fuchsia.location</a></td>
+    <td> Types which are useful across multiple location libraries.
+</td>
 </tr>
 <tr>
     <td><a href="fuchsia.location.namedplace/index">fuchsia.location.namedplace</a></td>
     <td> Protocols and types related to named places. Named places include cities,
  countries, regions, etc. This specifically excludes protocols and types
  related to latitude and longitude.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.position/index">fuchsia.location.position</a></td>
+    <td> Protocols and types related to positions.
+</td>
+</tr>
+<tr>
+    <td><a href="fuchsia.location.sensor/index">fuchsia.location.sensor</a></td>
+    <td> Protocols and types related to sensors.
 </td>
 </tr>
 <tr>
@@ -989,6 +1036,10 @@
     <td> A library of protocols for routing media between devices.</td>
 </tr>
 <tr>
+    <td><a href="fuchsia.media.tuning/index">fuchsia.media.tuning</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.mediacodec/index">fuchsia.mediacodec</a></td>
     <td></td>
 </tr>
@@ -1014,10 +1065,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.modular/index">fuchsia.modular</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.modular.auth/index">fuchsia.modular.auth</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1049,6 +1096,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.dhcpv6/index">fuchsia.net.dhcpv6</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.filter/index">fuchsia.net.filter</a></td>
     <td></td>
 </tr>
@@ -1067,6 +1118,10 @@
 <tr>
     <td><a href="fuchsia.net.name/index">fuchsia.net.name</a></td>
     <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.net.neighbor/index">fuchsia.net.neighbor</a></td>
+    <td> # Overview of fuchsia.net.neighbor</td>
 </tr>
 <tr>
     <td><a href="fuchsia.net.oldhttp/index">fuchsia.net.oldhttp</a></td>
@@ -1162,6 +1217,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.power/index">fuchsia.power</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.power.manager/index">fuchsia.power.manager</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1278,6 +1337,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.sysmem2/index">fuchsia.sysmem2</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tee/index">fuchsia.tee</a></td>
     <td></td>
 </tr>
@@ -1326,6 +1389,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.test.pwrbtn/index">fuchsia.test.pwrbtn</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.test.ui/index">fuchsia.test.ui</a></td>
     <td></td>
 </tr>
@@ -1351,6 +1418,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.testing.runner/index">fuchsia.testing.runner</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.testing.sl4f/index">fuchsia.testing.sl4f</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1430,7 +1501,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.ui.pointerflow/index">fuchsia.ui.pointerflow</a></td>
+    <td><a href="fuchsia.ui.pointerinjector/index">fuchsia.ui.pointerinjector</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1499,6 +1570,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.validate.logs/index">fuchsia.validate.logs</a></td>
     <td></td>
 </tr>
 <tr>
@@ -1598,6 +1673,22 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="llcpptest.flexible.test/index">llcpptest.flexible.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="llcpptest.protocol.test/index">llcpptest.protocol.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="llcpptest.transitional.test/index">llcpptest.transitional.test</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="measuretape/index">measuretape</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.appmgr.integration/index">test.appmgr.integration</a></td>
     <td></td>
 </tr>
@@ -1639,6 +1730,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.mixer/index">test.mixer</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.modular.agent/index">test.modular.agent</a></td>
     <td></td>
 </tr>
@@ -1656,6 +1751,10 @@
 </tr>
 <tr>
     <td><a href="test.pkg.eventqueue/index">test.pkg.eventqueue</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.policy/index">test.policy</a></td>
     <td></td>
 </tr>
 <tr>
