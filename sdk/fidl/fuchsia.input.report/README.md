@@ -542,6 +542,33 @@ value is measuring in the world.</p>
 </td>
         </tr></table>
 
+### SensorReportingState {#SensorReportingState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#58)*
+
+<p><code>SensorReportingState</code> determines when a sensor will send reports.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>REPORT_NO_EVENTS</code></td>
+            <td><code>1</code></td>
+            <td><p>No events will be sent from the sensor.</p>
+</td>
+        </tr><tr>
+            <td><code>REPORT_ALL_EVENTS</code></td>
+            <td><code>2</code></td>
+            <td><p>All events will be sent from the sensor. For most sensors, this
+frequency can be set by <code>report_interval</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>REPORT_THRESHOLD_EVENTS</code></td>
+            <td><code>3</code></td>
+            <td><p>Only events that cross a threshold will be reported.</p>
+</td>
+        </tr></table>
+
 ### TouchType {#TouchType}
 Type: <code>uint32</code>
 
@@ -1219,7 +1246,7 @@ These will directly correspond to the values in <code>SensorReport</code>.</p>
 ### SensorFeatureDescriptor {#SensorFeatureDescriptor}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#59)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#70)*
 
 <p>Describes the format of the sensor's feature report. Feature reports can be
 requested from the sensor, or sent to the sensor.</p>
@@ -1237,6 +1264,15 @@ requested from the sensor, or sent to the sensor.</p>
 supports.</p>
 </td>
         </tr><tr>
+            <td>3</td>
+            <td><code>supports_reporting_state</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If this is true then SensorFeatureReport supports setting a
+SensorReportingState.</p>
+</td>
+        </tr><tr>
             <td>2</td>
             <td><code>sensitivity</code></td>
             <td>
@@ -1244,12 +1280,28 @@ supports.</p>
             </td>
             <td><p>Sets the sensitivity for the given <code>SensorType</code>.</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>threshold_high</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+            </td>
+            <td><p>Sets the high threshold values for the given <code>SensorType</code>.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>threshold_low</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SensorAxis'>SensorAxis</a>&gt;[100]</code>
+            </td>
+            <td><p>Sets the low threshold values for the given <code>SensorType</code>.</p>
+</td>
         </tr></table>
 
 ### SensorDescriptor {#SensorDescriptor}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#68)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#86)*
 
 <p>The capabilities of a sensor device.</p>
 
@@ -1275,7 +1327,7 @@ supports.</p>
 ### SensorInputReport {#SensorInputReport}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#74)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#92)*
 
 <p><code>SensorReport</code> gives the values measured by a sensor at a given point in time.</p>
 
@@ -1296,7 +1348,7 @@ the values in <code>SensorDescriptor</code>.</p>
 ### SensorFeatureReport {#SensorFeatureReport}
 
 
-*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#84)*
+*Defined in [fuchsia.input.report/sensor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/sensor.fidl#102)*
 
 <p>A SensorFeatureReport describes the features of a given sensor. If a
 FeatureReport is sent to the Input Device it sets the configuration of the device.
@@ -1315,6 +1367,14 @@ current configuration.</p>
             <td><p>The time between reports sent by the sensor.</p>
 </td>
         </tr><tr>
+            <td>3</td>
+            <td><code>reporting_state</code></td>
+            <td>
+                <code><a class='link' href='#SensorReportingState'>SensorReportingState</a></code>
+            </td>
+            <td><p>This determines when the sensor will send reports.</p>
+</td>
+        </tr><tr>
             <td>2</td>
             <td><code>sensitivity</code></td>
             <td>
@@ -1322,6 +1382,24 @@ current configuration.</p>
             </td>
             <td><p>The sensitivity for various <code>SensorType</code>. This vector must be given in
 the order of the descriptor's <code>sensitivity</code> vector.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>threshold_high</code></td>
+            <td>
+                <code>vector&lt;int64&gt;[100]</code>
+            </td>
+            <td><p>The high thresholds for various <code>SensorType</code>. This vector must be given in
+the order of the descriptor's <code>threshold_high</code> vector.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>threshold_low</code></td>
+            <td>
+                <code>vector&lt;int64&gt;[100]</code>
+            </td>
+            <td><p>The low thresholds for various <code>SensorType</code>. This vector must be given in
+the order of the descriptor's <code>threshold_low</code> vector.</p>
 </td>
         </tr></table>
 
