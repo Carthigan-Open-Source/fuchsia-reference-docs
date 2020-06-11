@@ -204,104 +204,10 @@ may forcibly terminate the application.</p>
 
 
 ## ModuleContext {#ModuleContext}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#12)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#10)*
 
 <p>This interface is exposed to all Module instances in a story. It allows to
 create Link instances and run more Module instances.</p>
-
-### AddModuleToStory {#AddModuleToStory}
-
-<p>Starts a new Module instance and adds it to the story. The Module to
-execute is identified by the contents of [intent] and the Module instance
-is given a [name] in the scope of the starting Module instance. The view
-for the Module is given to the story shell for display.</p>
-<p>Providing a [surface_relation] advises the StoryShell how to layout
-surfaces that the new module creates. If [surface_relation] is null then
-a default relation is used.</p>
-<p>If the method is called again with the same [name] by the same Module
-instance, but with different arguments, the existing Module instance is
-restarted with the changed arguments. If the other arguments don't
-change, just an additional ModuleController connection is made.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>intent</code></td>
-            <td>
-                <code><a class='link' href='#Intent'>Intent</a></code>
-            </td>
-        </tr><tr>
-            <td><code>module_controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ModuleController'>ModuleController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>surface_relation</code></td>
-            <td>
-                <code><a class='link' href='#SurfaceRelation'>SurfaceRelation</a>?</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#StartModuleStatus'>StartModuleStatus</a></code>
-            </td>
-        </tr></table>
-
-### EmbedModule {#EmbedModule}
-
-<p>Like AddModuleToStory(), but passes a [view_token] explicitly to embed
-the view of the requested Module instance in the view of the requesting
-Module instance, instead of relying on the story shell for display. If a
-Module instance with the same [name] and [intent] is already running,
-[view_token] is destroyed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>intent</code></td>
-            <td>
-                <code><a class='link' href='#Intent'>Intent</a></code>
-            </td>
-        </tr><tr>
-            <td><code>module_controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ModuleController'>ModuleController</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>view_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewToken'>ViewToken</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#StartModuleStatus'>StartModuleStatus</a></code>
-            </td>
-        </tr></table>
 
 ### RemoveSelfFromStory {#RemoveSelfFromStory}
 
@@ -317,7 +223,7 @@ in the story the story will be deleted.</p>
 
 
 ## OngoingActivity {#OngoingActivity}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#58)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#20)*
 
 <p>This interface defines the protocol over which a Module can communicate about
 an ongoing activity to the framework. It is provided to Modules via
@@ -2641,29 +2547,10 @@ can wait for a missing Module, but requires the Module's Story exist.</p>
 </td>
         </tr></table>
 
-### StartModuleStatus {#StartModuleStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#50)*
-
-<p>Communicates the status of an Intent to a Module.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NO_MODULES_FOUND</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
 ### OngoingActivityType {#OngoingActivityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#61)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#23)*
 
 
 
