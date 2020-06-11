@@ -522,6 +522,98 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
+## Light {#Light}
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#78)*
+
+
+### WatchLightGroups {#WatchLightGroups}
+
+<p>Fetches information on the controllable light groups on the device.
+Returns immediately on first call; subsequent calls return when the
+value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>groups</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LightGroup'>LightGroup</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### WatchLightGroup {#WatchLightGroup}
+
+<p>Fetches information on an individual light group on the device with the
+given name. Returns immediately on first call; subsequent calls return
+when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>group</code></td>
+            <td>
+                <code><a class='link' href='#LightGroup'>LightGroup</a></code>
+            </td>
+        </tr></table>
+
+### SetLightGroupValues {#SetLightGroupValues}
+
+<p>Sets the values for the lights in the group with the given name.</p>
+<p>If the provided value does not match the light group's type, this
+call will fail.</p>
+<p>The requested changes may not take immediate effect if
+the light is forced to a certain state by the device's hardware. This
+call will still succeed, but the light's value may not change.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+        </tr><tr>
+            <td><code>state</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LightState'>LightState</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Light_SetLightGroupValues_Result'>Light_SetLightGroupValues_Result</a></code>
+            </td>
+        </tr></table>
+
 ## NightMode {#NightMode}
 *Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#18)*
 
@@ -964,6 +1056,15 @@ not perform any system operation.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Light_SetLightGroupValues_Response {#Light_SetLightGroupValues_Response}
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### NightMode_Set_Response {#NightMode_Set_Response}
 *Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#28)*
 
@@ -1237,6 +1338,63 @@ maximum number that the hour indicator will ever show.</p>
             <td><code>H24</code></td>
             <td><code>4</code></td>
             <td><p>24-hour clock, 24:10 after midnight.</p>
+</td>
+        </tr></table>
+
+### LightType {#LightType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#12)*
+
+<p>Enum describing the possible types of values for controlling a light.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>BRIGHTNESS</code></td>
+            <td><code>1</code></td>
+            <td><p>This type of light supports setting brightness to a uint8_t value.</p>
+</td>
+        </tr><tr>
+            <td><code>RGB</code></td>
+            <td><code>2</code></td>
+            <td><p>This type of light supports setting an RGB value.</p>
+</td>
+        </tr><tr>
+            <td><code>SIMPLE</code></td>
+            <td><code>3</code></td>
+            <td><p>Light can only be turned on or off.</p>
+</td>
+        </tr></table>
+
+### LightError {#LightError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#62)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FAILED</code></td>
+            <td><code>1</code></td>
+            <td><p>Call failed for unspecified reasons.</p>
+</td>
+        </tr><tr>
+            <td><code>UNSUPPORTED</code></td>
+            <td><code>2</code></td>
+            <td><p>Call not supported, this setting may not be present on this .</p>
+</td>
+        </tr><tr>
+            <td><code>INVALID_NAME</code></td>
+            <td><code>3</code></td>
+            <td><p>An invalid/unknown light group name was provided.</p>
+</td>
+        </tr><tr>
+            <td><code>INVALID_VALUE</code></td>
+            <td><code>4</code></td>
+            <td><p>An invalid LightValue was provided that did not match the light group's
+LightType.</p>
 </td>
         </tr></table>
 
@@ -1813,6 +1971,74 @@ turns the microphone off.</p>
 </td>
         </tr></table>
 
+### LightState {#LightState}
+
+
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#24)*
+
+<p>State of a given light.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#LightValue'>LightValue</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LightGroup {#LightGroup}
+
+
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#44)*
+
+<p>Information about a controllable light group. A group may have one or more
+lights.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>Identifier for this light group, clients should pass this back into the
+service to set the group's light values.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the light group is enabled and changes will be visible to the
+user. False if the light group is forced off by hardware. If the light
+group is disabled, its value can still be set, but the change may not be
+visible until the light group is back on.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#LightType'>LightType</a></code>
+            </td>
+            <td><p>Defines the acceptable value type for controlling this light group.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>lights</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LightState'>LightState</a>&gt;</code>
+            </td>
+            <td><p>States of the lights in this group.</p>
+</td>
+        </tr></table>
+
 ### NightModeSettings {#NightModeSettings}
 
 
@@ -2106,6 +2332,56 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
+### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Light_SetLightGroupValues_Response'>Light_SetLightGroupValues_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LightError'>LightError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LightValue {#LightValue}
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#30)*
+
+<p>Value of a light. Only one of the three values in the union will be present,
+depending on the light's LightType.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>on</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Lights with LightType.SIMPLE will have this value.</p>
+</td>
+        </tr><tr>
+            <td><code>brightness</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Lights with LightType.BRIGHTNESS will have this value, an integer from 0
+to 255, where 0 means the light is off.</p>
+</td>
+        </tr><tr>
+            <td><code>color</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
+            </td>
+            <td><p>Lights with LightType.RGB will have this value.</p>
+</td>
+        </tr></table>
+
 ### NightMode_Set_Result {#NightMode_Set_Result}
 *Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#28)*
 
@@ -2259,6 +2535,20 @@ Type: <code>uint32</code>
         </tr></table>
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LIGHT_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#9">MAX_LIGHT_NAME_LENGTH</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    
+</table>
 
 
 

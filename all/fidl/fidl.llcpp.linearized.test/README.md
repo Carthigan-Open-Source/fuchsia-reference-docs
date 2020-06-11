@@ -16,7 +16,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>x</code></td>
             <td>
-                <code>int32</code>
+                <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
