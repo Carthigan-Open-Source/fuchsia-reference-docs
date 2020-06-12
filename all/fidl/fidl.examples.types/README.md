@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## this_is_a_protocol {#this_is_a_protocol}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#20)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#22)*
 
 
 ### Copy {#Copy}
@@ -43,7 +43,7 @@
 ## **STRUCTS**
 
 ### this_is_a_struct {#this_is_a_struct}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#7)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#9)*
 
 
 
@@ -59,7 +59,7 @@
 </table>
 
 ### protocols_and_requests {#protocols_and_requests}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#24)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#26)*
 
 
 
@@ -96,7 +96,7 @@
 </table>
 
 ### primitive_types {#primitive_types}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#31)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#33)*
 
 
 
@@ -182,7 +182,7 @@
 </table>
 
 ### default_values {#default_values}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#45)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#47)*
 
 
 
@@ -282,7 +282,7 @@
 </table>
 
 ### arrays {#arrays}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#63)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#65)*
 
 
 
@@ -543,7 +543,7 @@
 </table>
 
 ### vectors {#vectors}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#106)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#108)*
 
 
 
@@ -1392,7 +1392,7 @@
 </table>
 
 ### handles {#handles}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#239)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#241)*
 
 
 
@@ -1667,7 +1667,7 @@
 </table>
 
 ### strings {#strings}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#283)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#285)*
 
 
 
@@ -1718,7 +1718,7 @@
 </table>
 
 ### structs {#structs}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#350)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#352)*
 
 
 
@@ -1741,7 +1741,7 @@
 </table>
 
 ### unions {#unions}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#355)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#357)*
 
 
 
@@ -1764,7 +1764,7 @@
 </table>
 
 ### xunions {#xunions}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#360)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#362)*
 
 
 
@@ -1787,7 +1787,7 @@
 </table>
 
 ### protocols {#protocols}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#365)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#367)*
 
 
 
@@ -1810,7 +1810,7 @@
 </table>
 
 ### requests {#requests}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#370)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#372)*
 
 
 
@@ -1839,7 +1839,7 @@
 ### default_enum {#default_enum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#292)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#294)*
 
 
 
@@ -1853,7 +1853,7 @@ Type: <code>uint32</code>
 ### i8_enum {#i8_enum}
 Type: <code>int8</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#296)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#298)*
 
 
 
@@ -1867,7 +1867,7 @@ Type: <code>int8</code>
 ### i16_enum {#i16_enum}
 Type: <code>int16</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#300)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#302)*
 
 
 
@@ -1881,7 +1881,7 @@ Type: <code>int16</code>
 ### i32_enum {#i32_enum}
 Type: <code>int32</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#304)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#306)*
 
 
 
@@ -1895,7 +1895,7 @@ Type: <code>int32</code>
 ### i64_enum {#i64_enum}
 Type: <code>int64</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#308)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#310)*
 
 
 
@@ -1909,7 +1909,7 @@ Type: <code>int64</code>
 ### u8_enum {#u8_enum}
 Type: <code>uint8</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#312)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#314)*
 
 
 
@@ -1923,7 +1923,7 @@ Type: <code>uint8</code>
 ### u16_enum {#u16_enum}
 Type: <code>uint16</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#316)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#318)*
 
 
 
@@ -1937,7 +1937,7 @@ Type: <code>uint16</code>
 ### u32_enum {#u32_enum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#320)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#322)*
 
 
 
@@ -1951,7 +1951,7 @@ Type: <code>uint32</code>
 ### u64_enum {#u64_enum}
 Type: <code>uint64</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#324)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#326)*
 
 
 
@@ -1969,7 +1969,7 @@ Type: <code>uint64</code>
 ## **UNIONS**
 
 ### this_is_a_union {#this_is_a_union}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#11)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#13)*
 
 
 <table>
@@ -1982,7 +1982,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### this_is_a_xunion {#this_is_a_xunion}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#15)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#17)*
 
 
 <table>
@@ -2073,7 +2073,7 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="arrays_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#61">arrays_size</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#63">arrays_size</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2081,7 +2081,7 @@ Type: <code>uint64</code>
             <td></td>
         </tr>
     <tr id="vectors_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#104">vectors_size</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#106">vectors_size</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2089,7 +2089,7 @@ Type: <code>uint64</code>
             <td></td>
         </tr>
     <tr id="strings_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#281">strings_size</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#283">strings_size</a></td>
             <td>
                     <code>32</code>
                 </td>

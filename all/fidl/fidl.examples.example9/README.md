@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#17)*
+*Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#19)*
 
 
 ### Echo32 {#Echo32}
@@ -158,7 +158,7 @@
 ## **STRUCTS**
 
 ### EchoMore {#EchoMore}
-*Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#12)*
+*Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#14)*
 
 
 
@@ -187,7 +187,7 @@
 ### EchoMe {#EchoMe}
 Type: <code>uint32</code>
 
-*Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#7)*
+*Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#9)*
 
 
 

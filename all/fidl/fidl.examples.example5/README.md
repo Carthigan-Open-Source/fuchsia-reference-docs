@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Thing {#Thing}
-*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#32)*
+*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#34)*
 
 
 ### one_function {#one_function}
@@ -107,7 +107,7 @@
 ## **STRUCTS**
 
 ### Point {#Point}
-*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#7)*
+*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#9)*
 
 
 
@@ -129,7 +129,7 @@
 ### Enum {#Enum}
 Type: <code>uint32</code>
 
-*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#17)*
+*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#19)*
 
 
 
@@ -143,7 +143,7 @@ Type: <code>uint32</code>
 ### Enum2 {#Enum2}
 Type: <code>uint64</code>
 
-*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#21)*
+*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#23)*
 
 
 
@@ -161,7 +161,7 @@ Type: <code>uint64</code>
 ### Enum23 {#Enum23}
 Type: <code>int32</code>
 
-*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#26)*
+*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#28)*
 
 
 
@@ -183,7 +183,7 @@ Type: <code>int32</code>
 ## **UNIONS**
 
 ### NotAPoint {#NotAPoint}
-*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#11)*
+*Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#13)*
 
 
 <table>

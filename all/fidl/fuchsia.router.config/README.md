@@ -2060,14 +2060,14 @@ value in the database, otherwise the change will be rejected.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>from</code></td>
             <td>
-                <code><a class='link' href='#port'>port</a></code>
+                <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>to</code></td>
             <td>
-                <code><a class='link' href='#port'>port</a></code>
+                <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2161,7 +2161,7 @@ the incoming ports, to the target address and port. Target address must be on on
         </tr><tr>
             <td><code>target_port</code></td>
             <td>
-                <code><a class='link' href='#port'>port</a></code>
+                <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2225,7 +2225,7 @@ port on the target device.</p>
         </tr><tr>
             <td><code>trigger_port</code></td>
             <td>
-                <code><a class='link' href='#port'>port</a></code>
+                <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2576,7 +2576,7 @@ Type: <code>uint32</code>
 ### AclAction {#AclAction}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#118)*
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#117)*
 
 
 
@@ -2601,7 +2601,7 @@ Type: <code>uint32</code>
 ### AclType {#AclType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#127)*
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#126)*
 
 
 
@@ -3287,7 +3287,7 @@ a not specified selector represents a match all.</p>
 ### SystemAcl {#SystemAcl}
 
 
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#135)*
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#134)*
 
 <p>SystemAcl describes an ACL installed at startup.</p>
 
@@ -3312,14 +3312,14 @@ a not specified selector represents a match all.</p>
             <td>3</td>
             <td><code>ingress_port</code></td>
             <td>
-                <code><a class='link' href='#port'>port</a></code>
+                <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>4</td>
             <td><code>egress_port</code></td>
             <td>
-                <code><a class='link' href='#port'>port</a></code>
+                <code><a class='link' href='#port_number'>port_number</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -3754,8 +3754,8 @@ Type: <code>uint8</code>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="port">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#9">port</a></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="port_number">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#9">port_number</a></td>
             <td>
                 <code>uint16</code></td>
             <td></td>

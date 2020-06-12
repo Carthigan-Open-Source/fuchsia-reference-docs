@@ -14,7 +14,7 @@
 ### t {#t}
 
 
-*Defined in [fidl.examples.xunion/xunion.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/xunion.test.fidl#7)*
+*Defined in [fidl.examples.xunion/xunion.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/xunion.test.fidl#9)*
 
 
 
@@ -34,7 +34,7 @@
 ## **UNIONS**
 
 ### xu {#xu}
-*Defined in [fidl.examples.xunion/xunion.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/xunion.test.fidl#11)*
+*Defined in [fidl.examples.xunion/xunion.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/xunion.test.fidl#13)*
 
 
 <table>
