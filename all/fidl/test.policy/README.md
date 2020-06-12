@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ProtectedOperations {#ProtectedOperations}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/policy.test.fidl#10)*
+*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#10)*
 
 
 ### AmbientReplaceAsExecutable {#AmbientReplaceAsExecutable}
@@ -33,12 +33,31 @@
             </td>
         </tr></table>
 
+## ExitController {#ExitController}
+*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl#8)*
+
+
+### Exit {#Exit}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>code</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
 
 ### ProtectedOperations_AmbientReplaceAsExecutable_Response {#ProtectedOperations_AmbientReplaceAsExecutable_Response}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/policy.test.fidl#13)*
+*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#13)*
 
 
 
@@ -62,7 +81,7 @@
 ## **UNIONS**
 
 ### ProtectedOperations_AmbientReplaceAsExecutable_Result {#ProtectedOperations_AmbientReplaceAsExecutable_Result}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/policy.test.fidl#13)*
+*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#13)*
 
 
 <table>
