@@ -922,6 +922,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.intl.l10n/index">fuchsia.intl.l10n</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.intl.merge/index">fuchsia.intl.merge</a></td>
     <td></td>
 </tr>

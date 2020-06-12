@@ -1,0 +1,183 @@
+[TOC]
+
+# fuchsia.intl.l10n
+
+
+
+
+
+
+## **ENUMS**
+
+### MessageIds {#MessageIds}
+Type: <code>uint64</code>
+
+*Defined in [fuchsia.intl.l10n/strings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/ui/a11y/lib/screen_reader/i18n/strings.fidl#5)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>CELL_SUMMARY</code></td>
+            <td><code>12824267356227381055</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CHARACTER_GRANULARITY</code></td>
+            <td><code>866598603706046965</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DOUBLE_TAP_HINT</code></td>
+            <td><code>3608876214477187000</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ELEMENT_CHECKED</code></td>
+            <td><code>4407015760426571898</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ELEMENT_COLLAPSED</code></td>
+            <td><code>3158775243395126763</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ELEMENT_DISABLED</code></td>
+            <td><code>854045246548486286</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ELEMENT_EXPANDED</code></td>
+            <td><code>18425595871449609270</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ELEMENT_NOT_CHECKED</code></td>
+            <td><code>14964689440003999475</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ELEMENT_PARTIALLY_CHECKED</code></td>
+            <td><code>4517769212030260780</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FIRST_ELEMENT</code></td>
+            <td><code>15744285294974769601</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_LEVEL_1</code></td>
+            <td><code>17907679546340800226</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_LEVEL_2</code></td>
+            <td><code>15178047417467671047</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_LEVEL_3</code></td>
+            <td><code>3279718945895846793</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_LEVEL_4</code></td>
+            <td><code>16556854376279707680</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_LEVEL_5</code></td>
+            <td><code>7623888329962757396</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_LEVEL_6</code></td>
+            <td><code>10114092835459185125</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LAST_ELEMENT</code></td>
+            <td><code>15462233321486396117</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LINE_GRANULARITY</code></td>
+            <td><code>9364154493234389860</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LIST_ITEMS</code></td>
+            <td><code>8421425324792992835</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NO_FOCUS_ALERT</code></td>
+            <td><code>8961678669421205299</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RADIO_BUTTON_SELECTED</code></td>
+            <td><code>11080328150860492158</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RADIO_BUTTON_UNSELECTED</code></td>
+            <td><code>644763592936455785</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_BUTTON</code></td>
+            <td><code>9740488485683182780</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_CHECKBOX</code></td>
+            <td><code>10543593690005939810</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_COMBOBOX</code></td>
+            <td><code>1786060717433437522</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_HEADER</code></td>
+            <td><code>9495292885487086915</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_IMAGE</code></td>
+            <td><code>6796291072081268743</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_LINK</code></td>
+            <td><code>1393145295133901744</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_LIST</code></td>
+            <td><code>10521860451819919382</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_LIST_ITEM</code></td>
+            <td><code>6166452358072177918</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_ORDERED_LIST</code></td>
+            <td><code>866193177992360149</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_PROGRESSBAR</code></td>
+            <td><code>7083848670149864378</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_RADIOBUTTON</code></td>
+            <td><code>5953026001641679141</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_SLIDER</code></td>
+            <td><code>17559388875724718908</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_TAB</code></td>
+            <td><code>10975700520109543250</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROLE_TABLE</code></td>
+            <td><code>14229885271868736074</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>TABLE_SUMMARY</code></td>
+            <td><code>9912955589901840682</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WORD_GRANULARITY</code></td>
+            <td><code>5156521616690347125</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+
+
+

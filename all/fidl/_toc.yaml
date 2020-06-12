@@ -453,6 +453,8 @@ toc:
     path: /reference/fidl/fuchsia.inspect.deprecated
   - title: fuchsia.intl
     path: /reference/fidl/fuchsia.intl
+  - title: fuchsia.intl.l10n
+    path: /reference/fidl/fuchsia.intl.l10n
   - title: fuchsia.intl.merge
     path: /reference/fidl/fuchsia.intl.merge
   - title: fuchsia.intl.test
