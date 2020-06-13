@@ -208,7 +208,7 @@ Type: <code>uint32</code>
         </tr><tr id="ticks">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#26">ticks</a></td>
             <td>
-                <code>uint64</code></td>
+                <code>int64</code></td>
             <td></td>
         </tr><tr id="koid">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#29">koid</a></td>
