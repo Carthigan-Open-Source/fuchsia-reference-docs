@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Gpio {#Gpio}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#9)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#17)*
 
 
 ### ConfigIn {#ConfigIn}
@@ -19,7 +19,7 @@
     <tr>
             <td><code>flags</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#GpioFlags'>GpioFlags</a></code>
             </td>
         </tr></table>
 
@@ -109,7 +109,7 @@
 ## **STRUCTS**
 
 ### Gpio_ConfigIn_Response {#Gpio_ConfigIn_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#11)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#19)*
 
 
 
@@ -118,7 +118,7 @@
 </table>
 
 ### Gpio_ConfigOut_Response {#Gpio_ConfigOut_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#14)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#22)*
 
 
 
@@ -127,7 +127,7 @@
 </table>
 
 ### Gpio_Read_Response {#Gpio_Read_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#17)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#25)*
 
 
 
@@ -143,7 +143,7 @@
 </table>
 
 ### Gpio_Write_Response {#Gpio_Write_Response}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#20)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#28)*
 
 
 
@@ -153,6 +153,35 @@
 
 
 
+## **ENUMS**
+
+### GpioFlags {#GpioFlags}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#10)*
+
+<p>Flags for <code>ConfigIn</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>PULL_DOWN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>PULL_UP</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NO_PULL</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>PULL_MASK</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -160,7 +189,7 @@
 ## **UNIONS**
 
 ### Gpio_ConfigIn_Result {#Gpio_ConfigIn_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#11)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#19)*
 
 
 <table>
@@ -179,7 +208,7 @@
         </tr></table>
 
 ### Gpio_ConfigOut_Result {#Gpio_ConfigOut_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#14)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#22)*
 
 
 <table>
@@ -198,7 +227,7 @@
         </tr></table>
 
 ### Gpio_Read_Result {#Gpio_Read_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#17)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#25)*
 
 
 <table>
@@ -217,7 +246,7 @@
         </tr></table>
 
 ### Gpio_Write_Result {#Gpio_Write_Result}
-*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#20)*
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#28)*
 
 
 <table>
