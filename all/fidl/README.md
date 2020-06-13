@@ -1393,6 +1393,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.test.shutdownshim/index">fuchsia.test.shutdownshim</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.test.ui/index">fuchsia.test.ui</a></td>
     <td></td>
 </tr>
