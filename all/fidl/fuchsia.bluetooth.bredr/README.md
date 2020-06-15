@@ -202,6 +202,225 @@ or an error code if the channel could not be connected.</p>
             </td>
         </tr></table>
 
+## PeerObserver {#PeerObserver}
+*Defined in [fuchsia.bluetooth.bredr/profile_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile_test.fidl#13)*
+
+<p><code>PeerObserver</code> provides the integration test client with a way to validate the
+behavior of a peer in the piconet.
+Dropping <code>PeerObserver</code> will stop any subsequent updates for the peer.</p>
+
+### ServiceFound {#ServiceFound}
+
+<p>The peer discovered the services of another peer in the piconet.</p>
+<ul>
+<li>request <code>peer_id</code> The peer the service was found on.</li>
+<li>request <code>protocol</code> Includes the ProtocolDescriptorList in the service record.</li>
+<li>request <code>attributes</code> Contains all attributes requested from the search that
+are present on the peer record.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#ProtocolDescriptorList'>ProtocolDescriptorList</a></code>
+            </td>
+        </tr><tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Attribute'>Attribute</a>&gt;[512]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### PeerConnected {#PeerConnected}
+
+<p>Called when a peer has connected to a service.</p>
+<ul>
+<li>request <code>peer_id</code> The peer that connected to the service.</li>
+<li>request <code>protocol</code> Contains the protocol list of the connection.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#ProtocolDescriptorList'>ProtocolDescriptorList</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### ComponentTerminated {#ComponentTerminated}
+
+<p>Called when a component, launched by <code>MockPeer.LaunchProfile</code>, has terminated
+for any reason. <code>ComponentTerminated</code> does not provide information regarding
+why a component has terminated and should not be used for debugging.</p>
+<ul>
+<li>request <code>component_url</code> URL of the component that has terminated.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## MockPeer {#MockPeer}
+*Defined in [fuchsia.bluetooth.bredr/profile_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile_test.fidl#41)*
+
+<p><code>MockPeer</code> provides an interface for managing the lifetime of a mock peer in the piconet.
+Dropping <code>MockPeer</code> will unregister the peer from the Profile Test Server database.</p>
+<ul>
+<li>Any launched components associated with the mock peer will be terminated.</li>
+<li>Any actively connected <code>ProfileProxy</code> will be disconnected and dropped.</li>
+</ul>
+
+### ConnectProxy {#ConnectProxy}
+
+<p>Connect a channel to the <a class='link' href='#fuchsia.bluetooth.bredr.Profile'>fuchsia.bluetooth.bredr.Profile</a> protocol for
+manipulation of the mock peer.</p>
+<p>It is valid to connect multiple proxies to a <code>MockPeer</code>.</p>
+<p>This parallels the current behavior of the bluetooth profile components.
+Specifically, profiles internally use the <a class='link' href='#fuchsia.bluetooth.bredr.Profile'>fuchsia.bluetooth.bredr.Profile</a>
+service to register, search, and connect services. <code>ConnectProxy</code> provides a way
+for the test client to do the same for a given mock peer.</p>
+<p>If the <code>interface</code> is not connectable, it will be dropped with an epitaph
+signaling the failure.</p>
+<ul>
+<li>request <code>interface</code> Interface to drive mock peer behavior.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>interface</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Profile'>Profile</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### LaunchProfile {#LaunchProfile}
+
+<p>Launch a profile specified by the component url.</p>
+<ul>
+<li>request <code>component_url</code> URL of the component to be launched. The provided URL should
+be a Bluetooth Profile component.</li>
+</ul>
+<ul>
+<li>response 'launched' Signal indicating whether component launching was successful or not.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>launched</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+## ProfileTest {#ProfileTest}
+*Defined in [fuchsia.bluetooth.bredr/profile_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile_test.fidl#72)*
+
+<p>The <code>ProfileTest</code> interface should be used to validate behavior of Bluetooth Profiles
+that use the <a class='link' href='#fuchsia.bluetooth.bredr.Profile'>fuchsia.bluetooth.bredr.Profile</a> service.</p>
+<p>The ProfileTest interface is used to create and manage fake peers.
+A mock piconet is created in which registered peers can discover and interact with
+each other.</p>
+
+### RegisterPeer {#RegisterPeer}
+
+<p>Creates a new fake peer in the Profile Test Server database. An empty response is
+sent to indicate when registration is complete.</p>
+<p>Use the provided <a class='link' href='#PeerObserver'>PeerObserver</a> interface to observe behavior of the registered peer.
+Dropping the <code>observer</code> will cease the updates from the server for the associated peer.</p>
+<p>If registration is unsuccessful, the <code>peer</code> and <code>observer</code> will be closed.</p>
+<ul>
+<li>request <code>peer_id</code> Identifier for the created peer.</li>
+<li>request <code>peer</code> Handle that can be used to drive peer behavior using the
+<a class='link' href='#fuchsia.blueooth.bredr.MockPeer'>fuchsia.blueooth.bredr.MockPeer</a> interface.</li>
+<li>request <code>observer</code> Relay for communicating updates from the mock peer.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>peer</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#MockPeer'>MockPeer</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>observer</code></td>
+            <td>
+                <code><a class='link' href='#PeerObserver'>PeerObserver</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
