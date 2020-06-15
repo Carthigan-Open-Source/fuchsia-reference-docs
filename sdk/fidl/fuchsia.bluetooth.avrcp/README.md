@@ -134,7 +134,9 @@ Returns the actual volume set locally by the handler.</p>
 
 <p>Returns latest volume of the handler to the AVRCP service. This function should return
 immediately on the first call and if the volume has changed since the last call to this
-function, otherwise it should only return when the volume has been changed.</p>
+function, otherwise it should only return when the volume has been changed.
+Multiple outstanding <code>OnVolumeChanged</code> requests can be made - all outstanding calls will
+return when the volume has been changed.</p>
 
 #### Request
 <table>
@@ -173,7 +175,7 @@ function, otherwise it should only return when the volume has been changed.</p>
         </tr></table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#50)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#53)*
 
 <p>Client wrapper for local controller (CT) -&gt; remote target (TG) AVCTP connections between devices.
 A client is high level construct and does not represent a connection with a device.
@@ -768,7 +770,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_GetPlayerApplicationSettings_Response {#Controller_GetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#55)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#58)*
 
 
 
@@ -784,7 +786,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SetPlayerApplicationSettings_Response {#Controller_SetPlayerApplicationSettings_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#64)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#67)*
 
 
 
@@ -800,7 +802,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_GetMediaAttributes_Response {#Controller_GetMediaAttributes_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#69)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#72)*
 
 
 
@@ -816,7 +818,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_GetPlayStatus_Response {#Controller_GetPlayStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#72)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#75)*
 
 
 
@@ -832,7 +834,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SetAbsoluteVolume_Response {#Controller_SetAbsoluteVolume_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#77)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#80)*
 
 
 
@@ -848,7 +850,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_InformBatteryStatus_Response {#Controller_InformBatteryStatus_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#80)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#83)*
 
 
 
@@ -857,7 +859,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SetAddressedPlayer_Response {#Controller_SetAddressedPlayer_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#107)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#110)*
 
 
 
@@ -866,7 +868,7 @@ with <code>event_id</code> has changed from the <code>current</code> Notificatio
 </table>
 
 ### Controller_SendCommand_Response {#Controller_SendCommand_Response}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#110)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#113)*
 
 
 
@@ -2136,7 +2138,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_GetPlayerApplicationSettings_Result {#Controller_GetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#55)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#58)*
 
 
 <table>
@@ -2155,7 +2157,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_SetPlayerApplicationSettings_Result {#Controller_SetPlayerApplicationSettings_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#64)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#67)*
 
 
 <table>
@@ -2174,7 +2176,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_GetMediaAttributes_Result {#Controller_GetMediaAttributes_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#69)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#72)*
 
 
 <table>
@@ -2193,7 +2195,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_GetPlayStatus_Result {#Controller_GetPlayStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#72)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#75)*
 
 
 <table>
@@ -2212,7 +2214,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_SetAbsoluteVolume_Result {#Controller_SetAbsoluteVolume_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#77)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#80)*
 
 
 <table>
@@ -2231,7 +2233,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_InformBatteryStatus_Result {#Controller_InformBatteryStatus_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#80)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#83)*
 
 
 <table>
@@ -2250,7 +2252,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_SetAddressedPlayer_Result {#Controller_SetAddressedPlayer_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#107)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#110)*
 
 
 <table>
@@ -2269,7 +2271,7 @@ Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
         </tr></table>
 
 ### Controller_SendCommand_Result {#Controller_SendCommand_Result}
-*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#110)*
+*Defined in [fuchsia.bluetooth.avrcp/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/controller.fidl#113)*
 
 
 <table>
