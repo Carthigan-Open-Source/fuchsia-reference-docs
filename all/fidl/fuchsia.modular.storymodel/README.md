@@ -11,6 +11,28 @@
 
 ## **TABLES**
 
+### ModuleModel {#ModuleModel}
+
+
+*Defined in [fuchsia.modular.storymodel/story_model.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.storymodel/story_model.fidl#37)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The name of the module, set by the client that requested creation
+of the module. The name uniquely identifies this module within
+the story.</p>
+<p>Always set. Immutable.</p>
+</td>
+        </tr></table>
+
 ### StoryModel {#StoryModel}
 
 
@@ -63,28 +85,6 @@ in the StoryShell.</p>
 </td>
         </tr></table>
 
-### ModuleModel {#ModuleModel}
-
-
-*Defined in [fuchsia.modular.storymodel/story_model.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.storymodel/story_model.fidl#37)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>The name of the module, set by the client that requested creation
-of the module. The name uniquely identifies this module within
-the story.</p>
-<p>Always set. Immutable.</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
@@ -123,15 +123,7 @@ that process. Clients will typically construct these indirectly using convenienc
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_STORY_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.storymodel/constants.fidl#7">MAX_STORY_NAME_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_MODULES_PER_STORY">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MODULES_PER_STORY">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.storymodel/constants.fidl#9">MAX_MODULES_PER_STORY</a></td>
             <td>
                     <code>128</code>
@@ -141,6 +133,14 @@ that process. Clients will typically construct these indirectly using convenienc
         </tr>
     <tr id="MAX_MODULE_NAME_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.storymodel/constants.fidl#10">MAX_MODULE_NAME_LENGTH</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_STORY_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.storymodel/constants.fidl#7">MAX_STORY_NAME_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>

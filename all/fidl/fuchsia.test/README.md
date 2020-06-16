@@ -5,6 +5,31 @@
 
 ## **PROTOCOLS**
 
+## CaseIterator {#CaseIterator}
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#78)*
+
+<p>Iterator for listing available test cases.</p>
+
+### GetNext {#GetNext}
+
+<p>Returns the next batch of test cases.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>cases</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Case'>Case</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ## CaseListener {#CaseListener}
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#62)*
 
@@ -32,6 +57,17 @@ available.</p>
 
 <p>Listens to updates from test runs.</p>
 
+### OnFinished {#OnFinished}
+
+<p>Indicates that the last test case that started has finished, and no more test cases will start.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### OnTestCaseStarted {#OnTestCaseStarted}
 
 <p>Indicates that an individual test invocation has started execution.</p>
@@ -57,42 +93,6 @@ available.</p>
         </tr></table>
 
 
-
-### OnFinished {#OnFinished}
-
-<p>Indicates that the last test case that started has finished, and no more test cases will start.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#78)*
-
-<p>Iterator for listing available test cases.</p>
-
-### GetNext {#GetNext}
-
-<p>Returns the next batch of test cases.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cases</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Case'>Case</a>&gt;</code>
-            </td>
-        </tr></table>
 
 ## Suite {#Suite}
 *Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#84)*
@@ -238,18 +238,6 @@ This field is not used by Suite protocol.</p>
 </td>
         </tr></table>
 
-### RunOptions {#RunOptions}
-
-
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#52)*
-
-<p>Optional additional instructions for running test cases.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
 ### Result {#Result}
 
 
@@ -269,6 +257,18 @@ This field is not used by Suite protocol.</p>
             <td><p>This member is required.</p>
 </td>
         </tr></table>
+
+### RunOptions {#RunOptions}
+
+
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#52)*
+
+<p>Optional additional instructions for running test cases.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
 
 
 

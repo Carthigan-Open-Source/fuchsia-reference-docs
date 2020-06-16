@@ -397,48 +397,6 @@
 
 
 
-## CO_AWAIT {#CO_AWAIT}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#119)*
-
-
-### JustOneMethod {#JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## CO_RETURN {#CO_RETURN}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#123)*
-
-
-### JustOneMethod {#JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## CO_YIELD {#CO_YIELD}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#127)*
-
-
-### JustOneMethod {#JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## CODING_TRAITS {#CODING_TRAITS}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#131)*
 
@@ -495,8 +453,8 @@
 
 
 
-## CONST_CAST {#CONST_CAST}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#147)*
+## CONSTEXPR {#CONSTEXPR}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#151)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -509,8 +467,8 @@
 
 
 
-## CONSTEXPR {#CONSTEXPR}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#151)*
+## CONST_CAST {#CONST_CAST}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#147)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -553,6 +511,48 @@
 
 ## COVARIANT {#COVARIANT}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#163)*
+
+
+### JustOneMethod {#JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## CO_AWAIT {#CO_AWAIT}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#119)*
+
+
+### JustOneMethod {#JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## CO_RETURN {#CO_RETURN}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#123)*
+
+
+### JustOneMethod {#JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## CO_YIELD {#CO_YIELD}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#127)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -733,6 +733,20 @@
 
 
 
+## EMPTY {#EMPTY}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#227)*
+
+
+### JustOneMethod {#JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## ENCODER {#ENCODER}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#215)*
 
@@ -763,20 +777,6 @@
 
 ## ENUM {#ENUM}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#223)*
-
-
-### JustOneMethod {#JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## EMPTY {#EMPTY}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#227)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -1111,8 +1111,8 @@
 
 
 
-## HAS_INVALID_TAG {#HAS_INVALID_TAG}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#323)*
+## HASH_CODE {#HASH_CODE}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#327)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -1125,8 +1125,8 @@
 
 
 
-## HASH_CODE {#HASH_CODE}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#327)*
+## HAS_INVALID_TAG {#HAS_INVALID_TAG}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#323)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -1601,20 +1601,6 @@
 
 
 
-## NO_SUCH_METHOD {#NO_SUCH_METHOD}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#463)*
-
-
-### JustOneMethod {#JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## NOEXCEPT {#NOEXCEPT}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#467)*
 
@@ -1659,6 +1645,20 @@
 
 ## NOT_EQ {#NOT_EQ}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#479)*
+
+
+### JustOneMethod {#JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## NO_SUCH_METHOD {#NO_SUCH_METHOD}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#463)*
 
 
 ### JustOneMethod {#JustOneMethod}
@@ -2749,6 +2749,20 @@
 
 
 
+## VALUES_MAP {#VALUES_MAP}
+*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#799)*
+
+
+### JustOneMethod {#JustOneMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## VALUE_OF {#VALUE_OF}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#791)*
 
@@ -2765,20 +2779,6 @@
 
 ## VALUE_UNION {#VALUE_UNION}
 *Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#795)*
-
-
-### JustOneMethod {#JustOneMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## VALUES_MAP {#VALUES_MAP}
-*Defined in [fidl.test.dangerous.protocol.names.upper/fidl.test.dangerous.protocol.names.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.protocol.names.upper.test.fidl#799)*
 
 
 ### JustOneMethod {#JustOneMethod}

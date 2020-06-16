@@ -5,236 +5,10 @@
 
 ## **PROTOCOLS**
 
-## VolumeManager {#VolumeManager}
-*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#50)*
-
-<p>VolumeManager controls a collection of Volumes.</p>
-
-### AllocatePartition {#AllocatePartition}
-
-<p>Allocates a virtual partition with the requested features.</p>
-<p><code>slice_count</code> is the number of slices initially allocated to the partition, at
-offset zero. The number of slices allocated to a new partition must be at least one.
-<code>type</code> and <code>value</code> indicate type and instance GUIDs for the partition, respectively.
-<code>name</code> indicates the name of the new partition.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>slice_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
-            </td>
-        </tr><tr>
-            <td><code>instance</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### Query {#Query}
-
-<p>Gets slice size information about all volumes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#VolumeInfo'>VolumeInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### GetInfo {#GetInfo}
-
-<p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#VolumeManagerInfo'>VolumeManagerInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### Activate {#Activate}
-
-<p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
-another partition (by instance GUID) and marking it as active.</p>
-<p>If the &quot;old&quot; partition does not exist, the GUID is ignored.
-If the &quot;old&quot; partition is the same as the &quot;new&quot; partition, the &quot;old&quot;
-GUID is ignored.
-If the &quot;new&quot; partition does not exist, <code>ZX_ERR_NOT_FOUND</code> is returned.</p>
-<p>This function does not destroy the &quot;old&quot; partition, it just marks it as
-inactive -- to reclaim that space, the &quot;old&quot; partition must be explicitly
-destroyed.  This destruction can also occur automatically when the FVM driver
-is rebound (i.e., on reboot).</p>
-<p>This function may be useful for A/B updates within the FVM,
-since it will allow activating updated partitions.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>old_guid</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
-            </td>
-        </tr><tr>
-            <td><code>new_guid</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ## Volume {#Volume}
 *Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#103)*
 
 <p>Volume is a partition which may access virtually-mapped blocks within a device.</p>
-
-### GetInfo {#GetInfo}
-
-<p>Get information about the underlying block device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockInfo'>BlockInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### GetStats {#GetStats}
-
-<p>Returns stats about the block device on the provided buffer and optionally
-clears the counters.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>clear</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>stats</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockStats'>BlockStats</a>?</code>
-            </td>
-        </tr></table>
-
-### GetFifo {#GetFifo}
-
-<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>fifo</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;?</code>
-            </td>
-        </tr></table>
 
 ### AttachVmo {#AttachVmo}
 
@@ -293,11 +67,10 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### RebindDevice {#RebindDevice}
+### Destroy {#Destroy}
 
-<p>Rebinds the block device (if supported).</p>
-<p>WARNING: This is only added for parity with block device ioctls;
-this is going to move into the device FIDL API.</p>
+<p>Destroys the current partition, removing it from the VolumeManager, and
+freeing all underlying storage. The connection to the volume is also closed.</p>
 
 #### Request
 <table>
@@ -315,10 +88,39 @@ this is going to move into the device FIDL API.</p>
             </td>
         </tr></table>
 
-### GetTypeGuid {#GetTypeGuid}
+### Extend {#Extend}
 
-<p>Gets the type GUID of the partition (if one exists).
-If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
+<p>Extends the mapping of this partition.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>start_slice</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetFifo {#GetFifo}
+
+<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
 #### Request
 <table>
@@ -335,9 +137,34 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr><tr>
-            <td><code>guid</code></td>
+            <td><code>fifo</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a>?</code>
+                <code>handle&lt;fifo&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetInfo {#GetInfo}
+
+<p>Get information about the underlying block device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockInfo'>BlockInfo</a>?</code>
             </td>
         </tr></table>
 
@@ -390,6 +217,63 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
             <td><code>name</code></td>
             <td>
                 <code>string[128]?</code>
+            </td>
+        </tr></table>
+
+### GetStats {#GetStats}
+
+<p>Returns stats about the block device on the provided buffer and optionally
+clears the counters.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clear</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockStats'>BlockStats</a>?</code>
+            </td>
+        </tr></table>
+
+### GetTypeGuid {#GetTypeGuid}
+
+<p>Gets the type GUID of the partition (if one exists).
+If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a>?</code>
             </td>
         </tr></table>
 
@@ -454,24 +338,16 @@ starting from each vslice.</p>
             </td>
         </tr></table>
 
-### Extend {#Extend}
+### RebindDevice {#RebindDevice}
 
-<p>Extends the mapping of this partition.</p>
+<p>Rebinds the block device (if supported).</p>
+<p>WARNING: This is only added for parity with block device ioctls;
+this is going to move into the device FIDL API.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>start_slice</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>slice_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
@@ -515,10 +391,104 @@ freed, even if part of the requested range contains unallocated slices.</p>
             </td>
         </tr></table>
 
-### Destroy {#Destroy}
+## VolumeManager {#VolumeManager}
+*Defined in [fuchsia.hardware.block.volume/volume.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.volume/volume.fidl#50)*
 
-<p>Destroys the current partition, removing it from the VolumeManager, and
-freeing all underlying storage. The connection to the volume is also closed.</p>
+<p>VolumeManager controls a collection of Volumes.</p>
+
+### Activate {#Activate}
+
+<p>Atomically marks a vpartition (by instance GUID) as inactive, while finding
+another partition (by instance GUID) and marking it as active.</p>
+<p>If the &quot;old&quot; partition does not exist, the GUID is ignored.
+If the &quot;old&quot; partition is the same as the &quot;new&quot; partition, the &quot;old&quot;
+GUID is ignored.
+If the &quot;new&quot; partition does not exist, <code>ZX_ERR_NOT_FOUND</code> is returned.</p>
+<p>This function does not destroy the &quot;old&quot; partition, it just marks it as
+inactive -- to reclaim that space, the &quot;old&quot; partition must be explicitly
+destroyed.  This destruction can also occur automatically when the FVM driver
+is rebound (i.e., on reboot).</p>
+<p>This function may be useful for A/B updates within the FVM,
+since it will allow activating updated partitions.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>old_guid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>new_guid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### AllocatePartition {#AllocatePartition}
+
+<p>Allocates a virtual partition with the requested features.</p>
+<p><code>slice_count</code> is the number of slices initially allocated to the partition, at
+offset zero. The number of slices allocated to a new partition must be at least one.
+<code>type</code> and <code>value</code> indicate type and instance GUIDs for the partition, respectively.
+<code>name</code> indicates the name of the new partition.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>slice_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>instance</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block.partition/'>fuchsia.hardware.block.partition</a>/<a class='link' href='../fuchsia.hardware.block.partition/#GUID'>GUID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetInfo {#GetInfo}
+
+<p>Gets the VolumeManagerInfo describing this instance of the <code>VolumeManager</code>.</p>
 
 #### Request
 <table>
@@ -533,6 +503,36 @@ freeing all underlying storage. The connection to the volume is also closed.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#VolumeManagerInfo'>VolumeManagerInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### Query {#Query}
+
+<p>Gets slice size information about all volumes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#VolumeInfo'>VolumeInfo</a>?</code>
             </td>
         </tr></table>
 

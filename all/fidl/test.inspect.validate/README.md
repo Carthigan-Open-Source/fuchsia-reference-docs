@@ -14,6 +14,56 @@ correctness and memory-packing efficiency.)</p>
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#247)*
 
 
+### Act {#Act}
+
+<p>Modifies the contents of the VMO.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action</code></td>
+            <td>
+                <code><a class='link' href='#Action'>Action</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestResult'>TestResult</a></code>
+            </td>
+        </tr></table>
+
+### ActLazy {#ActLazy}
+
+<p>Modifies the contents of a lazy node.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lazy_action</code></td>
+            <td>
+                <code><a class='link' href='#LazyAction'>LazyAction</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestResult'>TestResult</a></code>
+            </td>
+        </tr></table>
+
 ### Initialize {#Initialize}
 
 <p>Initializes the Inspect library being tested by the puppet.</p>
@@ -117,277 +167,9 @@ Publish at once. Unpublish must be called to cleanup.</p>
             </td>
         </tr></table>
 
-### Act {#Act}
-
-<p>Modifies the contents of the VMO.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action</code></td>
-            <td>
-                <code><a class='link' href='#Action'>Action</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestResult'>TestResult</a></code>
-            </td>
-        </tr></table>
-
-### ActLazy {#ActLazy}
-
-<p>Modifies the contents of a lazy node.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lazy_action</code></td>
-            <td>
-                <code><a class='link' href='#LazyAction'>LazyAction</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestResult'>TestResult</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### CreateNode {#CreateNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#43)*
-
-<p>Tells the puppet to create a Node with the given name, parentage, and ID
-(the id is specified so other nodes can later be created under it).</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DeleteNode {#DeleteNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#50)*
-
-<p>Tells the puppet to delete the given node.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateNumericProperty {#CreateNumericProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#67)*
-
-<p>Tells the puppet to create a property with the given numeric value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateBytesProperty {#CreateBytesProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#75)*
-
-<p>Tells the puppet to create a property with the given byte array value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateStringProperty {#CreateStringProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#83)*
-
-<p>Tells the puppet to create a property with the given string value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateBoolProperty {#CreateBoolProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#91)*
-
-<p>Tells the puppet to create a property with the given bool value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DeleteProperty {#DeleteProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#99)*
-
-<p>Tells the puppet to delete an existing property.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### AddNumber {#AddNumber}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#103)*
@@ -412,167 +194,8 @@ Publish at once. Unpublish must be called to cleanup.</p>
         </tr>
 </table>
 
-### SubtractNumber {#SubtractNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#108)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetNumber {#SetNumber}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#113)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetBytes {#SetBytes}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#118)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetString {#SetString}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#123)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetBool {#SetBool}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#128)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateArrayProperty {#CreateArrayProperty}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#133)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>slots</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>number_type</code></td>
-            <td>
-                <code><a class='link' href='#NumberType'>NumberType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ArraySet {#ArraySet}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#141)*
+### ArrayAdd {#ArrayAdd}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#147)*
 
 
 
@@ -601,8 +224,8 @@ Publish at once. Unpublish must be called to cleanup.</p>
         </tr>
 </table>
 
-### ArrayAdd {#ArrayAdd}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#147)*
+### ArraySet {#ArraySet}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#141)*
 
 
 
@@ -661,8 +284,8 @@ Publish at once. Unpublish must be called to cleanup.</p>
         </tr>
 </table>
 
-### CreateLinearHistogram {#CreateLinearHistogram}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#159)*
+### CreateArrayProperty {#CreateArrayProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#133)*
 
 
 
@@ -689,23 +312,92 @@ Publish at once. Unpublish must be called to cleanup.</p>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>floor</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>step_size</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>buckets</code></td>
+            <td><code>slots</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>number_type</code></td>
+            <td>
+                <code><a class='link' href='#NumberType'>NumberType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateBoolProperty {#CreateBoolProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#91)*
+
+<p>Tells the puppet to create a property with the given bool value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateBytesProperty {#CreateBytesProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#75)*
+
+<p>Tells the puppet to create a property with the given byte array value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -770,6 +462,259 @@ Publish at once. Unpublish must be called to cleanup.</p>
         </tr>
 </table>
 
+### CreateLazyNode {#CreateLazyNode}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#191)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>disposition</code></td>
+            <td>
+                <code><a class='link' href='#LinkDisposition'>LinkDisposition</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateLinearHistogram {#CreateLinearHistogram}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#159)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>floor</code></td>
+            <td>
+                <code><a class='link' href='#Number'>Number</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>step_size</code></td>
+            <td>
+                <code><a class='link' href='#Number'>Number</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>buckets</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateNode {#CreateNode}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#43)*
+
+<p>Tells the puppet to create a Node with the given name, parentage, and ID
+(the id is specified so other nodes can later be created under it).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateNumericProperty {#CreateNumericProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#67)*
+
+<p>Tells the puppet to create a property with the given numeric value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Number'>Number</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateStringProperty {#CreateStringProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#83)*
+
+<p>Tells the puppet to create a property with the given string value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>parent</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeleteLazyNode {#DeleteLazyNode}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#210)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeleteNode {#DeleteNode}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#50)*
+
+<p>Tells the puppet to delete the given node.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeleteProperty {#DeleteProperty}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#99)*
+
+<p>Tells the puppet to delete an existing property.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Insert {#Insert}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#178)*
 
@@ -823,20 +768,13 @@ Publish at once. Unpublish must be called to cleanup.</p>
         </tr>
 </table>
 
-### CreateLazyNode {#CreateLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#191)*
+### SetBool {#SetBool}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#128)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>parent</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
@@ -844,31 +782,17 @@ Publish at once. Unpublish must be called to cleanup.</p>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>name</code></td>
+            <td><code>value</code></td>
             <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>disposition</code></td>
-            <td>
-                <code><a class='link' href='#LinkDisposition'>LinkDisposition</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;</code>
+                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### DeleteLazyNode {#DeleteLazyNode}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#210)*
+### SetBytes {#SetBytes}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#118)*
 
 
 
@@ -877,6 +801,82 @@ Publish at once. Unpublish must be called to cleanup.</p>
             <td><code>id</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SetNumber {#SetNumber}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#113)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Number'>Number</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SetString {#SetString}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#123)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SubtractNumber {#SubtractNumber}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#108)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Number'>Number</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -886,37 +886,6 @@ Publish at once. Unpublish must be called to cleanup.</p>
 
 
 ## **ENUMS**
-
-### TestResult {#TestResult}
-Type: <code>uint32</code>
-
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#20)*
-
-<p>TestResult tells the result of executing an Initialize or Act command.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>OK</code></td>
-            <td><code>0</code></td>
-            <td><p>The function call completed without error.</p>
-</td>
-        </tr><tr>
-            <td><code>UNIMPLEMENTED</code></td>
-            <td><code>1</code></td>
-            <td><p>The Inspect library doesn't implement a requested feature.</p>
-</td>
-        </tr><tr>
-            <td><code>FAILED</code></td>
-            <td><code>2</code></td>
-            <td><p>The Inspect library reported a failure executing the function.</p>
-</td>
-        </tr><tr>
-            <td><code>ILLEGAL</code></td>
-            <td><code>3</code></td>
-            <td><p>The driver and/or puppet-wrapper was in an illegal state.</p>
-</td>
-        </tr></table>
 
 ### LinkDisposition {#LinkDisposition}
 Type: <code>uint32</code>
@@ -958,6 +927,37 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
+### TestResult {#TestResult}
+Type: <code>uint32</code>
+
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#20)*
+
+<p>TestResult tells the result of executing an Initialize or Act command.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>OK</code></td>
+            <td><code>0</code></td>
+            <td><p>The function call completed without error.</p>
+</td>
+        </tr><tr>
+            <td><code>UNIMPLEMENTED</code></td>
+            <td><code>1</code></td>
+            <td><p>The Inspect library doesn't implement a requested feature.</p>
+</td>
+        </tr><tr>
+            <td><code>FAILED</code></td>
+            <td><code>2</code></td>
+            <td><p>The Inspect library reported a failure executing the function.</p>
+</td>
+        </tr><tr>
+            <td><code>ILLEGAL</code></td>
+            <td><code>3</code></td>
+            <td><p>The driver and/or puppet-wrapper was in an illegal state.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -984,31 +984,6 @@ Type: <code>uint8</code>
 
 
 ## **UNIONS**
-
-### Number {#Number}
-*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#60)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>int_t</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>uint_t</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>double_t</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### Action {#Action}
 *Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#216)*
@@ -1160,6 +1135,31 @@ Type: <code>uint8</code>
             <td><code>delete_lazy_node</code></td>
             <td>
                 <code><a class='link' href='#DeleteLazyNode'>DeleteLazyNode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Number {#Number}
+*Defined in [test.inspect.validate/validate.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/inspect_validator/fidl/validate.test.fidl#60)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>int_t</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>uint_t</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>double_t</code></td>
+            <td>
+                <code>float64</code>
             </td>
             <td></td>
         </tr></table>

@@ -5,6 +5,30 @@
 
 ## **PROTOCOLS**
 
+## Board {#Board}
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#57)*
+
+<p>Board provides an interface to retrieve hardware-specific information.</p>
+
+### GetInfo {#GetInfo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BoardInfo'>BoardInfo</a></code>
+            </td>
+        </tr></table>
+
 ## Device {#Device}
 *Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#45)*
 
@@ -53,30 +77,6 @@
             </td>
         </tr></table>
 
-## Board {#Board}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#57)*
-
-<p>Board provides an interface to retrieve hardware-specific information.</p>
-
-### GetInfo {#GetInfo}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#BoardInfo'>BoardInfo</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
@@ -86,6 +86,33 @@
 
 
 ## **TABLES**
+
+### BoardInfo {#BoardInfo}
+
+
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#38)*
+
+<p>Collection of properties that are common among a set of devices based on
+hardware type</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>revision</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### DeviceInfo {#DeviceInfo}
 
@@ -227,33 +254,6 @@ product line.</p>
             <td><code>audio_amplifier</code></td>
             <td>
                 <code>string[255]</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### BoardInfo {#BoardInfo}
-
-
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#38)*
-
-<p>Collection of properties that are common among a set of devices based on
-hardware type</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>revision</code></td>
-            <td>
-                <code>string</code>
             </td>
             <td></td>
         </tr></table>

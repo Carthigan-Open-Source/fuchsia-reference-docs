@@ -5,6 +5,41 @@
 
 ## **PROTOCOLS**
 
+## Device {#Device}
+*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/device.fidl#77)*
+
+<p>The channel for injecting pointer events into a target.
+The associated |Config| applies to injected pointer events.</p>
+<p>A |Device| may <em>inject</em> pointer events into a target in the scene, but the
+<em>dispatch</em> of pointer events to UI clients within that target's view tree
+will depend on the dispatch policy and the scene topology.</p>
+
+### Inject {#Inject}
+
+<p>Injects events into a target.</p>
+<p>Batching: The caller is expected to batch-inject all events that share the
+same timestamp (e.g., multiple finger samples). There may be multiple such
+batches per injection call.</p>
+<p>Flow control: The caller is allowed at most one in-flight |Inject| call
+at at time: subsequent |Inject| calls must wait until the acknowledgment
+returns. Non-compliance results in channel closure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;[128]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## Registry {#Registry}
 *Defined in [fuchsia.ui.pointerinjector/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/device.fidl#58)*
 
@@ -73,41 +108,6 @@ call, and (2) the |Device| is connected.</p>
             <td><code>injector</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-## Device {#Device}
-*Defined in [fuchsia.ui.pointerinjector/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/device.fidl#77)*
-
-<p>The channel for injecting pointer events into a target.
-The associated |Config| applies to injected pointer events.</p>
-<p>A |Device| may <em>inject</em> pointer events into a target in the scene, but the
-<em>dispatch</em> of pointer events to UI clients within that target's view tree
-will depend on the dispatch policy and the scene topology.</p>
-
-### Inject {#Inject}
-
-<p>Injects events into a target.</p>
-<p>Batching: The caller is expected to batch-inject all events that share the
-same timestamp (e.g., multiple finger samples). There may be multiple such
-batches per injection call.</p>
-<p>Flow control: The caller is allowed at most one in-flight |Inject| call
-at at time: subsequent |Inject| calls must wait until the acknowledgment
-returns. Non-compliance results in channel closure.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>events</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;[128]</code>
             </td>
         </tr></table>
 
@@ -311,6 +311,82 @@ as surface occlusion by clients inside and outside of |target|.</p>
 </td>
         </tr></table>
 
+### Event {#Event}
+
+
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/event.fidl#55)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time when this event was observed.</p>
+<p>Required.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Data'>Data</a></code>
+            </td>
+            <td><p>The event's data.</p>
+<p>Required.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>trace_flow_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>An identifier to correlate this event's send/receive occurrence across
+component boundaries or abstraction layers.</p>
+</td>
+        </tr></table>
+
+### PointerSample {#PointerSample}
+
+
+*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/event.fidl#29)*
+
+<p>A description of each sampled data point for a pointer device.
+All fields are required.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>pointer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>An identifier of the pointer that issued this event.
+It is unique only to a specific pointer device.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>phase</code></td>
+            <td>
+                <code><a class='link' href='#EventPhase'>EventPhase</a></code>
+            </td>
+            <td><p>The state of this event in the pointer event stream's state machine.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>position_in_viewport</code></td>
+            <td>
+                <code><a class='link' href='#Point2'>Point2</a></code>
+            </td>
+            <td><p>The position of this event, in the viewport's coordinate system.</p>
+</td>
+        </tr></table>
+
 ### Viewport {#Viewport}
 
 
@@ -373,82 +449,6 @@ non-invertible matrix is rejected.</p>
 </td>
         </tr></table>
 
-### PointerSample {#PointerSample}
-
-
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/event.fidl#29)*
-
-<p>A description of each sampled data point for a pointer device.
-All fields are required.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>pointer_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>An identifier of the pointer that issued this event.
-It is unique only to a specific pointer device.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>phase</code></td>
-            <td>
-                <code><a class='link' href='#EventPhase'>EventPhase</a></code>
-            </td>
-            <td><p>The state of this event in the pointer event stream's state machine.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>position_in_viewport</code></td>
-            <td>
-                <code><a class='link' href='#Point2'>Point2</a></code>
-            </td>
-            <td><p>The position of this event, in the viewport's coordinate system.</p>
-</td>
-        </tr></table>
-
-### Event {#Event}
-
-
-*Defined in [fuchsia.ui.pointerinjector/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/event.fidl#55)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>timestamp</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The time when this event was observed.</p>
-<p>Required.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Data'>Data</a></code>
-            </td>
-            <td><p>The event's data.</p>
-<p>Required.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>trace_flow_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>An identifier to correlate this event's send/receive occurrence across
-component boundaries or abstraction layers.</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
@@ -473,26 +473,6 @@ the viewport's position and size, relative to the target.</p>
             <td><p>A Scenic view from which injection is attempted for injected events.</p>
 <ul>
 <li>This view must be connected to the scene graph for injection.</li>
-<li>Injected events are confined to this view and its sub-views.</li>
-</ul>
-</td>
-        </tr></table>
-
-### Target {#Target}
-*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#78)*
-
-<p>The region in which dispatch is attempted for injected events.
-The particular dispatch policy is specified in |Config|.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>view</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
-            </td>
-            <td><p>A Scenic view in which dispatch is attempted for injected events.</p>
-<ul>
-<li>This view must be connected to the scene graph for dispatch.</li>
 <li>Injected events are confined to this view and its sub-views.</li>
 </ul>
 </td>
@@ -528,6 +508,26 @@ interpret the position and scale of pointer events dispatched to it.</p>
 </td>
         </tr></table>
 
+### Target {#Target}
+*Defined in [fuchsia.ui.pointerinjector/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#78)*
+
+<p>The region in which dispatch is attempted for injected events.
+The particular dispatch policy is specified in |Config|.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>view</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+            <td><p>A Scenic view in which dispatch is attempted for injected events.</p>
+<ul>
+<li>This view must be connected to the scene graph for dispatch.</li>
+<li>Injected events are confined to this view and its sub-views.</li>
+</ul>
+</td>
+        </tr></table>
+
 
 
 
@@ -551,16 +551,7 @@ interpret the position and scale of pointer events dispatched to it.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Point2">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#11">Point2</a></td>
-            <td>
-                <code>array</code></td>
-            <td><p>A floating-point two-dimensional point.</p>
-<ul>
-<li>The values are placed in (x, y) order.</li>
-</ul>
-</td>
-        </tr><tr id="Extents">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Extents">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#15">Extents</a></td>
             <td>
                 <code>array</code></td>
@@ -576,6 +567,15 @@ interpret the position and scale of pointer events dispatched to it.</p>
             <td><p>A floating-point 3x3 matrix.</p>
 <ul>
 <li>The values are placed in column-major order.</li>
+</ul>
+</td>
+        </tr><tr id="Point2">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#11">Point2</a></td>
+            <td>
+                <code>array</code></td>
+            <td><p>A floating-point two-dimensional point.</p>
+<ul>
+<li>The values are placed in (x, y) order.</li>
 </ul>
 </td>
         </tr></table>

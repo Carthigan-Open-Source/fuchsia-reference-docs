@@ -103,80 +103,6 @@ the network.</p>
 
 ## **ENUMS**
 
-### Role {#Role}
-Type: <code>int32</code>
-
-*Defined in [fuchsia.lowpan/role.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/role.fidl#10)*
-
-<p>LoWPAN Role Type.</p>
-<p>This type describes the role a device can assume on a network.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>DETACHED</code></td>
-            <td><code>1</code></td>
-            <td><p>Detached role. The interface is not
-currently participating on the network,
-either because it cannot find a parent</p>
-</td>
-        </tr><tr>
-            <td><code>END_DEVICE</code></td>
-            <td><code>2</code></td>
-            <td><p>End-device role. End devices do not route
-traffic on behalf of other nodes.</p>
-</td>
-        </tr><tr>
-            <td><code>ROUTER</code></td>
-            <td><code>3</code></td>
-            <td><p>Router role. Routers help route traffic
-around the mesh network.</p>
-<p>Note that this role is independent of the
-device being a &quot;border router&quot;.</p>
-<p>Not all network types support this role.</p>
-</td>
-        </tr><tr>
-            <td><code>SLEEPY_END_DEVICE</code></td>
-            <td><code>4</code></td>
-            <td><p>Sleepy End-Device role.</p>
-<p>End devices with this role are nominally asleep,
-waking up periodically to check in with their
-parent to see if there are packets destined for
-them. Such devices are capable of extraordinarily
-low power consumption, but packet latency can be
-on the order of dozens of seconds(depending on how
-the node is configured). Not all network types
-support this role.</p>
-<p>Not all network types support this role.</p>
-</td>
-        </tr><tr>
-            <td><code>SLEEPY_ROUTER</code></td>
-            <td><code>5</code></td>
-            <td><p>Sleepy-router role.</p>
-<p>Routers with this role are nominally asleep,
-waking up periodically to check in with
-other routers and their children.</p>
-<p>Not all network types support this role.</p>
-</td>
-        </tr><tr>
-            <td><code>LEADER</code></td>
-            <td><code>6</code></td>
-            <td><p>Leader role.</p>
-<p>On Thread networks, for each partition/fragment
-one router is designated as the &quot;leader&quot;, which
-means that it is considered authoritative for
-all network data. In most cases this role can be
-considered as a synonym to Role::ROUTER.</p>
-<p>Not all network types support this role.</p>
-</td>
-        </tr><tr>
-            <td><code>COORDINATOR</code></td>
-            <td><code>7</code></td>
-            <td><p>Coordinator role.</p>
-<p>Not all network types support this role.</p>
-</td>
-        </tr></table>
-
 ### ConnectivityState {#ConnectivityState}
 Type: <code>int32</code>
 
@@ -283,6 +209,80 @@ the device may enter this state automatically from the
 support in-band commissioning. It is usually appropriate
 to consider this as a synonym for the <code>ATTACHING</code> state
 except that the device remains unprovisioned.</p>
+</td>
+        </tr></table>
+
+### Role {#Role}
+Type: <code>int32</code>
+
+*Defined in [fuchsia.lowpan/role.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/role.fidl#10)*
+
+<p>LoWPAN Role Type.</p>
+<p>This type describes the role a device can assume on a network.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DETACHED</code></td>
+            <td><code>1</code></td>
+            <td><p>Detached role. The interface is not
+currently participating on the network,
+either because it cannot find a parent</p>
+</td>
+        </tr><tr>
+            <td><code>END_DEVICE</code></td>
+            <td><code>2</code></td>
+            <td><p>End-device role. End devices do not route
+traffic on behalf of other nodes.</p>
+</td>
+        </tr><tr>
+            <td><code>ROUTER</code></td>
+            <td><code>3</code></td>
+            <td><p>Router role. Routers help route traffic
+around the mesh network.</p>
+<p>Note that this role is independent of the
+device being a &quot;border router&quot;.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>SLEEPY_END_DEVICE</code></td>
+            <td><code>4</code></td>
+            <td><p>Sleepy End-Device role.</p>
+<p>End devices with this role are nominally asleep,
+waking up periodically to check in with their
+parent to see if there are packets destined for
+them. Such devices are capable of extraordinarily
+low power consumption, but packet latency can be
+on the order of dozens of seconds(depending on how
+the node is configured). Not all network types
+support this role.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>SLEEPY_ROUTER</code></td>
+            <td><code>5</code></td>
+            <td><p>Sleepy-router role.</p>
+<p>Routers with this role are nominally asleep,
+waking up periodically to check in with
+other routers and their children.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>LEADER</code></td>
+            <td><code>6</code></td>
+            <td><p>Leader role.</p>
+<p>On Thread networks, for each partition/fragment
+one router is designated as the &quot;leader&quot;, which
+means that it is considered authoritative for
+all network data. In most cases this role can be
+considered as a synonym to Role::ROUTER.</p>
+<p>Not all network types support this role.</p>
+</td>
+        </tr><tr>
+            <td><code>COORDINATOR</code></td>
+            <td><code>7</code></td>
+            <td><p>Coordinator role.</p>
+<p>Not all network types support this role.</p>
 </td>
         </tr></table>
 
@@ -495,28 +495,20 @@ is a 16-byte value.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="LQI_UNSPECIFIED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#7">LQI_UNSPECIFIED</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-    <tr id="RSSI_UNSPECIFIED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#8">RSSI_UNSPECIFIED</a></td>
-            <td>
-                    <code>-128</code>
-                </td>
-                <td><code>int8</code></td>
-            <td></td>
-        </tr>
     <tr id="CHANNEL_UNSPECIFIED">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#9">CHANNEL_UNSPECIFIED</a></td>
             <td>
                     <code>65535</code>
                 </td>
                 <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="LQI_UNSPECIFIED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#7">LQI_UNSPECIFIED</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint8</code></td>
             <td></td>
         </tr>
     <tr id="MAX_CHANNELS">
@@ -535,15 +527,15 @@ is a 16-byte value.</p>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="NET_TYPE_THREAD_1_X">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#14">NET_TYPE_THREAD_1_X</a></td>
-            <td><code>org.threadgroup.std.thread.1</code></td>
+    <tr id="NET_TYPE_RAW_6LOWPAN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#17">NET_TYPE_RAW_6LOWPAN</a></td>
+            <td><code>fuchsia.lowpan.net_type.6lowpan</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
-    <tr id="NET_TYPE_ZIGBEE_IP_1_X">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#15">NET_TYPE_ZIGBEE_IP_1_X</a></td>
-            <td><code>org.zigbee.std.zigbee-ip.1</code></td>
+    <tr id="NET_TYPE_THREAD_1_X">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#14">NET_TYPE_THREAD_1_X</a></td>
+            <td><code>org.threadgroup.std.thread.1</code></td>
                     <td><code>String</code></td>
             <td></td>
         </tr>
@@ -553,10 +545,18 @@ is a 16-byte value.</p>
                     <td><code>String</code></td>
             <td></td>
         </tr>
-    <tr id="NET_TYPE_RAW_6LOWPAN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#17">NET_TYPE_RAW_6LOWPAN</a></td>
-            <td><code>fuchsia.lowpan.net_type.6lowpan</code></td>
+    <tr id="NET_TYPE_ZIGBEE_IP_1_X">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#15">NET_TYPE_ZIGBEE_IP_1_X</a></td>
+            <td><code>org.zigbee.std.zigbee-ip.1</code></td>
                     <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="RSSI_UNSPECIFIED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#8">RSSI_UNSPECIFIED</a></td>
+            <td>
+                    <code>-128</code>
+                </td>
+                <td><code>int8</code></td>
             <td></td>
         </tr>
     
@@ -567,15 +567,15 @@ is a 16-byte value.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="NetworkType">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#19">NetworkType</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_NET_TYPE_LEN'>MAX_NET_TYPE_LEN</a></code>]</td>
-            <td></td>
-        </tr><tr id="ChannelIndex">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="ChannelIndex">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#21">ChannelIndex</a></td>
             <td>
                 <code>uint16</code></td>
+            <td></td>
+        </tr><tr id="NetworkType">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan/misc.fidl#19">NetworkType</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_NET_TYPE_LEN'>MAX_NET_TYPE_LEN</a></code>]</td>
             <td></td>
         </tr></table>
 

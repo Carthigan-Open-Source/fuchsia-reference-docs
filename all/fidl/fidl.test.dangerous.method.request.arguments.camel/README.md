@@ -39,126 +39,6 @@
 
 
 
-### Method2 {#Method2}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Alignof</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method3 {#Method3}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>And</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method4 {#Method4}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>AndEq</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method5 {#Method5}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>As</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method6 {#Method6}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Asm</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method7 {#Method7}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Assert</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method8 {#Method8}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Async</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method9 {#Method9}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>AtomicCancel</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### Method10 {#Method10}
 
 
@@ -167,1341 +47,6 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>AtomicCommit</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method11 {#Method11}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>AtomicNoexcept</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method12 {#Method12}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Auto</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method13 {#Method13}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Await</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method14 {#Method14}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Become</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method15 {#Method15}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Bitand</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method16 {#Method16}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Bitor</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method17 {#Method17}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Bool</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method18 {#Method18}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Box</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method19 {#Method19}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Break</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method20 {#Method20}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Byte</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method21 {#Method21}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Case</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method22 {#Method22}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Catch</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method23 {#Method23}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Chan</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method24 {#Method24}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Char</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method25 {#Method25}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Char16T</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method26 {#Method26}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Char32T</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method27 {#Method27}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Class</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method28 {#Method28}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CoAwait</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method29 {#Method29}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CoReturn</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method30 {#Method30}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CoYield</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method31 {#Method31}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CodingTraits</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method32 {#Method32}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Compl</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method33 {#Method33}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Concept</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method34 {#Method34}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Const</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method35 {#Method35}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ConstCast</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method36 {#Method36}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Constexpr</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method37 {#Method37}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Continue</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method38 {#Method38}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Controller</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method39 {#Method39}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Covariant</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method40 {#Method40}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Crate</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method41 {#Method41}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Decltype</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method42 {#Method42}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Decoder</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method43 {#Method43}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Default</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method44 {#Method44}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Defer</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method45 {#Method45}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Deferred</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method46 {#Method46}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Delete</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method47 {#Method47}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Do</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method48 {#Method48}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Double</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method49 {#Method49}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Dynamic</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method50 {#Method50}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>DynamicCast</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method51 {#Method51}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Else</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method52 {#Method52}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Encoder</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method53 {#Method53}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>EnsureValuesInstantiated</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method54 {#Method54}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Enum</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method55 {#Method55}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Empty</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method56 {#Method56}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Err</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method57 {#Method57}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Explicit</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method58 {#Method58}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Export</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method59 {#Method59}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Extends</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method60 {#Method60}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Extern</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method61 {#Method61}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>External</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method62 {#Method62}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Factory</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method63 {#Method63}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Fallthrough</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method64 {#Method64}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>False</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method65 {#Method65}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Fidl</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method66 {#Method66}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>FidlType</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method67 {#Method67}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Final</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method68 {#Method68}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Finally</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method69 {#Method69}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Float</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method70 {#Method70}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Fn</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method71 {#Method71}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>For</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method72 {#Method72}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Friend</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method73 {#Method73}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Func</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method74 {#Method74}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Future</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method75 {#Method75}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Futures</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method76 {#Method76}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Get</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method77 {#Method77}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Go</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method78 {#Method78}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Goto</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method79 {#Method79}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>HasInvalidTag</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method80 {#Method80}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>HashCode</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method81 {#Method81}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>If</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method82 {#Method82}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Impl</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method83 {#Method83}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Implements</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method84 {#Method84}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Import</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method85 {#Method85}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>In</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method86 {#Method86}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Index</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method87 {#Method87}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Inline</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method88 {#Method88}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method89 {#Method89}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int16</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method90 {#Method90}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int32</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method91 {#Method91}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int64</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method92 {#Method92}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int8</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method93 {#Method93}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Interface</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method94 {#Method94}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>InternalTag</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method95 {#Method95}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Is</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method96 {#Method96}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Let</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method97 {#Method97}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Lhs</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method98 {#Method98}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Library</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Method99 {#Method99}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>List</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -1659,6 +204,21 @@
 
 
 
+### Method11 {#Method11}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AtomicNoexcept</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method110 {#Method110}
 
 
@@ -1802,6 +362,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Null</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method12 {#Method12}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Auto</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -1959,6 +534,21 @@
 
 
 
+### Method13 {#Method13}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Await</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method130 {#Method130}
 
 
@@ -2102,6 +692,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Pub</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method14 {#Method14}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Become</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -2259,6 +864,21 @@
 
 
 
+### Method15 {#Method15}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bitand</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method150 {#Method150}
 
 
@@ -2402,6 +1022,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Signed</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method16 {#Method16}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bitor</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -2559,6 +1194,21 @@
 
 
 
+### Method17 {#Method17}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bool</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method170 {#Method170}
 
 
@@ -2702,6 +1352,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Try</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method18 {#Method18}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Box</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -2859,6 +1524,21 @@
 
 
 
+### Method19 {#Method19}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Break</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method190 {#Method190}
 
 
@@ -3002,6 +1682,36 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Var</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method2 {#Method2}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Alignof</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method20 {#Method20}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Byte</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -3159,6 +1869,21 @@
 
 
 
+### Method21 {#Method21}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Case</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Method210 {#Method210}
 
 
@@ -3212,6 +1937,1281 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Zx</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method22 {#Method22}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Catch</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method23 {#Method23}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Chan</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method24 {#Method24}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Char</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method25 {#Method25}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Char16T</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method26 {#Method26}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Char32T</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method27 {#Method27}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Class</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method28 {#Method28}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CoAwait</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method29 {#Method29}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CoReturn</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method3 {#Method3}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>And</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method30 {#Method30}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CoYield</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method31 {#Method31}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CodingTraits</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method32 {#Method32}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Compl</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method33 {#Method33}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Concept</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method34 {#Method34}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Const</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method35 {#Method35}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ConstCast</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method36 {#Method36}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Constexpr</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method37 {#Method37}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Continue</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method38 {#Method38}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Controller</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method39 {#Method39}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Covariant</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method4 {#Method4}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AndEq</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method40 {#Method40}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Crate</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method41 {#Method41}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Decltype</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method42 {#Method42}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Decoder</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method43 {#Method43}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Default</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method44 {#Method44}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Defer</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method45 {#Method45}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Deferred</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method46 {#Method46}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Delete</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method47 {#Method47}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Do</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method48 {#Method48}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Double</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method49 {#Method49}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Dynamic</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method5 {#Method5}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>As</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method50 {#Method50}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>DynamicCast</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method51 {#Method51}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Else</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method52 {#Method52}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Encoder</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method53 {#Method53}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>EnsureValuesInstantiated</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method54 {#Method54}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Enum</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method55 {#Method55}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Empty</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method56 {#Method56}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Err</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method57 {#Method57}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Explicit</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method58 {#Method58}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Export</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method59 {#Method59}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Extends</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method6 {#Method6}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Asm</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method60 {#Method60}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Extern</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method61 {#Method61}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>External</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method62 {#Method62}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Factory</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method63 {#Method63}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Fallthrough</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method64 {#Method64}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>False</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method65 {#Method65}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Fidl</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method66 {#Method66}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>FidlType</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method67 {#Method67}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Final</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method68 {#Method68}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Finally</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method69 {#Method69}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Float</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method7 {#Method7}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Assert</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method70 {#Method70}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Fn</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method71 {#Method71}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>For</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method72 {#Method72}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Friend</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method73 {#Method73}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Func</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method74 {#Method74}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Future</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method75 {#Method75}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Futures</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method76 {#Method76}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Get</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method77 {#Method77}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Go</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method78 {#Method78}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Goto</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method79 {#Method79}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>HasInvalidTag</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method8 {#Method8}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Async</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method80 {#Method80}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>HashCode</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method81 {#Method81}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>If</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method82 {#Method82}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Impl</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method83 {#Method83}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Implements</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method84 {#Method84}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Import</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method85 {#Method85}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>In</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method86 {#Method86}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Index</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method87 {#Method87}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Inline</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method88 {#Method88}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method89 {#Method89}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int16</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method9 {#Method9}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AtomicCancel</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method90 {#Method90}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int32</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method91 {#Method91}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int64</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method92 {#Method92}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int8</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method93 {#Method93}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Interface</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method94 {#Method94}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>InternalTag</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method95 {#Method95}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Is</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method96 {#Method96}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Let</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method97 {#Method97}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Lhs</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method98 {#Method98}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Library</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Method99 {#Method99}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>List</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>

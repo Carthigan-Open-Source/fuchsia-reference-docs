@@ -69,44 +69,71 @@ and the <code>root</code> connection will be closed.</li>
 
 ## **STRUCTS**
 
-### Success {#Success}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#16)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### InvalidSuperBlock {#InvalidSuperBlock}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#19)*
+### BadDirectory {#BadDirectory}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#119)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>position</code></td>
+            <td><code>path</code></td>
             <td>
-                <code>uint64</code>
+                <code>string[1024]</code>
             </td>
-            <td><p>Byte position in filesystem image.</p>
+            <td><p>Path of directory.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
-### InvalidSuperBlockMagic {#InvalidSuperBlockMagic}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#24)*
+### BadEntryType {#BadEntryType}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#92)*
 
+<p>Directory entry has bad type value.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
             <td>
-                <code>uint16</code>
+                <code>uint8</code>
             </td>
-            <td><p>Magic number.</p>
+            <td><p>Type value.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BadFile {#BadFile}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#114)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Path of file.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BannedFeatureIncompat {#BannedFeatureIncompat}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#98)*
+
+<p>Feature Incompatible flag has banned flags.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Bitwise flags that are banned.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -146,78 +173,19 @@ and the <code>root</code> connection will be closed.</li>
         </tr>
 </table>
 
-### InvalidBlockGroupDesc {#InvalidBlockGroupDesc}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#39)*
+### DirEntry2NonUtf8 {#DirEntry2NonUtf8}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#75)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>position</code></td>
+            <td><code>data</code></td>
             <td>
-                <code>uint64</code>
+                <code>vector&lt;uint8&gt;[255]</code>
             </td>
-            <td><p>Byte position in filesystem image.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### InvalidINode {#InvalidINode}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#44)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>inode_number</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>INode number.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### InvalidExtentHeader {#InvalidExtentHeader}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#49)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### InvalidExtentHeaderMagic {#InvalidExtentHeaderMagic}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#53)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td><p>Magic number.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### InvalidExtent {#InvalidExtent}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#58)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>position</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Byte position in filesystem image.</p>
+            <td><p>Data that was unable to be converted into UTF-8.
+Limiting to 255 to match with the max filename length.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -248,129 +216,6 @@ and the <code>root</code> connection will be closed.</li>
         </tr>
 </table>
 
-### InvalidDirEntry2 {#InvalidDirEntry2}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#70)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>position</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Byte position in filesystem image.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DirEntry2NonUtf8 {#DirEntry2NonUtf8}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#75)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[255]</code>
-            </td>
-            <td><p>Data that was unable to be converted into UTF-8.
-Limiting to 255 to match with the max filename length.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### InvalidInputPath {#InvalidInputPath}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#81)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>Not implemented. Will be empty string.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PathNotFound {#PathNotFound}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#86)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>Path given.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BadEntryType {#BadEntryType}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#92)*
-
-<p>Directory entry has bad type value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td><p>Type value.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BannedFeatureIncompat {#BannedFeatureIncompat}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#98)*
-
-<p>Feature Incompatible flag has banned flags.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Bitwise flags that are banned.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RequiredFeatureIncompat {#RequiredFeatureIncompat}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#104)*
-
-<p>Feature Incompatible flag has missing flags.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Bitwise flags that are missing.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Incompatible {#Incompatible}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#109)*
 
@@ -383,83 +228,6 @@ Limiting to 255 to match with the max filename length.</p>
                 <code>string[1024]</code>
             </td>
             <td><p>Message stating what is wrong.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BadFile {#BadFile}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#114)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>Path of file.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BadDirectory {#BadDirectory}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#119)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>Path of directory.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ReaderReadError {#ReaderReadError}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#124)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>position</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Byte position in filesystem image.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ReaderOutOfBounds {#ReaderOutOfBounds}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#131)*
-
-<p>Use <code>InvalidAddress</code> instead.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>position</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Byte position in filesystem image.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Size of image.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -498,6 +266,238 @@ Limiting to 255 to match with the max filename length.</p>
         </tr>
 </table>
 
+### InvalidBlockGroupDesc {#InvalidBlockGroupDesc}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Byte position in filesystem image.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidDirEntry2 {#InvalidDirEntry2}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#70)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Byte position in filesystem image.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidExtent {#InvalidExtent}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#58)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Byte position in filesystem image.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidExtentHeader {#InvalidExtentHeader}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### InvalidExtentHeaderMagic {#InvalidExtentHeaderMagic}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#53)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Magic number.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidINode {#InvalidINode}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#44)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>inode_number</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>INode number.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidInputPath {#InvalidInputPath}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Not implemented. Will be empty string.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidSuperBlock {#InvalidSuperBlock}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Byte position in filesystem image.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### InvalidSuperBlockMagic {#InvalidSuperBlockMagic}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Magic number.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PathNotFound {#PathNotFound}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#86)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>Path given.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ReaderOutOfBounds {#ReaderOutOfBounds}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#131)*
+
+<p>Use <code>InvalidAddress</code> instead.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Byte position in filesystem image.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Size of image.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ReaderReadError {#ReaderReadError}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#124)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Byte position in filesystem image.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RequiredFeatureIncompat {#RequiredFeatureIncompat}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#104)*
+
+<p>Feature Incompatible flag has missing flags.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Bitwise flags that are missing.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Success {#Success}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -525,6 +525,35 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### MountVmoResult {#MountVmoResult}
+*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#179)*
+
+<p>Result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>success</code></td>
+            <td>
+                <code><a class='link' href='#Success'>Success</a></code>
+            </td>
+            <td><p>The server has managed to read the image far enough to load the
+root directory and none of the early validation checks have failed.</p>
+</td>
+        </tr><tr>
+            <td><code>vmo_read_failure</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td><p>Error reading the VMO.</p>
+</td>
+        </tr><tr>
+            <td><code>parse_error</code></td>
+            <td>
+                <code><a class='link' href='#ParseError'>ParseError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### ParseError {#ParseError}
 *Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#149)*
@@ -669,35 +698,6 @@ that occurred in the reader.</p>
             <td><code>invalid_address</code></td>
             <td>
                 <code><a class='link' href='#InvalidAddress'>InvalidAddress</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### MountVmoResult {#MountVmoResult}
-*Defined in [fuchsia.storage.ext4/ext4_readonly.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/storage/ext4/server/fidl/ext4_readonly.fidl#179)*
-
-<p>Result of an <a class='link' href='#Ext4Server.MountVmo'>Ext4Server.MountVmo</a> call.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>success</code></td>
-            <td>
-                <code><a class='link' href='#Success'>Success</a></code>
-            </td>
-            <td><p>The server has managed to read the image far enough to load the
-root directory and none of the early validation checks have failed.</p>
-</td>
-        </tr><tr>
-            <td><code>vmo_read_failure</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td><p>Error reading the VMO.</p>
-</td>
-        </tr><tr>
-            <td><code>parse_error</code></td>
-            <td>
-                <code><a class='link' href='#ParseError'>ParseError</a></code>
             </td>
             <td></td>
         </tr></table>

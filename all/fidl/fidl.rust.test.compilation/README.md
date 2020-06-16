@@ -9,6 +9,30 @@
 *Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#20)*
 
 
+### TestErrorMethod {#TestErrorMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>arg</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestInterface_TestErrorMethod_Result'>TestInterface_TestErrorMethod_Result</a></code>
+            </td>
+        </tr></table>
+
 ### TestMethod {#TestMethod}
 
 
@@ -57,42 +81,9 @@
             </td>
         </tr></table>
 
-### TestErrorMethod {#TestErrorMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>arg</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestInterface_TestErrorMethod_Result'>TestInterface_TestErrorMethod_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### TestInterface_TestErrorMethod_Response {#TestInterface_TestErrorMethod_Response}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#23)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
 
 ### HasBigArray {#HasBigArray}
 *Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#26)*
@@ -104,6 +95,22 @@
             <td><code>big_arr</code></td>
             <td>
                 <code>uint8[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### HasHostFidlHandleStubbing {#HasHostFidlHandleStubbing}
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>log</code></td>
+            <td>
+                <code>handle&lt;debuglog&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -126,20 +133,13 @@
         </tr>
 </table>
 
-### HasHostFidlHandleStubbing {#HasHostFidlHandleStubbing}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#39)*
+### TestInterface_TestErrorMethod_Response {#TestInterface_TestErrorMethod_Response}
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#23)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>log</code></td>
-            <td>
-                <code>handle&lt;debuglog&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -170,6 +170,25 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### HasStructWithBigArray {#HasStructWithBigArray}
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#30)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>variant</code></td>
+            <td>
+                <code><a class='link' href='#HasBigArray'>HasBigArray</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>variant2</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### TestInterface_TestErrorMethod_Result {#TestInterface_TestErrorMethod_Result}
 *Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#23)*
 
@@ -198,25 +217,6 @@ Type: <code>uint32</code>
             <td><code>variant</code></td>
             <td>
                 <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### HasStructWithBigArray {#HasStructWithBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#30)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>variant</code></td>
-            <td>
-                <code><a class='link' href='#HasBigArray'>HasBigArray</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>variant2</code></td>
-            <td>
-                <code>uint8</code>
             </td>
             <td></td>
         </tr></table>

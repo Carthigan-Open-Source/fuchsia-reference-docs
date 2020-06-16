@@ -9,21 +9,6 @@
 *Defined in [fuchsia.overnet.triangletests/triangle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/overnet/lib/core/src/integration_tests/triangle.test.fidl#10)*
 
 
-### Serve {#Serve}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>iface</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fidl.examples.echo/'>fidl.examples.echo</a>/<a class='link' href='../fidl.examples.echo/#Echo'>Echo</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### Issue {#Issue}
 
 
@@ -52,6 +37,21 @@
                 <code>string?</code>
             </td>
         </tr></table>
+
+### Serve {#Serve}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iface</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fidl.examples.echo/'>fidl.examples.echo</a>/<a class='link' href='../fidl.examples.echo/#Echo'>Echo</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 
 

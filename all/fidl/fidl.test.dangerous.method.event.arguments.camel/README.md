@@ -39,126 +39,6 @@
             </td>
         </tr></table>
 
-### Event2 {#Event2}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Alignof</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event3 {#Event3}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>And</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event4 {#Event4}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>AndEq</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event5 {#Event5}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>As</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event6 {#Event6}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Asm</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event7 {#Event7}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Assert</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event8 {#Event8}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Async</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event9 {#Event9}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>AtomicCancel</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
 ### Event10 {#Event10}
 
 
@@ -169,1341 +49,6 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>AtomicCommit</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event11 {#Event11}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>AtomicNoexcept</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event12 {#Event12}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Auto</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event13 {#Event13}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Await</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event14 {#Event14}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Become</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event15 {#Event15}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Bitand</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event16 {#Event16}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Bitor</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event17 {#Event17}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Bool</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event18 {#Event18}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Box</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event19 {#Event19}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Break</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event20 {#Event20}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Byte</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event21 {#Event21}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Case</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event22 {#Event22}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Catch</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event23 {#Event23}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Chan</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event24 {#Event24}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Char</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event25 {#Event25}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Char16T</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event26 {#Event26}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Char32T</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event27 {#Event27}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Class</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event28 {#Event28}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CoAwait</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event29 {#Event29}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CoReturn</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event30 {#Event30}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CoYield</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event31 {#Event31}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>CodingTraits</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event32 {#Event32}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Compl</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event33 {#Event33}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Concept</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event34 {#Event34}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Const</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event35 {#Event35}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ConstCast</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event36 {#Event36}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Constexpr</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event37 {#Event37}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Continue</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event38 {#Event38}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Controller</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event39 {#Event39}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Covariant</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event40 {#Event40}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Crate</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event41 {#Event41}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Decltype</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event42 {#Event42}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Decoder</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event43 {#Event43}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Default</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event44 {#Event44}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Defer</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event45 {#Event45}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Deferred</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event46 {#Event46}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Delete</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event47 {#Event47}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Do</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event48 {#Event48}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Double</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event49 {#Event49}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Dynamic</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event50 {#Event50}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>DynamicCast</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event51 {#Event51}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Else</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event52 {#Event52}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Encoder</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event53 {#Event53}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>EnsureValuesInstantiated</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event54 {#Event54}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Enum</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event55 {#Event55}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Empty</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event56 {#Event56}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Err</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event57 {#Event57}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Explicit</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event58 {#Event58}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Export</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event59 {#Event59}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Extends</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event60 {#Event60}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Extern</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event61 {#Event61}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>External</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event62 {#Event62}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Factory</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event63 {#Event63}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Fallthrough</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event64 {#Event64}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>False</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event65 {#Event65}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Fidl</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event66 {#Event66}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>FidlType</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event67 {#Event67}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Final</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event68 {#Event68}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Finally</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event69 {#Event69}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Float</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event70 {#Event70}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Fn</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event71 {#Event71}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>For</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event72 {#Event72}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Friend</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event73 {#Event73}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Func</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event74 {#Event74}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Future</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event75 {#Event75}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Futures</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event76 {#Event76}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Get</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event77 {#Event77}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Go</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event78 {#Event78}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Goto</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event79 {#Event79}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>HasInvalidTag</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event80 {#Event80}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>HashCode</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event81 {#Event81}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>If</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event82 {#Event82}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Impl</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event83 {#Event83}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Implements</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event84 {#Event84}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Import</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event85 {#Event85}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>In</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event86 {#Event86}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Index</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event87 {#Event87}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Inline</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event88 {#Event88}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event89 {#Event89}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int16</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event90 {#Event90}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int32</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event91 {#Event91}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int64</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event92 {#Event92}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Int8</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event93 {#Event93}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Interface</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event94 {#Event94}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>InternalTag</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event95 {#Event95}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Is</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event96 {#Event96}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Let</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event97 {#Event97}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Lhs</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event98 {#Event98}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>Library</code></td>
-            <td>
-                <code><a class='link' href='#argtype'>argtype</a></code>
-            </td>
-        </tr></table>
-
-### Event99 {#Event99}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>List</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -1659,6 +204,21 @@
             </td>
         </tr></table>
 
+### Event11 {#Event11}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AtomicNoexcept</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event110 {#Event110}
 
 
@@ -1804,6 +364,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Null</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event12 {#Event12}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Auto</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -1959,6 +534,21 @@
             </td>
         </tr></table>
 
+### Event13 {#Event13}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Await</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event130 {#Event130}
 
 
@@ -2104,6 +694,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Pub</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event14 {#Event14}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Become</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -2259,6 +864,21 @@
             </td>
         </tr></table>
 
+### Event15 {#Event15}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bitand</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event150 {#Event150}
 
 
@@ -2404,6 +1024,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Signed</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event16 {#Event16}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bitor</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -2559,6 +1194,21 @@
             </td>
         </tr></table>
 
+### Event17 {#Event17}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Bool</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event170 {#Event170}
 
 
@@ -2704,6 +1354,21 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Try</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event18 {#Event18}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Box</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -2859,6 +1524,21 @@
             </td>
         </tr></table>
 
+### Event19 {#Event19}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Break</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event190 {#Event190}
 
 
@@ -3004,6 +1684,36 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Var</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event2 {#Event2}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Alignof</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event20 {#Event20}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Byte</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>
@@ -3159,6 +1869,21 @@
             </td>
         </tr></table>
 
+### Event21 {#Event21}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Case</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
 ### Event210 {#Event210}
 
 
@@ -3214,6 +1939,1281 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>Zx</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event22 {#Event22}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Catch</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event23 {#Event23}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Chan</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event24 {#Event24}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Char</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event25 {#Event25}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Char16T</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event26 {#Event26}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Char32T</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event27 {#Event27}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Class</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event28 {#Event28}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CoAwait</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event29 {#Event29}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CoReturn</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event3 {#Event3}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>And</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event30 {#Event30}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CoYield</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event31 {#Event31}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>CodingTraits</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event32 {#Event32}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Compl</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event33 {#Event33}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Concept</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event34 {#Event34}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Const</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event35 {#Event35}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ConstCast</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event36 {#Event36}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Constexpr</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event37 {#Event37}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Continue</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event38 {#Event38}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Controller</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event39 {#Event39}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Covariant</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event4 {#Event4}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AndEq</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event40 {#Event40}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Crate</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event41 {#Event41}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Decltype</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event42 {#Event42}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Decoder</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event43 {#Event43}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Default</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event44 {#Event44}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Defer</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event45 {#Event45}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Deferred</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event46 {#Event46}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Delete</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event47 {#Event47}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Do</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event48 {#Event48}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Double</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event49 {#Event49}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Dynamic</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event5 {#Event5}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>As</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event50 {#Event50}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>DynamicCast</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event51 {#Event51}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Else</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event52 {#Event52}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Encoder</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event53 {#Event53}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>EnsureValuesInstantiated</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event54 {#Event54}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Enum</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event55 {#Event55}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Empty</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event56 {#Event56}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Err</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event57 {#Event57}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Explicit</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event58 {#Event58}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Export</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event59 {#Event59}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Extends</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event6 {#Event6}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Asm</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event60 {#Event60}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Extern</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event61 {#Event61}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>External</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event62 {#Event62}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Factory</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event63 {#Event63}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Fallthrough</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event64 {#Event64}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>False</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event65 {#Event65}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Fidl</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event66 {#Event66}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>FidlType</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event67 {#Event67}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Final</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event68 {#Event68}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Finally</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event69 {#Event69}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Float</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event7 {#Event7}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Assert</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event70 {#Event70}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Fn</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event71 {#Event71}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>For</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event72 {#Event72}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Friend</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event73 {#Event73}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Func</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event74 {#Event74}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Future</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event75 {#Event75}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Futures</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event76 {#Event76}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Get</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event77 {#Event77}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Go</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event78 {#Event78}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Goto</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event79 {#Event79}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>HasInvalidTag</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event8 {#Event8}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Async</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event80 {#Event80}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>HashCode</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event81 {#Event81}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>If</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event82 {#Event82}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Impl</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event83 {#Event83}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Implements</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event84 {#Event84}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Import</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event85 {#Event85}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>In</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event86 {#Event86}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Index</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event87 {#Event87}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Inline</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event88 {#Event88}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event89 {#Event89}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int16</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event9 {#Event9}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>AtomicCancel</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event90 {#Event90}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int32</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event91 {#Event91}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int64</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event92 {#Event92}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Int8</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event93 {#Event93}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Interface</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event94 {#Event94}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>InternalTag</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event95 {#Event95}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Is</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event96 {#Event96}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Let</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event97 {#Event97}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Lhs</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event98 {#Event98}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>Library</code></td>
+            <td>
+                <code><a class='link' href='#argtype'>argtype</a></code>
+            </td>
+        </tr></table>
+
+### Event99 {#Event99}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>List</code></td>
             <td>
                 <code><a class='link' href='#argtype'>argtype</a></code>
             </td>

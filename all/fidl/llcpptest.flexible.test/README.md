@@ -11,49 +11,6 @@
 <p>The server will be implemented manually to purposefully return xunion/tables
 with an unknown ordinal.</p>
 
-### GetUnknownXUnionMoreBytes {#GetUnknownXUnionMoreBytes}
-
-<p>Receive a xunion with an unknown ordinal (suppose coming from a newer
-server) which contains more bytes than the current max message size.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>xu</code></td>
-            <td>
-                <code><a class='link' href='#FlexibleXUnion'>FlexibleXUnion</a></code>
-            </td>
-        </tr></table>
-
-### GetUnknownXUnionMoreHandles {#GetUnknownXUnionMoreHandles}
-
-<p>Receive a xunion with an unknown ordinal (suppose coming from a newer
-server) which contains more handles than the current max message handle
-count.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>xu</code></td>
-            <td>
-                <code><a class='link' href='#FlexibleXUnion'>FlexibleXUnion</a></code>
-            </td>
-        </tr></table>
-
 ### GetUnknownTableMoreBytes {#GetUnknownTableMoreBytes}
 
 <p>Receive a table with an unknown ordinal (suppose coming from a newer
@@ -94,6 +51,49 @@ count.</p>
             <td><code>t</code></td>
             <td>
                 <code><a class='link' href='#FlexibleTable'>FlexibleTable</a></code>
+            </td>
+        </tr></table>
+
+### GetUnknownXUnionMoreBytes {#GetUnknownXUnionMoreBytes}
+
+<p>Receive a xunion with an unknown ordinal (suppose coming from a newer
+server) which contains more bytes than the current max message size.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleXUnion'>FlexibleXUnion</a></code>
+            </td>
+        </tr></table>
+
+### GetUnknownXUnionMoreHandles {#GetUnknownXUnionMoreHandles}
+
+<p>Receive a xunion with an unknown ordinal (suppose coming from a newer
+server) which contains more handles than the current max message handle
+count.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#FlexibleXUnion'>FlexibleXUnion</a></code>
             </td>
         </tr></table>
 

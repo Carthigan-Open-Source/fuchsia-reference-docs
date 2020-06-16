@@ -5,6 +5,75 @@
 
 ## **PROTOCOLS**
 
+## Device {#Device}
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#49)*
+
+
+### ClearFunctions {#ClearFunctions}
+
+<p>Tells the device to remove the child devices for the configuration's interfaces
+and reset the list of functions to empty.
+The caller should wait for the <code>FunctionsCleared</code> event.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetConfiguration {#SetConfiguration}
+
+<p>Sets the device's descriptors, adds the functions and creates the child devices for the
+configuration's interfaces.
+At least one function descriptor must be provided.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_desc</code></td>
+            <td>
+                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
+            </td>
+        </tr><tr>
+            <td><code>function_descriptors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FunctionDescriptor'>FunctionDescriptor</a>&gt;[32]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_SetConfiguration_Result'>Device_SetConfiguration_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetStateChangeListener {#SetStateChangeListener}
+
+<p>Adds a state change listener that is invoked when a state change completes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Events'>Events</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## Events {#Events}
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#42)*
 
@@ -39,117 +108,9 @@ method on the Device protocol.</p>
 
 
 
-## Device {#Device}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#49)*
-
-
-### SetConfiguration {#SetConfiguration}
-
-<p>Sets the device's descriptors, adds the functions and creates the child devices for the
-configuration's interfaces.
-At least one function descriptor must be provided.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_desc</code></td>
-            <td>
-                <code><a class='link' href='#DeviceDescriptor'>DeviceDescriptor</a></code>
-            </td>
-        </tr><tr>
-            <td><code>function_descriptors</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FunctionDescriptor'>FunctionDescriptor</a>&gt;[32]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_SetConfiguration_Result'>Device_SetConfiguration_Result</a></code>
-            </td>
-        </tr></table>
-
-### ClearFunctions {#ClearFunctions}
-
-<p>Tells the device to remove the child devices for the configuration's interfaces
-and reset the list of functions to empty.
-The caller should wait for the <code>FunctionsCleared</code> event.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### SetStateChangeListener {#SetStateChangeListener}
-
-<p>Adds a state change listener that is invoked when a state change completes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>listener</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Events'>Events</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 
 
 ## **STRUCTS**
-
-### Device_SetConfiguration_Response {#Device_SetConfiguration_Response}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#55)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### FunctionDescriptor {#FunctionDescriptor}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#14)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>interface_class</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>interface_subclass</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>interface_protocol</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### DeviceDescriptor {#DeviceDescriptor}
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#22)*
@@ -238,6 +199,45 @@ except for the string fields.</p>
             <td>No default</td>
         </tr><tr>
             <td><code>b_num_configurations</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_SetConfiguration_Response {#Device_SetConfiguration_Response}
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#55)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### FunctionDescriptor {#FunctionDescriptor}
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>interface_class</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>interface_subclass</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>interface_protocol</code></td>
             <td>
                 <code>uint8</code>
             </td>

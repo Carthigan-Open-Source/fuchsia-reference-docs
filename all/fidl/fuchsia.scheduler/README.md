@@ -9,22 +9,17 @@
 *Defined in [fuchsia.scheduler/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scheduler/profile.fidl#15)*
 
 
-### GetProfile {#GetProfile}
+### GetCpuAffinityProfile {#GetCpuAffinityProfile}
 
-<p>Obtain a profile handle.</p>
+<p>Obtain a handle for a profile that sets CPU affinity.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>priority</code></td>
+            <td><code>cpu_mask</code></td>
             <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
+                <code><a class='link' href='#CpuSet'>CpuSet</a></code>
             </td>
         </tr></table>
 
@@ -89,17 +84,22 @@
             </td>
         </tr></table>
 
-### GetCpuAffinityProfile {#GetCpuAffinityProfile}
+### GetProfile {#GetProfile}
 
-<p>Obtain a handle for a profile that sets CPU affinity.</p>
+<p>Obtain a profile handle.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>cpu_mask</code></td>
+            <td><code>priority</code></td>
             <td>
-                <code><a class='link' href='#CpuSet'>CpuSet</a></code>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
             </td>
         </tr></table>
 

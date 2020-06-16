@@ -529,6 +529,16 @@
 
 
 
+### Empty {#Empty}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### Encoder {#Encoder}
 
 
@@ -550,16 +560,6 @@
 
 
 ### Enum {#Enum}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Empty {#Empty}
 
 
 #### Request

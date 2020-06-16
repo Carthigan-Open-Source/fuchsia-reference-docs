@@ -35,208 +35,22 @@
             </td>
         </tr></table>
 
-### Rebind {#Rebind}
+### ConfigureAutoSuspend {#ConfigureAutoSuspend}
 
-<p>This api will unbind all the children of this device and bind the
-requested driver. If the driver is empty, it will autobind.
-The Rebind will not return until the bind completes.</p>
+<p>Configure autosuspend of device to this deepest sleep state.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>driver</code></td>
+            <td><code>enable</code></td>
             <td>
-                <code>string[1024]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_Rebind_Result'>Controller_Rebind_Result</a></code>
-            </td>
-        </tr></table>
-
-### UnbindChildren {#UnbindChildren}
-
-<p>This api will unbind all the children of this device synchronously.
-This will avoid watching for device removal by the clients.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_UnbindChildren_Result'>Controller_UnbindChildren_Result</a></code>
-            </td>
-        </tr></table>
-
-### ScheduleUnbind {#ScheduleUnbind}
-
-<p>Disconnect this device and allow its parent to be bound again.
-This may not complete before it returns.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_ScheduleUnbind_Result'>Controller_ScheduleUnbind_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetDriverName {#GetDriverName}
-
-<p>Return the name of the driver managing this the device</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code>bool</code>
             </td>
         </tr><tr>
-            <td><code>name</code></td>
+            <td><code>requested_deepest_sleep_state</code></td>
             <td>
-                <code>string[32]?</code>
-            </td>
-        </tr></table>
-
-### GetDeviceName {#GetDeviceName}
-
-<p>Return the name of the device</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-        </tr></table>
-
-### GetTopologicalPath {#GetTopologicalPath}
-
-<p>Return the topological path for this device</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_GetTopologicalPath_Result'>Controller_GetTopologicalPath_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetEventHandle {#GetEventHandle}
-
-<p>Get an event for monitoring device conditions (see <code>DEVICE_SIGNAL_*</code> constants)</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;?</code>
-            </td>
-        </tr></table>
-
-### GetDriverLogFlags {#GetDriverLogFlags}
-
-<p>Return the current logging flags for this device's driver</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### SetDriverLogFlags {#SetDriverLogFlags}
-
-<p>Set the logging flags for this device's driver.
-Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
-Each set bit in <code>set_flags</code> will then be set in the log flags state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>clear_flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>set_flags</code></td>
-            <td>
-                <code>uint32</code>
+                <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
             </td>
         </tr></table>
 
@@ -248,55 +62,6 @@ Each set bit in <code>set_flags</code> will then be set in the log flags state.<
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### RunCompatibilityTests {#RunCompatibilityTests}
-
-<p>Runs compatibility tests for the driver that binds to this device.
-The <code>hook_wait_time</code> is the time that the driver expects to take for
-each device hook in nanoseconds.
-Returns whether the driver passed the compatibility check.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>hook_wait_time</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### GetDevicePowerCaps {#GetDevicePowerCaps}
-
-<p>Gets the device power capabilities. Used by the system wide power manager
-to manage power for this device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_GetDevicePowerCaps_Result'>Controller_GetDevicePowerCaps_Result</a></code>
             </td>
         </tr></table>
 
@@ -320,6 +85,26 @@ state that the device will be in, after it is resumed.</p>
             <td><code>out_state</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetDeviceName {#GetDeviceName}
+
+<p>Return the name of the device</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]</code>
             </td>
         </tr></table>
 
@@ -349,20 +134,15 @@ to manage power for this device.</p>
             </td>
         </tr></table>
 
-### UpdatePowerStateMapping {#UpdatePowerStateMapping}
+### GetDevicePowerCaps {#GetDevicePowerCaps}
 
-<p>Updates the mapping between system power states to device power states. Used by the system
-wide power manager to manage power for this device</p>
+<p>Gets the device power capabilities. Used by the system wide power manager
+to manage power for this device.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>mapping</code></td>
-            <td>
-                <code>[7]</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
@@ -371,7 +151,82 @@ wide power manager to manage power for this device</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Controller_UpdatePowerStateMapping_Result'>Controller_UpdatePowerStateMapping_Result</a></code>
+                <code><a class='link' href='#Controller_GetDevicePowerCaps_Result'>Controller_GetDevicePowerCaps_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetDriverLogFlags {#GetDriverLogFlags}
+
+<p>Return the current logging flags for this device's driver</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetDriverName {#GetDriverName}
+
+<p>Return the name of the driver managing this the device</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]?</code>
+            </td>
+        </tr></table>
+
+### GetEventHandle {#GetEventHandle}
+
+<p>Get an event for monitoring device conditions (see <code>DEVICE_SIGNAL_*</code> constants)</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;?</code>
             </td>
         </tr></table>
 
@@ -396,20 +251,39 @@ wide power manager to manage power for this device.</p>
             </td>
         </tr></table>
 
-### Suspend {#Suspend}
+### GetTopologicalPath {#GetTopologicalPath}
 
-<p>Transition this device from a working to a sleep state or from a sleep state to a deeper sleep
-state.
-On success, the out_state is same as requested_state.
-On failure, the out_state is the state the device is currently in.</p>
+<p>Return the topological path for this device</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_GetTopologicalPath_Result'>Controller_GetTopologicalPath_Result</a></code>
+            </td>
+        </tr></table>
+
+### Rebind {#Rebind}
+
+<p>This api will unbind all the children of this device and bind the
+requested driver. If the driver is empty, it will autobind.
+The Rebind will not return until the bind completes.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>requested_state</code></td>
+            <td><code>driver</code></td>
             <td>
-                <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
+                <code>string[1024]</code>
             </td>
         </tr></table>
 
@@ -418,14 +292,9 @@ On failure, the out_state is the state the device is currently in.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>out_state</code></td>
-            <td>
-                <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
+                <code><a class='link' href='#Controller_Rebind_Result'>Controller_Rebind_Result</a></code>
             </td>
         </tr></table>
 
@@ -471,6 +340,87 @@ in this case.</p>
             </td>
         </tr></table>
 
+### RunCompatibilityTests {#RunCompatibilityTests}
+
+<p>Runs compatibility tests for the driver that binds to this device.
+The <code>hook_wait_time</code> is the time that the driver expects to take for
+each device hook in nanoseconds.
+Returns whether the driver passed the compatibility check.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>hook_wait_time</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### ScheduleUnbind {#ScheduleUnbind}
+
+<p>Disconnect this device and allow its parent to be bound again.
+This may not complete before it returns.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ScheduleUnbind_Result'>Controller_ScheduleUnbind_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetDriverLogFlags {#SetDriverLogFlags}
+
+<p>Set the logging flags for this device's driver.
+Each set bit in <code>clear_flags</code> will be cleared in the log flags state.
+Each set bit in <code>set_flags</code> will then be set in the log flags state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clear_flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>set_flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### SetPerformanceState {#SetPerformanceState}
 
 <p>Set the performance state of this device to the requested performance state. This is only
@@ -511,20 +461,18 @@ is the state that the device is currently in.</p>
             </td>
         </tr></table>
 
-### ConfigureAutoSuspend {#ConfigureAutoSuspend}
+### Suspend {#Suspend}
 
-<p>Configure autosuspend of device to this deepest sleep state.</p>
+<p>Transition this device from a working to a sleep state or from a sleep state to a deeper sleep
+state.
+On success, the out_state is same as requested_state.
+On failure, the out_state is the state the device is currently in.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr><tr>
-            <td><code>requested_deepest_sleep_state</code></td>
+            <td><code>requested_state</code></td>
             <td>
                 <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
             </td>
@@ -538,6 +486,58 @@ is the state that the device is currently in.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>out_state</code></td>
+            <td>
+                <code><a class='link' href='#DevicePowerState'>DevicePowerState</a></code>
+            </td>
+        </tr></table>
+
+### UnbindChildren {#UnbindChildren}
+
+<p>This api will unbind all the children of this device synchronously.
+This will avoid watching for device removal by the clients.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_UnbindChildren_Result'>Controller_UnbindChildren_Result</a></code>
+            </td>
+        </tr></table>
+
+### UpdatePowerStateMapping {#UpdatePowerStateMapping}
+
+<p>Updates the mapping between system power states to device power states. Used by the system
+wide power manager to manage power for this device</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mapping</code></td>
+            <td>
+                <code>[7]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_UpdatePowerStateMapping_Result'>Controller_UpdatePowerStateMapping_Result</a></code>
             </td>
         </tr></table>
 
@@ -579,31 +579,36 @@ is the state that the device is currently in.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_Rebind_Response {#Controller_Rebind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
+### Controller_GetDevicePowerCaps_Response {#Controller_GetDevicePowerCaps_Response}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>dpstates</code></td>
+            <td>
+                <code>[5]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
-### Controller_UnbindChildren_Response {#Controller_UnbindChildren_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
+### Controller_GetPowerStateMapping_Response {#Controller_GetPowerStateMapping_Response}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Controller_ScheduleUnbind_Response {#Controller_ScheduleUnbind_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>mapping</code></td>
+            <td>
+                <code>[7]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Controller_GetTopologicalPath_Response {#Controller_GetTopologicalPath_Response}
@@ -622,20 +627,31 @@ is the state that the device is currently in.</p>
         </tr>
 </table>
 
-### Controller_GetDevicePowerCaps_Response {#Controller_GetDevicePowerCaps_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
+### Controller_Rebind_Response {#Controller_Rebind_Response}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>dpstates</code></td>
-            <td>
-                <code>[5]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Controller_ScheduleUnbind_Response {#Controller_ScheduleUnbind_Response}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Controller_UnbindChildren_Response {#Controller_UnbindChildren_Response}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Controller_UpdatePowerStateMapping_Response {#Controller_UpdatePowerStateMapping_Response}
@@ -647,18 +663,36 @@ is the state that the device is currently in.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Controller_GetPowerStateMapping_Response {#Controller_GetPowerStateMapping_Response}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
+### DevicePerformanceStateInfo {#DevicePerformanceStateInfo}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#108)*
 
+<p>Performance state info for a device. A performance state is relevant only
+when the device is in non-sleeping working device power state.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mapping</code></td>
+            <td><code>state_id</code></td>
             <td>
-                <code>[7]</code>
+                <code>int32</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>restore_latency</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Restore time for coming out of this state to fully working performance state.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>is_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Is this state supported?</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -711,36 +745,18 @@ is the state that the device is currently in.</p>
         </tr>
 </table>
 
-### DevicePerformanceStateInfo {#DevicePerformanceStateInfo}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#108)*
+### NameProvider_GetDeviceName_Response {#NameProvider_GetDeviceName_Response}
+*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#19)*
 
-<p>Performance state info for a device. A performance state is relevant only
-when the device is in non-sleeping working device power state.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state_id</code></td>
+            <td><code>name</code></td>
             <td>
-                <code>int32</code>
+                <code>string[255]</code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>restore_latency</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>Restore time for coming out of this state to fully working performance state.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>is_supported</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Is this state supported?</p>
-</td>
             <td>No default</td>
         </tr>
 </table>
@@ -782,22 +798,6 @@ when the device is in non-sleeping working device power state.</p>
             <td><p>Performance state that the device should be in, for this system power state.
 Only applicable, if the dev_state is a working state (DEVICE_POWER_STATE_D0).</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### NameProvider_GetDeviceName_Response {#NameProvider_GetDeviceName_Response}
-*Defined in [fuchsia.device/name-provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#19)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -897,15 +897,15 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td></td>
         </tr></table>
 
-### Controller_Rebind_Result {#Controller_Rebind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
+### Controller_GetDevicePowerCaps_Result {#Controller_GetDevicePowerCaps_Result}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Controller_Rebind_Response'>Controller_Rebind_Response</a></code>
+                <code><a class='link' href='#Controller_GetDevicePowerCaps_Response'>Controller_GetDevicePowerCaps_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -916,34 +916,15 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td></td>
         </tr></table>
 
-### Controller_UnbindChildren_Result {#Controller_UnbindChildren_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
+### Controller_GetPowerStateMapping_Result {#Controller_GetPowerStateMapping_Result}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Controller_UnbindChildren_Response'>Controller_UnbindChildren_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Controller_ScheduleUnbind_Result {#Controller_ScheduleUnbind_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_ScheduleUnbind_Response'>Controller_ScheduleUnbind_Response</a></code>
+                <code><a class='link' href='#Controller_GetPowerStateMapping_Response'>Controller_GetPowerStateMapping_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -973,15 +954,53 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td></td>
         </tr></table>
 
-### Controller_GetDevicePowerCaps_Result {#Controller_GetDevicePowerCaps_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#175)*
+### Controller_Rebind_Result {#Controller_Rebind_Result}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#139)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Controller_GetDevicePowerCaps_Response'>Controller_GetDevicePowerCaps_Response</a></code>
+                <code><a class='link' href='#Controller_Rebind_Response'>Controller_Rebind_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Controller_ScheduleUnbind_Result {#Controller_ScheduleUnbind_Result}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#147)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ScheduleUnbind_Response'>Controller_ScheduleUnbind_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Controller_UnbindChildren_Result {#Controller_UnbindChildren_Result}
+*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#143)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_UnbindChildren_Response'>Controller_UnbindChildren_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1001,25 +1020,6 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_UpdatePowerStateMapping_Response'>Controller_UpdatePowerStateMapping_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Controller_GetPowerStateMapping_Result {#Controller_GetPowerStateMapping_Result}
-*Defined in [fuchsia.device/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#193)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_GetPowerStateMapping_Response'>Controller_GetPowerStateMapping_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1056,105 +1056,29 @@ Device may be powered by other auxiliary supplies to support wake capability.</p
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DEVICE_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#11">MAX_DEVICE_NAME_LEN</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Maxmium length for a device name</p>
-</td>
-        </tr>
-    <tr id="MAX_DEVICE_PATH_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#13">MAX_DEVICE_PATH_LEN</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Maximum length of a device path</p>
-</td>
-        </tr>
-    <tr id="MAX_DRIVER_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#15">MAX_DRIVER_NAME_LEN</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Maxmium length for a driver name</p>
-</td>
-        </tr>
-    <tr id="MAX_DRIVER_PATH_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#17">MAX_DRIVER_PATH_LEN</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Maximum length for a driver path</p>
-</td>
-        </tr>
-    <tr id="MAX_DEVICE_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#20">MAX_DEVICE_POWER_STATES</a></td>
-            <td>
-                    <code>5</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum device power states. In future this should account
-for performance states.</p>
-</td>
-        </tr>
-    <tr id="MIN_DEVICE_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#21">MIN_DEVICE_POWER_STATES</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_DEVICE_NAME">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#9">DEFAULT_DEVICE_NAME</a></td>
+            <td><code>fuchsia</code></td>
+                    <td><code>String</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_DEVICE_PERFORMANCE_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#22">MAX_DEVICE_PERFORMANCE_STATES</a></td>
+    <tr id="DEVICE_NAME_MAX">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#13">DEVICE_NAME_MAX</a></td>
             <td>
-                    <code>20</code>
+                    <code>255</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MIN_DEVICE_PERFORMANCE_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#23">MIN_DEVICE_PERFORMANCE_STATES</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="DEVICE_SIGNAL_READABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#27">DEVICE_SIGNAL_READABLE</a></td>
-            <td>
-                    <code>16777216</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Signal that will be active on a device event handle if the device's read() method
-will return data.</p>
+            <td><p>Maximum length of a device name (without a null byte), based on
+HOST_NAME_MAX as defined by &lt;limits.h&gt;.</p>
 </td>
         </tr>
-    <tr id="DEVICE_SIGNAL_OOB">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#31">DEVICE_SIGNAL_OOB</a></td>
+    <tr id="DEVICE_PERFORMANCE_STATE_P0">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#87">DEVICE_PERFORMANCE_STATE_P0</a></td>
             <td>
-                    <code>33554432</code>
+                    <code>0</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Signal that will be active on a device event handle if the device has some out-of-band
-mechanism that needs attention.
-This is primarily used by the PTY support.</p>
-</td>
-        </tr>
-    <tr id="DEVICE_SIGNAL_WRITABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#34">DEVICE_SIGNAL_WRITABLE</a></td>
-            <td>
-                    <code>67108864</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Signal that will be active on a device event handle if the device's write() method
-will accept data.</p>
+            <td><p>[MANDATORY] Default performance state when the device is in DEVICE_POWER_STATE_D0</p>
 </td>
         </tr>
     <tr id="DEVICE_SIGNAL_ERROR">
@@ -1177,30 +1101,106 @@ This is primarily used by the PTY support.</p>
 This is primarily used by the PTY support.</p>
 </td>
         </tr>
-    <tr id="DEVICE_PERFORMANCE_STATE_P0">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#87">DEVICE_PERFORMANCE_STATE_P0</a></td>
+    <tr id="DEVICE_SIGNAL_OOB">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#31">DEVICE_SIGNAL_OOB</a></td>
             <td>
-                    <code>0</code>
+                    <code>33554432</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>[MANDATORY] Default performance state when the device is in DEVICE_POWER_STATE_D0</p>
+            <td><p>Signal that will be active on a device event handle if the device has some out-of-band
+mechanism that needs attention.
+This is primarily used by the PTY support.</p>
 </td>
         </tr>
-    <tr id="DEFAULT_DEVICE_NAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#9">DEFAULT_DEVICE_NAME</a></td>
-            <td><code>fuchsia</code></td>
-                    <td><code>String</code></td>
+    <tr id="DEVICE_SIGNAL_READABLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#27">DEVICE_SIGNAL_READABLE</a></td>
+            <td>
+                    <code>16777216</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Signal that will be active on a device event handle if the device's read() method
+will return data.</p>
+</td>
+        </tr>
+    <tr id="DEVICE_SIGNAL_WRITABLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#34">DEVICE_SIGNAL_WRITABLE</a></td>
+            <td>
+                    <code>67108864</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Signal that will be active on a device event handle if the device's write() method
+will accept data.</p>
+</td>
+        </tr>
+    <tr id="MAX_DEVICE_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#11">MAX_DEVICE_NAME_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maxmium length for a device name</p>
+</td>
+        </tr>
+    <tr id="MAX_DEVICE_PATH_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#13">MAX_DEVICE_PATH_LEN</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum length of a device path</p>
+</td>
+        </tr>
+    <tr id="MAX_DEVICE_PERFORMANCE_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#22">MAX_DEVICE_PERFORMANCE_STATES</a></td>
+            <td>
+                    <code>20</code>
+                </td>
+                <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="DEVICE_NAME_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/name-provider.fidl#13">DEVICE_NAME_MAX</a></td>
+    <tr id="MAX_DEVICE_POWER_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#20">MAX_DEVICE_POWER_STATES</a></td>
             <td>
-                    <code>255</code>
+                    <code>5</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum length of a device name (without a null byte), based on
-HOST_NAME_MAX as defined by &lt;limits.h&gt;.</p>
+            <td><p>Maximum device power states. In future this should account
+for performance states.</p>
 </td>
+        </tr>
+    <tr id="MAX_DRIVER_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#15">MAX_DRIVER_NAME_LEN</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maxmium length for a driver name</p>
+</td>
+        </tr>
+    <tr id="MAX_DRIVER_PATH_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#17">MAX_DRIVER_PATH_LEN</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum length for a driver path</p>
+</td>
+        </tr>
+    <tr id="MIN_DEVICE_PERFORMANCE_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#23">MIN_DEVICE_PERFORMANCE_STATES</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MIN_DEVICE_POWER_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device/controller.fidl#21">MIN_DEVICE_POWER_STATES</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
         </tr>
     
 </table>

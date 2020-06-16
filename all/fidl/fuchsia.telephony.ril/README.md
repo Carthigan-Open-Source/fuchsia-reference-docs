@@ -28,42 +28,6 @@
             </td>
         </tr></table>
 
-## Setup {#Setup}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#46)*
-
-<p>The Standard Fuchsia RIL (FRIL)</p>
-
-### ConnectTransport {#ConnectTransport}
-
-<p>Hand a transport <code>channel</code> to the RIL service connecting it to the modem. Most
-modems will require this to be the first method called, since they are dependent
-on this. If a connection is already active, it will return false. If the channel
-is set successfully, it will return true.</p>
-<p>Called globaly per-modem, not per client connection.</p>
-<p>Implementation Detail: current services speak QMI but others will most likely speak other
-binary formats.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Setup_ConnectTransport_Result'>Setup_ConnectTransport_Result</a></code>
-            </td>
-        </tr></table>
-
 ## RadioInterfaceLayer {#RadioInterfaceLayer}
 *Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#61)*
 
@@ -86,51 +50,6 @@ binary formats.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_GetDeviceIdentity_Result'>RadioInterfaceLayer_GetDeviceIdentity_Result</a></code>
-            </td>
-        </tr></table>
-
-### RadioPowerStatus {#RadioPowerStatus}
-
-<p>Power state of the radio. Currently on On or Off.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#RadioInterfaceLayer_RadioPowerStatus_Result'>RadioInterfaceLayer_RadioPowerStatus_Result</a></code>
-            </td>
-        </tr></table>
-
-### StartNetwork {#StartNetwork}
-
-<p>Activate a network connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>apn</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#RadioInterfaceLayer_StartNetwork_Result'>RadioInterfaceLayer_StartNetwork_Result</a></code>
             </td>
         </tr></table>
 
@@ -174,6 +93,26 @@ binary formats.</p>
             </td>
         </tr></table>
 
+### RadioPowerStatus {#RadioPowerStatus}
+
+<p>Power state of the radio. Currently on On or Off.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RadioInterfaceLayer_RadioPowerStatus_Result'>RadioInterfaceLayer_RadioPowerStatus_Result</a></code>
+            </td>
+        </tr></table>
+
 ### RawCommand {#RawCommand}
 
 <p>Raw string to send to modem for development.</p>
@@ -199,114 +138,70 @@ binary formats.</p>
             </td>
         </tr></table>
 
+### StartNetwork {#StartNetwork}
+
+<p>Activate a network connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>apn</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RadioInterfaceLayer_StartNetwork_Result'>RadioInterfaceLayer_StartNetwork_Result</a></code>
+            </td>
+        </tr></table>
+
+## Setup {#Setup}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#46)*
+
+<p>The Standard Fuchsia RIL (FRIL)</p>
+
+### ConnectTransport {#ConnectTransport}
+
+<p>Hand a transport <code>channel</code> to the RIL service connecting it to the modem. Most
+modems will require this to be the first method called, since they are dependent
+on this. If a connection is already active, it will return false. If the channel
+is set successfully, it will return true.</p>
+<p>Called globaly per-modem, not per client connection.</p>
+<p>Implementation Detail: current services speak QMI but others will most likely speak other
+binary formats.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Setup_ConnectTransport_Result'>Setup_ConnectTransport_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### Setup_ConnectTransport_Response {#Setup_ConnectTransport_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#56)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### RadioInterfaceLayer_GetDeviceIdentity_Response {#RadioInterfaceLayer_GetDeviceIdentity_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#63)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>imei</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RadioInterfaceLayer_RadioPowerStatus_Response {#RadioInterfaceLayer_RadioPowerStatus_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#66)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#RadioPowerState'>RadioPowerState</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RadioInterfaceLayer_StartNetwork_Response {#RadioInterfaceLayer_StartNetwork_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#69)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>conn</code></td>
-            <td>
-                <code><a class='link' href='#NetworkConnection'>NetworkConnection</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RadioInterfaceLayer_GetNetworkSettings_Response {#RadioInterfaceLayer_GetNetworkSettings_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#72)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#NetworkSettings'>NetworkSettings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RadioInterfaceLayer_GetSignalStrength_Response {#RadioInterfaceLayer_GetSignalStrength_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#75)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>dbm</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RadioInterfaceLayer_RawCommand_Response {#RadioInterfaceLayer_RawCommand_Response}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#78)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### NetworkSettings {#NetworkSettings}
 *Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#36)*
@@ -350,6 +245,111 @@ binary formats.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### RadioInterfaceLayer_GetDeviceIdentity_Response {#RadioInterfaceLayer_GetDeviceIdentity_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#63)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>imei</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RadioInterfaceLayer_GetNetworkSettings_Response {#RadioInterfaceLayer_GetNetworkSettings_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#72)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#NetworkSettings'>NetworkSettings</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RadioInterfaceLayer_GetSignalStrength_Response {#RadioInterfaceLayer_GetSignalStrength_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#75)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>dbm</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RadioInterfaceLayer_RadioPowerStatus_Response {#RadioInterfaceLayer_RadioPowerStatus_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#66)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#RadioPowerState'>RadioPowerState</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RadioInterfaceLayer_RawCommand_Response {#RadioInterfaceLayer_RawCommand_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#78)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RadioInterfaceLayer_StartNetwork_Response {#RadioInterfaceLayer_StartNetwork_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#69)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>conn</code></td>
+            <td>
+                <code><a class='link' href='#NetworkConnection'>NetworkConnection</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Setup_ConnectTransport_Response {#Setup_ConnectTransport_Response}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -419,25 +419,6 @@ that is currently unsupported.</p>
 
 ## **UNIONS**
 
-### Setup_ConnectTransport_Result {#Setup_ConnectTransport_Result}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#56)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Setup_ConnectTransport_Response'>Setup_ConnectTransport_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#RilError'>RilError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### RadioInterfaceLayer_GetDeviceIdentity_Result {#RadioInterfaceLayer_GetDeviceIdentity_Result}
 *Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#63)*
 
@@ -447,44 +428,6 @@ that is currently unsupported.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_GetDeviceIdentity_Response'>RadioInterfaceLayer_GetDeviceIdentity_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#RilError'>RilError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### RadioInterfaceLayer_RadioPowerStatus_Result {#RadioInterfaceLayer_RadioPowerStatus_Result}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#66)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RadioInterfaceLayer_RadioPowerStatus_Response'>RadioInterfaceLayer_RadioPowerStatus_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#RilError'>RilError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### RadioInterfaceLayer_StartNetwork_Result {#RadioInterfaceLayer_StartNetwork_Result}
-*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#69)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RadioInterfaceLayer_StartNetwork_Response'>RadioInterfaceLayer_StartNetwork_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -533,6 +476,25 @@ that is currently unsupported.</p>
             <td></td>
         </tr></table>
 
+### RadioInterfaceLayer_RadioPowerStatus_Result {#RadioInterfaceLayer_RadioPowerStatus_Result}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#66)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RadioInterfaceLayer_RadioPowerStatus_Response'>RadioInterfaceLayer_RadioPowerStatus_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RilError'>RilError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### RadioInterfaceLayer_RawCommand_Result {#RadioInterfaceLayer_RawCommand_Result}
 *Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#78)*
 
@@ -542,6 +504,44 @@ that is currently unsupported.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#RadioInterfaceLayer_RawCommand_Response'>RadioInterfaceLayer_RawCommand_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RilError'>RilError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RadioInterfaceLayer_StartNetwork_Result {#RadioInterfaceLayer_StartNetwork_Result}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#69)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RadioInterfaceLayer_StartNetwork_Response'>RadioInterfaceLayer_StartNetwork_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#RilError'>RilError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Setup_ConnectTransport_Result {#Setup_ConnectTransport_Result}
+*Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#56)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Setup_ConnectTransport_Response'>Setup_ConnectTransport_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

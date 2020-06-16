@@ -173,6 +173,45 @@ more specific statuses. Retry is optional.</p>
 
 ## **TABLES**
 
+### RedirectTarget {#RedirectTarget}
+
+
+*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#80)*
+
+<p>A description of the redirect the server requested.</p>
+<p>The semantics of an HTTP redirect vary according to the status code use to
+generate the redirect. This structure ensures that the loader and its client
+agree on the interpretation of the redirect response from the server.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>method</code></td>
+            <td>
+                <code><a class='link' href='#Method'>Method</a></code>
+            </td>
+            <td><p>The HTTP method the server suggested for the redirect.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>The URL the server suggested for the redirect.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>referrer</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
+            </td>
+            <td><p>The referrer the server suggested for the redirect.</p>
+</td>
+        </tr></table>
+
 ### Request {#Request}
 
 
@@ -227,45 +266,6 @@ Content-Length header will automatically be added.</p>
             </td>
             <td><p>Determines when to give up on waiting for a response from the server. If no deadline is
 provided, the implementation will provide a reasonable default.</p>
-</td>
-        </tr></table>
-
-### RedirectTarget {#RedirectTarget}
-
-
-*Defined in [fuchsia.net.http/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#80)*
-
-<p>A description of the redirect the server requested.</p>
-<p>The semantics of an HTTP redirect vary according to the status code use to
-generate the redirect. This structure ensures that the loader and its client
-agree on the interpretation of the redirect response from the server.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>method</code></td>
-            <td>
-                <code><a class='link' href='#Method'>Method</a></code>
-            </td>
-            <td><p>The HTTP method the server suggested for the redirect.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
-            </td>
-            <td><p>The URL the server suggested for the redirect.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>referrer</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
-            </td>
-            <td><p>The referrer the server suggested for the redirect.</p>
 </td>
         </tr></table>
 

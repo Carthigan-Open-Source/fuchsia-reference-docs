@@ -12,22 +12,6 @@
 a bus is a broadcast pub/sub network that distributes Events.
 Events are not stored, only forwarded to attached clients.</p>
 
-### Publish {#Publish}
-
-<p>Publishes event on the bus.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Event'>Event</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### EnsurePublish {#EnsurePublish}
 
 <p>Publishes data on bus and only returns when data has been dispatched.
@@ -51,22 +35,6 @@ but it cannot guarantee that all clients will have observed the event before it 
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnBusData {#OnBusData}
-
-<p>Notifies client of new event.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Event'>Event</a></code>
-            </td>
-        </tr></table>
-
 ### GetClients {#GetClients}
 
 <p>Get list of named clients.</p>
@@ -84,6 +52,22 @@ but it cannot guarantee that all clients will have observed the event before it 
             <td><code>clients</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
+### OnBusData {#OnBusData}
+
+<p>Notifies client of new event.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Event'>Event</a></code>
             </td>
         </tr></table>
 
@@ -120,6 +104,22 @@ client present on the bus at the moment it joined.</p>
                 <code>string</code>
             </td>
         </tr></table>
+
+### Publish {#Publish}
+
+<p>Publishes event on the bus.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Event'>Event</a></code>
+            </td>
+        </tr></table>
+
+
 
 ### WaitForClients {#WaitForClients}
 

@@ -9,31 +9,6 @@
 *Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#98)*
 
 
-### GetInfo {#GetInfo}
-
-<p>Get information about the device's current state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#ThermalInfo'>ThermalInfo</a>?</code>
-            </td>
-        </tr></table>
-
 ### GetDeviceInfo {#GetDeviceInfo}
 
 <p>Get information about the device's thermal capabilities and trip points.</p>
@@ -90,9 +65,39 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetTemperatureCelsius {#GetTemperatureCelsius}
+### GetDvfsOperatingPoint {#GetDvfsOperatingPoint}
 
-<p>Get the current temperature in degrees Celsius.</p>
+<p>Get the current operating point index.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>power_domain</code></td>
+            <td>
+                <code><a class='link' href='#PowerDomain'>PowerDomain</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>op_idx</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+### GetFanLevel {#GetFanLevel}
+
+<p>Get the current fan level.</p>
 
 #### Request
 <table>
@@ -109,9 +114,34 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr><tr>
-            <td><code>temp</code></td>
+            <td><code>fan_level</code></td>
             <td>
-                <code>float32</code>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetInfo {#GetInfo}
+
+<p>Get information about the device's current state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#ThermalInfo'>ThermalInfo</a>?</code>
             </td>
         </tr></table>
 
@@ -166,64 +196,28 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetTripCelsius {#SetTripCelsius}
+### GetTemperatureCelsius {#GetTemperatureCelsius}
 
-<p>Sets a trip point in degrees Celsius. When the sensor reaches the trip point temperature the
-device will notify on an event.</p>
+<p>Get the current temperature in degrees Celsius.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr><tr>
             <td><code>temp</code></td>
             <td>
                 <code>float32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetDvfsOperatingPoint {#GetDvfsOperatingPoint}
-
-<p>Get the current operating point index.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>power_domain</code></td>
-            <td>
-                <code><a class='link' href='#PowerDomain'>PowerDomain</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>op_idx</code></td>
-            <td>
-                <code>uint16</code>
             </td>
         </tr></table>
 
@@ -257,31 +251,6 @@ device will notify on an event.</p>
             </td>
         </tr></table>
 
-### GetFanLevel {#GetFanLevel}
-
-<p>Get the current fan level.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>fan_level</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
 ### SetFanLevel {#SetFanLevel}
 
 <p>Set the fan level.</p>
@@ -293,6 +262,37 @@ device will notify on an event.</p>
             <td><code>fan_level</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetTripCelsius {#SetTripCelsius}
+
+<p>Sets a trip point in degrees Celsius. When the sensor reaches the trip point temperature the
+device will notify on an event.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>temp</code></td>
+            <td>
+                <code>float32</code>
             </td>
         </tr></table>
 
@@ -366,6 +366,79 @@ device will notify on an event.</p>
                 <code>uint32</code>
             </td>
             <td><p>The operating point voltage in microvolts.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ThermalDeviceInfo {#ThermalDeviceInfo}
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#78)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>active_cooling</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Active cooling support.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>passive_cooling</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Passive cooling support.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>gpu_throttling</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>GPU throttling support.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>num_trip_points</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of trip points.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>big_little</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Big-little architecture.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>critical_temp_celsius</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Critical temperature in degrees Celsius.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>trip_point_info</code></td>
+            <td>
+                <code>[16]</code>
+            </td>
+            <td><p>Trip point information.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>opps</code></td>
+            <td>
+                <code>[2]</code>
+            </td>
+            <td><p>Operating point information.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -479,79 +552,6 @@ device will notify on an event.</p>
         </tr>
 </table>
 
-### ThermalDeviceInfo {#ThermalDeviceInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#78)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>active_cooling</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Active cooling support.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>passive_cooling</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Passive cooling support.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>gpu_throttling</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>GPU throttling support.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>num_trip_points</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of trip points.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>big_little</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Big-little architecture.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>critical_temp_celsius</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Critical temperature in degrees Celsius.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>trip_point_info</code></td>
-            <td>
-                <code>[16]</code>
-            </td>
-            <td><p>Trip point information.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>opps</code></td>
-            <td>
-                <code>[2]</code>
-            </td>
-            <td><p>Operating point information.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
@@ -587,16 +587,7 @@ Other devices use <code>BIG_CLUSTER_POWER_DOMAIN</code> for getting/setting the 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRIP_POINTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#10">MAX_TRIP_POINTS</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of trip points that can be used.</p>
-</td>
-        </tr>
-    <tr id="MAX_DVFS_DOMAINS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_DVFS_DOMAINS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#14">MAX_DVFS_DOMAINS</a></td>
             <td>
                     <code>2</code>
@@ -613,6 +604,15 @@ architecture).</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of operating points that can be used.</p>
+</td>
+        </tr>
+    <tr id="MAX_TRIP_POINTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#10">MAX_TRIP_POINTS</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of trip points that can be used.</p>
 </td>
         </tr>
     <tr id="THERMAL_STATE_NORMAL">

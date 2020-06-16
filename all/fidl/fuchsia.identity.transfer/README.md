@@ -52,25 +52,6 @@ The source device should then encrypt the account using the <code>target_key</co
 and complete the transfer with <code>CompleteAccountTransfer</code>.
 Once the account transfer is complete, the channel is closed.</p>
 
-### OnTransferReady {#OnTransferReady}
-
-<p>This event is sent once by the target device when it has completed
-preparing to receive an account.  The event contains a <code>target_key</code>
-which should be used to encrypt the account data sent through
-<code>CompleteAccountTransfer</code>.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>target_key</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
-            </td>
-        </tr></table>
-
 ### CompleteAccountTransfer {#CompleteAccountTransfer}
 
 <p>Completes the account transfer by sending the transfered data.
@@ -98,6 +79,25 @@ with UNSUPPORTED_OPERATION.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AccountTransfer_CompleteAccountTransfer_Result'>AccountTransfer_CompleteAccountTransfer_Result</a></code>
+            </td>
+        </tr></table>
+
+### OnTransferReady {#OnTransferReady}
+
+<p>This event is sent once by the target device when it has completed
+preparing to receive an account.  The event contains a <code>target_key</code>
+which should be used to encrypt the account data sent through
+<code>CompleteAccountTransfer</code>.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target_key</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
             </td>
         </tr></table>
 

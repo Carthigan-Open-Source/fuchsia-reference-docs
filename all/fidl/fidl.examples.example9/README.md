@@ -57,6 +57,30 @@
             </td>
         </tr></table>
 
+### EchoChannel {#EchoChannel}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
 ### EchoEnum {#EchoEnum}
 
 
@@ -102,30 +126,6 @@
             <td><code>response</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
-            </td>
-        </tr></table>
-
-### EchoChannel {#EchoChannel}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
             </td>
         </tr></table>
 

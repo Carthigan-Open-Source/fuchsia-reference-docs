@@ -5,35 +5,72 @@
 
 ## **PROTOCOLS**
 
-## Registry {#Registry}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#12)*
+## Admin {#Admin}
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#44)*
 
-<p>Manages filesystems which wish to be globally exposed under the filesystem host.</p>
+<p>Manages fshost lifecycle</p>
 
-### RegisterFilesystem {#RegisterFilesystem}
+### Shutdown {#Shutdown}
 
-<p>Registers the output directory of a filesystem. These filesystems are
-exported from the fuchsia.fshost.Filesystems service, where they are
-be identified by an instance number (of the form &quot;000&quot;, &quot;001&quot;, etc).</p>
-<p>This directory is automatically de-registered from fuchsia.fshost.Filesystems
-if the server end of the connection is closed.</p>
+<p>Causes fshost to unmount all filesystems and exit. Fshost has
+successfully unmounted all filesystems when this function returns, and
+exits immediately after writing the response to this function.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>public_export</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
-            </td>
-        </tr></table>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## BlockWatcher {#BlockWatcher}
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#30)*
+
+<p>Manages the block watcher.</p>
+
+### Pause {#Pause}
+
+<p>Pauses the block watcher. This causes the block watcher to drop all
+new block device events.
+Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>s</code></td>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Resume {#Resume}
+
+<p>Resumes the block watcher. The block watcher won't resume until every
+Pause() call has had a corresponding Resume().
+Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
@@ -123,51 +160,6 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
-
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
-<p>Indicates the success or failure of the open operation, and optionally describes the
-object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
-(the same as would be returned by <code>Describe</code>).</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### Sync {#Sync}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### GetAttr {#GetAttr}
 
 <p>Acquires information about the node.</p>
@@ -194,24 +186,60 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### GetToken {#GetToken}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
+<p>Acquires a token to a Directory which can be used to identify
+access to it at a later point in time.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>token</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+        </tr></table>
+
+### Link {#Link}
+
+<p>Creates a link to an object named src by the name dst, within a directory represented by
+token.</p>
+<p><code>src</code> must be a resolved object name. Including &quot;/&quot; in the string will
+return <code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
+return <code>ZX_ERR_INVALID_ARGS</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>flags</code></td>
+            <td><code>src</code></td>
             <td>
-                <code>uint32</code>
+                <code>string[4096]</code>
             </td>
         </tr><tr>
-            <td><code>attributes</code></td>
+            <td><code>dst_parent_token</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>dst</code></td>
+            <td>
+                <code>string[4096]</code>
             </td>
         </tr></table>
 
@@ -286,6 +314,30 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
+### OnOpen {#OnOpen}
+
+<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>Indicates the success or failure of the open operation, and optionally describes the
+object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
+(the same as would be returned by <code>Describe</code>).</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
+            </td>
+        </tr></table>
+
 ### Open {#Open}
 
 <p>Opens a new object relative to this directory object.</p>
@@ -331,51 +383,6 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
         </tr></table>
 
 
-
-### Unlink {#Unlink}
-
-<p>Detaches an object from this directory object.</p>
-<p>The underlying object may or may not be deleted after this method
-completes: although the link will be removed from the containing directory,
-objects with multiple references (such as files which are still open)
-will not actually be destroyed until all references are removed.</p>
-<p>If a directory is unlinked while it still has an open reference,
-it must become read-only, preventing new entries from being created
-until all references close and the directory is destroyed.</p>
-<p><code>path</code> identifies the file which should be detached.
-If <code>path</code> contains multiple segments, separated by &quot;/&quot; characters,
-then the directory is traversed, one segment at a time, relative to the
-originally accessed Directory.</p>
-<p>Returns:
-<code>ZX_ERR_ACCESS_DENIED</code> if the connection (or the underlying filesystem) does not
-allow writable access.
-<code>ZX_ERR_INVALID_ARGS</code> if <code>path</code> contains &quot;..&quot; segments.
-<code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
-<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
-<p>Other errors may be returned for filesystem-specific reasons.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
 
 ### ReadDirents {#ReadDirents}
 
@@ -425,54 +432,6 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rewind {#Rewind}
-
-<p>Resets the directory seek offset.</p>
-<p>This method does not require any rights, similar to ReadDirents.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetToken {#GetToken}
-
-<p>Acquires a token to a Directory which can be used to identify
-access to it at a later point in time.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>token</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-        </tr></table>
-
 ### Rename {#Rename}
 
 <p>Renames an object named src to the name dst, in a directory represented by token.</p>
@@ -513,31 +472,109 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Link {#Link}
+### Rewind {#Rewind}
 
-<p>Creates a link to an object named src by the name dst, within a directory represented by
-token.</p>
-<p><code>src</code> must be a resolved object name. Including &quot;/&quot; in the string will
-return <code>ZX_ERR_INVALID_ARGS</code>.</p>
-<p><code>dst</code> must be a resolved object name. Including &quot;/&quot; in the string will
-return <code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p>Resets the directory seek offset.</p>
+<p>This method does not require any rights, similar to ReadDirents.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetAttr {#SetAttr}
+
+<p>Updates information about the node.
+<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>src</code></td>
+            <td><code>flags</code></td>
             <td>
-                <code>string[4096]</code>
+                <code>uint32</code>
             </td>
         </tr><tr>
-            <td><code>dst_parent_token</code></td>
+            <td><code>attributes</code></td>
             <td>
-                <code>handle&lt;handle&gt;</code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
             </td>
-        </tr><tr>
-            <td><code>dst</code></td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Sync {#Sync}
+
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method does not require any rights.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Unlink {#Unlink}
+
+<p>Detaches an object from this directory object.</p>
+<p>The underlying object may or may not be deleted after this method
+completes: although the link will be removed from the containing directory,
+objects with multiple references (such as files which are still open)
+will not actually be destroyed until all references are removed.</p>
+<p>If a directory is unlinked while it still has an open reference,
+it must become read-only, preventing new entries from being created
+until all references close and the directory is destroyed.</p>
+<p><code>path</code> identifies the file which should be detached.
+If <code>path</code> contains multiple segments, separated by &quot;/&quot; characters,
+then the directory is traversed, one segment at a time, relative to the
+originally accessed Directory.</p>
+<p>Returns:
+<code>ZX_ERR_ACCESS_DENIED</code> if the connection (or the underlying filesystem) does not
+allow writable access.
+<code>ZX_ERR_INVALID_ARGS</code> if <code>path</code> contains &quot;..&quot; segments.
+<code>ZX_ERR_NOT_EMPTY</code> if <code>path</code> refers to a non-empty directory.
+<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> refers to a mount point, containing a remote channel.
+<code>ZX_ERR_UNAVAILABLE</code> if <code>path</code> is &quot;.&quot;.</p>
+<p>Other errors may be returned for filesystem-specific reasons.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>path</code></td>
             <td>
                 <code>string[4096]</code>
             </td>
@@ -602,76 +639,39 @@ Options must be zero; it is reserved.</p>
             </td>
         </tr></table>
 
-## BlockWatcher {#BlockWatcher}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#30)*
+## Registry {#Registry}
+*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#12)*
 
-<p>Manages the block watcher.</p>
+<p>Manages filesystems which wish to be globally exposed under the filesystem host.</p>
 
-### Pause {#Pause}
+### RegisterFilesystem {#RegisterFilesystem}
 
-<p>Pauses the block watcher. This causes the block watcher to drop all
-new block device events.
-Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
+<p>Registers the output directory of a filesystem. These filesystems are
+exported from the fuchsia.fshost.Filesystems service, where they are
+be identified by an instance number (of the form &quot;000&quot;, &quot;001&quot;, etc).</p>
+<p>This directory is automatically de-registered from fuchsia.fshost.Filesystems
+if the server end of the connection is closed.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>public_export</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>s</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
-
-### Resume {#Resume}
-
-<p>Resumes the block watcher. The block watcher won't resume until every
-Pause() call has had a corresponding Resume().
-Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-## Admin {#Admin}
-*Defined in [fuchsia.fshost/fshost.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fshost/fshost.fidl#44)*
-
-<p>Manages fshost lifecycle</p>
-
-### Shutdown {#Shutdown}
-
-<p>Causes fshost to unmount all filesystems and exit. Fshost has
-successfully unmounted all filesystems when this function returns, and
-exits immediately after writing the response to this function.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 

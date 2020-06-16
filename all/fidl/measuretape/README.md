@@ -7,55 +7,16 @@
 
 ## **STRUCTS**
 
-### StructWithString {#StructWithString}
-*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#37)*
+### StructWithAVector {#StructWithAVector}
+*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#91)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>string</code></td>
+            <td><code>vector_of_strings</code></td>
             <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StructWithOptString {#StructWithOptString}
-*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#42)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>opt_string</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StructWithTwoArrays {#StructWithTwoArrays}
-*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#65)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>array_of_twelve_bytes</code></td>
-            <td>
-                <code>uint8[12]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>array_of_three_strings</code></td>
-            <td>
-                <code>[3]</code>
+                <code>vector&lt;string&gt;[5]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -86,6 +47,61 @@
             <td><code>tiny2</code></td>
             <td>
                 <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructWithOptString {#StructWithOptString}
+*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>opt_string</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructWithString {#StructWithString}
+*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>string</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructWithTwoArrays {#StructWithTwoArrays}
+*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#65)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>array_of_twelve_bytes</code></td>
+            <td>
+                <code>uint8[12]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>array_of_three_strings</code></td>
+            <td>
+                <code>[3]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -139,22 +155,6 @@
             <td><code>vector_of_strings</code></td>
             <td>
                 <code>vector&lt;string&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StructWithAVector {#StructWithAVector}
-*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#91)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>vector_of_strings</code></td>
-            <td>
-                <code>vector&lt;string&gt;[5]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -216,6 +216,19 @@
 
 
 ## **UNIONS**
+
+### FlexibleUnion {#FlexibleUnion}
+*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#60)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>primitive</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### TopLevelUnion {#TopLevelUnion}
 *Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#10)*
@@ -364,19 +377,6 @@
 
 ### Union {#Union}
 *Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#56)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>primitive</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### FlexibleUnion {#FlexibleUnion}
-*Defined in [measuretape/measuretape.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/measure-tape/testdata/measuretape.test.fidl#60)*
 
 
 <table>

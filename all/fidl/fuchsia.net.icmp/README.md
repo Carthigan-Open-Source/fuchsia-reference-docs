@@ -5,34 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Provider {#Provider}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#35)*
-
-<p>Provides clients access to ICMP echo sockets through EchoSockets.</p>
-
-### OpenEchoSocket {#OpenEchoSocket}
-
-<p>Open an ICMP socket soley for sending ICMP echo requests and receiving
-ICMP echo replies. A protocol request <code>socket</code> provides an interface to
-the EchoSocket for the new ICMP echo socket.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#EchoSocketConfig'>EchoSocketConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EchoSocket'>EchoSocket</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## EchoSocket {#EchoSocket}
 *Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#49)*
 
@@ -41,6 +13,25 @@ ICMP echo replies.</p>
 <p>Other ICMP operations, such as sending and receiving error messages, are
 handled by the network stack itself and not exposed by this API.</p>
 <p>The OnOpen event will trigger with a status code once opened.</p>
+
+### OnOpen {#OnOpen}
+
+<p>Triggers when the socket opens. Indicates the success or failure of the
+open operation.</p>
+<p>Returns status <code>INVALID_ARUGMENT</code> when the <code>local</code> and <code>remote</code> IP
+addresses do not match IP versions.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### SendRequest {#SendRequest}
 
@@ -90,44 +81,37 @@ ignored local address from <code>EchoSocketConfig</code>.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+## Provider {#Provider}
+*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#35)*
 
-<p>Triggers when the socket opens. Indicates the success or failure of the
-open operation.</p>
-<p>Returns status <code>INVALID_ARUGMENT</code> when the <code>local</code> and <code>remote</code> IP
-addresses do not match IP versions.</p>
+<p>Provides clients access to ICMP echo sockets through EchoSockets.</p>
 
+### OpenEchoSocket {#OpenEchoSocket}
 
+<p>Open an ICMP socket soley for sending ICMP echo requests and receiving
+ICMP echo replies. A protocol request <code>socket</code> provides an interface to
+the EchoSocket for the new ICMP echo socket.</p>
 
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>s</code></td>
+            <td><code>config</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#EchoSocketConfig'>EchoSocketConfig</a></code>
+            </td>
+        </tr><tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#EchoSocket'>EchoSocket</a>&gt;</code>
             </td>
         </tr></table>
 
 
 
+
+
 ## **STRUCTS**
-
-### EchoSocket_Watch_Response {#EchoSocket_Watch_Response}
-*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#67)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>reply</code></td>
-            <td>
-                <code><a class='link' href='#EchoPacket'>EchoPacket</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### EchoPacket {#EchoPacket}
 *Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#79)*
@@ -154,6 +138,22 @@ are set and verified upon <code>OpenEchoSocket</code>.</p>
 and ICMP headers, must be less than the Maximum Transmission Limit (MTU)
 of the network to avoid being fragmented.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EchoSocket_Watch_Response {#EchoSocket_Watch_Response}
+*Defined in [fuchsia.net.icmp/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.icmp/echo.fidl#67)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>reply</code></td>
+            <td>
+                <code><a class='link' href='#EchoPacket'>EchoPacket</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>

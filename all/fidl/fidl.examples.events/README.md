@@ -9,10 +9,12 @@
 *Defined in [fidl.examples.events/events.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/events.test.fidl#7)*
 
 
-### Dog {#Dog}
+### Bird {#Bird}
 
 
-#### Request
+
+
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -26,8 +28,6 @@
                 <code>bool</code>
             </td>
         </tr></table>
-
-
 
 ### Cat {#Cat}
 
@@ -53,12 +53,10 @@
             </td>
         </tr></table>
 
-### Bird {#Bird}
+### Dog {#Dog}
 
 
-
-
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -72,6 +70,8 @@
                 <code>bool</code>
             </td>
         </tr></table>
+
+
 
 
 

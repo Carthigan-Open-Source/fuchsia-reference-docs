@@ -5,6 +5,60 @@
 
 ## **PROTOCOLS**
 
+## ElementController {#ElementController}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#39)*
+
+
+### GetAnnotations {#GetAnnotations}
+
+<p>Returns the current <code>Annotations</code> for the controlled element.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ElementController_GetAnnotations_Result'>ElementController_GetAnnotations_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetAnnotations {#SetAnnotations}
+
+<p>The server is expected to adhere to the following conventions:</p>
+<ul>
+<li>If a key is new, a new annotation is added.</li>
+<li>If a key already exists, the annotation is updated.</li>
+<li>If a key exists with a null value, the annotation is deleted.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code><a class='link' href='#Annotations'>Annotations</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ElementController_SetAnnotations_Result'>ElementController_SetAnnotations_Result</a></code>
+            </td>
+        </tr></table>
+
 ## ElementManager {#ElementManager}
 *Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#22)*
 
@@ -56,60 +110,6 @@ created by the <code>ElementManager</code>.</p>
             </td>
         </tr></table>
 
-## ElementController {#ElementController}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#39)*
-
-
-### SetAnnotations {#SetAnnotations}
-
-<p>The server is expected to adhere to the following conventions:</p>
-<ul>
-<li>If a key is new, a new annotation is added.</li>
-<li>If a key already exists, the annotation is updated.</li>
-<li>If a key exists with a null value, the annotation is deleted.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>annotations</code></td>
-            <td>
-                <code><a class='link' href='#Annotations'>Annotations</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ElementController_SetAnnotations_Result'>ElementController_SetAnnotations_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetAnnotations {#GetAnnotations}
-
-<p>Returns the current <code>Annotations</code> for the controlled element.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ElementController_GetAnnotations_Result'>ElementController_GetAnnotations_Result</a></code>
-            </td>
-        </tr></table>
-
 ## GraphicalPresenter {#GraphicalPresenter}
 *Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#22)*
 
@@ -150,6 +150,59 @@ client.</p>
         </tr></table>
 
 
+
+## Launcher {#Launcher}
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#11)*
+
+<p>A protocol used to launch sessions.</p>
+
+### LaunchSession {#LaunchSession}
+
+<p>Launches the session detailed in <code>configuration</code>.</p>
+<p>If a session is currently running, the component associated with the running session will
+be destroyed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#SessionConfiguration'>SessionConfiguration</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Launcher_LaunchSession_Result'>Launcher_LaunchSession_Result</a></code>
+            </td>
+        </tr></table>
+
+### RestartSession {#RestartSession}
+
+<p>Restarts the current session.</p>
+<p>An error is returned if there is no current session or the session failed to restart.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Launcher_RestartSession_Result'>Launcher_RestartSession_Result</a></code>
+            </td>
+        </tr></table>
 
 ## ViewController {#ViewController}
 *Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#75)*
@@ -221,62 +274,37 @@ instance serving the view can be terminated.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## Launcher {#Launcher}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#11)*
-
-<p>A protocol used to launch sessions.</p>
-
-### LaunchSession {#LaunchSession}
-
-<p>Launches the session detailed in <code>configuration</code>.</p>
-<p>If a session is currently running, the component associated with the running session will
-be destroyed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
-            <td>
-                <code><a class='link' href='#SessionConfiguration'>SessionConfiguration</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Launcher_LaunchSession_Result'>Launcher_LaunchSession_Result</a></code>
-            </td>
-        </tr></table>
-
-### RestartSession {#RestartSession}
-
-<p>Restarts the current session.</p>
-<p>An error is returned if there is no current session or the session failed to restart.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Launcher_RestartSession_Result'>Launcher_RestartSession_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
+
+### AdditionalCapabilities {#AdditionalCapabilities}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#85)*
+
+<p>Provides a list of capabilities to be offered to a proposed element, and a Directory from which
+another component can connect to the implementations of those capabilities.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>paths</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>A list of capabilities by absolute path name, relative to the given host_directory (for
+example, &quot;/svc/fuchsia.util.SomeService&quot;).</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>host_directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>The <code>Directory</code> from which the capabilities are served.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Annotation {#Annotation}
 *Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#22)*
@@ -307,24 +335,6 @@ own conventions.</p>
         </tr>
 </table>
 
-### ElementManager_ProposeElement_Response {#ElementManager_ProposeElement_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#36)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ElementController_SetAnnotations_Response {#ElementController_SetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#44)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### ElementController_GetAnnotations_Response {#ElementController_GetAnnotations_Response}
 *Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
 
@@ -341,32 +351,22 @@ own conventions.</p>
         </tr>
 </table>
 
-### AdditionalCapabilities {#AdditionalCapabilities}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#85)*
+### ElementController_SetAnnotations_Response {#ElementController_SetAnnotations_Response}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#44)*
 
-<p>Provides a list of capabilities to be offered to a proposed element, and a Directory from which
-another component can connect to the implementations of those capabilities.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>paths</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>A list of capabilities by absolute path name, relative to the given host_directory (for
-example, &quot;/svc/fuchsia.util.SomeService&quot;).</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>host_directory</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
-            </td>
-            <td><p>The <code>Directory</code> from which the capabilities are served.</p>
-</td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ElementManager_ProposeElement_Response {#ElementManager_ProposeElement_Response}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Launcher_LaunchSession_Response {#Launcher_LaunchSession_Response}
@@ -419,6 +419,27 @@ Reasons for the failure may be due to inability to read buffer bytes.</p>
 </td>
         </tr></table>
 
+### LaunchSessionError {#LaunchSessionError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#25)*
+
+<p>Errors returned when a session fails to launch or restart.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NOT_FOUND</code></td>
+            <td><code>1</code></td>
+            <td><p>There was an error resolving the session's component url.</p>
+</td>
+        </tr><tr>
+            <td><code>FAILED</code></td>
+            <td><code>2</code></td>
+            <td><p>The session failed to launch.</p>
+</td>
+        </tr></table>
+
 ### ProposeElementError {#ProposeElementError}
 Type: <code>uint32</code>
 
@@ -460,27 +481,6 @@ Type: <code>uint32</code>
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
             <td><p>The presenter rejected the request to present the view.</p>
-</td>
-        </tr></table>
-
-### LaunchSessionError {#LaunchSessionError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#25)*
-
-<p>Errors returned when a session fails to launch or restart.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NOT_FOUND</code></td>
-            <td><code>1</code></td>
-            <td><p>There was an error resolving the session's component url.</p>
-</td>
-        </tr><tr>
-            <td><code>FAILED</code></td>
-            <td><code>2</code></td>
-            <td><p>The session failed to launch.</p>
 </td>
         </tr></table>
 
@@ -548,6 +548,26 @@ that require additional services.)</p>
 </td>
         </tr></table>
 
+### SessionConfiguration {#SessionConfiguration}
+
+
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#34)*
+
+<p>Describes a session to launch.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>session_url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The component URL of the session.</p>
+</td>
+        </tr></table>
+
 ### ViewSpec {#ViewSpec}
 
 
@@ -585,66 +605,25 @@ an annotation, the presenter can expect that annotation to be passed back in
 </td>
         </tr></table>
 
-### SessionConfiguration {#SessionConfiguration}
-
-
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#34)*
-
-<p>Describes a session to launch.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>session_url</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td><p>The component URL of the session.</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
 
-### Value {#Value}
-*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#12)*
-
-<p>The value of a <a class='link' href='#Entry'>Entry</a>.</p>
-<p>The actual field used depends on the type of annotation.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>text</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ElementManager_ProposeElement_Result {#ElementManager_ProposeElement_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#36)*
+### ElementController_GetAnnotations_Result {#ElementController_GetAnnotations_Result}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#ElementManager_ProposeElement_Response'>ElementManager_ProposeElement_Response</a></code>
+                <code><a class='link' href='#ElementController_GetAnnotations_Response'>ElementController_GetAnnotations_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
+                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -668,21 +647,21 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td></td>
         </tr></table>
 
-### ElementController_GetAnnotations_Result {#ElementController_GetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
+### ElementManager_ProposeElement_Result {#ElementManager_ProposeElement_Result}
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#36)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#ElementController_GetAnnotations_Response'>ElementController_GetAnnotations_Response</a></code>
+                <code><a class='link' href='#ElementManager_ProposeElement_Response'>ElementManager_ProposeElement_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
+                <code><a class='link' href='#ProposeElementError'>ProposeElementError</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -721,6 +700,27 @@ an annotation, the presenter can expect that annotation to be passed back in
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#LaunchSessionError'>LaunchSessionError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Value {#Value}
+*Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#12)*
+
+<p>The value of a <a class='link' href='#Entry'>Entry</a>.</p>
+<p>The actual field used depends on the type of annotation.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>text</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td></td>
         </tr></table>

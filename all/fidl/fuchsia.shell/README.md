@@ -10,32 +10,6 @@
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
-### CreateExecutionContext {#CreateExecutionContext}
-
-<p>Creates an execution context. An execution context can be a very small chunk of code.
-For example, with a command line interface for which the user types an instruction and
-then hits enter, each instruction will be in it's own execution context. However, they all
-share the same isolate which stores globals. Each global variable definition in an
-execution context is created at the isolate level (and, therefore, accessible from other
-execution context).</p>
-<ul>
-<li><code>context_id</code> the id for the context. This id is provided by the client which must ensure
-that the id is unique. A context_id can be reused as soon as OnExecutionDone is
-received.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>context_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
 ### AddNodes {#AddNodes}
 
 <p>Adds nodes to the AST. This message can be used several time to build an AST.</p>
@@ -60,6 +34,32 @@ calls.</li>
             <td><code>nodes</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#NodeDefinition'>NodeDefinition</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateExecutionContext {#CreateExecutionContext}
+
+<p>Creates an execution context. An execution context can be a very small chunk of code.
+For example, with a command line interface for which the user types an instruction and
+then hits enter, each instruction will be in it's own execution context. However, they all
+share the same isolate which stores globals. Each global variable definition in an
+execution context is created at the isolate level (and, therefore, accessible from other
+execution context).</p>
+<ul>
+<li><code>context_id</code> the id for the context. This id is provided by the client which must ensure
+that the id is unique. A context_id can be reused as soon as OnExecutionDone is
+received.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>context_id</code></td>
+            <td>
+                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -156,27 +156,22 @@ if the vector is empty, the value is undefined.</p>
             </td>
         </tr></table>
 
-### Shutdown {#Shutdown}
+### OnDumpDone {#OnDumpDone}
 
-<p>Delete the current interpreter. The server will close the other side of the channel.</p>
+<p>Signals that the shell has dumped all the pending instructions.</p>
 <ul>
-<li><code>errors</code> all the errors found by the interpreter during the shutdown (it should be
-empty).</li>
+<li><code>context_id</code> the execution context id.</li>
 </ul>
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>errors</code></td>
+            <td><code>context_id</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -214,25 +209,6 @@ For global errors (not relative to a file), this is empty.</li>
             <td><code>error_message</code></td>
             <td>
                 <code>string</code>
-            </td>
-        </tr></table>
-
-### OnDumpDone {#OnDumpDone}
-
-<p>Signals that the shell has dumped all the pending instructions.</p>
-<ul>
-<li><code>context_id</code> the execution context id.</li>
-</ul>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>context_id</code></td>
-            <td>
-                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -302,197 +278,33 @@ called. All the results must be concatenated to reconstruct the original text.</
             </td>
         </tr></table>
 
+### Shutdown {#Shutdown}
+
+<p>Delete the current interpreter. The server will close the other side of the channel.</p>
+<ul>
+<li><code>errors</code> all the errors found by the interpreter during the shutdown (it should be
+empty).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>errors</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### NodeId {#NodeId}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#20)*
-
-<p>Defines a unique identifier for an AST node.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>file_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The id of the file.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>node_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The id of the node for that file.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ObjectFieldSchemaDefinition {#ObjectFieldSchemaDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#66)*
-
-<p>A definition of a field of an object.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ShellType'>ShellType</a></code>
-            </td>
-            <td><p>The type of the field.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The name of the field.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ObjectSchemaDefinition {#ObjectSchemaDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#73)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>fields</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### IntegerLiteral {#IntegerLiteral}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#88)*
-
-<p>Defines an integer value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>absolute_value</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;</code>
-            </td>
-            <td><p>The absolute value of the value. The first value in the vector is the less significant 64
-bits.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>negative</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, the value is negative (-absolute_value).
-There is no negative zero. That means that, for zero, negative should be false.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ObjectFieldDefinition {#ObjectFieldDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#97)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>object_field_schema</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>The schema of this field.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>The nodeid containing the value of this field.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ObjectDefinition {#ObjectDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#105)*
-
-<p>Defines an object value.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>fields</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
-            </td>
-            <td><p>A list of nodes of type ObjectFieldDefinition corresponding to the fields of this object.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>object_schema</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### VariableDefinition {#VariableDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#113)*
-
-<p>Defines a variable.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The name of the variable.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ShellType'>ShellType</a></code>
-            </td>
-            <td><p>The type of the variable.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mutable_value</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if the variable can be modified afterward.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>initial_value</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>The node which defines the initial value.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### Addition {#Addition}
 *Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#125)*
@@ -522,6 +334,34 @@ There is no negative zero. That means that, for zero, negative should be false.<
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Right term.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### IntegerLiteral {#IntegerLiteral}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#88)*
+
+<p>Defines an integer value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>absolute_value</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td><p>The absolute value of the value. The first value in the vector is the less significant 64
+bits.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>negative</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the value is negative (-absolute_value).
+There is no negative zero. That means that, for zero, negative should be false.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -571,40 +411,169 @@ ExecuteExecutionContext is called.</p>
         </tr>
 </table>
 
+### NodeId {#NodeId}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#20)*
 
-
-## **ENUMS**
-
-### ExecuteResult {#ExecuteResult}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#8)*
-
-<p>Result of a ExecutePendingInstructions.</p>
+<p>Defines a unique identifier for an AST node.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNDEF</code></td>
-            <td><code>0</code></td>
-            <td><p>Only used for fields. This will never be used by ExecutePedningInstructions.</p>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>file_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The id of the file.</p>
 </td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>OK</code></td>
-            <td><code>1</code></td>
-            <td><p>Execution finished without error.</p>
+            <td><code>node_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The id of the node for that file.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ObjectDefinition {#ObjectDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#105)*
+
+<p>Defines an object value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
+            </td>
+            <td><p>A list of nodes of type ObjectFieldDefinition corresponding to the fields of this object.</p>
+</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>EXECUTION_ERROR</code></td>
-            <td><code>2</code></td>
-            <td><p>Execution finished with errors during the execution.</p>
+            <td><code>object_schema</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ObjectFieldDefinition {#ObjectFieldDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#97)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>object_field_schema</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The schema of this field.</p>
 </td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>ANALYSIS_ERROR</code></td>
-            <td><code>3</code></td>
-            <td><p>Execution finished with errors during the semantic/analysis passes.</p>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The nodeid containing the value of this field.</p>
 </td>
-        </tr></table>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ObjectFieldSchemaDefinition {#ObjectFieldSchemaDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#66)*
+
+<p>A definition of a field of an object.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ShellType'>ShellType</a></code>
+            </td>
+            <td><p>The type of the field.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the field.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ObjectSchemaDefinition {#ObjectSchemaDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#73)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>fields</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NodeId'>NodeId</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VariableDefinition {#VariableDefinition}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#113)*
+
+<p>Defines a variable.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the variable.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ShellType'>ShellType</a></code>
+            </td>
+            <td><p>The type of the variable.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>mutable_value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the variable can be modified afterward.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>initial_value</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The node which defines the initial value.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
 
 ### BuiltinType {#BuiltinType}
 Type: <code>uint32</code>
@@ -687,6 +656,37 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### ExecuteResult {#ExecuteResult}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#8)*
+
+<p>Result of a ExecutePendingInstructions.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNDEF</code></td>
+            <td><code>0</code></td>
+            <td><p>Only used for fields. This will never be used by ExecutePedningInstructions.</p>
+</td>
+        </tr><tr>
+            <td><code>OK</code></td>
+            <td><code>1</code></td>
+            <td><p>Execution finished without error.</p>
+</td>
+        </tr><tr>
+            <td><code>EXECUTION_ERROR</code></td>
+            <td><code>2</code></td>
+            <td><p>Execution finished with errors during the execution.</p>
+</td>
+        </tr><tr>
+            <td><code>ANALYSIS_ERROR</code></td>
+            <td><code>3</code></td>
+            <td><p>Execution finished with errors during the semantic/analysis passes.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -714,35 +714,6 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
-
-### ShellType {#ShellType}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#78)*
-
-<p>Defines a type used by the shell.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>undef</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Undefined type (can be used when the type can be inferred).</p>
-</td>
-        </tr><tr>
-            <td><code>builtin_type</code></td>
-            <td>
-                <code><a class='link' href='#BuiltinType'>BuiltinType</a></code>
-            </td>
-            <td><p>A builtin type.</p>
-</td>
-        </tr><tr>
-            <td><code>object_schema</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>The NodeId corresponding to an object schema.</p>
-</td>
-        </tr></table>
 
 ### Node {#Node}
 *Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#135)*
@@ -808,6 +779,35 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#Addition'>Addition</a></code>
             </td>
             <td><p>An addition.</p>
+</td>
+        </tr></table>
+
+### ShellType {#ShellType}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#78)*
+
+<p>Defines a type used by the shell.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>undef</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Undefined type (can be used when the type can be inferred).</p>
+</td>
+        </tr><tr>
+            <td><code>builtin_type</code></td>
+            <td>
+                <code><a class='link' href='#BuiltinType'>BuiltinType</a></code>
+            </td>
+            <td><p>A builtin type.</p>
+</td>
+        </tr><tr>
+            <td><code>object_schema</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The NodeId corresponding to an object schema.</p>
 </td>
         </tr></table>
 

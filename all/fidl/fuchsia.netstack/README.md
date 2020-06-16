@@ -9,6 +9,100 @@
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#138)*
 
 
+### AddEthernetDevice {#AddEthernetDevice}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>topological_path</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>interfaceConfig</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceConfig'>InterfaceConfig</a></code>
+            </td>
+        </tr><tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Device'>Device</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>nicid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### BridgeInterfaces {#BridgeInterfaces}
+
+<p>Creates a bridge and returns the newly created nicid or an
+error if the creation fails.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>nicids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#NetErr'>NetErr</a></code>
+            </td>
+        </tr><tr>
+            <td><code>nicid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetDhcpClient {#GetDhcpClient}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>nicid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>client</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.net.dhcp/'>fuchsia.net.dhcp</a>/<a class='link' href='../fuchsia.net.dhcp/#Client'>Client</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Netstack_GetDhcpClient_Result'>Netstack_GetDhcpClient_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetInterfaces {#GetInterfaces}
 
 <p>Returns the list of registered network interfaces.</p>
@@ -87,30 +181,24 @@
             </td>
         </tr></table>
 
-### SetInterfaceStatus {#SetInterfaceStatus}
+### OnInterfacesChanged {#OnInterfacesChanged}
 
-<p>Sets the status (up or down) for the interface with the given nicid.</p>
 
-#### Request
+
+
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>nicid</code></td>
+            <td><code>interfaces</code></td>
             <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
+                <code>vector&lt;<a class='link' href='#NetInterface'>NetInterface</a>&gt;</code>
             </td>
         </tr></table>
 
+### RemoveInterfaceAddress {#RemoveInterfaceAddress}
 
-
-### SetInterfaceAddress {#SetInterfaceAddress}
-
-<p>Sets the address for the interface with the given nicid.
+<p>Removes the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 #### Request
@@ -144,9 +232,9 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### RemoveInterfaceAddress {#RemoveInterfaceAddress}
+### SetInterfaceAddress {#SetInterfaceAddress}
 
-<p>Removes the address for the interface with the given nicid.
+<p>Sets the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 #### Request
@@ -210,73 +298,9 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### BridgeInterfaces {#BridgeInterfaces}
+### SetInterfaceStatus {#SetInterfaceStatus}
 
-<p>Creates a bridge and returns the newly created nicid or an
-error if the creation fails.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>nicids</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#NetErr'>NetErr</a></code>
-            </td>
-        </tr><tr>
-            <td><code>nicid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### AddEthernetDevice {#AddEthernetDevice}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>topological_path</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>interfaceConfig</code></td>
-            <td>
-                <code><a class='link' href='#InterfaceConfig'>InterfaceConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Device'>Device</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>nicid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### GetDhcpClient {#GetDhcpClient}
-
+<p>Sets the status (up or down) for the interface with the given nicid.</p>
 
 #### Request
 <table>
@@ -287,22 +311,13 @@ error if the creation fails.</p>
                 <code>uint32</code>
             </td>
         </tr><tr>
-            <td><code>client</code></td>
+            <td><code>enabled</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.net.dhcp/'>fuchsia.net.dhcp</a>/<a class='link' href='../fuchsia.net.dhcp/#Client'>Client</a>&gt;</code>
+                <code>bool</code>
             </td>
         </tr></table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Netstack_GetDhcpClient_Result'>Netstack_GetDhcpClient_Result</a></code>
-            </td>
-        </tr></table>
 
 ### StartRouteTableTransaction {#StartRouteTableTransaction}
 
@@ -327,21 +342,6 @@ table.  Returns true if a transaction can be started.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### OnInterfacesChanged {#OnInterfacesChanged}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>interfaces</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#NetInterface'>NetInterface</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -401,38 +401,6 @@ table.  Returns true if a transaction can be started.</p>
 
 ## **STRUCTS**
 
-### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#170)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### NetErr {#NetErr}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#28)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>message</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### InterfaceConfig {#InterfaceConfig}
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#33)*
 
@@ -470,6 +438,29 @@ and destruction of the interface, or in accessing the interface using netdump.</
             <td><p>Deprecated; to configure a network interface, use SetDhcpClientStatus
 and SetInterfaceAddress instead.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NetErr {#NetErr}
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#Status'>Status</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>message</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -663,6 +654,15 @@ unspecified IPv4 address (0.0.0.0).</p>
         </tr>
 </table>
 
+### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#170)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### RouteTableEntry {#RouteTableEntry}
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#114)*
 
@@ -834,25 +834,6 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#170)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Netstack_GetDhcpClient_Response'>Netstack_GetDhcpClient_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### IpAddressConfig {#IpAddressConfig}
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#46)*
 
@@ -872,6 +853,25 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#170)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Netstack_GetDhcpClient_Response'>Netstack_GetDhcpClient_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -879,7 +879,15 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NetInterfaceFlagUp">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NetInterfaceFlagDhcp">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#112">NetInterfaceFlagDhcp</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="NetInterfaceFlagUp">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#111">NetInterfaceFlagUp</a></td>
             <td>
                     <code>1</code>
@@ -887,14 +895,6 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>Flags for NetInterface.flags.</p>
 </td>
-        </tr>
-    <tr id="NetInterfaceFlagDhcp">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#112">NetInterfaceFlagDhcp</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
         </tr>
     
 </table>

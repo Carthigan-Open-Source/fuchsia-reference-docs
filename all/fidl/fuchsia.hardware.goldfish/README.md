@@ -5,30 +5,6 @@
 
 ## **PROTOCOLS**
 
-## AddressSpaceDevice {#AddressSpaceDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#39)*
-
-
-### OpenChildDriver {#OpenChildDriver}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#AddressSpaceChildDriverType'>AddressSpaceChildDriverType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>req</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AddressSpaceChildDriver'>AddressSpaceChildDriver</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## AddressSpaceChildDriver {#AddressSpaceChildDriver}
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#75)*
 
@@ -67,30 +43,6 @@
             </td>
         </tr></table>
 
-### DeallocateBlock {#DeallocateBlock}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>paddr</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### ClaimSharedBlock {#ClaimSharedBlock}
 
 
@@ -125,14 +77,14 @@
             </td>
         </tr></table>
 
-### UnclaimSharedBlock {#UnclaimSharedBlock}
+### DeallocateBlock {#DeallocateBlock}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>offset</code></td>
+            <td><code>paddr</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -177,6 +129,54 @@
                 <code><a class='link' href='#AddressSpaceChildDriverPingMessage'>AddressSpaceChildDriverPingMessage</a></code>
             </td>
         </tr></table>
+
+### UnclaimSharedBlock {#UnclaimSharedBlock}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+## AddressSpaceDevice {#AddressSpaceDevice}
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#39)*
+
+
+### OpenChildDriver {#OpenChildDriver}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#AddressSpaceChildDriverType'>AddressSpaceChildDriverType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>req</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AddressSpaceChildDriver'>AddressSpaceChildDriver</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ## ControlDevice {#ControlDevice}
 *Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#17)*
@@ -257,45 +257,40 @@ buffer.</p>
             </td>
         </tr></table>
 
-## PipeDevice {#PipeDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#23)*
-
-<p>Interface for the Goldfish pipe driver.</p>
-
-### OpenPipe {#OpenPipe}
-
-<p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
-to the pipe. Multiple pipes can be opened for a single device.
-Closing the device connection will also close all pipe connections.
-TODO(DX-1766): Unify <code>device</code> and <code>pipe</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>pipe_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Pipe'>Pipe</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## Pipe {#Pipe}
 *Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#32)*
 
 
-### SetBufferSize {#SetBufferSize}
+### DoCall {#DoCall}
 
-<p>Request new IO buffer size. Can fail if out of memory. Discards
-contents of existing buffer on success. Leaves existing buffer
-intact on failure.</p>
+<p>Writes count bytes from the IO buffer at specified write
+offset. Blocks if pipe device is not writable. Subsequently reads
+read_count bytes into the IO buffer at specified read offset.
+Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
+<p>The name &quot;DoCall&quot; (instead of &quot;Call&quot;) is to avoid collision with LLCPP
+generated code &quot;class Call&quot; (generated per protocol).  We don't want
+this method attempting to compile as if it were a constructor.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>size</code></td>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>read_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>read_offset</code></td>
             <td>
                 <code>uint64</code>
             </td>
@@ -310,24 +305,12 @@ intact on failure.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-        </tr></table>
-
-### SetEvent {#SetEvent}
-
-<p>Set event used to signal device state. Discards existing event
-after having transferred device state to the new event.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
+        </tr><tr>
+            <td><code>actual</code></td>
             <td>
-                <code>handle&lt;event&gt;</code>
+                <code>uint64</code>
             </td>
         </tr></table>
-
-
 
 ### GetBuffer {#GetBuffer}
 
@@ -391,6 +374,50 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
             </td>
         </tr></table>
 
+### SetBufferSize {#SetBufferSize}
+
+<p>Request new IO buffer size. Can fail if out of memory. Discards
+contents of existing buffer on success. Leaves existing buffer
+intact on failure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetEvent {#SetEvent}
+
+<p>Set event used to signal device state. Discards existing event
+after having transferred device state to the new event.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### Write {#Write}
 
 <p>Writes up to count bytes from the IO buffer at specified offset.
@@ -427,56 +454,29 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
             </td>
         </tr></table>
 
-### DoCall {#DoCall}
+## PipeDevice {#PipeDevice}
+*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#23)*
 
-<p>Writes count bytes from the IO buffer at specified write
-offset. Blocks if pipe device is not writable. Subsequently reads
-read_count bytes into the IO buffer at specified read offset.
-Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
-<p>The name &quot;DoCall&quot; (instead of &quot;Call&quot;) is to avoid collision with LLCPP
-generated code &quot;class Call&quot; (generated per protocol).  We don't want
-this method attempting to compile as if it were a constructor.</p>
+<p>Interface for the Goldfish pipe driver.</p>
+
+### OpenPipe {#OpenPipe}
+
+<p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
+to the pipe. Multiple pipes can be opened for a single device.
+Closing the device connection will also close all pipe connections.
+TODO(DX-1766): Unify <code>device</code> and <code>pipe</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>count</code></td>
+            <td><code>pipe_request</code></td>
             <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>read_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>read_offset</code></td>
-            <td>
-                <code>uint64</code>
+                <code>request&lt;<a class='link' href='#Pipe'>Pipe</a>&gt;</code>
             </td>
         </tr></table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>actual</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
 
 
 
@@ -597,7 +597,17 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SIGNAL_READABLE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SIGNAL_HANGUP">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#19">SIGNAL_HANGUP</a></td>
+            <td>
+                    <code>67108864</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Signal that will be active on event handle if the device has been
+disconnected.</p>
+</td>
+        </tr>
+    <tr id="SIGNAL_READABLE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#11">SIGNAL_READABLE</a></td>
             <td>
                     <code>16777216</code>
@@ -615,16 +625,6 @@ will return data.</p>
                 <td><code>uint32</code></td>
             <td><p>Signal that will be active on event handle if the Write() method
 will accept data.</p>
-</td>
-        </tr>
-    <tr id="SIGNAL_HANGUP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#19">SIGNAL_HANGUP</a></td>
-            <td>
-                    <code>67108864</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Signal that will be active on event handle if the device has been
-disconnected.</p>
 </td>
         </tr>
     

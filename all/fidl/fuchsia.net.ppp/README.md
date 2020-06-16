@@ -10,17 +10,21 @@
 
 <p>PPP device driver interface.</p>
 
-### Rx {#Rx}
+### Enable {#Enable}
 
-<p>Receive data.</p>
+<p>On up, obtain exclusive access to the serial port, and begin continuously reading all
+protocol types. On down, stop reading and release access to the serial port. Errors only
+occur when the device fails to obtain exclusive access to the serial port, in which case
+the device remains in a down state. The device begins down when initialized, so <code>Enable</code>
+must be called before the driver can send or receive data.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>protocol</code></td>
+            <td><code>up</code></td>
             <td>
-                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
+                <code>bool</code>
             </td>
         </tr></table>
 
@@ -31,38 +35,7 @@
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Device_Rx_Result'>Device_Rx_Result</a></code>
-            </td>
-        </tr></table>
-
-### Tx {#Tx}
-
-<p>Transmit data. When this call returns, it is guaranteed that the data has either been
-written or that the write failed and the caller may attempt to retransmit.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_Tx_Result'>Device_Tx_Result</a></code>
+                <code><a class='link' href='#Device_Enable_Result'>Device_Enable_Result</a></code>
             </td>
         </tr></table>
 
@@ -112,6 +85,31 @@ the same protocol to send and receive PPP frames.</p>
             </td>
         </tr></table>
 
+### Rx {#Rx}
+
+<p>Receive data.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_Rx_Result'>Device_Rx_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetStatus {#SetStatus}
 
 <p>Set status of a given protocol. If a protocol is <code>up</code>, <code>Rx</code> and <code>Tx</code> may be called with the
@@ -134,21 +132,23 @@ same protocol to send and receive PPP frames.</p>
 
 
 
-### Enable {#Enable}
+### Tx {#Tx}
 
-<p>On up, obtain exclusive access to the serial port, and begin continuously reading all
-protocol types. On down, stop reading and release access to the serial port. Errors only
-occur when the device fails to obtain exclusive access to the serial port, in which case
-the device remains in a down state. The device begins down when initialized, so <code>Enable</code>
-must be called before the driver can send or receive data.</p>
+<p>Transmit data. When this call returns, it is guaranteed that the data has either been
+written or that the write failed and the caller may attempt to retransmit.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>up</code></td>
+            <td><code>protocol</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#ProtocolType'>ProtocolType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
             </td>
         </tr></table>
 
@@ -159,7 +159,7 @@ must be called before the driver can send or receive data.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Device_Enable_Result'>Device_Enable_Result</a></code>
+                <code><a class='link' href='#Device_Tx_Result'>Device_Tx_Result</a></code>
             </td>
         </tr></table>
 
@@ -196,6 +196,26 @@ concurrently reply to calls.</p>
 
 <p>PPP service interface.</p>
 
+### Close {#Close}
+
+<p>If a connection is currently open, close it. Otherwise return an error.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Ppp_Close_Result'>Ppp_Close_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Open {#Open}
 
 <p>Given an instance of the driver and options, attempt to open a PPP connection.
@@ -229,98 +249,9 @@ supports the requested protocols. Only one connection can be open at a time.</p>
             </td>
         </tr></table>
 
-### Close {#Close}
-
-<p>If a connection is currently open, close it. Otherwise return an error.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Ppp_Close_Result'>Ppp_Close_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### Device_Rx_Response {#Device_Rx_Response}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Device_Tx_Response {#Device_Tx_Response}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Device_Enable_Response {#Device_Enable_Response}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Ppp_Open_Response {#Ppp_Open_Response}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Ppp_Close_Response {#Ppp_Close_Response}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Info {#Info}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#12)*
-
-<p>Information about PPP device configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mtu</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### ConnectionOptions {#ConnectionOptions}
 *Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#18)*
@@ -356,6 +287,75 @@ supports the requested protocols. Only one connection can be open at a time.</p>
         </tr>
 </table>
 
+### Device_Enable_Response {#Device_Enable_Response}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Device_Rx_Response {#Device_Rx_Response}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_Tx_Response {#Device_Tx_Response}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Info {#Info}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#12)*
+
+<p>Information about PPP device configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>mtu</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Ppp_Close_Response {#Ppp_Close_Response}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Ppp_Open_Response {#Ppp_Open_Response}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#78)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -388,6 +388,25 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### Device_Enable_Result {#Device_Enable_Result}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_Enable_Response'>Device_Enable_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Device_Rx_Result {#Device_Rx_Result}
 *Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#37)*
@@ -427,15 +446,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Device_Enable_Result {#Device_Enable_Result}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#59)*
+### Ppp_Close_Result {#Ppp_Close_Result}
+*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Device_Enable_Response'>Device_Enable_Response</a></code>
+                <code><a class='link' href='#Ppp_Close_Response'>Ppp_Close_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -455,25 +474,6 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Ppp_Open_Response'>Ppp_Open_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Ppp_Close_Result {#Ppp_Close_Result}
-*Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#81)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Ppp_Close_Response'>Ppp_Close_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

@@ -10,20 +10,14 @@
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
-### Suspend {#Suspend}
+### Mexec {#Mexec}
 
-<p>Ask all devices to enter into the system power state indicated by 'state'. The devices will
-get into a low power state, that corresponds to the system power state 'state'.</p>
+<p>Perfroms a kernel mexec.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#SystemPowerState'>SystemPowerState</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
@@ -32,7 +26,7 @@ get into a low power state, that corresponds to the system power state 'state'.<
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Admin_Suspend_Result'>Admin_Suspend_Result</a></code>
+                <code><a class='link' href='#Admin_Mexec_Result'>Admin_Mexec_Result</a></code>
             </td>
         </tr></table>
 
@@ -53,6 +47,26 @@ get into a low power state, that corresponds to the system power state 'state'.<
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Admin_PowerFullyOn_Result'>Admin_PowerFullyOn_Result</a></code>
+            </td>
+        </tr></table>
+
+### Poweroff {#Poweroff}
+
+<p>Asks all devices to enter a powered off state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Admin_Poweroff_Result'>Admin_Poweroff_Result</a></code>
             </td>
         </tr></table>
 
@@ -121,35 +135,21 @@ get into a low power state, that corresponds to the system power state 'state'.<
             </td>
         </tr></table>
 
-### Poweroff {#Poweroff}
+### Suspend {#Suspend}
 
-<p>Asks all devices to enter a powered off state.</p>
+<p>Ask all devices to enter into the system power state indicated by 'state'. The devices will
+get into a low power state, that corresponds to the system power state 'state'.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#Admin_Poweroff_Result'>Admin_Poweroff_Result</a></code>
+                <code><a class='link' href='#SystemPowerState'>SystemPowerState</a></code>
             </td>
         </tr></table>
 
-### Mexec {#Mexec}
-
-<p>Perfroms a kernel mexec.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 #### Response
 <table>
@@ -157,7 +157,7 @@ get into a low power state, that corresponds to the system power state 'state'.<
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Admin_Mexec_Result'>Admin_Mexec_Result</a></code>
+                <code><a class='link' href='#Admin_Suspend_Result'>Admin_Suspend_Result</a></code>
             </td>
         </tr></table>
 
@@ -179,6 +179,31 @@ get into a low power state, that corresponds to the system power state 'state'.<
                 <code><a class='link' href='#Admin_SuspendToRam_Result'>Admin_SuspendToRam_Result</a></code>
             </td>
         </tr></table>
+
+## RebootMethodsWatcher {#RebootMethodsWatcher}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#91)*
+
+<p>Allows components to be notified when Reboot related methods are called. Watchers will be given
+'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return before the system power state is changed.</p>
+
+### OnReboot {#OnReboot}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reason</code></td>
+            <td>
+                <code><a class='link' href='#RebootReason'>RebootReason</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ## RebootMethodsWatcherRegister {#RebootMethodsWatcherRegister}
 *Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#80)*
@@ -206,37 +231,12 @@ the chance to respond.</p>
 
 
 
-## RebootMethodsWatcher {#RebootMethodsWatcher}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#91)*
-
-<p>Allows components to be notified when Reboot related methods are called. Watchers will be given
-'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return before the system power state is changed.</p>
-
-### OnReboot {#OnReboot}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reason</code></td>
-            <td>
-                <code><a class='link' href='#RebootReason'>RebootReason</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 
 ## **STRUCTS**
 
-### Admin_Suspend_Response {#Admin_Suspend_Response}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#45)*
+### Admin_Mexec_Response {#Admin_Mexec_Response}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#69)*
 
 
 
@@ -253,8 +253,8 @@ the chance to respond.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Admin_Reboot_Response {#Admin_Reboot_Response}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#53)*
+### Admin_Poweroff_Response {#Admin_Poweroff_Response}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#65)*
 
 
 
@@ -280,17 +280,8 @@ the chance to respond.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Admin_Poweroff_Response {#Admin_Poweroff_Response}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#65)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Admin_Mexec_Response {#Admin_Mexec_Response}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#69)*
+### Admin_Reboot_Response {#Admin_Reboot_Response}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#53)*
 
 
 
@@ -307,9 +298,46 @@ the chance to respond.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Admin_Suspend_Response {#Admin_Suspend_Response}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### RebootReason {#RebootReason}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#97)*
+
+<p>Why the system reboots.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>USER_REQUEST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SYSTEM_UPDATE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HIGH_TEMPERATURE</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SESSION_FAILURE</code></td>
+            <td><code>4</code></td>
+            <td><p>Sessionmgr has failed.</p>
+</td>
+        </tr></table>
 
 ### SystemPowerState {#SystemPowerState}
 Type: <code>uint8</code>
@@ -349,49 +377,21 @@ Type: <code>uint8</code>
             <td></td>
         </tr></table>
 
-### RebootReason {#RebootReason}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#97)*
-
-<p>Why the system reboots.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>USER_REQUEST</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_UPDATE</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>HIGH_TEMPERATURE</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SESSION_FAILURE</code></td>
-            <td><code>4</code></td>
-            <td><p>Sessionmgr has failed.</p>
-</td>
-        </tr></table>
-
 
 
 
 
 ## **UNIONS**
 
-### Admin_Suspend_Result {#Admin_Suspend_Result}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#45)*
+### Admin_Mexec_Result {#Admin_Mexec_Result}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#69)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Admin_Suspend_Response'>Admin_Suspend_Response</a></code>
+                <code><a class='link' href='#Admin_Mexec_Response'>Admin_Mexec_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -421,15 +421,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Admin_Reboot_Result {#Admin_Reboot_Result}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#53)*
+### Admin_Poweroff_Result {#Admin_Poweroff_Result}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#65)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Admin_Reboot_Response'>Admin_Reboot_Response</a></code>
+                <code><a class='link' href='#Admin_Poweroff_Response'>Admin_Poweroff_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -478,34 +478,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Admin_Poweroff_Result {#Admin_Poweroff_Result}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#65)*
+### Admin_Reboot_Result {#Admin_Reboot_Result}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#53)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Admin_Poweroff_Response'>Admin_Poweroff_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Admin_Mexec_Result {#Admin_Mexec_Result}
-*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#69)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Admin_Mexec_Response'>Admin_Mexec_Response</a></code>
+                <code><a class='link' href='#Admin_Reboot_Response'>Admin_Reboot_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -535,6 +516,25 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Admin_Suspend_Result {#Admin_Suspend_Result}
+*Defined in [fuchsia.hardware.power.statecontrol/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#45)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Admin_Suspend_Response'>Admin_Suspend_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -542,7 +542,41 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SUSPEND_FLAG_REBOOT">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#37">MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS</a></td>
+            <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maxium number of seconds the server will wait for responses from all RebootMethodsWatchers
+before changing the system power state.</p>
+</td>
+        </tr>
+    <tr id="MAX_SYSTEM_POWER_STATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#31">MAX_SYSTEM_POWER_STATES</a></td>
+            <td>
+                    <code>7</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SUSPEND_FLAG_MEXEC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#16">SUSPEND_FLAG_MEXEC</a></td>
+            <td>
+                    <code>3705406208</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SUSPEND_FLAG_POWEROFF">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#15">SUSPEND_FLAG_POWEROFF</a></td>
+            <td>
+                    <code>3705405952</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="SUSPEND_FLAG_REBOOT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#12">SUSPEND_FLAG_REBOOT</a></td>
             <td>
                     <code>3705405696</code>
@@ -567,22 +601,6 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="SUSPEND_FLAG_POWEROFF">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#15">SUSPEND_FLAG_POWEROFF</a></td>
-            <td>
-                    <code>3705405952</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="SUSPEND_FLAG_MEXEC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#16">SUSPEND_FLAG_MEXEC</a></td>
-            <td>
-                    <code>3705406208</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     <tr id="SUSPEND_FLAG_SUSPEND_RAM">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#17">SUSPEND_FLAG_SUSPEND_RAM</a></td>
             <td>
@@ -590,24 +608,6 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
-        </tr>
-    <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#31">MAX_SYSTEM_POWER_STATES</a></td>
-            <td>
-                    <code>7</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power.statecontrol/admin.fidl#37">MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS</a></td>
-            <td>
-                    <code>5</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maxium number of seconds the server will wait for responses from all RebootMethodsWatchers
-before changing the system power state.</p>
-</td>
         </tr>
     
 </table>

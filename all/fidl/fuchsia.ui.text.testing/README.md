@@ -13,6 +13,25 @@ If you maintain a TextField implementation, you should ensure to spin up the
 text_test_suite package and call RunTest in your integration tests. Each call to
 RunTest should contain a fresh TextField handle that points to an empty text field.</p>
 
+### ListTests {#ListTests}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>results</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TestInfo'>TestInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ### RunTest {#RunTest}
 
 
@@ -44,25 +63,6 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
             <td><code>message</code></td>
             <td>
                 <code>string</code>
-            </td>
-        </tr></table>
-
-### ListTests {#ListTests}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>results</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#TestInfo'>TestInfo</a>&gt;</code>
             </td>
         </tr></table>
 

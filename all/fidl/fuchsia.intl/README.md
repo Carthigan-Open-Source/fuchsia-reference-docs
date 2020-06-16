@@ -50,6 +50,29 @@ override it and apply additional customizations.</p>
 
 ## **STRUCTS**
 
+### CalendarId {#CalendarId}
+*Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#39)*
+
+<p>Typed identifier for a single calendar system. Currently consists only of a calendar ID.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Unicode BCP-47 Locale Identifier with an undefined language tag and a single extension
+specifying the calendar ID (from
+https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
+<p>Examples:
+&quot;und-u-ca-gregory&quot;
+&quot;und-u-ca-islamic&quot;</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### LocaleId {#LocaleId}
 *Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#18)*
 
@@ -77,29 +100,6 @@ American English
 French, with 12-hour clock
 &quot;ar-EG-u-fw-mon-nu-latn&quot;
 Egyptian Arabic with &quot;Latin&quot; numerals and first day of week on Monday</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CalendarId {#CalendarId}
-*Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#39)*
-
-<p>Typed identifier for a single calendar system. Currently consists only of a calendar ID.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Unicode BCP-47 Locale Identifier with an undefined language tag and a single extension
-specifying the calendar ID (from
-https://unicode.org/repos/cldr/trunk/common/bcp47/calendar.xml).</p>
-<p>Examples:
-&quot;und-u-ca-gregory&quot;
-&quot;und-u-ca-islamic&quot;</p>
 </td>
             <td>No default</td>
         </tr>
@@ -151,27 +151,6 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
-
-### RegulatoryDomain {#RegulatoryDomain}
-
-
-*Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#8)*
-
-<p>Typed identifier for a regulatory domain as specified in the IEEE 802.11 standard.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>country_code</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>ISO 3166-1 alpha-2, a two-letter code representing a domain of operation.
-(https://www.iso.org/publication/PUB500001.html)</p>
-</td>
-        </tr></table>
 
 ### Profile {#Profile}
 
@@ -234,6 +213,27 @@ no more specific time zones have been defined or selected.</p>
             <td><p>Selected temperature unit. The unit is always reported: if there is no
 setting in the current environment, the default value of CELSIUS is
 used.</p>
+</td>
+        </tr></table>
+
+### RegulatoryDomain {#RegulatoryDomain}
+
+
+*Defined in [fuchsia.intl/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.intl/intl.fidl#8)*
+
+<p>Typed identifier for a regulatory domain as specified in the IEEE 802.11 standard.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>country_code</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>ISO 3166-1 alpha-2, a two-letter code representing a domain of operation.
+(https://www.iso.org/publication/PUB500001.html)</p>
 </td>
         </tr></table>
 

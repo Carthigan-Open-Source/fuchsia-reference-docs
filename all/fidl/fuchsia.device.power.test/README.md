@@ -44,6 +44,26 @@
             </td>
         </tr></table>
 
+### GetCurrentDeviceAutoSuspendConfig {#GetCurrentDeviceAutoSuspendConfig}
+
+<p>Get current auto suspend status and deepest_sleep_state</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result'>TestDevice_GetCurrentDeviceAutoSuspendConfig_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetCurrentDevicePowerState {#GetCurrentDevicePowerState}
 
 <p>Get current power state of the device</p>
@@ -84,26 +104,6 @@
             </td>
         </tr></table>
 
-### GetCurrentDeviceAutoSuspendConfig {#GetCurrentDeviceAutoSuspendConfig}
-
-<p>Get current auto suspend status and deepest_sleep_state</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result'>TestDevice_GetCurrentDeviceAutoSuspendConfig_Result</a></code>
-            </td>
-        </tr></table>
-
 ### SetTestStatusInfo {#SetTestStatusInfo}
 
 
@@ -141,6 +141,29 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### TestDevice_GetCurrentDeviceAutoSuspendConfig_Response {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response}
+*Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>deepest_sleep_state</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### TestDevice_GetCurrentDevicePowerState_Response {#TestDevice_GetCurrentDevicePowerState_Response}
 *Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#26)*
 
@@ -167,29 +190,6 @@
             <td><code>cur_suspend_reason</code></td>
             <td>
                 <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TestDevice_GetCurrentDeviceAutoSuspendConfig_Response {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response}
-*Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#30)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>deepest_sleep_state</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#DevicePowerState'>DevicePowerState</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -273,6 +273,25 @@
             <td></td>
         </tr></table>
 
+### TestDevice_GetCurrentDeviceAutoSuspendConfig_Result {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result}
+*Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#30)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response'>TestDevice_GetCurrentDeviceAutoSuspendConfig_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### TestDevice_GetCurrentDevicePowerState_Result {#TestDevice_GetCurrentDevicePowerState_Result}
 *Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#26)*
 
@@ -301,25 +320,6 @@
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetCurrentSuspendReason_Response'>TestDevice_GetCurrentSuspendReason_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TestDevice_GetCurrentDeviceAutoSuspendConfig_Result {#TestDevice_GetCurrentDeviceAutoSuspendConfig_Result}
-*Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#30)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_GetCurrentDeviceAutoSuspendConfig_Response'>TestDevice_GetCurrentDeviceAutoSuspendConfig_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

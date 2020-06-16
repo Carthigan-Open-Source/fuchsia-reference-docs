@@ -121,31 +121,6 @@ acknowledging the OnState() messages in a timely manner.</p>
 
 ## **ENUMS**
 
-### Initiator {#Initiator}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#53)*
-
-<p>Who or what initiated the update check.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>USER</code></td>
-            <td><code>1</code></td>
-            <td><p>The update check was initiated by an interactive user, or the user is
-otherwise blocked and waiting for the result of this update check.  This
-SHOULD only be used when there is a UI element or flow that a user has
-interacted with which has initiated this update check.</p>
-</td>
-        </tr><tr>
-            <td><code>SERVICE</code></td>
-            <td><code>2</code></td>
-            <td><p>The update check was initiated by a service, not a user-facing aspect
-of the system.</p>
-</td>
-        </tr></table>
-
 ### CheckNotStartedReason {#CheckNotStartedReason}
 Type: <code>uint32</code>
 
@@ -185,6 +160,31 @@ updates have been made by clients in a short period of time.</p>
 happen at a more frequent rate than the fuchsia.update.Manager will do
 them.</p>
 <p>If a client attempts to abuse this, it will be throttled.</p>
+</td>
+        </tr></table>
+
+### Initiator {#Initiator}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#53)*
+
+<p>Who or what initiated the update check.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>USER</code></td>
+            <td><code>1</code></td>
+            <td><p>The update check was initiated by an interactive user, or the user is
+otherwise blocked and waiting for the result of this update check.  This
+SHOULD only be used when there is a UI element or flow that a user has
+interacted with which has initiated this update check.</p>
+</td>
+        </tr><tr>
+            <td><code>SERVICE</code></td>
+            <td><code>2</code></td>
+            <td><p>The update check was initiated by a service, not a user-facing aspect
+of the system.</p>
 </td>
         </tr></table>
 
@@ -253,19 +253,6 @@ state.
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
-### NoUpdateAvailableData {#NoUpdateAvailableData}
-
-
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#184)*
-
-<p>This is the set of data associated with the <code>no_update_available</code> state.
-(currently none)</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
 ### InstallationDeferredData {#InstallationDeferredData}
 
 
@@ -284,6 +271,53 @@ state.
                 <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
             <td></td>
+        </tr></table>
+
+### InstallationErrorData {#InstallationErrorData}
+
+
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#204)*
+
+<p>This is the set of data associated with the <code>installation_error</code> state.
+(currently none)</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>update</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>installation_progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InstallationProgress {#InstallationProgress}
+
+
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#225)*
+
+<p>This describes the progress installing the update that has been made so far.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>fraction_completed</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The fraction [0-1.0f] of the installation that has been completed.</p>
+</td>
         </tr></table>
 
 ### InstallingData {#InstallingData}
@@ -317,32 +351,18 @@ an update:</p>
             <td></td>
         </tr></table>
 
-### InstallationErrorData {#InstallationErrorData}
+### NoUpdateAvailableData {#NoUpdateAvailableData}
 
 
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#204)*
+*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#184)*
 
-<p>This is the set of data associated with the <code>installation_error</code> state.
+<p>This is the set of data associated with the <code>no_update_available</code> state.
 (currently none)</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>update</code></td>
-            <td>
-                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>installation_progress</code></td>
-            <td>
-                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
-            </td>
-            <td></td>
-        </tr></table>
+    </table>
 
 ### UpdateInfo {#UpdateInfo}
 
@@ -371,26 +391,6 @@ not attempt to inspect this value, it is for display purposes only.</p>
                 <code>uint64</code>
             </td>
             <td><p>The total number of bytes that may be downloaded to apply this update.</p>
-</td>
-        </tr></table>
-
-### InstallationProgress {#InstallationProgress}
-
-
-*Defined in [fuchsia.update/update.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update/update.fidl#225)*
-
-<p>This describes the progress installing the update that has been made so far.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>fraction_completed</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The fraction [0-1.0f] of the installation that has been completed.</p>
 </td>
         </tr></table>
 

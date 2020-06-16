@@ -63,29 +63,6 @@
 
 ## **STRUCTS**
 
-### Point {#Point}
-*Defined in [fidl.examples.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/test.test.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>x</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>y</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ArraysOfPoints {#ArraysOfPoints}
 *Defined in [fidl.examples.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/test.test.fidl#19)*
 
@@ -109,16 +86,23 @@
         </tr>
 </table>
 
-### VectorOfPoints {#VectorOfPoints}
-*Defined in [fidl.examples.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/test.test.fidl#24)*
+### Point {#Point}
+*Defined in [fidl.examples.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/test.test.fidl#7)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>p</code></td>
+            <td><code>x</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Point'>Point</a>&gt;[4]</code>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>y</code></td>
+            <td>
+                <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -135,6 +119,22 @@
             <td><code>d</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Direction'>Direction</a>&gt;[4]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VectorOfPoints {#VectorOfPoints}
+*Defined in [fidl.examples.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/test.test.fidl#24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>p</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Point'>Point</a>&gt;[4]</code>
             </td>
             <td></td>
             <td>No default</td>

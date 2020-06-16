@@ -5,79 +5,77 @@
 
 ## **PROTOCOLS**
 
-## LinearizerTest {#LinearizerTest}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#12)*
+## Arrays {#Arrays}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#23)*
 
 
-### VectorOfUint32 {#VectorOfUint32}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>v</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### VectorOfString {#VectorOfString}
+### ArrayOfArrayOfNonnullableHandles {#ArrayOfArrayOfNonnullableHandles}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>v</code></td>
+            <td><code>handles</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>[4]</code>
             </td>
         </tr></table>
 
 
 
-## Llcpp {#Llcpp}
-*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#7)*
-
-
-### Action {#Action}
+### ArrayOfNonnullableHandles {#ArrayOfNonnullableHandles}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>handle[4]</code>
+            </td>
+        </tr></table>
 
 
-#### Response
+
+### ArrayOfNullableHandles {#ArrayOfNullableHandles}
+
+
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>v</code></td>
+            <td><code>handles</code></td>
             <td>
-                <code>int32</code>
+                <code>handle[4]</code>
             </td>
         </tr></table>
+
+
+
+### OutOfLineArrayOfNonnullableHandles {#OutOfLineArrayOfNonnullableHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handles</code></td>
+            <td>
+                <code><a class='link' href='#NonnullableHandleArray'>NonnullableHandleArray</a>?</code>
+            </td>
+        </tr></table>
+
+
 
 ## Example {#Example}
 *Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#11)*
 
 
-### TwoWay {#TwoWay}
+### OnEvent {#OnEvent}
 
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>in</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
 
 
 #### Response
@@ -105,9 +103,18 @@
 
 
 
-### OnEvent {#OnEvent}
+### TwoWay {#TwoWay}
 
 
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>in</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -120,72 +127,8 @@
             </td>
         </tr></table>
 
-## Simple {#Simple}
-*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#17)*
-
-
-### Echo {#Echo}
-
-<p>Replies with the value requested.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reply</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-### Close {#Close}
-
-<p>Never actually replies.  Just closes instead.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>v</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
 ## Handles {#Handles}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#10)*
-
-
-### NonnullableHandle {#NonnullableHandle}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>h0</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-        </tr></table>
-
 
 
 ### MultipleNonnullableHandles {#MultipleNonnullableHandles}
@@ -268,102 +211,129 @@
 
 
 
-## Arrays {#Arrays}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#23)*
-
-
-### ArrayOfNonnullableHandles {#ArrayOfNonnullableHandles}
+### NonnullableHandle {#NonnullableHandle}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>handles</code></td>
+            <td><code>h0</code></td>
             <td>
-                <code>handle[4]</code>
+                <code>handle&lt;handle&gt;</code>
             </td>
         </tr></table>
 
 
 
-### ArrayOfNullableHandles {#ArrayOfNullableHandles}
+## LinearizerTest {#LinearizerTest}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#12)*
+
+
+### VectorOfString {#VectorOfString}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>handles</code></td>
+            <td><code>v</code></td>
             <td>
-                <code>handle[4]</code>
+                <code>vector&lt;string&gt;</code>
             </td>
         </tr></table>
 
 
 
-### ArrayOfArrayOfNonnullableHandles {#ArrayOfArrayOfNonnullableHandles}
+### VectorOfUint32 {#VectorOfUint32}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>handles</code></td>
+            <td><code>v</code></td>
             <td>
-                <code>[4]</code>
+                <code>vector&lt;uint32&gt;</code>
             </td>
         </tr></table>
 
 
 
-### OutOfLineArrayOfNonnullableHandles {#OutOfLineArrayOfNonnullableHandles}
+## Llcpp {#Llcpp}
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#7)*
+
+
+### Action {#Action}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>handles</code></td>
+            <td><code>v</code></td>
             <td>
-                <code><a class='link' href='#NonnullableHandleArray'>NonnullableHandleArray</a>?</code>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+## Simple {#Simple}
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/llcpp.test.fidl#17)*
+
+
+### Close {#Close}
+
+<p>Never actually replies.  Just closes instead.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>v</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+### Echo {#Echo}
+
+<p>Replies with the value requested.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>int32</code>
             </td>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reply</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
 
 ## Strings {#Strings}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#30)*
-
-
-### UnboundedNonnullableString {#UnboundedNonnullableString}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s0</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
-### UnboundedNullableString {#UnboundedNullableString}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s0</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr></table>
-
 
 
 ### Bounded32NonnullableString {#Bounded32NonnullableString}
@@ -436,205 +406,65 @@
 
 
 
-## Vectors {#Vectors}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#39)*
-
-
-### UnboundedNonnullableVectorOfHandles {#UnboundedNonnullableVectorOfHandles}
+### UnboundedNonnullableString {#UnboundedNonnullableString}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vh0</code></td>
+            <td><code>s0</code></td>
             <td>
-                <code>vector&lt;handle&gt;</code>
+                <code>string</code>
             </td>
         </tr></table>
 
 
 
-### UnboundedNullableVectorOfHandles {#UnboundedNullableVectorOfHandles}
+### UnboundedNullableString {#UnboundedNullableString}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vh0</code></td>
+            <td><code>s0</code></td>
             <td>
-                <code>vector&lt;handle&gt;?</code>
+                <code>string?</code>
             </td>
         </tr></table>
 
 
 
-### Bounded32NonnullableVectorOfHandles {#Bounded32NonnullableVectorOfHandles}
+## Structs {#Structs}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#133)*
+
+
+### Inline {#Inline}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vh0</code></td>
+            <td><code>l0</code></td>
             <td>
-                <code>vector&lt;handle&gt;[32]</code>
+                <code><a class='link' href='#Inline0'>Inline0</a></code>
             </td>
         </tr></table>
 
 
 
-### Bounded32NullableVectorOfHandles {#Bounded32NullableVectorOfHandles}
+### OutOfLine {#OutOfLine}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vh0</code></td>
+            <td><code>l0</code></td>
             <td>
-                <code>vector&lt;handle&gt;[32]?</code>
-            </td>
-        </tr></table>
-
-
-
-### MultipleNonnullableVectorsOfHandles {#MultipleNonnullableVectorsOfHandles}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vh0</code></td>
-            <td>
-                <code>vector&lt;handle&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>vh1</code></td>
-            <td>
-                <code>vector&lt;handle&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### MultipleNullableVectorsOfHandles {#MultipleNullableVectorsOfHandles}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vh0</code></td>
-            <td>
-                <code>vector&lt;handle&gt;?</code>
-            </td>
-        </tr><tr>
-            <td><code>vh1</code></td>
-            <td>
-                <code>vector&lt;handle&gt;?</code>
-            </td>
-        </tr></table>
-
-
-
-### UnboundedNonnullableVectorOfUint32s {#UnboundedNonnullableVectorOfUint32s}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vu0</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### UnboundedNullableVectorOfUint32s {#UnboundedNullableVectorOfUint32s}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vu0</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;?</code>
-            </td>
-        </tr></table>
-
-
-
-### Bounded32NonnullableVectorOfUint32s {#Bounded32NonnullableVectorOfUint32s}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vu0</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;[32]</code>
-            </td>
-        </tr></table>
-
-
-
-### Bounded32NullableVectorOfUint32s {#Bounded32NullableVectorOfUint32s}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vu0</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;[32]?</code>
-            </td>
-        </tr></table>
-
-
-
-### MultipleNonnullableVectorsOfUint32s {#MultipleNonnullableVectorsOfUint32s}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vu0</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>vu1</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### MultipleNullableVectorsOfUint32s {#MultipleNullableVectorsOfUint32s}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vu0</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;?</code>
-            </td>
-        </tr><tr>
-            <td><code>vu1</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;?</code>
+                <code><a class='link' href='#OutOfLine0'>OutOfLine0</a></code>
             </td>
         </tr></table>
 
@@ -642,36 +472,6 @@
 
 ## Unions {#Unions}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#74)*
-
-
-### SingleHandleUnion {#SingleHandleUnion}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#SingleHandleUnion'>SingleHandleUnion</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SingleHandleUnionPointer {#SingleHandleUnionPointer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#SingleHandleUnion'>SingleHandleUnion</a></code>
-            </td>
-        </tr></table>
-
 
 
 ### MultipleHandlesUnion {#MultipleHandlesUnion}
@@ -719,35 +519,235 @@
 
 
 
-## Structs {#Structs}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#133)*
-
-
-### Inline {#Inline}
+### SingleHandleUnion {#SingleHandleUnion}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>l0</code></td>
+            <td><code>u</code></td>
             <td>
-                <code><a class='link' href='#Inline0'>Inline0</a></code>
+                <code><a class='link' href='#SingleHandleUnion'>SingleHandleUnion</a></code>
             </td>
         </tr></table>
 
 
 
-### OutOfLine {#OutOfLine}
+### SingleHandleUnionPointer {#SingleHandleUnionPointer}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>l0</code></td>
+            <td><code>u</code></td>
             <td>
-                <code><a class='link' href='#OutOfLine0'>OutOfLine0</a></code>
+                <code><a class='link' href='#SingleHandleUnion'>SingleHandleUnion</a></code>
+            </td>
+        </tr></table>
+
+
+
+## Vectors {#Vectors}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#39)*
+
+
+### Bounded32NonnullableVectorOfHandles {#Bounded32NonnullableVectorOfHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vh0</code></td>
+            <td>
+                <code>vector&lt;handle&gt;[32]</code>
+            </td>
+        </tr></table>
+
+
+
+### Bounded32NonnullableVectorOfUint32s {#Bounded32NonnullableVectorOfUint32s}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vu0</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[32]</code>
+            </td>
+        </tr></table>
+
+
+
+### Bounded32NullableVectorOfHandles {#Bounded32NullableVectorOfHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vh0</code></td>
+            <td>
+                <code>vector&lt;handle&gt;[32]?</code>
+            </td>
+        </tr></table>
+
+
+
+### Bounded32NullableVectorOfUint32s {#Bounded32NullableVectorOfUint32s}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vu0</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[32]?</code>
+            </td>
+        </tr></table>
+
+
+
+### MultipleNonnullableVectorsOfHandles {#MultipleNonnullableVectorsOfHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vh0</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>vh1</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### MultipleNonnullableVectorsOfUint32s {#MultipleNonnullableVectorsOfUint32s}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vu0</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>vu1</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### MultipleNullableVectorsOfHandles {#MultipleNullableVectorsOfHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vh0</code></td>
+            <td>
+                <code>vector&lt;handle&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>vh1</code></td>
+            <td>
+                <code>vector&lt;handle&gt;?</code>
+            </td>
+        </tr></table>
+
+
+
+### MultipleNullableVectorsOfUint32s {#MultipleNullableVectorsOfUint32s}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vu0</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>vu1</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;?</code>
+            </td>
+        </tr></table>
+
+
+
+### UnboundedNonnullableVectorOfHandles {#UnboundedNonnullableVectorOfHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vh0</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### UnboundedNonnullableVectorOfUint32s {#UnboundedNonnullableVectorOfUint32s}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vu0</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### UnboundedNullableVectorOfHandles {#UnboundedNullableVectorOfHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vh0</code></td>
+            <td>
+                <code>vector&lt;handle&gt;?</code>
+            </td>
+        </tr></table>
+
+
+
+### UnboundedNullableVectorOfUint32s {#UnboundedNullableVectorOfUint32s}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vu0</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;?</code>
             </td>
         </tr></table>
 
@@ -756,6 +756,231 @@
 
 
 ## **STRUCTS**
+
+### BoolStruct {#BoolStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#224)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Inline0 {#Inline0}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#99)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>L1</code></td>
+            <td>
+                <code><a class='link' href='#Inline1'>Inline1</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Inline1 {#Inline1}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#93)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l2</code></td>
+            <td>
+                <code><a class='link' href='#Inline2'>Inline2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Inline2 {#Inline2}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#87)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l3</code></td>
+            <td>
+                <code><a class='link' href='#Inline3'>Inline3</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Inline3 {#Inline3}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#82)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Int16BitsStruct {#Int16BitsStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#109)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>bits</code></td>
+            <td>
+                <code><a class='link' href='#Int16Bits'>Int16Bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Int16EnumStruct {#Int16EnumStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#154)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#Int16Enum'>Int16Enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Int32BitsStruct {#Int32BitsStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#119)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>bits</code></td>
+            <td>
+                <code><a class='link' href='#Int32Bits'>Int32Bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Int32EnumStruct {#Int32EnumStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#174)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#Int32Enum'>Int32Enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Int64EnumStruct {#Int64EnumStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#194)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#Int64Enum'>Int64Enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Int8EnumStruct {#Int8EnumStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#134)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#Int8Enum'>Int8Enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### IntStruct {#IntStruct}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#17)*
@@ -767,6 +992,282 @@
             <td><code>v</code></td>
             <td>
                 <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LLCPPStyleUnionStruct {#LLCPPStyleUnionStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#99)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#LLCPPStyleUnion'>LLCPPStyleUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MaybeRecurseHelper {#MaybeRecurseHelper}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#70)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>more</code></td>
+            <td>
+                <code><a class='link' href='#MaybeRecurse'>MaybeRecurse</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NonnullableHandleArray {#NonnullableHandleArray}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#19)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>handle[4]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLine0 {#OutOfLine0}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#125)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l1_absent</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine1'>OutOfLine1</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l1_inline</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine1'>OutOfLine1</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l1_present</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine1'>OutOfLine1</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLine1 {#OutOfLine1}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#117)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l2_present</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine2'>OutOfLine2</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l2_inline</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine2'>OutOfLine2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l2_absent</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine2'>OutOfLine2</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLine2 {#OutOfLine2}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#110)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l3_present</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine3'>OutOfLine3</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l3_absent</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine3'>OutOfLine3</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>l3_inline</code></td>
+            <td>
+                <code><a class='link' href='#OutOfLine3'>OutOfLine3</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OutOfLine3 {#OutOfLine3}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#105)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>padding</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RecursiveOptional {#RecursiveOptional}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#216)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SampleNullableXUnionStruct {#SampleNullableXUnionStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#91)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>opt_xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SampleStrictXUnionStruct {#SampleStrictXUnionStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#83)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SampleXUnionStruct {#SampleXUnionStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#87)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StringStruct {#StringStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#212)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>str</code></td>
+            <td>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -826,150 +1327,6 @@
         </tr>
 </table>
 
-### SampleStrictXUnionStruct {#SampleStrictXUnionStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#83)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>xu</code></td>
-            <td>
-                <code><a class='link' href='#SampleStrictXUnion'>SampleStrictXUnion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SampleXUnionStruct {#SampleXUnionStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#87)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>xu</code></td>
-            <td>
-                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SampleNullableXUnionStruct {#SampleNullableXUnionStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#91)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>opt_xu</code></td>
-            <td>
-                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LLCPPStyleUnionStruct {#LLCPPStyleUnionStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#99)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#LLCPPStyleUnion'>LLCPPStyleUnion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Int16BitsStruct {#Int16BitsStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#109)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bits</code></td>
-            <td>
-                <code><a class='link' href='#Int16Bits'>Int16Bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Int32BitsStruct {#Int32BitsStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#119)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bits</code></td>
-            <td>
-                <code><a class='link' href='#Int32Bits'>Int32Bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Int8EnumStruct {#Int8EnumStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#134)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>e</code></td>
-            <td>
-                <code><a class='link' href='#Int8Enum'>Int8Enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Uint8EnumStruct {#Uint8EnumStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#144)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>e</code></td>
-            <td>
-                <code><a class='link' href='#Uint8Enum'>Uint8Enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Int16EnumStruct {#Int16EnumStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#154)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>e</code></td>
-            <td>
-                <code><a class='link' href='#Int16Enum'>Int16Enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Uint16EnumStruct {#Uint16EnumStruct}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#164)*
 
@@ -980,22 +1337,6 @@
             <td><code>e</code></td>
             <td>
                 <code><a class='link' href='#Uint16Enum'>Uint16Enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Int32EnumStruct {#Int32EnumStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#174)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>e</code></td>
-            <td>
-                <code><a class='link' href='#Int32Enum'>Int32Enum</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1018,16 +1359,16 @@
         </tr>
 </table>
 
-### Int64EnumStruct {#Int64EnumStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#194)*
+### Uint32VectorStruct {#Uint32VectorStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#208)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>e</code></td>
+            <td><code>vec</code></td>
             <td>
-                <code><a class='link' href='#Int64Enum'>Int64Enum</a></code>
+                <code>vector&lt;uint32&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1050,357 +1391,16 @@
         </tr>
 </table>
 
-### Uint32VectorStruct {#Uint32VectorStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#208)*
+### Uint8EnumStruct {#Uint8EnumStruct}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#144)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>vec</code></td>
+            <td><code>e</code></td>
             <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StringStruct {#StringStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#212)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>str</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RecursiveOptional {#RecursiveOptional}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#216)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>inner</code></td>
-            <td>
-                <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BoolStruct {#BoolStruct}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#224)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>val</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### NonnullableHandleArray {#NonnullableHandleArray}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#19)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>handles</code></td>
-            <td>
-                <code>handle[4]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### MaybeRecurseHelper {#MaybeRecurseHelper}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#70)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>more</code></td>
-            <td>
-                <code><a class='link' href='#MaybeRecurse'>MaybeRecurse</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Inline3 {#Inline3}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#82)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Inline2 {#Inline2}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#87)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l3</code></td>
-            <td>
-                <code><a class='link' href='#Inline3'>Inline3</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Inline1 {#Inline1}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#93)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l2</code></td>
-            <td>
-                <code><a class='link' href='#Inline2'>Inline2</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Inline0 {#Inline0}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#99)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>L1</code></td>
-            <td>
-                <code><a class='link' href='#Inline1'>Inline1</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### OutOfLine3 {#OutOfLine3}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#105)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### OutOfLine2 {#OutOfLine2}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#110)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l3_present</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine3'>OutOfLine3</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l3_absent</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine3'>OutOfLine3</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l3_inline</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine3'>OutOfLine3</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### OutOfLine1 {#OutOfLine1}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#117)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l2_present</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine2'>OutOfLine2</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l2_inline</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine2'>OutOfLine2</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l2_absent</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine2'>OutOfLine2</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### OutOfLine0 {#OutOfLine0}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#125)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>padding</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l1_absent</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine1'>OutOfLine1</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l1_inline</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine1'>OutOfLine1</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>l1_present</code></td>
-            <td>
-                <code><a class='link' href='#OutOfLine1'>OutOfLine1</a>?</code>
+                <code><a class='link' href='#Uint8Enum'>Uint8Enum</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1410,50 +1410,6 @@
 
 
 ## **ENUMS**
-
-### Int8Enum {#Int8Enum}
-Type: <code>int8</code>
-
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#128)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>VALID_MIN</code></td>
-            <td><code>-128</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_MAX</code></td>
-            <td><code>127</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_42</code></td>
-            <td><code>42</code></td>
-            <td></td>
-        </tr></table>
-
-### Uint8Enum {#Uint8Enum}
-Type: <code>uint8</code>
-
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#138)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>VALID_MIN</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_MAX</code></td>
-            <td><code>255</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_42</code></td>
-            <td><code>42</code></td>
-            <td></td>
-        </tr></table>
 
 ### Int16Enum {#Int16Enum}
 Type: <code>int16</code>
@@ -1470,28 +1426,6 @@ Type: <code>int16</code>
         </tr><tr>
             <td><code>VALID_MAX</code></td>
             <td><code>32767</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_42</code></td>
-            <td><code>42</code></td>
-            <td></td>
-        </tr></table>
-
-### Uint16Enum {#Uint16Enum}
-Type: <code>uint16</code>
-
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#158)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>VALID_MIN</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_MAX</code></td>
-            <td><code>65535</code></td>
             <td></td>
         </tr><tr>
             <td><code>VALID_42</code></td>
@@ -1521,28 +1455,6 @@ Type: <code>int32</code>
             <td></td>
         </tr></table>
 
-### Uint32Enum {#Uint32Enum}
-Type: <code>uint32</code>
-
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#178)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>VALID_MIN</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_MAX</code></td>
-            <td><code>4294967295</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VALID_42</code></td>
-            <td><code>42</code></td>
-            <td></td>
-        </tr></table>
-
 ### Int64Enum {#Int64Enum}
 Type: <code>int64</code>
 
@@ -1558,6 +1470,72 @@ Type: <code>int64</code>
         </tr><tr>
             <td><code>VALID_MAX</code></td>
             <td><code>9223372036854775807</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_42</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr></table>
+
+### Int8Enum {#Int8Enum}
+Type: <code>int8</code>
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#128)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>VALID_MIN</code></td>
+            <td><code>-128</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_MAX</code></td>
+            <td><code>127</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_42</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr></table>
+
+### Uint16Enum {#Uint16Enum}
+Type: <code>uint16</code>
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#158)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>VALID_MIN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_MAX</code></td>
+            <td><code>65535</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_42</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr></table>
+
+### Uint32Enum {#Uint32Enum}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#178)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>VALID_MIN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_MAX</code></td>
+            <td><code>4294967295</code></td>
             <td></td>
         </tr><tr>
             <td><code>VALID_42</code></td>
@@ -1587,80 +1565,31 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
+### Uint8Enum {#Uint8Enum}
+Type: <code>uint8</code>
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#138)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>VALID_MIN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_MAX</code></td>
+            <td><code>255</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VALID_42</code></td>
+            <td><code>42</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **TABLES**
-
-### SimpleTable {#SimpleTable}
-
-
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#21)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>x</code></td>
-            <td>
-                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>y</code></td>
-            <td>
-                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### OlderSimpleTable {#OlderSimpleTable}
-
-
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#29)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>x</code></td>
-            <td>
-                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### NewerSimpleTable {#NewerSimpleTable}
 
@@ -1722,10 +1651,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### TableOfStructWithHandle {#TableOfStructWithHandle}
+### OlderSimpleTable {#OlderSimpleTable}
 
 
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#55)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#29)*
 
 
 
@@ -1733,16 +1662,80 @@ Type: <code>uint64</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>a</code></td>
+            <td><code>x</code></td>
             <td>
-                <code><a class='link' href='#StructWithHandle'>StructWithHandle</a></code>
+                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>b</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#StructWithManyHandles'>StructWithManyHandles</a></code>
+                <code></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RecursiveTable {#RecursiveTable}
+
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#220)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>inner</code></td>
+            <td>
+                <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SimpleTable {#SimpleTable}
+
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#21)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>x</code></td>
+            <td>
+                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>y</code></td>
+            <td>
+                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -1772,10 +1765,10 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### RecursiveTable {#RecursiveTable}
+### TableOfStructWithHandle {#TableOfStructWithHandle}
 
 
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#220)*
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#55)*
 
 
 
@@ -1783,9 +1776,16 @@ Type: <code>uint64</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>inner</code></td>
+            <td><code>a</code></td>
             <td>
-                <code><a class='link' href='#RecursiveOptional'>RecursiveOptional</a></code>
+                <code><a class='link' href='#StructWithHandle'>StructWithHandle</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#StructWithManyHandles'>StructWithManyHandles</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -1793,6 +1793,88 @@ Type: <code>uint64</code>
 
 
 ## **UNIONS**
+
+### LLCPPStyleUnion {#LLCPPStyleUnion}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#95)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>primitive</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### MaybeRecurse {#MaybeRecurse}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#64)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>more</code></td>
+            <td>
+                <code><a class='link' href='#MaybeRecurseHelper'>MaybeRecurseHelper</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### MultipleHandlesUnion {#MultipleHandlesUnion}
+*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#58)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>hs</code></td>
+            <td>
+                <code>handle[2]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>hss</code></td>
+            <td>
+                <code>[2]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### SampleStrictXUnion {#SampleStrictXUnion}
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#77)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>i</code></td>
+            <td>
+                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>st</code></td>
+            <td>
+                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>raw_int</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### SampleUnion {#SampleUnion}
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#65)*
@@ -1844,44 +1926,6 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### SampleStrictXUnion {#SampleStrictXUnion}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#77)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>i</code></td>
-            <td>
-                <code><a class='link' href='#IntStruct'>IntStruct</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>st</code></td>
-            <td>
-                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>raw_int</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### LLCPPStyleUnion {#LLCPPStyleUnion}
-*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/extra_messages.test.fidl#95)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>primitive</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### SingleHandleUnion {#SingleHandleUnion}
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#54)*
 
@@ -1891,50 +1935,6 @@ Type: <code>uint64</code>
             <td><code>h0</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### MultipleHandlesUnion {#MultipleHandlesUnion}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#58)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>hs</code></td>
-            <td>
-                <code>handle[2]</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>hss</code></td>
-            <td>
-                <code>[2]</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### MaybeRecurse {#MaybeRecurse}
-*Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/fidl/messages.test.fidl#64)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>more</code></td>
-            <td>
-                <code><a class='link' href='#MaybeRecurseHelper'>MaybeRecurseHelper</a></code>
             </td>
             <td></td>
         </tr></table>

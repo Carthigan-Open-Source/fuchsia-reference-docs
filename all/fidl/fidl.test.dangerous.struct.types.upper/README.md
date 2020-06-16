@@ -455,54 +455,6 @@
         </tr>
 </table>
 
-### CO_AWAIT {#CO_AWAIT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#120)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### CO_RETURN {#CO_RETURN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#124)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### CO_YIELD {#CO_YIELD}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#128)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
 ### CODING_TRAITS {#CODING_TRAITS}
 *Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#132)*
 
@@ -567,8 +519,8 @@
         </tr>
 </table>
 
-### CONST_CAST {#CONST_CAST}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#148)*
+### CONSTEXPR {#CONSTEXPR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#152)*
 
 
 
@@ -583,8 +535,8 @@
         </tr>
 </table>
 
-### CONSTEXPR {#CONSTEXPR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#152)*
+### CONST_CAST {#CONST_CAST}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#148)*
 
 
 
@@ -633,6 +585,54 @@
 
 ### COVARIANT {#COVARIANT}
 *Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#164)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### CO_AWAIT {#CO_AWAIT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#120)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### CO_RETURN {#CO_RETURN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#124)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### CO_YIELD {#CO_YIELD}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#128)*
 
 
 
@@ -809,2614 +809,6 @@
 
 ### DYNAMIC_CAST {#DYNAMIC_CAST}
 *Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#208)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ELSE {#ELSE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#212)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ENCODER {#ENCODER}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#216)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ENSURE_VALUES_INSTANTIATED {#ENSURE_VALUES_INSTANTIATED}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#220)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ENUM {#ENUM}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#224)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### EMPTY {#EMPTY}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#228)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ERR {#ERR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#232)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### EXPLICIT {#EXPLICIT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#236)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### EXPORT {#EXPORT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#240)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### EXTENDS {#EXTENDS}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#244)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### EXTERN {#EXTERN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#248)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### EXTERNAL {#EXTERNAL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#252)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FACTORY {#FACTORY}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#256)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FALLTHROUGH {#FALLTHROUGH}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#260)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FALSE {#FALSE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#264)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FIDL {#FIDL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#268)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FIDL_TYPE {#FIDL_TYPE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#272)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FINAL {#FINAL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#276)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FINALLY {#FINALLY}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#280)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FLOAT {#FLOAT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#284)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FN {#FN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#288)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FOR {#FOR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#292)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FRIEND {#FRIEND}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#296)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FUNC {#FUNC}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#300)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FUTURE {#FUTURE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#304)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### FUTURES {#FUTURES}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#308)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### GET {#GET}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#312)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### GO {#GO}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#316)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### GOTO {#GOTO}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#320)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### HAS_INVALID_TAG {#HAS_INVALID_TAG}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#324)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### HASH_CODE {#HASH_CODE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#328)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### IF {#IF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#332)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### IMPL {#IMPL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#336)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### IMPLEMENTS {#IMPLEMENTS}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#340)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### IMPORT {#IMPORT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#344)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### IN {#IN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#348)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INDEX {#INDEX}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#352)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INLINE {#INLINE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#356)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INT {#INT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#360)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INT16 {#INT16}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#364)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INT32 {#INT32}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#368)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INT64 {#INT64}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#372)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INT8 {#INT8}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#376)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INTERFACE {#INTERFACE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#380)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### INTERNAL_TAG {#INTERNAL_TAG}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#384)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### IS {#IS}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#388)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### LET {#LET}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#392)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### LHS {#LHS}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#396)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### LIBRARY {#LIBRARY}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#400)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### LIST {#LIST}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#404)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### LONG {#LONG}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#408)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### LOOP {#LOOP}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#412)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MACRO {#MACRO}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#416)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MAP {#MAP}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#420)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MATCH {#MATCH}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#424)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MIXIN {#MIXIN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#428)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MOD {#MOD}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#432)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MODULE {#MODULE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#436)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MOVE {#MOVE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#440)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MUT {#MUT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#444)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### MUTABLE {#MUTABLE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#448)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NAMESPACE {#NAMESPACE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#452)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NEVER {#NEVER}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#456)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NEW {#NEW}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#460)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NO_SUCH_METHOD {#NO_SUCH_METHOD}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#464)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NOEXCEPT {#NOEXCEPT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#468)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NONE {#NONE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#472)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NOT {#NOT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#476)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NOT_EQ {#NOT_EQ}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#480)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NULL {#NULL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#484)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NULLPTR {#NULLPTR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#488)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### NUM {#NUM}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#492)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OBJECT {#OBJECT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#496)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OFFSET {#OFFSET}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#500)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OFFSETOF {#OFFSETOF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#504)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OK {#OK}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#508)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ON_OPEN {#ON_OPEN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#512)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OPERATOR {#OPERATOR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#516)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OPTION {#OPTION}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#520)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OR {#OR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#524)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OR_EQ {#OR_EQ}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#528)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### OVERRIDE {#OVERRIDE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#532)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PACKAGE {#PACKAGE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#536)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PART {#PART}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#540)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PRIV {#PRIV}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#544)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PRIVATE {#PRIVATE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#548)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PROC {#PROC}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#552)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PROTECTED {#PROTECTED}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#556)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PROXY {#PROXY}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#560)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PUB {#PUB}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#564)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PUBLIC {#PUBLIC}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#568)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### PURE {#PURE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#572)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RANGE {#RANGE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#576)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### REF {#REF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#580)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### REGISTER {#REGISTER}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#584)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### REINTERPRET_CAST {#REINTERPRET_CAST}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#588)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### REQUIRES {#REQUIRES}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#592)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RESULT {#RESULT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#596)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RETHROW {#RETHROW}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#600)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RETURN {#RETURN}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#604)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RHS {#RHS}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#608)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RUNE {#RUNE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#612)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### RUNTIME_TYPE {#RUNTIME_TYPE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#616)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SELECT {#SELECT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#620)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SELF {#SELF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#624)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SEND {#SEND}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#628)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SET {#SET}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#632)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SET_CONTROLLER {#SET_CONTROLLER}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#636)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SHORT {#SHORT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#640)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SIGNED {#SIGNED}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#644)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SIZEOF {#SIZEOF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#648)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SOME {#SOME}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#652)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STATIC {#STATIC}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#656)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STATIC_ASSERT {#STATIC_ASSERT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#660)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STATIC_CAST {#STATIC_CAST}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#664)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STREAM {#STREAM}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#668)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STRING {#STRING}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#672)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STRUCT {#STRUCT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#676)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### STUB {#STUB}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#680)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SUPER {#SUPER}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#684)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SWITCH {#SWITCH}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#688)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### SYNCHRONIZED {#SYNCHRONIZED}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#692)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TEMPLATE {#TEMPLATE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#696)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### THIS {#THIS}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#700)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### THREAD_LOCAL {#THREAD_LOCAL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#704)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### THROW {#THROW}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#708)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TO_STRING {#TO_STRING}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#712)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TRAIT {#TRAIT}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#716)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TRUE {#TRUE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#720)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TRY {#TRY}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#724)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TYPE {#TYPE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#728)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TYPEDEF {#TYPEDEF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#732)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TYPEID {#TYPEID}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#736)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TYPENAME {#TYPENAME}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#740)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### TYPEOF {#TYPEOF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#744)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UINT16 {#UINT16}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#748)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UINT32 {#UINT32}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#752)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UINT64 {#UINT64}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#756)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UINT8 {#UINT8}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#760)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UNION {#UNION}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#764)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UNSAFE {#UNSAFE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#768)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UNSIGNED {#UNSIGNED}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#772)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### UNSIZED {#UNSIZED}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#776)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### USE {#USE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#780)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### USING {#USING}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#784)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VALUE {#VALUE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#788)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VALUE_OF {#VALUE_OF}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#792)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VALUE_UNION {#VALUE_UNION}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#796)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VALUES_MAP {#VALUES_MAP}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#800)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VAR {#VAR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#804)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VEC {#VEC}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#808)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VIRTUAL {#VIRTUAL}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#812)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VOID {#VOID}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#816)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### VOLATILE {#VOLATILE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#820)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### WCHAR_T {#WCHAR_T}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#824)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### WHERE {#WHERE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#828)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### WHICH {#WHICH}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#832)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### WHILE {#WHILE}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#836)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### WITH {#WITH}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#840)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### XOR {#XOR}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#844)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### XOR_EQ {#XOR_EQ}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#848)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### XUNION {#XUNION}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#852)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### YIELD {#YIELD}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#856)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>member</code></td>
-            <td>
-                <code><a class='link' href='#membertype'>membertype</a></code>
-            </td>
-            <td></td>
-            <td>1</td>
-        </tr>
-</table>
-
-### ZX {#ZX}
-*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#860)*
 
 
 
@@ -4935,6 +2327,2614 @@
             </td>
             <td></td>
             <td>No default</td>
+        </tr>
+</table>
+
+### ELSE {#ELSE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#212)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### EMPTY {#EMPTY}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#228)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### ENCODER {#ENCODER}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#216)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### ENSURE_VALUES_INSTANTIATED {#ENSURE_VALUES_INSTANTIATED}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#220)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### ENUM {#ENUM}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#224)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### ERR {#ERR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#232)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### EXPLICIT {#EXPLICIT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#236)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### EXPORT {#EXPORT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#240)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### EXTENDS {#EXTENDS}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#244)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### EXTERN {#EXTERN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#248)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### EXTERNAL {#EXTERNAL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#252)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FACTORY {#FACTORY}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#256)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FALLTHROUGH {#FALLTHROUGH}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#260)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FALSE {#FALSE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#264)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FIDL {#FIDL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#268)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FIDL_TYPE {#FIDL_TYPE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#272)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FINAL {#FINAL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#276)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FINALLY {#FINALLY}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#280)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FLOAT {#FLOAT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#284)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FN {#FN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#288)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FOR {#FOR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#292)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FRIEND {#FRIEND}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#296)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FUNC {#FUNC}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#300)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FUTURE {#FUTURE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#304)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### FUTURES {#FUTURES}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#308)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### GET {#GET}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#312)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### GO {#GO}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#316)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### GOTO {#GOTO}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#320)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### HASH_CODE {#HASH_CODE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#328)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### HAS_INVALID_TAG {#HAS_INVALID_TAG}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#324)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### IF {#IF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#332)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### IMPL {#IMPL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#336)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### IMPLEMENTS {#IMPLEMENTS}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#340)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### IMPORT {#IMPORT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#344)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### IN {#IN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#348)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INDEX {#INDEX}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#352)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INLINE {#INLINE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#356)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INT {#INT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#360)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INT16 {#INT16}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#364)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INT32 {#INT32}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#368)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INT64 {#INT64}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#372)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INT8 {#INT8}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#376)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INTERFACE {#INTERFACE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#380)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### INTERNAL_TAG {#INTERNAL_TAG}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#384)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### IS {#IS}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#388)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### LET {#LET}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#392)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### LHS {#LHS}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#396)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### LIBRARY {#LIBRARY}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#400)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### LIST {#LIST}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#404)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### LONG {#LONG}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#408)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### LOOP {#LOOP}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#412)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MACRO {#MACRO}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#416)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MAP {#MAP}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#420)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MATCH {#MATCH}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#424)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MIXIN {#MIXIN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#428)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MOD {#MOD}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#432)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MODULE {#MODULE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#436)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MOVE {#MOVE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#440)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MUT {#MUT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#444)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### MUTABLE {#MUTABLE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#448)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NAMESPACE {#NAMESPACE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#452)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NEVER {#NEVER}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#456)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NEW {#NEW}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#460)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NOEXCEPT {#NOEXCEPT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#468)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NONE {#NONE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#472)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NOT {#NOT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#476)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NOT_EQ {#NOT_EQ}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#480)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NO_SUCH_METHOD {#NO_SUCH_METHOD}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#464)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NULL {#NULL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#484)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NULLPTR {#NULLPTR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#488)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### NUM {#NUM}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#492)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OBJECT {#OBJECT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#496)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OFFSET {#OFFSET}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#500)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OFFSETOF {#OFFSETOF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#504)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OK {#OK}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#508)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### ON_OPEN {#ON_OPEN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#512)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OPERATOR {#OPERATOR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#516)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OPTION {#OPTION}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#520)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OR {#OR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#524)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OR_EQ {#OR_EQ}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#528)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### OVERRIDE {#OVERRIDE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#532)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PACKAGE {#PACKAGE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#536)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PART {#PART}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#540)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PRIV {#PRIV}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#544)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PRIVATE {#PRIVATE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#548)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PROC {#PROC}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#552)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PROTECTED {#PROTECTED}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#556)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PROXY {#PROXY}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#560)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PUB {#PUB}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#564)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PUBLIC {#PUBLIC}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#568)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### PURE {#PURE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#572)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RANGE {#RANGE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#576)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### REF {#REF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#580)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### REGISTER {#REGISTER}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#584)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### REINTERPRET_CAST {#REINTERPRET_CAST}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#588)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### REQUIRES {#REQUIRES}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#592)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RESULT {#RESULT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#596)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RETHROW {#RETHROW}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#600)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RETURN {#RETURN}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#604)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RHS {#RHS}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#608)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RUNE {#RUNE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#612)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### RUNTIME_TYPE {#RUNTIME_TYPE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#616)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SELECT {#SELECT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#620)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SELF {#SELF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#624)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SEND {#SEND}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#628)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SET {#SET}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#632)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SET_CONTROLLER {#SET_CONTROLLER}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#636)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SHORT {#SHORT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#640)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SIGNED {#SIGNED}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#644)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SIZEOF {#SIZEOF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#648)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SOME {#SOME}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#652)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STATIC {#STATIC}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#656)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STATIC_ASSERT {#STATIC_ASSERT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#660)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STATIC_CAST {#STATIC_CAST}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#664)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STREAM {#STREAM}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#668)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STRING {#STRING}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#672)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STRUCT {#STRUCT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#676)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### STUB {#STUB}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#680)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SUPER {#SUPER}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#684)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SWITCH {#SWITCH}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#688)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### SYNCHRONIZED {#SYNCHRONIZED}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#692)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TEMPLATE {#TEMPLATE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#696)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### THIS {#THIS}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#700)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### THREAD_LOCAL {#THREAD_LOCAL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#704)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### THROW {#THROW}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#708)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TO_STRING {#TO_STRING}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#712)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TRAIT {#TRAIT}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#716)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TRUE {#TRUE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#720)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TRY {#TRY}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#724)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TYPE {#TYPE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#728)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TYPEDEF {#TYPEDEF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#732)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TYPEID {#TYPEID}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#736)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TYPENAME {#TYPENAME}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#740)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### TYPEOF {#TYPEOF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#744)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UINT16 {#UINT16}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#748)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UINT32 {#UINT32}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#752)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UINT64 {#UINT64}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#756)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UINT8 {#UINT8}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#760)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UNION {#UNION}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#764)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UNSAFE {#UNSAFE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#768)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UNSIGNED {#UNSIGNED}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#772)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### UNSIZED {#UNSIZED}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#776)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### USE {#USE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#780)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### USING {#USING}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#784)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VALUE {#VALUE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#788)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VALUES_MAP {#VALUES_MAP}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#800)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VALUE_OF {#VALUE_OF}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#792)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VALUE_UNION {#VALUE_UNION}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#796)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VAR {#VAR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#804)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VEC {#VEC}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#808)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VIRTUAL {#VIRTUAL}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#812)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VOID {#VOID}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#816)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VOLATILE {#VOLATILE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#820)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### WCHAR_T {#WCHAR_T}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#824)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### WHERE {#WHERE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#828)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### WHICH {#WHICH}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#832)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### WHILE {#WHILE}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#836)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### WITH {#WITH}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#840)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### XOR {#XOR}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#844)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### XOR_EQ {#XOR_EQ}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#848)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### XUNION {#XUNION}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#852)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### YIELD {#YIELD}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#856)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
+        </tr>
+</table>
+
+### ZX {#ZX}
+*Defined in [fidl.test.dangerous.struct.types.upper/fidl.test.dangerous.struct.types.upper.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.struct.types.upper.test.fidl#860)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>member</code></td>
+            <td>
+                <code><a class='link' href='#membertype'>membertype</a></code>
+            </td>
+            <td></td>
+            <td>1</td>
         </tr>
 </table>
 

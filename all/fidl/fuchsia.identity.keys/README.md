@@ -24,52 +24,15 @@ synchronization may take many minutes or even longer when devices are
 offline. The <code>KeyManager</code> is able to report information about the progress
 of this synchronization via <code>SynchonizationState</code>.</p>
 
-### WatchOrCreateKeySingleton {#WatchOrCreateKeySingleton}
+### DeleteKeySet {#DeleteKeySet}
 
-<p>Returns the <code>KeySingleton</code> with the name supplied in <code>properties</code> or
-creates a new <code>KeySingleton</code> if this name does not exist.</p>
-<p>This method follows the hanging get pattern and does not return until
-the response would be different than the previous request for the same
-name. Errors are always returned as soon as they are detected.</p>
-<p><code>properties</code> The properties of the new <code>KeySingleton</code>.</p>
-<p>Returns: <code>properties</code> The <code>KeySingletonProperties</code> supplied at creation,
-with uid populated.
-<code>state</code> The <code>SychronizationState</code> for the <code>KeySingleton</code>.
-<code>key</code> The <code>Key</code> for the <code>KeySingleton</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#KeySingletonProperties'>KeySingletonProperties</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#KeyManager_WatchOrCreateKeySingleton_Result'>KeyManager_WatchOrCreateKeySingleton_Result</a></code>
-            </td>
-        </tr></table>
-
-### WatchKeySingleton {#WatchKeySingleton}
-
-<p>Returns the <code>KeySingleton</code> with the specified name.</p>
-<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. This method
-follows the hanging get pattern and does not return until the response
-would be different than the previous request for the same name. Errors
-are always returned as soon as they are detected.</p>
-<p><code>name</code> The name of the requested <code>KeySingleton</code>.</p>
-<p>Returns: <code>properties</code> The <code>KeySingletonProperties</code> supplied at creation,
-with uid populated.
-<code>state</code> The <code>SychronizationState</code> for the <code>KeySingleton</code>.
-<code>key</code> The <code>Key</code> for the <code>KeySingleton</code>.</p>
+<p>Deletes a previously created <code>KeySet</code>.</p>
+<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. Once the
+deletion has been successfully committed any <code>KeySet</code> channels referring
+to it will be closed. The method returns once the deletion has been
+recorded locally and this does not guarantee that the deletion will
+be successfully committed.</p>
+<p><code>name</code> The name of the key set.</p>
 
 #### Request
 <table>
@@ -88,7 +51,7 @@ with uid populated.
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_WatchKeySingleton_Result'>KeyManager_WatchKeySingleton_Result</a></code>
+                <code><a class='link' href='#KeyManager_DeleteKeySet_Result'>KeyManager_DeleteKeySet_Result</a></code>
             </td>
         </tr></table>
 
@@ -118,6 +81,70 @@ guarantee that the deletion will be successfully committed.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#KeyManager_DeleteKeySingleton_Result'>KeyManager_DeleteKeySingleton_Result</a></code>
+            </td>
+        </tr></table>
+
+### FreezeKeySet {#FreezeKeySet}
+
+<p>Freezes a previously created <code>KeySet</code>.</p>
+<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist.  The method
+returns once the freeze has been recorded locally and this does not
+guarantee that the freeze will be successfully committed. If the
+<code>KeySet</code> is already in the <code>PENDING_FROZEN_ADDITION</code>, <code>PENDING_FREEZE</code>,
+or <code>FROZEN</code> state this operation has no effect.</p>
+<p><code>name</code> The name of the key set.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_FreezeKeySet_Result'>KeyManager_FreezeKeySet_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetKeySet {#GetKeySet}
+
+<p>Connects a channel to a previously created <code>KeySet</code>.</p>
+<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist.</p>
+<p><code>name</code> The name of the key set.
+<code>key_set</code> The server end of a <code>KeySet</code> channel.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+        </tr><tr>
+            <td><code>key_set</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#KeySet'>KeySet</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeyManager_GetKeySet_Result'>KeyManager_GetKeySet_Result</a></code>
             </td>
         </tr></table>
 
@@ -165,48 +192,18 @@ new <code>KeySet</code> reaching the <code>LIVE</code> state.
             </td>
         </tr></table>
 
-### GetKeySet {#GetKeySet}
+### WatchKeySingleton {#WatchKeySingleton}
 
-<p>Connects a channel to a previously created <code>KeySet</code>.</p>
-<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist.</p>
-<p><code>name</code> The name of the key set.
-<code>key_set</code> The server end of a <code>KeySet</code> channel.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-        </tr><tr>
-            <td><code>key_set</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#KeySet'>KeySet</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#KeyManager_GetKeySet_Result'>KeyManager_GetKeySet_Result</a></code>
-            </td>
-        </tr></table>
-
-### FreezeKeySet {#FreezeKeySet}
-
-<p>Freezes a previously created <code>KeySet</code>.</p>
-<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist.  The method
-returns once the freeze has been recorded locally and this does not
-guarantee that the freeze will be successfully committed. If the
-<code>KeySet</code> is already in the <code>PENDING_FROZEN_ADDITION</code>, <code>PENDING_FREEZE</code>,
-or <code>FROZEN</code> state this operation has no effect.</p>
-<p><code>name</code> The name of the key set.</p>
+<p>Returns the <code>KeySingleton</code> with the specified name.</p>
+<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. This method
+follows the hanging get pattern and does not return until the response
+would be different than the previous request for the same name. Errors
+are always returned as soon as they are detected.</p>
+<p><code>name</code> The name of the requested <code>KeySingleton</code>.</p>
+<p>Returns: <code>properties</code> The <code>KeySingletonProperties</code> supplied at creation,
+with uid populated.
+<code>state</code> The <code>SychronizationState</code> for the <code>KeySingleton</code>.
+<code>key</code> The <code>Key</code> for the <code>KeySingleton</code>.</p>
 
 #### Request
 <table>
@@ -225,27 +222,30 @@ or <code>FROZEN</code> state this operation has no effect.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_FreezeKeySet_Result'>KeyManager_FreezeKeySet_Result</a></code>
+                <code><a class='link' href='#KeyManager_WatchKeySingleton_Result'>KeyManager_WatchKeySingleton_Result</a></code>
             </td>
         </tr></table>
 
-### DeleteKeySet {#DeleteKeySet}
+### WatchOrCreateKeySingleton {#WatchOrCreateKeySingleton}
 
-<p>Deletes a previously created <code>KeySet</code>.</p>
-<p>Fails with <code>NOT_FOUND</code> if the requested name does not exist. Once the
-deletion has been successfully committed any <code>KeySet</code> channels referring
-to it will be closed. The method returns once the deletion has been
-recorded locally and this does not guarantee that the deletion will
-be successfully committed.</p>
-<p><code>name</code> The name of the key set.</p>
+<p>Returns the <code>KeySingleton</code> with the name supplied in <code>properties</code> or
+creates a new <code>KeySingleton</code> if this name does not exist.</p>
+<p>This method follows the hanging get pattern and does not return until
+the response would be different than the previous request for the same
+name. Errors are always returned as soon as they are detected.</p>
+<p><code>properties</code> The properties of the new <code>KeySingleton</code>.</p>
+<p>Returns: <code>properties</code> The <code>KeySingletonProperties</code> supplied at creation,
+with uid populated.
+<code>state</code> The <code>SychronizationState</code> for the <code>KeySingleton</code>.
+<code>key</code> The <code>Key</code> for the <code>KeySingleton</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>name</code></td>
+            <td><code>properties</code></td>
             <td>
-                <code>string[128]</code>
+                <code><a class='link' href='#KeySingletonProperties'>KeySingletonProperties</a></code>
             </td>
         </tr></table>
 
@@ -256,7 +256,7 @@ be successfully committed.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_DeleteKeySet_Result'>KeyManager_DeleteKeySet_Result</a></code>
+                <code><a class='link' href='#KeyManager_WatchOrCreateKeySingleton_Result'>KeyManager_WatchOrCreateKeySingleton_Result</a></code>
             </td>
         </tr></table>
 
@@ -290,13 +290,13 @@ latest key that has been marked on any device.</p>
 further mark operations may be performed. Keys may still be deleted from a
 frozen key set.</p>
 
-### WatchSynchronizationState {#WatchSynchronizationState}
+### AddKey {#AddKey}
 
-<p>Returns the <code>SynchronizationState</code> for the entire <code>KeySet</code>. Refer to the
-documentation on <code>SynchronizationState</code> for the available states and
-state transitions.</p>
-<p>This method follows the hanging get pattern and does not return until
-the response would be different than the previous request.</p>
+<p>Adds a new <code>Key</code> to the key set, i.e. performs a manual key rotation.</p>
+<p>The method returns once the addition has been recorded locally and this
+does not guarantee that the addition will be successfully committed.</p>
+<p>Fails with <code>UNSUPPORTED_OPERATION</code> if <code>KeySetProperties.manual_rotation</code>
+is false or with <code>FROZEN</code> if the key set has been frozen.</p>
 
 #### Request
 <table>
@@ -308,9 +308,38 @@ the response would be different than the previous request.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>state</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#SynchronizationState'>SynchronizationState</a></code>
+                <code><a class='link' href='#KeySet_AddKey_Result'>KeySet_AddKey_Result</a></code>
+            </td>
+        </tr></table>
+
+### DeleteKey {#DeleteKey}
+
+<p>Deletes a <code>Key</code> from the key set.</p>
+<p>Fails with <code>NOT_FOUND</code> if the requested key does not exist. The method
+returns once the deletion has been recorded locally and this does not
+guarantee that the deletion will be successfully committed.</p>
+<p><code>id</code> The <code>KeyId</code> of the requested key.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#KeyId'>KeyId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#KeySet_DeleteKey_Result'>KeySet_DeleteKey_Result</a></code>
             </td>
         </tr></table>
 
@@ -336,18 +365,25 @@ key set.</p>
             </td>
         </tr></table>
 
-### WatchSynchronizedIds {#WatchSynchronizedIds}
+### MarkId {#MarkId}
 
-<p>Return a vector of the <code>KeyId</code> for all keys in the key set with
-<code>SynchronizationState == LIVE</code>.</p>
-<p>The returned vector is ordered by id. This method follows the hanging
-get pattern and does not return until the response would be different
-than the previous request.</p>
+<p>Performs a &quot;Mark&quot; operation on a key, such that it is eligible to be
+returned by <code>GetMaxMarkedId</code>.</p>
+<p>The largest <code>KeyId</code> on which a mark operation has been performed is
+synchronized across devices.</p>
+<p>Fails with <code>FROZEN</code> if the key set has been frozen.</p>
+<p><code>id</code> The <code>KeyId</code> of the requested key. The method will fail with
+NOT_FOUND if this key does not exist.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#KeyId'>KeyId</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -356,7 +392,7 @@ than the previous request.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#KeySet_WatchSynchronizedIds_Result'>KeySet_WatchSynchronizedIds_Result</a></code>
+                <code><a class='link' href='#KeySet_MarkId_Result'>KeySet_MarkId_Result</a></code>
             </td>
         </tr></table>
 
@@ -424,90 +460,6 @@ might be reused for a different <code>Key</code> in the future.</p>
             </td>
         </tr></table>
 
-### DeleteKey {#DeleteKey}
-
-<p>Deletes a <code>Key</code> from the key set.</p>
-<p>Fails with <code>NOT_FOUND</code> if the requested key does not exist. The method
-returns once the deletion has been recorded locally and this does not
-guarantee that the deletion will be successfully committed.</p>
-<p><code>id</code> The <code>KeyId</code> of the requested key.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#KeyId'>KeyId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#KeySet_DeleteKey_Result'>KeySet_DeleteKey_Result</a></code>
-            </td>
-        </tr></table>
-
-### AddKey {#AddKey}
-
-<p>Adds a new <code>Key</code> to the key set, i.e. performs a manual key rotation.</p>
-<p>The method returns once the addition has been recorded locally and this
-does not guarantee that the addition will be successfully committed.</p>
-<p>Fails with <code>UNSUPPORTED_OPERATION</code> if <code>KeySetProperties.manual_rotation</code>
-is false or with <code>FROZEN</code> if the key set has been frozen.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#KeySet_AddKey_Result'>KeySet_AddKey_Result</a></code>
-            </td>
-        </tr></table>
-
-### MarkId {#MarkId}
-
-<p>Performs a &quot;Mark&quot; operation on a key, such that it is eligible to be
-returned by <code>GetMaxMarkedId</code>.</p>
-<p>The largest <code>KeyId</code> on which a mark operation has been performed is
-synchronized across devices.</p>
-<p>Fails with <code>FROZEN</code> if the key set has been frozen.</p>
-<p><code>id</code> The <code>KeyId</code> of the requested key. The method will fail with
-NOT_FOUND if this key does not exist.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#KeyId'>KeyId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#KeySet_MarkId_Result'>KeySet_MarkId_Result</a></code>
-            </td>
-        </tr></table>
-
 ### WatchMaxCommittedMarkedId {#WatchMaxCommittedMarkedId}
 
 <p>Returns the maximum <code>KeyId</code> on which <code>MarkId</code> has been called and
@@ -559,38 +511,101 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
             </td>
         </tr></table>
 
+### WatchSynchronizationState {#WatchSynchronizationState}
 
+<p>Returns the <code>SynchronizationState</code> for the entire <code>KeySet</code>. Refer to the
+documentation on <code>SynchronizationState</code> for the available states and
+state transitions.</p>
+<p>This method follows the hanging get pattern and does not return until
+the response would be different than the previous request.</p>
 
-## **STRUCTS**
-
-### KeyManager_WatchOrCreateKeySingleton_Response {#KeyManager_WatchOrCreateKeySingleton_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
-
-
-
+#### Request
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#KeySingletonProperties'>KeySingletonProperties</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#SynchronizationState'>SynchronizationState</a></code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>key</code></td>
+        </tr></table>
+
+### WatchSynchronizedIds {#WatchSynchronizedIds}
+
+<p>Return a vector of the <code>KeyId</code> for all keys in the key set with
+<code>SynchronizationState == LIVE</code>.</p>
+<p>The returned vector is ordered by id. This method follows the hanging
+get pattern and does not return until the response would be different
+than the previous request.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Key'>Key</a></code>
+                <code><a class='link' href='#KeySet_WatchSynchronizedIds_Result'>KeySet_WatchSynchronizedIds_Result</a></code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### KeyManager_DeleteKeySet_Response {#KeyManager_DeleteKeySet_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### KeyManager_DeleteKeySingleton_Response {#KeyManager_DeleteKeySingleton_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### KeyManager_FreezeKeySet_Response {#KeyManager_FreezeKeySet_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### KeyManager_GetKeySet_Response {#KeyManager_GetKeySet_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### KeyManager_GetOrCreateKeySet_Response {#KeyManager_GetOrCreateKeySet_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### KeyManager_WatchKeySingleton_Response {#KeyManager_WatchKeySingleton_Response}
@@ -623,65 +638,61 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
         </tr>
 </table>
 
-### KeyManager_DeleteKeySingleton_Response {#KeyManager_DeleteKeySingleton_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#213)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeyManager_GetOrCreateKeySet_Response {#KeyManager_GetOrCreateKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeyManager_GetKeySet_Response {#KeyManager_GetKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#239)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeyManager_FreezeKeySet_Response {#KeyManager_FreezeKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeyManager_DeleteKeySet_Response {#KeyManager_DeleteKeySet_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeySet_WatchSynchronizedIds_Response {#KeySet_WatchSynchronizedIds_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
+### KeyManager_WatchOrCreateKeySingleton_Response {#KeyManager_WatchOrCreateKeySingleton_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ids</code></td>
+            <td><code>properties</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[64]</code>
+                <code><a class='link' href='#KeySingletonProperties'>KeySingletonProperties</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#SynchronizationState'>SynchronizationState</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#Key'>Key</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### KeySet_AddKey_Response {#KeySet_AddKey_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### KeySet_DeleteKey_Response {#KeySet_DeleteKey_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### KeySet_MarkId_Response {#KeySet_MarkId_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### KeySet_WatchAllIds_Response {#KeySet_WatchAllIds_Response}
@@ -723,33 +734,6 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
         </tr>
 </table>
 
-### KeySet_DeleteKey_Response {#KeySet_DeleteKey_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeySet_AddKey_Response {#KeySet_AddKey_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### KeySet_MarkId_Response {#KeySet_MarkId_Response}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### KeySet_WatchMaxCommittedMarkedId_Response {#KeySet_WatchMaxCommittedMarkedId_Response}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
 
@@ -776,6 +760,22 @@ made, or zero if no <code>MarkId</code> calls have been made.</p>
             <td><code>id</code></td>
             <td>
                 <code><a class='link' href='#KeyId'>KeyId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### KeySet_WatchSynchronizedIds_Response {#KeySet_WatchSynchronizedIds_Response}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[64]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -961,59 +961,6 @@ state if committing the deletion fails.</p>
 
 ## **TABLES**
 
-### KeySingletonProperties {#KeySingletonProperties}
-
-
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#277)*
-
-<p>Specifies the properties of a <code>KeySingleton</code>. These properties are provided
-when the <code>KeySingleton</code> is created and do not change during its lifetime.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td><p>A name of the <code>KeySingleton</code>. Unique within the <code>KeyManager</code> that
-supplied it at a single point in time.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>uid</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>A numeric identifier for the <code>KeySingleton</code> that is unique within the
-<code>KeyManager</code> that created it. The same name might be reused for
-different key singletons during the lifetime of a <code>KeyManager</code> but these
-will have different <code>uid</code> values.</p>
-<p>This field is set by the account system and must not be supplied in
-<code>KeyManager.CreateKeySingleton</code>.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>metadata</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[128]</code>
-            </td>
-            <td><p>Optional metadata associated with the <code>KeySingleton</code>. This is supplied
-by the client and is opaque to the account system.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>key_length</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The size of the key material in this <code>KeySingleton</code> in bytes. The value
-must be between one and MAX_KEY_LEN inclusive.</p>
-</td>
-        </tr></table>
-
 ### KeySetProperties {#KeySetProperties}
 
 
@@ -1097,38 +1044,91 @@ with access to the identity is remotely revoked.
 </td>
         </tr></table>
 
+### KeySingletonProperties {#KeySingletonProperties}
+
+
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#277)*
+
+<p>Specifies the properties of a <code>KeySingleton</code>. These properties are provided
+when the <code>KeySingleton</code> is created and do not change during its lifetime.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>A name of the <code>KeySingleton</code>. Unique within the <code>KeyManager</code> that
+supplied it at a single point in time.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>uid</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>A numeric identifier for the <code>KeySingleton</code> that is unique within the
+<code>KeyManager</code> that created it. The same name might be reused for
+different key singletons during the lifetime of a <code>KeyManager</code> but these
+will have different <code>uid</code> values.</p>
+<p>This field is set by the account system and must not be supplied in
+<code>KeyManager.CreateKeySingleton</code>.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>metadata</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[128]</code>
+            </td>
+            <td><p>Optional metadata associated with the <code>KeySingleton</code>. This is supplied
+by the client and is opaque to the account system.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>key_length</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The size of the key material in this <code>KeySingleton</code> in bytes. The value
+must be between one and MAX_KEY_LEN inclusive.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
-### KeyManager_WatchOrCreateKeySingleton_Result {#KeyManager_WatchOrCreateKeySingleton_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
+### Key {#Key}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#269)*
 
+<p>Defines the key material in a <code>KeySingleton</code> or each member of a <code>KeySet</code>.</p>
+<p>Note: Currently all keys are defined as fixed length arrays of random data
+but we use an xunion to potentially allow more structured key types
+in a future version of the API.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
+            <td><code>random_key</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_WatchOrCreateKeySingleton_Response'>KeyManager_WatchOrCreateKeySingleton_Response</a></code>
+                <code>vector&lt;uint8&gt;[64]</code>
             </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
+            <td><p>An unstructured random key of the length specified in
+<code>KeySingletonProperties.key_length</code> or <code>KeySetProperties.key_length</code>.</p>
+</td>
         </tr></table>
 
-### KeyManager_WatchKeySingleton_Result {#KeyManager_WatchKeySingleton_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
+### KeyManager_DeleteKeySet_Result {#KeyManager_DeleteKeySet_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_WatchKeySingleton_Response'>KeyManager_WatchKeySingleton_Response</a></code>
+                <code><a class='link' href='#KeyManager_DeleteKeySet_Response'>KeyManager_DeleteKeySet_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1158,15 +1158,15 @@ with access to the identity is remotely revoked.
             <td></td>
         </tr></table>
 
-### KeyManager_GetOrCreateKeySet_Result {#KeyManager_GetOrCreateKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
+### KeyManager_FreezeKeySet_Result {#KeyManager_FreezeKeySet_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_GetOrCreateKeySet_Response'>KeyManager_GetOrCreateKeySet_Response</a></code>
+                <code><a class='link' href='#KeyManager_FreezeKeySet_Response'>KeyManager_FreezeKeySet_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1196,15 +1196,15 @@ with access to the identity is remotely revoked.
             <td></td>
         </tr></table>
 
-### KeyManager_FreezeKeySet_Result {#KeyManager_FreezeKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#250)*
+### KeyManager_GetOrCreateKeySet_Result {#KeyManager_GetOrCreateKeySet_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#230)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_FreezeKeySet_Response'>KeyManager_FreezeKeySet_Response</a></code>
+                <code><a class='link' href='#KeyManager_GetOrCreateKeySet_Response'>KeyManager_GetOrCreateKeySet_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1215,15 +1215,15 @@ with access to the identity is remotely revoked.
             <td></td>
         </tr></table>
 
-### KeyManager_DeleteKeySet_Result {#KeyManager_DeleteKeySet_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#261)*
+### KeyManager_WatchKeySingleton_Result {#KeyManager_WatchKeySingleton_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#202)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#KeyManager_DeleteKeySet_Response'>KeyManager_DeleteKeySet_Response</a></code>
+                <code><a class='link' href='#KeyManager_WatchKeySingleton_Response'>KeyManager_WatchKeySingleton_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1234,15 +1234,72 @@ with access to the identity is remotely revoked.
             <td></td>
         </tr></table>
 
-### KeySet_WatchSynchronizedIds_Result {#KeySet_WatchSynchronizedIds_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
+### KeyManager_WatchOrCreateKeySingleton_Result {#KeyManager_WatchOrCreateKeySingleton_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#184)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#KeySet_WatchSynchronizedIds_Response'>KeySet_WatchSynchronizedIds_Response</a></code>
+                <code><a class='link' href='#KeyManager_WatchOrCreateKeySingleton_Response'>KeyManager_WatchOrCreateKeySingleton_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### KeySet_AddKey_Result {#KeySet_AddKey_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#KeySet_AddKey_Response'>KeySet_AddKey_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### KeySet_DeleteKey_Result {#KeySet_DeleteKey_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#KeySet_DeleteKey_Response'>KeySet_DeleteKey_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### KeySet_MarkId_Result {#KeySet_MarkId_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#KeySet_MarkId_Response'>KeySet_MarkId_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1291,63 +1348,6 @@ with access to the identity is remotely revoked.
             <td></td>
         </tr></table>
 
-### KeySet_DeleteKey_Result {#KeySet_DeleteKey_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#429)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#KeySet_DeleteKey_Response'>KeySet_DeleteKey_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### KeySet_AddKey_Result {#KeySet_AddKey_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#438)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#KeySet_AddKey_Response'>KeySet_AddKey_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### KeySet_MarkId_Result {#KeySet_MarkId_Result}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#450)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#KeySet_MarkId_Response'>KeySet_MarkId_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### KeySet_WatchMaxCommittedMarkedId_Result {#KeySet_WatchMaxCommittedMarkedId_Result}
 *Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#461)*
 
@@ -1386,23 +1386,23 @@ with access to the identity is remotely revoked.
             <td></td>
         </tr></table>
 
-### Key {#Key}
-*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#269)*
+### KeySet_WatchSynchronizedIds_Result {#KeySet_WatchSynchronizedIds_Result}
+*Defined in [fuchsia.identity.keys/key_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#390)*
 
-<p>Defines the key material in a <code>KeySingleton</code> or each member of a <code>KeySet</code>.</p>
-<p>Note: Currently all keys are defined as fixed length arrays of random data
-but we use an xunion to potentially allow more structured key types
-in a future version of the API.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>random_key</code></td>
+            <td><code>response</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[64]</code>
+                <code><a class='link' href='#KeySet_WatchSynchronizedIds_Response'>KeySet_WatchSynchronizedIds_Response</a></code>
             </td>
-            <td><p>An unstructured random key of the length specified in
-<code>KeySingletonProperties.key_length</code> or <code>KeySetProperties.key_length</code>.</p>
-</td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 
@@ -1412,22 +1412,13 @@ in a future version of the API.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#18">MAX_NAME_LEN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEYSET_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#25">MAX_KEYSET_SIZE</a></td>
             <td>
-                    <code>128</code>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>The maximum length of a <code>KeySingleton</code> or <code>KeySet</code> name, in bytes.</p>
-</td>
-        </tr>
-    <tr id="MAX_METADATA_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#20">MAX_METADATA_LEN</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of metadata in a <code>KeySingleton</code> or <code>KeySet</code>, in bytes.</p>
+            <td><p>The maximum number of <code>Key</code> objects in a <code>KeySet</code>.</p>
 </td>
         </tr>
     <tr id="MAX_KEY_LEN">
@@ -1439,13 +1430,22 @@ in a future version of the API.</p>
             <td><p>The maximum length of an unstructured random <code>Key</code>, in bytes.</p>
 </td>
         </tr>
-    <tr id="MAX_KEYSET_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#25">MAX_KEYSET_SIZE</a></td>
+    <tr id="MAX_METADATA_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#20">MAX_METADATA_LEN</a></td>
             <td>
-                    <code>64</code>
+                    <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>The maximum number of <code>Key</code> objects in a <code>KeySet</code>.</p>
+            <td><p>The maximum length of metadata in a <code>KeySingleton</code> or <code>KeySet</code>, in bytes.</p>
+</td>
+        </tr>
+    <tr id="MAX_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.keys/key_manager.fidl#18">MAX_NAME_LEN</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a <code>KeySingleton</code> or <code>KeySet</code> name, in bytes.</p>
 </td>
         </tr>
     <tr id="TWICE_MAX_KEYSET_SIZE">

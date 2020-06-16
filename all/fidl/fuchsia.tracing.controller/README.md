@@ -18,6 +18,45 @@ themselves.  For example, it does not try to check argument lengths in
 events.  This ensures that the trace format can be extended without needing
 to modify the trace controller.</p>
 
+### GetKnownCategories {#GetKnownCategories}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>categories</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#KnownCategory'>KnownCategory</a>&gt;[100]</code>
+            </td>
+        </tr></table>
+
+### GetProviders {#GetProviders}
+
+<p>Return the set of registered providers.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>providers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProviderInfo'>ProviderInfo</a>&gt;[100]</code>
+            </td>
+        </tr></table>
+
 ### InitializeTracing {#InitializeTracing}
 
 <p>Requests to initialize tracing with the specified <code>config</code>.</p>
@@ -43,32 +82,19 @@ are delimited by metadata records within the stream.</p>
 
 
 
-### TerminateTracing {#TerminateTracing}
+### OnSessionStateChange {#OnSessionStateChange}
 
-<p>Requests to terminate tracing.</p>
-<p>If tracing has not yet stopped it is stopped first.
-If <code>options.write_results</code> is true, then the trace controller
-continues to transfer any remaining data to the output socket
-until finished, then closes the output.</p>
+<p>Event sent when the session state changes.</p>
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#TerminateOptions'>TerminateOptions</a></code>
-            </td>
-        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#TerminateResult'>TerminateResult</a></code>
+                <code><a class='link' href='#SessionState'>SessionState</a></code>
             </td>
         </tr></table>
 
@@ -128,58 +154,32 @@ start tracing again.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetProviders {#GetProviders}
+### TerminateTracing {#TerminateTracing}
 
-<p>Return the set of registered providers.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>providers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ProviderInfo'>ProviderInfo</a>&gt;[100]</code>
-            </td>
-        </tr></table>
-
-### GetKnownCategories {#GetKnownCategories}
-
+<p>Requests to terminate tracing.</p>
+<p>If tracing has not yet stopped it is stopped first.
+If <code>options.write_results</code> is true, then the trace controller
+continues to transfer any remaining data to the output socket
+until finished, then closes the output.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>categories</code></td>
+            <td><code>options</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#KnownCategory'>KnownCategory</a>&gt;[100]</code>
+                <code><a class='link' href='#TerminateOptions'>TerminateOptions</a></code>
             </td>
         </tr></table>
 
-### OnSessionStateChange {#OnSessionStateChange}
-
-<p>Event sent when the session state changes.</p>
-
-
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>state</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#SessionState'>SessionState</a></code>
+                <code><a class='link' href='#TerminateResult'>TerminateResult</a></code>
             </td>
         </tr></table>
 
@@ -244,6 +244,73 @@ start tracing again.</p>
 
 ## **ENUMS**
 
+### BufferDisposition {#BufferDisposition}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#166)*
+
+<p>Choices for clearing/retaining trace buffer contents at Start.
+A brief summary of buffer contents:
+The trace buffer is divided into two main pieces: durable and
+non-durable.
+The durable portion contains things like the string and thread data for
+their respective references (trace_encoded_string_ref_t and
+trace_encoded_thread_ref_t). The non-durable portion contains the rest of
+the trace data like events); this is the portion that, for example, is
+discarded in circular buffering mode when the (non-durable) buffer fills.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>CLEAR_ALL</code></td>
+            <td><code>1</code></td>
+            <td><p>Clear the entire buffer, including durable buffer contents.
+N.B. If this is done mid-session, then string and thread references
+from prior to this point will become invalid - the underlying data
+will be gone. To prevent this save buffer contents before clearing.</p>
+<p>This is typically used when buffer contents were saved after the
+preceding Stop.</p>
+</td>
+        </tr><tr>
+            <td><code>CLEAR_NONDURABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>Clear the non-durable portion of the buffer, retaining the durable
+portion.</p>
+<p>This is typically used when buffer contents were not saved after the
+preceding Stop and the current contents are to be discarded.</p>
+</td>
+        </tr><tr>
+            <td><code>RETAIN</code></td>
+            <td><code>3</code></td>
+            <td><p>Retain buffer contents. New trace data is added whether the previous
+trace run left off.</p>
+<p>This is typically used when buffer contents were not saved after the
+preceding Stop and the current contents are to be retained.</p>
+</td>
+        </tr></table>
+
+### BufferingMode {#BufferingMode}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#113)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ONESHOT</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CIRCULAR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STREAMING</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### SessionState {#SessionState}
 Type: <code>uint32</code>
 
@@ -294,73 +361,6 @@ to the READY state.</p>
 </td>
         </tr></table>
 
-### BufferingMode {#BufferingMode}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#113)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ONESHOT</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CIRCULAR</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>STREAMING</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### BufferDisposition {#BufferDisposition}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#166)*
-
-<p>Choices for clearing/retaining trace buffer contents at Start.
-A brief summary of buffer contents:
-The trace buffer is divided into two main pieces: durable and
-non-durable.
-The durable portion contains things like the string and thread data for
-their respective references (trace_encoded_string_ref_t and
-trace_encoded_thread_ref_t). The non-durable portion contains the rest of
-the trace data like events); this is the portion that, for example, is
-discarded in circular buffering mode when the (non-durable) buffer fills.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CLEAR_ALL</code></td>
-            <td><code>1</code></td>
-            <td><p>Clear the entire buffer, including durable buffer contents.
-N.B. If this is done mid-session, then string and thread references
-from prior to this point will become invalid - the underlying data
-will be gone. To prevent this save buffer contents before clearing.</p>
-<p>This is typically used when buffer contents were saved after the
-preceding Stop.</p>
-</td>
-        </tr><tr>
-            <td><code>CLEAR_NONDURABLE</code></td>
-            <td><code>2</code></td>
-            <td><p>Clear the non-durable portion of the buffer, retaining the durable
-portion.</p>
-<p>This is typically used when buffer contents were not saved after the
-preceding Stop and the current contents are to be discarded.</p>
-</td>
-        </tr><tr>
-            <td><code>RETAIN</code></td>
-            <td><code>3</code></td>
-            <td><p>Retain buffer contents. New trace data is added whether the previous
-trace run left off.</p>
-<p>This is typically used when buffer contents were not saved after the
-preceding Stop and the current contents are to be retained.</p>
-</td>
-        </tr></table>
-
 ### StartErrorCode {#StartErrorCode}
 Type: <code>uint32</code>
 
@@ -396,6 +396,42 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
+### ProviderInfo {#ProviderInfo}
+
+
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#239)*
+
+<p>Result of <code>GetProviders</code>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The provider's ID, assigned by trace-manager.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>pid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td><p>The provider's pid.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td><p>The name of the provider.</p>
+</td>
+        </tr></table>
+
 ### ProviderSpec {#ProviderSpec}
 
 
@@ -420,90 +456,6 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr></table>
-
-### TraceConfig {#TraceConfig}
-
-
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#126)*
-
-<p>Provides options for the trace.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>categories</code></td>
-            <td>
-                <code>vector&lt;string&gt;[100]</code>
-            </td>
-            <td><p>The trace categories to record, or an empty array for all.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffer_size_megabytes_hint</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Suggested size of trace buffer which each provider should receive.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>start_timeout_milliseconds</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Acknowledge start request after at most <code>start_timeout_milliseconds</code>.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>buffering_mode</code></td>
-            <td>
-                <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>provider_specs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ProviderSpec'>ProviderSpec</a>&gt;[100]</code>
-            </td>
-            <td><p>Overrides for particular providers.</p>
-</td>
-        </tr></table>
-
-### TerminateOptions {#TerminateOptions}
-
-
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#146)*
-
-<p>Terminate options.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>write_results</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true then write trace results.
-If false then discard trace results.</p>
-</td>
-        </tr></table>
-
-### TerminateResult {#TerminateResult}
-
-
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#153)*
-
-<p>Result of a terminate request.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
 
 ### StartOptions {#StartOptions}
 
@@ -563,39 +515,87 @@ trace and start a new one.</p>
 </td>
         </tr></table>
 
-### ProviderInfo {#ProviderInfo}
+### TerminateOptions {#TerminateOptions}
 
 
-*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#239)*
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#146)*
 
-<p>Result of <code>GetProviders</code>.</p>
+<p>Terminate options.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>id</code></td>
+            <td><code>write_results</code></td>
             <td>
-                <code>uint32</code>
+                <code>bool</code>
             </td>
-            <td><p>The provider's ID, assigned by trace-manager.</p>
+            <td><p>If true then write trace results.
+If false then discard trace results.</p>
+</td>
+        </tr></table>
+
+### TerminateResult {#TerminateResult}
+
+
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#153)*
+
+<p>Result of a terminate request.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### TraceConfig {#TraceConfig}
+
+
+*Defined in [fuchsia.tracing.controller/trace_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#126)*
+
+<p>Provides options for the trace.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>categories</code></td>
+            <td>
+                <code>vector&lt;string&gt;[100]</code>
+            </td>
+            <td><p>The trace categories to record, or an empty array for all.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>pid</code></td>
+            <td><code>buffer_size_megabytes_hint</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code>uint32</code>
             </td>
-            <td><p>The provider's pid.</p>
+            <td><p>Suggested size of trace buffer which each provider should receive.</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>name</code></td>
+            <td><code>start_timeout_milliseconds</code></td>
             <td>
-                <code>string[100]</code>
+                <code>uint64</code>
             </td>
-            <td><p>The name of the provider.</p>
+            <td><p>Acknowledge start request after at most <code>start_timeout_milliseconds</code>.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>buffering_mode</code></td>
+            <td>
+                <code><a class='link' href='#BufferingMode'>BufferingMode</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>provider_specs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProviderSpec'>ProviderSpec</a>&gt;[100]</code>
+            </td>
+            <td><p>Overrides for particular providers.</p>
 </td>
         </tr></table>
 
@@ -629,7 +629,43 @@ trace and start a new one.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_PROVIDERS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ALERT_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#25">MAX_ALERT_NAME_LENGTH</a></td>
+            <td>
+                    <code>14</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of an alert name.</p>
+</td>
+        </tr>
+    <tr id="MAX_CATEGORY_DESCRIPTION_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#22">MAX_CATEGORY_DESCRIPTION_LENGTH</a></td>
+            <td>
+                    <code>400</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a category description.</p>
+</td>
+        </tr>
+    <tr id="MAX_CATEGORY_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#19">MAX_CATEGORY_NAME_LENGTH</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of a category name.</p>
+</td>
+        </tr>
+    <tr id="MAX_NUM_CATEGORIES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#16">MAX_NUM_CATEGORIES</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of categories supported.</p>
+</td>
+        </tr>
+    <tr id="MAX_NUM_PROVIDERS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#10">MAX_NUM_PROVIDERS</a></td>
             <td>
                     <code>100</code>
@@ -645,42 +681,6 @@ trace and start a new one.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of a provider's name.</p>
-</td>
-        </tr>
-    <tr id="MAX_NUM_CATEGORIES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#16">MAX_NUM_CATEGORIES</a></td>
-            <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of categories supported.</p>
-</td>
-        </tr>
-    <tr id="MAX_CATEGORY_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#19">MAX_CATEGORY_NAME_LENGTH</a></td>
-            <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of a category name.</p>
-</td>
-        </tr>
-    <tr id="MAX_CATEGORY_DESCRIPTION_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#22">MAX_CATEGORY_DESCRIPTION_LENGTH</a></td>
-            <td>
-                    <code>400</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of a category description.</p>
-</td>
-        </tr>
-    <tr id="MAX_ALERT_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.controller/trace_controller.fidl#25">MAX_ALERT_NAME_LENGTH</a></td>
-            <td>
-                    <code>14</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of an alert name.</p>
 </td>
         </tr>
     

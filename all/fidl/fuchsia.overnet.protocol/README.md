@@ -40,69 +40,54 @@ This interface is additionally exported to the Overnet mesh.</p>
 
 ## **STRUCTS**
 
-### StreamId {#StreamId}
-*Defined in [fuchsia.overnet.protocol/labels.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#9)*
+### BeginTransfer {#BeginTransfer}
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#133)*
 
-<p>Identifies a single overnet stream between two processes on the Overnet
-mesh.</p>
+<p>Body for <a class='link' href='#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
+            <td><code>new_destination_node</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
-            <td></td>
+            <td><p>The new owner of this stream endpoint.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>transfer_key</code></td>
+            <td>
+                <code><a class='link' href='#TransferKey'>TransferKey</a></code>
+            </td>
+            <td><p>A key to identify this transfer of ownership.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
-### NodeId {#NodeId}
-*Defined in [fuchsia.overnet.protocol/labels.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#14)*
+### ChannelHandle {#ChannelHandle}
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#27)*
 
-<p>Address of a node on the overlay network.</p>
+<p>A proxied channel.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
+            <td><code>rights</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
             </td>
-            <td></td>
+            <td><p>The handle rights that are given to this handle.</p>
+</td>
             <td>No default</td>
-        </tr>
-</table>
-
-### Empty {#Empty}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#47)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### UpdateLinkStatus {#UpdateLinkStatus}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#55)*
-
-<p>Update status of all links starting from a given node
-By bundling all link updates together, we guarantee:</p>
-<ul>
-<li>a simple protocol that can deal with updates, additions, and deletions
-to the link set</li>
-<li>no routing decisions based on partial information from any one node</li>
-</ul>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>link_status</code></td>
+        </tr><tr>
+            <td><code>stream_ref</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LinkStatus'>LinkStatus</a>&gt;</code>
+                <code><a class='link' href='#StreamRef'>StreamRef</a></code>
             </td>
-            <td><p>Status of all active links originating at the sending node</p>
+            <td><p>The Overnet proxy stream that was created to carry this channel.
+The protocol over said stream will be a <code>ZirconChannel</code>.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -151,31 +136,13 @@ advertised service <code>service_name</code>.</p>
         </tr>
 </table>
 
-### OpenTransfer {#OpenTransfer}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#79)*
+### Empty {#Empty}
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#47)*
 
-<p>Create a new stream, labelled <code>stream_id</code>, to finalize the transfer
-labelled <code>transfer_key</code>.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>stream_id</code></td>
-            <td>
-                <code><a class='link' href='#StreamId'>StreamId</a></code>
-            </td>
-            <td><p>On which QUIC stream will this service connection be formed.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>transfer_key</code></td>
-            <td>
-                <code><a class='link' href='#TransferKey'>TransferKey</a></code>
-            </td>
-            <td><p>Transfer key tracking the transfer.</p>
-</td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### LinkStatus {#LinkStatus}
@@ -216,19 +183,37 @@ for each of it's held links.</p>
         </tr>
 </table>
 
-### BeginTransfer {#BeginTransfer}
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#133)*
+### NodeId {#NodeId}
+*Defined in [fuchsia.overnet.protocol/labels.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#14)*
 
-<p>Body for <a class='link' href='#StreamControl.begin_transfer'>StreamControl.begin_transfer</a>.</p>
+<p>Address of a node on the overlay network.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>new_destination_node</code></td>
+            <td><code>id</code></td>
             <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
+                <code>uint64</code>
             </td>
-            <td><p>The new owner of this stream endpoint.</p>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OpenTransfer {#OpenTransfer}
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#79)*
+
+<p>Create a new stream, labelled <code>stream_id</code>, to finalize the transfer
+labelled <code>transfer_key</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>stream_id</code></td>
+            <td>
+                <code><a class='link' href='#StreamId'>StreamId</a></code>
+            </td>
+            <td><p>On which QUIC stream will this service connection be formed.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -236,8 +221,61 @@ for each of it's held links.</p>
             <td>
                 <code><a class='link' href='#TransferKey'>TransferKey</a></code>
             </td>
-            <td><p>A key to identify this transfer of ownership.</p>
+            <td><p>Transfer key tracking the transfer.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SocketHandle {#SocketHandle}
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#44)*
+
+<p>A proxied socket.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>rights</code></td>
+            <td>
+                <code><a class='link' href='#SocketRights'>SocketRights</a></code>
+            </td>
+            <td><p>The handle rights that are given to this handle.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>stream_ref</code></td>
+            <td>
+                <code><a class='link' href='#StreamRef'>StreamRef</a></code>
+            </td>
+            <td><p>The Overnet proxy stream that was created to carry this socket.
+The protocol over said stream will be a <code>ZirconSocket</code>.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>socket_type</code></td>
+            <td>
+                <code><a class='link' href='#SocketType'>SocketType</a></code>
+            </td>
+            <td><p>Socket options, per <code>zx_socket_create</code>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StreamId {#StreamId}
+*Defined in [fuchsia.overnet.protocol/labels.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#9)*
+
+<p>Identifies a single overnet stream between two processes on the Overnet
+mesh.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -307,6 +345,30 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
         </tr>
 </table>
 
+### UpdateLinkStatus {#UpdateLinkStatus}
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#55)*
+
+<p>Update status of all links starting from a given node
+By bundling all link updates together, we guarantee:</p>
+<ul>
+<li>a simple protocol that can deal with updates, additions, and deletions
+to the link set</li>
+<li>no routing decisions based on partial information from any one node</li>
+</ul>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>link_status</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LinkStatus'>LinkStatus</a>&gt;</code>
+            </td>
+            <td><p>Status of all active links originating at the sending node</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ZirconChannelMessage {#ZirconChannelMessage}
 *Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#10)*
 
@@ -333,97 +395,9 @@ be processed <em>prior</em> to processing any messages from the new endpoint.</p
         </tr>
 </table>
 
-### ChannelHandle {#ChannelHandle}
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#27)*
-
-<p>A proxied channel.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>rights</code></td>
-            <td>
-                <code><a class='link' href='#ChannelRights'>ChannelRights</a></code>
-            </td>
-            <td><p>The handle rights that are given to this handle.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>stream_ref</code></td>
-            <td>
-                <code><a class='link' href='#StreamRef'>StreamRef</a></code>
-            </td>
-            <td><p>The Overnet proxy stream that was created to carry this channel.
-The protocol over said stream will be a <code>ZirconChannel</code>.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SocketHandle {#SocketHandle}
-*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#44)*
-
-<p>A proxied socket.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>rights</code></td>
-            <td>
-                <code><a class='link' href='#SocketRights'>SocketRights</a></code>
-            </td>
-            <td><p>The handle rights that are given to this handle.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>stream_ref</code></td>
-            <td>
-                <code><a class='link' href='#StreamRef'>StreamRef</a></code>
-            </td>
-            <td><p>The Overnet proxy stream that was created to carry this socket.
-The protocol over said stream will be a <code>ZirconSocket</code>.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>socket_type</code></td>
-            <td>
-                <code><a class='link' href='#SocketType'>SocketType</a></code>
-            </td>
-            <td><p>Socket options, per <code>zx_socket_create</code>.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
-
-### OperatingSystem {#OperatingSystem}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#74)*
-
-<p>The operating system running a node.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>FUCHSIA</code></td>
-            <td><code>0</code></td>
-            <td><p>Fuchsia</p>
-</td>
-        </tr><tr>
-            <td><code>LINUX</code></td>
-            <td><code>1</code></td>
-            <td><p>Linux</p>
-</td>
-        </tr><tr>
-            <td><code>MAC</code></td>
-            <td><code>2</code></td>
-            <td><p>MacOS</p>
-</td>
-        </tr></table>
 
 ### Implementation {#Implementation}
 Type: <code>uint32</code>
@@ -456,6 +430,32 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### OperatingSystem {#OperatingSystem}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#74)*
+
+<p>The operating system running a node.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FUCHSIA</code></td>
+            <td><code>0</code></td>
+            <td><p>Fuchsia</p>
+</td>
+        </tr><tr>
+            <td><code>LINUX</code></td>
+            <td><code>1</code></td>
+            <td><p>Linux</p>
+</td>
+        </tr><tr>
+            <td><code>MAC</code></td>
+            <td><code>2</code></td>
+            <td><p>MacOS</p>
+</td>
+        </tr></table>
+
 ### SocketType {#SocketType}
 Type: <code>uint32</code>
 
@@ -480,6 +480,185 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### ConfigRequest {#ConfigRequest}
+
+
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#30)*
+
+<p>Overall connection configuration request</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConfigResponse {#ConfigResponse}
+
+
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#35)*
+
+<p>Overall connection configuration response - sent as the first response
+message on the connection stream.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ConnectToServiceOptions {#ConnectToServiceOptions}
+
+
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#74)*
+
+<p>Options for service connection formation.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### LinkDiagnosticInfo {#LinkDiagnosticInfo}
+
+
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#50)*
+
+<p>Diagnostic data on a single link.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>Source address.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>destination</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>Destination address.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>source_local_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Source identifier for this link.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>received_packets</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of packets received.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>sent_packets</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of packets sent.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>received_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of bytes received.</p>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>sent_bytes</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of bytes sent.</p>
+</td>
+        </tr><tr>
+            <td>8</td>
+            <td><code>round_trip_time_microseconds</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Round trip time for the connection in microseconds.</p>
+</td>
+        </tr><tr>
+            <td>9</td>
+            <td><code>pings_sent</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of ping requests sent.</p>
+</td>
+        </tr><tr>
+            <td>10</td>
+            <td><code>packets_forwarded</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Number of packets forwarded.</p>
+</td>
+        </tr></table>
+
+### LinkMetrics {#LinkMetrics}
+
+
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#94)*
+
+<p>Metrics associated with a link.
+Note that a link is a uni-directional connection between two nodes.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>round_trip_time</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Current round trip time for requests across this link in microseconds.</p>
+</td>
+        </tr></table>
+
+### NodeDescription {#NodeDescription}
+
+
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#96)*
+
+<p>Diagnostic data on a single node.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>operating_system</code></td>
+            <td>
+                <code><a class='link' href='#OperatingSystem'>OperatingSystem</a></code>
+            </td>
+            <td><p>A string saying something about what operating system this node is running on
+Currently used: 'fuchsia', 'linux', 'mac'</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>implementation</code></td>
+            <td>
+                <code><a class='link' href='#Implementation'>Implementation</a></code>
+            </td>
+            <td><p>A string saying something about the runtime environment of a node</p>
+</td>
+        </tr></table>
 
 ### PeerConnectionDiagnosticInfo {#PeerConnectionDiagnosticInfo}
 
@@ -645,124 +824,23 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### LinkDiagnosticInfo {#LinkDiagnosticInfo}
+### PeerDescription {#PeerDescription}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#50)*
+*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#87)*
 
-<p>Diagnostic data on a single link.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>Source address.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>destination</code></td>
-            <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
-            </td>
-            <td><p>Destination address.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>source_local_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Source identifier for this link.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>received_packets</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of packets received.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>sent_packets</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of packets sent.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>received_bytes</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of bytes received.</p>
-</td>
-        </tr><tr>
-            <td>7</td>
-            <td><code>sent_bytes</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of bytes sent.</p>
-</td>
-        </tr><tr>
-            <td>8</td>
-            <td><code>round_trip_time_microseconds</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Round trip time for the connection in microseconds.</p>
-</td>
-        </tr><tr>
-            <td>9</td>
-            <td><code>pings_sent</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of ping requests sent.</p>
-</td>
-        </tr><tr>
-            <td>10</td>
-            <td><code>packets_forwarded</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Number of packets forwarded.</p>
-</td>
-        </tr></table>
-
-### NodeDescription {#NodeDescription}
-
-
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#96)*
-
-<p>Diagnostic data on a single node.</p>
+<p>Description of a single node.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>operating_system</code></td>
+            <td><code>services</code></td>
             <td>
-                <code><a class='link' href='#OperatingSystem'>OperatingSystem</a></code>
+                <code>vector&lt;string&gt;</code>
             </td>
-            <td><p>A string saying something about what operating system this node is running on
-Currently used: 'fuchsia', 'linux', 'mac'</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>implementation</code></td>
-            <td>
-                <code><a class='link' href='#Implementation'>Implementation</a></code>
-            </td>
-            <td><p>A string saying something about the runtime environment of a node</p>
+            <td><p>The set of services published by this node.</p>
 </td>
         </tr></table>
 
@@ -799,84 +877,6 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
                 <code>vector&lt;<a class='link' href='#LinkDiagnosticInfo'>LinkDiagnosticInfo</a>&gt;</code>
             </td>
             <td><p>Link list, obtained by probing ProbeSelector.LINKS</p>
-</td>
-        </tr></table>
-
-### ConfigRequest {#ConfigRequest}
-
-
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#30)*
-
-<p>Overall connection configuration request</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConfigResponse {#ConfigResponse}
-
-
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#35)*
-
-<p>Overall connection configuration response - sent as the first response
-message on the connection stream.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ConnectToServiceOptions {#ConnectToServiceOptions}
-
-
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#74)*
-
-<p>Options for service connection formation.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### PeerDescription {#PeerDescription}
-
-
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#87)*
-
-<p>Description of a single node.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>services</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The set of services published by this node.</p>
-</td>
-        </tr></table>
-
-### LinkMetrics {#LinkMetrics}
-
-
-*Defined in [fuchsia.overnet.protocol/peer_protocol.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#94)*
-
-<p>Metrics associated with a link.
-Note that a link is a uni-directional connection between two nodes.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>round_trip_time</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Current round trip time for requests across this link in microseconds.</p>
 </td>
         </tr></table>
 
@@ -1092,6 +1092,21 @@ Not all Zircon types are supported.</p>
 
 ## **BITS**
 
+### ChannelRights {#ChannelRights}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>READ</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>WRITE</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
 
@@ -1114,21 +1129,6 @@ Type: <code>uint64</code>
 </td>
         </tr></table>
 
-### ChannelRights {#ChannelRights}
-Type: <code>uint32</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>READ</td>
-            <td>1</td>
-            <td></td>
-        </tr><tr>
-            <td>WRITE</td>
-            <td>2</td>
-            <td></td>
-        </tr></table>
-
 ### SocketRights {#SocketRights}
 Type: <code>uint32</code>
 
@@ -1149,7 +1149,15 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="TRANSFER_KEY_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_SERVICE_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#10">MAX_SERVICE_NAME_LENGTH</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="TRANSFER_KEY_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/labels.fidl#22">TRANSFER_KEY_LENGTH</a></td>
             <td>
                     <code>16</code>
@@ -1157,14 +1165,6 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>Length of a transfer key.</p>
 </td>
-        </tr>
-    <tr id="MAX_SERVICE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/peer_protocol.fidl#10">MAX_SERVICE_NAME_LENGTH</a></td>
-            <td>
-                    <code>255</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
         </tr>
     
 </table>

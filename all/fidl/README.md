@@ -1156,6 +1156,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.netemul.internal/index">fuchsia.netemul.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.netemul.network/index">fuchsia.netemul.network</a></td>
     <td></td>
 </tr>

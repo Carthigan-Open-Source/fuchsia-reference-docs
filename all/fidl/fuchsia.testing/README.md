@@ -10,6 +10,28 @@
 
 <p>Allows access to fake clocks managed by <code>FakeClockControl</code>.</p>
 
+### CancelEvent {#CancelEvent}
+
+<p>Cancels a previously registered event.
+<code>event</code> is a duplicate of the client-side of the event pair, and it's used to retrieve the
+originally registered event through its kernel object identifier.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Get {#Get}
 
 <p>Gets the current time.</p>
@@ -82,28 +104,6 @@ originally registered event through its kernel object identifier.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### CancelEvent {#CancelEvent}
-
-<p>Cancels a previously registered event.
-<code>event</code> is a duplicate of the client-side of the event pair, and it's used to retrieve the
-originally registered event through its kernel object identifier.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ## FakeClockControl {#FakeClockControl}
 *Defined in [fuchsia.testing/fake_clock.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fake-clock/fidl/fake_clock.fidl#57)*
 
@@ -143,6 +143,21 @@ RandomRange). Returns <code>ZX_ERR_ACCESS_DENIED</code> if called while the Fake
             </td>
         </tr></table>
 
+### Pause {#Pause}
+
+<p>Pauses free-running increments on the fake clock.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### ResumeWithIncrements {#ResumeWithIncrements}
 
 <p>Resumes free-running increments on the fake clock.
@@ -175,21 +190,6 @@ badly formed RandomRange).</p>
                 <code><a class='link' href='#FakeClockControl_ResumeWithIncrements_Result'>FakeClockControl_ResumeWithIncrements_Result</a></code>
             </td>
         </tr></table>
-
-### Pause {#Pause}
-
-<p>Pauses free-running increments on the fake clock.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 

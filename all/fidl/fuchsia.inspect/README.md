@@ -5,33 +5,6 @@
 
 ## **PROTOCOLS**
 
-## TreeNameIterator {#TreeNameIterator}
-*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#23)*
-
-<p>Iterator protocol for listing the names of children of a particular Tree.</p>
-
-### GetNext {#GetNext}
-
-<p>Get the next batch of names.</p>
-<p>Returns an empty vector and closes the channel when no more names are present.
-Implementors may eagerly close the channel after sending the last batch.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>vector&lt;string&gt;[64]</code>
-            </td>
-        </tr></table>
-
 ## Tree {#Tree}
 *Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#43)*
 
@@ -110,6 +83,33 @@ ListChildNames and OpenChild.</p>
         </tr></table>
 
 
+
+## TreeNameIterator {#TreeNameIterator}
+*Defined in [fuchsia.inspect/tree.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect/tree.fidl#23)*
+
+<p>Iterator protocol for listing the names of children of a particular Tree.</p>
+
+### GetNext {#GetNext}
+
+<p>Get the next batch of names.</p>
+<p>Returns an empty vector and closes the channel when no more names are present.
+Implementors may eagerly close the channel after sending the last batch.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>vector&lt;string&gt;[64]</code>
+            </td>
+        </tr></table>
 
 
 

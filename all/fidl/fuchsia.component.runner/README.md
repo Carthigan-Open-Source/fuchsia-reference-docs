@@ -5,42 +5,6 @@
 
 ## **PROTOCOLS**
 
-## ComponentRunner {#ComponentRunner}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#22)*
-
-<p>A protocol used for running components.</p>
-<p>This protocol is implemented by components which provide a runtime
-environment for other components.</p>
-<p>Note: The component manager is the only intended direct client of this
-interface.</p>
-
-### Start {#Start}
-
-<p>Start running a component instance described by <code>start_info</code>.</p>
-<p>Component manager binds and uses <code>controller</code> to control the
-lifetime of the newly started component instance.</p>
-<p>Errors are delivered as epitaphs over the <code>ComponentController</code>
-protocol. In the event of an error, the runner must ensure that
-resources are cleaned up.</p>
-<p>Errors:</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>start_info</code></td>
-            <td>
-                <code><a class='link' href='#ComponentStartInfo'>ComponentStartInfo</a></code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## ComponentController {#ComponentController}
 *Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#145)*
 
@@ -97,6 +61,23 @@ failures by terminating the component runner's job to ensure system
 stability.</li>
 </ul>
 
+### Kill {#Kill}
+
+<p>Stop this component instance immediately.</p>
+<p>The ComponentRunner must immediately kill the component instance, and
+then close this connection with an epitaph. After the connection
+closes, component manager considers this component instance to be
+Stopped and the component's namespace will be torn down.</p>
+<p>In some cases Kill() may be issued before Stop(), but that is not
+guaranteed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### Stop {#Stop}
 
 <p>Request to stop the component instance.</p>
@@ -112,20 +93,39 @@ Stopped and the component's namespace will be torn down.</p>
 
 
 
-### Kill {#Kill}
+## ComponentRunner {#ComponentRunner}
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#22)*
 
-<p>Stop this component instance immediately.</p>
-<p>The ComponentRunner must immediately kill the component instance, and
-then close this connection with an epitaph. After the connection
-closes, component manager considers this component instance to be
-Stopped and the component's namespace will be torn down.</p>
-<p>In some cases Kill() may be issued before Stop(), but that is not
-guaranteed.</p>
+<p>A protocol used for running components.</p>
+<p>This protocol is implemented by components which provide a runtime
+environment for other components.</p>
+<p>Note: The component manager is the only intended direct client of this
+interface.</p>
+
+### Start {#Start}
+
+<p>Start running a component instance described by <code>start_info</code>.</p>
+<p>Component manager binds and uses <code>controller</code> to control the
+lifetime of the newly started component instance.</p>
+<p>Errors are delivered as epitaphs over the <code>ComponentController</code>
+protocol. In the event of an error, the runner must ensure that
+resources are cleaned up.</p>
+<p>Errors:</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>start_info</code></td>
+            <td>
+                <code><a class='link' href='#ComponentStartInfo'>ComponentStartInfo</a></code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;</code>
+            </td>
+        </tr></table>
 
 
 

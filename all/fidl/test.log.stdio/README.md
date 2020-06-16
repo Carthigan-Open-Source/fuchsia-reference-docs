@@ -12,9 +12,9 @@
 a puppet to write logs to stdio. This allows the controller to verify stdio
 piping.</p>
 
-### WritelnStdout {#WritelnStdout}
+### WritelnStderr {#WritelnStderr}
 
-<p>Writes |line| to stdout, appending a newline character.</p>
+<p>Writes |line| to stderr, appending a newline character.</p>
 
 #### Request
 <table>
@@ -28,9 +28,9 @@ piping.</p>
 
 
 
-### WritelnStderr {#WritelnStderr}
+### WritelnStdout {#WritelnStdout}
 
-<p>Writes |line| to stderr, appending a newline character.</p>
+<p>Writes |line| to stdout, appending a newline character.</p>
 
 #### Request
 <table>

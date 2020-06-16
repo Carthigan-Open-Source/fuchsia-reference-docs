@@ -9,6 +9,112 @@
 
 ## **ENUMS**
 
+### CoherencyDomain {#CoherencyDomain}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#208)*
+
+<p>Inaccessible is only for cases where there is no CPU-based access to the
+buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
+Ram even if the secure_required buffer can only be accessed by the CPU when
+the CPU is running in secure mode (or similar).  In contrast, device-local
+memory that isn't reachable from the CPU is CoherencyDomain Inaccessible,
+even if it's possible to cause a device (physical or virtual) to copy the
+data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>CPU</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RAM</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INACCESSIBLE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### ColorSpaceType {#ColorSpaceType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#139)*
+
+<p>This list has a separate entry for each variant of a color space standard.</p>
+<p>For this reason, should we ever add support for the RGB variant of 709, for
+example, we'd add a separate entry to this list for that variant.  Similarly
+for the RGB variants of 2020 or 2100.  Similarly for the YcCbcCrc variant of
+2020.  Similarly for the ICtCp variant of 2100.</p>
+<p>A given ColorSpaceType may permit usage with a PixelFormatType(s) that
+provides a bits-per-sample that's compatible with the ColorSpaceType's
+official spec.  Not all spec-valid combinations are necessarily supported.
+See ImageFormatIsSupportedColorSpaceForPixelFormat() for the best-case degree
+of support, but a &quot;true&quot; from that function doesn't guarantee that any given
+combination of participants will all support the desired combination of
+ColorSpaceType and PixelFormatType.</p>
+<p>The sysmem service helps find a mutually supported combination and allocate
+suitable buffers.</p>
+<p>A ColorSpaceType's spec is not implicitly extended to support
+outside-the-standard bits-per-sample (R, G, B, or Y sample).  For example,
+for 2020 and 2100, 8 bits-per-Y-sample is not supported (by sysmem), because
+8 bits-per-Y-sample is not in the spec for 2020 or 2100.  A sysmem
+participant that attempts to advertise support for a PixelFormat + ColorSpace
+that's non-standard will cause sysmem to reject the combo and fail to
+allocate (intentionally, to strongly discourage specifying
+insufficiently-defined combos).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID</code></td>
+            <td><code>0</code></td>
+            <td><p>Not a valid color space type.</p>
+</td>
+        </tr><tr>
+            <td><code>SRGB</code></td>
+            <td><code>1</code></td>
+            <td><p>sRGB</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_NTSC</code></td>
+            <td><code>2</code></td>
+            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_NTSC_FULL_RANGE</code></td>
+            <td><code>3</code></td>
+            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_PAL</code></td>
+            <td><code>4</code></td>
+            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_PAL_FULL_RANGE</code></td>
+            <td><code>5</code></td>
+            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
+</td>
+        </tr><tr>
+            <td><code>REC709</code></td>
+            <td><code>6</code></td>
+            <td><p>709 YCbCr (not RGB)</p>
+</td>
+        </tr><tr>
+            <td><code>REC2020</code></td>
+            <td><code>7</code></td>
+            <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
+</td>
+        </tr><tr>
+            <td><code>REC2100</code></td>
+            <td><code>8</code></td>
+            <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
+</td>
+        </tr></table>
+
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
 
@@ -39,35 +145,6 @@ and should not be set.</p>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
 </td>
-        </tr></table>
-
-### CoherencyDomain {#CoherencyDomain}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#208)*
-
-<p>Inaccessible is only for cases where there is no CPU-based access to the
-buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
-Ram even if the secure_required buffer can only be accessed by the CPU when
-the CPU is running in secure mode (or similar).  In contrast, device-local
-memory that isn't reachable from the CPU is CoherencyDomain Inaccessible,
-even if it's possible to cause a device (physical or virtual) to copy the
-data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CPU</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>RAM</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INACCESSIBLE</code></td>
-            <td><code>2</code></td>
-            <td></td>
         </tr></table>
 
 ### PixelFormatType {#PixelFormatType}
@@ -170,83 +247,6 @@ Compatible with ZX_PIXEL_FORMAT_RGB_2220.</p>
             <td><p>8bpp, Luminance-only.
 Compatible with VK_FORMAT_R8_UNORM.
 Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
-</td>
-        </tr></table>
-
-### ColorSpaceType {#ColorSpaceType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#139)*
-
-<p>This list has a separate entry for each variant of a color space standard.</p>
-<p>For this reason, should we ever add support for the RGB variant of 709, for
-example, we'd add a separate entry to this list for that variant.  Similarly
-for the RGB variants of 2020 or 2100.  Similarly for the YcCbcCrc variant of
-2020.  Similarly for the ICtCp variant of 2100.</p>
-<p>A given ColorSpaceType may permit usage with a PixelFormatType(s) that
-provides a bits-per-sample that's compatible with the ColorSpaceType's
-official spec.  Not all spec-valid combinations are necessarily supported.
-See ImageFormatIsSupportedColorSpaceForPixelFormat() for the best-case degree
-of support, but a &quot;true&quot; from that function doesn't guarantee that any given
-combination of participants will all support the desired combination of
-ColorSpaceType and PixelFormatType.</p>
-<p>The sysmem service helps find a mutually supported combination and allocate
-suitable buffers.</p>
-<p>A ColorSpaceType's spec is not implicitly extended to support
-outside-the-standard bits-per-sample (R, G, B, or Y sample).  For example,
-for 2020 and 2100, 8 bits-per-Y-sample is not supported (by sysmem), because
-8 bits-per-Y-sample is not in the spec for 2020 or 2100.  A sysmem
-participant that attempts to advertise support for a PixelFormat + ColorSpace
-that's non-standard will cause sysmem to reject the combo and fail to
-allocate (intentionally, to strongly discourage specifying
-insufficiently-defined combos).</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INVALID</code></td>
-            <td><code>0</code></td>
-            <td><p>Not a valid color space type.</p>
-</td>
-        </tr><tr>
-            <td><code>SRGB</code></td>
-            <td><code>1</code></td>
-            <td><p>sRGB</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_NTSC</code></td>
-            <td><code>2</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_NTSC_FULL_RANGE</code></td>
-            <td><code>3</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_PAL</code></td>
-            <td><code>4</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_PAL_FULL_RANGE</code></td>
-            <td><code>5</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
-</td>
-        </tr><tr>
-            <td><code>REC709</code></td>
-            <td><code>6</code></td>
-            <td><p>709 YCbCr (not RGB)</p>
-</td>
-        </tr><tr>
-            <td><code>REC2020</code></td>
-            <td><code>7</code></td>
-            <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
-</td>
-        </tr><tr>
-            <td><code>REC2100</code></td>
-            <td><code>8</code></td>
-            <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
 </td>
         </tr></table>
 
@@ -426,6 +426,49 @@ need_clear_aux_buffers_for_secure true.</p>
 </td>
         </tr></table>
 
+### BufferCollectionInfo {#BufferCollectionInfo}
+
+
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#51)*
+
+<p>Information about a buffer collection and its buffers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
+            </td>
+            <td><p>These settings apply to all the buffers in the inital buffer allocation.
+This must be set.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>buffers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#VmoBuffer'>VmoBuffer</a>&gt;[128]</code>
+            </td>
+            <td><p>VMO handles (and vmo_usable_start offset) for each buffer in the
+collection.</p>
+<p>The size of this vector is the buffer_count (buffer_count is not sent
+separately).</p>
+<p>All buffer VMO handles have identical size and access rights.  The size
+is in settings.buffer_settings.size_bytes.</p>
+<p>The VMO access rights are determined based on the usages which the
+client specified when allocating the buffer collection.  For example,
+a client which expressed a read-only usage will receive VMOs without
+write rights.  In addition, the rights can be attenuated by the
+parameter to BufferCollectionToken.Duplicate() calls.</p>
+<p>This field will always have VmoBuffer(s) in it, even if the participant
+specifies usage whieh does not require VMO handles.  This permits such
+a participant to know the vmo_usable_start values, in case that's of any
+use to the participant.</p>
+</td>
+        </tr></table>
+
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
 
 
@@ -503,6 +546,218 @@ zero stale &quot;clean&quot; cache lines)</p>
             <td><p>Optional heap constraints. Participants that don't care which heap
 memory is allocated on should leave this field un-set.</p>
 </td>
+        </tr></table>
+
+### BufferMemorySettings {#BufferMemorySettings}
+
+
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#94)*
+
+<p>These are memory-related settings for all buffers of a buffer collection.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>size_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>is_physically_contiguous</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>is_secure</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>coherency_domain</code></td>
+            <td>
+                <code><a class='link' href='#CoherencyDomain'>CoherencyDomain</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>heap</code></td>
+            <td>
+                <code><a class='link' href='#HeapType'>HeapType</a></code>
+            </td>
+            <td><p>The specific heap from which buffers are allocated.
+See above in this file for heap identifier values.</p>
+</td>
+        </tr></table>
+
+### BufferUsage {#BufferUsage}
+
+
+*Defined in [fuchsia.sysmem2/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#11)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>none</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>cpu</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>vulkan</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>display</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>video</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ColorSpace {#ColorSpace}
+
+
+*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#109)*
+
+<p>Describes how the pixels within an image are meant to be presented.
+Simple color spaces need only a type.
+Parametric color spaces may require additional properties.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ImageFormat {#ImageFormat}
+
+
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#339)*
+
+<p>Describes how an image is represented.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
+            </td>
+            <td><p>Pixel format.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>coded_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Row width in pixels that exist in the buffer.  Must be &gt;= display_width.
+Can be &lt; the width implied by stride_bytes.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>coded_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of rows.  Must be &gt;= display_height.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>bytes_per_row</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>display_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Row width in pixels that are to be displayed.  This can be &lt;=
+coded_width.  Any cropping occurs on the right of the image (not left).</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>display_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of rows to be displayed.  This can be &lt;= coded_height, with any
+cropping on the bottom (not top).</p>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>color_space</code></td>
+            <td>
+                <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
+            </td>
+            <td><p>Color space.</p>
+</td>
+        </tr><tr>
+            <td>8</td>
+            <td><code>pixel_aspect_ratio_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The pixel_aspect_ratio_width : pixel_aspect_ratio_height is the pixel
+aspect ratio (AKA sample aspect ratio aka SAR) for the luma (AKA Y)
+samples. A pixel_aspect_ratio of 1:1 mean square pixels. A
+pixel_aspect_ratio of 2:1 would mean pixels that are displayed twice as
+wide as they are tall. Codec implementation should ensure these two
+values are relatively prime by reducing the fraction (dividing both by
+GCF) if necessary.</p>
+<p>A producer should set both these fields, or neither of them.</p>
+<p>A consumer should interpret either of these fields being un-set as an
+unknown pixel_aspect_ratio.  A default of 1:1 can be appropriate in some
+cases, but a consumer may determine the actual pixel_aspect_ratio by OOB
+means.</p>
+</td>
+        </tr><tr>
+            <td>9</td>
+            <td><code>pixel_aspect_ratio_height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### ImageFormatConstraints {#ImageFormatConstraints}
@@ -739,102 +994,6 @@ un-set is treated as 0xFFFFFFFF.</p>
             <td></td>
         </tr></table>
 
-### ImageFormat {#ImageFormat}
-
-
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#339)*
-
-<p>Describes how an image is represented.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>pixel_format</code></td>
-            <td>
-                <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
-            </td>
-            <td><p>Pixel format.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>coded_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Row width in pixels that exist in the buffer.  Must be &gt;= display_width.
-Can be &lt; the width implied by stride_bytes.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of rows.  Must be &gt;= display_height.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>bytes_per_row</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>display_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Row width in pixels that are to be displayed.  This can be &lt;=
-coded_width.  Any cropping occurs on the right of the image (not left).</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>display_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of rows to be displayed.  This can be &lt;= coded_height, with any
-cropping on the bottom (not top).</p>
-</td>
-        </tr><tr>
-            <td>7</td>
-            <td><code>color_space</code></td>
-            <td>
-                <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
-            </td>
-            <td><p>Color space.</p>
-</td>
-        </tr><tr>
-            <td>8</td>
-            <td><code>pixel_aspect_ratio_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The pixel_aspect_ratio_width : pixel_aspect_ratio_height is the pixel
-aspect ratio (AKA sample aspect ratio aka SAR) for the luma (AKA Y)
-samples. A pixel_aspect_ratio of 1:1 mean square pixels. A
-pixel_aspect_ratio of 2:1 would mean pixels that are displayed twice as
-wide as they are tall. Codec implementation should ensure these two
-values are relatively prime by reducing the fraction (dividing both by
-GCF) if necessary.</p>
-<p>A producer should set both these fields, or neither of them.</p>
-<p>A consumer should interpret either of these fields being un-set as an
-unknown pixel_aspect_ratio.  A default of 1:1 can be appropriate in some
-cases, but a consumer may determine the actual pixel_aspect_ratio by OOB
-means.</p>
-</td>
-        </tr><tr>
-            <td>9</td>
-            <td><code>pixel_aspect_ratio_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### PixelFormat {#PixelFormat}
 
 
@@ -870,25 +1029,36 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
 </td>
         </tr></table>
 
-### ColorSpace {#ColorSpace}
+### SingleBufferSettings {#SingleBufferSettings}
 
 
-*Defined in [fuchsia.sysmem2/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/image_formats.fidl#109)*
+*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#79)*
 
-<p>Describes how the pixels within an image are meant to be presented.
-Simple color spaces need only a type.
-Parametric color spaces may require additional properties.</p>
+<p>These settings and constraints apply to all the buffers in the collection.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>type</code></td>
+            <td><code>buffer_settings</code></td>
             <td>
-                <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
+                <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
             </td>
             <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>image_format_constraints</code></td>
+            <td>
+                <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
+            </td>
+            <td><p>Buffers holding data that is not uncompressed image data will not have
+this field set.  Buffers holding data that is uncompressed image data
+<em>may</em> have this field set.</p>
+<p>At least for now, changing the PixelFormat requires re-allocating
+buffers.</p>
+<p>If un-set, there are no image format constraints.</p>
+</td>
         </tr></table>
 
 ### VmoBuffer {#VmoBuffer}
@@ -938,176 +1108,6 @@ cases that |vmo| can be un-set.</p>
 </td>
         </tr></table>
 
-### BufferCollectionInfo {#BufferCollectionInfo}
-
-
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#51)*
-
-<p>Information about a buffer collection and its buffers.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
-            </td>
-            <td><p>These settings apply to all the buffers in the inital buffer allocation.
-This must be set.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#VmoBuffer'>VmoBuffer</a>&gt;[128]</code>
-            </td>
-            <td><p>VMO handles (and vmo_usable_start offset) for each buffer in the
-collection.</p>
-<p>The size of this vector is the buffer_count (buffer_count is not sent
-separately).</p>
-<p>All buffer VMO handles have identical size and access rights.  The size
-is in settings.buffer_settings.size_bytes.</p>
-<p>The VMO access rights are determined based on the usages which the
-client specified when allocating the buffer collection.  For example,
-a client which expressed a read-only usage will receive VMOs without
-write rights.  In addition, the rights can be attenuated by the
-parameter to BufferCollectionToken.Duplicate() calls.</p>
-<p>This field will always have VmoBuffer(s) in it, even if the participant
-specifies usage whieh does not require VMO handles.  This permits such
-a participant to know the vmo_usable_start values, in case that's of any
-use to the participant.</p>
-</td>
-        </tr></table>
-
-### SingleBufferSettings {#SingleBufferSettings}
-
-
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#79)*
-
-<p>These settings and constraints apply to all the buffers in the collection.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>buffer_settings</code></td>
-            <td>
-                <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>image_format_constraints</code></td>
-            <td>
-                <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
-            </td>
-            <td><p>Buffers holding data that is not uncompressed image data will not have
-this field set.  Buffers holding data that is uncompressed image data
-<em>may</em> have this field set.</p>
-<p>At least for now, changing the PixelFormat requires re-allocating
-buffers.</p>
-<p>If un-set, there are no image format constraints.</p>
-</td>
-        </tr></table>
-
-### BufferMemorySettings {#BufferMemorySettings}
-
-
-*Defined in [fuchsia.sysmem2/results.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#94)*
-
-<p>These are memory-related settings for all buffers of a buffer collection.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>size_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>is_physically_contiguous</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>is_secure</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>coherency_domain</code></td>
-            <td>
-                <code><a class='link' href='#CoherencyDomain'>CoherencyDomain</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>heap</code></td>
-            <td>
-                <code><a class='link' href='#HeapType'>HeapType</a></code>
-            </td>
-            <td><p>The specific heap from which buffers are allocated.
-See above in this file for heap identifier values.</p>
-</td>
-        </tr></table>
-
-### BufferUsage {#BufferUsage}
-
-
-*Defined in [fuchsia.sysmem2/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#11)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>none</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>cpu</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>vulkan</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>display</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>video</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 
 
 
@@ -1117,275 +1117,7 @@ See above in this file for heap identifier values.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#7">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#8">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#9">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#13">FORMAT_MODIFIER_NONE</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The upper 8 bits are a vendor code.  The lower 56 bits are
-vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
-<p>These values can be valid values for the |format_modifier_value| field.</p>
-<p>The values are defined this way for compatibility reasons.</p>
-</td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#15">FORMAT_MODIFIER_VENDOR_NONE</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#16">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
-            <td>
-                    <code>72057594037927936</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_AMD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#17">FORMAT_MODIFIER_VENDOR_AMD</a></td>
-            <td>
-                    <code>144115188075855872</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#18">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
-            <td>
-                    <code>216172782113783808</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
-            <td>
-                    <code>288230376151711744</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
-            <td>
-                    <code>360287970189639680</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
-            <td>
-                    <code>432345564227567616</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
-            <td>
-                    <code>504403158265495552</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_ARM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_ARM</a></td>
-            <td>
-                    <code>576460752303423488</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#25">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
-            <td>
-                    <code>72057594037927935</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INVALID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#27">FORMAT_MODIFIER_INVALID</a></td>
-            <td>
-                    <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_LINEAR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#29">FORMAT_MODIFIER_LINEAR</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#36">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
-            <td>
-                    <code>72057594037927937</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#37">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
-            <td>
-                    <code>72057594037927938</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#38">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
-            <td>
-                    <code>72057594037927939</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#54">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
-            <td>
-                    <code>2048</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
-            <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
-            <td>
-                    <code>576460752303423489</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#67">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
-            <td>
-                    <code>576460752303423490</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#69">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
-            <td>
-                    <code>576460752303427584</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
-            <td>
-                    <code>576460752303427585</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
-            <td>
-                    <code>576460752303427586</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
-            <td>
-                    <code>576460752303423601</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
-            <td>
-                    <code>576460752303427697</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#46">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="NONE_USAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#23">NONE_USAGE</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="CPU_USAGE_READ">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CPU_USAGE_READ">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#27">CPU_USAGE_READ</a></td>
             <td>
                     <code>1</code>
@@ -1417,66 +1149,10 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="VULKAN_USAGE_TRANSFER_SRC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#34">VULKAN_USAGE_TRANSFER_SRC</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_TRANSFER_DST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#35">VULKAN_USAGE_TRANSFER_DST</a></td>
+    <tr id="DISPLAY_USAGE_CURSOR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#45">DISPLAY_USAGE_CURSOR</a></td>
             <td>
                     <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_SAMPLED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#36">VULKAN_USAGE_SAMPLED</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_STORAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#37">VULKAN_USAGE_STORAGE</a></td>
-            <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#38">VULKAN_USAGE_COLOR_ATTACHMENT</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#39">VULKAN_USAGE_STENCIL_ATTACHMENT</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#40">VULKAN_USAGE_TRANSIENT_ATTACHMENT</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VULKAN_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#41">VULKAN_USAGE_INPUT_ATTACHMENT</a></td>
-            <td>
-                    <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1489,34 +1165,270 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="DISPLAY_USAGE_CURSOR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#45">DISPLAY_USAGE_CURSOR</a></td>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
-                    <code>2</code>
+                    <code>576460752303423489</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV</a></td>
+            <td>
+                    <code>576460752303423601</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_SPLIT_BLOCK_SPARSE_YUV_TE</a></td>
+            <td>
+                    <code>576460752303427697</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td>
+                    <code>576460752303427585</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#67">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td>
+                    <code>576460752303423490</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td>
+                    <code>576460752303427586</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td>
+                    <code>2048</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#69">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td>
+                    <code>576460752303427584</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#56">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#54">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#36">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
+            <td>
+                    <code>72057594037927937</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#38">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
+            <td>
+                    <code>72057594037927939</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#37">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
+            <td>
+                    <code>72057594037927938</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INVALID">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#27">FORMAT_MODIFIER_INVALID</a></td>
+            <td>
+                    <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_LINEAR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#29">FORMAT_MODIFIER_LINEAR</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_NONE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#13">FORMAT_MODIFIER_NONE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The upper 8 bits are a vendor code.  The lower 56 bits are
+vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
+<p>These values can be valid values for the |format_modifier_value| field.</p>
+<p>The values are defined this way for compatibility reasons.</p>
+</td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#25">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
+            <td>
+                    <code>72057594037927935</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_AMD">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#17">FORMAT_MODIFIER_VENDOR_AMD</a></td>
+            <td>
+                    <code>144115188075855872</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_ARM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_ARM</a></td>
+            <td>
+                    <code>576460752303423488</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
+            <td>
+                    <code>504403158265495552</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#16">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
+            <td>
+                    <code>72057594037927936</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_NONE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#15">FORMAT_MODIFIER_VENDOR_NONE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#18">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
+            <td>
+                    <code>216172782113783808</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
+            <td>
+                    <code>360287970189639680</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
+            <td>
+                    <code>288230376151711744</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
+            <td>
+                    <code>432345564227567616</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#7">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
+            <td>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="VIDEO_USAGE_HW_DECODER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#49">VIDEO_USAGE_HW_DECODER</a></td>
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/results.fidl#46">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#8">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#9">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="NONE_USAGE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#23">NONE_USAGE</a></td>
             <td>
                     <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VIDEO_USAGE_HW_ENCODER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#50">VIDEO_USAGE_HW_ENCODER</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VIDEO_USAGE_HW_PROTECTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#53">VIDEO_USAGE_HW_PROTECTED</a></td>
-            <td>
-                    <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1537,10 +1449,98 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="VIDEO_USAGE_HW_DECODER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#49">VIDEO_USAGE_HW_DECODER</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="VIDEO_USAGE_HW_DECODER_INTERNAL">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#71">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
             <td>
                     <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VIDEO_USAGE_HW_ENCODER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#50">VIDEO_USAGE_HW_ENCODER</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VIDEO_USAGE_HW_PROTECTED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#53">VIDEO_USAGE_HW_PROTECTED</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_COLOR_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#38">VULKAN_USAGE_COLOR_ATTACHMENT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_INPUT_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#41">VULKAN_USAGE_INPUT_ATTACHMENT</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_SAMPLED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#36">VULKAN_USAGE_SAMPLED</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_STENCIL_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#39">VULKAN_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_STORAGE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#37">VULKAN_USAGE_STORAGE</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_TRANSFER_DST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#35">VULKAN_USAGE_TRANSFER_DST</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_TRANSFER_SRC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#34">VULKAN_USAGE_TRANSFER_SRC</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_USAGE_TRANSIENT_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#40">VULKAN_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

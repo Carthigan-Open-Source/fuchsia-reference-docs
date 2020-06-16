@@ -9,23 +9,29 @@
 *Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#67)*
 
 
-### GetAvailableAudioEffects {#GetAvailableAudioEffects}
+### DeleteAudioDeviceProfile {#DeleteAudioDeviceProfile}
 
-<p>Provides names of audio effects classes available for tuning.</p>
+<p>Deletes the current, tunable audio effects configuration and volume settings
+for the given device.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>effects</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioEffectType'>AudioEffectType</a>&gt;[16]</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -52,6 +58,26 @@ volume settings for the given device.</p>
             <td><code>profile</code></td>
             <td>
                 <code><a class='link' href='#AudioDeviceTuningProfile'>AudioDeviceTuningProfile</a></code>
+            </td>
+        </tr></table>
+
+### GetAvailableAudioEffects {#GetAvailableAudioEffects}
+
+<p>Provides names of audio effects classes available for tuning.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>effects</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioEffectType'>AudioEffectType</a>&gt;[16]</code>
             </td>
         </tr></table>
 
@@ -112,32 +138,6 @@ device with the provided profile.</p>
             </td>
         </tr></table>
 
-### DeleteAudioDeviceProfile {#DeleteAudioDeviceProfile}
-
-<p>Deletes the current, tunable audio effects configuration and volume settings
-for the given device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### SetAudioEffectConfig {#SetAudioEffectConfig}
 
 <p>Applies the provided <code>AudioEffectConfig</code> to the specified device's tuning profile in the media
@@ -178,34 +178,6 @@ can be applied to the same media pipeline.</p>
 
 ## **STRUCTS**
 
-### AudioEffectType {#AudioEffectType}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#14)*
-
-<p>Specification of an audio stream effect name and compiled library module.</p>
-<p>A valid <code>AudioEffectType</code> includes a specific module and audio effect name,
-such as module 'google_audio_effects.so' with name 'equalizer'.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>module_name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-            <td><p>Library module associated with the effect, such as 'my_audio_effects.so'.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>effect_name</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-            <td><p>Name of the effect type within the module.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### AudioEffectConfig {#AudioEffectConfig}
 *Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#26)*
 
@@ -243,27 +215,29 @@ name. For example, an 'equalizer' effect type can be instantiated twice as
         </tr>
 </table>
 
-### Volume {#Volume}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#36)*
+### AudioEffectType {#AudioEffectType}
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#14)*
 
-<p>Association of a volume level with its decibel value.</p>
+<p>Specification of an audio stream effect name and compiled library module.</p>
+<p>A valid <code>AudioEffectType</code> includes a specific module and audio effect name,
+such as module 'google_audio_effects.so' with name 'equalizer'.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>level</code></td>
+            <td><code>module_name</code></td>
             <td>
-                <code>float32</code>
+                <code>string[64]</code>
             </td>
-            <td><p>Specific volume level identifier in the range [0.0, 1.0].</p>
+            <td><p>Library module associated with the effect, such as 'my_audio_effects.so'.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>decibel</code></td>
+            <td><code>effect_name</code></td>
             <td>
-                <code>float32</code>
+                <code>string[255]</code>
             </td>
-            <td><p>Decibel value of the associated volume level in the range [-120.0, 0.0].</p>
+            <td><p>Name of the effect type within the module.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -315,6 +289,32 @@ a device's media pipeline.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a>&gt;[8]</code>
             </td>
             <td><p>Names of the audio streams to which the <code>effects</code> are applied.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Volume {#Volume}
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#36)*
+
+<p>Association of a volume level with its decibel value.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>level</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Specific volume level identifier in the range [0.0, 1.0].</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>decibel</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Decibel value of the associated volume level in the range [-120.0, 0.0].</p>
 </td>
             <td>No default</td>
         </tr>

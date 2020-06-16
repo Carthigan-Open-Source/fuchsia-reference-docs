@@ -5,6 +5,94 @@
 
 ## **PROTOCOLS**
 
+## InstanceDevice {#InstanceDevice}
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#16)*
+
+
+### RemoveDevice {#RemoveDevice}
+
+<p>Request the asynchronous removal of the main device, rather than the instance devices.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### SubscribeToLifecycle {#SubscribeToLifecycle}
+
+<p>Get a stream of lifecycle events for this instance device</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lifecycle</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Lifecycle'>Lifecycle</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#InstanceDevice_SubscribeToLifecycle_Result'>InstanceDevice_SubscribeToLifecycle_Result</a></code>
+            </td>
+        </tr></table>
+
+## Lifecycle {#Lifecycle}
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#24)*
+
+
+### OnClose {#OnClose}
+
+<p>Sent when the Close hook is called.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnOpen {#OnOpen}
+
+<p>Sent when the Open hook is called.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnRelease {#OnRelease}
+
+<p>Sent when the Release hook is called.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnUnbind {#OnUnbind}
+
+<p>Sent when the Unbind hook is called.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## TestDevice {#TestDevice}
 *Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#9)*
 
@@ -40,100 +128,12 @@
             </td>
         </tr></table>
 
-## InstanceDevice {#InstanceDevice}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#16)*
-
-
-### SubscribeToLifecycle {#SubscribeToLifecycle}
-
-<p>Get a stream of lifecycle events for this instance device</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lifecycle</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Lifecycle'>Lifecycle</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#InstanceDevice_SubscribeToLifecycle_Result'>InstanceDevice_SubscribeToLifecycle_Result</a></code>
-            </td>
-        </tr></table>
-
-### RemoveDevice {#RemoveDevice}
-
-<p>Request the asynchronous removal of the main device, rather than the instance devices.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#24)*
-
-
-### OnOpen {#OnOpen}
-
-<p>Sent when the Open hook is called.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnClose {#OnClose}
-
-<p>Sent when the Close hook is called.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnUnbind {#OnUnbind}
-
-<p>Sent when the Unbind hook is called.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnRelease {#OnRelease}
-
-<p>Sent when the Release hook is called.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 
 ## **STRUCTS**
 
-### TestDevice_CreateDevice_Response {#TestDevice_CreateDevice_Response}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#13)*
+### InstanceDevice_SubscribeToLifecycle_Response {#InstanceDevice_SubscribeToLifecycle_Response}
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#18)*
 
 
 
@@ -141,8 +141,8 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### InstanceDevice_SubscribeToLifecycle_Response {#InstanceDevice_SubscribeToLifecycle_Response}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#18)*
+### TestDevice_CreateDevice_Response {#TestDevice_CreateDevice_Response}
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#13)*
 
 
 
@@ -158,15 +158,15 @@
 
 ## **UNIONS**
 
-### TestDevice_CreateDevice_Result {#TestDevice_CreateDevice_Result}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#13)*
+### InstanceDevice_SubscribeToLifecycle_Result {#InstanceDevice_SubscribeToLifecycle_Result}
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#18)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#TestDevice_CreateDevice_Response'>TestDevice_CreateDevice_Response</a></code>
+                <code><a class='link' href='#InstanceDevice_SubscribeToLifecycle_Response'>InstanceDevice_SubscribeToLifecycle_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -177,15 +177,15 @@
             <td></td>
         </tr></table>
 
-### InstanceDevice_SubscribeToLifecycle_Result {#InstanceDevice_SubscribeToLifecycle_Result}
-*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#18)*
+### TestDevice_CreateDevice_Result {#TestDevice_CreateDevice_Result}
+*Defined in [fuchsia.device.instancelifecycle.test/instancelifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-instance-lifecycle-test/instancelifecycle.test.fidl#13)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#InstanceDevice_SubscribeToLifecycle_Response'>InstanceDevice_SubscribeToLifecycle_Response</a></code>
+                <code><a class='link' href='#TestDevice_CreateDevice_Response'>TestDevice_CreateDevice_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

@@ -5,66 +5,8 @@
 
 ## **PROTOCOLS**
 
-## Provider {#Provider}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#21)*
-
-
-### Get {#Get}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### Processed {#Processed}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## CastProvider {#CastProvider}
 *Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#27)*
-
-
-### Get {#Get}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### Processed {#Processed}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## KronkProvider {#KronkProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#32)*
 
 
 ### Get {#Get}
@@ -121,8 +63,37 @@
 
 
 
-## UltrasoundProvider {#UltrasoundProvider}
-*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#42)*
+## KronkProvider {#KronkProvider}
+*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#32)*
+
+
+### Get {#Get}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Processed {#Processed}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## Provider {#Provider}
+*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#21)*
 
 
 ### Get {#Get}
@@ -175,6 +146,35 @@ and then on change after that.</p>
                 <code><a class='link' href='#MigrationState'>MigrationState</a></code>
             </td>
         </tr></table>
+
+## UltrasoundProvider {#UltrasoundProvider}
+*Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#42)*
+
+
+### Get {#Get}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Processed {#Processed}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 
 

@@ -106,8 +106,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### MyXunion {#MyXunion}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#20)*
+### MyUnion {#MyUnion}
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#26)*
 
 
 <table>
@@ -131,8 +131,8 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### MyUnion {#MyUnion}
-*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#26)*
+### MyXunion {#MyXunion}
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#20)*
 
 
 <table>

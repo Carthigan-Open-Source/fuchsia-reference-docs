@@ -9,33 +9,9 @@
 *Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#9)*
 
 
-### Reset {#Reset}
+### GetCurrentChannel {#GetCurrentChannel}
 
-<p>Resets this network interface, returning
-all volatile state to default values. Any
-information stored in non-volatile memory
-is preserved. If the interface was attached
-to a network, this method will cause the
-interface to detach. In that case, once the
-interface has finished initialization the
-interface will attempt to reattach to the
-previous network.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### GetNcpVersion {#GetNcpVersion}
-
-<p>Returns the version string describing the firmware/stack
-version that is in use.</p>
+<p>Returns the current channel index for the radio.</p>
 
 #### Request
 <table>
@@ -47,9 +23,30 @@ version that is in use.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>version</code></td>
+            <td><code>channel_index</code></td>
             <td>
-                <code>string[256]</code>
+                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#ChannelIndex'>ChannelIndex</a></code>
+            </td>
+        </tr></table>
+
+### GetCurrentMacAddress {#GetCurrentMacAddress}
+
+<p>Returns the currently used MAC address, which can
+differ from the static factory-assigned MAC address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
             </td>
         </tr></table>
 
@@ -93,30 +90,10 @@ version that is in use.</p>
             </td>
         </tr></table>
 
-### GetCurrentMacAddress {#GetCurrentMacAddress}
+### GetNcpVersion {#GetNcpVersion}
 
-<p>Returns the currently used MAC address, which can
-differ from the static factory-assigned MAC address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>address</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8]</code>
-            </td>
-        </tr></table>
-
-### GetCurrentChannel {#GetCurrentChannel}
-
-<p>Returns the current channel index for the radio.</p>
+<p>Returns the version string describing the firmware/stack
+version that is in use.</p>
 
 #### Request
 <table>
@@ -128,9 +105,9 @@ differ from the static factory-assigned MAC address.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>channel_index</code></td>
+            <td><code>version</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.lowpan/'>fuchsia.lowpan</a>/<a class='link' href='../fuchsia.lowpan/#ChannelIndex'>ChannelIndex</a></code>
+                <code>string[256]</code>
             </td>
         </tr></table>
 
@@ -192,6 +169,29 @@ network partition.</p>
                 <code>uint8</code>
             </td>
         </tr></table>
+
+### Reset {#Reset}
+
+<p>Resets this network interface, returning
+all volatile state to default values. Any
+information stored in non-volatile memory
+is preserved. If the interface was attached
+to a network, this method will cause the
+interface to detach. In that case, once the
+interface has finished initialization the
+interface will attempt to reattach to the
+previous network.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 

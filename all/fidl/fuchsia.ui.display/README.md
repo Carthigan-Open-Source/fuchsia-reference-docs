@@ -27,22 +27,6 @@ the listener is registered for any connected displays.</p>
 
 
 
-### OnDisplayRemoved {#OnDisplayRemoved}
-
-<p>Called when displays are removed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>display</code></td>
-            <td>
-                <code><a class='link' href='#DisplayRef'>DisplayRef</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### OnDisplayOwnershipChanged {#OnDisplayOwnershipChanged}
 
 <p>Called when the client gains or loses ownership of the displays.</p>
@@ -62,6 +46,22 @@ gained more than once.</p>
             <td><code>owned_by_display_controller</code></td>
             <td>
                 <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+### OnDisplayRemoved {#OnDisplayRemoved}
+
+<p>Called when displays are removed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>display</code></td>
+            <td>
+                <code><a class='link' href='#DisplayRef'>DisplayRef</a></code>
             </td>
         </tr></table>
 
@@ -168,18 +168,10 @@ operations on displays in the DisplayManager protocol and other protocols
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MODES_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#20">MODES_MAX_LEN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DISPLAYS_MAX_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#40">DISPLAYS_MAX_LEN</a></td>
             <td>
-                    <code>256</code>
-                </td>
-                <td><code>int32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MODE_INTERLACED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#23">MODE_INTERLACED</a></td>
-            <td>
-                    <code>1</code>
+                    <code>1024</code>
                 </td>
                 <td><code>int32</code></td>
             <td></td>
@@ -192,10 +184,18 @@ operations on displays in the DisplayManager protocol and other protocols
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="DISPLAYS_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#40">DISPLAYS_MAX_LEN</a></td>
+    <tr id="MODES_MAX_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#20">MODES_MAX_LEN</a></td>
             <td>
-                    <code>1024</code>
+                    <code>256</code>
+                </td>
+                <td><code>int32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MODE_INTERLACED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.display/display_manager.fidl#23">MODE_INTERLACED</a></td>
+            <td>
+                    <code>1</code>
                 </td>
                 <td><code>int32</code></td>
             <td></td>

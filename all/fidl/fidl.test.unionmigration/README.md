@@ -7,22 +7,6 @@
 
 ## **STRUCTS**
 
-### BasicXUnionStruct {#BasicXUnionStruct}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>val</code></td>
-            <td>
-                <code><a class='link' href='#BasicXUnion'>BasicXUnion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### BasicUnionStruct {#BasicUnionStruct}
 *Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#22)*
 
@@ -33,6 +17,22 @@
             <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#BasicUnion'>BasicUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BasicXUnionStruct {#BasicXUnionStruct}
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#BasicXUnion'>BasicXUnion</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -86,8 +86,8 @@
 
 ## **UNIONS**
 
-### BasicXUnion {#BasicXUnion}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#10)*
+### BasicUnion {#BasicUnion}
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#14)*
 
 
 <table>
@@ -99,8 +99,8 @@
             <td></td>
         </tr></table>
 
-### BasicUnion {#BasicUnion}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#14)*
+### BasicXUnion {#BasicXUnion}
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#10)*
 
 
 <table>

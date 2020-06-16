@@ -5,6 +5,32 @@
 
 ## **PROTOCOLS**
 
+## ListTypefacesIterator {#ListTypefacesIterator}
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#57)*
+
+
+### GetNext {#GetNext}
+
+<p>Returns the next chunk of <code>TypefaceInfo</code> for all typefaces that match
+the bound <code>ListTypefacesRequest</code>. If <code>response.results</code> is empty, no
+results remain.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TypefaceInfoResponse'>TypefaceInfoResponse</a></code>
+            </td>
+        </tr></table>
+
 ## Provider {#Provider}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#24)*
 
@@ -42,6 +68,38 @@ to properly parse the file.</p>
             </td>
         </tr></table>
 
+### GetTypefacesByFamily {#GetTypefacesByFamily}
+
+<p>Returns a <code>TypefaceInfo</code> for each font in the requested <code>family</code>. The
+results' <code>family</code> fields will hold the canonical family name, even if
+this method is called with an alias.</p>
+<p>This method should be called only if the caller knows <code>family</code> exists.
+Requesting a family that does not exist results in an error. To search
+for fonts by family name (or alias), use <code>ListTypefaces</code> instead.</p>
+<p>Possible errors:
+<code>NOT_FOUND</code> if no family name or alias matches the requested <code>family</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>family</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_GetTypefacesByFamily_Result'>Provider_GetTypefacesByFamily_Result</a></code>
+            </td>
+        </tr></table>
+
 ### ListTypefaces {#ListTypefaces}
 
 <p>Creates a <code>ListTypefacesIterator</code> instance that will return a paginated
@@ -75,64 +133,6 @@ list of fonts matching <code>request</code>.</p>
             </td>
         </tr></table>
 
-### GetTypefacesByFamily {#GetTypefacesByFamily}
-
-<p>Returns a <code>TypefaceInfo</code> for each font in the requested <code>family</code>. The
-results' <code>family</code> fields will hold the canonical family name, even if
-this method is called with an alias.</p>
-<p>This method should be called only if the caller knows <code>family</code> exists.
-Requesting a family that does not exist results in an error. To search
-for fonts by family name (or alias), use <code>ListTypefaces</code> instead.</p>
-<p>Possible errors:
-<code>NOT_FOUND</code> if no family name or alias matches the requested <code>family</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>family</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_GetTypefacesByFamily_Result'>Provider_GetTypefacesByFamily_Result</a></code>
-            </td>
-        </tr></table>
-
-## ListTypefacesIterator {#ListTypefacesIterator}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#57)*
-
-
-### GetNext {#GetNext}
-
-<p>Returns the next chunk of <code>TypefaceInfo</code> for all typefaces that match
-the bound <code>ListTypefacesRequest</code>. If <code>response.results</code> is empty, no
-results remain.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TypefaceInfoResponse'>TypefaceInfoResponse</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
@@ -153,15 +153,6 @@ results remain.</p>
         </tr>
 </table>
 
-### Provider_ListTypefaces_Response {#Provider_ListTypefaces_Response}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#42)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### Provider_GetTypefacesByFamily_Response {#Provider_GetTypefacesByFamily_Response}
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#54)*
 
@@ -176,6 +167,15 @@ results remain.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Provider_ListTypefaces_Response {#Provider_ListTypefaces_Response}
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### SlantRange {#SlantRange}
@@ -360,24 +360,6 @@ set. However, omitting this field will still cause it to match any font.</p>
 </td>
         </tr></table>
 
-### TypefaceInfoResponse {#TypefaceInfoResponse}
-
-
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#126)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>results</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#TypefaceInfo'>TypefaceInfo</a>&gt;[16]</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### TypefaceInfo {#TypefaceInfo}
 
 
@@ -438,6 +420,24 @@ with <code>asset_id</code> to directly request this font.</p>
             <td></td>
         </tr></table>
 
+### TypefaceInfoResponse {#TypefaceInfoResponse}
+
+
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#126)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>results</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TypefaceInfo'>TypefaceInfo</a>&gt;[16]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -461,15 +461,15 @@ with <code>asset_id</code> to directly request this font.</p>
             <td></td>
         </tr></table>
 
-### Provider_ListTypefaces_Result {#Provider_ListTypefaces_Result}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#42)*
+### Provider_GetTypefacesByFamily_Result {#Provider_GetTypefacesByFamily_Result}
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#54)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Provider_ListTypefaces_Response'>Provider_ListTypefaces_Response</a></code>
+                <code><a class='link' href='#Provider_GetTypefacesByFamily_Response'>Provider_GetTypefacesByFamily_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -480,15 +480,15 @@ with <code>asset_id</code> to directly request this font.</p>
             <td></td>
         </tr></table>
 
-### Provider_GetTypefacesByFamily_Result {#Provider_GetTypefacesByFamily_Result}
-*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#54)*
+### Provider_ListTypefaces_Result {#Provider_ListTypefaces_Result}
+*Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#42)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Provider_GetTypefacesByFamily_Response'>Provider_GetTypefacesByFamily_Response</a></code>
+                <code><a class='link' href='#Provider_ListTypefaces_Response'>Provider_ListTypefaces_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

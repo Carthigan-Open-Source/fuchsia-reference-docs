@@ -14,42 +14,24 @@ this service to log failures, signal crashes, and signal completion.
 The empty return acknowledges that the connection to TestRunner was
 successful.</p>
 
-### Identify {#Identify}
+### Done {#Done}
 
-<p>Tells the test runner how to identify this test program.</p>
+<p>Either this method, <code>Teardown()</code> or <code>WillTerminate()</code> must be invoked
+before closing the connection to this interface; otherwise the TestRunner
+service will assume that the connection broke due to the test crashing.
+The test runner will send a reply back as an acknowledgement when it starts
+processing this method.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>program_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### ReportResult {#ReportResult}
-
-<p>Tells the test runner that a paritcular test case finished. May be called
-multiple times.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestResult'>TestResult</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### Fail {#Fail}
 
@@ -70,13 +52,29 @@ test program ends as a failure.</p>
 
 
 
-### Done {#Done}
+### Identify {#Identify}
 
-<p>Either this method, <code>Teardown()</code> or <code>WillTerminate()</code> must be invoked
-before closing the connection to this interface; otherwise the TestRunner
-service will assume that the connection broke due to the test crashing.
-The test runner will send a reply back as an acknowledgement when it starts
-processing this method.</p>
+<p>Tells the test runner how to identify this test program.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>program_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### PassTestPoint {#PassTestPoint}
+
+<p>Signals that a test point has been passed.</p>
 
 #### Request
 <table>
@@ -84,10 +82,39 @@ processing this method.</p>
     </table>
 
 
-#### Response
+
+### ReportResult {#ReportResult}
+
+<p>Tells the test runner that a paritcular test case finished. May be called
+multiple times.</p>
+
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestResult'>TestResult</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetTestPointCount {#SetTestPointCount}
+
+<p>Declare how many test points this test is expected to pass to complete.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+
 
 ### Teardown {#Teardown}
 
@@ -126,33 +153,6 @@ should not call <code>Done()</code> or <code>Teardown()</code>.</p>
 
 
 
-### SetTestPointCount {#SetTestPointCount}
-
-<p>Declare how many test points this test is expected to pass to complete.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr></table>
-
-
-
-### PassTestPoint {#PassTestPoint}
-
-<p>Signals that a test point has been passed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## TestRunnerStore {#TestRunnerStore}
 *Defined in [fuchsia.testing.runner/test_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.testing.runner/test_runner.fidl#79)*
 
@@ -170,32 +170,6 @@ saved in previous runs.</p>
 <p>An test agent can Put() a &quot;connected&quot; key when it receives a connection, and
 a test module that requested the agent can Get() that &quot;connected&quot; key to
 assert that it was able to connect to the right agent.</p>
-
-### Put {#Put}
-
-<p>This will store <code>key</code> with value <code>value</code> and respond back. Subsequent
-Put()s to <code>key</code> are queued up until they are read by a <code>Get()</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 ### Get {#Get}
 
@@ -223,6 +197,32 @@ been Put().</p>
                 <code>string</code>
             </td>
         </tr></table>
+
+### Put {#Put}
+
+<p>This will store <code>key</code> with value <code>value</code> and respond back. Subsequent
+Put()s to <code>key</code> are queued up until they are read by a <code>Get()</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 

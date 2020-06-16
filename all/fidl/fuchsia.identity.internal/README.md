@@ -5,6 +5,152 @@
 
 ## **PROTOCOLS**
 
+## AccountHandlerContext {#AccountHandlerContext}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#271)*
+
+<p>An interface that supplies the account and authentication services that
+an AccountHandler needs to perform its role in the system.</p>
+<p>This service is supplied into the namespace of AccountHandler by the
+component that launches it (i.e. the AccountManager).</p>
+
+### GetOauth {#GetOauth}
+
+<p>Connects to the <code>Oauth</code> implementation for a particular service provider,
+launching it if necessary.</p>
+<p><code>auth_provider_type</code> An OAuth identity provider matching a configuration
+set in an AuthProviderConfig.auth_provider_type
+<code>oauth</code> The server end of an <code>Oauth</code> channel</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>auth_provider_type</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>oauth</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.external/'>fuchsia.identity.external</a>/<a class='link' href='../fuchsia.identity.external/#Oauth'>Oauth</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetOauth_Result'>AccountHandlerContext_GetOauth_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetOauthOpenIdConnect {#GetOauthOpenIdConnect}
+
+<p>Connects to the <code>OauthOpenIdConnect</code> implementation for a particular
+service provider, launching it if necessary.</p>
+<p><code>auth_provider_type</code> An OpenID Connect identity provider matching a
+configuration set in an
+AuthProviderConfig.auth_provider_type
+<code>oauth_open_id_connect</code> The server end of an <code>OauthOpenIDConnect</code> channel</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>auth_provider_type</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>oauth_open_id_connect</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.external/'>fuchsia.identity.external</a>/<a class='link' href='../fuchsia.identity.external/#OauthOpenIdConnect'>OauthOpenIdConnect</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Result'>AccountHandlerContext_GetOauthOpenIdConnect_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetOpenIdConnect {#GetOpenIdConnect}
+
+<p>Connects to the <code>OpenIdConnect</code> implementation for a particular service
+provider, launching it if necessary.</p>
+<p><code>auth_provider_type</code> An OpenID Connect identity provider matching a
+configuration set in an
+AuthProviderConfig.auth_provider_type
+<code>open_id_connect</code> The server end of an <code>OpenIDConnect</code> channel</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>auth_provider_type</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>open_id_connect</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.external/'>fuchsia.identity.external</a>/<a class='link' href='../fuchsia.identity.external/#OpenIdConnect'>OpenIdConnect</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetOpenIdConnect_Result'>AccountHandlerContext_GetOpenIdConnect_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetStorageUnlockAuthMechanism {#GetStorageUnlockAuthMechanism}
+
+<p>Connects to a <code>StorageUnlockMechanism</code> implementation identified by its
+auth mechanism ID, launching the associated Authenticator if necessary.</p>
+<p><code>auth_mechanism_id</code> An identifier matching an authentication mechanism
+configured by the account system.
+<code>storage_unlock_mechanism</code> The server end of an <code>StorageUnlockMechanism</code> channel</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>auth_mechanism_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#AuthMechanismId'>AuthMechanismId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>storage_unlock_mechanism</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.authentication/'>fuchsia.identity.authentication</a>/<a class='link' href='../fuchsia.identity.authentication/#StorageUnlockMechanism'>StorageUnlockMechanism</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Result</a></code>
+            </td>
+        </tr></table>
+
 ## AccountHandlerControl {#AccountHandlerControl}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#83)*
 
@@ -105,11 +251,48 @@ state.</p>
             </td>
         </tr></table>
 
-### Preload {#Preload}
+### EncryptAccountData {#EncryptAccountData}
 
-<p>Loads pre-auth data, which allows the account to be unlocked later.</p>
-<p>This moves the AccountHandler from the <code>Uninitialized</code> state to the <code>Locked</code> state.</p>
-<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Uninitialized</code>
+<p>Serializes and encrypts the account contained in the AccountHandler for
+transfer.  The account will be serialized as <code>AccountData</code> and
+encrypted using <code>target_public_key</code>.  The resulting
+<code>EncryptedAccountData</code> should be passed to AccountHandler on the target
+device using <code>PerformAccountTransfer</code>.</p>
+<p><code>target_public_key</code> The public key used to encrypt the account data.</p>
+<p>Returns: <code>encrypted_account_data</code> Bytes containing the encrypted account</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code>
+state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target_public_key</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_EncryptAccountData_Result'>AccountHandlerControl_EncryptAccountData_Result</a></code>
+            </td>
+        </tr></table>
+
+### FinalizeAccountTransfer {#FinalizeAccountTransfer}
+
+<p>Completes the account transfer started through
+<code>PrepareForAccountTransfer</code> and <code>PerformAccountTransfer</code>.  This saves
+the account to disk if the account is persistent and makes it available
+for use.</p>
+<p>Moves the AccountHandler from the <code>Transferred</code> state to the
+<code>Initialized</code> state.</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Transferred</code>
 state.</p>
 
 #### Request
@@ -124,19 +307,94 @@ state.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#AccountHandlerControl_Preload_Result'>AccountHandlerControl_Preload_Result</a></code>
+                <code><a class='link' href='#AccountHandlerControl_FinalizeAccountTransfer_Result'>AccountHandlerControl_FinalizeAccountTransfer_Result</a></code>
             </td>
         </tr></table>
 
-### UnlockAccount {#UnlockAccount}
+### GetAccount {#GetAccount}
 
-<p>Reach the <code>Initialized</code> state, attempting authentication and unlocking the account where
-necessary.</p>
-<p>Fails with</p>
-<ul>
-<li>FAILED_PRECONDITION if the AccountHandler is not in the <code>Locked</code> or <code>Initialized</code> state.</li>
-<li>FAILED_AUTH_ATTEMPT if the authentication attempt failed.</li>
-</ul>
+<p>Connects an interface to read properties of and perform operations on
+the account handled by this handler. The AccountHandler must be in the
+<code>Initialized</code> state.</p>
+<p><code>context_provider</code> An <code>AuthenticationContextProvider</code> capable of
+supplying UI contexts used for interactive
+authentication on this account
+<code>account</code> The server end of an <code>Account</code> channel</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code>
+state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>auth_context_provider</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.auth/'>fuchsia.auth</a>/<a class='link' href='../fuchsia.auth/#AuthenticationContextProvider'>AuthenticationContextProvider</a></code>
+            </td>
+        </tr><tr>
+            <td><code>account</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Account'>Account</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_GetAccount_Result'>AccountHandlerControl_GetAccount_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetGlobalIdHash {#GetGlobalIdHash}
+
+<p>Generates a hash of the global account ID using the provided salt.
+Returning a hash of the global ID lets the account system determine
+whether two locally provisioned accounts represent the same account
+without storing every account's global ID. A salt is added so that
+accounts cannot be easily correlated across devices.</p>
+<p>The AccountHandler must be in either the <code>Transferred</code> or <code>Initialized</code>
+states.</p>
+<p><code>salt</code> Bytes used as a salt while hashing global ID.</p>
+<p>Returns: <code>id_hash</code> A hash of the global ID of the contained account</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in one of
+<code>Transferred</code> or <code>Initialized</code> states.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>salt</code></td>
+            <td>
+                <code><a class='link' href='#HashSalt'>HashSalt</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_GetGlobalIdHash_Result'>AccountHandlerControl_GetGlobalIdHash_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetPublicKey {#GetPublicKey}
+
+<p>Retrieves the public key associated with this account on this device.
+The public key is exposed so that the target AccountHandler's key can
+be distributed to the source AccountHandler during an account transfer.
+This allows the source AccountHandler to encrypt account data such that
+only the target AccountHandler can decrypt the data.</p>
+<p>Returns: <code>public_key</code> Public key in an asymmetric key pair associated
+with this account on this device.</p>
+<p>Fails with FAILED_PRECONDITION is the AccountHandler is not in one of
+<code>PendingTransfer</code>, <code>Transferred</code>, or <code>Initialized</code> states.</p>
 
 #### Request
 <table>
@@ -150,7 +408,7 @@ necessary.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Result'>AccountHandlerControl_UnlockAccount_Result</a></code>
+                <code><a class='link' href='#AccountHandlerControl_GetPublicKey_Result'>AccountHandlerControl_GetPublicKey_Result</a></code>
             </td>
         </tr></table>
 
@@ -173,6 +431,64 @@ necessary.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#AccountHandlerControl_LockAccount_Result'>AccountHandlerControl_LockAccount_Result</a></code>
+            </td>
+        </tr></table>
+
+### PerformAccountTransfer {#PerformAccountTransfer}
+
+<p>Loads the encrypted account into memory, but does not make it available
+for use yet.  The account data passed in is expected to be serialized as
+an <code>AccountTransferContainer</code> and encrypted using the public key
+retrieved from <code>GetPublicKey</code>.  This format of account data is provided
+by <code>EncryptAccountData</code> on the source device.</p>
+<p>Moves the AccountHandler from the <code>PendingTransfer</code> state to the
+<code>Transferred</code> state.</p>
+<p><code>encrypted_account_data</code> Account data retrieved on the source device
+using <code>EncryptAccountData</code>.</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the
+<code>PendingTransfer</code> state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>encrypted_account_data</code></td>
+            <td>
+                <code><a class='link' href='#EncryptedAccountData'>EncryptedAccountData</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_PerformAccountTransfer_Result'>AccountHandlerControl_PerformAccountTransfer_Result</a></code>
+            </td>
+        </tr></table>
+
+### Preload {#Preload}
+
+<p>Loads pre-auth data, which allows the account to be unlocked later.</p>
+<p>This moves the AccountHandler from the <code>Uninitialized</code> state to the <code>Locked</code> state.</p>
+<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Uninitialized</code>
+state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_Preload_Result'>AccountHandlerControl_Preload_Result</a></code>
             </td>
         </tr></table>
 
@@ -217,101 +533,6 @@ state.</p>
             </td>
         </tr></table>
 
-### PerformAccountTransfer {#PerformAccountTransfer}
-
-<p>Loads the encrypted account into memory, but does not make it available
-for use yet.  The account data passed in is expected to be serialized as
-an <code>AccountTransferContainer</code> and encrypted using the public key
-retrieved from <code>GetPublicKey</code>.  This format of account data is provided
-by <code>EncryptAccountData</code> on the source device.</p>
-<p>Moves the AccountHandler from the <code>PendingTransfer</code> state to the
-<code>Transferred</code> state.</p>
-<p><code>encrypted_account_data</code> Account data retrieved on the source device
-using <code>EncryptAccountData</code>.</p>
-<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the
-<code>PendingTransfer</code> state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>encrypted_account_data</code></td>
-            <td>
-                <code><a class='link' href='#EncryptedAccountData'>EncryptedAccountData</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_PerformAccountTransfer_Result'>AccountHandlerControl_PerformAccountTransfer_Result</a></code>
-            </td>
-        </tr></table>
-
-### FinalizeAccountTransfer {#FinalizeAccountTransfer}
-
-<p>Completes the account transfer started through
-<code>PrepareForAccountTransfer</code> and <code>PerformAccountTransfer</code>.  This saves
-the account to disk if the account is persistent and makes it available
-for use.</p>
-<p>Moves the AccountHandler from the <code>Transferred</code> state to the
-<code>Initialized</code> state.</p>
-<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Transferred</code>
-state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_FinalizeAccountTransfer_Result'>AccountHandlerControl_FinalizeAccountTransfer_Result</a></code>
-            </td>
-        </tr></table>
-
-### EncryptAccountData {#EncryptAccountData}
-
-<p>Serializes and encrypts the account contained in the AccountHandler for
-transfer.  The account will be serialized as <code>AccountData</code> and
-encrypted using <code>target_public_key</code>.  The resulting
-<code>EncryptedAccountData</code> should be passed to AccountHandler on the target
-device using <code>PerformAccountTransfer</code>.</p>
-<p><code>target_public_key</code> The public key used to encrypt the account data.</p>
-<p>Returns: <code>encrypted_account_data</code> Bytes containing the encrypted account</p>
-<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code>
-state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>target_public_key</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_EncryptAccountData_Result'>AccountHandlerControl_EncryptAccountData_Result</a></code>
-            </td>
-        </tr></table>
-
 ### RemoveAccount {#RemoveAccount}
 
 <p>Deletes all persistent information about the Fuchsia account handled by
@@ -346,107 +567,6 @@ of the credentials may have been deleted.</p>
             </td>
         </tr></table>
 
-### GetAccount {#GetAccount}
-
-<p>Connects an interface to read properties of and perform operations on
-the account handled by this handler. The AccountHandler must be in the
-<code>Initialized</code> state.</p>
-<p><code>context_provider</code> An <code>AuthenticationContextProvider</code> capable of
-supplying UI contexts used for interactive
-authentication on this account
-<code>account</code> The server end of an <code>Account</code> channel</p>
-<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code>
-state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>auth_context_provider</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.auth/'>fuchsia.auth</a>/<a class='link' href='../fuchsia.auth/#AuthenticationContextProvider'>AuthenticationContextProvider</a></code>
-            </td>
-        </tr><tr>
-            <td><code>account</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Account'>Account</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_GetAccount_Result'>AccountHandlerControl_GetAccount_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetPublicKey {#GetPublicKey}
-
-<p>Retrieves the public key associated with this account on this device.
-The public key is exposed so that the target AccountHandler's key can
-be distributed to the source AccountHandler during an account transfer.
-This allows the source AccountHandler to encrypt account data such that
-only the target AccountHandler can decrypt the data.</p>
-<p>Returns: <code>public_key</code> Public key in an asymmetric key pair associated
-with this account on this device.</p>
-<p>Fails with FAILED_PRECONDITION is the AccountHandler is not in one of
-<code>PendingTransfer</code>, <code>Transferred</code>, or <code>Initialized</code> states.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_GetPublicKey_Result'>AccountHandlerControl_GetPublicKey_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetGlobalIdHash {#GetGlobalIdHash}
-
-<p>Generates a hash of the global account ID using the provided salt.
-Returning a hash of the global ID lets the account system determine
-whether two locally provisioned accounts represent the same account
-without storing every account's global ID. A salt is added so that
-accounts cannot be easily correlated across devices.</p>
-<p>The AccountHandler must be in either the <code>Transferred</code> or <code>Initialized</code>
-states.</p>
-<p><code>salt</code> Bytes used as a salt while hashing global ID.</p>
-<p>Returns: <code>id_hash</code> A hash of the global ID of the contained account</p>
-<p>Fails with FAILED_PRECONDITION if the AccountHandler is not in one of
-<code>Transferred</code> or <code>Initialized</code> states.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>salt</code></td>
-            <td>
-                <code><a class='link' href='#HashSalt'>HashSalt</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_GetGlobalIdHash_Result'>AccountHandlerControl_GetGlobalIdHash_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Terminate {#Terminate}
 
 <p>Signals that the AccountHandler should tear itself down. After the
@@ -460,36 +580,20 @@ component if it hasn't already exited.</p>
 
 
 
-## AccountHandlerContext {#AccountHandlerContext}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#271)*
+### UnlockAccount {#UnlockAccount}
 
-<p>An interface that supplies the account and authentication services that
-an AccountHandler needs to perform its role in the system.</p>
-<p>This service is supplied into the namespace of AccountHandler by the
-component that launches it (i.e. the AccountManager).</p>
-
-### GetOauth {#GetOauth}
-
-<p>Connects to the <code>Oauth</code> implementation for a particular service provider,
-launching it if necessary.</p>
-<p><code>auth_provider_type</code> An OAuth identity provider matching a configuration
-set in an AuthProviderConfig.auth_provider_type
-<code>oauth</code> The server end of an <code>Oauth</code> channel</p>
+<p>Reach the <code>Initialized</code> state, attempting authentication and unlocking the account where
+necessary.</p>
+<p>Fails with</p>
+<ul>
+<li>FAILED_PRECONDITION if the AccountHandler is not in the <code>Locked</code> or <code>Initialized</code> state.</li>
+<li>FAILED_AUTH_ATTEMPT if the authentication attempt failed.</li>
+</ul>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>auth_provider_type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>oauth</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.identity.external/'>fuchsia.identity.external</a>/<a class='link' href='../fuchsia.identity.external/#Oauth'>Oauth</a>&gt;</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
@@ -498,111 +602,7 @@ set in an AuthProviderConfig.auth_provider_type
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#AccountHandlerContext_GetOauth_Result'>AccountHandlerContext_GetOauth_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetOpenIdConnect {#GetOpenIdConnect}
-
-<p>Connects to the <code>OpenIdConnect</code> implementation for a particular service
-provider, launching it if necessary.</p>
-<p><code>auth_provider_type</code> An OpenID Connect identity provider matching a
-configuration set in an
-AuthProviderConfig.auth_provider_type
-<code>open_id_connect</code> The server end of an <code>OpenIDConnect</code> channel</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>auth_provider_type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>open_id_connect</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.identity.external/'>fuchsia.identity.external</a>/<a class='link' href='../fuchsia.identity.external/#OpenIdConnect'>OpenIdConnect</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerContext_GetOpenIdConnect_Result'>AccountHandlerContext_GetOpenIdConnect_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetOauthOpenIdConnect {#GetOauthOpenIdConnect}
-
-<p>Connects to the <code>OauthOpenIdConnect</code> implementation for a particular
-service provider, launching it if necessary.</p>
-<p><code>auth_provider_type</code> An OpenID Connect identity provider matching a
-configuration set in an
-AuthProviderConfig.auth_provider_type
-<code>oauth_open_id_connect</code> The server end of an <code>OauthOpenIDConnect</code> channel</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>auth_provider_type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>oauth_open_id_connect</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.identity.external/'>fuchsia.identity.external</a>/<a class='link' href='../fuchsia.identity.external/#OauthOpenIdConnect'>OauthOpenIdConnect</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Result'>AccountHandlerContext_GetOauthOpenIdConnect_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetStorageUnlockAuthMechanism {#GetStorageUnlockAuthMechanism}
-
-<p>Connects to a <code>StorageUnlockMechanism</code> implementation identified by its
-auth mechanism ID, launching the associated Authenticator if necessary.</p>
-<p><code>auth_mechanism_id</code> An identifier matching an authentication mechanism
-configured by the account system.
-<code>storage_unlock_mechanism</code> The server end of an <code>StorageUnlockMechanism</code> channel</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>auth_mechanism_id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#AuthMechanismId'>AuthMechanismId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>storage_unlock_mechanism</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.identity.authentication/'>fuchsia.identity.authentication</a>/<a class='link' href='../fuchsia.identity.authentication/#StorageUnlockMechanism'>StorageUnlockMechanism</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result'>AccountHandlerContext_GetStorageUnlockAuthMechanism_Result</a></code>
+                <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Result'>AccountHandlerControl_UnlockAccount_Result</a></code>
             </td>
         </tr></table>
 
@@ -610,62 +610,44 @@ configured by the account system.
 
 ## **STRUCTS**
 
+### AccountHandlerContext_GetOauthOpenIdConnect_Response {#AccountHandlerContext_GetOauthOpenIdConnect_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerContext_GetOauth_Response {#AccountHandlerContext_GetOauth_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerContext_GetOpenIdConnect_Response {#AccountHandlerContext_GetOpenIdConnect_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### AccountHandlerControl_CreateAccount_Response {#AccountHandlerControl_CreateAccount_Response}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_Preload_Response {#AccountHandlerControl_Preload_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_UnlockAccount_Response {#AccountHandlerControl_UnlockAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_LockAccount_Response {#AccountHandlerControl_LockAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_PrepareForAccountTransfer_Response {#AccountHandlerControl_PrepareForAccountTransfer_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_PerformAccountTransfer_Response {#AccountHandlerControl_PerformAccountTransfer_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_FinalizeAccountTransfer_Response {#AccountHandlerControl_FinalizeAccountTransfer_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
 
 
 
@@ -689,8 +671,8 @@ configured by the account system.
         </tr>
 </table>
 
-### AccountHandlerControl_RemoveAccount_Response {#AccountHandlerControl_RemoveAccount_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
+### AccountHandlerControl_FinalizeAccountTransfer_Response {#AccountHandlerControl_FinalizeAccountTransfer_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
 
 
 
@@ -705,22 +687,6 @@ configured by the account system.
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AccountHandlerControl_GetPublicKey_Response {#AccountHandlerControl_GetPublicKey_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>public_key</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### AccountHandlerControl_GetGlobalIdHash_Response {#AccountHandlerControl_GetGlobalIdHash_Response}
@@ -739,8 +705,24 @@ configured by the account system.
         </tr>
 </table>
 
-### AccountHandlerContext_GetOauth_Response {#AccountHandlerContext_GetOauth_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#280)*
+### AccountHandlerControl_GetPublicKey_Response {#AccountHandlerControl_GetPublicKey_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>public_key</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.kms/'>fuchsia.kms</a>/<a class='link' href='../fuchsia.kms/#PublicKey'>PublicKey</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AccountHandlerControl_LockAccount_Response {#AccountHandlerControl_LockAccount_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
 
 
 
@@ -748,8 +730,8 @@ configured by the account system.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### AccountHandlerContext_GetOpenIdConnect_Response {#AccountHandlerContext_GetOpenIdConnect_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#291)*
+### AccountHandlerControl_PerformAccountTransfer_Response {#AccountHandlerControl_PerformAccountTransfer_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
 
 
 
@@ -757,8 +739,8 @@ configured by the account system.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### AccountHandlerContext_GetOauthOpenIdConnect_Response {#AccountHandlerContext_GetOauthOpenIdConnect_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
+### AccountHandlerControl_Preload_Response {#AccountHandlerControl_Preload_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
 
 
 
@@ -766,8 +748,26 @@ configured by the account system.
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### AccountHandlerContext_GetStorageUnlockAuthMechanism_Response {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Response}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
+### AccountHandlerControl_PrepareForAccountTransfer_Response {#AccountHandlerControl_PrepareForAccountTransfer_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerControl_RemoveAccount_Response {#AccountHandlerControl_RemoveAccount_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AccountHandlerControl_UnlockAccount_Response {#AccountHandlerControl_UnlockAccount_Response}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
 
 
 
@@ -805,224 +805,15 @@ configured by the account system.
 
 ## **UNIONS**
 
-### AccountHandlerControl_CreateAccount_Result {#AccountHandlerControl_CreateAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
+### AccountHandlerContext_GetOauthOpenIdConnect_Result {#AccountHandlerContext_GetOauthOpenIdConnect_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#AccountHandlerControl_CreateAccount_Response'>AccountHandlerControl_CreateAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_Preload_Result {#AccountHandlerControl_Preload_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_Preload_Response'>AccountHandlerControl_Preload_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_UnlockAccount_Result {#AccountHandlerControl_UnlockAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Response'>AccountHandlerControl_UnlockAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_LockAccount_Result {#AccountHandlerControl_LockAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_LockAccount_Response'>AccountHandlerControl_LockAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_PrepareForAccountTransfer_Result {#AccountHandlerControl_PrepareForAccountTransfer_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_PrepareForAccountTransfer_Response'>AccountHandlerControl_PrepareForAccountTransfer_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_PerformAccountTransfer_Result {#AccountHandlerControl_PerformAccountTransfer_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_PerformAccountTransfer_Response'>AccountHandlerControl_PerformAccountTransfer_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_FinalizeAccountTransfer_Result {#AccountHandlerControl_FinalizeAccountTransfer_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_FinalizeAccountTransfer_Response'>AccountHandlerControl_FinalizeAccountTransfer_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_EncryptAccountData_Result {#AccountHandlerControl_EncryptAccountData_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_EncryptAccountData_Response'>AccountHandlerControl_EncryptAccountData_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_RemoveAccount_Result {#AccountHandlerControl_RemoveAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_RemoveAccount_Response'>AccountHandlerControl_RemoveAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_GetAccount_Result {#AccountHandlerControl_GetAccount_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_GetAccount_Response'>AccountHandlerControl_GetAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_GetPublicKey_Result {#AccountHandlerControl_GetPublicKey_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_GetPublicKey_Response'>AccountHandlerControl_GetPublicKey_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AccountHandlerControl_GetGlobalIdHash_Result {#AccountHandlerControl_GetGlobalIdHash_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerControl_GetGlobalIdHash_Response'>AccountHandlerControl_GetGlobalIdHash_Response</a></code>
+                <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Response'>AccountHandlerContext_GetOauthOpenIdConnect_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1071,25 +862,6 @@ configured by the account system.
             <td></td>
         </tr></table>
 
-### AccountHandlerContext_GetOauthOpenIdConnect_Result {#AccountHandlerContext_GetOauthOpenIdConnect_Result}
-*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#303)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#AccountHandlerContext_GetOauthOpenIdConnect_Response'>AccountHandlerContext_GetOauthOpenIdConnect_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### AccountHandlerContext_GetStorageUnlockAuthMechanism_Result {#AccountHandlerContext_GetStorageUnlockAuthMechanism_Result}
 *Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#314)*
 
@@ -1109,6 +881,234 @@ configured by the account system.
             <td></td>
         </tr></table>
 
+### AccountHandlerControl_CreateAccount_Result {#AccountHandlerControl_CreateAccount_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#97)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_CreateAccount_Response'>AccountHandlerControl_CreateAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_EncryptAccountData_Result {#AccountHandlerControl_EncryptAccountData_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#195)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_EncryptAccountData_Response'>AccountHandlerControl_EncryptAccountData_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_FinalizeAccountTransfer_Result {#AccountHandlerControl_FinalizeAccountTransfer_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#178)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_FinalizeAccountTransfer_Response'>AccountHandlerControl_FinalizeAccountTransfer_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_GetAccount_Result {#AccountHandlerControl_GetAccount_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#227)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_GetAccount_Response'>AccountHandlerControl_GetAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_GetGlobalIdHash_Result {#AccountHandlerControl_GetGlobalIdHash_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#257)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_GetGlobalIdHash_Response'>AccountHandlerControl_GetGlobalIdHash_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_GetPublicKey_Result {#AccountHandlerControl_GetPublicKey_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#240)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_GetPublicKey_Response'>AccountHandlerControl_GetPublicKey_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_LockAccount_Result {#AccountHandlerControl_LockAccount_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#120)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_LockAccount_Response'>AccountHandlerControl_LockAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_PerformAccountTransfer_Result {#AccountHandlerControl_PerformAccountTransfer_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#165)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_PerformAccountTransfer_Response'>AccountHandlerControl_PerformAccountTransfer_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_Preload_Result {#AccountHandlerControl_Preload_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#105)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_Preload_Response'>AccountHandlerControl_Preload_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_PrepareForAccountTransfer_Result {#AccountHandlerControl_PrepareForAccountTransfer_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#145)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_PrepareForAccountTransfer_Response'>AccountHandlerControl_PrepareForAccountTransfer_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_RemoveAccount_Result {#AccountHandlerControl_RemoveAccount_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#208)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_RemoveAccount_Response'>AccountHandlerControl_RemoveAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AccountHandlerControl_UnlockAccount_Result {#AccountHandlerControl_UnlockAccount_Result}
+*Defined in [fuchsia.identity.internal/account_handler.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#114)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AccountHandlerControl_UnlockAccount_Response'>AccountHandlerControl_UnlockAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.identity.account/'>fuchsia.identity.account</a>/<a class='link' href='../fuchsia.identity.account/#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -1116,16 +1116,16 @@ configured by the account system.
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HASH_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#13">HASH_SIZE</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="HASH_SALT_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#14">HASH_SALT_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="HASH_SALT_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#14">HASH_SALT_SIZE</a></td>
+    <tr id="HASH_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#13">HASH_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1140,7 +1140,13 @@ configured by the account system.
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="GlobalIdHash">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EncryptedAccountData">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#324">EncryptedAccountData</a></td>
+            <td>
+                <code>vector</code></td>
+            <td><p>Encrypted form of AccountData.</p>
+</td>
+        </tr><tr id="GlobalIdHash">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#15">GlobalIdHash</a></td>
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SIZE'>HASH_SIZE</a></code>]</td>
@@ -1150,11 +1156,5 @@ configured by the account system.
             <td>
                 <code>array</code>[<code><a class='link' href='#HASH_SALT_SIZE'>HASH_SALT_SIZE</a></code>]</td>
             <td></td>
-        </tr><tr id="EncryptedAccountData">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#324">EncryptedAccountData</a></td>
-            <td>
-                <code>vector</code></td>
-            <td><p>Encrypted form of AccountData.</p>
-</td>
         </tr></table>
 

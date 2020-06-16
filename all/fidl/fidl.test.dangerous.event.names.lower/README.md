@@ -529,6 +529,16 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### empty {#empty}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### encoder {#encoder}
 
 
@@ -550,16 +560,6 @@
     </table>
 
 ### enum {#enum}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### empty {#empty}
 
 
 

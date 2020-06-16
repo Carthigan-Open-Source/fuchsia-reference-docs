@@ -10,26 +10,6 @@
 
 <p>Primary Telephony management interface</p>
 
-### IsAvailable {#IsAvailable}
-
-<p>Returns whether or not a modem is currently available on the system.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>available</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
 ### GetRilHandle {#GetRilHandle}
 
 <p>Get access to a RIL</p>
@@ -50,6 +30,26 @@
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>status</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### IsAvailable {#IsAvailable}
+
+<p>Returns whether or not a modem is currently available on the system.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>available</code></td>
             <td>
                 <code>bool</code>
             </td>

@@ -280,6 +280,11 @@
             <td>
                 <code>fidl.test.dangerous.using.camel/vector</code></td>
             <td></td>
+        </tr><tr id="Empty">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.camel.test.fidl#61">Empty</a></td>
+            <td>
+                <code>fidl.test.dangerous.using.camel/vector</code></td>
+            <td></td>
         </tr><tr id="Encoder">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.camel.test.fidl#58">Encoder</a></td>
             <td>
@@ -292,11 +297,6 @@
             <td></td>
         </tr><tr id="Enum">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.camel.test.fidl#60">Enum</a></td>
-            <td>
-                <code>fidl.test.dangerous.using.camel/vector</code></td>
-            <td></td>
-        </tr><tr id="Empty">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.camel.test.fidl#61">Empty</a></td>
             <td>
                 <code>fidl.test.dangerous.using.camel/vector</code></td>
             <td></td>

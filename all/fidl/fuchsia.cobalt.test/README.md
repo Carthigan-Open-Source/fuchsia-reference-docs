@@ -11,6 +11,31 @@
 <p>LoggerQuerier provides a way to query mock cobalt services to check that
 clients of cobalt are logging events as expected.</p>
 
+### ResetLogger {#ResetLogger}
+
+<p>Clear all logged events by logging <code>method</code> for the logger with the
+given <code>project_id</code>.</p>
+<p>This is a no-op if a logger for the given <code>project_id</code> does not exist.
+Notably, it does <em>not</em> create a new logger with <code>project_id</code> if one
+does not already exist.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>project_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>method</code></td>
+            <td>
+                <code><a class='link' href='#LogMethod'>LogMethod</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### WatchLogs {#WatchLogs}
 
 <p>Returns the <em>first</em> N events that were logged for the logger with the
@@ -48,31 +73,6 @@ without sleeps or timeouts.</p>
                 <code><a class='link' href='#LoggerQuerier_WatchLogs_Result'>LoggerQuerier_WatchLogs_Result</a></code>
             </td>
         </tr></table>
-
-### ResetLogger {#ResetLogger}
-
-<p>Clear all logged events by logging <code>method</code> for the logger with the
-given <code>project_id</code>.</p>
-<p>This is a no-op if a logger for the given <code>project_id</code> does not exist.
-Notably, it does <em>not</em> create a new logger with <code>project_id</code> if one
-does not already exist.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>project_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>method</code></td>
-            <td>
-                <code><a class='link' href='#LogMethod'>LogMethod</a></code>
-            </td>
-        </tr></table>
-
-
 
 
 

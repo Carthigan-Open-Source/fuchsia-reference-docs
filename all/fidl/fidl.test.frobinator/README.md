@@ -9,60 +9,6 @@
 *Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#7)*
 
 
-### Frob {#Frob}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
-### Grob {#Grob}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-### Hrob {#Hrob}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
 ### Fail {#Fail}
 
 
@@ -135,18 +81,63 @@
             </td>
         </tr></table>
 
+### Frob {#Frob}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### Grob {#Grob}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+### Hrob {#Hrob}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### Frobinator_Fail_Response {#Frobinator_Fail_Response}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#11)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
 
 ### Frobinator_FailHard_Response {#Frobinator_FailHard_Response}
 *Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#12)*
@@ -187,6 +178,15 @@
         </tr>
 </table>
 
+### Frobinator_Fail_Response {#Frobinator_Fail_Response}
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#11)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 
@@ -194,25 +194,6 @@
 
 
 ## **UNIONS**
-
-### Frobinator_Fail_Result {#Frobinator_Fail_Result}
-*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#11)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Frobinator_Fail_Response'>Frobinator_Fail_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### Frobinator_FailHard_Result {#Frobinator_FailHard_Result}
 *Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#12)*
@@ -242,6 +223,25 @@
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Frobinator_FailHardest_Response'>Frobinator_FailHardest_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Frobinator_Fail_Result {#Frobinator_Fail_Result}
+*Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#11)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Frobinator_Fail_Response'>Frobinator_Fail_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

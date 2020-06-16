@@ -5,34 +5,6 @@
 
 ## **PROTOCOLS**
 
-## TestInterface {#TestInterface}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#54)*
-
-
-### TestMethod {#TestMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#TestUnion'>TestUnion</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#TestUnion'>TestUnion</a></code>
-            </td>
-        </tr></table>
-
 ## Baz {#Baz}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#67)*
 
@@ -61,6 +33,34 @@
             </td>
         </tr></table>
 
+## TestInterface {#TestInterface}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#54)*
+
+
+### TestMethod {#TestMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#TestUnion'>TestUnion</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#TestUnion'>TestUnion</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -81,20 +81,13 @@
         </tr>
 </table>
 
-### MoveOnlyStruct {#MoveOnlyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#11)*
+### EmptyStruct {#EmptyStruct}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#81)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### FooRequest {#FooRequest}
@@ -130,13 +123,20 @@
         </tr>
 </table>
 
-### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#81)*
+### MoveOnlyStruct {#MoveOnlyStruct}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#11)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 
@@ -160,6 +160,18 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### SampleEmptyTable {#SampleEmptyTable}
+
+
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#51)*
+
+<p>Verifies that an empty table compiles.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
 
 ### SampleTable {#SampleTable}
 
@@ -193,18 +205,6 @@ Type: <code>uint32</code>
             </td>
             <td></td>
         </tr></table>
-
-### SampleEmptyTable {#SampleEmptyTable}
-
-
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#51)*
-
-<p>Verifies that an empty table compiles.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
 
 ### TableWithSubTables {#TableWithSubTables}
 
@@ -241,6 +241,25 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
+
+### TestStrictXUnion {#TestStrictXUnion}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#28)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>primitive</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>copyable</code></td>
+            <td>
+                <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### TestUnion {#TestUnion}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#16)*
@@ -289,25 +308,6 @@ Type: <code>uint32</code>
             <td><code>h</code></td>
             <td>
                 <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TestStrictXUnion {#TestStrictXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#28)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>primitive</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>copyable</code></td>
-            <td>
-                <code><a class='link' href='#CopyableStruct'>CopyableStruct</a></code>
             </td>
             <td></td>
         </tr></table>

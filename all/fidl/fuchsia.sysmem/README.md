@@ -157,6 +157,524 @@ zx_object_get_info() ZX_INFO_HANDLE_BASIC related_koid.</p>
             </td>
         </tr></table>
 
+## BufferCollection {#BufferCollection}
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#168)*
+
+<p>BufferCollection is a connection directly from a participant to sysmem re.
+a logical BufferCollection; typically the logical BufferCollection is shared
+with other participants.  In other words, an instance of the BufferCollection
+interface is a view of a &quot;LogicalBufferCollection&quot;.</p>
+<p>This connection exists to facilitate async indication of when the logical
+BufferCollection has been populated with buffers.</p>
+<p>Also, the channel's closure by the server is an indication to the client
+that the client should close all VMO handles that were obtained from the
+BufferCollection ASAP.</p>
+<p>Also, this interface may in future allow specifying constraints in other
+ways, and may allow for back-and-forth negotiation of constraints to some
+degree.</p>
+<p>This interface may in future allow for more than 64 VMO handles per
+BufferCollection, but currently the limit is 64.</p>
+<p>This interface may in future allow for allocating/deallocating single
+buffers.</p>
+<p>Some initiators may wait a short duration until all old logical
+BufferCollection VMO handles have closed (or until the short duration times
+out) before allocating a new BufferCollection, to help control physical
+memory fragmentation and avoid overlap of buffer allocation lifetimes for
+the old and new collections. Collections can be large enough that it's worth
+avoiding allocation overlap (in time).</p>
+
+### AllocateSingleBuffer {#AllocateSingleBuffer}
+
+<p>This allocates a new buffer that is consistent with the most recent call
+to SetConstraints(), if possible.  If not possible, this indicates the
+failure via OnNewBufferAllocated().</p>
+<p>Only a participant with write can do this.  Coordination among multiple
+participants with write is outside the scope of this interface.</p>
+<p>The participant is (intentionally) never informed of other participant's
+constraints.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### CheckBuffersAllocated {#CheckBuffersAllocated}
+
+<p>This returns the same result code as WaitForBuffersAllocated if the
+buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
+if WaitForBuffersAllocated would block.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### CheckSingleBufferAllocated {#CheckSingleBufferAllocated}
+
+<p>A participant can use this message to have sysmem verify that this
+buffer_index exists.  This message is intentionally ignored by the
+server if the buffer_index <em>does</em> exist.  In that case, the client will
+see OnAllocateSingleBufferDone() soon with status == <code>ZX_OK</code> (if the
+client hasn't already seen that message).  If on the other hand the
+buffer_index does not exist, this message causes the server to send
+OnAllocateSingleBufferDone() with status == <code>ZX_ERR_NOT_FOUND</code>.  A
+particpant will typically use this when the participant receives a new
+buffer_index that the participant doesn't yet know about, to ensure that
+the participant won't be waiting forever for the
+OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### Close {#Close}
+
+<p>The server handles unexpected failure of a BufferCollection by failing
+the whole LogicalBufferCollection.  Partly this is to expedite closing
+VMO handles.  If a participant would like to cleanly close a
+BufferCollection view without causing LogicalBufferCollection failure,
+the participant can send Close() before closing the client end of the
+BufferCollection channel.  If this is the last BufferCollection view, the
+LogicalBufferCollection will still go away.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### CloseSingleBuffer {#CloseSingleBuffer}
+
+<p>The CloseBuffer() doesn't immediately force all VMO handles to that
+buffer to close, but it does close any handle held by sysmem, and does
+notify all participants of the desire to close the buffer at which point
+each participant that's listening may close their handle to the buffer.</p>
+<p>Only a particpant with write can do this.  Coordination among multiple
+participants with write is outside of the scope of this interface.</p>
+<p><code>buffer_index</code> indicates which buffer to close.  If the buffer is already
+closed this has no effect (idempotent).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### GetAuxBuffers {#GetAuxBuffers}
+
+<p>Allows getting any aux buffers allocated after using
+SetConstraintsAuxBuffers().</p>
+<p>Sending this message is not permitted until at least one of the
+following has occurred:</p>
+<ul>
+<li>WaitForBuffersAllocated() completing</li>
+<li>OnBuffersAllocated() being received</li>
+</ul>
+<p>On failure, status will be a failing status and
+buffer_collection_info_aux_buffers won't be filled out, and won't have
+any handles.</p>
+<p>On success, status will be ZX_OK, and buffer_count will be the same as
+the main buffer_count from WaitForBuffersAllocated() or
+OnBuffersAllocated().</p>
+<p>If a participant specified &quot;allow_clear_aux_buffers_for_secure&quot; true but
+&quot;need_clear_aux_buffers_for_secure&quot; false (or not set), the participant
+can determine if aux buffers were allocated by looking at buffer[0].vmo.
+If buffer 0 has no vmo, aux VMOs were not allocated.  The resulting
+status will still be ZX_OK in this case, and buffer_count will still be
+filled out to match the main buffer_count.</p>
+<p>It's legal for a participant that set
+&quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
+which case buffer[0].vmo will not be set.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_collection_info_aux_buffers</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
+            </td>
+        </tr></table>
+
+### SetConstraints {#SetConstraints}
+
+<p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
+<p>Participants with read but not write can only call SetConstraints() once.</p>
+<p>Participants with write can call SetConstraints() more than once.  The
+initial buffer allocation will use the constraints in the first call to
+SetConstraints().  Among other things, this allows a decoder to attempt
+to allocate a new buffer that's larger to hold an output frame that's
+larger.</p>
+<p>Sometimes the initiator is a participant only in the sense of wanting to
+keep an eye on success/failure to populate with buffers, and zx.status on
+failure.  In that case, <code>has_constraints</code> can be false, and <code>constraints</code>
+will be ignored.</p>
+<p>VMO handles will not be provided to the client that sends null
+constraints - that can be intentional for an initiator that doesn't need
+VMO handles.  Not having VMO handles doesn't prevent the initator from
+adjusting which portion of a buffer is considered valid and similar, but
+the initiator can't hold a VMO handle open to prevent the logical
+BufferCollection from cleaning up if the logical BufferCollection needs
+to go away regardless of the initiator's degree of involvement for
+whatever reason.</p>
+<p>For population of buffers to be attempted, all holders of a
+BufferCollection client channel need to call SetConstraints() before
+sysmem will attempt to allocate buffers.</p>
+<p><code>has_constraints</code> if false, the constraints are effectively null, and
+<code>constraints</code> are ignored.  The sender of null constraints won't get any
+VMO handles in BufferCollectionInfo, but can still find out how many
+buffers were allocated and can still refer to buffers by their
+buffer_index.</p>
+<p><code>constraints</code> are constraints on the buffer collection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>has_constraints</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>constraints</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetConstraintsAuxBuffers {#SetConstraintsAuxBuffers}
+
+<p>Optionally sent before SetConstraints() to set constraints related to
+clear (not encrypted, not in protected/secure memory) aux buffers.  This
+is only valid when sent before SetConstraints().  Invalid settings may
+not result in channel closure until SetConstraints() is received by
+sysmem.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>constraints</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionConstraintsAuxBuffers'>BufferCollectionConstraintsAuxBuffers</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetDebugClientInfo {#SetDebugClientInfo}
+
+<p>See BufferCollectionToken.SetClientDebugInfo.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### SetEventSink {#SetEventSink}
+
+<p>At least for now, the only way to get events from a BufferCollection is
+to set a reverse BufferCollectionEvents channel.  This can be sent up to
+once at any point during BufferCollection channel lifetime.  All events
+are one-shot events, and will be sent immediately via <code>events</code> if the
+one-shot event's condition has already become true (once true will stay
+true; only goes from false to true once).</p>
+<p><code>events</code> is the client end of a BufferCollectionEvents which will be sent
+one-way messages indicating events relevant to this BufferCollection
+channel (some may be specific to this BufferCollection channel and some
+may be relevant to the overall logical BufferCollection).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>events</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionEvents'>BufferCollectionEvents</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetName {#SetName}
+
+<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
+only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
+multiple clients set different names then the larger priority value will win.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr></table>
+
+
+
+### Sync {#Sync}
+
+<p>See comments on BufferCollectionToken::Sync().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### WaitForBuffersAllocated {#WaitForBuffersAllocated}
+
+<p>This request completes when buffers have been allocated, responds with
+some failure detail if allocation has been attempted but failed.</p>
+<p>The following must occur before buffers will be allocated:</p>
+<ul>
+<li>All BufferCollectionToken(s) of the logical BufferCollectionToken
+must be turned in via BindSharedCollection().</li>
+<li>All BufferCollection(s) of the logical BufferCollection must have had
+SetConstraints() sent to them.</li>
+</ul>
+<p>A caller using C generated FIDL code who wishes not to block a thread in
+a zx_channel_call() for a potentially fairly long duration on this
+message/response can use SetEventSink() and
+BufferCollectionEvents.OnBuffersPopulated() instead.</p>
+<p>This method is still legal to call despite use of OnBuffersPopulated(),
+but in that case the additional BufferCollectionInfo returned here will
+include handles that are redundant with other handles in the
+BufferCollectionInfo delivered via OnBuffersPopulated() (separate handle
+but same underlying VMO objects), so most clients that bother calling
+SetEventSink() will prefer to receive BufferCollectionInfo via
+OnBuffersPopulated().  This method is mostly here for clients that don't
+call SetEventSink().</p>
+<p>Returns <code>ZX_OK</code> if successful.
+Returns <code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be
+fulfilled due to resource exhaustion.
+Returns <code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to
+obtain the buffers it requested.
+Returns <code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
+Returns <code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be
+satisfied, perhaps due to hardware limitations.</p>
+<p><code>buffer_collection_info</code> has the VMO handles and other related info.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_collection_info</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
+            </td>
+        </tr></table>
+
+### WaitForSingleBufferAllocated {#WaitForSingleBufferAllocated}
+
+<p>Completes when AllocateBuffer is done.  Callers who wish to avoid
+blocking a thread while waiting can use OnAllocateSingleBufferDone()
+instead.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_info</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
+            </td>
+        </tr></table>
+
+## BufferCollectionEvents {#BufferCollectionEvents}
+*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#367)*
+
+<p>This interface intentionally doesn't include any event for
+OnOldBufferClosed(), because such an event could arrive at a participant too
+soon to be useful.  Instead, such an indication should be made in-band within
+FIDL interfaces that deliver packets to downstream participants.</p>
+
+### OnAllocateSingleBufferDone {#OnAllocateSingleBufferDone}
+
+<p>A participant can learn when a new buffer is allocated via this event.
+The only participant that will see a failing status is the participant
+that attempted the single buffer allocation.  Other participants will
+only see successful single buffer allocations.</p>
+<p><code>status</code>:</p>
+<p><code>ZX_OK</code> if successful.  This can be seen by any participant (whether
+sender of AllocateSingleBuffer() or not.)</p>
+<p><code>ZX_ERR_NOT_FOUND</code> if the buffer_index sent via
+CheckSingleBufferAllocated() isn't known to the server.  This can be seen
+by any participant (whether sender of AllocateSingleBuffer() or not.)</p>
+<p>These error codes are only ever seen by the sender of
+AllocateSingleBuffer():</p>
+<p><code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be fulfilled due to
+resource exhaustion.
+<code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to obtain the
+buffers it requested.
+<code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
+<code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be satisfied,
+perhaps due to hardware limitations.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_info</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
+            </td>
+        </tr></table>
+
+
+
+### OnBuffersAllocated {#OnBuffersAllocated}
+
+<p>This event inidicates that buffer allocation is over, whether succesful
+or failed.</p>
+<p>This event will eventually be sent by the server (unless the
+BufferCollection channel closes first).</p>
+<p><code>status</code>:
+<code>ZX_OK</code> if successful.
+<code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be fulfilled due to
+resource exhaustion.
+<code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to obtain the
+buffers it requested.
+<code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
+<code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be satisfied,
+perhaps due to hardware limitations.</p>
+<p><code>buffer_collection_info</code> The buffer information, including VMO handles.
+If <code>status</code> is not <code>ZX_OK</code>, <code>buffer_collection_info</code> is default
+initialized and contains no meaningful information.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_collection_info</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
+            </td>
+        </tr></table>
+
+
+
+### OnDuplicatedTokensKnownByServer {#OnDuplicatedTokensKnownByServer}
+
+<p>See comments on BufferCollectionToken::Sync().</p>
+<p>This message only indicates that the server has reached the point where
+it knows about previously created tokens Duplicate()ed from the token
+used to create this BufferCollection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## BufferCollectionToken {#BufferCollectionToken}
 *Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#17)*
 
@@ -166,6 +684,22 @@ being allocated.</p>
 <p>We use a channel for the BufferCollectionToken instead of a single eventpair
 (pair) because this way we can detect error conditions like a participant
 dying mid-create.</p>
+
+### Close {#Close}
+
+<p>Normally a participant will convert the token into a BufferCollection
+view, but a particpant is also free to Close() the token (and then close
+the channel immediately or shortly later in response to server closing
+its end), which avoids causing LogicalBufferCollection failure.
+Normally an unexpected token channel close will cause
+LogicalBufferCollection failure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 ### Duplicate {#Duplicate}
 
@@ -240,61 +774,6 @@ after turning in this token for a BufferCollection.</p>
 
 
 
-### Sync {#Sync}
-
-<p>Ensure that previous Duplicate() messages have been received server side,
-so that it's safe to send the client end of token_request to another
-participant knowing the server will recognize the token when it's sent
-into BindSharedCollection by the other participant.</p>
-<p>Other options include waiting for each Duplicate() to complete
-individually (using separate call to BufferCollectionToken.Sync() after
-each), or calling Sync() on BufferCollection after this token has
-been turned in via BindSharedCollection(), or noticing arrival of
-BufferCollectionEvents::OnDuplicatedTokensKnownByServer().</p>
-<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
-valid sysmem token risks the Sync() hanging forever.  See
-ValidateBufferCollectionToken() for one way to mitigate the possiblity
-of a hostile/fake BufferCollectionToken at the cost of one round trip.</p>
-<p>Another way to mitigate is to avoid calling Sync() on the token, and
-instead later deal with potential failure of BufferCollection.Sync() if
-the original token was invalid.  This option can be preferable from a
-performance point of view, but requires client code to delay sending
-tokens duplicated from this token until after client code has converted
-this token to a BufferCollection and received successful response from
-BufferCollection.Sync() (or received OnDuplicatedTokensKnownByServer()).</p>
-<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
-When BufferCollection.Sync() isn't feasible, the caller must already
-know that this token is/was valid, or BufferCollectionToken.Sync() may
-hang forever.  See ValidateBufferCollectionToken() to check token
-validity first if the token isn't already known to be (is/was) valid.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### Close {#Close}
-
-<p>Normally a participant will convert the token into a BufferCollection
-view, but a particpant is also free to Close() the token (and then close
-the channel immediately or shortly later in response to server closing
-its end), which avoids causing LogicalBufferCollection failure.
-Normally an unexpected token channel close will cause
-LogicalBufferCollection failure.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ### SetDebugClientInfo {#SetDebugClientInfo}
 
 <p>Set information about the current client that can be used by sysmem to
@@ -340,60 +819,33 @@ unspecified which deadline will take effect.</p>
 
 
 
-## BufferCollection {#BufferCollection}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#168)*
-
-<p>BufferCollection is a connection directly from a participant to sysmem re.
-a logical BufferCollection; typically the logical BufferCollection is shared
-with other participants.  In other words, an instance of the BufferCollection
-interface is a view of a &quot;LogicalBufferCollection&quot;.</p>
-<p>This connection exists to facilitate async indication of when the logical
-BufferCollection has been populated with buffers.</p>
-<p>Also, the channel's closure by the server is an indication to the client
-that the client should close all VMO handles that were obtained from the
-BufferCollection ASAP.</p>
-<p>Also, this interface may in future allow specifying constraints in other
-ways, and may allow for back-and-forth negotiation of constraints to some
-degree.</p>
-<p>This interface may in future allow for more than 64 VMO handles per
-BufferCollection, but currently the limit is 64.</p>
-<p>This interface may in future allow for allocating/deallocating single
-buffers.</p>
-<p>Some initiators may wait a short duration until all old logical
-BufferCollection VMO handles have closed (or until the short duration times
-out) before allocating a new BufferCollection, to help control physical
-memory fragmentation and avoid overlap of buffer allocation lifetimes for
-the old and new collections. Collections can be large enough that it's worth
-avoiding allocation overlap (in time).</p>
-
-### SetEventSink {#SetEventSink}
-
-<p>At least for now, the only way to get events from a BufferCollection is
-to set a reverse BufferCollectionEvents channel.  This can be sent up to
-once at any point during BufferCollection channel lifetime.  All events
-are one-shot events, and will be sent immediately via <code>events</code> if the
-one-shot event's condition has already become true (once true will stay
-true; only goes from false to true once).</p>
-<p><code>events</code> is the client end of a BufferCollectionEvents which will be sent
-one-way messages indicating events relevant to this BufferCollection
-channel (some may be specific to this BufferCollection channel and some
-may be relevant to the overall logical BufferCollection).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>events</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionEvents'>BufferCollectionEvents</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### Sync {#Sync}
 
-<p>See comments on BufferCollectionToken::Sync().</p>
+<p>Ensure that previous Duplicate() messages have been received server side,
+so that it's safe to send the client end of token_request to another
+participant knowing the server will recognize the token when it's sent
+into BindSharedCollection by the other participant.</p>
+<p>Other options include waiting for each Duplicate() to complete
+individually (using separate call to BufferCollectionToken.Sync() after
+each), or calling Sync() on BufferCollection after this token has
+been turned in via BindSharedCollection(), or noticing arrival of
+BufferCollectionEvents::OnDuplicatedTokensKnownByServer().</p>
+<p>Calling BufferCollectionToken.Sync() on a token that isn't/wasn't a
+valid sysmem token risks the Sync() hanging forever.  See
+ValidateBufferCollectionToken() for one way to mitigate the possiblity
+of a hostile/fake BufferCollectionToken at the cost of one round trip.</p>
+<p>Another way to mitigate is to avoid calling Sync() on the token, and
+instead later deal with potential failure of BufferCollection.Sync() if
+the original token was invalid.  This option can be preferable from a
+performance point of view, but requires client code to delay sending
+tokens duplicated from this token until after client code has converted
+this token to a BufferCollection and received successful response from
+BufferCollection.Sync() (or received OnDuplicatedTokensKnownByServer()).</p>
+<p>Prefer using BufferCollection.Sync() instead, when feasible (see above).
+When BufferCollection.Sync() isn't feasible, the caller must already
+know that this token is/was valid, or BufferCollectionToken.Sync() may
+hang forever.  See ValidateBufferCollectionToken() to check token
+validity first if the token isn't already known to be (is/was) valid.</p>
 
 #### Request
 <table>
@@ -405,458 +857,6 @@ may be relevant to the overall logical BufferCollection).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### SetConstraints {#SetConstraints}
-
-<p>Provide BufferCollectionConstraints to the logical BufferCollection.</p>
-<p>Participants with read but not write can only call SetConstraints() once.</p>
-<p>Participants with write can call SetConstraints() more than once.  The
-initial buffer allocation will use the constraints in the first call to
-SetConstraints().  Among other things, this allows a decoder to attempt
-to allocate a new buffer that's larger to hold an output frame that's
-larger.</p>
-<p>Sometimes the initiator is a participant only in the sense of wanting to
-keep an eye on success/failure to populate with buffers, and zx.status on
-failure.  In that case, <code>has_constraints</code> can be false, and <code>constraints</code>
-will be ignored.</p>
-<p>VMO handles will not be provided to the client that sends null
-constraints - that can be intentional for an initiator that doesn't need
-VMO handles.  Not having VMO handles doesn't prevent the initator from
-adjusting which portion of a buffer is considered valid and similar, but
-the initiator can't hold a VMO handle open to prevent the logical
-BufferCollection from cleaning up if the logical BufferCollection needs
-to go away regardless of the initiator's degree of involvement for
-whatever reason.</p>
-<p>For population of buffers to be attempted, all holders of a
-BufferCollection client channel need to call SetConstraints() before
-sysmem will attempt to allocate buffers.</p>
-<p><code>has_constraints</code> if false, the constraints are effectively null, and
-<code>constraints</code> are ignored.  The sender of null constraints won't get any
-VMO handles in BufferCollectionInfo, but can still find out how many
-buffers were allocated and can still refer to buffers by their
-buffer_index.</p>
-<p><code>constraints</code> are constraints on the buffer collection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>has_constraints</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr><tr>
-            <td><code>constraints</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionConstraints'>BufferCollectionConstraints</a></code>
-            </td>
-        </tr></table>
-
-
-
-### WaitForBuffersAllocated {#WaitForBuffersAllocated}
-
-<p>This request completes when buffers have been allocated, responds with
-some failure detail if allocation has been attempted but failed.</p>
-<p>The following must occur before buffers will be allocated:</p>
-<ul>
-<li>All BufferCollectionToken(s) of the logical BufferCollectionToken
-must be turned in via BindSharedCollection().</li>
-<li>All BufferCollection(s) of the logical BufferCollection must have had
-SetConstraints() sent to them.</li>
-</ul>
-<p>A caller using C generated FIDL code who wishes not to block a thread in
-a zx_channel_call() for a potentially fairly long duration on this
-message/response can use SetEventSink() and
-BufferCollectionEvents.OnBuffersPopulated() instead.</p>
-<p>This method is still legal to call despite use of OnBuffersPopulated(),
-but in that case the additional BufferCollectionInfo returned here will
-include handles that are redundant with other handles in the
-BufferCollectionInfo delivered via OnBuffersPopulated() (separate handle
-but same underlying VMO objects), so most clients that bother calling
-SetEventSink() will prefer to receive BufferCollectionInfo via
-OnBuffersPopulated().  This method is mostly here for clients that don't
-call SetEventSink().</p>
-<p>Returns <code>ZX_OK</code> if successful.
-Returns <code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be
-fulfilled due to resource exhaustion.
-Returns <code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to
-obtain the buffers it requested.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
-Returns <code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be
-satisfied, perhaps due to hardware limitations.</p>
-<p><code>buffer_collection_info</code> has the VMO handles and other related info.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_collection_info</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
-            </td>
-        </tr></table>
-
-### CheckBuffersAllocated {#CheckBuffersAllocated}
-
-<p>This returns the same result code as WaitForBuffersAllocated if the
-buffer collection has been allocated or failed, or <code>ZX_ERR_UNAVAILABLE</code>
-if WaitForBuffersAllocated would block.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### CloseSingleBuffer {#CloseSingleBuffer}
-
-<p>The CloseBuffer() doesn't immediately force all VMO handles to that
-buffer to close, but it does close any handle held by sysmem, and does
-notify all participants of the desire to close the buffer at which point
-each participant that's listening may close their handle to the buffer.</p>
-<p>Only a particpant with write can do this.  Coordination among multiple
-participants with write is outside of the scope of this interface.</p>
-<p><code>buffer_index</code> indicates which buffer to close.  If the buffer is already
-closed this has no effect (idempotent).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### AllocateSingleBuffer {#AllocateSingleBuffer}
-
-<p>This allocates a new buffer that is consistent with the most recent call
-to SetConstraints(), if possible.  If not possible, this indicates the
-failure via OnNewBufferAllocated().</p>
-<p>Only a participant with write can do this.  Coordination among multiple
-participants with write is outside the scope of this interface.</p>
-<p>The participant is (intentionally) never informed of other participant's
-constraints.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### WaitForSingleBufferAllocated {#WaitForSingleBufferAllocated}
-
-<p>Completes when AllocateBuffer is done.  Callers who wish to avoid
-blocking a thread while waiting can use OnAllocateSingleBufferDone()
-instead.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_info</code></td>
-            <td>
-                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
-            </td>
-        </tr></table>
-
-### CheckSingleBufferAllocated {#CheckSingleBufferAllocated}
-
-<p>A participant can use this message to have sysmem verify that this
-buffer_index exists.  This message is intentionally ignored by the
-server if the buffer_index <em>does</em> exist.  In that case, the client will
-see OnAllocateSingleBufferDone() soon with status == <code>ZX_OK</code> (if the
-client hasn't already seen that message).  If on the other hand the
-buffer_index does not exist, this message causes the server to send
-OnAllocateSingleBufferDone() with status == <code>ZX_ERR_NOT_FOUND</code>.  A
-particpant will typically use this when the participant receives a new
-buffer_index that the participant doesn't yet know about, to ensure that
-the participant won't be waiting forever for the
-OnAllocateSingleBufferDone() message regarding this buffer_index.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### Close {#Close}
-
-<p>The server handles unexpected failure of a BufferCollection by failing
-the whole LogicalBufferCollection.  Partly this is to expedite closing
-VMO handles.  If a participant would like to cleanly close a
-BufferCollection view without causing LogicalBufferCollection failure,
-the participant can send Close() before closing the client end of the
-BufferCollection channel.  If this is the last BufferCollection view, the
-LogicalBufferCollection will still go away.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### SetName {#SetName}
-
-<p>Set a name for VMOs in this buffer collection. The name may be truncated shorter. The name
-only affects VMOs allocated after it's set - this call does not rename existing VMOs. If
-multiple clients set different names then the larger priority value will win.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>priority</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr></table>
-
-
-
-### SetDebugClientInfo {#SetDebugClientInfo}
-
-<p>See BufferCollectionToken.SetClientDebugInfo.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### SetConstraintsAuxBuffers {#SetConstraintsAuxBuffers}
-
-<p>Optionally sent before SetConstraints() to set constraints related to
-clear (not encrypted, not in protected/secure memory) aux buffers.  This
-is only valid when sent before SetConstraints().  Invalid settings may
-not result in channel closure until SetConstraints() is received by
-sysmem.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>constraints</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionConstraintsAuxBuffers'>BufferCollectionConstraintsAuxBuffers</a></code>
-            </td>
-        </tr></table>
-
-
-
-### GetAuxBuffers {#GetAuxBuffers}
-
-<p>Allows getting any aux buffers allocated after using
-SetConstraintsAuxBuffers().</p>
-<p>Sending this message is not permitted until at least one of the
-following has occurred:</p>
-<ul>
-<li>WaitForBuffersAllocated() completing</li>
-<li>OnBuffersAllocated() being received</li>
-</ul>
-<p>On failure, status will be a failing status and
-buffer_collection_info_aux_buffers won't be filled out, and won't have
-any handles.</p>
-<p>On success, status will be ZX_OK, and buffer_count will be the same as
-the main buffer_count from WaitForBuffersAllocated() or
-OnBuffersAllocated().</p>
-<p>If a participant specified &quot;allow_clear_aux_buffers_for_secure&quot; true but
-&quot;need_clear_aux_buffers_for_secure&quot; false (or not set), the participant
-can determine if aux buffers were allocated by looking at buffer[0].vmo.
-If buffer 0 has no vmo, aux VMOs were not allocated.  The resulting
-status will still be ZX_OK in this case, and buffer_count will still be
-filled out to match the main buffer_count.</p>
-<p>It's legal for a participant that set
-&quot;allow_clear_aux_buffers_for_secure&quot; false to call GetAuxBuffers(), in
-which case buffer[0].vmo will not be set.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_collection_info_aux_buffers</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
-            </td>
-        </tr></table>
-
-## BufferCollectionEvents {#BufferCollectionEvents}
-*Defined in [fuchsia.sysmem/collection.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collection.fidl#367)*
-
-<p>This interface intentionally doesn't include any event for
-OnOldBufferClosed(), because such an event could arrive at a participant too
-soon to be useful.  Instead, such an indication should be made in-band within
-FIDL interfaces that deliver packets to downstream participants.</p>
-
-### OnDuplicatedTokensKnownByServer {#OnDuplicatedTokensKnownByServer}
-
-<p>See comments on BufferCollectionToken::Sync().</p>
-<p>This message only indicates that the server has reached the point where
-it knows about previously created tokens Duplicate()ed from the token
-used to create this BufferCollection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### OnBuffersAllocated {#OnBuffersAllocated}
-
-<p>This event inidicates that buffer allocation is over, whether succesful
-or failed.</p>
-<p>This event will eventually be sent by the server (unless the
-BufferCollection channel closes first).</p>
-<p><code>status</code>:
-<code>ZX_OK</code> if successful.
-<code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be fulfilled due to
-resource exhaustion.
-<code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to obtain the
-buffers it requested.
-<code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
-<code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be satisfied,
-perhaps due to hardware limitations.</p>
-<p><code>buffer_collection_info</code> The buffer information, including VMO handles.
-If <code>status</code> is not <code>ZX_OK</code>, <code>buffer_collection_info</code> is default
-initialized and contains no meaningful information.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_collection_info</code></td>
-            <td>
-                <code><a class='link' href='#BufferCollectionInfo_2'>BufferCollectionInfo_2</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnAllocateSingleBufferDone {#OnAllocateSingleBufferDone}
-
-<p>A participant can learn when a new buffer is allocated via this event.
-The only participant that will see a failing status is the participant
-that attempted the single buffer allocation.  Other participants will
-only see successful single buffer allocations.</p>
-<p><code>status</code>:</p>
-<p><code>ZX_OK</code> if successful.  This can be seen by any participant (whether
-sender of AllocateSingleBuffer() or not.)</p>
-<p><code>ZX_ERR_NOT_FOUND</code> if the buffer_index sent via
-CheckSingleBufferAllocated() isn't known to the server.  This can be seen
-by any participant (whether sender of AllocateSingleBuffer() or not.)</p>
-<p>These error codes are only ever seen by the sender of
-AllocateSingleBuffer():</p>
-<p><code>ZX_ERR_NO_MEMORY</code> if the request is valid but cannot be fulfilled due to
-resource exhaustion.
-<code>ZX_ERR_ACCESS_DENIED</code> if the caller is not permitted to obtain the
-buffers it requested.
-<code>ZX_ERR_INVALID_ARGS</code> if the request is malformed.
-<code>ZX_ERR_NOT_SUPPORTED</code> if request is valid but cannot be satisfied,
-perhaps due to hardware limitations.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>buffer_info</code></td>
-            <td>
-                <code><a class='link' href='#SingleBufferInfo'>SingleBufferInfo</a></code>
-            </td>
-        </tr></table>
-
-
 
 ## DriverConnector {#DriverConnector}
 *Defined in [fuchsia.sysmem/driver_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/driver_connector.fidl#26)*
@@ -1119,57 +1119,6 @@ server propagation of zx_status_t failures</li>
 
 ## **STRUCTS**
 
-### BufferCollectionInfo {#BufferCollectionInfo}
-*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#11)*
-
-<p>Information about a buffer collection and its buffers.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>buffer_count</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The number of buffers in the collection.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#BufferFormat'>BufferFormat</a></code>
-            </td>
-            <td><p>Describes how the contents of buffers are represented.
-All buffers within the collection have the same format.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vmos</code></td>
-            <td>
-                <code>vmo[64]</code>
-            </td>
-            <td><p>VMO handles for each buffer in the collection.
-The VMOs are only present when the buffers are backed by VMOs.</p>
-<p>If present, all the VMOs after <code>buffer_count</code> are invalid handles.
-All buffer VMO handles have identical size and access rights.
-The VMO access rights are determined based on the usages which the
-client specified when allocating the buffer collection.  For example,
-a client which expressed a read-only usage will receive VMOs without
-write rights.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vmo_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The size of each VMO provided.
-This property is only present when the buffers are backed by VMOs.</p>
-</td>
-            <td>0</td>
-        </tr>
-</table>
-
 ### BufferCollectionConstraints {#BufferCollectionConstraints}
 *Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#23)*
 
@@ -1354,33 +1303,54 @@ need_clear_aux_buffers_for_secure true.</p>
         </tr>
 </table>
 
-### VmoBuffer {#VmoBuffer}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#144)*
+### BufferCollectionInfo {#BufferCollectionInfo}
+*Defined in [fuchsia.sysmem/collections_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/collections_deprecated.fidl#11)*
 
+<p>Information about a buffer collection and its buffers.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>vmo</code></td>
+            <td><code>buffer_count</code></td>
             <td>
-                <code>handle&lt;vmo&gt;?</code>
+                <code>uint32</code>
             </td>
-            <td><p>The same VMO can be used by more than one CodecBuffer (only of the same
-buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
-<p>The vmo field can be 0 if this is a VmoBuffer in BufferCollectionInfo_2
-that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
+            <td><p>The number of buffers in the collection.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>vmo_usable_start</code></td>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#BufferFormat'>BufferFormat</a></code>
+            </td>
+            <td><p>Describes how the contents of buffers are represented.
+All buffers within the collection have the same format.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vmos</code></td>
+            <td>
+                <code>vmo[64]</code>
+            </td>
+            <td><p>VMO handles for each buffer in the collection.
+The VMOs are only present when the buffers are backed by VMOs.</p>
+<p>If present, all the VMOs after <code>buffer_count</code> are invalid handles.
+All buffer VMO handles have identical size and access rights.
+The VMO access rights are determined based on the usages which the
+client specified when allocating the buffer collection.  For example,
+a client which expressed a read-only usage will receive VMOs without
+write rights.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vmo_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's
-size in bytes, and leave sufficient room for
-BufferMemorySettings.size_bytes before the end of the VMO.</p>
+            <td><p>The size of each VMO provided.
+This property is only present when the buffers are backed by VMOs.</p>
 </td>
-            <td>No default</td>
+            <td>0</td>
         </tr>
 </table>
 
@@ -1428,63 +1398,28 @@ parameter to BufferCollectionToken.Duplicate() calls.</p>
         </tr>
 </table>
 
-### SingleBufferInfo {#SingleBufferInfo}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#184)*
+### BufferFormat {#BufferFormat}
+*Defined in [fuchsia.sysmem/formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/formats_deprecated.fidl#9)*
 
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='#VmoBuffer'>VmoBuffer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SingleBufferSettings {#SingleBufferSettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#194)*
-
-<p>After the initial buffer allocation, it's allowed to close old buffers and
-allocate new buffers.  When a new buffer is allocated its settings can
-differ from the rest of the buffers in the collection, and the single
-buffer's settings are delivered via OnSingleBufferAllocated() using this
-struct:</p>
+<p>Describes how the contents of buffers are represented.
+Buffers of each type are described by their own tables.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>buffer_settings</code></td>
+            <td><code>tag</code></td>
             <td>
-                <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
+                <code>uint32</code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>has_image_format_constraints</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Buffers holding data that is not uncompressed image data will not have
-this field set.  Buffers holding data that is uncompressed image data
-<em>may</em> have this field set.</p>
-<p>At least for now, changing the PixelFormat requires re-allocating
-buffers.</p>
+            <td><p>Since this struct used to be a single member union, we kept the tag
+to avoid any wire format changes. The tag must be set to <code>0</code>,
+no other value is correct.</p>
 </td>
-            <td>No default</td>
+            <td>0</td>
         </tr><tr>
-            <td><code>image_format_constraints</code></td>
+            <td><code>image</code></td>
             <td>
-                <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
+                <code><a class='link' href='#ImageFormat'>ImageFormat</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1617,6 +1552,147 @@ memory is allocated on should leave this field 0.</p>
             <td><p>The specific heap from which buffers are allocated.
 See above in this file for heap identifier values.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BufferUsage {#BufferUsage}
+*Defined in [fuchsia.sysmem/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>none</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>cpu</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vulkan</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>display</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>video</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ColorSpace {#ColorSpace}
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#99)*
+
+<p>Describes how the pixels within an image are meant to be presented.
+Simple color spaces need only a type.
+Parametric color spaces may require additional properties.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FormatModifier {#FormatModifier}
+*Defined in [fuchsia.sysmem/format_modifier.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The upper 8 bits are a vendor code as allocated in FormatModifierVendor
+enum.  The lower 56 bits are vendor-defined.</p>
+<p>This field and the values that go in this field are defined this way for
+compatibility reasons.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ImageFormat {#ImageFormat}
+*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#9)*
+
+<p>Describes how an image is represented.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Row width in pixels.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of rows.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>layers</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of layers within a multi-layered image.
+Defaults to 1 if not specified.</p>
+</td>
+            <td>1</td>
+        </tr><tr>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
+            </td>
+            <td><p>Pixel format.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>color_space</code></td>
+            <td>
+                <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
+            </td>
+            <td><p>Color space.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>planes</code></td>
+            <td>
+                <code>[4]</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -1976,166 +2052,6 @@ consumer may determine the actual pixel_aspect_ratio by OOB means.</p>
         </tr>
 </table>
 
-### FormatModifier {#FormatModifier}
-*Defined in [fuchsia.sysmem/format_modifier.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The upper 8 bits are a vendor code as allocated in FormatModifierVendor
-enum.  The lower 56 bits are vendor-defined.</p>
-<p>This field and the values that go in this field are defined this way for
-compatibility reasons.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BufferFormat {#BufferFormat}
-*Defined in [fuchsia.sysmem/formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/formats_deprecated.fidl#9)*
-
-<p>Describes how the contents of buffers are represented.
-Buffers of each type are described by their own tables.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>tag</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Since this struct used to be a single member union, we kept the tag
-to avoid any wire format changes. The tag must be set to <code>0</code>,
-no other value is correct.</p>
-</td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>image</code></td>
-            <td>
-                <code><a class='link' href='#ImageFormat'>ImageFormat</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PixelFormat {#PixelFormat}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#11)*
-
-<p>Describes how the pixels within an image are represented.
-Simple formats need only a type.
-Parametric pixel formats may require additional properties.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>has_format_modifier</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>This bool effectively makes format_modifier optional, to satisfy
-'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>format_modifier</code></td>
-            <td>
-                <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ColorSpace {#ColorSpace}
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#99)*
-
-<p>Describes how the pixels within an image are meant to be presented.
-Simple color spaces need only a type.
-Parametric color spaces may require additional properties.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ColorSpaceType'>ColorSpaceType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ImageFormat {#ImageFormat}
-*Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#9)*
-
-<p>Describes how an image is represented.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Row width in pixels.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of rows.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>layers</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of layers within a multi-layered image.
-Defaults to 1 if not specified.</p>
-</td>
-            <td>1</td>
-        </tr><tr>
-            <td><code>pixel_format</code></td>
-            <td>
-                <code><a class='link' href='#PixelFormat'>PixelFormat</a></code>
-            </td>
-            <td><p>Pixel format.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>color_space</code></td>
-            <td>
-                <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
-            </td>
-            <td><p>Color space.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>planes</code></td>
-            <td>
-                <code>[4]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ImagePlane {#ImagePlane}
 *Defined in [fuchsia.sysmem/image_formats_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats_deprecated.fidl#29)*
 
@@ -2213,31 +2129,6 @@ Defaults to 1 if not specified.</p>
         </tr>
 </table>
 
-### SecureMem_GetPhysicalSecureHeaps_Response {#SecureMem_GetPhysicalSecureHeaps_Response}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#49)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>heaps</code></td>
-            <td>
-                <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SecureMem_SetPhysicalSecureHeaps_Response {#SecureMem_SetPhysicalSecureHeaps_Response}
-*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#85)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### PhysicalSecureHeap {#PhysicalSecureHeap}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#88)*
 
@@ -2296,46 +2187,155 @@ Defaults to 1 if not specified.</p>
         </tr>
 </table>
 
-### BufferUsage {#BufferUsage}
-*Defined in [fuchsia.sysmem/usages.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#9)*
+### PixelFormat {#PixelFormat}
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#11)*
+
+<p>Describes how the pixels within an image are represented.
+Simple formats need only a type.
+Parametric pixel formats may require additional properties.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#PixelFormatType'>PixelFormatType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>has_format_modifier</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>This bool effectively makes format_modifier optional, to satisfy
+'ForDeprecatedCBindings', to satisify &quot;FIDL Simple C Bindings&quot;.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>format_modifier</code></td>
+            <td>
+                <code><a class='link' href='#FormatModifier'>FormatModifier</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SecureMem_GetPhysicalSecureHeaps_Response {#SecureMem_GetPhysicalSecureHeaps_Response}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#49)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>none</code></td>
+            <td><code>heaps</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#PhysicalSecureHeaps'>PhysicalSecureHeaps</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SecureMem_SetPhysicalSecureHeaps_Response {#SecureMem_SetPhysicalSecureHeaps_Response}
+*Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#85)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SingleBufferInfo {#SingleBufferInfo}
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#184)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>cpu</code></td>
+            <td><code>buffer</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#VmoBuffer'>VmoBuffer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SingleBufferSettings {#SingleBufferSettings}
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#194)*
+
+<p>After the initial buffer allocation, it's allowed to close old buffers and
+allocate new buffers.  When a new buffer is allocated its settings can
+differ from the rest of the buffers in the collection, and the single
+buffer's settings are delivered via OnSingleBufferAllocated() using this
+struct:</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>buffer_settings</code></td>
+            <td>
+                <code><a class='link' href='#BufferMemorySettings'>BufferMemorySettings</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>vulkan</code></td>
+            <td><code>has_image_format_constraints</code></td>
             <td>
-                <code>uint32</code>
+                <code>bool</code>
+            </td>
+            <td><p>Buffers holding data that is not uncompressed image data will not have
+this field set.  Buffers holding data that is uncompressed image data
+<em>may</em> have this field set.</p>
+<p>At least for now, changing the PixelFormat requires re-allocating
+buffers.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>image_format_constraints</code></td>
+            <td>
+                <code><a class='link' href='#ImageFormatConstraints'>ImageFormatConstraints</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>display</code></td>
+        </tr>
+</table>
+
+### VmoBuffer {#VmoBuffer}
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#144)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>vmo</code></td>
             <td>
-                <code>uint32</code>
+                <code>handle&lt;vmo&gt;?</code>
             </td>
-            <td></td>
+            <td><p>The same VMO can be used by more than one CodecBuffer (only of the same
+buffer_lifetime_ordinal), but each vmo handle must be a separate handle.</p>
+<p>The vmo field can be 0 if this is a VmoBuffer in BufferCollectionInfo_2
+that's at or beyond BufferCollectionInfo_2.buffer_count.</p>
+</td>
             <td>No default</td>
         </tr><tr>
-            <td><code>video</code></td>
+            <td><code>vmo_usable_start</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's
+size in bytes, and leave sufficient room for
+BufferMemorySettings.size_bytes before the end of the VMO.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -2343,6 +2343,112 @@ Defaults to 1 if not specified.</p>
 
 
 ## **ENUMS**
+
+### CoherencyDomain {#CoherencyDomain}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#259)*
+
+<p>Inaccessible is only for cases where there is no CPU-based access to the
+buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
+Ram even if the secure_required buffer can only be accessed by the CPU when
+the CPU is running in secure mode (or similar).  In contrast, device-local
+memory that isn't reachable from the CPU is CoherencyDomain Inaccessible,
+even if it's possible to cause a device (physical or virtual) to copy the
+data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>CPU</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RAM</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INACCESSIBLE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### ColorSpaceType {#ColorSpaceType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#129)*
+
+<p>This list has a separate entry for each variant of a color space standard.</p>
+<p>For this reason, should we ever add support for the RGB variant of 709, for
+example, we'd add a separate entry to this list for that variant.  Similarly
+for the RGB variants of 2020 or 2100.  Similarly for the YcCbcCrc variant of
+2020.  Similarly for the ICtCp variant of 2100.</p>
+<p>A given ColorSpaceType may permit usage with a PixelFormatType(s) that
+provides a bits-per-sample that's compatible with the ColorSpaceType's
+official spec.  Not all spec-valid combinations are necessarily supported.
+See ImageFormatIsSupportedColorSpaceForPixelFormat() for the best-case degree
+of support, but a &quot;true&quot; from that function doesn't guarantee that any given
+combination of participants will all support the desired combination of
+ColorSpaceType and PixelFormatType.</p>
+<p>The sysmem service helps find a mutually supported combination and allocate
+suitable buffers.</p>
+<p>A ColorSpaceType's spec is not implicitly extended to support
+outside-the-standard bits-per-sample (R, G, B, or Y sample).  For example,
+for 2020 and 2100, 8 bits-per-Y-sample is not supported (by sysmem), because
+8 bits-per-Y-sample is not in the spec for 2020 or 2100.  A sysmem
+participant that attempts to advertise support for a PixelFormat + ColorSpace
+that's non-standard will cause sysmem to reject the combo and fail to
+allocate (intentionally, to strongly discourage specifying
+insufficiently-defined combos).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID</code></td>
+            <td><code>0</code></td>
+            <td><p>Not a valid color space type.</p>
+</td>
+        </tr><tr>
+            <td><code>SRGB</code></td>
+            <td><code>1</code></td>
+            <td><p>sRGB</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_NTSC</code></td>
+            <td><code>2</code></td>
+            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_NTSC_FULL_RANGE</code></td>
+            <td><code>3</code></td>
+            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_PAL</code></td>
+            <td><code>4</code></td>
+            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
+</td>
+        </tr><tr>
+            <td><code>REC601_PAL_FULL_RANGE</code></td>
+            <td><code>5</code></td>
+            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
+</td>
+        </tr><tr>
+            <td><code>REC709</code></td>
+            <td><code>6</code></td>
+            <td><p>709 YCbCr (not RGB)</p>
+</td>
+        </tr><tr>
+            <td><code>REC2020</code></td>
+            <td><code>7</code></td>
+            <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
+</td>
+        </tr><tr>
+            <td><code>REC2100</code></td>
+            <td><code>8</code></td>
+            <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
+</td>
+        </tr></table>
 
 ### HeapType {#HeapType}
 Type: <code>uint64</code>
@@ -2374,35 +2480,6 @@ and should not be set.</p>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
 </td>
-        </tr></table>
-
-### CoherencyDomain {#CoherencyDomain}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#259)*
-
-<p>Inaccessible is only for cases where there is no CPU-based access to the
-buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
-Ram even if the secure_required buffer can only be accessed by the CPU when
-the CPU is running in secure mode (or similar).  In contrast, device-local
-memory that isn't reachable from the CPU is CoherencyDomain Inaccessible,
-even if it's possible to cause a device (physical or virtual) to copy the
-data from the Inaccessible buffers to buffers that are visible to the CPU.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CPU</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>RAM</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INACCESSIBLE</code></td>
-            <td><code>2</code></td>
-            <td></td>
         </tr></table>
 
 ### PixelFormatType {#PixelFormatType}
@@ -2508,83 +2585,6 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
 </td>
         </tr></table>
 
-### ColorSpaceType {#ColorSpaceType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.sysmem/image_formats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/image_formats.fidl#129)*
-
-<p>This list has a separate entry for each variant of a color space standard.</p>
-<p>For this reason, should we ever add support for the RGB variant of 709, for
-example, we'd add a separate entry to this list for that variant.  Similarly
-for the RGB variants of 2020 or 2100.  Similarly for the YcCbcCrc variant of
-2020.  Similarly for the ICtCp variant of 2100.</p>
-<p>A given ColorSpaceType may permit usage with a PixelFormatType(s) that
-provides a bits-per-sample that's compatible with the ColorSpaceType's
-official spec.  Not all spec-valid combinations are necessarily supported.
-See ImageFormatIsSupportedColorSpaceForPixelFormat() for the best-case degree
-of support, but a &quot;true&quot; from that function doesn't guarantee that any given
-combination of participants will all support the desired combination of
-ColorSpaceType and PixelFormatType.</p>
-<p>The sysmem service helps find a mutually supported combination and allocate
-suitable buffers.</p>
-<p>A ColorSpaceType's spec is not implicitly extended to support
-outside-the-standard bits-per-sample (R, G, B, or Y sample).  For example,
-for 2020 and 2100, 8 bits-per-Y-sample is not supported (by sysmem), because
-8 bits-per-Y-sample is not in the spec for 2020 or 2100.  A sysmem
-participant that attempts to advertise support for a PixelFormat + ColorSpace
-that's non-standard will cause sysmem to reject the combo and fail to
-allocate (intentionally, to strongly discourage specifying
-insufficiently-defined combos).</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INVALID</code></td>
-            <td><code>0</code></td>
-            <td><p>Not a valid color space type.</p>
-</td>
-        </tr><tr>
-            <td><code>SRGB</code></td>
-            <td><code>1</code></td>
-            <td><p>sRGB</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_NTSC</code></td>
-            <td><code>2</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, narrow</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_NTSC_FULL_RANGE</code></td>
-            <td><code>3</code></td>
-            <td><p>601 NTSC (&quot;525 line&quot;) YCbCr primaries, wide</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_PAL</code></td>
-            <td><code>4</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, narrow</p>
-</td>
-        </tr><tr>
-            <td><code>REC601_PAL_FULL_RANGE</code></td>
-            <td><code>5</code></td>
-            <td><p>601 PAL (&quot;625 line&quot;) YCbCr primaries, wide</p>
-</td>
-        </tr><tr>
-            <td><code>REC709</code></td>
-            <td><code>6</code></td>
-            <td><p>709 YCbCr (not RGB)</p>
-</td>
-        </tr><tr>
-            <td><code>REC2020</code></td>
-            <td><code>7</code></td>
-            <td><p>2020 YCbCr (not RGB, not YcCbcCrc)</p>
-</td>
-        </tr><tr>
-            <td><code>REC2100</code></td>
-            <td><code>8</code></td>
-            <td><p>2100 YCbCr (not RGB, not ICtCp)</p>
-</td>
-        </tr></table>
-
 
 
 
@@ -2636,242 +2636,10 @@ insufficiently-defined combos).</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#9">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#10">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#11">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#12">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#16">FORMAT_MODIFIER_NONE</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_NONE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#18">FORMAT_MODIFIER_VENDOR_NONE</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
-            <td>
-                    <code>72057594037927936</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_AMD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_AMD</a></td>
-            <td>
-                    <code>144115188075855872</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
-            <td>
-                    <code>216172782113783808</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
-            <td>
-                    <code>288230376151711744</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
-            <td>
-                    <code>360287970189639680</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#24">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
-            <td>
-                    <code>432345564227567616</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#25">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
-            <td>
-                    <code>504403158265495552</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VENDOR_ARM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#26">FORMAT_MODIFIER_VENDOR_ARM</a></td>
-            <td>
-                    <code>576460752303423488</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#28">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
-            <td>
-                    <code>72057594037927935</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INVALID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#30">FORMAT_MODIFIER_INVALID</a></td>
-            <td>
-                    <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_LINEAR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#32">FORMAT_MODIFIER_LINEAR</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#39">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
-            <td>
-                    <code>72057594037927937</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#40">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
-            <td>
-                    <code>72057594037927938</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#41">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
-            <td>
-                    <code>72057594037927939</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#64">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
-            <td>
-                    <code>2048</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
-            <td>
-                    <code>4096</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FORMAT_MODIFIER_ARM_AFBC_16X16">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#70">FORMAT_MODIFIER_ARM_AFBC_16X16</a></td>
             <td>
                     <code>576460752303423489</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
-            <td>
-                    <code>576460752303423490</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
-            <td>
-                    <code>576460752303427584</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
-            <td>
-                    <code>576460752303427585</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
-            <td>
-                    <code>576460752303427586</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
@@ -2892,18 +2660,242 @@ insufficiently-defined combos).</p>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_HEAPS_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#101">MAX_HEAPS_COUNT</a></td>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_16X16_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#74">FORMAT_MODIFIER_ARM_AFBC_16X16_TE</a></td>
+            <td>
+                    <code>576460752303427585</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#71">FORMAT_MODIFIER_ARM_AFBC_32X8</a></td>
+            <td>
+                    <code>576460752303423490</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_AFBC_32X8_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#75">FORMAT_MODIFIER_ARM_AFBC_32X8_TE</a></td>
+            <td>
+                    <code>576460752303427586</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_BCH_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#64">FORMAT_MODIFIER_ARM_BCH_BIT</a></td>
+            <td>
+                    <code>2048</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_LINEAR_TE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#73">FORMAT_MODIFIER_ARM_LINEAR_TE</a></td>
+            <td>
+                    <code>576460752303427584</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPARSE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#62">FORMAT_MODIFIER_ARM_SPARSE_BIT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#60">FORMAT_MODIFIER_ARM_SPLIT_BLOCK_BIT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_TE_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#66">FORMAT_MODIFIER_ARM_TE_BIT</a></td>
+            <td>
+                    <code>4096</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_ARM_YUV_BIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#58">FORMAT_MODIFIER_ARM_YUV_BIT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INTEL_I915_X_TILED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#39">FORMAT_MODIFIER_INTEL_I915_X_TILED</a></td>
+            <td>
+                    <code>72057594037927937</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INTEL_I915_YF_TILED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#41">FORMAT_MODIFIER_INTEL_I915_YF_TILED</a></td>
+            <td>
+                    <code>72057594037927939</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INTEL_I915_Y_TILED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#40">FORMAT_MODIFIER_INTEL_I915_Y_TILED</a></td>
+            <td>
+                    <code>72057594037927938</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_INVALID">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#30">FORMAT_MODIFIER_INVALID</a></td>
+            <td>
+                    <code><a class='link' href='#FORMAT_MODIFIER_VALUE_RESERVED'>FORMAT_MODIFIER_VALUE_RESERVED</a></code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_LINEAR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#32">FORMAT_MODIFIER_LINEAR</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_NONE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#16">FORMAT_MODIFIER_NONE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VALUE_RESERVED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#28">FORMAT_MODIFIER_VALUE_RESERVED</a></td>
+            <td>
+                    <code>72057594037927935</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_AMD">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#20">FORMAT_MODIFIER_VENDOR_AMD</a></td>
+            <td>
+                    <code>144115188075855872</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_ARM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#26">FORMAT_MODIFIER_VENDOR_ARM</a></td>
+            <td>
+                    <code>576460752303423488</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_BROADCOM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#25">FORMAT_MODIFIER_VENDOR_BROADCOM</a></td>
+            <td>
+                    <code>504403158265495552</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_INTEL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#19">FORMAT_MODIFIER_VENDOR_INTEL</a></td>
+            <td>
+                    <code>72057594037927936</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_NONE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#18">FORMAT_MODIFIER_VENDOR_NONE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_NVIDIA">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#21">FORMAT_MODIFIER_VENDOR_NVIDIA</a></td>
+            <td>
+                    <code>216172782113783808</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_QCOM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#23">FORMAT_MODIFIER_VENDOR_QCOM</a></td>
+            <td>
+                    <code>360287970189639680</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_SAMSUNG">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#22">FORMAT_MODIFIER_VENDOR_SAMSUNG</a></td>
+            <td>
+                    <code>288230376151711744</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="FORMAT_MODIFIER_VENDOR_VIVANTE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/format_modifier.fidl#24">FORMAT_MODIFIER_VENDOR_VIVANTE</a></td>
+            <td>
+                    <code>432345564227567616</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#9">MAX_COUNT_BUFFER_COLLECTION_CONSTRAINTS_IMAGE_FORMAT_CONSTRAINTS</a></td>
             <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="noneUsage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#21">noneUsage</a></td>
+    <tr id="MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#12">MAX_COUNT_BUFFER_COLLECTION_INFO_BUFFERS</a></td>
             <td>
-                    <code>1</code>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#10">MAX_COUNT_BUFFER_MEMORY_CONSTRAINTS_HEAP_PERMITTED</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#11">MAX_COUNT_IMAGE_FORMAT_CONSTRAINTS_COLOR_SPACES</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_HEAPS_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#101">MAX_HEAPS_COUNT</a></td>
+            <td>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -2940,66 +2932,10 @@ insufficiently-defined combos).</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="vulkanUsageTransferSrc">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#32">vulkanUsageTransferSrc</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageTransferDst">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#33">vulkanUsageTransferDst</a></td>
+    <tr id="displayUsageCursor">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#43">displayUsageCursor</a></td>
             <td>
                     <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageSampled">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#34">vulkanUsageSampled</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageStorage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#35">vulkanUsageStorage</a></td>
-            <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageColorAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#36">vulkanUsageColorAttachment</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageStencilAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#37">vulkanUsageStencilAttachment</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageTransientAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#38">vulkanUsageTransientAttachment</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="vulkanUsageInputAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#39">vulkanUsageInputAttachment</a></td>
-            <td>
-                    <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -3012,34 +2948,10 @@ insufficiently-defined combos).</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="displayUsageCursor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#43">displayUsageCursor</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="videoUsageHwDecoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#47">videoUsageHwDecoder</a></td>
+    <tr id="noneUsage">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#21">noneUsage</a></td>
             <td>
                     <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="videoUsageHwEncoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#48">videoUsageHwEncoder</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="videoUsageHwProtected">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#51">videoUsageHwProtected</a></td>
-            <td>
-                    <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -3060,10 +2972,98 @@ insufficiently-defined combos).</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="videoUsageHwDecoder">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#47">videoUsageHwDecoder</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="videoUsageHwDecoderInternal">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#69">videoUsageHwDecoderInternal</a></td>
             <td>
                     <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="videoUsageHwEncoder">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#48">videoUsageHwEncoder</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="videoUsageHwProtected">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#51">videoUsageHwProtected</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageColorAttachment">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#36">vulkanUsageColorAttachment</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageInputAttachment">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#39">vulkanUsageInputAttachment</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageSampled">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#34">vulkanUsageSampled</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageStencilAttachment">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#37">vulkanUsageStencilAttachment</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageStorage">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#35">vulkanUsageStorage</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageTransferDst">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#33">vulkanUsageTransferDst</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageTransferSrc">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#32">vulkanUsageTransferSrc</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vulkanUsageTransientAttachment">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#38">vulkanUsageTransientAttachment</a></td>
+            <td>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

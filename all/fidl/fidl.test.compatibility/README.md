@@ -9,109 +9,6 @@
 *Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#545)*
 
 
-### EchoStruct {#EchoStruct}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
-            </td>
-        </tr><tr>
-            <td><code>forward_to_server</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
-            </td>
-        </tr></table>
-
-### EchoStructWithError {#EchoStructWithError}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
-            </td>
-        </tr><tr>
-            <td><code>result_err</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-        </tr><tr>
-            <td><code>forward_to_server</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>result_variant</code></td>
-            <td>
-                <code><a class='link' href='#RespondWith'>RespondWith</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Echo_EchoStructWithError_Result'>Echo_EchoStructWithError_Result</a></code>
-            </td>
-        </tr></table>
-
-### EchoStructNoRetVal {#EchoStructNoRetVal}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
-            </td>
-        </tr><tr>
-            <td><code>forward_to_server</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
-### EchoEvent {#EchoEvent}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
-            </td>
-        </tr></table>
-
 ### EchoArrays {#EchoArrays}
 
 
@@ -180,7 +77,22 @@
             </td>
         </tr></table>
 
-### EchoVectors {#EchoVectors}
+### EchoEvent {#EchoEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Struct'>Struct</a></code>
+            </td>
+        </tr></table>
+
+### EchoStruct {#EchoStruct}
 
 
 #### Request
@@ -189,7 +101,7 @@
     <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+                <code><a class='link' href='#Struct'>Struct</a></code>
             </td>
         </tr><tr>
             <td><code>forward_to_server</code></td>
@@ -205,11 +117,11 @@
     <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+                <code><a class='link' href='#Struct'>Struct</a></code>
             </td>
         </tr></table>
 
-### EchoVectorsWithError {#EchoVectorsWithError}
+### EchoStructNoRetVal {#EchoStructNoRetVal}
 
 
 #### Request
@@ -218,7 +130,27 @@
     <tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+                <code><a class='link' href='#Struct'>Struct</a></code>
+            </td>
+        </tr><tr>
+            <td><code>forward_to_server</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### EchoStructWithError {#EchoStructWithError}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Struct'>Struct</a></code>
             </td>
         </tr><tr>
             <td><code>result_err</code></td>
@@ -244,7 +176,7 @@
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Echo_EchoVectorsWithError_Result'>Echo_EchoVectorsWithError_Result</a></code>
+                <code><a class='link' href='#Echo_EchoStructWithError_Result'>Echo_EchoStructWithError_Result</a></code>
             </td>
         </tr></table>
 
@@ -313,6 +245,74 @@
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Echo_EchoTableWithError_Result'>Echo_EchoTableWithError_Result</a></code>
+            </td>
+        </tr></table>
+
+### EchoVectors {#EchoVectors}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+            </td>
+        </tr><tr>
+            <td><code>forward_to_server</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+            </td>
+        </tr></table>
+
+### EchoVectorsWithError {#EchoVectorsWithError}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+            </td>
+        </tr><tr>
+            <td><code>result_err</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+        </tr><tr>
+            <td><code>forward_to_server</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>result_variant</code></td>
+            <td>
+                <code><a class='link' href='#RespondWith'>RespondWith</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoVectorsWithError_Result'>Echo_EchoVectorsWithError_Result</a></code>
             </td>
         </tr></table>
 
@@ -388,16 +388,191 @@
 
 ## **STRUCTS**
 
-### Echo_EchoStructWithError_Response {#Echo_EchoStructWithError_Response}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#555)*
+### ArraysStruct {#ArraysStruct}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#430)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
+            <td><code>bools</code></td>
             <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
+                <code>bool[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int8s</code></td>
+            <td>
+                <code>int8[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int16s</code></td>
+            <td>
+                <code>int16[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int32s</code></td>
+            <td>
+                <code>int32[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int64s</code></td>
+            <td>
+                <code>int64[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint8s</code></td>
+            <td>
+                <code>uint8[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint16s</code></td>
+            <td>
+                <code>uint16[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint32s</code></td>
+            <td>
+                <code>uint32[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint64s</code></td>
+            <td>
+                <code>uint64[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>float32s</code></td>
+            <td>
+                <code>float32[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>float64s</code></td>
+            <td>
+                <code>float64[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>enums</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bits</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>handle[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_handles</code></td>
+            <td>
+                <code>handle[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>strings</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_strings</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>structs</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_structs</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>unions</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_unions</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>arrays</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vectors</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_vectors</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>tables</code></td>
+            <td>
+                <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>xunions</code></td>
+            <td>
+                <code>[3]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -420,8 +595,8 @@
         </tr>
 </table>
 
-### Echo_EchoVectorsWithError_Response {#Echo_EchoVectorsWithError_Response}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#569)*
+### Echo_EchoStructWithError_Response {#Echo_EchoStructWithError_Response}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#555)*
 
 
 
@@ -429,7 +604,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+                <code><a class='link' href='#Struct'>Struct</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -452,6 +627,22 @@
         </tr>
 </table>
 
+### Echo_EchoVectorsWithError_Response {#Echo_EchoVectorsWithError_Response}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#569)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#VectorsStruct'>VectorsStruct</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Echo_EchoXunionsWithError_Response {#Echo_EchoXunionsWithError_Response}
 *Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#579)*
 
@@ -468,214 +659,385 @@
         </tr>
 </table>
 
-### this_is_a_struct {#this_is_a_struct}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#7)*
+### Struct {#Struct}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#400)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
+            <td><code>primitive_types</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#primitive_types'>primitive_types</a></code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr>
-</table>
-
-### this_is_an_empty_struct {#this_is_an_empty_struct}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#11)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### primitive_types {#primitive_types}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#28)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+        </tr><tr>
+            <td><code>default_values</code></td>
+            <td>
+                <code><a class='link' href='#default_values'>default_values</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>arrays</code></td>
+            <td>
+                <code><a class='link' href='#arrays'>arrays</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>arrays_2d</code></td>
+            <td>
+                <code><a class='link' href='#arrays_2d'>arrays_2d</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vectors</code></td>
+            <td>
+                <code><a class='link' href='#vectors'>vectors</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code><a class='link' href='#handles'>handles</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>strings</code></td>
+            <td>
+                <code><a class='link' href='#strings'>strings</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>default_enum</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i8_enum</code></td>
+            <td>
+                <code><a class='link' href='#i8_enum'>i8_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i16_enum</code></td>
+            <td>
+                <code><a class='link' href='#i16_enum'>i16_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i32_enum</code></td>
+            <td>
+                <code><a class='link' href='#i32_enum'>i32_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i64_enum</code></td>
+            <td>
+                <code><a class='link' href='#i64_enum'>i64_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u8_enum</code></td>
+            <td>
+                <code><a class='link' href='#u8_enum'>u8_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u16_enum</code></td>
+            <td>
+                <code><a class='link' href='#u16_enum'>u16_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u32_enum</code></td>
+            <td>
+                <code><a class='link' href='#u32_enum'>u32_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u64_enum</code></td>
+            <td>
+                <code><a class='link' href='#u64_enum'>u64_enum</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>default_bits</code></td>
+            <td>
+                <code><a class='link' href='#default_bits'>default_bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u8_bits</code></td>
+            <td>
+                <code><a class='link' href='#u8_bits'>u8_bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u16_bits</code></td>
+            <td>
+                <code><a class='link' href='#u16_bits'>u16_bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u32_bits</code></td>
+            <td>
+                <code><a class='link' href='#u32_bits'>u32_bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u64_bits</code></td>
+            <td>
+                <code><a class='link' href='#u64_bits'>u64_bits</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>structs</code></td>
+            <td>
+                <code><a class='link' href='#structs'>structs</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>unions</code></td>
+            <td>
+                <code><a class='link' href='#unions'>unions</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>table</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_table'>this_is_a_table</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>xunion</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_xunion'>this_is_a_xunion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>b</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>i8</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i16</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i32</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i64</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u8</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u16</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u32</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u64</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>f32</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>f64</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
         </tr>
 </table>
 
-### default_values {#default_values}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#42)*
+### VectorsStruct {#VectorsStruct}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#460)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>b1</code></td>
+            <td><code>bools</code></td>
             <td>
-                <code>bool</code>
+                <code>vector&lt;bool&gt;[3]</code>
             </td>
             <td></td>
-            <td>true</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>b2</code></td>
+            <td><code>int8s</code></td>
             <td>
-                <code>bool</code>
+                <code>vector&lt;int8&gt;[3]</code>
             </td>
             <td></td>
-            <td>false</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>i8</code></td>
+            <td><code>int16s</code></td>
             <td>
-                <code>int8</code>
+                <code>vector&lt;int16&gt;[3]</code>
             </td>
             <td></td>
-            <td>-23</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>i16</code></td>
+            <td><code>int32s</code></td>
             <td>
-                <code>int16</code>
+                <code>vector&lt;int32&gt;[3]</code>
             </td>
             <td></td>
-            <td>34</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>i32</code></td>
+            <td><code>int64s</code></td>
             <td>
-                <code>int32</code>
+                <code>vector&lt;int64&gt;[3]</code>
             </td>
             <td></td>
-            <td>-34595</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>i64</code></td>
+            <td><code>uint8s</code></td>
             <td>
-                <code>int64</code>
+                <code>vector&lt;uint8&gt;[3]</code>
             </td>
             <td></td>
-            <td>3948038</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>u8</code></td>
+            <td><code>uint16s</code></td>
             <td>
-                <code>uint8</code>
+                <code>vector&lt;uint16&gt;[3]</code>
             </td>
             <td></td>
-            <td>0</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>u16</code></td>
+            <td><code>uint32s</code></td>
             <td>
-                <code>uint16</code>
+                <code>vector&lt;uint32&gt;[3]</code>
             </td>
             <td></td>
-            <td>348</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>u32</code></td>
+            <td><code>uint64s</code></td>
             <td>
-                <code>uint32</code>
+                <code>vector&lt;uint64&gt;[3]</code>
             </td>
             <td></td>
-            <td>9038</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>u64</code></td>
+            <td><code>float32s</code></td>
             <td>
-                <code>uint64</code>
+                <code>vector&lt;float32&gt;[3]</code>
             </td>
             <td></td>
-            <td>19835</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>f32</code></td>
+            <td><code>float64s</code></td>
             <td>
-                <code>float32</code>
+                <code>vector&lt;float64&gt;[3]</code>
             </td>
             <td></td>
-            <td>1.3</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>f64</code></td>
+            <td><code>enums</code></td>
             <td>
-                <code>float64</code>
+                <code>vector&lt;<a class='link' href='#default_enum'>default_enum</a>&gt;[3]</code>
             </td>
             <td></td>
-            <td>5.4e-06</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>s</code></td>
+            <td><code>bits</code></td>
             <td>
-                <code>string</code>
+                <code>vector&lt;<a class='link' href='#default_bits'>default_bits</a>&gt;[3]</code>
             </td>
             <td></td>
-            <td>hello</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>strings</code></td>
+            <td>
+                <code>vector&lt;string&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_strings</code></td>
+            <td>
+                <code>vector&lt;string&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>structs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#this_is_a_struct'>this_is_a_struct</a>&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_structs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#this_is_a_struct'>this_is_a_struct</a>&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>unions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#this_is_a_union'>this_is_a_union</a>&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_unions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#this_is_a_union'>this_is_a_union</a>&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>arrays</code></td>
+            <td>
+                <code>vector&lt;array&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vectors</code></td>
+            <td>
+                <code>vector&lt;vector&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_vectors</code></td>
+            <td>
+                <code>vector&lt;vector&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>tables</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#this_is_a_table'>this_is_a_table</a>&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>xunions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#this_is_a_xunion'>this_is_a_xunion</a>&gt;[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
         </tr>
 </table>
 
@@ -943,6 +1305,519 @@
             <td><code>handle_handle</code></td>
             <td>
                 <code>[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### default_values {#default_values}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b1</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>true</td>
+        </tr><tr>
+            <td><code>b2</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>false</td>
+        </tr><tr>
+            <td><code>i8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>-23</td>
+        </tr><tr>
+            <td><code>i16</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>34</td>
+        </tr><tr>
+            <td><code>i32</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>-34595</td>
+        </tr><tr>
+            <td><code>i64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>3948038</td>
+        </tr><tr>
+            <td><code>u8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>u16</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>348</td>
+        </tr><tr>
+            <td><code>u32</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>9038</td>
+        </tr><tr>
+            <td><code>u64</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>19835</td>
+        </tr><tr>
+            <td><code>f32</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>1.3</td>
+        </tr><tr>
+            <td><code>f64</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>5.4e-06</td>
+        </tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>hello</td>
+        </tr>
+</table>
+
+### handles {#handles}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#234)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>handle_handle</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>process_handle</code></td>
+            <td>
+                <code>handle&lt;process&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>thread_handle</code></td>
+            <td>
+                <code>handle&lt;thread&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vmo_handle</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>event_handle</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>port_handle</code></td>
+            <td>
+                <code>handle&lt;port&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>socket_handle</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>eventpair_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>job_handle</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vmar_handle</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>fifo_handle</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>timer_handle</code></td>
+            <td>
+                <code>handle&lt;timer&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_handle_handle</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_process_handle</code></td>
+            <td>
+                <code>handle&lt;process&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_thread_handle</code></td>
+            <td>
+                <code>handle&lt;thread&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_vmo_handle</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_channel_handle</code></td>
+            <td>
+                <code>handle&lt;channel&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_event_handle</code></td>
+            <td>
+                <code>handle&lt;event&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_port_handle</code></td>
+            <td>
+                <code>handle&lt;port&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_interrupt_handle</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_log_handle</code></td>
+            <td>
+                <code>handle&lt;debuglog&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_socket_handle</code></td>
+            <td>
+                <code>handle&lt;socket&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_eventpair_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_job_handle</code></td>
+            <td>
+                <code>handle&lt;job&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_vmar_handle</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_fifo_handle</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_timer_handle</code></td>
+            <td>
+                <code>handle&lt;timer&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### primitive_types {#primitive_types}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i16</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i32</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u16</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u32</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u64</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>f32</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>f64</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### strings {#strings}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#267)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_s</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size_0_s</code></td>
+            <td>
+                <code>string[2]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size_1_s</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_size_0_s</code></td>
+            <td>
+                <code>string[2]?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_size_1_s</code></td>
+            <td>
+                <code>string[32]?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### structs {#structs}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#388)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_s</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>es</code></td>
+            <td>
+                <code><a class='link' href='#this_is_an_empty_struct'>this_is_an_empty_struct</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### this_is_a_struct {#this_is_a_struct}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### this_is_an_empty_struct {#this_is_an_empty_struct}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#11)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### unions {#unions}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#394)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_u</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1798,884 +2673,27 @@
         </tr>
 </table>
 
-### handles {#handles}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#234)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>handle_handle</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>process_handle</code></td>
-            <td>
-                <code>handle&lt;process&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>thread_handle</code></td>
-            <td>
-                <code>handle&lt;thread&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vmo_handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>event_handle</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>port_handle</code></td>
-            <td>
-                <code>handle&lt;port&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>socket_handle</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>eventpair_handle</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>job_handle</code></td>
-            <td>
-                <code>handle&lt;job&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vmar_handle</code></td>
-            <td>
-                <code>handle&lt;vmar&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>fifo_handle</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>timer_handle</code></td>
-            <td>
-                <code>handle&lt;timer&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_handle_handle</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_process_handle</code></td>
-            <td>
-                <code>handle&lt;process&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_thread_handle</code></td>
-            <td>
-                <code>handle&lt;thread&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_vmo_handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_channel_handle</code></td>
-            <td>
-                <code>handle&lt;channel&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_event_handle</code></td>
-            <td>
-                <code>handle&lt;event&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_port_handle</code></td>
-            <td>
-                <code>handle&lt;port&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_interrupt_handle</code></td>
-            <td>
-                <code>handle&lt;interrupt&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_log_handle</code></td>
-            <td>
-                <code>handle&lt;debuglog&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_socket_handle</code></td>
-            <td>
-                <code>handle&lt;socket&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_eventpair_handle</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_job_handle</code></td>
-            <td>
-                <code>handle&lt;job&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_vmar_handle</code></td>
-            <td>
-                <code>handle&lt;vmar&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_fifo_handle</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_timer_handle</code></td>
-            <td>
-                <code>handle&lt;timer&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### strings {#strings}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#267)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_s</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size_0_s</code></td>
-            <td>
-                <code>string[2]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size_1_s</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_size_0_s</code></td>
-            <td>
-                <code>string[2]?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_size_1_s</code></td>
-            <td>
-                <code>string[32]?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### structs {#structs}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#388)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_s</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>es</code></td>
-            <td>
-                <code><a class='link' href='#this_is_an_empty_struct'>this_is_an_empty_struct</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### unions {#unions}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#394)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_u</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Struct {#Struct}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#400)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>primitive_types</code></td>
-            <td>
-                <code><a class='link' href='#primitive_types'>primitive_types</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>default_values</code></td>
-            <td>
-                <code><a class='link' href='#default_values'>default_values</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>arrays</code></td>
-            <td>
-                <code><a class='link' href='#arrays'>arrays</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>arrays_2d</code></td>
-            <td>
-                <code><a class='link' href='#arrays_2d'>arrays_2d</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vectors</code></td>
-            <td>
-                <code><a class='link' href='#vectors'>vectors</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>handles</code></td>
-            <td>
-                <code><a class='link' href='#handles'>handles</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>strings</code></td>
-            <td>
-                <code><a class='link' href='#strings'>strings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>default_enum</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i8_enum</code></td>
-            <td>
-                <code><a class='link' href='#i8_enum'>i8_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i16_enum</code></td>
-            <td>
-                <code><a class='link' href='#i16_enum'>i16_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i32_enum</code></td>
-            <td>
-                <code><a class='link' href='#i32_enum'>i32_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i64_enum</code></td>
-            <td>
-                <code><a class='link' href='#i64_enum'>i64_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u8_enum</code></td>
-            <td>
-                <code><a class='link' href='#u8_enum'>u8_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u16_enum</code></td>
-            <td>
-                <code><a class='link' href='#u16_enum'>u16_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u32_enum</code></td>
-            <td>
-                <code><a class='link' href='#u32_enum'>u32_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u64_enum</code></td>
-            <td>
-                <code><a class='link' href='#u64_enum'>u64_enum</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>default_bits</code></td>
-            <td>
-                <code><a class='link' href='#default_bits'>default_bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u8_bits</code></td>
-            <td>
-                <code><a class='link' href='#u8_bits'>u8_bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u16_bits</code></td>
-            <td>
-                <code><a class='link' href='#u16_bits'>u16_bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u32_bits</code></td>
-            <td>
-                <code><a class='link' href='#u32_bits'>u32_bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u64_bits</code></td>
-            <td>
-                <code><a class='link' href='#u64_bits'>u64_bits</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>structs</code></td>
-            <td>
-                <code><a class='link' href='#structs'>structs</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>unions</code></td>
-            <td>
-                <code><a class='link' href='#unions'>unions</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>table</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_table'>this_is_a_table</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>xunion</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_xunion'>this_is_a_xunion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>b</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ArraysStruct {#ArraysStruct}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#430)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bools</code></td>
-            <td>
-                <code>bool[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int8s</code></td>
-            <td>
-                <code>int8[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int16s</code></td>
-            <td>
-                <code>int16[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int32s</code></td>
-            <td>
-                <code>int32[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int64s</code></td>
-            <td>
-                <code>int64[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint8s</code></td>
-            <td>
-                <code>uint8[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint16s</code></td>
-            <td>
-                <code>uint16[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint32s</code></td>
-            <td>
-                <code>uint32[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint64s</code></td>
-            <td>
-                <code>uint64[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>float32s</code></td>
-            <td>
-                <code>float32[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>float64s</code></td>
-            <td>
-                <code>float64[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>enums</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bits</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>handles</code></td>
-            <td>
-                <code>handle[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_handles</code></td>
-            <td>
-                <code>handle[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>strings</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_strings</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>structs</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_structs</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>unions</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_unions</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>arrays</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vectors</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_vectors</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>tables</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>xunions</code></td>
-            <td>
-                <code>[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### VectorsStruct {#VectorsStruct}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#460)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bools</code></td>
-            <td>
-                <code>vector&lt;bool&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int8s</code></td>
-            <td>
-                <code>vector&lt;int8&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int16s</code></td>
-            <td>
-                <code>vector&lt;int16&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int32s</code></td>
-            <td>
-                <code>vector&lt;int32&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int64s</code></td>
-            <td>
-                <code>vector&lt;int64&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint8s</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint16s</code></td>
-            <td>
-                <code>vector&lt;uint16&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint32s</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint64s</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>float32s</code></td>
-            <td>
-                <code>vector&lt;float32&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>float64s</code></td>
-            <td>
-                <code>vector&lt;float64&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>enums</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#default_enum'>default_enum</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bits</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#default_bits'>default_bits</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>handles</code></td>
-            <td>
-                <code>vector&lt;handle&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_handles</code></td>
-            <td>
-                <code>vector&lt;handle&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>strings</code></td>
-            <td>
-                <code>vector&lt;string&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_strings</code></td>
-            <td>
-                <code>vector&lt;string&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>structs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#this_is_a_struct'>this_is_a_struct</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_structs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#this_is_a_struct'>this_is_a_struct</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>unions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#this_is_a_union'>this_is_a_union</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_unions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#this_is_a_union'>this_is_a_union</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>arrays</code></td>
-            <td>
-                <code>vector&lt;array&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vectors</code></td>
-            <td>
-                <code>vector&lt;vector&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_vectors</code></td>
-            <td>
-                <code>vector&lt;vector&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>tables</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#this_is_a_table'>this_is_a_table</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>xunions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#this_is_a_xunion'>this_is_a_xunion</a>&gt;[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
+
+### RespondWith {#RespondWith}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#539)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SUCCESS</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ERR</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
 
 ### default_enum {#default_enum}
 Type: <code>uint32</code>
@@ -2688,24 +2706,6 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>kZero</code></td>
             <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kOne</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### i8_enum {#i8_enum}
-Type: <code>int8</code>
-
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#281)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>kNegativeOne</code></td>
-            <td><code>-1</code></td>
             <td></td>
         </tr><tr>
             <td><code>kOne</code></td>
@@ -2791,33 +2791,21 @@ Type: <code>int64</code>
             <td></td>
         </tr></table>
 
-### u8_enum {#u8_enum}
-Type: <code>uint8</code>
+### i8_enum {#i8_enum}
+Type: <code>int8</code>
 
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#307)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#281)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>kNegativeOne</code></td>
+            <td><code>-1</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>kOne</code></td>
             <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kTwo</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kThree</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kFour</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kFive</code></td>
-            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
@@ -2935,45 +2923,39 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### RespondWith {#RespondWith}
-Type: <code>uint32</code>
+### u8_enum {#u8_enum}
+Type: <code>uint8</code>
 
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#539)*
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#307)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
+            <td><code>kOne</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>ERR</code></td>
+            <td><code>kTwo</code></td>
             <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kThree</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kFour</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kFive</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
 
 
 ## **TABLES**
-
-### this_is_a_table {#this_is_a_table}
-
-
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#19)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### AllTypesTable {#AllTypesTable}
 
@@ -3133,142 +3115,27 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### this_is_a_table {#this_is_a_table}
+
+
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#19)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
-
-### Echo_EchoStructWithError_Result {#Echo_EchoStructWithError_Result}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#555)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Echo_EchoStructWithError_Response'>Echo_EchoStructWithError_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Echo_EchoArraysWithError_Result {#Echo_EchoArraysWithError_Result}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#564)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Echo_EchoArraysWithError_Response'>Echo_EchoArraysWithError_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Echo_EchoVectorsWithError_Result {#Echo_EchoVectorsWithError_Result}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#569)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Echo_EchoVectorsWithError_Response'>Echo_EchoVectorsWithError_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Echo_EchoTableWithError_Result {#Echo_EchoTableWithError_Result}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#574)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Echo_EchoTableWithError_Response'>Echo_EchoTableWithError_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Echo_EchoXunionsWithError_Result {#Echo_EchoXunionsWithError_Result}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#579)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Echo_EchoXunionsWithError_Response'>Echo_EchoXunionsWithError_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#default_enum'>default_enum</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### this_is_a_union {#this_is_a_union}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#14)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>b</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### this_is_a_xunion {#this_is_a_xunion}
-*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#23)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>b</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### AllTypesXunion {#AllTypesXunion}
 *Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#515)*
@@ -3403,6 +3270,139 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Echo_EchoArraysWithError_Result {#Echo_EchoArraysWithError_Result}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#564)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoArraysWithError_Response'>Echo_EchoArraysWithError_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Echo_EchoStructWithError_Result {#Echo_EchoStructWithError_Result}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#555)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoStructWithError_Response'>Echo_EchoStructWithError_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Echo_EchoTableWithError_Result {#Echo_EchoTableWithError_Result}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#574)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoTableWithError_Response'>Echo_EchoTableWithError_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Echo_EchoVectorsWithError_Result {#Echo_EchoVectorsWithError_Result}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#569)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoVectorsWithError_Response'>Echo_EchoVectorsWithError_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Echo_EchoXunionsWithError_Result {#Echo_EchoXunionsWithError_Result}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#579)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Echo_EchoXunionsWithError_Response'>Echo_EchoXunionsWithError_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#default_enum'>default_enum</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### this_is_a_union {#this_is_a_union}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#14)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### this_is_a_xunion {#this_is_a_xunion}
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#23)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **BITS**
@@ -3419,33 +3419,6 @@ Type: <code>uint32</code>
         </tr><tr>
             <td>kTwo</td>
             <td>2</td>
-            <td></td>
-        </tr></table>
-
-### u8_bits {#u8_bits}
-Type: <code>uint8</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>kOne</td>
-            <td>1</td>
-            <td></td>
-        </tr><tr>
-            <td>kTwo</td>
-            <td>2</td>
-            <td></td>
-        </tr><tr>
-            <td>kThree</td>
-            <td>4</td>
-            <td></td>
-        </tr><tr>
-            <td>kFour</td>
-            <td>8</td>
-            <td></td>
-        </tr><tr>
-            <td>kFive</td>
-            <td>16</td>
             <td></td>
         </tr></table>
 
@@ -3554,6 +3527,33 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
+### u8_bits {#u8_bits}
+Type: <code>uint8</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>kOne</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>kTwo</td>
+            <td>2</td>
+            <td></td>
+        </tr><tr>
+            <td>kThree</td>
+            <td>4</td>
+            <td></td>
+        </tr><tr>
+            <td>kFour</td>
+            <td>8</td>
+            <td></td>
+        </tr><tr>
+            <td>kFive</td>
+            <td>16</td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -3567,18 +3567,18 @@ Type: <code>uint64</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="vectors_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#106">vectors_size</a></td>
-            <td>
-                    <code>3</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     <tr id="strings_size">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#265">strings_size</a></td>
             <td>
                     <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="vectors_size">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#106">vectors_size</a></td>
+            <td>
+                    <code>3</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

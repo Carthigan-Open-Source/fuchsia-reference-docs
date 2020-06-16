@@ -40,6 +40,26 @@ returing the updated time if successful.</p>
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#18)*
 
 
+### GetTimezoneId {#GetTimezoneId}
+
+<p>Gets the timezone ID string.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>timezone_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
 ### GetTimezoneOffsetMinutes {#GetTimezoneOffsetMinutes}
 
 <p>Returns local timezone offset (in minutes from UTC. Can be negative) for
@@ -94,26 +114,6 @@ non-zero DST offset when appropriate.</p>
             <td><code>status</code></td>
             <td>
                 <code>bool</code>
-            </td>
-        </tr></table>
-
-### GetTimezoneId {#GetTimezoneId}
-
-<p>Gets the timezone ID string.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>timezone_id</code></td>
-            <td>
-                <code>string</code>
             </td>
         </tr></table>
 

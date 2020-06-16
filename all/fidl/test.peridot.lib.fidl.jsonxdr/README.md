@@ -7,8 +7,8 @@
 
 ## **STRUCTS**
 
-### RequiredData {#RequiredData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#7)*
+### ArrayData {#ArrayData}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#82)*
 
 
 
@@ -16,105 +16,105 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
             <td>
-                <code>string</code>
+                <code>[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>bool</code></td>
             <td>
-                <code>bool</code>
+                <code>bool[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int8</code></td>
             <td>
-                <code>int8</code>
+                <code>int8[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int16</code></td>
             <td>
-                <code>int16</code>
+                <code>int16[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int32</code></td>
             <td>
-                <code>int32</code>
+                <code>int32[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int64</code></td>
             <td>
-                <code>int64</code>
+                <code>int64[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint8</code></td>
             <td>
-                <code>uint8</code>
+                <code>uint8[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint16</code></td>
             <td>
-                <code>uint16</code>
+                <code>uint16[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint32</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint32[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint64</code></td>
             <td>
-                <code>uint64</code>
+                <code>uint64[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>float32</code></td>
             <td>
-                <code>float32</code>
+                <code>float32[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>float64</code></td>
             <td>
-                <code>float64</code>
+                <code>float64[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>struct</code></td>
             <td>
-                <code><a class='link' href='#Struct'>Struct</a></code>
+                <code>[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>enum</code></td>
             <td>
-                <code><a class='link' href='#Enum'>Enum</a></code>
+                <code>[10]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>union</code></td>
             <td>
-                <code><a class='link' href='#Union'>Union</a></code>
+                <code>[10]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -151,8 +151,8 @@
         </tr>
 </table>
 
-### RequiredRepeatedRequiredData {#RequiredRepeatedRequiredData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#31)*
+### OptionalRepeatedOptionalData {#OptionalRepeatedOptionalData}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#76)*
 
 
 
@@ -160,135 +160,21 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bool</code></td>
-            <td>
-                <code>vector&lt;bool&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int8</code></td>
-            <td>
-                <code>vector&lt;int8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int16</code></td>
-            <td>
-                <code>vector&lt;int16&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int32</code></td>
-            <td>
-                <code>vector&lt;int32&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>int64</code></td>
-            <td>
-                <code>vector&lt;int64&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint8</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint16</code></td>
-            <td>
-                <code>vector&lt;uint16&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint32</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>uint64</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>float32</code></td>
-            <td>
-                <code>vector&lt;float32&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>float64</code></td>
-            <td>
-                <code>vector&lt;float64&gt;</code>
+                <code>vector&lt;string&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>struct</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Struct'>Struct</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>enum</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Enum'>Enum</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#Struct'>Struct</a>&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>union</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RequiredRepeatedOptionalData {#RequiredRepeatedOptionalData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#49)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>string</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>struct</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Struct'>Struct</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>union</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -409,8 +295,8 @@
         </tr>
 </table>
 
-### OptionalRepeatedOptionalData {#OptionalRepeatedOptionalData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#76)*
+### RequiredData {#RequiredData}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#7)*
 
 
 
@@ -418,135 +304,249 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>string</code></td>
             <td>
-                <code>vector&lt;string&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>struct</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Struct'>Struct</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>union</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ArrayData {#ArrayData}
-*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#82)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>string</code></td>
-            <td>
-                <code>[10]</code>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>bool</code></td>
             <td>
-                <code>bool[10]</code>
+                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int8</code></td>
             <td>
-                <code>int8[10]</code>
+                <code>int8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int16</code></td>
             <td>
-                <code>int16[10]</code>
+                <code>int16</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int32</code></td>
             <td>
-                <code>int32[10]</code>
+                <code>int32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>int64</code></td>
             <td>
-                <code>int64[10]</code>
+                <code>int64</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint8</code></td>
             <td>
-                <code>uint8[10]</code>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint16</code></td>
             <td>
-                <code>uint16[10]</code>
+                <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint32</code></td>
             <td>
-                <code>uint32[10]</code>
+                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>uint64</code></td>
             <td>
-                <code>uint64[10]</code>
+                <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>float32</code></td>
             <td>
-                <code>float32[10]</code>
+                <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>float64</code></td>
             <td>
-                <code>float64[10]</code>
+                <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>struct</code></td>
             <td>
-                <code>[10]</code>
+                <code><a class='link' href='#Struct'>Struct</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>enum</code></td>
             <td>
-                <code>[10]</code>
+                <code><a class='link' href='#Enum'>Enum</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>union</code></td>
             <td>
-                <code>[10]</code>
+                <code><a class='link' href='#Union'>Union</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RequiredRepeatedOptionalData {#RequiredRepeatedOptionalData}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>string</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>struct</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Struct'>Struct</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>union</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RequiredRepeatedRequiredData {#RequiredRepeatedRequiredData}
+*Defined in [test.peridot.lib.fidl.jsonxdr/json_xdr_unittest.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/modular/lib/fidl/json_xdr_unittest.test.fidl#31)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>string</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bool</code></td>
+            <td>
+                <code>vector&lt;bool&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int8</code></td>
+            <td>
+                <code>vector&lt;int8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int16</code></td>
+            <td>
+                <code>vector&lt;int16&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int32</code></td>
+            <td>
+                <code>vector&lt;int32&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>int64</code></td>
+            <td>
+                <code>vector&lt;int64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint8</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint16</code></td>
+            <td>
+                <code>vector&lt;uint16&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint32</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>uint64</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>float32</code></td>
+            <td>
+                <code>vector&lt;float32&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>float64</code></td>
+            <td>
+                <code>vector&lt;float64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>struct</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Struct'>Struct</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>enum</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Enum'>Enum</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>union</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Union'>Union</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>

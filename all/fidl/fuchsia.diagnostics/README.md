@@ -126,35 +126,6 @@ FormattedDataHierarchies.</li>
         </tr>
 </table>
 
-### SubtreeSelector {#SubtreeSelector}
-*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#64)*
-
-<p>A selector defining a set of nodes to match, for which the entire subtree including
-those nodes are selected.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>node_path</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
-            </td>
-            <td><p>A vector of StringSelectors which serve as a pattern matcher
-for paths through a hierarchy of named nodes. Each entry in the vector
-is a selector for a single named node in a data hierarchy. The vector
-of selectors for named nodes, then, defines a selector on paths through the
-data hierarchy.</p>
-<p>Node paths support wildcarding, which will glob a single level of a
-node hierarchy. eg:
-root/a/b/<em>/d
-will match all nodes named d which are below some child of node b.
-root/a/b/c</em>
-will match all nodes below b which start with the character &quot;c&quot;.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### PropertySelector {#PropertySelector}
 *Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#82)*
 
@@ -195,9 +166,53 @@ on any node matched by node_path.</p>
         </tr>
 </table>
 
+### SubtreeSelector {#SubtreeSelector}
+*Defined in [fuchsia.diagnostics/selector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#64)*
+
+<p>A selector defining a set of nodes to match, for which the entire subtree including
+those nodes are selected.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>node_path</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StringSelector'>StringSelector</a>&gt;[100]</code>
+            </td>
+            <td><p>A vector of StringSelectors which serve as a pattern matcher
+for paths through a hierarchy of named nodes. Each entry in the vector
+is a selector for a single named node in a data hierarchy. The vector
+of selectors for named nodes, then, defines a selector on paths through the
+data hierarchy.</p>
+<p>Node paths support wildcarding, which will glob a single level of a
+node hierarchy. eg:
+root/a/b/<em>/d
+will match all nodes named d which are below some child of node b.
+root/a/b/c</em>
+will match all nodes below b which start with the character &quot;c&quot;.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### DataType {#DataType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#68)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INSPECT</code></td>
+            <td><code>1</code></td>
+            <td><p>Complete inspect hierarchies on the system.</p>
+</td>
+        </tr></table>
 
 ### Format {#Format}
 Type: <code>uint32</code>
@@ -268,77 +283,9 @@ the stream, newly arrived data is buffered.</p>
 </td>
         </tr></table>
 
-### DataType {#DataType}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#68)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INSPECT</code></td>
-            <td><code>1</code></td>
-            <td><p>Complete inspect hierarchies on the system.</p>
-</td>
-        </tr></table>
-
 
 
 ## **TABLES**
-
-### StreamParameters {#StreamParameters}
-
-
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
-
-<p>Parameters needed to configure a stream of diagnostics information.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>data_type</code></td>
-            <td>
-                <code><a class='link' href='#DataType'>DataType</a></code>
-            </td>
-            <td><p>A [fuchsia.diagnostics/DataType] that specifies the diagnostics data type
-to stream to the client.
-NOTE: REQUIRED</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>stream_mode</code></td>
-            <td>
-                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
-            </td>
-            <td><p>A [fuchsia.diagnostics/StreamMode] that specifies how the
-streaming server provides streamed results.
-NOTE: REQUIRED</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#Format'>Format</a></code>
-            </td>
-            <td><p>A [fuchsia.diagnostics/Format] that specifies how to format the returned
-diagnostics data.
-NOTE: REQUIRED</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>client_selector_configuration</code></td>
-            <td>
-                <code><a class='link' href='#ClientSelectorConfiguration'>ClientSelectorConfiguration</a></code>
-            </td>
-            <td><p>Configuration specifying what results the client wants returned from their
-connection. The client can request a specific subset of data using a vector
-of provided selectors, or can specify that they want all available data.
-NOTE: REQUIRED</p>
-</td>
-        </tr></table>
 
 ### ComponentSelector {#ComponentSelector}
 
@@ -413,6 +360,59 @@ within the data hierarchies owned by components matched by
 </td>
         </tr></table>
 
+### StreamParameters {#StreamParameters}
+
+
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
+
+<p>Parameters needed to configure a stream of diagnostics information.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>data_type</code></td>
+            <td>
+                <code><a class='link' href='#DataType'>DataType</a></code>
+            </td>
+            <td><p>A [fuchsia.diagnostics/DataType] that specifies the diagnostics data type
+to stream to the client.
+NOTE: REQUIRED</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>stream_mode</code></td>
+            <td>
+                <code><a class='link' href='#StreamMode'>StreamMode</a></code>
+            </td>
+            <td><p>A [fuchsia.diagnostics/StreamMode] that specifies how the
+streaming server provides streamed results.
+NOTE: REQUIRED</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#Format'>Format</a></code>
+            </td>
+            <td><p>A [fuchsia.diagnostics/Format] that specifies how to format the returned
+diagnostics data.
+NOTE: REQUIRED</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>client_selector_configuration</code></td>
+            <td>
+                <code><a class='link' href='#ClientSelectorConfiguration'>ClientSelectorConfiguration</a></code>
+            </td>
+            <td><p>Configuration specifying what results the client wants returned from their
+connection. The client can request a specific subset of data using a vector
+of provided selectors, or can specify that they want all available data.
+NOTE: REQUIRED</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -436,32 +436,27 @@ within the data hierarchies owned by components matched by
             <td></td>
         </tr></table>
 
-### SelectorArgument {#SelectorArgument}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#27)*
+### ClientSelectorConfiguration {#ClientSelectorConfiguration}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#73)*
 
-<p>Argument used for Archive selectors, can be either the pre-parsed
-fidl struct or string representation.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>structured_selector</code></td>
+            <td><code>selectors</code></td>
             <td>
-                <code><a class='link' href='#Selector'>Selector</a></code>
+                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
             </td>
-            <td><p>A Selector defining a pattern-matcher which selects for components within a hierarchy
-and properties in a data hierarchy namespaced by component.</p>
+            <td><p>A vector of [fuchsia.diagnostics/SelectorArgument] which
+provide additional filters to scope data streams with. An empty vector is considered
+a misconfiguration and will result in an epitaph signaling incorrect parameters.</p>
 </td>
         </tr><tr>
-            <td><code>raw_selector</code></td>
+            <td><code>select_all</code></td>
             <td>
-                <code>string[1024]</code>
+                <code>bool</code>
             </td>
-            <td><p>A raw string representing a [fuchsia.diagnostics/Selector].
-The Selector defines a pattern-matcher which selects for components within a hierarchy
-and properties in a data hierarchy namespaced by component.
-NOTE: All StringSelectors parsed from the raw_selector will be interperetted in
-string_pattern mode, giving significance to special characters.
-TODO(4601): Link to in-tree documentation for raw selector strings.</p>
+            <td><p>select_all must be true if set, and specifies that the client wants to retrieve
+all data that their connection is able to expose.</p>
 </td>
         </tr></table>
 
@@ -490,27 +485,32 @@ The VMO will contain up to 1mb of diagnostics data.</p>
 </td>
         </tr></table>
 
-### ClientSelectorConfiguration {#ClientSelectorConfiguration}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#73)*
+### SelectorArgument {#SelectorArgument}
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#27)*
 
+<p>Argument used for Archive selectors, can be either the pre-parsed
+fidl struct or string representation.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>selectors</code></td>
+            <td><code>structured_selector</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#SelectorArgument'>SelectorArgument</a>&gt;</code>
+                <code><a class='link' href='#Selector'>Selector</a></code>
             </td>
-            <td><p>A vector of [fuchsia.diagnostics/SelectorArgument] which
-provide additional filters to scope data streams with. An empty vector is considered
-a misconfiguration and will result in an epitaph signaling incorrect parameters.</p>
+            <td><p>A Selector defining a pattern-matcher which selects for components within a hierarchy
+and properties in a data hierarchy namespaced by component.</p>
 </td>
         </tr><tr>
-            <td><code>select_all</code></td>
+            <td><code>raw_selector</code></td>
             <td>
-                <code>bool</code>
+                <code>string[1024]</code>
             </td>
-            <td><p>select_all must be true if set, and specifies that the client wants to retrieve
-all data that their connection is able to expose.</p>
+            <td><p>A raw string representing a [fuchsia.diagnostics/Selector].
+The Selector defines a pattern-matcher which selects for components within a hierarchy
+and properties in a data hierarchy namespaced by component.
+NOTE: All StringSelectors parsed from the raw_selector will be interperetted in
+string_pattern mode, giving significance to special characters.
+TODO(4601): Link to in-tree documentation for raw selector strings.</p>
 </td>
         </tr></table>
 
@@ -582,17 +582,7 @@ propperties to match.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_RAW_SELECTOR_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#11">MAXIMUM_RAW_SELECTOR_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td><p>The size bound of 1024 is a reasonably low size restriction that meets most
-canonical selectors we've ecountered.</p>
-</td>
-        </tr>
-    <tr id="MAXIMUM_ENTRIES_PER_BATCH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_ENTRIES_PER_BATCH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#15">MAXIMUM_ENTRIES_PER_BATCH</a></td>
             <td>
                     <code>64</code>
@@ -602,8 +592,18 @@ canonical selectors we've ecountered.</p>
 VMOs and there is a limit of 64 handles per fidl message.</p>
 </td>
         </tr>
-    <tr id="MAX_STRING_SELECTOR_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#8">MAX_STRING_SELECTOR_LENGTH</a></td>
+    <tr id="MAXIMUM_RAW_SELECTOR_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#11">MAXIMUM_RAW_SELECTOR_LENGTH</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>The size bound of 1024 is a reasonably low size restriction that meets most
+canonical selectors we've ecountered.</p>
+</td>
+        </tr>
+    <tr id="MAX_DATA_HIERARCHY_DEPTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#16">MAX_DATA_HIERARCHY_DEPTH</a></td>
             <td>
                     <code>100</code>
                 </td>
@@ -618,8 +618,8 @@ VMOs and there is a limit of 64 handles per fidl message.</p>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_DATA_HIERARCHY_DEPTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#16">MAX_DATA_HIERARCHY_DEPTH</a></td>
+    <tr id="MAX_STRING_SELECTOR_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/selector.fidl#8">MAX_STRING_SELECTOR_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>

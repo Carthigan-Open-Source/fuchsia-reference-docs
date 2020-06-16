@@ -252,42 +252,6 @@ collected in the same buffer.</p>
 
 ## **ENUMS**
 
-### BufferingMode {#BufferingMode}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.tracing.provider/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.provider/provider.fidl#87)*
-
-<p>The trace buffering mode.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ONESHOT</code></td>
-            <td><code>1</code></td>
-            <td><p>In oneshot mode there is only one buffer that is not reused. When the
-buffer fills the provider just keeps dropping records, keeping a count,
-and then when tracing stops the header is updated to record final
-state.</p>
-</td>
-        </tr><tr>
-            <td><code>CIRCULAR</code></td>
-            <td><code>2</code></td>
-            <td><p>In circular mode, the buffer is continually written to until tracing
-stops. When the buffer fills older records are discarded as needed.</p>
-</td>
-        </tr><tr>
-            <td><code>STREAMING</code></td>
-            <td><code>3</code></td>
-            <td><p>In streaming mode, the buffer is effectively split into two pieces.
-When one half of the buffer fills the provider notifies the trace
-manager via the provided fifo, and then starts filling the other half
-of the buffer. When the buffer is saved, the manager responds via the
-provided fifo. If trace manager hasn't saved the buffer in time, and
-the other buffer fills, then the provider is required to drop records
-until space becomes available.</p>
-</td>
-        </tr></table>
-
 ### BufferDisposition {#BufferDisposition}
 Type: <code>uint8</code>
 
@@ -332,6 +296,42 @@ preceding Stop and the current contents are to be retained.</p>
 </td>
         </tr></table>
 
+### BufferingMode {#BufferingMode}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.tracing.provider/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.provider/provider.fidl#87)*
+
+<p>The trace buffering mode.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ONESHOT</code></td>
+            <td><code>1</code></td>
+            <td><p>In oneshot mode there is only one buffer that is not reused. When the
+buffer fills the provider just keeps dropping records, keeping a count,
+and then when tracing stops the header is updated to record final
+state.</p>
+</td>
+        </tr><tr>
+            <td><code>CIRCULAR</code></td>
+            <td><code>2</code></td>
+            <td><p>In circular mode, the buffer is continually written to until tracing
+stops. When the buffer fills older records are discarded as needed.</p>
+</td>
+        </tr><tr>
+            <td><code>STREAMING</code></td>
+            <td><code>3</code></td>
+            <td><p>In streaming mode, the buffer is effectively split into two pieces.
+When one half of the buffer fills the provider notifies the trace
+manager via the provided fifo, and then starts filling the other half
+of the buffer. When the buffer is saved, the manager responds via the
+provided fifo. If trace manager hasn't saved the buffer in time, and
+the other buffer fills, then the provider is required to drop records
+until space becomes available.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -343,13 +343,13 @@ preceding Stop and the current contents are to be retained.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PROVIDER_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.provider/provider.fidl#10">MAX_PROVIDER_NAME_LENGTH</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CATEGORY_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.provider/provider.fidl#16">MAX_CATEGORY_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>The maximum length of a provider's name.</p>
+            <td><p>The maximum length of a category name.</p>
 </td>
         </tr>
     <tr id="MAX_NUM_CATEGORIES">
@@ -361,13 +361,13 @@ preceding Stop and the current contents are to be retained.</p>
             <td><p>The maximum number of categories supported.</p>
 </td>
         </tr>
-    <tr id="MAX_CATEGORY_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.provider/provider.fidl#16">MAX_CATEGORY_NAME_LENGTH</a></td>
+    <tr id="MAX_PROVIDER_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.provider/provider.fidl#10">MAX_PROVIDER_NAME_LENGTH</a></td>
             <td>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>The maximum length of a category name.</p>
+            <td><p>The maximum length of a provider's name.</p>
 </td>
         </tr>
     

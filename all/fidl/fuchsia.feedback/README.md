@@ -5,153 +5,6 @@
 
 ## **PROTOCOLS**
 
-## CrashReportingProductRegister {#CrashReportingProductRegister}
-*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#16)*
-
-<p>Allows a component to choose a different crash reporting product to file crashes for that
-component under.</p>
-<p>By default, all crashes detected by the platform are filed under a single product on the crash
-server. This API allows components to choose their own product while still benefiting from the
-platform's exception handling and crash reporting.</p>
-
-### Upsert {#Upsert}
-
-<p>Updates or inserts a crash reporting product for a given component URL.</p>
-<p>Upsert() may be called multiple times for the same |component_url|, e.g., once for each
-launch of the component, in which case only the most recent call's product information
-will be used in crash reports.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>component_url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
-            </td>
-        </tr><tr>
-            <td><code>product</code></td>
-            <td>
-                <code><a class='link' href='#CrashReportingProduct'>CrashReportingProduct</a></code>
-            </td>
-        </tr></table>
-
-
-
-## CrashReporter {#CrashReporter}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#12)*
-
-<p>Provides the ability to file crash reports.</p>
-
-### File {#File}
-
-<p>Files a crash <code>report</code>.</p>
-<p>This could mean generating a crash report in a local crash report database or uploading the
-crash report to a remote crash server depending on the FIDL server's configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>report</code></td>
-            <td>
-                <code><a class='link' href='#CrashReport'>CrashReport</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CrashReporter_File_Result'>CrashReporter_File_Result</a></code>
-            </td>
-        </tr></table>
-
-## DataProvider {#DataProvider}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#13)*
-
-<p>Provides data useful to attach in feedback reports (crash, user feedback or bug reports).</p>
-
-### GetData {#GetData}
-
-<p>Returns all the feedback data except the screenshot, which is provided separately.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DataProvider_GetData_Result'>DataProvider_GetData_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetBugreport {#GetBugreport}
-
-<p>Returns a bugreport containing all the feedback data except the screenshot, which is
-provided separately.</p>
-<p><code>bugreport</code> may be empty if there was an issue generating the bugreport.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='#GetBugreportParameters'>GetBugreportParameters</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>bugreport</code></td>
-            <td>
-                <code><a class='link' href='#Bugreport'>Bugreport</a></code>
-            </td>
-        </tr></table>
-
-### GetScreenshot {#GetScreenshot}
-
-<p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
-<p><code>screenshot</code> may be null if the encoding is not supported, the device does not have a
-display, or there is not enough memory to allocate the screenshot image.</p>
-<p>The screenshot is provided separately from the bugreport as callers might want to block on
-this call before changing the view while collecting a bugreport in the background is fine.
-There are also a lot of clients that are not interested in the screenshot.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>encoding</code></td>
-            <td>
-                <code><a class='link' href='#ImageEncoding'>ImageEncoding</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>screenshot</code></td>
-            <td>
-                <code><a class='link' href='#Screenshot'>Screenshot</a>?</code>
-            </td>
-        </tr></table>
-
 ## ComponentDataRegister {#ComponentDataRegister}
 *Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#19)*
 
@@ -214,6 +67,153 @@ annotation keys per namespace, picking up the latest values.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+## CrashReporter {#CrashReporter}
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#12)*
+
+<p>Provides the ability to file crash reports.</p>
+
+### File {#File}
+
+<p>Files a crash <code>report</code>.</p>
+<p>This could mean generating a crash report in a local crash report database or uploading the
+crash report to a remote crash server depending on the FIDL server's configuration.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='#CrashReport'>CrashReport</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CrashReporter_File_Result'>CrashReporter_File_Result</a></code>
+            </td>
+        </tr></table>
+
+## CrashReportingProductRegister {#CrashReportingProductRegister}
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#16)*
+
+<p>Allows a component to choose a different crash reporting product to file crashes for that
+component under.</p>
+<p>By default, all crashes detected by the platform are filed under a single product on the crash
+server. This API allows components to choose their own product while still benefiting from the
+platform's exception handling and crash reporting.</p>
+
+### Upsert {#Upsert}
+
+<p>Updates or inserts a crash reporting product for a given component URL.</p>
+<p>Upsert() may be called multiple times for the same |component_url|, e.g., once for each
+launch of the component, in which case only the most recent call's product information
+will be used in crash reports.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+        </tr><tr>
+            <td><code>product</code></td>
+            <td>
+                <code><a class='link' href='#CrashReportingProduct'>CrashReportingProduct</a></code>
+            </td>
+        </tr></table>
+
+
+
+## DataProvider {#DataProvider}
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#13)*
+
+<p>Provides data useful to attach in feedback reports (crash, user feedback or bug reports).</p>
+
+### GetBugreport {#GetBugreport}
+
+<p>Returns a bugreport containing all the feedback data except the screenshot, which is
+provided separately.</p>
+<p><code>bugreport</code> may be empty if there was an issue generating the bugreport.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#GetBugreportParameters'>GetBugreportParameters</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bugreport</code></td>
+            <td>
+                <code><a class='link' href='#Bugreport'>Bugreport</a></code>
+            </td>
+        </tr></table>
+
+### GetData {#GetData}
+
+<p>Returns all the feedback data except the screenshot, which is provided separately.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DataProvider_GetData_Result'>DataProvider_GetData_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetScreenshot {#GetScreenshot}
+
+<p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
+<p><code>screenshot</code> may be null if the encoding is not supported, the device does not have a
+display, or there is not enough memory to allocate the screenshot image.</p>
+<p>The screenshot is provided separately from the bugreport as callers might want to block on
+this call before changing the view while collecting a bugreport in the background is fine.
+There are also a lot of clients that are not interested in the screenshot.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>encoding</code></td>
+            <td>
+                <code><a class='link' href='#ImageEncoding'>ImageEncoding</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>screenshot</code></td>
+            <td>
+                <code><a class='link' href='#Screenshot'>Screenshot</a>?</code>
+            </td>
+        </tr></table>
 
 ## DeviceIdProvider {#DeviceIdProvider}
 *Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#13)*
@@ -348,6 +348,22 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
         </tr>
 </table>
 
+### DeviceIdProvider_GetId_Response {#DeviceIdProvider_GetId_Response}
+*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>feedback_id</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Screenshot {#Screenshot}
 *Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#98)*
 
@@ -372,42 +388,9 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
         </tr>
 </table>
 
-### DeviceIdProvider_GetId_Response {#DeviceIdProvider_GetId_Response}
-*Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>feedback_id</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
-
-### ImageEncoding {#ImageEncoding}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#93)*
-
-<p>The encoding used for the image.</p>
-<p>Today, only PNG is supported, but in the future the screenshot could be
-returned in other encodings if need arises.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>PNG</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr></table>
 
 ### DeviceIdError {#DeviceIdError}
 Type: <code>uint32</code>
@@ -424,6 +407,23 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### ImageEncoding {#ImageEncoding}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#93)*
+
+<p>The encoding used for the image.</p>
+<p>Today, only PNG is supported, but in the future the screenshot could be
+returned in other encodings if need arises.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>PNG</code></td>
+            <td><code>0</code></td>
             <td></td>
         </tr></table>
 
@@ -498,263 +498,6 @@ unable to  recover from an error.</p>
 
 
 ## **TABLES**
-
-### CrashReportingProduct {#CrashReportingProduct}
-
-
-*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#26)*
-
-<p>Product release information to report to the crash server.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The product name on the crash server.</p>
-<ul>
-<li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
-</ul>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>version</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional product version of the component.</p>
-<p>If no version is specified then none is reported to the crash server.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>channel</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Optional product release channel for the component, e.g., &quot;canary&quot;, &quot;beta&quot;, &quot;stable&quot;.</p>
-<p>If no channel is specified then none is reported to the crash server.</p>
-</td>
-        </tr></table>
-
-### CrashReport {#CrashReport}
-
-
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#26)*
-
-<p>Represents a crash report.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>program_name</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>program_uptime</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>How long the program was running before it crashed.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>specific_report</code></td>
-            <td>
-                <code><a class='link' href='#SpecificCrashReport'>SpecificCrashReport</a></code>
-            </td>
-            <td><p>The specific report that depends on the type of crashes.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[32]</code>
-            </td>
-            <td><p>A vector of key-value string pairs representing arbitrary data that should be attached to a
-crash report.</p>
-<p>Keys should be unique as only the latest value for a given key in the vector will be
-considered.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>attachments</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Attachment'>Attachment</a>&gt;[16]</code>
-            </td>
-            <td><p>A vector of key-value string-to-VMO pairs representing arbitrary data that should be
-attached to a crash report.</p>
-<p>Keys should be unique as only the latest value for a given key in the vector will be
-considered.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>event_id</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td><p>A text ID that the crash server can use to group multiple crash reports related to the
-same event.</p>
-<p>Unlike the crash signature, crash reports sharing the same ID correspond to different
-crashes, but can be considered as belonging to the same event, e.g., a crash in a low-level
-server causing a crash in a high-level UI widget.</p>
-</td>
-        </tr></table>
-
-### GenericCrashReport {#GenericCrashReport}
-
-
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#77)*
-
-<p>Represents a generic crash report.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>crash_signature</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td><p>A text signature that the crash server can use to track the same crash over time, e.g.,
-&quot;kernel-panic&quot; or &quot;oom&quot;.</p>
-<p>Unlike the event ID, crash reports sharing the same signature correspond to the same crash,
-but happening over multiple events, e.g., a null pointer exception in a server whenever
-asked the same request.</p>
-</td>
-        </tr></table>
-
-### NativeCrashReport {#NativeCrashReport}
-
-
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#88)*
-
-<p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>minidump</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td><p>The core dump in the Minidump format.</p>
-</td>
-        </tr></table>
-
-### RuntimeCrashReport {#RuntimeCrashReport}
-
-
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#97)*
-
-<p>Represents a crash report for a runtime exception, applicable to most languages.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>exception_type</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-            <td><p>The exception type, e.g., &quot;FileSystemException&quot;.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>exception_message</code></td>
-            <td>
-                <code>string[2048]</code>
-            </td>
-            <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>exception_stack_trace</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td><p>The text representation of the exception stack trace.</p>
-</td>
-        </tr></table>
-
-### Data {#Data}
-
-
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#43)*
-
-<p>Data to attach to feedback reports.</p>
-<p>Clients typically upload the data straight to servers without expecting some
-particular fields. So the data comes in the form of arbitrary key-value pairs
-that clients can directly forward to the servers.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
-            </td>
-            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>attachment_bundle</code></td>
-            <td>
-                <code><a class='link' href='#Attachment'>Attachment</a></code>
-            </td>
-            <td><p>A bundle of Attachments objects stored as an Attachment itself, e.g., it
-could be a ZIP archive bundling a vector of Attachment objects.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### GetBugreportParameters {#GetBugreportParameters}
-
-
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#56)*
-
-<p>Parameters for the DataProvider::GetBugreport() method.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>collection_timeout_per_data</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>A bugreport aggregates various data from the platform (device uptime, logs, Inspect data,
-etc.) that are collected in parallel. Internally, each data collection is done within a
-timeout.</p>
-<p><code>collection_timeout_per_data</code> allows clients to control how much time is given to each data
-collection. It enables clients to get a partial yet valid bugreport under a certain time.</p>
-<p>Note that this does not control how much total time the bugreport generation may take,
-which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
-the total time by using a timeout on the call to GetBugreport() on their side.</p>
-</td>
-        </tr></table>
 
 ### Bugreport {#Bugreport}
 
@@ -842,6 +585,207 @@ grouped together (here related to &quot;build&quot;) when sorted lexicographical
 </td>
         </tr></table>
 
+### CrashReport {#CrashReport}
+
+
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#26)*
+
+<p>Represents a crash report.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>program_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The name of the program that crashed, e.g., the process or component's name.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>program_uptime</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>How long the program was running before it crashed.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>specific_report</code></td>
+            <td>
+                <code><a class='link' href='#SpecificCrashReport'>SpecificCrashReport</a></code>
+            </td>
+            <td><p>The specific report that depends on the type of crashes.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[32]</code>
+            </td>
+            <td><p>A vector of key-value string pairs representing arbitrary data that should be attached to a
+crash report.</p>
+<p>Keys should be unique as only the latest value for a given key in the vector will be
+considered.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>attachments</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Attachment'>Attachment</a>&gt;[16]</code>
+            </td>
+            <td><p>A vector of key-value string-to-VMO pairs representing arbitrary data that should be
+attached to a crash report.</p>
+<p>Keys should be unique as only the latest value for a given key in the vector will be
+considered.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>event_id</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>A text ID that the crash server can use to group multiple crash reports related to the
+same event.</p>
+<p>Unlike the crash signature, crash reports sharing the same ID correspond to different
+crashes, but can be considered as belonging to the same event, e.g., a crash in a low-level
+server causing a crash in a high-level UI widget.</p>
+</td>
+        </tr></table>
+
+### CrashReportingProduct {#CrashReportingProduct}
+
+
+*Defined in [fuchsia.feedback/crash_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_register.fidl#26)*
+
+<p>Product release information to report to the crash server.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The product name on the crash server.</p>
+<ul>
+<li>Missing this required field will result in a ZX_ERR_INVALID_ARGS epitaph.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>version</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional product version of the component.</p>
+<p>If no version is specified then none is reported to the crash server.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>channel</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Optional product release channel for the component, e.g., &quot;canary&quot;, &quot;beta&quot;, &quot;stable&quot;.</p>
+<p>If no channel is specified then none is reported to the crash server.</p>
+</td>
+        </tr></table>
+
+### Data {#Data}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#43)*
+
+<p>Data to attach to feedback reports.</p>
+<p>Clients typically upload the data straight to servers without expecting some
+particular fields. So the data comes in the form of arbitrary key-value pairs
+that clients can directly forward to the servers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
+            </td>
+            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>attachment_bundle</code></td>
+            <td>
+                <code><a class='link' href='#Attachment'>Attachment</a></code>
+            </td>
+            <td><p>A bundle of Attachments objects stored as an Attachment itself, e.g., it
+could be a ZIP archive bundling a vector of Attachment objects.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### GenericCrashReport {#GenericCrashReport}
+
+
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#77)*
+
+<p>Represents a generic crash report.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>crash_signature</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>A text signature that the crash server can use to track the same crash over time, e.g.,
+&quot;kernel-panic&quot; or &quot;oom&quot;.</p>
+<p>Unlike the event ID, crash reports sharing the same signature correspond to the same crash,
+but happening over multiple events, e.g., a null pointer exception in a server whenever
+asked the same request.</p>
+</td>
+        </tr></table>
+
+### GetBugreportParameters {#GetBugreportParameters}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#56)*
+
+<p>Parameters for the DataProvider::GetBugreport() method.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>collection_timeout_per_data</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>A bugreport aggregates various data from the platform (device uptime, logs, Inspect data,
+etc.) that are collected in parallel. Internally, each data collection is done within a
+timeout.</p>
+<p><code>collection_timeout_per_data</code> allows clients to control how much time is given to each data
+collection. It enables clients to get a partial yet valid bugreport under a certain time.</p>
+<p>Note that this does not control how much total time the bugreport generation may take,
+which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
+the total time by using a timeout on the call to GetBugreport() on their side.</p>
+</td>
+        </tr></table>
+
 ### LastReboot {#LastReboot}
 
 
@@ -885,6 +829,62 @@ always have a value this field is provided.</p>
 </td>
         </tr></table>
 
+### NativeCrashReport {#NativeCrashReport}
+
+
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#88)*
+
+<p>Represents a crash report for a native exception out of which the client has built a minidump.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>minidump</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td><p>The core dump in the Minidump format.</p>
+</td>
+        </tr></table>
+
+### RuntimeCrashReport {#RuntimeCrashReport}
+
+
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#97)*
+
+<p>Represents a crash report for a runtime exception, applicable to most languages.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>exception_type</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td><p>The exception type, e.g., &quot;FileSystemException&quot;.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>exception_message</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+            <td><p>The exception message, e.g., &quot;cannot open file&quot;.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>exception_stack_trace</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td><p>The text representation of the exception stack trace.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -906,37 +906,6 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td></td>
-        </tr></table>
-
-### SpecificCrashReport {#SpecificCrashReport}
-*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#63)*
-
-<p>Represents a specific crash report.</p>
-<p>Add a new member when the server needs to special case how it handles certain annotations and
-attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code> for Javascript.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>generic</code></td>
-            <td>
-                <code><a class='link' href='#GenericCrashReport'>GenericCrashReport</a></code>
-            </td>
-            <td><p>Intended for arbitrary crashes, e.g., OOM, out-of-disk.</p>
-</td>
-        </tr><tr>
-            <td><code>native</code></td>
-            <td>
-                <code><a class='link' href='#NativeCrashReport'>NativeCrashReport</a></code>
-            </td>
-            <td><p>Intended for a native exception.</p>
-</td>
-        </tr><tr>
-            <td><code>dart</code></td>
-            <td>
-                <code><a class='link' href='#RuntimeCrashReport'>RuntimeCrashReport</a></code>
-            </td>
-            <td><p>Intended for a Dart exception.</p>
-</td>
         </tr></table>
 
 ### DataProvider_GetData_Result {#DataProvider_GetData_Result}
@@ -977,6 +946,37 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr></table>
 
+### SpecificCrashReport {#SpecificCrashReport}
+*Defined in [fuchsia.feedback/crash_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#63)*
+
+<p>Represents a specific crash report.</p>
+<p>Add a new member when the server needs to special case how it handles certain annotations and
+attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code> for Javascript.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>generic</code></td>
+            <td>
+                <code><a class='link' href='#GenericCrashReport'>GenericCrashReport</a></code>
+            </td>
+            <td><p>Intended for arbitrary crashes, e.g., OOM, out-of-disk.</p>
+</td>
+        </tr><tr>
+            <td><code>native</code></td>
+            <td>
+                <code><a class='link' href='#NativeCrashReport'>NativeCrashReport</a></code>
+            </td>
+            <td><p>Intended for a native exception.</p>
+</td>
+        </tr><tr>
+            <td><code>dart</code></td>
+            <td>
+                <code><a class='link' href='#RuntimeCrashReport'>RuntimeCrashReport</a></code>
+            </td>
+            <td><p>Intended for a Dart exception.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -984,39 +984,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PROGRAM_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#20">MAX_PROGRAM_NAME_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#21">MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#22">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_EVENT_ID_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#23">MAX_EVENT_ID_LENGTH</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_CRASH_SIGNATURE_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CRASH_SIGNATURE_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#74">MAX_CRASH_SIGNATURE_LENGTH</a></td>
             <td>
                     <code>128</code>
@@ -1024,8 +992,8 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_EXCEPTION_TYPE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#93">MAX_EXCEPTION_TYPE_LENGTH</a></td>
+    <tr id="MAX_EVENT_ID_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#23">MAX_EVENT_ID_LENGTH</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1040,10 +1008,10 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#36">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+    <tr id="MAX_EXCEPTION_TYPE_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#93">MAX_EXCEPTION_TYPE_LENGTH</a></td>
             <td>
-                    <code>64</code>
+                    <code>128</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1056,10 +1024,42 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#21">MAX_NUM_ANNOTATIONS_PER_CRASH_REPORT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_NAMESPACE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#60">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
             <td>
                     <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#36">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#22">MAX_NUM_ATTACHMENTS_PER_CRASH_REPORT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_PROGRAM_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/crash_reporter.fidl#20">MAX_PROGRAM_NAME_LENGTH</a></td>
+            <td>
+                    <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

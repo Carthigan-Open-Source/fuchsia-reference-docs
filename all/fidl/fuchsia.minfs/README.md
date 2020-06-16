@@ -9,56 +9,6 @@
 *Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#55)*
 
 
-### GetMetrics {#GetMetrics}
-
-<p>Acquires metrics about the currently running filesystem.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>metrics</code></td>
-            <td>
-                <code><a class='link' href='#Metrics'>Metrics</a>?</code>
-            </td>
-        </tr></table>
-
-### ToggleMetrics {#ToggleMetrics}
-
-<p>Toggle the metrics collection system on or off.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### GetAllocatedRegions {#GetAllocatedRegions}
 
 <p>Retrieve information about allocated regions on the filesystem.</p>
@@ -89,6 +39,31 @@
             </td>
         </tr></table>
 
+### GetMetrics {#GetMetrics}
+
+<p>Acquires metrics about the currently running filesystem.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>metrics</code></td>
+            <td>
+                <code><a class='link' href='#Metrics'>Metrics</a>?</code>
+            </td>
+        </tr></table>
+
 ### GetMountState {#GetMountState}
 
 <p>Get mount state.</p>
@@ -114,9 +89,58 @@
             </td>
         </tr></table>
 
+### ToggleMetrics {#ToggleMetrics}
+
+<p>Toggle the metrics collection system on or off.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
+
+### BlockRegion {#BlockRegion}
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#49)*
+
+<p>Describes a contiguous run of allocated blocks.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>length</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Metrics {#Metrics}
 *Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#11)*
@@ -236,30 +260,6 @@ writes during mount or during replaying journal.</p>
             </td>
             <td><p>True if the journaling is enabled.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#49)*
-
-<p>Describes a contiguous run of allocated blocks.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>length</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>

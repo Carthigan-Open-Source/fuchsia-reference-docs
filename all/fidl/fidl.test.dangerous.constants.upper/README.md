@@ -242,30 +242,6 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="CO_AWAIT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#34">CO_AWAIT</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="CO_RETURN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#35">CO_RETURN</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="CO_YIELD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#36">CO_YIELD</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     <tr id="CODING_TRAITS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#37">CODING_TRAITS</a></td>
             <td>
@@ -298,16 +274,16 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="CONST_CAST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#41">CONST_CAST</a></td>
+    <tr id="CONSTEXPR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#42">CONSTEXPR</a></td>
             <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="CONSTEXPR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#42">CONSTEXPR</a></td>
+    <tr id="CONST_CAST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#41">CONST_CAST</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -332,6 +308,30 @@
         </tr>
     <tr id="COVARIANT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#45">COVARIANT</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="CO_AWAIT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#34">CO_AWAIT</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="CO_RETURN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#35">CO_RETURN</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="CO_YIELD">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#36">CO_YIELD</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -434,6 +434,14 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="EMPTY">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#61">EMPTY</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="ENCODER">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#58">ENCODER</a></td>
             <td>
@@ -452,14 +460,6 @@
         </tr>
     <tr id="ENUM">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#60">ENUM</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="EMPTY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#61">EMPTY</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -650,16 +650,16 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="HAS_INVALID_TAG">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#85">HAS_INVALID_TAG</a></td>
+    <tr id="HASH_CODE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#86">HASH_CODE</a></td>
             <td>
                     <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="HASH_CODE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#86">HASH_CODE</a></td>
+    <tr id="HAS_INVALID_TAG">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#85">HAS_INVALID_TAG</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -930,14 +930,6 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="NO_SUCH_METHOD">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#120">NO_SUCH_METHOD</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
     <tr id="NOEXCEPT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#121">NOEXCEPT</a></td>
             <td>
@@ -964,6 +956,14 @@
         </tr>
     <tr id="NOT_EQ">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#124">NOT_EQ</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="NO_SUCH_METHOD">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#120">NO_SUCH_METHOD</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1586,6 +1586,14 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="VALUES_MAP">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#204">VALUES_MAP</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="VALUE_OF">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#202">VALUE_OF</a></td>
             <td>
@@ -1596,14 +1604,6 @@
         </tr>
     <tr id="VALUE_UNION">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#203">VALUE_UNION</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="VALUES_MAP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.upper.test.fidl#204">VALUES_MAP</a></td>
             <td>
                     <code>1</code>
                 </td>

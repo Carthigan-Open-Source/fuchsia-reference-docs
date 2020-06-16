@@ -9,6 +9,31 @@
 *Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#59)*
 
 
+### GetBatteryInfo {#GetBatteryInfo}
+
+<p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BatteryInfo'>BatteryInfo</a></code>
+            </td>
+        </tr></table>
+
 ### GetPowerInfo {#GetPowerInfo}
 
 <p>Get device info.</p>
@@ -61,57 +86,9 @@ state is read via <code>GetPowerInfo</code>.</p>
             </td>
         </tr></table>
 
-### GetBatteryInfo {#GetBatteryInfo}
-
-<p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#BatteryInfo'>BatteryInfo</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### SourceInfo {#SourceInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#PowerType'>PowerType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### BatteryInfo {#BatteryInfo}
 *Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#30)*
@@ -212,27 +189,32 @@ negative is discharging</p>
         </tr>
 </table>
 
-
-
-## **ENUMS**
-
-### PowerType {#PowerType}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#8)*
+### SourceInfo {#SourceInfo}
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#18)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>AC</code></td>
-            <td><code>0</code></td>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#PowerType'>PowerType</a></code>
+            </td>
             <td></td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>BATTERY</code></td>
-            <td><code>1</code></td>
+            <td><code>state</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
             <td></td>
-        </tr></table>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
 
 ### BatteryUnit {#BatteryUnit}
 Type: <code>uint32</code>
@@ -254,6 +236,24 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### PowerType {#PowerType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>AC</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BATTERY</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -265,10 +265,18 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="POWER_STATE_ONLINE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#13">POWER_STATE_ONLINE</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="POWER_STATE_CHARGING">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#15">POWER_STATE_CHARGING</a></td>
             <td>
-                    <code>1</code>
+                    <code>4</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="POWER_STATE_CRITICAL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#16">POWER_STATE_CRITICAL</a></td>
+            <td>
+                    <code>8</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
@@ -281,18 +289,10 @@ Type: <code>uint32</code>
                 <td><code>uint8</code></td>
             <td></td>
         </tr>
-    <tr id="POWER_STATE_CHARGING">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#15">POWER_STATE_CHARGING</a></td>
+    <tr id="POWER_STATE_ONLINE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#13">POWER_STATE_ONLINE</a></td>
             <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-    <tr id="POWER_STATE_CRITICAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#16">POWER_STATE_CRITICAL</a></td>
-            <td>
-                    <code>8</code>
+                    <code>1</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>

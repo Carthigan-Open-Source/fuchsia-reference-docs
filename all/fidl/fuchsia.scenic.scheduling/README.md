@@ -7,41 +7,6 @@
 
 ## **STRUCTS**
 
-### FuturePresentationTimes {#FuturePresentationTimes}
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#37)*
-
-<p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
-that method description for more information.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>future_presentations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#PresentationInfo'>PresentationInfo</a>&gt;[8]</code>
-            </td>
-            <td><p>The future estimated presentation times. They represent the times Scenic
-intends to let the client's work be presented over the next few frames.
-These values may change after they are queried.</p>
-<p>Clients who wish to minimize latency should use these values to schedule
-their work accordingly.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>remaining_presents_in_flight_allowed</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>The amount of Present() calls the client is currently allowed. If the
-client calls Present() when this number is zero, the session will be
-shut down.</p>
-<p>This value is decremented every Present() call, and is incremented every
-OnFramePresented() event.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FramePresentedInfo {#FramePresentedInfo}
 *Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#55)*
 
@@ -78,11 +43,76 @@ content of this frame. These are ordered by present submission order.</p>
         </tr>
 </table>
 
+### FuturePresentationTimes {#FuturePresentationTimes}
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#37)*
+
+<p>The data type returned in <code>fuchsia.ui.scenic::RequestPresentationTimes</code>. See
+that method description for more information.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>future_presentations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PresentationInfo'>PresentationInfo</a>&gt;[8]</code>
+            </td>
+            <td><p>The future estimated presentation times. They represent the times Scenic
+intends to let the client's work be presented over the next few frames.
+These values may change after they are queried.</p>
+<p>Clients who wish to minimize latency should use these values to schedule
+their work accordingly.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>remaining_presents_in_flight_allowed</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>The amount of Present() calls the client is currently allowed. If the
+client calls Present() when this number is zero, the session will be
+shut down.</p>
+<p>This value is decremented every Present() call, and is incremented every
+OnFramePresented() event.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
 
 ## **TABLES**
+
+### PresentReceivedInfo {#PresentReceivedInfo}
+
+
+*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#26)*
+
+<p>The times we record for each Present2, expressed in nanoseconds in the
+<code>CLOCK_MONOTONIC</code> timebase.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>present_received_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time Scenic receives the Present2 call.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>latched_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time Scenic latched the Present2 call to. This is guaranteed to be
+greater than the <code>present_received_time</code>.</p>
+</td>
+        </tr></table>
 
 ### PresentationInfo {#PresentationInfo}
 
@@ -115,36 +145,6 @@ is guaranteed to be less than <code>presentation_time</code>.</p>
             </td>
             <td><p>The time in which the enqueued operations submitted before <code>latch_point</code>
 take visible effect. This time is usually but not necessarily vsync.</p>
-</td>
-        </tr></table>
-
-### PresentReceivedInfo {#PresentReceivedInfo}
-
-
-*Defined in [fuchsia.scenic.scheduling/prediction_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scenic.scheduling/prediction_info.fidl#26)*
-
-<p>The times we record for each Present2, expressed in nanoseconds in the
-<code>CLOCK_MONOTONIC</code> timebase.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>present_received_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The time Scenic receives the Present2 call.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>latched_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The time Scenic latched the Present2 call to. This is guaranteed to be
-greater than the <code>present_received_time</code>.</p>
 </td>
         </tr></table>
 

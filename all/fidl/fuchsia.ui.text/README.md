@@ -19,6 +19,156 @@ number passed to BeginEdit is still valid. TextField implementations can
 assume that there will only be one client at a time; they don't need to
 keep track of a separate transaction list for each client.</p>
 
+### AbortEdit {#AbortEdit}
+
+<p>Discards the current transaction.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### BeginEdit {#BeginEdit}
+
+<p>Starts a transaction. If it's called a second time with no CommitEdit()
+call, the changes from the first uncommitted transaction are discarded as
+though AbortEdit() was called.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### ClearComposition {#ClearComposition}
+
+<p>Clears both the composition range, and the composition highlight range.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### ClearDeadKeyHighlight {#ClearDeadKeyHighlight}
+
+<p>Clears the dead key highlight range.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### CommitEdit {#CommitEdit}
+
+<p>If the transaction's revision number (from BeginEdit) is still current,
+runs all edit commands queued in this transaction. If not, returns
+<code>BAD_REVISION</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+        </tr></table>
+
+### Contents {#Contents}
+
+<p>Returns string of unicode code points between two positions</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+        </tr><tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>contents</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>start</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+        </tr></table>
+
+### Distance {#Distance}
+
+<p>Returns number of unicode code points between two positions. If the position range.start is after
+range.end, then the range is considered <code>inverted</code> and distance will be negative.
+For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#Range'>Range</a></code>
+            </td>
+        </tr><tr>
+            <td><code>revision</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>distance</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+        </tr></table>
+
 ### OnUpdate {#OnUpdate}
 
 <p>Any time the revision number increments, this event fires, with the latest version of
@@ -77,134 +227,6 @@ initial state without waiting for an edit.</p>
             </td>
         </tr></table>
 
-### Distance {#Distance}
-
-<p>Returns number of unicode code points between two positions. If the position range.start is after
-range.end, then the range is considered <code>inverted</code> and distance will be negative.
-For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>range</code></td>
-            <td>
-                <code><a class='link' href='#Range'>Range</a></code>
-            </td>
-        </tr><tr>
-            <td><code>revision</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>distance</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-        </tr></table>
-
-### Contents {#Contents}
-
-<p>Returns string of unicode code points between two positions</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>range</code></td>
-            <td>
-                <code><a class='link' href='#Range'>Range</a></code>
-            </td>
-        </tr><tr>
-            <td><code>revision</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>contents</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>start</code></td>
-            <td>
-                <code><a class='link' href='#Position'>Position</a></code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-        </tr></table>
-
-### BeginEdit {#BeginEdit}
-
-<p>Starts a transaction. If it's called a second time with no CommitEdit()
-call, the changes from the first uncommitted transaction are discarded as
-though AbortEdit() was called.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>revision</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### CommitEdit {#CommitEdit}
-
-<p>If the transaction's revision number (from BeginEdit) is still current,
-runs all edit commands queued in this transaction. If not, returns
-<code>BAD_REVISION</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-        </tr></table>
-
-### AbortEdit {#AbortEdit}
-
-<p>Discards the current transaction.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ### Replace {#Replace}
 
 <p>Replaces text in the range with new_text. It's the client's
@@ -224,22 +246,6 @@ calls.</p>
             <td><code>new_text</code></td>
             <td>
                 <code>string</code>
-            </td>
-        </tr></table>
-
-
-
-### SetSelection {#SetSelection}
-
-<p>Sets the selection range.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>selection</code></td>
-            <td>
-                <code><a class='link' href='#Selection'>Selection</a></code>
             </td>
         </tr></table>
 
@@ -267,17 +273,6 @@ see TextState's comments.</p>
 
 
 
-### ClearComposition {#ClearComposition}
-
-<p>Clears both the composition range, and the composition highlight range.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ### SetDeadKeyHighlight {#SetDeadKeyHighlight}
 
 <p>Sets the dead key highlight range. For more info, see TextState's comments.</p>
@@ -294,14 +289,19 @@ see TextState's comments.</p>
 
 
 
-### ClearDeadKeyHighlight {#ClearDeadKeyHighlight}
+### SetSelection {#SetSelection}
 
-<p>Clears the dead key highlight range.</p>
+<p>Sets the selection range.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>selection</code></td>
+            <td>
+                <code><a class='link' href='#Selection'>Selection</a></code>
+            </td>
+        </tr></table>
 
 
 
@@ -391,6 +391,33 @@ revisions.</p>
         </tr>
 </table>
 
+### Range {#Range}
+*Defined in [fuchsia.ui.text/primitives.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/primitives.fidl#50)*
+
+<p>A range is the grapheme clusters between <code>start</code> and <code>end</code>. When sending
+ranges to clients, TextField must ensure <code>start</code> is always upstream of
+<code>end</code>. However, when receiving ranges from clients, it should accept
+<code>start</code> and <code>end</code> in any order.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>start</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>end</code></td>
+            <td>
+                <code><a class='link' href='#Position'>Position</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Selection {#Selection}
 *Defined in [fuchsia.ui.text/primitives.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/primitives.fidl#31)*
 
@@ -428,58 +455,9 @@ special code is needed to handle crossing the boundary in the model.</p>
         </tr>
 </table>
 
-### Range {#Range}
-*Defined in [fuchsia.ui.text/primitives.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/primitives.fidl#50)*
-
-<p>A range is the grapheme clusters between <code>start</code> and <code>end</code>. When sending
-ranges to clients, TextField must ensure <code>start</code> is always upstream of
-<code>end</code>. However, when receiving ranges from clients, it should accept
-<code>start</code> and <code>end</code> in any order.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>start</code></td>
-            <td>
-                <code><a class='link' href='#Position'>Position</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>end</code></td>
-            <td>
-                <code><a class='link' href='#Position'>Position</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
-
-### SelectionAnchor {#SelectionAnchor}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.text/primitives.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/primitives.fidl#41)*
-
-<p>Selection anchor states which edge of the selection is the anchor, and which
-is the focus. While holding down shift and using the arrow keys, or while
-dragging across some text to select it, the anchor is the edge that stays in
-place, and the focus is the edge that moves around.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ANCHORED_AT_START</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ANCHORED_AT_END</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
 
 ### Affinity {#Affinity}
 Type: <code>uint32</code>
@@ -544,6 +522,28 @@ Indicates a bug with client code.</p>
 appropriately). For a distance() request, indicates the number of characters between the
 two position is unknowably large.</p>
 </td>
+        </tr></table>
+
+### SelectionAnchor {#SelectionAnchor}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.text/primitives.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.text/primitives.fidl#41)*
+
+<p>Selection anchor states which edge of the selection is the anchor, and which
+is the focus. While holding down shift and using the arrow keys, or while
+dragging across some text to select it, the anchor is the edge that stays in
+place, and the focus is the edge that moves around.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ANCHORED_AT_START</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ANCHORED_AT_END</code></td>
+            <td><code>2</code></td>
+            <td></td>
         </tr></table>
 
 

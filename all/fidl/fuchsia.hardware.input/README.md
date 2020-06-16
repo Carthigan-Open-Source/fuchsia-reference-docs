@@ -5,37 +5,6 @@
 
 ## **PROTOCOLS**
 
-## DeviceReportsReader {#DeviceReportsReader}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#50)*
-
-<p>Each <code>DeviceReportsReader</code> has its own FIFO of reports in the driver.
-Calling <code>ReadReports</code> drains the Report FIFO. If the Report FIFO
-fills up between calls to <code>ReadReports</code> the channel will be closed.</p>
-
-### ReadReports {#ReadReports}
-
-<p>This is a Hanging-Get function to read the reports in the
-Report FIFO. This will block until there is at least one
-report available.
-If there is already one outstanding Hanging-Get, calling this
-again will return ZX_ERR_ALREADY_BOUND.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DeviceReportsReader_ReadReports_Result'>DeviceReportsReader_ReadReports_Result</a></code>
-            </td>
-        </tr></table>
-
 ## Device {#Device}
 *Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#61)*
 
@@ -81,26 +50,6 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             </td>
         </tr></table>
 
-### GetReportDesc {#GetReportDesc}
-
-<p>Get the report descriptor</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>desc</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr></table>
-
 ### GetDeviceReportsReader {#GetDeviceReportsReader}
 
 <p>Open a new DeviceReportsReader on this device. Opening a DeviceReportsReader
@@ -124,6 +73,91 @@ allocates a new FIFO for receiving input reports.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Device_GetDeviceReportsReader_Result'>Device_GetDeviceReportsReader_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetReport {#GetReport}
+
+<p>Send a request to the hardware for a given report described by type and id.
+Returns the hardware's response. This interface is not intended
+to be used for continuous polling of the reports.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ReportType'>ReportType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#ReportId'>ReportId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>report</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr></table>
+
+### GetReportDesc {#GetReportDesc}
+
+<p>Get the report descriptor</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>desc</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]</code>
+            </td>
+        </tr></table>
+
+### GetReportsEvent {#GetReportsEvent}
+
+<p>Receive an event that will signal on <code>ZX_USER_SIGNAL_0</code> when there are reports in the
+Device's report FIFO. This signal will be de-asserted when there are no
+reports in the Device's report FIFO. This event can be re-used each time
+the client wishes to know if there are reports in the FIFO.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
             </td>
         </tr></table>
 
@@ -192,71 +226,6 @@ wait on the event from <code>GetReportsEvent</code>.</p>
             </td>
         </tr></table>
 
-### GetReportsEvent {#GetReportsEvent}
-
-<p>Receive an event that will signal on <code>ZX_USER_SIGNAL_0</code> when there are reports in the
-Device's report FIFO. This signal will be de-asserted when there are no
-reports in the Device's report FIFO. This event can be re-used each time
-the client wishes to know if there are reports in the FIFO.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr></table>
-
-### GetReport {#GetReport}
-
-<p>Send a request to the hardware for a given report described by type and id.
-Returns the hardware's response. This interface is not intended
-to be used for continuous polling of the reports.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ReportType'>ReportType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ReportId'>ReportId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]</code>
-            </td>
-        </tr></table>
-
 ### SetReport {#SetReport}
 
 <p>Set a single report of the given (type, id) pair.</p>
@@ -308,34 +277,40 @@ to be used for continuous polling of the reports.</p>
 
 
 
+## DeviceReportsReader {#DeviceReportsReader}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#50)*
+
+<p>Each <code>DeviceReportsReader</code> has its own FIFO of reports in the driver.
+Calling <code>ReadReports</code> drains the Report FIFO. If the Report FIFO
+fills up between calls to <code>ReadReports</code> the channel will be closed.</p>
+
+### ReadReports {#ReadReports}
+
+<p>This is a Hanging-Get function to read the reports in the
+Report FIFO. This will block until there is at least one
+report available.
+If there is already one outstanding Hanging-Get, calling this
+again will return ZX_ERR_ALREADY_BOUND.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DeviceReportsReader_ReadReports_Result'>DeviceReportsReader_ReadReports_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### DeviceReportsReader_ReadReports_Response {#DeviceReportsReader_ReadReports_Response}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#56)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>reports</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Report'>Report</a>&gt;[50]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Device_GetDeviceReportsReader_Response {#Device_GetDeviceReportsReader_Response}
-*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#74)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
 
 ### DeviceIds {#DeviceIds}
 *Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#33)*
@@ -370,6 +345,31 @@ will be used instead.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### DeviceReportsReader_ReadReports_Response {#DeviceReportsReader_ReadReports_Response}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>reports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Report'>Report</a>&gt;[50]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetDeviceReportsReader_Response {#Device_GetDeviceReportsReader_Response}
+*Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#74)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Report {#Report}
@@ -505,12 +505,12 @@ Type: <code>uint8</code>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_REPORT_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#18">MAX_REPORT_LEN</a></td>
+    <tr id="MAX_REPORTS_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#20">MAX_REPORTS_COUNT</a></td>
             <td>
-                    <code>8192</code>
+                    <code>50</code>
                 </td>
-                <td><code>uint16</code></td>
+                <td><code>uint32</code></td>
             <td></td>
         </tr>
     <tr id="MAX_REPORT_DATA">
@@ -521,12 +521,12 @@ Type: <code>uint8</code>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_REPORTS_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#20">MAX_REPORTS_COUNT</a></td>
+    <tr id="MAX_REPORT_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#18">MAX_REPORT_LEN</a></td>
             <td>
-                    <code>50</code>
+                    <code>8192</code>
                 </td>
-                <td><code>uint32</code></td>
+                <td><code>uint16</code></td>
             <td></td>
         </tr>
     

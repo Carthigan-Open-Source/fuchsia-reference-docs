@@ -10,29 +10,6 @@
 
 <p>Interface that provides cast config data.</p>
 
-### Watch {#Watch}
-
-<p>Requests a buffer containing cast config data.
-This call implements the Hanging Get protocol as detailed in
-https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-hanging-gets</p>
-<p>All error cases are terminal, clients should not retry on error.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_Watch_Result'>Provider_Watch_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Notify {#Notify}
 
 <p>Notifies the config provider of the config status.</p>
@@ -58,6 +35,29 @@ is appropriate.</p>
             <td><code>retry</code></td>
             <td>
                 <code>bool</code>
+            </td>
+        </tr></table>
+
+### Watch {#Watch}
+
+<p>Requests a buffer containing cast config data.
+This call implements the Hanging Get protocol as detailed in
+https://fuchsia.dev/fuchsia-src/development/api/fidl.md#delay-responses-using-hanging-gets</p>
+<p>All error cases are terminal, clients should not retry on error.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_Watch_Result'>Provider_Watch_Result</a></code>
             </td>
         </tr></table>
 

@@ -56,81 +56,6 @@ Other errors indicate internal failure.</p>
 
 ## **STRUCTS**
 
-### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#64)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#BandwidthInfo'>BandwidthInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BandwidthMeasurementConfig {#BandwidthMeasurementConfig}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#12)*
-
-<p>Configures bus hardware to make one measurement.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>cycles_to_measure</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>How many bus cycles to perform the measurement over.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channels</code></td>
-            <td>
-                <code>uint64[8]</code>
-            </td>
-            <td><p>Contains which ports to aggregate for each channel.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### GrantedCyclesResult {#GrantedCyclesResult}
-*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#22)*
-
-<p>Contains the actual cycles granted to each channel. Not all hardware
-supports all 3 counters. If a counter is not supported the value
-returned is zero.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>read_cycles</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>write_cycles</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>readwrite_cycles</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### BandwidthInfo {#BandwidthInfo}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#28)*
 
@@ -169,6 +94,81 @@ returned is zero.</p>
             <td><code>total</code></td>
             <td>
                 <code><a class='link' href='#GrantedCyclesResult'>GrantedCyclesResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BandwidthMeasurementConfig {#BandwidthMeasurementConfig}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#12)*
+
+<p>Configures bus hardware to make one measurement.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>cycles_to_measure</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>How many bus cycles to perform the measurement over.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channels</code></td>
+            <td>
+                <code>uint64[8]</code>
+            </td>
+            <td><p>Contains which ports to aggregate for each channel.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#64)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BandwidthInfo'>BandwidthInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### GrantedCyclesResult {#GrantedCyclesResult}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#22)*
+
+<p>Contains the actual cycles granted to each channel. Not all hardware
+supports all 3 counters. If a counter is not supported the value
+returned is zero.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>read_cycles</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>write_cycles</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>readwrite_cycles</code></td>
+            <td>
+                <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>

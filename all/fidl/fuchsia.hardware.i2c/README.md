@@ -197,18 +197,18 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TRANSFER_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#9">MAX_TRANSFER_SIZE</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COUNT_SEGMENTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#10">MAX_COUNT_SEGMENTS</a></td>
             <td>
-                    <code>8196</code>
+                    <code>8</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_COUNT_SEGMENTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#10">MAX_COUNT_SEGMENTS</a></td>
+    <tr id="MAX_TRANSFER_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#9">MAX_TRANSFER_SIZE</a></td>
             <td>
-                    <code>8</code>
+                    <code>8196</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

@@ -5,670 +5,6 @@
 
 ## **PROTOCOLS**
 
-## PayloadStream {#PayloadStream}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#68)*
-
-<p>Protocol for streaming the FVM payload.</p>
-
-### RegisterVmo {#RegisterVmo}
-
-<p>Registers a VMO to stream into.</p>
-<p>This can be called once per PayloadStream.
-Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### ReadData {#ReadData}
-
-<p>Reads data into the pre-registered vmo.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ReadResult'>ReadResult</a></code>
-            </td>
-        </tr></table>
-
-## Paver {#Paver}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#80)*
-
-
-### FindDataSink {#FindDataSink}
-
-<p>Attempts to auto-discover the data sink where assets and volumes will get paved to.
-On devices with GPT, the partition must have a valid FVM partition in order for
-auto-discovery to find it. If multiple devices are found suitable, error is returned.</p>
-<p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data_sink</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DataSink'>DataSink</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### UseBlockDevice {#UseBlockDevice}
-
-<p>Provide a block device to use as a data sink. Assets and volumes will be paved to
-partitions within this block device.</p>
-<p>It assumes that channel backing <code>block_device</code> also implements <code>fuchsia.io.Node</code> for now.</p>
-<p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>block_device</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#Block'>Block</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>data_sink</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DynamicDataSink'>DynamicDataSink</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### FindBootManager {#FindBootManager}
-
-<p>Attempts to auto-discover the boot manager.</p>
-<p><code>boot_manager</code> will be closed on error, with an epitaph provided on failure reason.
-ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always booted from.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>boot_manager</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#BootManager'>BootManager</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#120)*
-
-<p>Some platforms may implement the Flush() fidl interface of DataSink/BootManager. For these
-platforms, the update of some system images and A/B configuration is not persisted to storage
-immediately and only buffered internally when the write fidl interfaces return. The data is
-guaranteed to be persisted only after the Flush() interfaces are called.</p>
-<p>If not implemented, Flush() is no-op and system images and A/B configuration will be persisted
-to storage immediately after the write fidl interfaces return.</p>
-<p>For all platforms, it is guaranteed that if DataSink.Flush() is implemented, BootManager.Flush()
-is implemented as well. Therefore, in the context of system update, both of the following update
-sequences are safe in the sense that, new A/B configuration will not be persisted to storage
-before new system images.
-DataSink.Write<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Set<a href="">...</a> --&gt; BootManager.Flush()
-DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Flush()</p>
-<p>Protocol for reading and writing boot partitions.</p>
-
-### ReadAsset {#ReadAsset}
-
-<p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
-vmo and returns it.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
-            <td>
-                <code><a class='link' href='#Configuration'>Configuration</a></code>
-            </td>
-        </tr><tr>
-            <td><code>asset</code></td>
-            <td>
-                <code><a class='link' href='#Asset'>Asset</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DataSink_ReadAsset_Result'>DataSink_ReadAsset_Result</a></code>
-            </td>
-        </tr></table>
-
-### WriteAsset {#WriteAsset}
-
-<p>Writes partition corresponding to <code>configuration</code> and <code>asset</code> with data from <code>payload</code>.
-<code>payload</code> may need to be resized to the partition size, so the provided vmo must have
-been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
-<code>ZX_VMO_CHILD_RESIZABLE</code>. Will zero out rest of the partition if <code>payload</code> is smaller
-than the size of the partition being written.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>configuration</code> specifies active configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
-            <td>
-                <code><a class='link' href='#Configuration'>Configuration</a></code>
-            </td>
-        </tr><tr>
-            <td><code>asset</code></td>
-            <td>
-                <code><a class='link' href='#Asset'>Asset</a></code>
-            </td>
-        </tr><tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WriteFirmware {#WriteFirmware}
-
-<p>Writes firmware data from <code>payload</code>.</p>
-<p><code>type</code> is a device-specific string identifying the payload contents,
-used to select the proper paving logic. For example, a device with
-multiple bootloader stages might send them as separate calls to
-<code>WriteFirmware()</code>, differentiated by <code>type</code>. An empty string
-indicates the default type.</p>
-<p><code>payload</code> may need to be resized to the partition size, so the provided
-vmo must have been created with <code>ZX_VMO_RESIZABLE</code> or must be a child
-VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-        </tr><tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#WriteFirmwareResult'>WriteFirmwareResult</a></code>
-            </td>
-        </tr></table>
-
-### WriteVolumes {#WriteVolumes}
-
-<p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
-configurations.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#PayloadStream'>PayloadStream</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WriteBootloader {#WriteBootloader}
-
-<p>Writes bootloader partition with data from <code>payload</code>.</p>
-<p><code>payload</code> may need to be resized to the partition size, so the provided vmo must have
-been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
-<code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WriteDataFile {#WriteDataFile}
-
-<p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>filename</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr><tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WipeVolume {#WipeVolume}
-
-<p>Wipes the FVM partition from the device. Should not be confused with factory reset, which
-is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
-<p>Notable use cases include recovering from corrupted FVM as well as setting device to a
-&quot;clean&quot; state for automation.</p>
-<p>If <code>block_device</code> is not provided, the paver will perform a search for the the FVM.
-If multiple block devices have valid GPT, <code>block_device</code> can be provided to specify
-which one to target. It assumed that channel backing <code>block_device</code> also implements
-<code>fuchsia.io.Node</code> for now.</p>
-<p>On success, returns a channel to the initialized FVM volume.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DataSink_WipeVolume_Result'>DataSink_WipeVolume_Result</a></code>
-            </td>
-        </tr></table>
-
-### Flush {#Flush}
-
-<p>Flush all previously buffered writes to persistent storage.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
-
-<p>Specialized DataSink with dynamic partition tables.</p>
-
-### ReadAsset {#ReadAsset}
-
-<p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
-vmo and returns it.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
-            <td>
-                <code><a class='link' href='#Configuration'>Configuration</a></code>
-            </td>
-        </tr><tr>
-            <td><code>asset</code></td>
-            <td>
-                <code><a class='link' href='#Asset'>Asset</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DataSink_ReadAsset_Result'>DataSink_ReadAsset_Result</a></code>
-            </td>
-        </tr></table>
-
-### WriteAsset {#WriteAsset}
-
-<p>Writes partition corresponding to <code>configuration</code> and <code>asset</code> with data from <code>payload</code>.
-<code>payload</code> may need to be resized to the partition size, so the provided vmo must have
-been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
-<code>ZX_VMO_CHILD_RESIZABLE</code>. Will zero out rest of the partition if <code>payload</code> is smaller
-than the size of the partition being written.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>configuration</code> specifies active configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
-            <td>
-                <code><a class='link' href='#Configuration'>Configuration</a></code>
-            </td>
-        </tr><tr>
-            <td><code>asset</code></td>
-            <td>
-                <code><a class='link' href='#Asset'>Asset</a></code>
-            </td>
-        </tr><tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WriteFirmware {#WriteFirmware}
-
-<p>Writes firmware data from <code>payload</code>.</p>
-<p><code>type</code> is a device-specific string identifying the payload contents,
-used to select the proper paving logic. For example, a device with
-multiple bootloader stages might send them as separate calls to
-<code>WriteFirmware()</code>, differentiated by <code>type</code>. An empty string
-indicates the default type.</p>
-<p><code>payload</code> may need to be resized to the partition size, so the provided
-vmo must have been created with <code>ZX_VMO_RESIZABLE</code> or must be a child
-VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-        </tr><tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#WriteFirmwareResult'>WriteFirmwareResult</a></code>
-            </td>
-        </tr></table>
-
-### WriteVolumes {#WriteVolumes}
-
-<p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
-configurations.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='#PayloadStream'>PayloadStream</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WriteBootloader {#WriteBootloader}
-
-<p>Writes bootloader partition with data from <code>payload</code>.</p>
-<p><code>payload</code> may need to be resized to the partition size, so the provided vmo must have
-been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
-<code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WriteDataFile {#WriteDataFile}
-
-<p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>filename</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-        </tr><tr>
-            <td><code>payload</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WipeVolume {#WipeVolume}
-
-<p>Wipes the FVM partition from the device. Should not be confused with factory reset, which
-is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
-<p>Notable use cases include recovering from corrupted FVM as well as setting device to a
-&quot;clean&quot; state for automation.</p>
-<p>If <code>block_device</code> is not provided, the paver will perform a search for the the FVM.
-If multiple block devices have valid GPT, <code>block_device</code> can be provided to specify
-which one to target. It assumed that channel backing <code>block_device</code> also implements
-<code>fuchsia.io.Node</code> for now.</p>
-<p>On success, returns a channel to the initialized FVM volume.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DataSink_WipeVolume_Result'>DataSink_WipeVolume_Result</a></code>
-            </td>
-        </tr></table>
-
-### Flush {#Flush}
-
-<p>Flush all previously buffered writes to persistent storage.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### InitializePartitionTables {#InitializePartitionTables}
-
-<p>Initializes partitions on given block device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### WipePartitionTables {#WipePartitionTables}
-
-<p>Wipes all entries from the partition table of the specified block device.
-Currently only supported on devices with a GPT.</p>
-<p><em>WARNING</em>: This API may destructively remove non-fuchsia maintained partitions from
-the block device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ## BootManager {#BootManager}
 *Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#205)*
 
@@ -676,6 +12,26 @@ the block device.</p>
 <p>All functions will first check the A/B/R metadata and reset it to
 the default state if it's invalid.
 The new configuration is not guaranteed to persist to storage before Flush() is called.</p>
+
+### Flush {#Flush}
+
+<p>Flush all previously buffered writes to persistent storage.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### QueryActiveConfiguration {#QueryActiveConfiguration}
 
@@ -720,6 +76,30 @@ The new configuration is not guaranteed to persist to storage before Flush() is 
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryConfigurationStatus_Result'>BootManager_QueryConfigurationStatus_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetActiveConfigurationHealthy {#SetActiveConfigurationHealthy}
+
+<p>Updates persistent metadata identifying that active configuration is stable. Used to signal
+&quot;rollback to previous slot&quot; logic is not needed anymore. Meant to be called in subsequent
+boot attempt after <code>SetActiveConfiguration</code> was called. Will return error if active
+configuration is currently unbootable.</p>
+<p>If the configuration is already marked healthy, no action is taken.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -787,29 +167,22 @@ error during health check. This method would be then called on the new configura
             </td>
         </tr></table>
 
-### SetActiveConfigurationHealthy {#SetActiveConfigurationHealthy}
+## DataSink {#DataSink}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#120)*
 
-<p>Updates persistent metadata identifying that active configuration is stable. Used to signal
-&quot;rollback to previous slot&quot; logic is not needed anymore. Meant to be called in subsequent
-boot attempt after <code>SetActiveConfiguration</code> was called. Will return error if active
-configuration is currently unbootable.</p>
-<p>If the configuration is already marked healthy, no action is taken.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
+<p>Some platforms may implement the Flush() fidl interface of DataSink/BootManager. For these
+platforms, the update of some system images and A/B configuration is not persisted to storage
+immediately and only buffered internally when the write fidl interfaces return. The data is
+guaranteed to be persisted only after the Flush() interfaces are called.</p>
+<p>If not implemented, Flush() is no-op and system images and A/B configuration will be persisted
+to storage immediately after the write fidl interfaces return.</p>
+<p>For all platforms, it is guaranteed that if DataSink.Flush() is implemented, BootManager.Flush()
+is implemented as well. Therefore, in the context of system update, both of the following update
+sequences are safe in the sense that, new A/B configuration will not be persisted to storage
+before new system images.
+DataSink.Write<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Set<a href="">...</a> --&gt; BootManager.Flush()
+DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Flush()</p>
+<p>Protocol for reading and writing boot partitions.</p>
 
 ### Flush {#Flush}
 
@@ -831,41 +204,636 @@ configuration is currently unbootable.</p>
             </td>
         </tr></table>
 
+### ReadAsset {#ReadAsset}
 
+<p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
+vmo and returns it.</p>
 
-## **STRUCTS**
-
-### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#124)*
-
-
-
+#### Request
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr><tr>
             <td><code>asset</code></td>
+            <td>
+                <code><a class='link' href='#Asset'>Asset</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DataSink_ReadAsset_Result'>DataSink_ReadAsset_Result</a></code>
+            </td>
+        </tr></table>
+
+### WipeVolume {#WipeVolume}
+
+<p>Wipes the FVM partition from the device. Should not be confused with factory reset, which
+is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
+<p>Notable use cases include recovering from corrupted FVM as well as setting device to a
+&quot;clean&quot; state for automation.</p>
+<p>If <code>block_device</code> is not provided, the paver will perform a search for the the FVM.
+If multiple block devices have valid GPT, <code>block_device</code> can be provided to specify
+which one to target. It assumed that channel backing <code>block_device</code> also implements
+<code>fuchsia.io.Node</code> for now.</p>
+<p>On success, returns a channel to the initialized FVM volume.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DataSink_WipeVolume_Result'>DataSink_WipeVolume_Result</a></code>
+            </td>
+        </tr></table>
+
+### WriteAsset {#WriteAsset}
+
+<p>Writes partition corresponding to <code>configuration</code> and <code>asset</code> with data from <code>payload</code>.
+<code>payload</code> may need to be resized to the partition size, so the provided vmo must have
+been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
+<code>ZX_VMO_CHILD_RESIZABLE</code>. Will zero out rest of the partition if <code>payload</code> is smaller
+than the size of the partition being written.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>configuration</code> specifies active configuration.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr><tr>
+            <td><code>asset</code></td>
+            <td>
+                <code><a class='link' href='#Asset'>Asset</a></code>
+            </td>
+        </tr><tr>
+            <td><code>payload</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#179)*
+        </tr></table>
 
 
-
+#### Response
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>volume</code></td>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.block.volume/'>fuchsia.hardware.block.volume</a>/<a class='link' href='../fuchsia.hardware.block.volume/#VolumeManager'>VolumeManager</a>&gt;</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
+        </tr></table>
+
+### WriteBootloader {#WriteBootloader}
+
+<p>Writes bootloader partition with data from <code>payload</code>.</p>
+<p><code>payload</code> may need to be resized to the partition size, so the provided vmo must have
+been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
+<code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WriteDataFile {#WriteDataFile}
+
+<p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filename</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WriteFirmware {#WriteFirmware}
+
+<p>Writes firmware data from <code>payload</code>.</p>
+<p><code>type</code> is a device-specific string identifying the payload contents,
+used to select the proper paving logic. For example, a device with
+multiple bootloader stages might send them as separate calls to
+<code>WriteFirmware()</code>, differentiated by <code>type</code>. An empty string
+indicates the default type.</p>
+<p><code>payload</code> may need to be resized to the partition size, so the provided
+vmo must have been created with <code>ZX_VMO_RESIZABLE</code> or must be a child
+VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>type</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#WriteFirmwareResult'>WriteFirmwareResult</a></code>
+            </td>
+        </tr></table>
+
+### WriteVolumes {#WriteVolumes}
+
+<p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
+configurations.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PayloadStream'>PayloadStream</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+## DynamicDataSink {#DynamicDataSink}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
+
+<p>Specialized DataSink with dynamic partition tables.</p>
+
+### Flush {#Flush}
+
+<p>Flush all previously buffered writes to persistent storage.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### InitializePartitionTables {#InitializePartitionTables}
+
+<p>Initializes partitions on given block device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ReadAsset {#ReadAsset}
+
+<p>Reads partition corresponding to <code>configuration</code> and <code>asset</code> into a
+vmo and returns it.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr><tr>
+            <td><code>asset</code></td>
+            <td>
+                <code><a class='link' href='#Asset'>Asset</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DataSink_ReadAsset_Result'>DataSink_ReadAsset_Result</a></code>
+            </td>
+        </tr></table>
+
+### WipePartitionTables {#WipePartitionTables}
+
+<p>Wipes all entries from the partition table of the specified block device.
+Currently only supported on devices with a GPT.</p>
+<p><em>WARNING</em>: This API may destructively remove non-fuchsia maintained partitions from
+the block device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WipeVolume {#WipeVolume}
+
+<p>Wipes the FVM partition from the device. Should not be confused with factory reset, which
+is less intrusive. The result is that the default FVM volumes are re-created, but empty.</p>
+<p>Notable use cases include recovering from corrupted FVM as well as setting device to a
+&quot;clean&quot; state for automation.</p>
+<p>If <code>block_device</code> is not provided, the paver will perform a search for the the FVM.
+If multiple block devices have valid GPT, <code>block_device</code> can be provided to specify
+which one to target. It assumed that channel backing <code>block_device</code> also implements
+<code>fuchsia.io.Node</code> for now.</p>
+<p>On success, returns a channel to the initialized FVM volume.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DataSink_WipeVolume_Result'>DataSink_WipeVolume_Result</a></code>
+            </td>
+        </tr></table>
+
+### WriteAsset {#WriteAsset}
+
+<p>Writes partition corresponding to <code>configuration</code> and <code>asset</code> with data from <code>payload</code>.
+<code>payload</code> may need to be resized to the partition size, so the provided vmo must have
+been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
+<code>ZX_VMO_CHILD_RESIZABLE</code>. Will zero out rest of the partition if <code>payload</code> is smaller
+than the size of the partition being written.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>configuration</code> specifies active configuration.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr><tr>
+            <td><code>asset</code></td>
+            <td>
+                <code><a class='link' href='#Asset'>Asset</a></code>
+            </td>
+        </tr><tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WriteBootloader {#WriteBootloader}
+
+<p>Writes bootloader partition with data from <code>payload</code>.</p>
+<p><code>payload</code> may need to be resized to the partition size, so the provided vmo must have
+been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was created with
+<code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WriteDataFile {#WriteDataFile}
+
+<p>Writes /data/<code>filename</code> with data from <code>payload</code>. Overwrites file if it already exists.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filename</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### WriteFirmware {#WriteFirmware}
+
+<p>Writes firmware data from <code>payload</code>.</p>
+<p><code>type</code> is a device-specific string identifying the payload contents,
+used to select the proper paving logic. For example, a device with
+multiple bootloader stages might send them as separate calls to
+<code>WriteFirmware()</code>, differentiated by <code>type</code>. An empty string
+indicates the default type.</p>
+<p><code>payload</code> may need to be resized to the partition size, so the provided
+vmo must have been created with <code>ZX_VMO_RESIZABLE</code> or must be a child
+VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>type</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#WriteFirmwareResult'>WriteFirmwareResult</a></code>
+            </td>
+        </tr></table>
+
+### WriteVolumes {#WriteVolumes}
+
+<p>Writes FVM with data from streamed via <code>payload</code>. This potentially affects all
+configurations.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='#PayloadStream'>PayloadStream</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+## Paver {#Paver}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#80)*
+
+
+### FindBootManager {#FindBootManager}
+
+<p>Attempts to auto-discover the boot manager.</p>
+<p><code>boot_manager</code> will be closed on error, with an epitaph provided on failure reason.
+ZX_ERR_NOT_SUPPORTED indicates lack of support and configuration A is always booted from.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>boot_manager</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#BootManager'>BootManager</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### FindDataSink {#FindDataSink}
+
+<p>Attempts to auto-discover the data sink where assets and volumes will get paved to.
+On devices with GPT, the partition must have a valid FVM partition in order for
+auto-discovery to find it. If multiple devices are found suitable, error is returned.</p>
+<p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data_sink</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DataSink'>DataSink</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### UseBlockDevice {#UseBlockDevice}
+
+<p>Provide a block device to use as a data sink. Assets and volumes will be paved to
+partitions within this block device.</p>
+<p>It assumes that channel backing <code>block_device</code> also implements <code>fuchsia.io.Node</code> for now.</p>
+<p><code>data_sink</code> will be closed on error, with an epitaph provided on failure reason.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>block_device</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#Block'>Block</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>data_sink</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DynamicDataSink'>DynamicDataSink</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## PayloadStream {#PayloadStream}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#68)*
+
+<p>Protocol for streaming the FVM payload.</p>
+
+### ReadData {#ReadData}
+
+<p>Reads data into the pre-registered vmo.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ReadResult'>ReadResult</a></code>
+            </td>
+        </tr></table>
+
+### RegisterVmo {#RegisterVmo}
+
+<p>Registers a VMO to stream into.</p>
+<p>This can be called once per PayloadStream.
+Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
 *Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#207)*
@@ -893,6 +861,38 @@ configuration is currently unbootable.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#ConfigurationStatus'>ConfigurationStatus</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#124)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>asset</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#179)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>volume</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.block.volume/'>fuchsia.hardware.block.volume</a>/<a class='link' href='../fuchsia.hardware.block.volume/#VolumeManager'>VolumeManager</a>&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -928,6 +928,28 @@ configuration is currently unbootable.</p>
 
 ## **ENUMS**
 
+### Asset {#Asset}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#22)*
+
+<p>Describes assets which may be updated. Each asset has 3 versions, each tied to a particular
+configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>KERNEL</code></td>
+            <td><code>1</code></td>
+            <td><p>Zircon Boot Image (ZBI) containing the kernel image as well as bootfs.</p>
+</td>
+        </tr><tr>
+            <td><code>VERIFIED_BOOT_METADATA</code></td>
+            <td><code>2</code></td>
+            <td><p>Metadata used for verified boot purposes.</p>
+</td>
+        </tr></table>
+
 ### Configuration {#Configuration}
 Type: <code>uint32</code>
 
@@ -949,28 +971,6 @@ Type: <code>uint32</code>
             <td><code>RECOVERY</code></td>
             <td><code>3</code></td>
             <td></td>
-        </tr></table>
-
-### Asset {#Asset}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#22)*
-
-<p>Describes assets which may be updated. Each asset has 3 versions, each tied to a particular
-configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>KERNEL</code></td>
-            <td><code>1</code></td>
-            <td><p>Zircon Boot Image (ZBI) containing the kernel image as well as bootfs.</p>
-</td>
-        </tr><tr>
-            <td><code>VERIFIED_BOOT_METADATA</code></td>
-            <td><code>2</code></td>
-            <td><p>Metadata used for verified boot purposes.</p>
-</td>
         </tr></table>
 
 ### ConfigurationStatus {#ConfigurationStatus}
@@ -1005,44 +1005,6 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#124)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DataSink_ReadAsset_Response'>DataSink_ReadAsset_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#179)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DataSink_WipeVolume_Response'>DataSink_WipeVolume_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
 *Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#207)*
 
@@ -1071,6 +1033,44 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryConfigurationStatus_Response'>BootManager_QueryConfigurationStatus_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#124)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DataSink_ReadAsset_Response'>DataSink_ReadAsset_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#179)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#DataSink_WipeVolume_Response'>DataSink_WipeVolume_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

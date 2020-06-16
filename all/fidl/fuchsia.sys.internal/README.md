@@ -5,29 +5,6 @@
 
 ## **PROTOCOLS**
 
-## ComponentEventProvider {#ComponentEventProvider}
-*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl#12)*
-
-<p>Service exposed by appmgr that enables a component (such as archivist) to listen for
-lifecycle events of components in the realm tree.</p>
-
-### SetListener {#SetListener}
-
-<p>Requests a hook to get lifecycle events for the realm from where this service
-was connected to.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#ComponentEventListener'>ComponentEventListener</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## ComponentEventListener {#ComponentEventListener}
 *Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl#24)*
 
@@ -36,6 +13,28 @@ was connected to.</p>
 components that were already in the Realm tree. If some sub-realm has a
 listener attached, events for components under that realm's subtree won't be
 synthesized.</p>
+
+### OnDiagnosticsDirReady {#OnDiagnosticsDirReady}
+
+<p>Notifies the client that the out/diagnostics directory of a component is ready
+and provides a handle to it.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>component</code></td>
+            <td>
+                <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
+            </td>
+        </tr><tr>
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+        </tr></table>
+
+
 
 ### OnStart {#OnStart}
 
@@ -69,23 +68,24 @@ synthesized.</p>
 
 
 
-### OnDiagnosticsDirReady {#OnDiagnosticsDirReady}
+## ComponentEventProvider {#ComponentEventProvider}
+*Defined in [fuchsia.sys.internal/component_event_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/component_event_provider.fidl#12)*
 
-<p>Notifies the client that the out/diagnostics directory of a component is ready
-and provides a handle to it.</p>
+<p>Service exposed by appmgr that enables a component (such as archivist) to listen for
+lifecycle events of components in the realm tree.</p>
+
+### SetListener {#SetListener}
+
+<p>Requests a hook to get lifecycle events for the realm from where this service
+was connected to.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>component</code></td>
+            <td><code>listener</code></td>
             <td>
-                <code><a class='link' href='#SourceIdentity'>SourceIdentity</a></code>
-            </td>
-        </tr><tr>
-            <td><code>directory</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+                <code><a class='link' href='#ComponentEventListener'>ComponentEventListener</a></code>
             </td>
         </tr></table>
 
@@ -118,6 +118,28 @@ and provides a handle to it.</p>
                 <code><a class='link' href='#Introspect_FindComponentByProcessKoid_Result'>Introspect_FindComponentByProcessKoid_Result</a></code>
             </td>
         </tr></table>
+
+## LogConnectionListener {#LogConnectionListener}
+*Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#40)*
+
+<p><code>LogConnectorListener</code> receives attributed log connections from a consumer such as the Archivist.
+This protocol is meant to be used with a <code>LogConnector</code>.</p>
+
+### OnNewConnection {#OnNewConnection}
+
+<p>Adds a new connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>connection</code></td>
+            <td>
+                <code><a class='link' href='#LogConnection'>LogConnection</a></code>
+            </td>
+        </tr></table>
+
+
 
 ## LogConnector {#LogConnector}
 *Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#29)*
@@ -153,28 +175,6 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
                 <code>request&lt;<a class='link' href='#LogConnectionListener'>LogConnectionListener</a>&gt;?</code>
             </td>
         </tr></table>
-
-## LogConnectionListener {#LogConnectionListener}
-*Defined in [fuchsia.sys.internal/log_connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/log_connector.fidl#40)*
-
-<p><code>LogConnectorListener</code> receives attributed log connections from a consumer such as the Archivist.
-This protocol is meant to be used with a <code>LogConnector</code>.</p>
-
-### OnNewConnection {#OnNewConnection}
-
-<p>Adds a new connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>connection</code></td>
-            <td>
-                <code><a class='link' href='#LogConnection'>LogConnection</a></code>
-            </td>
-        </tr></table>
-
-
 
 
 
@@ -307,15 +307,7 @@ instance_id: 19226</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAXIMUM_REALM_PATH_SEGMENTS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#9">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
-            <td>
-                    <code>50</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="COMPONENT_NAME_MAX_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="COMPONENT_NAME_MAX_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#10">COMPONENT_NAME_MAX_LENGTH</a></td>
             <td>
                     <code>255</code>
@@ -331,6 +323,14 @@ instance_id: 19226</p>
                 <td><code>uint32</code></td>
             <td><p>Maximum length for an environment label.</p>
 </td>
+        </tr>
+    <tr id="MAXIMUM_REALM_PATH_SEGMENTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/types.fidl#9">MAXIMUM_REALM_PATH_SEGMENTS</a></td>
+            <td>
+                    <code>50</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
         </tr>
     
 </table>

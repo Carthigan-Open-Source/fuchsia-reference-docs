@@ -14,6 +14,19 @@ the <code>Detach</code> method has been called.</p>
 <p>If the component exits, this interface will be closed.</p>
 <p>Typically obtained via <code>Launcher.CreateComponent</code>.</p>
 
+### Detach {#Detach}
+
+<p>Decouples the lifetime of the component from this controller.</p>
+<p>After calling <code>Detach</code>, the component will not be implicitly killed when
+this interface is closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### Kill {#Kill}
 
 <p>Terminates the component.</p>
@@ -27,18 +40,18 @@ terminated.</p>
 
 
 
-### Detach {#Detach}
+### OnDirectoryReady {#OnDirectoryReady}
 
-<p>Decouples the lifetime of the component from this controller.</p>
-<p>After calling <code>Detach</code>, the component will not be implicitly killed when
-this interface is closed.</p>
+<p>Event that is triggered when the component's output directory is mounted.</p>
+<p>This event will not be triggered for every component, only those that
+serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
 
-#### Request
+
+
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-
 
 ### OnTerminated {#OnTerminated}
 
@@ -64,19 +77,6 @@ return code is guaranteed not to be 0.</p>
                 <code><a class='link' href='#TerminationReason'>TerminationReason</a></code>
             </td>
         </tr></table>
-
-### OnDirectoryReady {#OnDirectoryReady}
-
-<p>Event that is triggered when the component's output directory is mounted.</p>
-<p>This event will not be triggered for every component, only those that
-serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 ## Environment {#Environment}
 *Defined in [fuchsia.sys/environment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#34)*
@@ -140,6 +140,23 @@ details.</p>
 
 
 
+### GetDirectory {#GetDirectory}
+
+<p>Gets a superset of services provided by this environment's
+<code>host_directory</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>directory_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### GetLauncher {#GetLauncher}
 
 <p>Gets the Launcher associated with this environment.</p>
@@ -175,23 +192,6 @@ environment services provided by this environment's <code>host_directory</code>.
 
 
 
-### GetDirectory {#GetDirectory}
-
-<p>Gets a superset of services provided by this environment's
-<code>host_directory</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## EnvironmentController {#EnvironmentController}
 *Defined in [fuchsia.sys/environment_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment_controller.fidl#15)*
 
@@ -200,6 +200,19 @@ environment services provided by this environment's <code>host_directory</code>.
 the <code>Detach</code> method has been called.</p>
 <p>If the environment is destroyed, this interface will be closed.</p>
 <p>Typically obtained via <code>Environment.CreateNestedEnvironment</code>.</p>
+
+### Detach {#Detach}
+
+<p>Decouples the lifetime of the environment from this controller.</p>
+<p>After calling <code>Detach</code>, the environment will not be implicitly killed when
+this interface is closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 ### Kill {#Kill}
 
@@ -218,19 +231,6 @@ killed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### Detach {#Detach}
-
-<p>Decouples the lifetime of the environment from this controller.</p>
-<p>After calling <code>Detach</code>, the environment will not be implicitly killed when
-this interface is closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
 
 ### OnCreated {#OnCreated}
 
@@ -460,32 +460,6 @@ be persistent, and instead be deleted when this environment is killed.</p>
         </tr>
 </table>
 
-### FlatNamespace {#FlatNamespace}
-*Defined in [fuchsia.sys/flat_namespace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/flat_namespace.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>paths</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The mount point for each of the directories below.</p>
-<p>For example, [&quot;/pkg&quot;, &quot;/svc&quot;].</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>directories</code></td>
-            <td>
-                <code>vector&lt;channel&gt;</code>
-            </td>
-            <td><p>The directories mounted at each path in the namespace.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FileDescriptor {#FileDescriptor}
 *Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#11)*
 
@@ -536,6 +510,32 @@ be persistent, and instead be deleted when this environment is killed.</p>
                 <code>handle&lt;handle&gt;?</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FlatNamespace {#FlatNamespace}
+*Defined in [fuchsia.sys/flat_namespace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/flat_namespace.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>paths</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The mount point for each of the directories below.</p>
+<p>For example, [&quot;/pkg&quot;, &quot;/svc&quot;].</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>directories</code></td>
+            <td>
+                <code>vector&lt;channel&gt;</code>
+            </td>
+            <td><p>The directories mounted at each path in the namespace.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -619,6 +619,74 @@ services are in addition to those coming from Environment.</p>
         </tr>
 </table>
 
+### Package {#Package}
+*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#43)*
+
+<p>A binary representation of a component.</p>
+<p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
+            </td>
+            <td><p>A read-only binary representation of the component. For example, if the
+component is intended to run in the Dart virtual machine, this data
+might contain a dartx package.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>directory</code></td>
+            <td>
+                <code>handle&lt;channel&gt;?</code>
+            </td>
+            <td><p>A directory containing the contents of the package. For example, if the
+component is stored in pkgfs, this directory will be the pkgfs
+directory containing the package.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>resolved_url</code></td>
+            <td>
+                <code><a class='link' href='#component_url'>component_url</a></code>
+            </td>
+            <td><p>Resolved URL of the component. This is the url specified in
+<code>startup_info</code> after following redirects and resolving relative paths.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ProgramMetadata {#ProgramMetadata}
+*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#30)*
+
+<p>Program information about a component.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Key for program metadata pair. E.g. &quot;binary&quot; for an ELF binary
+component, or &quot;data&quot; for a flutter/dart component.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Value for program metadata pair. E.g. &quot;bin/app&quot; for a &quot;binary&quot; key, or
+&quot;data/foo&quot; for a flutter/dart component.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ServiceList {#ServiceList}
 *Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#63)*
 
@@ -684,74 +752,6 @@ message given to <code>libc</code> by <code>fuchsia.process.Launcher</code>.</p>
             </td>
             <td><p>Key string value string map of the component's program metadata,
 obtained from its component manifest.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ProgramMetadata {#ProgramMetadata}
-*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#30)*
-
-<p>Program information about a component.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Key for program metadata pair. E.g. &quot;binary&quot; for an ELF binary
-component, or &quot;data&quot; for a flutter/dart component.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Value for program metadata pair. E.g. &quot;bin/app&quot; for a &quot;binary&quot; key, or
-&quot;data/foo&quot; for a flutter/dart component.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Package {#Package}
-*Defined in [fuchsia.sys/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/runner.fidl#43)*
-
-<p>A binary representation of a component.</p>
-<p>Typically provided to <code>Runner.StartComponent</code> when starting a component.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-            <td><p>A read-only binary representation of the component. For example, if the
-component is intended to run in the Dart virtual machine, this data
-might contain a dartx package.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>directory</code></td>
-            <td>
-                <code>handle&lt;channel&gt;?</code>
-            </td>
-            <td><p>A directory containing the contents of the package. For example, if the
-component is stored in pkgfs, this directory will be the pkgfs
-directory containing the package.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>resolved_url</code></td>
-            <td>
-                <code><a class='link' href='#component_url'>component_url</a></code>
-            </td>
-            <td><p>Resolved URL of the component. This is the url specified in
-<code>startup_info</code> after following redirects and resolving relative paths.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -827,7 +827,15 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="kLabelMaxLength">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_URL_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/types.fidl#11">MAX_URL_LENGTH</a></td>
+            <td>
+                    <code>2083</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="kLabelMaxLength">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/environment.fidl#10">kLabelMaxLength</a></td>
             <td>
                     <code>32</code>
@@ -835,14 +843,6 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>Maximum length for an environment label.</p>
 </td>
-        </tr>
-    <tr id="MAX_URL_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/types.fidl#11">MAX_URL_LENGTH</a></td>
-            <td>
-                    <code>2083</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
         </tr>
     
 </table>

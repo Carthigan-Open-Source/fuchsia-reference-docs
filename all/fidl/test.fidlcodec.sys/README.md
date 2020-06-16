@@ -9,6 +9,16 @@
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#57)*
 
 
+### Detach {#Detach}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### Kill {#Kill}
 
 
@@ -19,15 +29,15 @@
 
 
 
-### Detach {#Detach}
+### OnDirectoryReady {#OnDirectoryReady}
 
 
-#### Request
+
+
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-
 
 ### OnTerminated {#OnTerminated}
 
@@ -48,54 +58,6 @@
                 <code><a class='link' href='#TerminationReason'>TerminationReason</a></code>
             </td>
         </tr></table>
-
-### OnDirectoryReady {#OnDirectoryReady}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-## EnvironmentController {#EnvironmentController}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#96)*
-
-
-### Kill {#Kill}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### Detach {#Detach}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### OnCreated {#OnCreated}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 ## Environment {#Environment}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#139)*
@@ -136,6 +98,21 @@
 
 
 
+### GetDirectory {#GetDirectory}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>directory_request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### GetLauncher {#GetLauncher}
 
 
@@ -166,20 +143,43 @@
 
 
 
-### GetDirectory {#GetDirectory}
+## EnvironmentController {#EnvironmentController}
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#96)*
+
+
+### Detach {#Detach}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
+    </table>
 
 
+
+### Kill {#Kill}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnCreated {#OnCreated}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ## JobProvider {#JobProvider}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#200)*
@@ -256,6 +256,30 @@
             </td>
         </tr></table>
 
+## Provider {#Provider}
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#377)*
+
+
+### ConnectToService {#ConnectToService}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## Runner {#Runner}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#354)*
 
@@ -280,30 +304,6 @@
             <td><code>controller</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ComponentController'>ComponentController</a>&gt;?</code>
-            </td>
-        </tr></table>
-
-
-
-## Provider {#Provider}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#377)*
-
-
-### ConnectToService {#ConnectToService}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
             </td>
         </tr></table>
 
@@ -382,29 +382,6 @@ than the physical size of the vmo.</p>
         </tr>
 </table>
 
-### FlatNamespace {#FlatNamespace}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#186)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>paths</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>directories</code></td>
-            <td>
-                <code>vector&lt;channel&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### FileDescriptor {#FileDescriptor}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#207)*
 
@@ -450,6 +427,29 @@ than the physical size of the vmo.</p>
             <td><code>handle2</code></td>
             <td>
                 <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FlatNamespace {#FlatNamespace}
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#186)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>paths</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>directories</code></td>
+            <td>
+                <code>vector&lt;channel&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -514,6 +514,59 @@ than the physical size of the vmo.</p>
         </tr>
 </table>
 
+### Package {#Package}
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#332)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Buffer'>Buffer</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>directory</code></td>
+            <td>
+                <code>handle&lt;channel&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>resolved_url</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ProgramMetadata {#ProgramMetadata}
+*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#318)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ServiceList {#ServiceList}
 *Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#259)*
 
@@ -568,59 +621,6 @@ than the physical size of the vmo.</p>
             <td><code>program_metadata</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#ProgramMetadata'>ProgramMetadata</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ProgramMetadata {#ProgramMetadata}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#318)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Package {#Package}
-*Defined in [test.fidlcodec.sys/sys.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/sys.test.fidl#332)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Buffer'>Buffer</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>directory</code></td>
-            <td>
-                <code>handle&lt;channel&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>resolved_url</code></td>
-            <td>
-                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>

@@ -46,54 +46,6 @@ this value was part of previous [Spec] and identifies the part of
 
 ## **STRUCTS**
 
-### NumberValue {#NumberValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#34)*
-
-<p>Represents a number type in a ui spec with an associated action.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Number'>Number</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr>
-</table>
-
-### TextValue {#TextValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#40)*
-
-<p>Represents a string type in a ui spec with an associated action.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>text</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr>
-</table>
-
 ### ButtonValue {#ButtonValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#46)*
 
@@ -118,10 +70,10 @@ this value was part of previous [Spec] and identifies the part of
         </tr>
 </table>
 
-### ProgressValue {#ProgressValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#52)*
+### GraphValue {#GraphValue}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#88)*
 
-<p>Represents a progress indicator type in a ui spec with an associated action.</p>
+<p>Represents a graph type in a ui spec with an associated action.</p>
 
 
 <table>
@@ -129,6 +81,92 @@ this value was part of previous [Spec] and identifies the part of
             <td><code>value</code></td>
             <td>
                 <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>step</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>action</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr>
+</table>
+
+### GridValue {#GridValue}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#74)*
+
+<p>Represents a grid of strings type in a ui spec with an associated action.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>columns</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TextValue'>TextValue</a>&gt;[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Group {#Group}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#110)*
+
+<p>Represents a group of [Value]s with a title.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>title</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### IconValue {#IconValue}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#67)*
+
+<p>Represents an icon type in a ui spec with an associated action.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>code_point</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>font_family</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -173,61 +211,6 @@ this value was part of previous [Spec] and identifies the part of
         </tr>
 </table>
 
-### IconValue {#IconValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#67)*
-
-<p>Represents an icon type in a ui spec with an associated action.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>code_point</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>font_family</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#FamilyName'>FamilyName</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr>
-</table>
-
-### GridValue {#GridValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#74)*
-
-<p>Represents a grid of strings type in a ui spec with an associated action.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>columns</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#TextValue'>TextValue</a>&gt;[256]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ListValue {#ListValue}
 *Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#80)*
 
@@ -266,24 +249,17 @@ this value was part of previous [Spec] and identifies the part of
         </tr>
 </table>
 
-### GraphValue {#GraphValue}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#88)*
+### NumberValue {#NumberValue}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#34)*
 
-<p>Represents a graph type in a ui spec with an associated action.</p>
+<p>Represents a number type in a ui spec with an associated action.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
             <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>step</code></td>
-            <td>
-                <code>int32</code>
+                <code><a class='link' href='#Number'>Number</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -297,27 +273,27 @@ this value was part of previous [Spec] and identifies the part of
         </tr>
 </table>
 
-### Group {#Group}
-*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#110)*
+### ProgressValue {#ProgressValue}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#52)*
 
-<p>Represents a group of [Value]s with a title.</p>
+<p>Represents a progress indicator type in a ui spec with an associated action.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>title</code></td>
+            <td><code>value</code></td>
             <td>
-                <code>string[128]</code>
+                <code>float32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>values</code></td>
+            <td><code>action</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Value'>Value</a>&gt;[16]</code>
+                <code>int32</code>
             </td>
             <td></td>
-            <td>No default</td>
+            <td>0</td>
         </tr>
 </table>
 
@@ -342,6 +318,30 @@ this value was part of previous [Spec] and identifies the part of
             </td>
             <td></td>
             <td>No default</td>
+        </tr>
+</table>
+
+### TextValue {#TextValue}
+*Defined in [fuchsia.ui.remotewidgets/quickui.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.remotewidgets/quickui.fidl#40)*
+
+<p>Represents a string type in a ui spec with an associated action.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>text</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>action</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>0</td>
         </tr>
 </table>
 

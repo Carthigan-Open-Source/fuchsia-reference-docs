@@ -12,6 +12,22 @@
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
 to perform that list of actions in order.</p>
 
+### AddDeviceDone {#AddDeviceDone}
+
+<p>Notification that the requested action was done</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ### Bind {#Bind}
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
@@ -23,79 +39,6 @@ to perform that list of actions in order.</p>
             <td><code>record</code></td>
             <td>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Release {#Release}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-
-### GetProtocol {#GetProtocol}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr><tr>
-            <td><code>protocol_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Open {#Open}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -139,7 +82,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Unbind {#Unbind}
+### GetProtocol {#GetProtocol}
 
 
 #### Request
@@ -149,6 +92,88 @@ to perform that list of actions in order.</p>
             <td><code>record</code></td>
             <td>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr><tr>
+            <td><code>protocol_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### GetSize {#GetSize}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### Message {#Message}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### Open {#Open}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -197,7 +222,22 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Release {#Release}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Resume {#Resume}
 
 
 #### Request
@@ -209,14 +249,9 @@ to perform that list of actions in order.</p>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
             </td>
         </tr><tr>
-            <td><code>buffer</code></td>
+            <td><code>requested_state</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
-            </td>
-        </tr><tr>
-            <td><code>off</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -231,7 +266,22 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### GetSize {#GetSize}
+### ResumeReplyDone {#ResumeReplyDone}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### Rxrpc {#Rxrpc}
 
 
 #### Request
@@ -294,7 +344,61 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Resume {#Resume}
+### SuspendReplyDone {#SuspendReplyDone}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### Unbind {#Unbind}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### UnbindReplyDone {#UnbindReplyDone}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### Write {#Write}
 
 
 #### Request
@@ -306,9 +410,14 @@ to perform that list of actions in order.</p>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
             </td>
         </tr><tr>
-            <td><code>requested_state</code></td>
+            <td><code>buffer</code></td>
             <td>
-                <code>uint32</code>
+                <code>vector&lt;uint8&gt;[16384]</code>
+            </td>
+        </tr><tr>
+            <td><code>off</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
             </td>
         </tr></table>
 
@@ -320,198 +429,6 @@ to perform that list of actions in order.</p>
             <td><code>actions</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Message {#Message}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Rxrpc {#Rxrpc}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### AddDeviceDone {#AddDeviceDone}
-
-<p>Notification that the requested action was done</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### UnbindReplyDone {#UnbindReplyDone}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### SuspendReplyDone {#SuspendReplyDone}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### ResumeReplyDone {#ResumeReplyDone}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-## MockDeviceThread {#MockDeviceThread}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#123)*
-
-<p>Interface for requesting a mock device thread do something.  The mock device implements
-this interface.  Closing the interface causes the thread to exit.</p>
-
-### PerformActions {#PerformActions}
-
-<p>Perform the actions in the given list.  Threads may not create other threads.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-
-
-### AddDeviceDone {#AddDeviceDone}
-
-<p>Notification that the requested action was done</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### UnbindReplyDone {#UnbindReplyDone}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### SuspendReplyDone {#SuspendReplyDone}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### ResumeReplyDone {#ResumeReplyDone}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -522,6 +439,22 @@ this interface.  Closing the interface causes the thread to exit.</p>
 Any method that returns a list of actions is interpreted as requesting the corresponding hook
 to perform that list of actions in order.</p>
 
+### AddDeviceDone {#AddDeviceDone}
+
+<p>Notification that the requested action was done</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ### Bind {#Bind}
 
 <p><code>record.device_id</code> corresponds to the parent here.</p>
@@ -533,79 +466,6 @@ to perform that list of actions in order.</p>
             <td><code>record</code></td>
             <td>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Release {#Release}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-
-### GetProtocol {#GetProtocol}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr><tr>
-            <td><code>protocol_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Open {#Open}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -649,7 +509,7 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Unbind {#Unbind}
+### GetProtocol {#GetProtocol}
 
 
 #### Request
@@ -659,6 +519,88 @@ to perform that list of actions in order.</p>
             <td><code>record</code></td>
             <td>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr><tr>
+            <td><code>protocol_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### GetSize {#GetSize}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### Message {#Message}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+### Open {#Open}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -707,7 +649,22 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Release {#Release}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Resume {#Resume}
 
 
 #### Request
@@ -719,14 +676,9 @@ to perform that list of actions in order.</p>
                 <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
             </td>
         </tr><tr>
-            <td><code>buffer</code></td>
+            <td><code>requested_state</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
-            </td>
-        </tr><tr>
-            <td><code>off</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -741,7 +693,22 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### GetSize {#GetSize}
+### ResumeReplyDone {#ResumeReplyDone}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### Rxrpc {#Rxrpc}
 
 
 #### Request
@@ -804,86 +771,8 @@ to perform that list of actions in order.</p>
             </td>
         </tr></table>
 
-### Resume {#Resume}
+### SuspendReplyDone {#SuspendReplyDone}
 
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr><tr>
-            <td><code>requested_state</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Message {#Message}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### Rxrpc {#Rxrpc}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>record</code></td>
-            <td>
-                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>actions</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
-            </td>
-        </tr></table>
-
-### AddDeviceDone {#AddDeviceDone}
-
-<p>Notification that the requested action was done</p>
 
 #### Request
 <table>
@@ -896,6 +785,30 @@ to perform that list of actions in order.</p>
         </tr></table>
 
 
+
+### Unbind {#Unbind}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>record</code></td>
+            <td>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
 
 ### UnbindReplyDone {#UnbindReplyDone}
 
@@ -912,41 +825,61 @@ to perform that list of actions in order.</p>
 
 
 
-### SuspendReplyDone {#SuspendReplyDone}
+### Write {#Write}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>action_id</code></td>
+            <td><code>record</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#HookInvocation'>HookInvocation</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[16384]</code>
+            </td>
+        </tr><tr>
+            <td><code>off</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#off'>off</a></code>
             </td>
         </tr></table>
 
 
-
-### ResumeReplyDone {#ResumeReplyDone}
-
-
-#### Request
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>action_id</code></td>
+            <td><code>actions</code></td>
             <td>
-                <code>uint64</code>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
             </td>
         </tr></table>
-
-
 
 ## MockDeviceThread {#MockDeviceThread}
 *Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#123)*
 
 <p>Interface for requesting a mock device thread do something.  The mock device implements
 this interface.  Closing the interface causes the thread to exit.</p>
+
+### AddDeviceDone {#AddDeviceDone}
+
+<p>Notification that the requested action was done</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
 
 ### PerformActions {#PerformActions}
 
@@ -964,23 +897,7 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 
 
-### AddDeviceDone {#AddDeviceDone}
-
-<p>Notification that the requested action was done</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>action_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### UnbindReplyDone {#UnbindReplyDone}
+### ResumeReplyDone {#ResumeReplyDone}
 
 
 
@@ -1010,7 +927,90 @@ this interface.  Closing the interface causes the thread to exit.</p>
             </td>
         </tr></table>
 
+### UnbindReplyDone {#UnbindReplyDone}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+## MockDeviceThread {#MockDeviceThread}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#123)*
+
+<p>Interface for requesting a mock device thread do something.  The mock device implements
+this interface.  Closing the interface causes the thread to exit.</p>
+
+### AddDeviceDone {#AddDeviceDone}
+
+<p>Notification that the requested action was done</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### PerformActions {#PerformActions}
+
+<p>Perform the actions in the given list.  Threads may not create other threads.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Action'>Action</a>&gt;[10]</code>
+            </td>
+        </tr></table>
+
+
+
 ### ResumeReplyDone {#ResumeReplyDone}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### SuspendReplyDone {#SuspendReplyDone}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>action_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### UnbindReplyDone {#UnbindReplyDone}
 
 
 
@@ -1029,89 +1029,61 @@ this interface.  Closing the interface causes the thread to exit.</p>
 
 ## **STRUCTS**
 
-### HookInvocation {#HookInvocation}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#10)*
+### AddDeviceAction {#AddDeviceAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#41)*
 
-<p>A record of the invocation of a hook</p>
+<p>Request to add a new child device</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>process_koid</code></td>
+            <td><code>action_id</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code>uint64</code>
             </td>
-            <td><p>Process that the hook was invoked in</p>
+            <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>thread_koid</code></td>
+            <td><code>do_bind</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+                <code>bool</code>
             </td>
-            <td><p>Thread that the hook was invoked on</p>
+            <td><p>If true, will let the device go through the bind protocol.
+Otherwise, will just create another mock device and skip binding.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>device_id</code></td>
+            <td><code>controller</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#MockDevice'>MockDevice</a>?</code>
             </td>
-            <td><p>An opaque identifier identifying a specific device</p>
+            <td><p>If creating a mock device, the service the new device will listen to.</p>
 </td>
             <td>No default</td>
-        </tr>
-</table>
-
-### UnbindReplyAction {#UnbindReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#20)*
-
-<p>Marker struct for unbind reply action</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action_id</code></td>
+        </tr><tr>
+            <td><code>name</code></td>
             <td>
-                <code>uint64</code>
+                <code>string[32]</code>
             </td>
-            <td><p>Value that will be echoed back in the completion message</p>
+            <td><p>The name that should be given to the new device.  Used by devfs and
+debug messages.</p>
 </td>
             <td>No default</td>
-        </tr>
-</table>
-
-### SuspendReplyAction {#SuspendReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#26)*
-
-<p>Marker struct for suspend reply action</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action_id</code></td>
+        </tr><tr>
+            <td><code>properties</code></td>
             <td>
-                <code>uint64</code>
+                <code>vector&lt;uint64&gt;[32]</code>
             </td>
-            <td><p>Value that will be echoed back in the completion message</p>
+            <td><p>The properties to attach the newly created device</p>
 </td>
             <td>No default</td>
-        </tr>
-</table>
-
-### ResumeReplyAction {#ResumeReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#32)*
-
-<p>Marker struct for resume reply action</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action_id</code></td>
+        </tr><tr>
+            <td><code>expect_status</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td><p>Value that will be echoed back in the completion message</p>
+            <td><p>The expected return status from device_add()</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1211,28 +1183,44 @@ debug messages.</p>
         </tr>
 </table>
 
-### UnbindReplyAction {#UnbindReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#20)*
+### HookInvocation {#HookInvocation}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#10)*
 
-<p>Marker struct for unbind reply action</p>
+<p>A record of the invocation of a hook</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action_id</code></td>
+            <td><code>process_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td><p>Process that the hook was invoked in</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>thread_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td><p>Thread that the hook was invoked on</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>device_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Value that will be echoed back in the completion message</p>
+            <td><p>An opaque identifier identifying a specific device</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
-### SuspendReplyAction {#SuspendReplyAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#26)*
+### ResumeReplyAction {#ResumeReplyAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#32)*
 
-<p>Marker struct for suspend reply action</p>
+<p>Marker struct for resume reply action</p>
 
 
 <table>
@@ -1265,10 +1253,10 @@ debug messages.</p>
         </tr>
 </table>
 
-### AddDeviceAction {#AddDeviceAction}
-*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#41)*
+### SuspendReplyAction {#SuspendReplyAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#26)*
 
-<p>Request to add a new child device</p>
+<p>Marker struct for suspend reply action</p>
 
 
 <table>
@@ -1280,46 +1268,58 @@ debug messages.</p>
             <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>do_bind</code></td>
+        </tr>
+</table>
+
+### SuspendReplyAction {#SuspendReplyAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#26)*
+
+<p>Marker struct for suspend reply action</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>action_id</code></td>
             <td>
-                <code>bool</code>
+                <code>uint64</code>
             </td>
-            <td><p>If true, will let the device go through the bind protocol.
-Otherwise, will just create another mock device and skip binding.</p>
+            <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>controller</code></td>
+        </tr>
+</table>
+
+### UnbindReplyAction {#UnbindReplyAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#20)*
+
+<p>Marker struct for unbind reply action</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>action_id</code></td>
             <td>
-                <code><a class='link' href='#MockDevice'>MockDevice</a>?</code>
+                <code>uint64</code>
             </td>
-            <td><p>If creating a mock device, the service the new device will listen to.</p>
+            <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
+        </tr>
+</table>
+
+### UnbindReplyAction {#UnbindReplyAction}
+*Defined in [fuchsia.device.mock/mock-device.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#20)*
+
+<p>Marker struct for unbind reply action</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>action_id</code></td>
             <td>
-                <code>string[32]</code>
+                <code>uint64</code>
             </td>
-            <td><p>The name that should be given to the new device.  Used by devfs and
-debug messages.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;[32]</code>
-            </td>
-            <td><p>The properties to attach the newly created device</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>expect_status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td><p>The expected return status from device_add()</p>
+            <td><p>Value that will be echoed back in the completion message</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1466,18 +1466,10 @@ debug messages.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PROPERTIES_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#37">MAX_PROPERTIES_LEN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACTIONS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#90">MAX_ACTIONS</a></td>
             <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#38">MAX_NAME_LEN</a></td>
-            <td>
-                    <code>32</code>
+                    <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1490,10 +1482,18 @@ debug messages.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_WRITE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#91">MAX_WRITE_BYTES</a></td>
+    <tr id="MAX_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#38">MAX_NAME_LEN</a></td>
             <td>
-                    <code>16384</code>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#38">MAX_NAME_LEN</a></td>
+            <td>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1506,18 +1506,18 @@ debug messages.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#38">MAX_NAME_LEN</a></td>
+    <tr id="MAX_PROPERTIES_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#37">MAX_PROPERTIES_LEN</a></td>
             <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_ACTIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#90">MAX_ACTIONS</a></td>
+    <tr id="MAX_WRITE_BYTES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/mock-device/mock-device.test.fidl#91">MAX_WRITE_BYTES</a></td>
             <td>
-                    <code>10</code>
+                    <code>16384</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

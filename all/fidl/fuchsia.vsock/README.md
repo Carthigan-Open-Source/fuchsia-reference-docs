@@ -5,23 +5,41 @@
 
 ## **PROTOCOLS**
 
-## Connection {#Connection}
-*Defined in [fuchsia.vsock/connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.vsock/connector.fidl#22)*
+## Acceptor {#Acceptor}
+*Defined in [fuchsia.vsock/connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.vsock/connector.fidl#33)*
 
-<p>Interface for manipulating the state of an active connection.</p>
+<p>Interface presented by a listener to accept or reject connections</p>
 
-### Shutdown {#Shutdown}
+### Accept {#Accept}
 
-<p>Trigger asynchronous shutdown. The underlying channel will be closed
-once shutdown is complete. Shutdown has an implicit barrier as any already
-queued sends will complete, but any additional sends will generate errors</p>
+<p>The response is either a <code>ConnectionTransport</code> to indicate that the connection
+is accepted, or none to indicate that it should be rejected.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.vsock/'>fuchsia.hardware.vsock</a>/<a class='link' href='../fuchsia.hardware.vsock/#Addr'>Addr</a></code>
+            </td>
+        </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>con</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionTransport'>ConnectionTransport</a>?</code>
+            </td>
+        </tr></table>
+
+## Connection {#Connection}
+*Defined in [fuchsia.vsock/connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.vsock/connector.fidl#22)*
+
+<p>Interface for manipulating the state of an active connection.</p>
 
 ### SendVmo {#SendVmo}
 
@@ -59,36 +77,18 @@ data may be queued on the socket again without causing races.</p>
             </td>
         </tr></table>
 
-## Acceptor {#Acceptor}
-*Defined in [fuchsia.vsock/connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.vsock/connector.fidl#33)*
+### Shutdown {#Shutdown}
 
-<p>Interface presented by a listener to accept or reject connections</p>
-
-### Accept {#Accept}
-
-<p>The response is either a <code>ConnectionTransport</code> to indicate that the connection
-is accepted, or none to indicate that it should be rejected.</p>
+<p>Trigger asynchronous shutdown. The underlying channel will be closed
+once shutdown is complete. Shutdown has an implicit barrier as any already
+queued sends will complete, but any additional sends will generate errors</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.vsock/'>fuchsia.hardware.vsock</a>/<a class='link' href='../fuchsia.hardware.vsock/#Addr'>Addr</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>con</code></td>
-            <td>
-                <code><a class='link' href='#ConnectionTransport'>ConnectionTransport</a>?</code>
-            </td>
-        </tr></table>
 
 ## Connector {#Connector}
 *Defined in [fuchsia.vsock/connector.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.vsock/connector.fidl#43)*

@@ -19,38 +19,75 @@ state often use this interface directly. These clients use the
 <code>CreateWithoutStarting</code> method to create the process without actually
 starting it.</p>
 
-### Launch {#Launch}
+### AddArgs {#AddArgs}
 
-<p>Creates and starts the process described by <code>info</code>.</p>
-<p>After processing this message, the <code>Launcher</code> is reset to its initial
-state and is ready to launch another process.</p>
-<p><code>process</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
+<p>Adds the given arguments to the command-line for the process.</p>
+<p>Calling this method multiple times concatenates the arguments.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>info</code></td>
+            <td><code>args</code></td>
             <td>
-                <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
+                <code>vector&lt;vector&gt;</code>
             </td>
         </tr></table>
 
 
-#### Response
+
+### AddEnvirons {#AddEnvirons}
+
+<p>Adds the given variables to the environment variables for the process.</p>
+<p>Calling this method multiple times concatenates the variables.</p>
+
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>environ</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>process</code></td>
-            <td>
-                <code>handle&lt;process&gt;?</code>
+                <code>vector&lt;vector&gt;</code>
             </td>
         </tr></table>
+
+
+
+### AddHandles {#AddHandles}
+
+<p>Adds the given handles to the startup handles for the process.</p>
+<p>Calling this method multiple times concatenates the handles.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HandleInfo'>HandleInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### AddNames {#AddNames}
+
+<p>Adds the given names to the namespace for the process.</p>
+<p>The paths in the namespace must be non-overlapping. See
+<a href="https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces">https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces</a> for details.</p>
+<p>Calling this method multiple times concatenates the names.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>names</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NameInfo'>NameInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### CreateWithoutStarting {#CreateWithoutStarting}
 
@@ -87,75 +124,38 @@ in <code>ProcessStartData</code> to actually start the process.</p>
             </td>
         </tr></table>
 
-### AddArgs {#AddArgs}
+### Launch {#Launch}
 
-<p>Adds the given arguments to the command-line for the process.</p>
-<p>Calling this method multiple times concatenates the arguments.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>args</code></td>
-            <td>
-                <code>vector&lt;vector&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### AddEnvirons {#AddEnvirons}
-
-<p>Adds the given variables to the environment variables for the process.</p>
-<p>Calling this method multiple times concatenates the variables.</p>
+<p>Creates and starts the process described by <code>info</code>.</p>
+<p>After processing this message, the <code>Launcher</code> is reset to its initial
+state and is ready to launch another process.</p>
+<p><code>process</code> is present if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>environ</code></td>
+            <td><code>info</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code><a class='link' href='#LaunchInfo'>LaunchInfo</a></code>
             </td>
         </tr></table>
 
 
-
-### AddNames {#AddNames}
-
-<p>Adds the given names to the namespace for the process.</p>
-<p>The paths in the namespace must be non-overlapping. See
-<a href="https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces">https://fuchsia.dev/fuchsia-src/concepts/framework/namespaces</a> for details.</p>
-<p>Calling this method multiple times concatenates the names.</p>
-
-#### Request
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>names</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#NameInfo'>NameInfo</a>&gt;</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>process</code></td>
+            <td>
+                <code>handle&lt;process&gt;?</code>
             </td>
         </tr></table>
-
-
-
-### AddHandles {#AddHandles}
-
-<p>Adds the given handles to the startup handles for the process.</p>
-<p>Calling this method multiple times concatenates the handles.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>handles</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#HandleInfo'>HandleInfo</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 ## Resolver {#Resolver}
 *Defined in [fuchsia.process/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.process/resolver.fidl#29)*
@@ -253,37 +253,6 @@ arguments.</p>
         </tr>
 </table>
 
-### NameInfo {#NameInfo}
-*Defined in [fuchsia.process/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.process/launcher.fidl#36)*
-
-<p>A namespace entry provided to a process at startup.</p>
-<p>Processes are given a set of initial handles as part of the bootstrapping
-sequence. Some of these handles are associated with paths that designate
-their intended use by the new process as namespace entries.</p>
-<p>This structure represents one such handle and its associated namespace path.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>path</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td><p>Path at which to install the associated directory.</p>
-<p>Must be an absolute path (i.e., start with '/').</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>directory</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
-            </td>
-            <td><p>The associated directory.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### LaunchInfo {#LaunchInfo}
 *Defined in [fuchsia.process/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.process/launcher.fidl#47)*
 
@@ -313,6 +282,37 @@ their intended use by the new process as namespace entries.</p>
                 <code>string[32]</code>
             </td>
             <td><p>The name to assign to the created process.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NameInfo {#NameInfo}
+*Defined in [fuchsia.process/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.process/launcher.fidl#36)*
+
+<p>A namespace entry provided to a process at startup.</p>
+<p>Processes are given a set of initial handles as part of the bootstrapping
+sequence. Some of these handles are associated with paths that designate
+their intended use by the new process as namespace entries.</p>
+<p>This structure represents one such handle and its associated namespace path.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>Path at which to install the associated directory.</p>
+<p>Must be an absolute path (i.e., start with '/').</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
+            </td>
+            <td><p>The associated directory.</p>
 </td>
             <td>No default</td>
         </tr>

@@ -11,6 +11,26 @@
 <p>Test interface implemented by LLCPP, with a manually written server,
 since types with more than one level of indirections are not handled by the C binding.</p>
 
+### ConsumeDirectories {#ConsumeDirectories}
+
+<p>Consume dirents. Empty response. Request may stack-allocate.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dirents</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DirEnt'>DirEnt</a>&gt;[3]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### CountNumDirectories {#CountNumDirectories}
 
 <p>Iterate over the dirents and return the number of directories within them.</p>
@@ -35,46 +55,6 @@ since types with more than one level of indirections are not handled by the C bi
                 <code>int64</code>
             </td>
         </tr></table>
-
-### ReadDir {#ReadDir}
-
-<p>Return a vector of dirents. Empty request. Response may stack-allocate.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dirents</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DirEnt'>DirEnt</a>&gt;[3]</code>
-            </td>
-        </tr></table>
-
-### ConsumeDirectories {#ConsumeDirectories}
-
-<p>Consume dirents. Empty response. Request may stack-allocate.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dirents</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DirEnt'>DirEnt</a>&gt;[3]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 ### OnDirents {#OnDirents}
 
@@ -113,6 +93,26 @@ But here we send an eventpair which the server will signal upon receipt of messa
         </tr></table>
 
 
+
+### ReadDir {#ReadDir}
+
+<p>Return a vector of dirents. Empty request. Response may stack-allocate.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dirents</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DirEnt'>DirEnt</a>&gt;[3]</code>
+            </td>
+        </tr></table>
 
 
 
@@ -162,18 +162,18 @@ But here we send an eventpair which the server will signal upon receipt of messa
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="TEST_MAX_PATH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl#9">TEST_MAX_PATH</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SMALL_DIR_VECTOR_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl#18">SMALL_DIR_VECTOR_SIZE</a></td>
             <td>
-                    <code>10</code>
+                    <code>3</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="SMALL_DIR_VECTOR_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl#18">SMALL_DIR_VECTOR_SIZE</a></td>
+    <tr id="TEST_MAX_PATH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/dirent.test.fidl#9">TEST_MAX_PATH</a></td>
             <td>
-                    <code>3</code>
+                    <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

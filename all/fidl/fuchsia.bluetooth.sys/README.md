@@ -5,16 +5,6 @@
 
 ## **PROTOCOLS**
 
-## ProcedureToken {#ProcedureToken}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#37)*
-
-<p>Represents an active procedure. The validity of a handle that supports this protocol is tied to
-the activity of the procedure that it is attached to. To elaborate:</p>
-<ol>
-<li>Closing a token handle ends the procedure that it is attached to.</li>
-<li>The system closes a token handle to communicate that a procedure was internally terminated.</li>
-</ol>
-
 ## Access {#Access}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#49)*
 
@@ -24,6 +14,227 @@ Access Profile (see Core Specification v5.1, Vol 3, Part C).</p>
 plays an active role in these procedures can be managed using the HostWatcher protocol.</p>
 <p>The procedures initiated by an Access protocol instance are terminated when the underlying
 channel is closed.</p>
+
+### Connect {#Connect}
+
+<p>Initiate a connection to the peer with the given <code>id</code>. This method connects both BR/EDR and
+LE transports depending on the technologies that the peer is known to support.</p>
+<ul>
+<li>request <code>id</code> The id of the peer to connect.</li>
+</ul>
+<ul>
+<li>error Reports <code>Error.FAILED</code> if a connection to the peer cannot be initiated.</li>
+<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Access_Connect_Result'>Access_Connect_Result</a></code>
+            </td>
+        </tr></table>
+
+### Disconnect {#Disconnect}
+
+<p>Disconnect all logical links to the peer with the given <code>id</code>. This includes LE and
+BR/EDR links that have been initiated using all Access and fuchsia.bluetooth.le protocol
+instances.</p>
+<ul>
+<li>request <code>id</code> The id of the peer to disconnect.</li>
+</ul>
+<ul>
+<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Access_Disconnect_Result'>Access_Disconnect_Result</a></code>
+            </td>
+        </tr></table>
+
+### Forget {#Forget}
+
+<p>Removes all bonding information and disconnects any existing links with the peer with the
+given <code>id</code>.</p>
+<ul>
+<li>request <code>id</code> The id of the peer to forget.</li>
+</ul>
+<ul>
+<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Access_Forget_Result'>Access_Forget_Result</a></code>
+            </td>
+        </tr></table>
+
+### MakeDiscoverable {#MakeDiscoverable}
+
+<p>Put the system into the &quot;General Discoverable&quot; mode on the BR/EDR transport. The active
+host will respond to general inquiry (by regularly entering the inquiry scan mode).</p>
+<ul>
+<li>request <code>token</code> <a class='link' href='#ProcedureToken'>ProcedureToken</a> that will remain valid while a
+discoverable mode session is active. NOTE: The system may remain discoverable until all
+<a class='link' href='#Access'>Access</a> clients drop their tokens.</li>
+</ul>
+<ul>
+<li>error Reports Error.FAILED if inquiry mode cannot be entered.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Access_MakeDiscoverable_Result'>Access_MakeDiscoverable_Result</a></code>
+            </td>
+        </tr></table>
+
+### Pair {#Pair}
+
+<p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>.
+This call completes only once the pairing procedure has completed or aborted.
+Returns an error if no connected peer with <code>id</code> is found or the pairing procedure fails.
+If the named peer is already paired, this returns immediately with a success value - unless
+the pairing is over LE and the PairingOptions.le_security_level is more secure than the
+current security level, in which case we will attempt to raise security to the requested
+level.</p>
+<p>Pairing will take place over whichever transport is indicated by <code>options.transport</code>. If
+that transport isn't currently connected, the pairing will fail with <code>Error.PEER_NOT_FOUND</code>.
+Currently, if DUAL_MODE is requested, we will attempt to pair over the LE transport.</p>
+<ul>
+<li>request <code>id</code> The id of the peer to initiate pairing with</li>
+<li>request <code>options</code> The configuration options to use for this pairing request</li>
+</ul>
+<ul>
+<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized, or the peer is not
+connected on the requested transport.</li>
+<li>error Reports <code>Error.INVALID_ARGUMENTS</code> if ill-formed options are passed</li>
+<li>error Reports <code>Error.FAILED</code> if an error occurs during pairing</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#PairingOptions'>PairingOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Access_Pair_Result'>Access_Pair_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetDeviceClass {#SetDeviceClass}
+
+<p>Set the local device class that will be visible to nearby peers when the system is in
+discoverable mode.</p>
+<ul>
+<li>request <code>device_class</code> The device class to assign to the system.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_class</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetLocalName {#SetLocalName}
+
+<p>Assign a local name for the Bluetooth system. This name will be visible to nearby peers
+when the system is in discoverable mode and during name discovery procedures.</p>
+<ul>
+<li>request <code>name</code> The complete local name to assign to the system.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
 
 ### SetPairingDelegate {#SetPairingDelegate}
 
@@ -59,80 +270,6 @@ previously assigned for this Access instance.</p>
         </tr></table>
 
 
-
-### SetLocalName {#SetLocalName}
-
-<p>Assign a local name for the Bluetooth system. This name will be visible to nearby peers
-when the system is in discoverable mode and during name discovery procedures.</p>
-<ul>
-<li>request <code>name</code> The complete local name to assign to the system.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
-### SetDeviceClass {#SetDeviceClass}
-
-<p>Set the local device class that will be visible to nearby peers when the system is in
-discoverable mode.</p>
-<ul>
-<li>request <code>device_class</code> The device class to assign to the system.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_class</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
-            </td>
-        </tr></table>
-
-
-
-### MakeDiscoverable {#MakeDiscoverable}
-
-<p>Put the system into the &quot;General Discoverable&quot; mode on the BR/EDR transport. The active
-host will respond to general inquiry (by regularly entering the inquiry scan mode).</p>
-<ul>
-<li>request <code>token</code> <a class='link' href='#ProcedureToken'>ProcedureToken</a> that will remain valid while a
-discoverable mode session is active. NOTE: The system may remain discoverable until all
-<a class='link' href='#Access'>Access</a> clients drop their tokens.</li>
-</ul>
-<ul>
-<li>error Reports Error.FAILED if inquiry mode cannot be entered.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>token</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ProcedureToken'>ProcedureToken</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Access_MakeDiscoverable_Result'>Access_MakeDiscoverable_Result</a></code>
-            </td>
-        </tr></table>
 
 ### StartDiscovery {#StartDiscovery}
 
@@ -201,153 +338,6 @@ added, modified, or removed from the entries reported since the most recent call
             </td>
         </tr></table>
 
-### Connect {#Connect}
-
-<p>Initiate a connection to the peer with the given <code>id</code>. This method connects both BR/EDR and
-LE transports depending on the technologies that the peer is known to support.</p>
-<ul>
-<li>request <code>id</code> The id of the peer to connect.</li>
-</ul>
-<ul>
-<li>error Reports <code>Error.FAILED</code> if a connection to the peer cannot be initiated.</li>
-<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Access_Connect_Result'>Access_Connect_Result</a></code>
-            </td>
-        </tr></table>
-
-### Disconnect {#Disconnect}
-
-<p>Disconnect all logical links to the peer with the given <code>id</code>. This includes LE and
-BR/EDR links that have been initiated using all Access and fuchsia.bluetooth.le protocol
-instances.</p>
-<ul>
-<li>request <code>id</code> The id of the peer to disconnect.</li>
-</ul>
-<ul>
-<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Access_Disconnect_Result'>Access_Disconnect_Result</a></code>
-            </td>
-        </tr></table>
-
-### Pair {#Pair}
-
-<p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>.
-This call completes only once the pairing procedure has completed or aborted.
-Returns an error if no connected peer with <code>id</code> is found or the pairing procedure fails.
-If the named peer is already paired, this returns immediately with a success value - unless
-the pairing is over LE and the PairingOptions.le_security_level is more secure than the
-current security level, in which case we will attempt to raise security to the requested
-level.</p>
-<p>Pairing will take place over whichever transport is indicated by <code>options.transport</code>. If
-that transport isn't currently connected, the pairing will fail with <code>Error.PEER_NOT_FOUND</code>.
-Currently, if DUAL_MODE is requested, we will attempt to pair over the LE transport.</p>
-<ul>
-<li>request <code>id</code> The id of the peer to initiate pairing with</li>
-<li>request <code>options</code> The configuration options to use for this pairing request</li>
-</ul>
-<ul>
-<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized, or the peer is not
-connected on the requested transport.</li>
-<li>error Reports <code>Error.INVALID_ARGUMENTS</code> if ill-formed options are passed</li>
-<li>error Reports <code>Error.FAILED</code> if an error occurs during pairing</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#PairingOptions'>PairingOptions</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Access_Pair_Result'>Access_Pair_Result</a></code>
-            </td>
-        </tr></table>
-
-### Forget {#Forget}
-
-<p>Removes all bonding information and disconnects any existing links with the peer with the
-given <code>id</code>.</p>
-<ul>
-<li>request <code>id</code> The id of the peer to forget.</li>
-</ul>
-<ul>
-<li>error Reports <code>Error.PEER_NOT_FOUND</code> if <code>id</code> is not recognized.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Access_Forget_Result'>Access_Forget_Result</a></code>
-            </td>
-        </tr></table>
-
 ## Bootstrap {#Bootstrap}
 *Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#23)*
 
@@ -406,27 +396,6 @@ no effect (the client may retry by obtaining another protocol handle).</p>
 
 <p>Protocol used to observe and manage the Bluetooth controllers on the system.</p>
 
-### Watch {#Watch}
-
-<p>Obtain a list of all available Bluetooth controllers and their state. A response is sent
-only if this list has changed since the last time the client has sent this message.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>hosts</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#HostInfo'>HostInfo</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ### SetActive {#SetActive}
 
 <p>Designates the host with the given <code>id</code> as active. All Bluetooth procedures will be routed
@@ -457,8 +426,74 @@ procedures will be terminated.</p>
             </td>
         </tr></table>
 
+### Watch {#Watch}
+
+<p>Obtain a list of all available Bluetooth controllers and their state. A response is sent
+only if this list has changed since the last time the client has sent this message.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>hosts</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HostInfo'>HostInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ## PairingDelegate {#PairingDelegate}
 *Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#55)*
+
+
+### OnLocalKeypress {#OnLocalKeypress}
+
+<p>The delegate can send this event to notify the peer of local keypresses
+during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>keypress</code></td>
+            <td>
+                <code><a class='link' href='#PairingKeypress'>PairingKeypress</a></code>
+            </td>
+        </tr></table>
+
+### OnPairingComplete {#OnPairingComplete}
+
+<p>Called if the pairing procedure for the device with the given ID is completed.
+This can be due to successful completion or an error (e.g. due to cancellation
+by the peer, a timeout, or disconnection) which is indicated by <code>success</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>success</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 
 
 ### OnPairingRequest {#OnPairingRequest}
@@ -510,29 +545,6 @@ has no meaning and should be ignored.</p>
             </td>
         </tr></table>
 
-### OnPairingComplete {#OnPairingComplete}
-
-<p>Called if the pairing procedure for the device with the given ID is completed.
-This can be due to successful completion or an error (e.g. due to cancellation
-by the peer, a timeout, or disconnection) which is indicated by <code>success</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>success</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-
 ### OnRemoteKeypress {#OnRemoteKeypress}
 
 <p>Called to notify keypresses from the peer device during pairing using
@@ -558,49 +570,19 @@ once for each key-press.</p>
 
 
 
-### OnLocalKeypress {#OnLocalKeypress}
+## ProcedureToken {#ProcedureToken}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#37)*
 
-<p>The delegate can send this event to notify the peer of local keypresses
-during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>keypress</code></td>
-            <td>
-                <code><a class='link' href='#PairingKeypress'>PairingKeypress</a></code>
-            </td>
-        </tr></table>
+<p>Represents an active procedure. The validity of a handle that supports this protocol is tied to
+the activity of the procedure that it is attached to. To elaborate:</p>
+<ol>
+<li>Closing a token handle ends the procedure that it is attached to.</li>
+<li>The system closes a token handle to communicate that a procedure was internally terminated.</li>
+</ol>
 
 
 
 ## **STRUCTS**
-
-### Access_MakeDiscoverable_Response {#Access_MakeDiscoverable_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#81)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Access_StartDiscovery_Response {#Access_StartDiscovery_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#91)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
 
 ### Access_Connect_Response {#Access_Connect_Response}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#108)*
@@ -620,6 +602,24 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Access_Forget_Response {#Access_Forget_Response}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Access_MakeDiscoverable_Response {#Access_MakeDiscoverable_Response}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Access_Pair_Response {#Access_Pair_Response}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#136)*
 
@@ -629,8 +629,8 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Access_Forget_Response {#Access_Forget_Response}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
+### Access_StartDiscovery_Response {#Access_StartDiscovery_Response}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#91)*
 
 
 
@@ -656,36 +656,6 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### SecurityProperties {#SecurityProperties}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>authenticated</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>secure_connections</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>encryption_key_size</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Key {#Key}
 *Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#16)*
 
@@ -697,64 +667,6 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
             <td><code>value</code></td>
             <td>
                 <code>uint8[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PeerKey {#PeerKey}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#21)*
-
-<p>Represents a key that was received from a peer.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>security</code></td>
-            <td>
-                <code><a class='link' href='#SecurityProperties'>SecurityProperties</a></code>
-            </td>
-            <td><p>The security properties of this link under which this key was received.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Key'>Key</a></code>
-            </td>
-            <td><p>The contents of the key.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Ltk {#Ltk}
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#34)*
-
-<p>Represents a LE Long-Term peer key used for link encyrption. The <code>ediv</code> and <code>rand</code>
-fields are zero if distributed using LE Secure Connections pairing.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
-            <td>
-                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>ediv</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>rand</code></td>
-            <td>
-                <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -792,9 +704,137 @@ fields are zero if distributed using LE Secure Connections pairing.</p>
         </tr>
 </table>
 
+### Ltk {#Ltk}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#34)*
+
+<p>Represents a LE Long-Term peer key used for link encyrption. The <code>ediv</code> and <code>rand</code>
+fields are zero if distributed using LE Secure Connections pairing.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>ediv</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rand</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PeerKey {#PeerKey}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#21)*
+
+<p>Represents a key that was received from a peer.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>security</code></td>
+            <td>
+                <code><a class='link' href='#SecurityProperties'>SecurityProperties</a></code>
+            </td>
+            <td><p>The security properties of this link under which this key was received.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#Key'>Key</a></code>
+            </td>
+            <td><p>The contents of the key.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SecurityProperties {#SecurityProperties}
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>authenticated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>secure_connections</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>encryption_key_size</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### BondableMode {#BondableMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl#20)*
+
+<p>Whether or not the device should form a bluetooth bond during the pairing prodecure.
+As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>BONDABLE</code></td>
+            <td><code>1</code></td>
+            <td><p>The device will form a bond during pairing with peers</p>
+</td>
+        </tr><tr>
+            <td><code>NON_BONDABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>The device will not form a bond during pairing with peers</p>
+</td>
+        </tr></table>
+
+### BootstrapError {#BootstrapError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID_HOST_IDENTITY</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WRITE_FAILURE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
 
 ### Error {#Error}
 Type: <code>uint32</code>
@@ -841,24 +881,6 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### BootstrapError {#BootstrapError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.sys/bootstrap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/bootstrap.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INVALID_HOST_IDENTITY</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>WRITE_FAILURE</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
 ### InputCapability {#InputCapability}
 Type: <code>uint32</code>
 
@@ -901,6 +923,36 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### PairingKeypress {#PairingKeypress}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DIGIT_ENTERED</code></td>
+            <td><code>1</code></td>
+            <td><p>The user has entered a single digit.</p>
+</td>
+        </tr><tr>
+            <td><code>DIGIT_ERASED</code></td>
+            <td><code>2</code></td>
+            <td><p>The user has erased a single digit.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_CLEARED</code></td>
+            <td><code>3</code></td>
+            <td><p>The user has cleared the entire passkey.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_ENTERED</code></td>
+            <td><code>4</code></td>
+            <td><p>The user has finished entering the passkey.</p>
+</td>
+        </tr></table>
+
 ### PairingMethod {#PairingMethod}
 Type: <code>uint32</code>
 
@@ -936,36 +988,6 @@ the passkeys match.</p>
 </td>
         </tr></table>
 
-### PairingKeypress {#PairingKeypress}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#41)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>DIGIT_ENTERED</code></td>
-            <td><code>1</code></td>
-            <td><p>The user has entered a single digit.</p>
-</td>
-        </tr><tr>
-            <td><code>DIGIT_ERASED</code></td>
-            <td><code>2</code></td>
-            <td><p>The user has erased a single digit.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_CLEARED</code></td>
-            <td><code>3</code></td>
-            <td><p>The user has cleared the entire passkey.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_ENTERED</code></td>
-            <td><code>4</code></td>
-            <td><p>The user has finished entering the passkey.</p>
-</td>
-        </tr></table>
-
 ### PairingSecurityLevel {#PairingSecurityLevel}
 Type: <code>uint32</code>
 
@@ -986,28 +1008,6 @@ levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1<
             <td><code>2</code></td>
             <td><p>Encrypted with MITM protection (authenticated), although this level of security does not
 fully protect against passive eavesdroppers</p>
-</td>
-        </tr></table>
-
-### BondableMode {#BondableMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.sys/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_options.fidl#20)*
-
-<p>Whether or not the device should form a bluetooth bond during the pairing prodecure.
-As described in Core Spec v5.2 | Vol 3, Part C, Sec 4.3</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>BONDABLE</code></td>
-            <td><code>1</code></td>
-            <td><p>The device will form a bond during pairing with peers</p>
-</td>
-        </tr><tr>
-            <td><code>NON_BONDABLE</code></td>
-            <td><code>2</code></td>
-            <td><p>The device will not form a bond during pairing with peers</p>
 </td>
         </tr></table>
 
@@ -1036,6 +1036,137 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### BondingData {#BondingData}
+
+
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#113)*
+
+<p>Represents the bonding data for a single peer.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>identifier</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+            <td><p>The identifier that uniquely identifies this peer.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>local_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td><p>The local Bluetooth identity address that this bond is associated with.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The name of the peer, if known.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>le</code></td>
+            <td>
+                <code><a class='link' href='#LeData'>LeData</a></code>
+            </td>
+            <td><p>Bonding data that is present when this peer is paired on the LE transport.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>bredr</code></td>
+            <td>
+                <code><a class='link' href='#BredrData'>BredrData</a></code>
+            </td>
+            <td><p>Bonding data that is present when this peer is paired on the BR/EDR transport.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td><p>The identity address of the peer.</p>
+</td>
+        </tr></table>
+
+### BredrData {#BredrData}
+
+
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#94)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td><p>The public device address of the peer.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>role_preference</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ConnectionRole'>ConnectionRole</a></code>
+            </td>
+            <td><p>The peer's preferred piconet role. This is determined by role switch procedures. Paging and
+connecting from a peer does not automatically set this flag. If absent, the peer has not
+expressed a preference.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>services</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
+            </td>
+            <td><p>Known service UUIDs obtained from EIR data or SDP.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>link_key</code></td>
+            <td>
+                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
+            </td>
+            <td><p>The semi-permanent BR/EDR key. Present if link was paired with Secure
+Simple Pairing or stronger.</p>
+</td>
+        </tr></table>
+
+### HostData {#HostData}
+
+
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#134)*
+
+<p>Represents persistent local host data.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>irk</code></td>
+            <td>
+                <code><a class='link' href='#LocalKey'>LocalKey</a></code>
+            </td>
+            <td><p>The local Identity Resolving Key used by a bt-host device to generate Resolvable Private
+Addresses when privacy is enabled.</p>
+<p>May be absent for hosts that do not use LE privacy, or that only use Non-Resolvable Private
+Addresses.</p>
+<p>NOTE: This key is distributed to LE peers during pairing procedures. The client must take
+care to assign an IRK that consistent with the local bt-host identity.</p>
+</td>
+        </tr></table>
 
 ### HostInfo {#HostInfo}
 
@@ -1108,6 +1239,39 @@ LE physical channels.</p>
                 <code>bool</code>
             </td>
             <td><p>Whether or not device discovery is currently being performed.</p>
+</td>
+        </tr></table>
+
+### Identity {#Identity}
+
+
+*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#156)*
+
+<p>Represents the persistent configuration of a single host-subsystem instance. This is used for
+identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
+recall (encrypting link data to peers associated with this identity).</p>
+<p>Each BR/EDR BD_ADDR and Low Energy public identity address used to bond should have its own
+Identity instance containing corresponding peers.</p>
+<p>Each Identity instance that supports LE privacy should have an Identity Resolving Key (IRK) that
+is consistent with that distributed to its bonded peers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>host</code></td>
+            <td>
+                <code><a class='link' href='#HostData'>HostData</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>bonds</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BondingData'>BondingData</a>&gt;</code>
+            </td>
+            <td><p>All bonds that use a public identity address must contain the same local address.</p>
 </td>
         </tr></table>
 
@@ -1201,170 +1365,6 @@ Central role.</p>
 this key corresponds to the key distributed by the local device. In Secure
 Connections pairing there is only one LTK and <code>local_ltk</code> is the same as
 <code>peer_ltk</code>.</p>
-</td>
-        </tr></table>
-
-### BredrData {#BredrData}
-
-
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#94)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The public device address of the peer.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>role_preference</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ConnectionRole'>ConnectionRole</a></code>
-            </td>
-            <td><p>The peer's preferred piconet role. This is determined by role switch procedures. Paging and
-connecting from a peer does not automatically set this flag. If absent, the peer has not
-expressed a preference.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>services</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
-            </td>
-            <td><p>Known service UUIDs obtained from EIR data or SDP.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>link_key</code></td>
-            <td>
-                <code><a class='link' href='#PeerKey'>PeerKey</a></code>
-            </td>
-            <td><p>The semi-permanent BR/EDR key. Present if link was paired with Secure
-Simple Pairing or stronger.</p>
-</td>
-        </tr></table>
-
-### BondingData {#BondingData}
-
-
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#113)*
-
-<p>Represents the bonding data for a single peer.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>identifier</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-            <td><p>The identifier that uniquely identifies this peer.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>local_address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The local Bluetooth identity address that this bond is associated with.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The name of the peer, if known.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>le</code></td>
-            <td>
-                <code><a class='link' href='#LeData'>LeData</a></code>
-            </td>
-            <td><p>Bonding data that is present when this peer is paired on the LE transport.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>bredr</code></td>
-            <td>
-                <code><a class='link' href='#BredrData'>BredrData</a></code>
-            </td>
-            <td><p>Bonding data that is present when this peer is paired on the BR/EDR transport.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The identity address of the peer.</p>
-</td>
-        </tr></table>
-
-### HostData {#HostData}
-
-
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#134)*
-
-<p>Represents persistent local host data.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>irk</code></td>
-            <td>
-                <code><a class='link' href='#LocalKey'>LocalKey</a></code>
-            </td>
-            <td><p>The local Identity Resolving Key used by a bt-host device to generate Resolvable Private
-Addresses when privacy is enabled.</p>
-<p>May be absent for hosts that do not use LE privacy, or that only use Non-Resolvable Private
-Addresses.</p>
-<p>NOTE: This key is distributed to LE peers during pairing procedures. The client must take
-care to assign an IRK that consistent with the local bt-host identity.</p>
-</td>
-        </tr></table>
-
-### Identity {#Identity}
-
-
-*Defined in [fuchsia.bluetooth.sys/identity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/identity.fidl#156)*
-
-<p>Represents the persistent configuration of a single host-subsystem instance. This is used for
-identity presentation (inquiry, inquiry response, and advertisement) and for bonding secrets
-recall (encrypting link data to peers associated with this identity).</p>
-<p>Each BR/EDR BD_ADDR and Low Energy public identity address used to bond should have its own
-Identity instance containing corresponding peers.</p>
-<p>Each Identity instance that supports LE privacy should have an Identity Resolving Key (IRK) that
-is consistent with that distributed to its bonded peers.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>host</code></td>
-            <td>
-                <code><a class='link' href='#HostData'>HostData</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>bonds</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#BondingData'>BondingData</a>&gt;</code>
-            </td>
-            <td><p>All bonds that use a public identity address must contain the same local address.</p>
 </td>
         </tr></table>
 
@@ -1525,44 +1525,6 @@ appearance information was obtained over advertising and/or GATT.</p>
 
 ## **UNIONS**
 
-### Access_MakeDiscoverable_Result {#Access_MakeDiscoverable_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#81)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Access_MakeDiscoverable_Response'>Access_MakeDiscoverable_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Access_StartDiscovery_Result {#Access_StartDiscovery_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#91)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Access_StartDiscovery_Response'>Access_StartDiscovery_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### Access_Connect_Result {#Access_Connect_Result}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#108)*
 
@@ -1601,6 +1563,44 @@ appearance information was obtained over advertising and/or GATT.</p>
             <td></td>
         </tr></table>
 
+### Access_Forget_Result {#Access_Forget_Result}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Access_Forget_Response'>Access_Forget_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Access_MakeDiscoverable_Result {#Access_MakeDiscoverable_Result}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#81)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Access_MakeDiscoverable_Response'>Access_MakeDiscoverable_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Access_Pair_Result {#Access_Pair_Result}
 *Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#136)*
 
@@ -1620,15 +1620,15 @@ appearance information was obtained over advertising and/or GATT.</p>
             <td></td>
         </tr></table>
 
-### Access_Forget_Result {#Access_Forget_Result}
-*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#143)*
+### Access_StartDiscovery_Result {#Access_StartDiscovery_Result}
+*Defined in [fuchsia.bluetooth.sys/access.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/access.fidl#91)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Access_Forget_Response'>Access_Forget_Response</a></code>
+                <code><a class='link' href='#Access_StartDiscovery_Response'>Access_StartDiscovery_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

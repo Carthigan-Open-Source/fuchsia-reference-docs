@@ -280,6 +280,11 @@
             <td>
                 <code>fidl.test.dangerous.using.lower/vector</code></td>
             <td></td>
+        </tr><tr id="empty">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.lower.test.fidl#61">empty</a></td>
+            <td>
+                <code>fidl.test.dangerous.using.lower/vector</code></td>
+            <td></td>
         </tr><tr id="encoder">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.lower.test.fidl#58">encoder</a></td>
             <td>
@@ -292,11 +297,6 @@
             <td></td>
         </tr><tr id="enum">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.lower.test.fidl#60">enum</a></td>
-            <td>
-                <code>fidl.test.dangerous.using.lower/vector</code></td>
-            <td></td>
-        </tr><tr id="empty">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.using.lower.test.fidl#61">empty</a></td>
             <td>
                 <code>fidl.test.dangerous.using.lower/vector</code></td>
             <td></td>

@@ -82,78 +82,6 @@ against this enrollment.</p>
 
 ## **STRUCTS**
 
-### Enrollment {#Enrollment}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#64)*
-
-<p>Enrollments allow some authentication mechanisms to produce authentication
-events. An enrollment must first be created in order to be authenticated
-against. Both creation and authentication may involve user interaction.
-An enrollment is typically tied to a user controlled authentication factor,
-such as a fingerprint, a password or a security key.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#EnrollmentId'>EnrollmentId</a></code>
-            </td>
-            <td><p>A unique identifier associated with the enrollment.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#EnrollmentData'>EnrollmentData</a></code>
-            </td>
-            <td><p>Data associated with the enrollment.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PositiveEvent {#PositiveEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#97)*
-
-<p>An authentication event is a statement which an authentication mechanism
-makes about the presence and/or engagement of an account owner, and thus
-affecting the entity's authentication state. The effect of an event depends
-on the properties of the authentication mechanism which created it.
-A positive authentication event may contribute to an increase in
-authentication state.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>timestamp</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### NegativeEvent {#NegativeEvent}
-*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#109)*
-
-<p>A negative authentication event may contribute to a decrease in
-authentication state.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>timestamp</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### AttemptedEvent {#AttemptedEvent}
 *Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#120)*
 
@@ -195,6 +123,78 @@ change in enrollment data is required.</p>
                 <code><a class='link' href='#PrekeyMaterial'>PrekeyMaterial</a></code>
             </td>
             <td><p>Pre-key material produced during the authentication attempt.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Enrollment {#Enrollment}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#64)*
+
+<p>Enrollments allow some authentication mechanisms to produce authentication
+events. An enrollment must first be created in order to be authenticated
+against. Both creation and authentication may involve user interaction.
+An enrollment is typically tied to a user controlled authentication factor,
+such as a fingerprint, a password or a security key.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#EnrollmentId'>EnrollmentId</a></code>
+            </td>
+            <td><p>A unique identifier associated with the enrollment.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#EnrollmentData'>EnrollmentData</a></code>
+            </td>
+            <td><p>Data associated with the enrollment.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### NegativeEvent {#NegativeEvent}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#109)*
+
+<p>A negative authentication event may contribute to a decrease in
+authentication state.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PositiveEvent {#PositiveEvent}
+*Defined in [fuchsia.identity.authentication/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#97)*
+
+<p>An authentication event is a statement which an authentication mechanism
+makes about the presence and/or engagement of an account owner, and thus
+affecting the entity's authentication state. The effect of an event depends
+on the properties of the authentication mechanism which created it.
+A positive authentication event may contribute to an increase in
+authentication state.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The time on <code>ZX_CLOCK_UTC</code> when the event completed.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -353,16 +353,7 @@ failure. Retry, after a delay, is recommended.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PREKEY_MATERIAL_MAX_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#10">PREKEY_MATERIAL_MAX_SIZE</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maxium size of the prekey material in bytes.</p>
-</td>
-        </tr>
-    <tr id="ENROLLMENT_DATA_MAX_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ENROLLMENT_DATA_MAX_SIZE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#13">ENROLLMENT_DATA_MAX_SIZE</a></td>
             <td>
                     <code>256</code>
@@ -381,6 +372,15 @@ failure. Retry, after a delay, is recommended.</p>
 account.</p>
 </td>
         </tr>
+    <tr id="PREKEY_MATERIAL_MAX_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#10">PREKEY_MATERIAL_MAX_SIZE</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maxium size of the prekey material in bytes.</p>
+</td>
+        </tr>
     
 </table>
 
@@ -389,14 +389,7 @@ account.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnrollmentId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#77">EnrollmentId</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td><p>A unique identifier for an <code>Enrollment</code> within an account and an
-authentication mechanism.</p>
-</td>
-        </tr><tr id="EnrollmentData">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EnrollmentData">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#83">EnrollmentData</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#ENROLLMENT_DATA_MAX_SIZE'>ENROLLMENT_DATA_MAX_SIZE</a></code>]</td>
@@ -404,6 +397,13 @@ authentication mechanism.</p>
 and subsequently read by the authentication mechanism that produced the
 enrollment. It is meaningful only to the authenticator, and opaque to its
 clients.</p>
+</td>
+        </tr><tr id="EnrollmentId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#77">EnrollmentId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>A unique identifier for an <code>Enrollment</code> within an account and an
+authentication mechanism.</p>
 </td>
         </tr><tr id="PrekeyMaterial">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.authentication/common.fidl#88">PrekeyMaterial</a></td>

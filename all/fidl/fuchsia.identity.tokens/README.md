@@ -20,62 +20,6 @@ tokens). This provides a &quot;single sign-on&quot; experience for these service
 Fuchsia, where multiple components can use a service without requiring that
 the user signs in multiple times.</p>
 
-### ListServiceProviders {#ListServiceProviders}
-
-<p>Returns the list of service providers that are available through this
-<code>TokenManager</code>.</p>
-<ul>
-<li><code>service_providers</code> a vector of available service providers.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_ListServiceProviders_Result'>TokenManager_ListServiceProviders_Result</a></code>
-            </td>
-        </tr></table>
-
-### ListAccounts {#ListAccounts}
-
-<p>Returns the list of currently authorized accounts for a particular
-service provider.</p>
-<ul>
-<li><code>service_provider</code> the service provider to query.</li>
-</ul>
-<ul>
-<li><code>account_ids</code> a vector of authorized accounts for <code>service_provider</code>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service_provider</code></td>
-            <td>
-                <code><a class='link' href='#ServiceProvider'>ServiceProvider</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_ListAccounts_Result'>TokenManager_ListAccounts_Result</a></code>
-            </td>
-        </tr></table>
-
 ### AddAccount {#AddAccount}
 
 <p>Acquires credentials for a new account from a service provider.</p>
@@ -127,26 +71,28 @@ the requested token.</li>
             </td>
         </tr></table>
 
-### ReauthorizeAccount {#ReauthorizeAccount}
+### DeleteAccount {#DeleteAccount}
 
-<p>Refreshes credentials or changes credential scopes for an account that
-was previously authorized.</p>
-<p>This process may require the user to interactively authenticate with the
-service provider and authorize the requested access.</p>
+<p>Deletes and revokes all long lived and short lived tokens generated for
+an account.</p>
+<p>Deletion of tokens involves three steps:</p>
+<ol>
+<li>Revoking credentials remotely at the service provider.</li>
+<li>Deleting short lived tokens from the in-memory cache.</li>
+<li>Deleting persistent credentials stored locally on disk.</li>
+</ol>
+<p>If <code>force</code> is false then a failure at step 1 terminates the method,
+ensuring client and server state remain consistent. If <code>force</code> is true
+then steps 2&amp;3 are performed and the method returns success even if
+step 1 fails, ensuring the local credentials are wiped in all
+circumstances.</p>
 <ul>
-<li><code>service_provider</code> The <code>ServiceProvider</code> used to reauthorize the
-account.</li>
-<li><code>account_id</code>  An <code>AccountId</code> that has previously been authorized for
+<li><code>service_provider</code> The <code>ServiceProvider</code> from which the token should
+be requested.</li>
+<li><code>account_id</code> An <code>AccountId</code> that has previously been authorized for
 this <code>ServiceProvider</code>.</li>
-<li><code>scopes</code> A list of OAuth scope strings that the caller wishes to
-subsequently use in <code>GetOauthAccessToken</code>. The AuthProvider
-component chooses if and how to combine these with any
-default or threshold scopes.</li>
-</ul>
-<ul>
-<li>error <code>ABORTED</code> The user cancelled or failed an interactive flow.</li>
-<li>error <code>SERVICE_PROVIDER_DENIED</code> The service provider refused to grant
-the requested token.</li>
+<li><code>force</code> Whether to force local deletion even when the remote
+revocation cannot be completed.</li>
 </ul>
 
 #### Request
@@ -163,9 +109,9 @@ the requested token.</li>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr><tr>
-            <td><code>scopes</code></td>
+            <td><code>force</code></td>
             <td>
-                <code>vector&lt;string&gt;[64]</code>
+                <code>bool</code>
             </td>
         </tr></table>
 
@@ -176,7 +122,7 @@ the requested token.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#TokenManager_ReauthorizeAccount_Result'>TokenManager_ReauthorizeAccount_Result</a></code>
+                <code><a class='link' href='#TokenManager_DeleteAccount_Result'>TokenManager_DeleteAccount_Result</a></code>
             </td>
         </tr></table>
 
@@ -253,53 +199,6 @@ before retrying the request.</li>
             </td>
         </tr></table>
 
-### GetOpenIdUserInfo {#GetOpenIdUserInfo}
-
-<p>Returns user information for the specified account as defined by
-OpenID Connect.</p>
-<ul>
-<li><code>service_provider</code> The <code>ServiceProvider</code> from which the token should
-be requested.</li>
-<li><code>account_id</code> An <code>AccountId</code> that has previously been authorized for
-this <code>ServiceProvider</code>.</li>
-</ul>
-<ul>
-<li><code>user_info</code> An <code>OpenIdUserInfo</code> containing account information.</li>
-</ul>
-<ul>
-<li>error <code>ABORTED</code> The user rejected an interactive permission request.</li>
-<li>error <code>SERVICE_PROVIDER_REAUTHORIZE</code> The service provider requires
-that the user reauthenticate before supplying the user info.</li>
-<li>error <code>UNSUPPORTED_OPERATION</code> The auth provider does not support
-OpenID Connect.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service_provider</code></td>
-            <td>
-                <code><a class='link' href='#ServiceProvider'>ServiceProvider</a></code>
-            </td>
-        </tr><tr>
-            <td><code>account_id</code></td>
-            <td>
-                <code><a class='link' href='#AccountId'>AccountId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Result'>TokenManager_GetOpenIdUserInfo_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetOpenIdToken {#GetOpenIdToken}
 
 <p>Returns an OpenID Connect ID token for the specified account.</p>
@@ -359,28 +258,129 @@ OpenID Connect.</li>
             </td>
         </tr></table>
 
-### DeleteAccount {#DeleteAccount}
+### GetOpenIdUserInfo {#GetOpenIdUserInfo}
 
-<p>Deletes and revokes all long lived and short lived tokens generated for
-an account.</p>
-<p>Deletion of tokens involves three steps:</p>
-<ol>
-<li>Revoking credentials remotely at the service provider.</li>
-<li>Deleting short lived tokens from the in-memory cache.</li>
-<li>Deleting persistent credentials stored locally on disk.</li>
-</ol>
-<p>If <code>force</code> is false then a failure at step 1 terminates the method,
-ensuring client and server state remain consistent. If <code>force</code> is true
-then steps 2&amp;3 are performed and the method returns success even if
-step 1 fails, ensuring the local credentials are wiped in all
-circumstances.</p>
+<p>Returns user information for the specified account as defined by
+OpenID Connect.</p>
 <ul>
 <li><code>service_provider</code> The <code>ServiceProvider</code> from which the token should
 be requested.</li>
 <li><code>account_id</code> An <code>AccountId</code> that has previously been authorized for
 this <code>ServiceProvider</code>.</li>
-<li><code>force</code> Whether to force local deletion even when the remote
-revocation cannot be completed.</li>
+</ul>
+<ul>
+<li><code>user_info</code> An <code>OpenIdUserInfo</code> containing account information.</li>
+</ul>
+<ul>
+<li>error <code>ABORTED</code> The user rejected an interactive permission request.</li>
+<li>error <code>SERVICE_PROVIDER_REAUTHORIZE</code> The service provider requires
+that the user reauthenticate before supplying the user info.</li>
+<li>error <code>UNSUPPORTED_OPERATION</code> The auth provider does not support
+OpenID Connect.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_provider</code></td>
+            <td>
+                <code><a class='link' href='#ServiceProvider'>ServiceProvider</a></code>
+            </td>
+        </tr><tr>
+            <td><code>account_id</code></td>
+            <td>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Result'>TokenManager_GetOpenIdUserInfo_Result</a></code>
+            </td>
+        </tr></table>
+
+### ListAccounts {#ListAccounts}
+
+<p>Returns the list of currently authorized accounts for a particular
+service provider.</p>
+<ul>
+<li><code>service_provider</code> the service provider to query.</li>
+</ul>
+<ul>
+<li><code>account_ids</code> a vector of authorized accounts for <code>service_provider</code>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_provider</code></td>
+            <td>
+                <code><a class='link' href='#ServiceProvider'>ServiceProvider</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_ListAccounts_Result'>TokenManager_ListAccounts_Result</a></code>
+            </td>
+        </tr></table>
+
+### ListServiceProviders {#ListServiceProviders}
+
+<p>Returns the list of service providers that are available through this
+<code>TokenManager</code>.</p>
+<ul>
+<li><code>service_providers</code> a vector of available service providers.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_ListServiceProviders_Result'>TokenManager_ListServiceProviders_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReauthorizeAccount {#ReauthorizeAccount}
+
+<p>Refreshes credentials or changes credential scopes for an account that
+was previously authorized.</p>
+<p>This process may require the user to interactively authenticate with the
+service provider and authorize the requested access.</p>
+<ul>
+<li><code>service_provider</code> The <code>ServiceProvider</code> used to reauthorize the
+account.</li>
+<li><code>account_id</code>  An <code>AccountId</code> that has previously been authorized for
+this <code>ServiceProvider</code>.</li>
+<li><code>scopes</code> A list of OAuth scope strings that the caller wishes to
+subsequently use in <code>GetOauthAccessToken</code>. The AuthProvider
+component chooses if and how to combine these with any
+default or threshold scopes.</li>
+</ul>
+<ul>
+<li>error <code>ABORTED</code> The user cancelled or failed an interactive flow.</li>
+<li>error <code>SERVICE_PROVIDER_DENIED</code> The service provider refused to grant
+the requested token.</li>
 </ul>
 
 #### Request
@@ -397,9 +397,9 @@ revocation cannot be completed.</li>
                 <code><a class='link' href='#AccountId'>AccountId</a></code>
             </td>
         </tr><tr>
-            <td><code>force</code></td>
+            <td><code>scopes</code></td>
             <td>
-                <code>bool</code>
+                <code>vector&lt;string&gt;[64]</code>
             </td>
         </tr></table>
 
@@ -410,7 +410,7 @@ revocation cannot be completed.</li>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#TokenManager_DeleteAccount_Result'>TokenManager_DeleteAccount_Result</a></code>
+                <code><a class='link' href='#TokenManager_ReauthorizeAccount_Result'>TokenManager_ReauthorizeAccount_Result</a></code>
             </td>
         </tr></table>
 
@@ -454,38 +454,6 @@ authentication and authorization flows.</li>
 
 ## **STRUCTS**
 
-### TokenManager_ListServiceProviders_Response {#TokenManager_ListServiceProviders_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>service_providers</code></td>
-            <td>
-                <code>vector&lt;string&gt;[128]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TokenManager_ListAccounts_Response {#TokenManager_ListAccounts_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>account_ids</code></td>
-            <td>
-                <code>vector&lt;string&gt;[128]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### TokenManager_AddAccount_Response {#TokenManager_AddAccount_Response}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#64)*
 
@@ -502,8 +470,8 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_ReauthorizeAccount_Response {#TokenManager_ReauthorizeAccount_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
+### TokenManager_DeleteAccount_Response {#TokenManager_DeleteAccount_Response}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#190)*
 
 
 
@@ -527,22 +495,6 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_GetOpenIdUserInfo_Response {#TokenManager_GetOpenIdUserInfo_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>user_info</code></td>
-            <td>
-                <code><a class='link' href='#OpenIdUserInfo'>OpenIdUserInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### TokenManager_GetOpenIdToken_Response {#TokenManager_GetOpenIdToken_Response}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#164)*
 
@@ -559,8 +511,56 @@ authentication and authorization flows.</li>
         </tr>
 </table>
 
-### TokenManager_DeleteAccount_Response {#TokenManager_DeleteAccount_Response}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#190)*
+### TokenManager_GetOpenIdUserInfo_Response {#TokenManager_GetOpenIdUserInfo_Response}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>user_info</code></td>
+            <td>
+                <code><a class='link' href='#OpenIdUserInfo'>OpenIdUserInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TokenManager_ListAccounts_Response {#TokenManager_ListAccounts_Response}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>account_ids</code></td>
+            <td>
+                <code>vector&lt;string&gt;[128]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TokenManager_ListServiceProviders_Response {#TokenManager_ListServiceProviders_Response}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>service_providers</code></td>
+            <td>
+                <code>vector&lt;string&gt;[128]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TokenManager_ReauthorizeAccount_Response {#TokenManager_ReauthorizeAccount_Response}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
 
 
 
@@ -661,35 +661,6 @@ gather user consent before any retry of the request.</p>
 
 ## **TABLES**
 
-### OauthRefreshToken {#OauthRefreshToken}
-
-
-*Defined in [fuchsia.identity.tokens/token_types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_types.fidl#10)*
-
-<p>A long-lived OAuth 2.0 Refresh Token.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>content</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The content of the token.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>account_id</code></td>
-            <td>
-                <code><a class='link' href='#AccountId'>AccountId</a></code>
-            </td>
-            <td><p>A unique identifier for the account that the token refers to, as
-specified by the authorization server.</p>
-</td>
-        </tr></table>
-
 ### OauthAccessToken {#OauthAccessToken}
 
 
@@ -716,6 +687,35 @@ specified by the authorization server.</p>
             </td>
             <td><p>The time on <code>ZX_CLOCK_UTC</code> at which the token will expire. If the field
 is absent the token does not have a fixed expiry time.</p>
+</td>
+        </tr></table>
+
+### OauthRefreshToken {#OauthRefreshToken}
+
+
+*Defined in [fuchsia.identity.tokens/token_types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_types.fidl#10)*
+
+<p>A long-lived OAuth 2.0 Refresh Token.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>content</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The content of the token.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>account_id</code></td>
+            <td>
+                <code><a class='link' href='#AccountId'>AccountId</a></code>
+            </td>
+            <td><p>A unique identifier for the account that the token refers to, as
+specified by the authorization server.</p>
 </td>
         </tr></table>
 
@@ -796,44 +796,6 @@ is absent the token does not have a fixed expiry time.</p>
 
 ## **UNIONS**
 
-### TokenManager_ListServiceProviders_Result {#TokenManager_ListServiceProviders_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_ListServiceProviders_Response'>TokenManager_ListServiceProviders_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TokenManager_ListAccounts_Result {#TokenManager_ListAccounts_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_ListAccounts_Response'>TokenManager_ListAccounts_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### TokenManager_AddAccount_Result {#TokenManager_AddAccount_Result}
 *Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#64)*
 
@@ -843,82 +805,6 @@ is absent the token does not have a fixed expiry time.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TokenManager_AddAccount_Response'>TokenManager_AddAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TokenManager_ReauthorizeAccount_Result {#TokenManager_ReauthorizeAccount_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_ReauthorizeAccount_Response'>TokenManager_ReauthorizeAccount_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TokenManager_GetOauthAccessToken_Result {#TokenManager_GetOauthAccessToken_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#122)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_GetOauthAccessToken_Response'>TokenManager_GetOauthAccessToken_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TokenManager_GetOpenIdUserInfo_Result {#TokenManager_GetOpenIdUserInfo_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Response'>TokenManager_GetOpenIdUserInfo_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TokenManager_GetOpenIdToken_Result {#TokenManager_GetOpenIdToken_Result}
-*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#164)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TokenManager_GetOpenIdToken_Response'>TokenManager_GetOpenIdToken_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -948,6 +834,120 @@ is absent the token does not have a fixed expiry time.</p>
             <td></td>
         </tr></table>
 
+### TokenManager_GetOauthAccessToken_Result {#TokenManager_GetOauthAccessToken_Result}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#122)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_GetOauthAccessToken_Response'>TokenManager_GetOauthAccessToken_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TokenManager_GetOpenIdToken_Result {#TokenManager_GetOpenIdToken_Result}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#164)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_GetOpenIdToken_Response'>TokenManager_GetOpenIdToken_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TokenManager_GetOpenIdUserInfo_Result {#TokenManager_GetOpenIdUserInfo_Result}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#138)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_GetOpenIdUserInfo_Response'>TokenManager_GetOpenIdUserInfo_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TokenManager_ListAccounts_Result {#TokenManager_ListAccounts_Result}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#41)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_ListAccounts_Response'>TokenManager_ListAccounts_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TokenManager_ListServiceProviders_Result {#TokenManager_ListServiceProviders_Result}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#31)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_ListServiceProviders_Response'>TokenManager_ListServiceProviders_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TokenManager_ReauthorizeAccount_Result {#TokenManager_ReauthorizeAccount_Result}
+*Defined in [fuchsia.identity.tokens/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#85)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TokenManager_ReauthorizeAccount_Response'>TokenManager_ReauthorizeAccount_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -955,49 +955,23 @@ is absent the token does not have a fixed expiry time.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACCOUNT_ID_SIZE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ACCOUNT_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#13">MAX_ACCOUNT_COUNT</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of Accounts that can be authorized within a service
+provider for a single instance of TokenManager.</p>
+</td>
+        </tr>
+    <tr id="MAX_ACCOUNT_ID_SIZE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#8">MAX_ACCOUNT_ID_SIZE</a></td>
             <td>
                     <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The maximum length of an account ID string, in bytes.</p>
-</td>
-        </tr>
-    <tr id="MAX_CLIENT_ID_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#16">MAX_CLIENT_ID_SIZE</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of an OAuth client ID, in bytes.</p>
-</td>
-        </tr>
-    <tr id="MAX_SCOPE_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#22">MAX_SCOPE_SIZE</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of an OAuth scope, in bytes.</p>
-</td>
-        </tr>
-    <tr id="MAX_SCOPE_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#28">MAX_SCOPE_COUNT</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of OAuth scopes that may be requested for a single token.</p>
-</td>
-        </tr>
-    <tr id="MAX_AUDIENCE_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#31">MAX_AUDIENCE_SIZE</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum length of an OpenID audience string, in bytes.</p>
 </td>
         </tr>
     <tr id="MAX_AUDIENCE_COUNT">
@@ -1009,6 +983,42 @@ is absent the token does not have a fixed expiry time.</p>
             <td><p>The maximum number of audiences that may be requested for a single ID token.</p>
 </td>
         </tr>
+    <tr id="MAX_AUDIENCE_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#31">MAX_AUDIENCE_SIZE</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of an OpenID audience string, in bytes.</p>
+</td>
+        </tr>
+    <tr id="MAX_CLIENT_ID_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#16">MAX_CLIENT_ID_SIZE</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of an OAuth client ID, in bytes.</p>
+</td>
+        </tr>
+    <tr id="MAX_SCOPE_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#28">MAX_SCOPE_COUNT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum number of OAuth scopes that may be requested for a single token.</p>
+</td>
+        </tr>
+    <tr id="MAX_SCOPE_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#22">MAX_SCOPE_SIZE</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The maximum length of an OAuth scope, in bytes.</p>
+</td>
+        </tr>
     <tr id="MAX_SERVICE_PROVIDER_COUNT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#9">MAX_SERVICE_PROVIDER_COUNT</a></td>
             <td>
@@ -1017,16 +1027,6 @@ is absent the token does not have a fixed expiry time.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of service providers for which <code>AuthProvider</code> components
 can be simultaneously installed.</p>
-</td>
-        </tr>
-    <tr id="MAX_ACCOUNT_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#13">MAX_ACCOUNT_COUNT</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The maximum number of Accounts that can be authorized within a service
-provider for a single instance of TokenManager.</p>
 </td>
         </tr>
     
@@ -1045,6 +1045,12 @@ provider for a single instance of TokenManager.</p>
 by the authorization server. Account identifiers are guaranteed to be unique
 within an auth provider type.</p>
 </td>
+        </tr><tr id="Audience">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#34">Audience</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#MAX_AUDIENCE_SIZE'>MAX_AUDIENCE_SIZE</a></code>]</td>
+            <td><p>An OpenID audience string.</p>
+</td>
         </tr><tr id="ClientId">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#19">ClientId</a></td>
             <td>
@@ -1056,12 +1062,6 @@ within an auth provider type.</p>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_SCOPE_SIZE'>MAX_SCOPE_SIZE</a></code>]</td>
             <td><p>An OAuth scope string.</p>
-</td>
-        </tr><tr id="Audience">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/common.fidl#34">Audience</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#MAX_AUDIENCE_SIZE'>MAX_AUDIENCE_SIZE</a></code>]</td>
-            <td><p>An OpenID audience string.</p>
 </td>
         </tr><tr id="ServiceProvider">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#18">ServiceProvider</a></td>

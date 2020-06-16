@@ -12,27 +12,27 @@
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
 connections to it to be used by a coordinated set of clients.</p>
 
-### GetIdentifier {#GetIdentifier}
+### ConnectToStream {#ConnectToStream}
 
-<p>Returns an identifier for the camera. If present, identical devices on different systems
-will have the same identifier. Clients may use this to determine if additional semantics
-known a priori for a given device apply to the current camera.</p>
+<p>Connects to the Stream at the provided index. If any clients already exist for this stream,
+the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>identifier</code></td>
+            <td><code>index</code></td>
             <td>
-                <code>string[256]?</code>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
             </td>
         </tr></table>
+
+
 
 ### GetConfigurations {#GetConfigurations}
 
@@ -56,6 +56,84 @@ lifetime of the client's connection to the Camera.</p>
             </td>
         </tr></table>
 
+### GetIdentifier {#GetIdentifier}
+
+<p>Returns an identifier for the camera. If present, identical devices on different systems
+will have the same identifier. Clients may use this to determine if additional semantics
+known a priori for a given device apply to the current camera.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string[256]?</code>
+            </td>
+        </tr></table>
+
+### Rebind {#Rebind}
+
+<p>Request another connection to this Device. This allows a client to delegate different
+operations to different coordinated clients.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### SetCurrentConfiguration {#SetCurrentConfiguration}
+
+<p>Sets the configuration using the provided index. Calling this method disconnects any
+existing Stream clients associated with this camera.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetSoftwareMuteState {#SetSoftwareMuteState}
+
+<p>Sets the current camera's software mute state. When transitioning to the muted state, this
+method returns when the camera has successfully ceased sending new frames to stream
+clients. When transitioning to the unmuted state, this method returns immediately.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### WatchCurrentConfiguration {#WatchCurrentConfiguration}
 
 <p>Returns the index of the current configuration when it has changed from a previously
@@ -76,23 +154,6 @@ returned configuration, or is called by a client for the first time.</p>
                 <code>uint32</code>
             </td>
         </tr></table>
-
-### SetCurrentConfiguration {#SetCurrentConfiguration}
-
-<p>Sets the configuration using the provided index. Calling this method disconnects any
-existing Stream clients associated with this camera.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
 
 ### WatchMuteState {#WatchMuteState}
 
@@ -122,67 +183,6 @@ clients associated with this physical camera will stop receiving new frames.</p>
             </td>
         </tr></table>
 
-### SetSoftwareMuteState {#SetSoftwareMuteState}
-
-<p>Sets the current camera's software mute state. When transitioning to the muted state, this
-method returns when the camera has successfully ceased sending new frames to stream
-clients. When transitioning to the unmuted state, this method returns immediately.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### ConnectToStream {#ConnectToStream}
-
-<p>Connects to the Stream at the provided index. If any clients already exist for this stream,
-the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Stream'>Stream</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### Rebind {#Rebind}
-
-<p>Request another connection to this Device. This allows a client to delegate different
-operations to different coordinated clients.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## DeviceWatcher {#DeviceWatcher}
 *Defined in [fuchsia.camera3/device_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device_watcher.fidl#17)*
 
@@ -191,6 +191,28 @@ system. This is a temporary mechanism intended to be replaced by go/drivers-as-c
 which will allow multiple instances of the same protocol to exist side-by-side. Clients are
 not required to maintain a connection to the Watcher in order to use established Camera
 connections.</p>
+
+### ConnectToDevice {#ConnectToDevice}
+
+<p>Acquires a camera interface for the given ID. If any clients already exist for this camera,
+the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#DeviceId'>DeviceId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### WatchDevices {#WatchDevices}
 
@@ -218,183 +240,11 @@ are coalesced by the server, so a given ID will only appear once in each list of
             </td>
         </tr></table>
 
-### ConnectToDevice {#ConnectToDevice}
-
-<p>Acquires a camera interface for the given ID. If any clients already exist for this camera,
-the request is closed with the ZX_ERR_ALREADY_BOUND epitaph.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#DeviceId'>DeviceId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Device'>Device</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## Stream {#Stream}
 *Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#13)*
 
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
-
-### SetCropRegion {#SetCropRegion}
-
-<p>Sets the Stream's crop region to the provided region, with the top-left of the image
-represented by (0,0) and the bottom-right of the image represented by (1,1). The resulting
-content is subsequently scaled to fill the output buffer. If the implementation does not
-precisely support the provided value, it will be expanded to the minimum region that covers
-the provided region. If region is set to null, the crop region is unset, which is equivalent
-to specifying a region covering the entire image. Upon initial connection, the region is
-unset. If the stream does not support crop region, the connection is closed with the
-ZX_ERR_NOT_SUPPORTED epitaph.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>region</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
-            </td>
-        </tr></table>
-
-
-
-### WatchCropRegion {#WatchCropRegion}
-
-<p>Returns the crop region if it has changed from a previously returned value, or is called by
-a client for the first time. Frame callbacks received after receiving this callback reflect
-the use of the new region. See SetCropRegion for a description of the region parameter.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>region</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
-            </td>
-        </tr></table>
-
-### SetResolution {#SetResolution}
-
-<p>Sets the resolution of the stream to the provided value. If the implementation does not
-precisely support the provided value, it will be expanded to the minimum resolution that
-exceeds the provided resolution.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coded_size</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
-            </td>
-        </tr></table>
-
-
-
-### WatchResolution {#WatchResolution}
-
-<p>Returns the resolution if it has changed from a previously returned value, or is called by
-a client for the first time. Frame callbacks received after receiving this callback reflect
-the new resolution.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>coded_size</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
-            </td>
-        </tr></table>
-
-### SetBufferCollection {#SetBufferCollection}
-
-<p>If non-null, requests renegotiation of the buffer collection backing this stream, and
-identifies this client as a participant in buffer negotiation. If null, identifies this
-client as a non-participant in buffer negotiation. Upon initial connection, the client is a
-non-participant. After registering as a participant, clients must always have an outstanding
-call to WatchBufferCollection to receive tokens from the server so that they are able to
-respond to current and future renegotiation requests.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
-            </td>
-        </tr></table>
-
-
-
-### WatchBufferCollection {#WatchBufferCollection}
-
-<p>Returns when the server or any buffer negotiation participant (including the current client)
-requires buffer renegotiation, and the current client is registered as a participant. Frame
-callbacks received after receiving this callback apply to the newly negotiated collection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
-            </td>
-        </tr></table>
-
-### WatchOrientation {#WatchOrientation}
-
-<p>Returns the orientation if it has changed from a previously returned value, or is called by
-a client for the first time. Frame callbacks received after receiving this callback reflect
-the new orientation.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>orientation</code></td>
-            <td>
-                <code><a class='link' href='#Orientation'>Orientation</a></code>
-            </td>
-        </tr></table>
 
 ### GetNextFrame {#GetNextFrame}
 
@@ -436,6 +286,156 @@ operations to different coordinated clients.</p>
         </tr></table>
 
 
+
+### SetBufferCollection {#SetBufferCollection}
+
+<p>If non-null, requests renegotiation of the buffer collection backing this stream, and
+identifies this client as a participant in buffer negotiation. If null, identifies this
+client as a non-participant in buffer negotiation. Upon initial connection, the client is a
+non-participant. After registering as a participant, clients must always have an outstanding
+call to WatchBufferCollection to receive tokens from the server so that they are able to
+respond to current and future renegotiation requests.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a>?</code>
+            </td>
+        </tr></table>
+
+
+
+### SetCropRegion {#SetCropRegion}
+
+<p>Sets the Stream's crop region to the provided region, with the top-left of the image
+represented by (0,0) and the bottom-right of the image represented by (1,1). The resulting
+content is subsequently scaled to fill the output buffer. If the implementation does not
+precisely support the provided value, it will be expanded to the minimum region that covers
+the provided region. If region is set to null, the crop region is unset, which is equivalent
+to specifying a region covering the entire image. Upon initial connection, the region is
+unset. If the stream does not support crop region, the connection is closed with the
+ZX_ERR_NOT_SUPPORTED epitaph.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>region</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
+            </td>
+        </tr></table>
+
+
+
+### SetResolution {#SetResolution}
+
+<p>Sets the resolution of the stream to the provided value. If the implementation does not
+precisely support the provided value, it will be expanded to the minimum resolution that
+exceeds the provided resolution.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>coded_size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
+            </td>
+        </tr></table>
+
+
+
+### WatchBufferCollection {#WatchBufferCollection}
+
+<p>Returns when the server or any buffer negotiation participant (including the current client)
+requires buffer renegotiation, and the current client is registered as a participant. Frame
+callbacks received after receiving this callback apply to the newly negotiated collection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr></table>
+
+### WatchCropRegion {#WatchCropRegion}
+
+<p>Returns the crop region if it has changed from a previously returned value, or is called by
+a client for the first time. Frame callbacks received after receiving this callback reflect
+the use of the new region. See SetCropRegion for a description of the region parameter.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>region</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#RectF'>RectF</a>?</code>
+            </td>
+        </tr></table>
+
+### WatchOrientation {#WatchOrientation}
+
+<p>Returns the orientation if it has changed from a previously returned value, or is called by
+a client for the first time. Frame callbacks received after receiving this callback reflect
+the new orientation.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>orientation</code></td>
+            <td>
+                <code><a class='link' href='#Orientation'>Orientation</a></code>
+            </td>
+        </tr></table>
+
+### WatchResolution {#WatchResolution}
+
+<p>Returns the resolution if it has changed from a previously returned value, or is called by
+a client for the first time. Frame callbacks received after receiving this callback reflect
+the new resolution.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>coded_size</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a></code>
+            </td>
+        </tr></table>
 
 
 
@@ -664,15 +664,7 @@ illustrating the orientation of the stream's encoded data.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_IDENTIFIER_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#7">MAX_IDENTIFIER_LENGTH</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_CONFIGURATIONS_PER_CAMERA">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CONFIGURATIONS_PER_CAMERA">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#8">MAX_CONFIGURATIONS_PER_CAMERA</a></td>
             <td>
                     <code>256</code>
@@ -680,8 +672,8 @@ illustrating the orientation of the stream's encoded data.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_STREAMS_PER_CONFIGURATION">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#9">MAX_STREAMS_PER_CONFIGURATION</a></td>
+    <tr id="MAX_IDENTIFIER_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#7">MAX_IDENTIFIER_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
@@ -692,6 +684,14 @@ illustrating the orientation of the stream's encoded data.</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#10">MAX_RESOLUTIONS_PER_STREAM</a></td>
             <td>
                     <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_STREAMS_PER_CONFIGURATION">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#9">MAX_STREAMS_PER_CONFIGURATION</a></td>
+            <td>
+                    <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

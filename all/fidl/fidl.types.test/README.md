@@ -23,6 +23,15 @@
         </tr>
 </table>
 
+### EmptyStruct {#EmptyStruct}
+*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#24)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### MoveOnlyStruct {#MoveOnlyStruct}
 *Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#11)*
 
@@ -69,15 +78,6 @@
         </tr>
 </table>
 
-### EmptyStruct {#EmptyStruct}
-*Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#24)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### StructWithSubStruct {#StructWithSubStruct}
 *Defined in [fidl.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#27)*
 
@@ -107,18 +107,18 @@
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ARRAY_OF_STRUCT_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#15">ARRAY_OF_STRUCT_COUNT</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="ARRAY_OF_INT_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#16">ARRAY_OF_INT_COUNT</a></td>
             <td>
-                    <code>32</code>
+                    <code>64</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="ARRAY_OF_INT_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#16">ARRAY_OF_INT_COUNT</a></td>
+    <tr id="ARRAY_OF_STRUCT_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/ulib/fidl-async-2/test/types.test.fidl#15">ARRAY_OF_STRUCT_COUNT</a></td>
             <td>
-                    <code>64</code>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

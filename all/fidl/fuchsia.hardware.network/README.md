@@ -5,37 +5,6 @@
 
 ## **PROTOCOLS**
 
-## StatusWatcher {#StatusWatcher}
-*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#121)*
-
-<p>Provides a way to receive updates on device status changes.</p>
-
-### WatchStatus {#WatchStatus}
-
-<p><code>WatchStatus</code> will block until the device's status has changed.
-The first call to <code>WatchStatus</code> will always return immediately with the current device
-status, subsequent calls will only complete when the device status differs from the last one
-that was returned through this <code>StatusWatcher</code>.
-If <code>StatusWatcher</code> was created with a buffer value larger than 1, <code>WatchStatus</code> may return a
-queued status change, depending on how many status changed happened since the last call to
-<code>WatchStatus</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
 ## Device {#Device}
 *Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#134)*
 
@@ -185,6 +154,34 @@ request immediately closed.</p>
 *Defined in [fuchsia.hardware.network/mac.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/mac.fidl#22)*
 
 
+### AddMulticastAddress {#AddMulticastAddress}
+
+<p>Adds multicast address to the list of multicast groups.</p>
+<p>The list of multicast addresses kept is untouched by calls to <code>SetMode</code>. If the device's
+mode is not <code>MULTICAST_FILTER</code>, the list of multicast addresses is ignored.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the provided <code>address</code> is not a multicast address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### GetUnicastAddress {#GetUnicastAddress}
 
 <p>Gets the Device's current unicast MAC address.
@@ -206,6 +203,32 @@ stability or uniqueness of the returned value to identify or disambiguate device
             <td><code>address</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
+            </td>
+        </tr></table>
+
+### RemoveMulticastAddress {#RemoveMulticastAddress}
+
+<p>Removes multicast address from the list of multicast groups.</p>
+<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the provided <code>address</code> is not a multicast address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -245,60 +268,6 @@ at one more restrictive).</p>
             </td>
         </tr></table>
 
-### AddMulticastAddress {#AddMulticastAddress}
-
-<p>Adds multicast address to the list of multicast groups.</p>
-<p>The list of multicast addresses kept is untouched by calls to <code>SetMode</code>. If the device's
-mode is not <code>MULTICAST_FILTER</code>, the list of multicast addresses is ignored.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the provided <code>address</code> is not a multicast address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### RemoveMulticastAddress {#RemoveMulticastAddress}
-
-<p>Removes multicast address from the list of multicast groups.</p>
-<p>Returns <code>ZX_ERR_INVALID_ARGS</code> if the provided <code>address</code> is not a multicast address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ## Session {#Session}
 *Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#14)*
 
@@ -307,6 +276,20 @@ A session has a data plane and a control plane. The <code>Session</code> protoco
 plane of the session and the FIFOs and VMOs exchanged during the
 <a class='link' href='#Device.OpenSession'>Device.OpenSession</a> call are the data plane. Lifetime of the session
 is controlled by a <code>Session</code> protocol handle. Sessions are always created in a paused state.</p>
+
+### Close {#Close}
+
+<p>Cleanly closes a session. This will cause the session to send a <code>ZX_ERR_CANCELLED</code> epitaph
+and proceed to close the Session channel. Clients may only assume that they own all the
+buffers that are currently owned by the session (sent over either the Rx or Tx FIFOs) once
+the epitaph is received. Closing the Rx or Tx FIFO is equivalent to calling <code>Close</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 ### SetPaused {#SetPaused}
 
@@ -324,12 +307,20 @@ is controlled by a <code>Session</code> protocol handle. Sessions are always cre
 
 
 
-### Close {#Close}
+## StatusWatcher {#StatusWatcher}
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#121)*
 
-<p>Cleanly closes a session. This will cause the session to send a <code>ZX_ERR_CANCELLED</code> epitaph
-and proceed to close the Session channel. Clients may only assume that they own all the
-buffers that are currently owned by the session (sent over either the Rx or Tx FIFOs) once
-the epitaph is received. Closing the Rx or Tx FIFO is equivalent to calling <code>Close</code>.</p>
+<p>Provides a way to receive updates on device status changes.</p>
+
+### WatchStatus {#WatchStatus}
+
+<p><code>WatchStatus</code> will block until the device's status has changed.
+The first call to <code>WatchStatus</code> will always return immediately with the current device
+status, subsequent calls will only complete when the device status differs from the last one
+that was returned through this <code>StatusWatcher</code>.
+If <code>StatusWatcher</code> was created with a buffer value larger than 1, <code>WatchStatus</code> may return a
+queued status change, depending on how many status changed happened since the last call to
+<code>WatchStatus</code>.</p>
 
 #### Request
 <table>
@@ -337,6 +328,15 @@ the epitaph is received. Closing the Rx or Tx FIFO is equivalent to calling <cod
     </table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_status</code></td>
+            <td>
+                <code><a class='link' href='#Status'>Status</a></code>
+            </td>
+        </tr></table>
 
 
 
@@ -361,6 +361,77 @@ the epitaph is received. Closing the Rx or Tx FIFO is equivalent to calling <cod
                 <code><a class='link' href='#Fifos'>Fifos</a></code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Fifos {#Fifos}
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#47)*
+
+<p>Data-plane FIFOs.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>rx</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;</code>
+            </td>
+            <td><p>Handle for the rx FIFO.
+Clients must write 16-bit descriptor indexes to this FIFO to be able to receive
+frames.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>tx</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;</code>
+            </td>
+            <td><p>Handle for the tx FIFO.
+Clients write 16-bit descriptor indexes to this FIFO to enqueue outgoing frames.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FrameTypeSupport {#FrameTypeSupport}
+*Defined in [fuchsia.hardware.network/frames.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#44)*
+
+<p>Specifies a frame type and features and supported flags associated with that type.
+This is used by clients to read the supported frames on the Tx path for a given
+Network Device.
+Some Network Devices may parse outgoing frames to perform frame transformation or specific
+hardware support. Each frame type has an associated
+<a class='link' href='#FrameTypeSupport.features'>FrameTypeSupport.features</a> bits enumeration that lists
+FrameType-specific features that may or may not be supported. Devices that do not perform
+parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW'>FRAME_FEATURES_RAW</a> bit in
+<code>features</code>, which will inform the client that all frame features are allowed.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#FrameType'>FrameType</a></code>
+            </td>
+            <td><p>The frame type this support entry refers to.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>features</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The frame type-specific features supported.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>supported_flags</code></td>
+            <td>
+                <code><a class='link' href='#TxFlags'>TxFlags</a></code>
+            </td>
+            <td><p>The flags supported for the given frame type.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -505,77 +576,6 @@ of the <code>RX_ACCEL_n</code> flag.</p>
 the frame descriptors with semantic acceleration features described by
 [<code>fuchsia.hardware.network/TxAcceleration]</code>. Position <code>n</code> of <code>tx_accel</code> conveys the meaning
 of the <code>TX_ACCEL_n</code> flag.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FrameTypeSupport {#FrameTypeSupport}
-*Defined in [fuchsia.hardware.network/frames.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#44)*
-
-<p>Specifies a frame type and features and supported flags associated with that type.
-This is used by clients to read the supported frames on the Tx path for a given
-Network Device.
-Some Network Devices may parse outgoing frames to perform frame transformation or specific
-hardware support. Each frame type has an associated
-<a class='link' href='#FrameTypeSupport.features'>FrameTypeSupport.features</a> bits enumeration that lists
-FrameType-specific features that may or may not be supported. Devices that do not perform
-parsing are encouraged to just use the <a class='link' href='#FRAME_FEATURES_RAW'>FRAME_FEATURES_RAW</a> bit in
-<code>features</code>, which will inform the client that all frame features are allowed.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#FrameType'>FrameType</a></code>
-            </td>
-            <td><p>The frame type this support entry refers to.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>features</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The frame type-specific features supported.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>supported_flags</code></td>
-            <td>
-                <code><a class='link' href='#TxFlags'>TxFlags</a></code>
-            </td>
-            <td><p>The flags supported for the given frame type.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#47)*
-
-<p>Data-plane FIFOs.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>rx</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;</code>
-            </td>
-            <td><p>Handle for the rx FIFO.
-Clients must write 16-bit descriptor indexes to this FIFO to be able to receive
-frames.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>tx</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;</code>
-            </td>
-            <td><p>Handle for the tx FIFO.
-Clients write 16-bit descriptor indexes to this FIFO to enqueue outgoing frames.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -732,6 +732,33 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### MacFilterMode {#MacFilterMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.network/mac.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/mac.fidl#11)*
+
+<p>The address filtering mode supported by MAC devices.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MULTICAST_FILTER</code></td>
+            <td><code>0</code></td>
+            <td><p>Device accepts only unicast frames addressed to its own unicast address, or multicast frames
+that are part of the multicast address filter list.</p>
+</td>
+        </tr><tr>
+            <td><code>MULTICAST_PROMISCUOUS</code></td>
+            <td><code>1</code></td>
+            <td><p>Device accepts unicast frames addressed to its own unicast address, or any multicast frames.</p>
+</td>
+        </tr><tr>
+            <td><code>PROMISCUOUS</code></td>
+            <td><code>2</code></td>
+            <td><p>Device accepts all frames.</p>
+</td>
+        </tr></table>
+
 ### RxAcceleration {#RxAcceleration}
 Type: <code>uint8</code>
 
@@ -796,33 +823,6 @@ by the available values reported in  <a class='link' href='#Info.tx_accel'>Info.
 </td>
         </tr></table>
 
-### MacFilterMode {#MacFilterMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.network/mac.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/mac.fidl#11)*
-
-<p>The address filtering mode supported by MAC devices.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MULTICAST_FILTER</code></td>
-            <td><code>0</code></td>
-            <td><p>Device accepts only unicast frames addressed to its own unicast address, or multicast frames
-that are part of the multicast address filter list.</p>
-</td>
-        </tr><tr>
-            <td><code>MULTICAST_PROMISCUOUS</code></td>
-            <td><code>1</code></td>
-            <td><p>Device accepts unicast frames addressed to its own unicast address, or any multicast frames.</p>
-</td>
-        </tr><tr>
-            <td><code>PROMISCUOUS</code></td>
-            <td><code>2</code></td>
-            <td><p>Device accepts all frames.</p>
-</td>
-        </tr></table>
-
 
 
 ## **TABLES**
@@ -883,19 +883,6 @@ frame, including any header and trailer bytes for whatever protocol the
 
 
 ## **BITS**
-
-### StatusFlags {#StatusFlags}
-Type: <code>uint32</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>ONLINE</td>
-            <td>1</td>
-            <td><p>Device is online, i.e., data path is open and any ongoing sessions may send
-and receive frames.</p>
-</td>
-        </tr></table>
 
 ### EthernetFeatures {#EthernetFeatures}
 Type: <code>uint32</code>
@@ -1028,6 +1015,55 @@ the <code>LISTEN_TX</code> flag.</p>
 </td>
         </tr></table>
 
+### SessionFlags {#SessionFlags}
+Type: <code>uint16</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>PRIMARY</td>
+            <td>1</td>
+            <td><p>Sessions marked with the <code>PRIMARY</code> bit get the following different treatment:</p>
+<ul>
+<li>If no PRIMARY sessions are attached, the device will <em>not</em> serve Rx frames to non-PRIMARY
+sessions.</li>
+<li>If there's only one PRIMARY session active, it may get a zero-copy data path from the
+the backing hardware, if the underlying implementation supports it.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td>LISTEN_TX</td>
+            <td>2</td>
+            <td><p><code>LISTEN_TX</code> sessions will receive any outgoing frames (from all sessions) on its
+Rx path. Can be used for snooping traffic. Sessions marked with <code>LISTEN_TX</code> may also send
+frames, but they should keep in mind that they'll ALWAYS receive those frames back on their
+Rx path (no origin session filtering is performed).</p>
+</td>
+        </tr><tr>
+            <td>REPORT_INVALID_RX</td>
+            <td>4</td>
+            <td><p>Sessions marked with <code>REPORT_INVALID_RX</code> are interested in receiving frames that were
+rejected by internal device checks or payload validation performed by hardware. Due to the
+nature of some hardware platforms, sessions marked with <code>REPORT_INVALID_RX</code> may still not
+receive frames that fail validation if the hardware implementation simply drops the frame
+and doesn't expose it to the software stack. Sessions NOT marked with <code>REPORT_INVALID_RX</code>,
+in contrast, will NEVER receive an Rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
+</td>
+        </tr></table>
+
+### StatusFlags {#StatusFlags}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>ONLINE</td>
+            <td>1</td>
+            <td><p>Device is online, i.e., data path is open and any ongoing sessions may send
+and receive frames.</p>
+</td>
+        </tr></table>
+
 ### TxFlags {#TxFlags}
 Type: <code>uint32</code>
 
@@ -1131,63 +1167,20 @@ Always set in conjunction with <code>TX_RET_ERROR</code>.</p>
             <td></td>
         </tr></table>
 
-### SessionFlags {#SessionFlags}
-Type: <code>uint16</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>PRIMARY</td>
-            <td>1</td>
-            <td><p>Sessions marked with the <code>PRIMARY</code> bit get the following different treatment:</p>
-<ul>
-<li>If no PRIMARY sessions are attached, the device will <em>not</em> serve Rx frames to non-PRIMARY
-sessions.</li>
-<li>If there's only one PRIMARY session active, it may get a zero-copy data path from the
-the backing hardware, if the underlying implementation supports it.</li>
-</ul>
-</td>
-        </tr><tr>
-            <td>LISTEN_TX</td>
-            <td>2</td>
-            <td><p><code>LISTEN_TX</code> sessions will receive any outgoing frames (from all sessions) on its
-Rx path. Can be used for snooping traffic. Sessions marked with <code>LISTEN_TX</code> may also send
-frames, but they should keep in mind that they'll ALWAYS receive those frames back on their
-Rx path (no origin session filtering is performed).</p>
-</td>
-        </tr><tr>
-            <td>REPORT_INVALID_RX</td>
-            <td>4</td>
-            <td><p>Sessions marked with <code>REPORT_INVALID_RX</code> are interested in receiving frames that were
-rejected by internal device checks or payload validation performed by hardware. Due to the
-nature of some hardware platforms, sessions marked with <code>REPORT_INVALID_RX</code> may still not
-receive frames that fail validation if the hardware implementation simply drops the frame
-and doesn't expose it to the software stack. Sessions NOT marked with <code>REPORT_INVALID_RX</code>,
-in contrast, will NEVER receive an Rx frame with the <code>RX_VALIDATION_ERROR</code> flag set.</p>
-</td>
-        </tr></table>
-
 
 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FRAME_TYPES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#43">MAX_FRAME_TYPES</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FRAME_FEATURES_RAW">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#17">FRAME_FEATURES_RAW</a></td>
             <td>
-                    <code>4</code>
+                    <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Maximum numbers of supported frame types for Rx or Tx.</p>
-</td>
-        </tr>
-    <tr id="MAX_SESSION_NAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#46">MAX_SESSION_NAME</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum length of session label.</p>
+            <td><p>Blanket definition for raw frames. Devices that do not perform any sort of parsing of outbound
+traffic should define <code>FRAME_FEATURES_RAW</code> in the <a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>
+entry.</p>
 </td>
         </tr>
     <tr id="MAX_ACCEL_FLAGS">
@@ -1206,6 +1199,33 @@ accelerations (<a class='link' href='#Info.rx_accel'>Info.rx_accel</a> and
 bitfield.</p>
 </td>
         </tr>
+    <tr id="MAX_DESCRIPTOR_CHAIN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#54">MAX_DESCRIPTOR_CHAIN</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Maximum number of chained descriptors that describe a single frame.</p>
+</td>
+        </tr>
+    <tr id="MAX_FRAME_TYPES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#43">MAX_FRAME_TYPES</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum numbers of supported frame types for Rx or Tx.</p>
+</td>
+        </tr>
+    <tr id="MAX_SESSION_NAME">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#46">MAX_SESSION_NAME</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum length of session label.</p>
+</td>
+        </tr>
     <tr id="MAX_STATUS_BUFFER">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#118">MAX_STATUS_BUFFER</a></td>
             <td>
@@ -1214,26 +1234,6 @@ bitfield.</p>
                 <td><code>uint32</code></td>
             <td><p>The maximum number of status samples that can be buffered by a
 <a class='link' href='#StatusWatcher'>StatusWatcher</a>.</p>
-</td>
-        </tr>
-    <tr id="FRAME_FEATURES_RAW">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#17">FRAME_FEATURES_RAW</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Blanket definition for raw frames. Devices that do not perform any sort of parsing of outbound
-traffic should define <code>FRAME_FEATURES_RAW</code> in the <a class='link' href='#FrameTypeSupport'>FrameTypeSupport</a>
-entry.</p>
-</td>
-        </tr>
-    <tr id="MAX_DESCRIPTOR_CHAIN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#54">MAX_DESCRIPTOR_CHAIN</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Maximum number of chained descriptors that describe a single frame.</p>
 </td>
         </tr>
     

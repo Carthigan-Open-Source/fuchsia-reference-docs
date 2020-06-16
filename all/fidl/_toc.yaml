@@ -567,6 +567,8 @@ toc:
     path: /reference/fidl/fuchsia.netemul.example
   - title: fuchsia.netemul.guest
     path: /reference/fidl/fuchsia.netemul.guest
+  - title: fuchsia.netemul.internal
+    path: /reference/fidl/fuchsia.netemul.internal
   - title: fuchsia.netemul.network
     path: /reference/fidl/fuchsia.netemul.network
   - title: fuchsia.netemul.sandbox

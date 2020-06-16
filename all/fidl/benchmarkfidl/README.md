@@ -172,340 +172,6 @@
         </tr>
 </table>
 
-### EnumArray16 {#EnumArray16}
-*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#14)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### EnumArray256 {#EnumArray256}
-*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>[256]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### EnumArray4096 {#EnumArray4096}
-*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#23)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>[4096]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FloatArray16 {#FloatArray16}
-*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>float32[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FloatArray256 {#FloatArray256}
-*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#13)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>float32[256]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FloatArray4096 {#FloatArray4096}
-*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>values</code></td>
-            <td>
-                <code>float32[4096]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ExecuteImmediateCommandsRequest {#ExecuteImmediateCommandsRequest}
-*Defined in [benchmarkfidl/gpu_magma.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/gpu_magma.test.fidl#10)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>context_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>command_data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[2048]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>semaphores</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### OnVsyncEvent {#OnVsyncEvent}
-*Defined in [benchmarkfidl/hardware_display.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/hardware_display.test.fidl#8)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>display_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>timestamp</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>images</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### EmptyStruct {#EmptyStruct}
-*Defined in [benchmarkfidl/inline.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/inline.test.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### MessageHeader {#MessageHeader}
-*Defined in [benchmarkfidl/inline.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/inline.test.fidl#12)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>txid</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint8[3]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>magic_number</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StreamPacket {#StreamPacket}
-*Defined in [benchmarkfidl/media.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>pts</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>9223372036854775807</td>
-        </tr><tr>
-            <td><code>payload_buffer_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>payload_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>payload_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>buffer_config</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>stream_segment_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr>
-</table>
-
-### ErrorSyntaxResponse {#ErrorSyntaxResponse}
-*Defined in [benchmarkfidl/result.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/result.test.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ptrs</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>payload_buffer_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>payload_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>payload_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>buffer_config</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>stream_segment_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ErrorSyntaxResultStruct {#ErrorSyntaxResultStruct}
-*Defined in [benchmarkfidl/result.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/result.test.fidl#25)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ErrorSyntaxResult'>ErrorSyntaxResult</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DatagramSocketRecvMsgRequest {#DatagramSocketRecvMsgRequest}
 *Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#9)*
 
@@ -665,6 +331,340 @@
         </tr>
 </table>
 
+### EmptyStruct {#EmptyStruct}
+*Defined in [benchmarkfidl/inline.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/inline.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### EnumArray16 {#EnumArray16}
+*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EnumArray256 {#EnumArray256}
+*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EnumArray4096 {#EnumArray4096}
+*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#23)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>[4096]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ErrorSyntaxResponse {#ErrorSyntaxResponse}
+*Defined in [benchmarkfidl/result.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/result.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ptrs</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>payload_buffer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>payload_offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>payload_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>buffer_config</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>stream_segment_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ErrorSyntaxResultStruct {#ErrorSyntaxResultStruct}
+*Defined in [benchmarkfidl/result.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/result.test.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ErrorSyntaxResult'>ErrorSyntaxResult</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ExecuteImmediateCommandsRequest {#ExecuteImmediateCommandsRequest}
+*Defined in [benchmarkfidl/gpu_magma.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/gpu_magma.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>context_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>command_data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[2048]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>semaphores</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FloatArray16 {#FloatArray16}
+*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>float32[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FloatArray256 {#FloatArray256}
+*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>float32[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FloatArray4096 {#FloatArray4096}
+*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>float32[4096]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MessageHeader {#MessageHeader}
+*Defined in [benchmarkfidl/inline.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/inline.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>txid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint8[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>magic_number</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### OnVsyncEvent {#OnVsyncEvent}
+*Defined in [benchmarkfidl/hardware_display.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/hardware_display.test.fidl#8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>images</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StreamPacket {#StreamPacket}
+*Defined in [benchmarkfidl/media.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>pts</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>9223372036854775807</td>
+        </tr><tr>
+            <td><code>payload_buffer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>payload_offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>payload_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>buffer_config</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>stream_segment_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr>
+</table>
+
 ### StringStruct {#StringStruct}
 *Defined in [benchmarkfidl/string.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/string.test.fidl#7)*
 
@@ -675,6 +675,22 @@
             <td><code>str</code></td>
             <td>
                 <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructArray256 {#StructArray256}
+*Defined in [benchmarkfidl/struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_array.gen.test.fidl#14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>elems</code></td>
+            <td>
+                <code>[256]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -698,22 +714,6 @@
             <td><code>b</code></td>
             <td>
                 <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StructArray256 {#StructArray256}
-*Defined in [benchmarkfidl/struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_array.gen.test.fidl#14)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>elems</code></td>
-            <td>
-                <code>[256]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -31507,6 +31507,22 @@
         </tr>
 </table>
 
+### StructVector {#StructVector}
+*Defined in [benchmarkfidl/struct_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_vector.test.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>elems</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StructVectorElement'>StructVectorElement</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StructVectorElement {#StructVectorElement}
 *Defined in [benchmarkfidl/struct_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_vector.test.fidl#7)*
 
@@ -31530,16 +31546,16 @@
         </tr>
 </table>
 
-### StructVector {#StructVector}
-*Defined in [benchmarkfidl/struct_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_vector.test.fidl#13)*
+### Table16Struct {#Table16Struct}
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#18)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>elems</code></td>
+            <td><code>value</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#StructVectorElement'>StructVectorElement</a>&gt;</code>
+                <code><a class='link' href='#Table16'>Table16</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -31556,22 +31572,6 @@
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='#Table1'>Table1</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Table16Struct {#Table16Struct}
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Table16'>Table16</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -31626,22 +31626,6 @@
         </tr>
 </table>
 
-### Union1Struct {#Union1Struct}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#10)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#Union1'>Union1</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Union16Struct {#Union16Struct}
 *Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#18)*
 
@@ -31652,6 +31636,22 @@
             <td><code>u</code></td>
             <td>
                 <code><a class='link' href='#Union16'>Union16</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Union1Struct {#Union1Struct}
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#Union1'>Union1</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -35574,25 +35574,6 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### ErrorSyntaxResult {#ErrorSyntaxResult}
-*Defined in [benchmarkfidl/result.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/result.test.fidl#20)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ErrorSyntaxResponse'>ErrorSyntaxResponse</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### DatagramSocketRecvMsgResult {#DatagramSocketRecvMsgResult}
 *Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#23)*
 
@@ -35621,6 +35602,25 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#DatagramSocketSendMsg2Response'>DatagramSocketSendMsg2Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ErrorSyntaxResult {#ErrorSyntaxResult}
+*Defined in [benchmarkfidl/result.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/result.test.fidl#20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ErrorSyntaxResponse'>ErrorSyntaxResponse</a></code>
             </td>
             <td></td>
         </tr><tr>

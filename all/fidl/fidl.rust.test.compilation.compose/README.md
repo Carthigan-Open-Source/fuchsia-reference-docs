@@ -9,7 +9,55 @@
 *Defined in [fidl.rust.test.compilation.compose/compilation_compose.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation_compose.test.fidl#9)*
 
 
+### TestErrorMethod {#TestErrorMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>arg</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestInterface_TestErrorMethod_Result'>TestInterface_TestErrorMethod_Result</a></code>
+            </td>
+        </tr></table>
+
 ### TestMethod {#TestMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>test_x_union</code></td>
+            <td>
+                <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestXUnion'>TestXUnion</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>test_x_union</code></td>
+            <td>
+                <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestXUnion'>TestXUnion</a></code>
+            </td>
+        </tr></table>
+
+### TestNewMethod {#TestNewMethod}
 
 
 #### Request
@@ -54,54 +102,6 @@
             <td><code>test_x_union</code></td>
             <td>
                 <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestXUnion'>TestXUnion</a>?</code>
-            </td>
-        </tr></table>
-
-### TestErrorMethod {#TestErrorMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>arg</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestInterface_TestErrorMethod_Result'>TestInterface_TestErrorMethod_Result</a></code>
-            </td>
-        </tr></table>
-
-### TestNewMethod {#TestNewMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>test_x_union</code></td>
-            <td>
-                <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestXUnion'>TestXUnion</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>test_x_union</code></td>
-            <td>
-                <code><a class='link' href='../fidl.rust.test.compilation/'>fidl.rust.test.compilation</a>/<a class='link' href='../fidl.rust.test.compilation/#TestXUnion'>TestXUnion</a></code>
             </td>
         </tr></table>
 

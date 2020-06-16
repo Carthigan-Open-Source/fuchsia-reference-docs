@@ -11,87 +11,6 @@
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
 
-### GetInfo {#GetInfo}
-
-<p>Get information about the underlying block device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockInfo'>BlockInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### GetStats {#GetStats}
-
-<p>Returns stats about the block device on the provided buffer and optionally
-clears the counters.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>clear</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>stats</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockStats'>BlockStats</a>?</code>
-            </td>
-        </tr></table>
-
-### GetFifo {#GetFifo}
-
-<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>fifo</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;?</code>
-            </td>
-        </tr></table>
-
 ### AttachVmo {#AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
@@ -149,32 +68,9 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### RebindDevice {#RebindDevice}
+### GetFifo {#GetFifo}
 
-<p>Rebinds the block device (if supported).</p>
-<p>WARNING: This is only added for parity with block device ioctls;
-this is going to move into the device FIDL API.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetTypeGuid {#GetTypeGuid}
-
-<p>Gets the type GUID of the partition (if one exists).
-If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
+<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
 #### Request
 <table>
@@ -191,9 +87,34 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr><tr>
-            <td><code>guid</code></td>
+            <td><code>fifo</code></td>
             <td>
-                <code><a class='link' href='#GUID'>GUID</a>?</code>
+                <code>handle&lt;fifo&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetInfo {#GetInfo}
+
+<p>Get information about the underlying block device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockInfo'>BlockInfo</a>?</code>
             </td>
         </tr></table>
 
@@ -246,6 +167,85 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
             <td><code>name</code></td>
             <td>
                 <code>string[128]?</code>
+            </td>
+        </tr></table>
+
+### GetStats {#GetStats}
+
+<p>Returns stats about the block device on the provided buffer and optionally
+clears the counters.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clear</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.block/'>fuchsia.hardware.block</a>/<a class='link' href='../fuchsia.hardware.block/#BlockStats'>BlockStats</a>?</code>
+            </td>
+        </tr></table>
+
+### GetTypeGuid {#GetTypeGuid}
+
+<p>Gets the type GUID of the partition (if one exists).
+If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>guid</code></td>
+            <td>
+                <code><a class='link' href='#GUID'>GUID</a>?</code>
+            </td>
+        </tr></table>
+
+### RebindDevice {#RebindDevice}
+
+<p>Rebinds the block device (if supported).</p>
+<p>WARNING: This is only added for parity with block device ioctls;
+this is going to move into the device FIDL API.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 

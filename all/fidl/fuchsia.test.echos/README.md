@@ -5,8 +5,8 @@
 
 ## **PROTOCOLS**
 
-## EchoExposedBySibling {#EchoExposedBySibling}
-*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#8)*
+## EchoExposedByParent {#EchoExposedByParent}
+*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#13)*
 
 
 ### Echo {#Echo}
@@ -33,8 +33,8 @@
             </td>
         </tr></table>
 
-## EchoExposedByParent {#EchoExposedByParent}
-*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#13)*
+## EchoExposedBySibling {#EchoExposedBySibling}
+*Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#8)*
 
 
 ### Echo {#Echo}

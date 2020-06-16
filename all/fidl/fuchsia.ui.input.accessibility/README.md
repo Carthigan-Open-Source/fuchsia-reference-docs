@@ -5,30 +5,6 @@
 
 ## **PROTOCOLS**
 
-## PointerEventRegistry {#PointerEventRegistry}
-*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl#53)*
-
-<p>PointerEventRegistration allows an accessibility service to register a
-pointer event listener, so that it can intercept pointer events before they
-reach clients.</p>
-
-### Register {#Register}
-
-<p>Registers a listener to start receiving incoming pointer events. For
-now, only one listener is allowed and the first to register is honored.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>pointer_event_listener</code></td>
-            <td>
-                <code><a class='link' href='#PointerEventListener'>PointerEventListener</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## PointerEventListener {#PointerEventListener}
 *Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl#62)*
 
@@ -83,6 +59,30 @@ behavior depends on how it was handled, please see EventHandling above.</p>
                 <code><a class='link' href='#EventHandling'>EventHandling</a></code>
             </td>
         </tr></table>
+
+## PointerEventRegistry {#PointerEventRegistry}
+*Defined in [fuchsia.ui.input.accessibility/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input.accessibility/accessibility.fidl#53)*
+
+<p>PointerEventRegistration allows an accessibility service to register a
+pointer event listener, so that it can intercept pointer events before they
+reach clients.</p>
+
+### Register {#Register}
+
+<p>Registers a listener to start receiving incoming pointer events. For
+now, only one listener is allowed and the first to register is honored.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pointer_event_listener</code></td>
+            <td>
+                <code><a class='link' href='#PointerEventListener'>PointerEventListener</a></code>
+            </td>
+        </tr></table>
+
+
 
 
 

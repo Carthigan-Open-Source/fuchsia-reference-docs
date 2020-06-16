@@ -5,9 +5,38 @@
 
 ## **PROTOCOLS**
 
+## Bar {#Bar}
+*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#15)*
+
+
+### DoIt {#DoIt}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## Foo {#Foo}
 *Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#9)*
 
+
+### SomeEvent {#SomeEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### SomeMethod {#SomeMethod}
 
@@ -32,35 +61,6 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### SomeEvent {#SomeEvent}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-## Bar {#Bar}
-*Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#15)*
-
-
-### DoIt {#DoIt}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
 
 ## FooAndBarWaitTheresMore {#FooAndBarWaitTheresMore}
 *Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#19)*
@@ -76,6 +76,31 @@
 
 
 
+### MoreMoreMore {#MoreMoreMore}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### SomeEvent {#SomeEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### SomeMethod {#SomeMethod}
 
 
@@ -99,31 +124,6 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### SomeEvent {#SomeEvent}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### MoreMoreMore {#MoreMoreMore}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
 
 
 

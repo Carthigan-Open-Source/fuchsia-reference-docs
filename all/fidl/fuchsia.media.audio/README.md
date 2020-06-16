@@ -60,6 +60,27 @@ a tear-off of other interfaces. For example, <code>fuchsia.media.audio.Renderer<
 has a <code>BindGainControl</code> method that binds to a gain control that controls
 gain for the renderer.</p>
 
+### OnGainMuteChanged {#OnGainMuteChanged}
+
+<p>Notifies the client of changes in the current gain/mute values.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr><tr>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### SetGain {#SetGain}
 
 <p>Sets the gain in decibels.</p>
@@ -149,68 +170,10 @@ they both affect the scaling that is applied.</p>
 
 
 
-### OnGainMuteChanged {#OnGainMuteChanged}
-
-<p>Notifies the client of changes in the current gain/mute values.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr><tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
 ## VolumeControl {#VolumeControl}
 *Defined in [fuchsia.media.audio/volume_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/volume_control.fidl#14)*
 
 <p>A protocol for controlling volume.</p>
-
-### SetVolume {#SetVolume}
-
-<p>Sets the volume of the audio element to the given value in
-[0.0, 1.0]. If the value is provided is outside of [0.0, 1.0],
-the value is clamped before application.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>volume</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-
-### SetMute {#SetMute}
-
-<p>Sets whether the controlled element is muted. Mute is not the same
-as setting volume to 0.0; volume will persist for the duration of
-a mute. If volume was 0.5 before mute, volume will resume at 0.5
-following unmute.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>mute</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
 
 ### OnVolumeMuteChanged {#OnVolumeMuteChanged}
 
@@ -233,6 +196,43 @@ following unmute.</p>
             </td>
         </tr></table>
 
+### SetMute {#SetMute}
+
+<p>Sets whether the controlled element is muted. Mute is not the same
+as setting volume to 0.0; volume will persist for the duration of
+a mute. If volume was 0.5 before mute, volume will resume at 0.5
+following unmute.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mute</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+### SetVolume {#SetVolume}
+
+<p>Sets the volume of the audio element to the given value in
+[0.0, 1.0]. If the value is provided is outside of [0.0, 1.0],
+the value is clamped before application.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>volume</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
@@ -250,6 +250,22 @@ following unmute.</p>
 
 ## **ENUMS**
 
+### RampType {#RampType}
+Type: <code>uint16</code>
+
+*Defined in [fuchsia.media.audio/gain_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/gain_control.fidl#83)*
+
+<p>Enumerates gain control ramp types.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SCALE_LINEAR</code></td>
+            <td><code>1</code></td>
+            <td><p>Amplitude scale changes at a fixed rate across the ramp duration.</p>
+</td>
+        </tr></table>
+
 ### UpdateEffectError {#UpdateEffectError}
 Type: <code>uint32</code>
 
@@ -266,22 +282,6 @@ Type: <code>uint32</code>
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr></table>
-
-### RampType {#RampType}
-Type: <code>uint16</code>
-
-*Defined in [fuchsia.media.audio/gain_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/gain_control.fidl#83)*
-
-<p>Enumerates gain control ramp types.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SCALE_LINEAR</code></td>
-            <td><code>1</code></td>
-            <td><p>Amplitude scale changes at a fixed rate across the ramp duration.</p>
-</td>
         </tr></table>
 
 
@@ -324,16 +324,6 @@ Type: <code>uint16</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MUTED_GAIN_DB">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/gain_control.fidl#77">MUTED_GAIN_DB</a></td>
-            <td>
-                    <code>-160</code>
-                </td>
-                <td><code>float32</code></td>
-            <td><p>Gain value producing silence. Gain values less than this value are permitted,
-but produce the same effect as this value.</p>
-</td>
-        </tr>
     <tr id="MAX_GAIN_DB">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/gain_control.fidl#80">MAX_GAIN_DB</a></td>
             <td>
@@ -359,6 +349,16 @@ but produce the same effect as this value.</p>
                 </td>
                 <td><code>float32</code></td>
             <td><p>The volume value representing silence.</p>
+</td>
+        </tr>
+    <tr id="MUTED_GAIN_DB">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/gain_control.fidl#77">MUTED_GAIN_DB</a></td>
+            <td>
+                    <code>-160</code>
+                </td>
+                <td><code>float32</code></td>
+            <td><p>Gain value producing silence. Gain values less than this value are permitted,
+but produce the same effect as this value.</p>
 </td>
         </tr>
     

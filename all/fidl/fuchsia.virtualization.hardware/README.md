@@ -5,87 +5,42 @@
 
 ## **PROTOCOLS**
 
-## VirtioDevice {#VirtioDevice}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#54)*
+## ViewListener {#ViewListener}
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#101)*
 
+<p>Provides a way for VirtioInput to listen to view events.</p>
 
-### ConfigureQueue {#ConfigureQueue}
+### OnInputEvent {#OnInputEvent}
 
-<p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
-guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
+<p>Called when a View receives input events.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>queue</code></td>
+            <td><code>event</code></td>
             <td>
-                <code>uint16</code>
+                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
             </td>
-        </tr><tr>
+        </tr></table>
+
+
+
+### OnSizeChanged {#OnSizeChanged}
+
+<p>Called when a View's size is changed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
             <td><code>size</code></td>
             <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>desc</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
-            </td>
-        </tr><tr>
-            <td><code>avail</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
-            </td>
-        </tr><tr>
-            <td><code>used</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
+                <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#vec3'>vec3</a></code>
             </td>
         </tr></table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### NotifyQueue {#NotifyQueue}
-
-<p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>queue</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-
-### Ready {#Ready}
-
-<p>Ready a device. This provides the set of <code>negotiated_features</code> that the
-driver and device have agreed upon.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>negotiated_features</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 ## VirtioBalloon {#VirtioBalloon}
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#69)*
@@ -131,6 +86,31 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### GetMemStats {#GetMemStats}
+
+<p>Get memory statistics from the balloon device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mem_stats</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.virtualization/'>fuchsia.virtualization</a>/<a class='link' href='../fuchsia.virtualization/#MemStat'>MemStat</a>&gt;?</code>
+            </td>
+        </tr></table>
 
 ### NotifyQueue {#NotifyQueue}
 
@@ -188,31 +168,6 @@ driver and device have agreed upon.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-### GetMemStats {#GetMemStats}
-
-<p>Get memory statistics from the balloon device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>mem_stats</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.virtualization/'>fuchsia.virtualization</a>/<a class='link' href='../fuchsia.virtualization/#MemStat'>MemStat</a>&gt;?</code>
-            </td>
-        </tr></table>
 
 ## VirtioBlock {#VirtioBlock}
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#81)*
@@ -448,45 +403,8 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## ViewListener {#ViewListener}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#101)*
-
-<p>Provides a way for VirtioInput to listen to view events.</p>
-
-### OnSizeChanged {#OnSizeChanged}
-
-<p>Called when a View's size is changed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>size</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#vec3'>vec3</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnInputEvent {#OnInputEvent}
-
-<p>Called when a View receives input events.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#InputEvent'>InputEvent</a></code>
-            </td>
-        </tr></table>
-
-
-
-## VirtioGpu {#VirtioGpu}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#110)*
+## VirtioDevice {#VirtioDevice}
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#54)*
 
 
 ### ConfigureQueue {#ConfigureQueue}
@@ -567,6 +485,99 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## VirtioGpu {#VirtioGpu}
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#110)*
+
+
+### ConfigureQueue {#ConfigureQueue}
+
+<p>Configure a <code>queue</code> for the device. This specifies the <code>size</code> and the
+guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, and <code>used</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>queue</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>desc</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
+            </td>
+        </tr><tr>
+            <td><code>avail</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
+            </td>
+        </tr><tr>
+            <td><code>used</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### NotifyQueue {#NotifyQueue}
+
+<p>Notify a <code>queue</code> for the device. Primarily used for black-box testing.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>queue</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+
+### OnConfigChanged {#OnConfigChanged}
+
+<p>Called when a device's configuration is changed.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### Ready {#Ready}
+
+<p>Ready a device. This provides the set of <code>negotiated_features</code> that the
+driver and device have agreed upon.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>negotiated_features</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Start {#Start}
 
 <p>Start the GPU device.</p>
@@ -585,17 +596,6 @@ driver and device have agreed upon.</p>
                 <code><a class='link' href='#ViewListener'>ViewListener</a>?</code>
             </td>
         </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnConfigChanged {#OnConfigChanged}
-
-<p>Called when a device's configuration is changed.</p>
-
 
 
 #### Response
@@ -1031,34 +1031,6 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## VirtioWaylandImporter {#VirtioWaylandImporter}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#157)*
-
-
-### Import {#Import}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vfd_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
 ## VirtioWayland {#VirtioWayland}
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#163)*
 
@@ -1103,6 +1075,21 @@ guest physical addresses of the queue: <code>desc</code>, <code>avail</code>, an
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### GetImporter {#GetImporter}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>importer</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#VirtioWaylandImporter'>VirtioWaylandImporter</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### NotifyQueue {#NotifyQueue}
 
@@ -1171,50 +1158,37 @@ driver and device have agreed upon.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetImporter {#GetImporter}
+## VirtioWaylandImporter {#VirtioWaylandImporter}
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#157)*
+
+
+### Import {#Import}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>importer</code></td>
+            <td><code>vmo</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#VirtioWaylandImporter'>VirtioWaylandImporter</a>&gt;</code>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vfd_id</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
 
 
-
-
 ## **STRUCTS**
-
-### Trap {#Trap}
-*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#25)*
-
-<p>Contains the details of a device trap.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
-            </td>
-            <td><p>The address of the device trap. This must be page-aligned.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The size of the device trap. This must be a multiple of the page size.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### StartInfo {#StartInfo}
 *Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#34)*
@@ -1263,6 +1237,32 @@ documented by the EVENT_* constants above.</p>
         </tr>
 </table>
 
+### Trap {#Trap}
+*Defined in [fuchsia.virtualization.hardware/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#25)*
+
+<p>Contains the details of a device trap.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#gpaddr'>gpaddr</a></code>
+            </td>
+            <td><p>The address of the device trap. This must be page-aligned.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The size of the device trap. This must be a multiple of the page size.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -1276,16 +1276,7 @@ documented by the EVENT_* constants above.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EVENT_SET_QUEUE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#18">EVENT_SET_QUEUE</a></td>
-            <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Set a flag to inspect queues on the next interrupt.</p>
-</td>
-        </tr>
-    <tr id="EVENT_SET_CONFIG">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="EVENT_SET_CONFIG">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#20">EVENT_SET_CONFIG</a></td>
             <td>
                     <code>1</code>
@@ -1301,6 +1292,15 @@ documented by the EVENT_* constants above.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>If a flag is set, send an interrupt to the device.</p>
+</td>
+        </tr>
+    <tr id="EVENT_SET_QUEUE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.hardware/device.fidl#18">EVENT_SET_QUEUE</a></td>
+            <td>
+                    <code>0</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Set a flag to inspect queues on the next interrupt.</p>
 </td>
         </tr>
     <tr id="kVirtioWaylandInvalidVfdId">

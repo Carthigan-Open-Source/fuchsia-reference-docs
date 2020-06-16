@@ -33,6 +33,30 @@
             </td>
         </tr></table>
 
+### EchoHandles {#EchoHandles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>input</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>output</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr></table>
+
 ### EchoString {#EchoString}
 
 
@@ -78,30 +102,6 @@
             <td><code>output</code></td>
             <td>
                 <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-### EchoHandles {#EchoHandles}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>input</code></td>
-            <td>
-                <code>vector&lt;handle&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>output</code></td>
-            <td>
-                <code>vector&lt;handle&gt;</code>
             </td>
         </tr></table>
 

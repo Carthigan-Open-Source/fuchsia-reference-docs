@@ -5,87 +5,8 @@
 
 ## **PROTOCOLS**
 
-## Provider {#Provider}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#183)*
-
-<p>Provider for display controllers.</p>
-<p>The driver supports two simultaneous clients - a primary client and a virtcon
-client.</p>
-
-### OpenVirtconController {#OpenVirtconController}
-
-<p>Open a virtcon client. <code>device</code> should be a handle to one endpoint of a
-channel that (on success) will become an open connection to a new
-instance of a display client device. A protocol request <code>controller</code>
-provides an interface to the Controller for the new device. Closing the
-connection to <code>device</code> will also close the <code>controller</code> interface. If
-the display device already has a virtcon controller then this method
-will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### OpenController {#OpenController}
-
-<p>Open a primary client. <code>device</code> should be a handle to one endpoint of a
-channel that (on success) will become an open connection to a new
-instance of a display client device. A protocol request <code>controller</code>
-provides an interface to the Controller for the new device. Closing the
-connection to <code>device</code> will also close the <code>controller</code> interface. If
-the display device already has a primary controller then this method
-will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>controller</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ## Controller {#Controller}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#221)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#230)*
 
 <p>Interface for accessing the display hardware.</p>
 <p>A display configuration can be separated into two parts: the layer layout and
@@ -100,23 +21,314 @@ possible.</p>
 <p>Performing illegal actions on the interface will result in the interface
 being closed.</p>
 
-### OnDisplaysChanged {#OnDisplaysChanged}
+### AcknowledgeVsync {#AcknowledgeVsync}
 
 
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>cookie</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### ApplyConfig {#ApplyConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### CheckConfig {#CheckConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>discard</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>added</code></td>
+            <td><code>res</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#Info'>Info</a>&gt;</code>
+                <code><a class='link' href='#ConfigResult'>ConfigResult</a></code>
             </td>
         </tr><tr>
-            <td><code>removed</code></td>
+            <td><code>ops</code></td>
             <td>
-                <code>vector&lt;uint64&gt;</code>
+                <code>vector&lt;<a class='link' href='#ClientCompositionOp'>ClientCompositionOp</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### CreateLayer {#CreateLayer}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### DestroyLayer {#DestroyLayer}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### EnableVsync {#EnableVsync}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+### GetSingleBufferFramebuffer {#GetSingleBufferFramebuffer}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+        </tr><tr>
+            <td><code>stride</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### ImportBufferCollection {#ImportBufferCollection}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>collection_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>collection_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ImportEvent {#ImportEvent}
+
+<p>Imports an event into the driver and associates it with the given id.</p>
+<p>It is illegal for id to be equal to INVALID_DISP_ID, and it is undefined to
+import one event with two different ids or to import two different events
+with the same id (note that ids map well to koids).</p>
+<p>If a client is reusing events, they must clear the signal
+before referencing the id again.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### ImportGammaTable {#ImportGammaTable}
+
+<p>Import a gamma table for display calibration.</p>
+<p>Each array is a quantized representation of the gamma curve for a single
+color channel. An input luminance in [0.0, 1.0] is mapped to an index
+between 0-255, and the value in the array is used as the output
+luminance. Rounding behavior is hardware-specific, and most often it
+will floor(input * 255.0), requiring an input luminance of 1.0 to get
+the max output luminance.</p>
+<p>It is an error to use output luminances outside of [0.0, 1.0]. Hardware
+drivers may either clamp such values or disconnect a client that
+provides invalid tables.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>gamma_table_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>r</code></td>
+            <td>
+                <code>float32[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>g</code></td>
+            <td>
+                <code>float32[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>float32[256]</code>
+            </td>
+        </tr></table>
+
+
+
+### ImportImage {#ImportImage}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_config</code></td>
+            <td>
+                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
+            </td>
+        </tr><tr>
+            <td><code>collection_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### ImportImageForCapture {#ImportImageForCapture}
+
+<p>Imports a buffer collection backed VMO into the display controller. The VMO
+will be used by display controller to capture the image being displayed.
+Returns ZX_OK along with an image_id.
+image_id must be used by the client to start capture and/or release
+resources allocated for capture.
+Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_config</code></td>
+            <td>
+                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
+            </td>
+        </tr><tr>
+            <td><code>collection_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ImportImageForCapture_Result'>Controller_ImportImageForCapture_Result</a></code>
             </td>
         </tr></table>
 
@@ -159,26 +371,118 @@ being closed.</p>
             </td>
         </tr></table>
 
-### ImportImage {#ImportImage}
+### IsCaptureSupported {#IsCaptureSupported}
+
+<p>Returns true if Capture is supported on the platform.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_IsCaptureSupported_Result'>Controller_IsCaptureSupported_Result</a></code>
+            </td>
+        </tr></table>
+
+### OnClientOwnershipChange {#OnClientOwnershipChange}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>has_ownership</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### OnDisplaysChanged {#OnDisplaysChanged}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>added</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Info'>Info</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>removed</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+        </tr></table>
+
+### OnVsync {#OnVsync}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>images</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>cookie</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### ReleaseBufferCollection {#ReleaseBufferCollection}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>image_config</code></td>
-            <td>
-                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
-            </td>
-        </tr><tr>
             <td><code>collection_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
-            <td><code>index</code></td>
+        </tr></table>
+
+
+
+### ReleaseCapture {#ReleaseCapture}
+
+<p>Releases resources allocated for capture.
+Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_id</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -187,57 +491,11 @@ being closed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>res</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code>uint64</code>
+                <code><a class='link' href='#Controller_ReleaseCapture_Result'>Controller_ReleaseCapture_Result</a></code>
             </td>
         </tr></table>
-
-### ReleaseImage {#ReleaseImage}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### ImportEvent {#ImportEvent}
-
-<p>Imports an event into the driver and associates it with the given id.</p>
-<p>It is illegal for id to be equal to INVALID_DISP_ID, and it is undefined to
-import one event with two different ids or to import two different events
-with the same id (note that ids map well to koids).</p>
-<p>If a client is reusing events, they must clear the signal
-before referencing the id again.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
 
 ### ReleaseEvent {#ReleaseEvent}
 
@@ -259,13 +517,58 @@ active config has references to it.</p>
 
 
 
-### CreateLayer {#CreateLayer}
+### ReleaseGammaTable {#ReleaseGammaTable}
+
+<p>Release an imported gamma table.</p>
+<p>Subsequent calls to SetDisplayGammaTable cannot reference this
+table. It is legal to re-use the gamma_table_id after making
+this call. Releasing a table while it is set on a display is
+safe, and will not modify the output of the display.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>gamma_table_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### ReleaseImage {#ReleaseImage}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### SetBufferCollectionConstraints {#SetBufferCollectionConstraints}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>collection_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -276,47 +579,7 @@ active config has references to it.</p>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-        </tr><tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
         </tr></table>
-
-### DestroyLayer {#DestroyLayer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### SetDisplayMode {#SetDisplayMode}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>display_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#Mode'>Mode</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### SetDisplayColorConversion {#SetDisplayColorConversion}
 
@@ -348,6 +611,30 @@ active config has references to it.</p>
 
 
 
+### SetDisplayGammaTable {#SetDisplayGammaTable}
+
+<p>Set the gamma correction table for a display.</p>
+<p>gamma_table_id must be a table registered with ImportGammaTable. It is
+safe to release a gamma table after using it here, and will not modify
+display output.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>gamma_table_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetDisplayLayers {#SetDisplayLayers}
 
 
@@ -363,6 +650,151 @@ active config has references to it.</p>
             <td><code>layer_ids</code></td>
             <td>
                 <code>vector&lt;uint64&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### SetDisplayMode {#SetDisplayMode}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#Mode'>Mode</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetLayerColorConfig {#SetLayerColorConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>color_bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### SetLayerCursorConfig {#SetLayerCursorConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>image_config</code></td>
+            <td>
+                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetLayerCursorPosition {#SetLayerCursorPosition}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>x</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>y</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetLayerImage {#SetLayerImage}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>wait_event_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>signal_event_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+### SetLayerPrimaryAlpha {#SetLayerPrimaryAlpha}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#AlphaMode'>AlphaMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code>float32</code>
             </td>
         </tr></table>
 
@@ -418,230 +850,6 @@ active config has references to it.</p>
 
 
 
-### SetLayerPrimaryAlpha {#SetLayerPrimaryAlpha}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='#AlphaMode'>AlphaMode</a></code>
-            </td>
-        </tr><tr>
-            <td><code>val</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-
-### SetLayerCursorConfig {#SetLayerCursorConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>image_config</code></td>
-            <td>
-                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetLayerCursorPosition {#SetLayerCursorPosition}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>x</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr><tr>
-            <td><code>y</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-
-
-### SetLayerColorConfig {#SetLayerColorConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>pixel_format</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>color_bytes</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### SetLayerImage {#SetLayerImage}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>wait_event_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>signal_event_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### CheckConfig {#CheckConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>discard</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='#ConfigResult'>ConfigResult</a></code>
-            </td>
-        </tr><tr>
-            <td><code>ops</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ClientCompositionOp'>ClientCompositionOp</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### ApplyConfig {#ApplyConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### EnableVsync {#EnableVsync}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-
-### AcknowledgeVsync {#AcknowledgeVsync}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### OnVsync {#OnVsync}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>display_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>timestamp</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>images</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>cookie</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
 ### SetVirtconMode {#SetVirtconMode}
 
 
@@ -656,183 +864,6 @@ active config has references to it.</p>
         </tr></table>
 
 
-
-### OnClientOwnershipChange {#OnClientOwnershipChange}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>has_ownership</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### ImportBufferCollection {#ImportBufferCollection}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>collection_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>collection_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### ReleaseBufferCollection {#ReleaseBufferCollection}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>collection_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### SetBufferCollectionConstraints {#SetBufferCollectionConstraints}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>collection_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetSingleBufferFramebuffer {#GetSingleBufferFramebuffer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-        </tr><tr>
-            <td><code>stride</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### IsCaptureSupported {#IsCaptureSupported}
-
-<p>Returns true if Capture is supported on the platform.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_IsCaptureSupported_Result'>Controller_IsCaptureSupported_Result</a></code>
-            </td>
-        </tr></table>
-
-### ImportImageForCapture {#ImportImageForCapture}
-
-<p>Imports a buffer collection backed VMO into the display controller. The VMO
-will be used by display controller to capture the image being displayed.
-Returns ZX_OK along with an image_id.
-image_id must be used by the client to start capture and/or release
-resources allocated for capture.
-Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_config</code></td>
-            <td>
-                <code><a class='link' href='#ImageConfig'>ImageConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>collection_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_ImportImageForCapture_Result'>Controller_ImportImageForCapture_Result</a></code>
-            </td>
-        </tr></table>
 
 ### StartCapture {#StartCapture}
 
@@ -868,18 +899,35 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### ReleaseCapture {#ReleaseCapture}
+## Provider {#Provider}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#192)*
 
-<p>Releases resources allocated for capture.
-Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
+<p>Provider for display controllers.</p>
+<p>The driver supports two simultaneous clients - a primary client and a virtcon
+client.</p>
+
+### OpenController {#OpenController}
+
+<p>Open a primary client. <code>device</code> should be a handle to one endpoint of a
+channel that (on success) will become an open connection to a new
+instance of a display client device. A protocol request <code>controller</code>
+provides an interface to the Controller for the new device. Closing the
+connection to <code>device</code> will also close the <code>controller</code> interface. If
+the display device already has a primary controller then this method
+will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>image_id</code></td>
+            <td><code>device</code></td>
             <td>
-                <code>uint64</code>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -888,9 +936,45 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#Controller_ReleaseCapture_Result'>Controller_ReleaseCapture_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### OpenVirtconController {#OpenVirtconController}
+
+<p>Open a virtcon client. <code>device</code> should be a handle to one endpoint of a
+channel that (on success) will become an open connection to a new
+instance of a display client device. A protocol request <code>controller</code>
+provides an interface to the Controller for the new device. Closing the
+connection to <code>device</code> will also close the <code>controller</code> interface. If
+the display device already has a virtcon controller then this method
+will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>controller</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Controller'>Controller</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -898,8 +982,58 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 ## **STRUCTS**
 
+### ClientCompositionOp {#ClientCompositionOp}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#177)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>display_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>display_id and layer_id uniquely identify the subject of the
+opcode.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>layer_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>layer_id is 0 for whole-display issues like unsupported color
+conversion and gamma tables.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>opcode</code></td>
+            <td>
+                <code><a class='link' href='#ClientCompositionOpcode'>ClientCompositionOpcode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#551)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Controller_IsCaptureSupported_Response {#Controller_IsCaptureSupported_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#502)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#542)*
 
 
 
@@ -914,75 +1048,22 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
         </tr>
 </table>
 
-### Controller_ImportImageForCapture_Response {#Controller_ImportImageForCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#511)*
+### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#562)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Controller_StartCapture_Response {#Controller_StartCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#518)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#558)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#522)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Mode {#Mode}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#20)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>horizontal_resolution</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vertical_resolution</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>refresh_rate_e2</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### CursorInfo {#CursorInfo}
@@ -1012,6 +1093,80 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
             <td></td>
             <td>No default</td>
+        </tr>
+</table>
+
+### Frame {#Frame}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>x_pos</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>y_pos</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ImageConfig {#ImageConfig}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#82)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td><a class='link' href='#TYPE_SIMPLE'>TYPE_SIMPLE</a></td>
         </tr>
 </table>
 
@@ -1100,104 +1255,37 @@ to actual values reported by the display.</p>
         </tr>
 </table>
 
-### ImageConfig {#ImageConfig}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#82)*
+### Mode {#Mode}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#20)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>width</code></td>
+            <td><code>horizontal_resolution</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>height</code></td>
+            <td><code>vertical_resolution</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>pixel_format</code></td>
+            <td><code>refresh_rate_e2</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>type</code></td>
+            <td><code>flags</code></td>
             <td>
                 <code>uint32</code>
-            </td>
-            <td></td>
-            <td><a class='link' href='#TYPE_SIMPLE'>TYPE_SIMPLE</a></td>
-        </tr>
-</table>
-
-### Frame {#Frame}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#121)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>x_pos</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>y_pos</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ClientCompositionOp {#ClientCompositionOp}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#172)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>display_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>layer_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>opcode</code></td>
-            <td>
-                <code><a class='link' href='#ClientCompositionOpcode'>ClientCompositionOpcode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1207,70 +1295,6 @@ to actual values reported by the display.</p>
 
 
 ## **ENUMS**
-
-### VirtconMode {#VirtconMode}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#13)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INACTIVE</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>FALLBACK</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>FORCED</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### Transform {#Transform}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#101)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>IDENTITY</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>REFLECT_X</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>REFLECT_Y</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ROT_90</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ROT_180</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ROT_270</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ROT_90_REFLECT_X</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ROT_90_REFLECT_Y</code></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr></table>
 
 ### AlphaMode {#AlphaMode}
 Type: <code>uint8</code>
@@ -1334,12 +1358,16 @@ Type: <code>uint8</code>
             <td><code>CLIENT_ALPHA</code></td>
             <td><code>7</code></td>
             <td></td>
+        </tr><tr>
+            <td><code>CLIENT_GAMMA</code></td>
+            <td><code>8</code></td>
+            <td></td>
         </tr></table>
 
 ### ConfigResult {#ConfigResult}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#158)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#163)*
 
 
 
@@ -1366,33 +1394,78 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Transform {#Transform}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#101)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>IDENTITY</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>REFLECT_X</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>REFLECT_Y</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROT_90</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROT_180</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROT_270</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROT_90_REFLECT_X</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ROT_90_REFLECT_Y</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr></table>
+
+### VirtconMode {#VirtconMode}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INACTIVE</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FALLBACK</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FORCED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 
 
 ## **UNIONS**
 
-### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#502)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_IsCaptureSupported_Response'>Controller_IsCaptureSupported_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### Controller_ImportImageForCapture_Result {#Controller_ImportImageForCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#511)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#551)*
 
 
 <table>
@@ -1410,15 +1483,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Controller_StartCapture_Result {#Controller_StartCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#518)*
+### Controller_IsCaptureSupported_Result {#Controller_IsCaptureSupported_Result}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#542)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Controller_StartCapture_Response'>Controller_StartCapture_Response</a></code>
+                <code><a class='link' href='#Controller_IsCaptureSupported_Response'>Controller_IsCaptureSupported_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1430,7 +1503,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_ReleaseCapture_Result {#Controller_ReleaseCapture_Result}
-*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#522)*
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#562)*
 
 
 <table>
@@ -1448,6 +1521,25 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### Controller_StartCapture_Result {#Controller_StartCapture_Result}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#558)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_StartCapture_Response'>Controller_StartCapture_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -1455,7 +1547,15 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INVALID_DISP_ID">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="IDENTIFIER_MAX_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#45">IDENTIFIER_MAX_LEN</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="INVALID_DISP_ID">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#11">INVALID_DISP_ID</a></td>
             <td>
                     <code>0</code>
@@ -1471,10 +1571,10 @@ Type: <code>uint32</code>
                 <td><code>int32</code></td>
             <td></td>
         </tr>
-    <tr id="IDENTIFIER_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#45">IDENTIFIER_MAX_LEN</a></td>
+    <tr id="TYPE_CAPTURE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#98">TYPE_CAPTURE</a></td>
             <td>
-                    <code>128</code>
+                    <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1483,14 +1583,6 @@ Type: <code>uint32</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#96">TYPE_SIMPLE</a></td>
             <td>
                     <code>0</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="TYPE_CAPTURE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#98">TYPE_CAPTURE</a></td>
-            <td>
-                    <code>10</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

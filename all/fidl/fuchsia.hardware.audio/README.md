@@ -53,32 +53,6 @@
             </td>
         </tr></table>
 
-### WatchClockRecoveryPositionInfo {#WatchClockRecoveryPositionInfo}
-
-<p>Gets the ring buffer current position via a hanging get. The driver must immediately
-respond to a client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to
-subsequent client calls until the position information has changed from what was most
-recently provided to that client. If <code>clock_recovery_notifications_per_ring</code> is not zero,
-the driver will reply with its estimated position to be used for clock recovery at most at
-<code>clock_recovery_notifications_per_ring</code> frequency.
-Must be delivered with timestamps that are monotonically increasing.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>position_info</code></td>
-            <td>
-                <code><a class='link' href='#RingBufferPositionInfo'>RingBufferPositionInfo</a></code>
-            </td>
-        </tr></table>
-
 ### GetVmo {#GetVmo}
 
 <p>Requests a shared buffer to be used for moving bulk audio data. Requests the buffer size to
@@ -152,8 +126,60 @@ parameter.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### WatchClockRecoveryPositionInfo {#WatchClockRecoveryPositionInfo}
+
+<p>Gets the ring buffer current position via a hanging get. The driver must immediately
+respond to a client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to
+subsequent client calls until the position information has changed from what was most
+recently provided to that client. If <code>clock_recovery_notifications_per_ring</code> is not zero,
+the driver will reply with its estimated position to be used for clock recovery at most at
+<code>clock_recovery_notifications_per_ring</code> frequency.
+Must be delivered with timestamps that are monotonically increasing.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>position_info</code></td>
+            <td>
+                <code><a class='link' href='#RingBufferPositionInfo'>RingBufferPositionInfo</a></code>
+            </td>
+        </tr></table>
+
 ## StreamConfig {#StreamConfig}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#177)*
+
+
+### CreateRingBuffer {#CreateRingBuffer}
+
+<p><code>CreateRingBuffer</code> is sent by clients to select a stream format based on information that
+the driver provides in <code>GetSupportedFormats</code> what is supported by the client, and any other
+requirement. The <code>ring_buffer</code> channel is used to control the audio buffer, if a previous
+ring buffer channel had been established and was still active, the driver must close that
+(ring buffer) channel and make every attempt to gracefully quiesce any on-going streaming
+operations in the process.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#Format'>Format</a></code>
+            </td>
+        </tr><tr>
+            <td><code>ring_buffer</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ### GetProperties {#GetProperties}
@@ -204,27 +230,17 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
             </td>
         </tr></table>
 
-### CreateRingBuffer {#CreateRingBuffer}
+### SetGain {#SetGain}
 
-<p><code>CreateRingBuffer</code> is sent by clients to select a stream format based on information that
-the driver provides in <code>GetSupportedFormats</code> what is supported by the client, and any other
-requirement. The <code>ring_buffer</code> channel is used to control the audio buffer, if a previous
-ring buffer channel had been established and was still active, the driver must close that
-(ring buffer) channel and make every attempt to gracefully quiesce any on-going streaming
-operations in the process.</p>
+<p>Client update of the gain state.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>format</code></td>
+            <td><code>target_state</code></td>
             <td>
-                <code><a class='link' href='#Format'>Format</a></code>
-            </td>
-        </tr><tr>
-            <td><code>ring_buffer</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#RingBuffer'>RingBuffer</a>&gt;</code>
+                <code><a class='link' href='#GainState'>GainState</a></code>
             </td>
         </tr></table>
 
@@ -252,22 +268,6 @@ until the gain state changes from what was most recently reported.</p>
             </td>
         </tr></table>
 
-### SetGain {#SetGain}
-
-<p>Client update of the gain state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>target_state</code></td>
-            <td>
-                <code><a class='link' href='#GainState'>GainState</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### WatchPlugState {#WatchPlugState}
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
@@ -293,114 +293,6 @@ until the gain state changes from what was most recently reported.</p>
 
 
 ## **STRUCTS**
-
-### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#95)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>num_frames</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>ring_buffer</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RingBufferPositionInfo {#RingBufferPositionInfo}
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#54)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>timestamp</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>The driver's best estimate of the time at which the playback/capture pointer reached the
-position indicated by <code>position</code>.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>position</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The playback/capture pointer position (in bytes) in the ring buffer at time
-<code>timestamp</code> as estimated by the driver.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PcmSupportedFormats {#PcmSupportedFormats}
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#47)*
-
-<p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
-which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
-bytes. All values listed in each vector are supported. When not all combinations supported by
-the driver can be described with one <code>SupportedFormats</code> (and hence one <code>PcmSupportedFormats</code>),
-<code>GetSupportedFormats</code> returns more than one <code>SupportedFormats</code> in the returned vector.
-For more detailed information see //zircon/driver_interfaces/audio_streaming.md.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>number_of_channels</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[64]</code>
-            </td>
-            <td><p>Vector of possible number of channels supported in ascending order.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>sample_formats</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
-            </td>
-            <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bytes_per_sample</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8]</code>
-            </td>
-            <td><p>Vector of possible number of bits allocated to hold a sample,
-equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>valid_bits_per_sample</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8]</code>
-            </td>
-            <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
-than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are left justified, and any
-additional bits will be ignored.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>frame_rates</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;[64]</code>
-            </td>
-            <td><p>Vector of possible frame rates supported in ascending order.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### PcmFormat {#PcmFormat}
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#75)*
@@ -466,6 +358,114 @@ receiver.</p>
         </tr>
 </table>
 
+### PcmSupportedFormats {#PcmSupportedFormats}
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#47)*
+
+<p>Format supporting non-compressed PCM audio. Frames are made up of <code>number_of_channels</code> samples
+which have <code>valid_bits_per_sample</code> bits of left-justified data within <code>bytes_per_sample</code>
+bytes. All values listed in each vector are supported. When not all combinations supported by
+the driver can be described with one <code>SupportedFormats</code> (and hence one <code>PcmSupportedFormats</code>),
+<code>GetSupportedFormats</code> returns more than one <code>SupportedFormats</code> in the returned vector.
+For more detailed information see //zircon/driver_interfaces/audio_streaming.md.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>number_of_channels</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[64]</code>
+            </td>
+            <td><p>Vector of possible number of channels supported in ascending order.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>sample_formats</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SampleFormat'>SampleFormat</a>&gt;[3]</code>
+            </td>
+            <td><p>Vector of possible <code>SampleFormat</code>s supported.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bytes_per_sample</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+            <td><p>Vector of possible number of bits allocated to hold a sample,
+equal or bigger than the actual sample size in <code>valid_bits_per_sample</code> in ascending order.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>valid_bits_per_sample</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8]</code>
+            </td>
+            <td><p>Vector of possible number of bits in a sample in ascending order, must be equal or smaller
+than <code>bytes_per_channel</code> for samples to fit. If smaller, bits are left justified, and any
+additional bits will be ignored.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>frame_rates</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[64]</code>
+            </td>
+            <td><p>Vector of possible frame rates supported in ascending order.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RingBufferPositionInfo {#RingBufferPositionInfo}
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#54)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>The driver's best estimate of the time at which the playback/capture pointer reached the
+position indicated by <code>position</code>.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>position</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The playback/capture pointer position (in bytes) in the ring buffer at time
+<code>timestamp</code> as estimated by the driver.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RingBuffer_GetVmo_Response {#RingBuffer_GetVmo_Response}
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#95)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>num_frames</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>ring_buffer</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -487,6 +487,26 @@ Type: <code>uint32</code>
             <td><code>INTERNAL_ERROR</code></td>
             <td><code>2</code></td>
             <td><p>The ring buffer setup failed due to an internal error.</p>
+</td>
+        </tr></table>
+
+### PlugDetectCapabilities {#PlugDetectCapabilities}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>HARDWIRED</code></td>
+            <td><code>0</code></td>
+            <td><p>Stream is hardwired (will always be plugged in).</p>
+</td>
+        </tr><tr>
+            <td><code>CAN_ASYNC_NOTIFY</code></td>
+            <td><code>1</code></td>
+            <td><p>Stream is able to asynchronously notify of plug state changes.</p>
 </td>
         </tr></table>
 
@@ -515,112 +535,9 @@ Type: <code>uint8</code>
 </td>
         </tr></table>
 
-### PlugDetectCapabilities {#PlugDetectCapabilities}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#121)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>HARDWIRED</code></td>
-            <td><code>0</code></td>
-            <td><p>Stream is hardwired (will always be plugged in).</p>
-</td>
-        </tr><tr>
-            <td><code>CAN_ASYNC_NOTIFY</code></td>
-            <td><code>1</code></td>
-            <td><p>Stream is able to asynchronously notify of plug state changes.</p>
-</td>
-        </tr></table>
-
 
 
 ## **TABLES**
-
-### RingBufferProperties {#RingBufferProperties}
-
-
-*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#11)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>external_delay</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
-            </td>
-            <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the
-presentation pipeline for the chosen format. When precisely synchronizing presentation
-across multiple entities (e.g. devices), the external delay should be taken into account.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>fifo_depth</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Size (in bytes) representing a temporary buffer used by the driver in order to consume or
-generate the ring buffer contents. The ring buffer contents must be produced and consumed
-at the rate specified with the <code>CreateRingBuffer</code> command, however some amount of buffering
-is required when the data is written into and read from the ring buffer. For playback the
-data is consumed by the driver by reading ahead up to <code>fifo_depth</code> bytes. For capture the
-data is produced by the driver holding up to <code>fifo_depth</code> bytes at the time before
-committing it to main system memory. Hence <code>fifo_depth</code> must be taken into account by the
-client when determining either the minimum lead time requirement (for playback) or the
-maximum capture delay (for capture).</p>
-<p>To convert <code>fifo_depth</code> to the corresponding number of audio frames, use the frame size
-returned by <code>CreateRingBuffer</code> in the <code>StreamConfig</code> protocol, note that the <code>fifo_depth</code>
-is not necessarily a multiple size of an audio frame.</p>
-<p>The ring buffer data may be directly consumed/generated by hardware, in this case
-<code>fifo_depth</code> maps directly to the size of a hardware FIFO block, since the hardware FIFO
-block determines the amount of data read ahead or held back.</p>
-<p>The ring buffer data may instead be consumed/generated by audio driver software that is
-conceptually situated between the ring buffer and the audio hardware. In this case, for
-playback the <code>fifo_depth</code> read ahead amount is set large enough such that the driver
-guarantees no undetected underruns, this assuming the client is generating the data as
-determined by the <code>CreateRingBuffer</code> and <code>Start</code> commands. For capture, the
-<code>fifo_depth</code> held back amount is set large enough such that the driver guarantees no
-undetected underruns when generating the data as determined by the <code>CreateRingBuffer</code> and
-<code>Start</code> commands. The driver must set <code>fifo_depth</code> big enough such that the potential
-delays added by any software interfacing with the audio hardware do not occur under most
-scenarios, and must detect and report underruns. How an underrun is reported is not defined
-in this API.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>needs_cache_flush_or_invalidate</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>When set to true, indicates that clients need to make sure that their data has been flushed
-all the way to physical memory (in the case of playback) or that their view of the ring
-buffer will need to be invalidated before read (in the case of capture).</p>
-</td>
-        </tr></table>
-
-### SupportedFormats {#SupportedFormats}
-
-
-*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#36)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>pcm_supported_formats</code></td>
-            <td>
-                <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
-            </td>
-            <td><p>Supported formats for non-compressed PCM samples.</p>
-</td>
-        </tr></table>
 
 ### Format {#Format}
 
@@ -703,6 +620,70 @@ buffer will need to be invalidated before read (in the case of capture).</p>
             </td>
             <td><p>Timestamps the information provided in the rest of the fields of this struct.
 Must be included.</p>
+</td>
+        </tr></table>
+
+### RingBufferProperties {#RingBufferProperties}
+
+
+*Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#11)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>external_delay</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>The driver's best estimate of the external delay (in nanoseconds) present in the
+presentation pipeline for the chosen format. When precisely synchronizing presentation
+across multiple entities (e.g. devices), the external delay should be taken into account.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>fifo_depth</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Size (in bytes) representing a temporary buffer used by the driver in order to consume or
+generate the ring buffer contents. The ring buffer contents must be produced and consumed
+at the rate specified with the <code>CreateRingBuffer</code> command, however some amount of buffering
+is required when the data is written into and read from the ring buffer. For playback the
+data is consumed by the driver by reading ahead up to <code>fifo_depth</code> bytes. For capture the
+data is produced by the driver holding up to <code>fifo_depth</code> bytes at the time before
+committing it to main system memory. Hence <code>fifo_depth</code> must be taken into account by the
+client when determining either the minimum lead time requirement (for playback) or the
+maximum capture delay (for capture).</p>
+<p>To convert <code>fifo_depth</code> to the corresponding number of audio frames, use the frame size
+returned by <code>CreateRingBuffer</code> in the <code>StreamConfig</code> protocol, note that the <code>fifo_depth</code>
+is not necessarily a multiple size of an audio frame.</p>
+<p>The ring buffer data may be directly consumed/generated by hardware, in this case
+<code>fifo_depth</code> maps directly to the size of a hardware FIFO block, since the hardware FIFO
+block determines the amount of data read ahead or held back.</p>
+<p>The ring buffer data may instead be consumed/generated by audio driver software that is
+conceptually situated between the ring buffer and the audio hardware. In this case, for
+playback the <code>fifo_depth</code> read ahead amount is set large enough such that the driver
+guarantees no undetected underruns, this assuming the client is generating the data as
+determined by the <code>CreateRingBuffer</code> and <code>Start</code> commands. For capture, the
+<code>fifo_depth</code> held back amount is set large enough such that the driver guarantees no
+undetected underruns when generating the data as determined by the <code>CreateRingBuffer</code> and
+<code>Start</code> commands. The driver must set <code>fifo_depth</code> big enough such that the potential
+delays added by any software interfacing with the audio hardware do not occur under most
+scenarios, and must detect and report underruns. How an underrun is reported is not defined
+in this API.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>needs_cache_flush_or_invalidate</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When set to true, indicates that clients need to make sure that their data has been flushed
+all the way to physical memory (in the case of playback) or that their view of the ring
+buffer will need to be invalidated before read (in the case of capture).</p>
 </td>
         </tr></table>
 
@@ -817,6 +798,25 @@ system wide entity. Must be included.</p>
 </td>
         </tr></table>
 
+### SupportedFormats {#SupportedFormats}
+
+
+*Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#36)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>pcm_supported_formats</code></td>
+            <td>
+                <code><a class='link' href='#PcmSupportedFormats'>PcmSupportedFormats</a></code>
+            </td>
+            <td><p>Supported formats for non-compressed PCM samples.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
@@ -847,18 +847,18 @@ system wide entity. Must be included.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="UNIQUE_ID_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#11">UNIQUE_ID_SIZE</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="CLOCK_DOMAIN_EXTERNAL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#23">CLOCK_DOMAIN_EXTERNAL</a></td>
             <td>
-                    <code>16</code>
+                    <code>4294967295</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_UI_STRING_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#12">MAX_UI_STRING_SIZE</a></td>
+    <tr id="CLOCK_DOMAIN_MONOTONIC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#22">CLOCK_DOMAIN_MONOTONIC</a></td>
             <td>
-                    <code>256</code>
+                    <code>0</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -871,24 +871,8 @@ system wide entity. Must be included.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#14">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
-            <td>
-                    <code>64</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_SUPPORTED_SAMPLE_FORMATS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#15">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
-            <td>
-                    <code>3</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COUNT_SUPPORTED_RATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#16">MAX_COUNT_SUPPORTED_RATES</a></td>
+    <tr id="MAX_COUNT_FORMATS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#19">MAX_COUNT_FORMATS</a></td>
             <td>
                     <code>64</code>
                 </td>
@@ -903,6 +887,30 @@ system wide entity. Must be included.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#14">MAX_COUNT_SUPPORTED_NUMBER_OF_CHANNELS</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_SUPPORTED_RATES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#16">MAX_COUNT_SUPPORTED_RATES</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_COUNT_SUPPORTED_SAMPLE_FORMATS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#15">MAX_COUNT_SUPPORTED_SAMPLE_FORMATS</a></td>
+            <td>
+                    <code>3</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#18">MAX_COUNT_SUPPORTED_VALID_BITS_PER_SAMPLE</a></td>
             <td>
@@ -911,26 +919,18 @@ system wide entity. Must be included.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_COUNT_FORMATS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#19">MAX_COUNT_FORMATS</a></td>
+    <tr id="MAX_UI_STRING_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#12">MAX_UI_STRING_SIZE</a></td>
             <td>
-                    <code>64</code>
+                    <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="CLOCK_DOMAIN_MONOTONIC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#22">CLOCK_DOMAIN_MONOTONIC</a></td>
+    <tr id="UNIQUE_ID_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#11">UNIQUE_ID_SIZE</a></td>
             <td>
-                    <code>0</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="CLOCK_DOMAIN_EXTERNAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#23">CLOCK_DOMAIN_EXTERNAL</a></td>
-            <td>
-                    <code>4294967295</code>
+                    <code>16</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

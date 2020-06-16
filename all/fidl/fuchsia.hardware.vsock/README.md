@@ -54,6 +54,21 @@
 
 
 
+### SendVmoComplete {#SendVmoComplete}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#Addr'>Addr</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### Shutdown {#Shutdown}
 
 
@@ -88,46 +103,26 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SendVmoComplete {#SendVmoComplete}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#Addr'>Addr</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## Device {#Device}
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.vsock/vsock.fidl#46)*
 
 
-### Start {#Start}
+### GetCid {#GetCid}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>cb</code></td>
-            <td>
-                <code><a class='link' href='#Callbacks'>Callbacks</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>local_cid</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -146,54 +141,6 @@
             <td><code>data</code></td>
             <td>
                 <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### SendShutdown {#SendShutdown}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#Addr'>Addr</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### SendRst {#SendRst}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#Addr'>Addr</a></code>
             </td>
         </tr></table>
 
@@ -237,22 +184,51 @@
             </td>
         </tr></table>
 
-### GetCid {#GetCid}
+### SendRst {#SendRst}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#Addr'>Addr</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>local_cid</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SendShutdown {#SendShutdown}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#Addr'>Addr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -281,6 +257,30 @@
             <td><code>len</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Start {#Start}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>cb</code></td>
+            <td>
+                <code><a class='link' href='#Callbacks'>Callbacks</a></code>
             </td>
         </tr></table>
 

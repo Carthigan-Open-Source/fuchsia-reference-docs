@@ -42,6 +42,31 @@ an error status is returned.</p>
             </td>
         </tr></table>
 
+## AuthenticationContextProvider {#AuthenticationContextProvider}
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#95)*
+
+<p>Implemented by a privileged system component with the ability to display UI
+to the end user.</p>
+<p>This is provided during the initialization of TokenManager service and is
+used for any subsequent authorize calls. The UI contexts created by this
+interface are used to display OAuth login and permission screens to the end
+user.</p>
+
+### GetAuthenticationUIContext {#GetAuthenticationUIContext}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AuthenticationUIContext'>AuthenticationUIContext</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## AuthenticationUIContext {#AuthenticationUIContext}
 *Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#37)*
 
@@ -74,79 +99,6 @@ has been called.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-
-
-## AuthenticationContextProvider {#AuthenticationContextProvider}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#95)*
-
-<p>Implemented by a privileged system component with the ability to display UI
-to the end user.</p>
-<p>This is provided during the initialization of TokenManager service and is
-used for any subsequent authorize calls. The UI contexts created by this
-interface are used to display OAuth login and permission screens to the end
-user.</p>
-
-### GetAuthenticationUIContext {#GetAuthenticationUIContext}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AuthenticationUIContext'>AuthenticationUIContext</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## TokenManagerFactory {#TokenManagerFactory}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#103)*
-
-<p>This interface provides a discoverable mechanism to create TokenManager
-instances for each user, and to supply auth provider configuration
-information using the structs defined in <code>auth_provider.fidl</code>.</p>
-
-### GetTokenManager {#GetTokenManager}
-
-<p>Creates an OAuth TokenManager instance scoped for the component specified
-by <code>application_url</code>, the Fuchsia user specified by <code>user_id</code>, and the list
-of auth providers specified in <code>auth_provider_configs</code>.</p>
-<p><code>auth_context_provider</code> is used to generate AuthenticationUIContexts during
-TokenManager methods that require UI, unless the caller of those methods
-supplies an alternative AuthenticationUIContext.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>user_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>application_url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>auth_provider_configs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#AuthProviderConfig'>AuthProviderConfig</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>auth_context_provider</code></td>
-            <td>
-                <code><a class='link' href='#AuthenticationContextProvider'>AuthenticationContextProvider</a></code>
-            </td>
-        </tr><tr>
-            <td><code>token_manager</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#TokenManager'>TokenManager</a>&gt;</code>
-            </td>
-        </tr></table>
 
 
 
@@ -228,6 +180,56 @@ provider backend system.</p>
             <td><code>user_profile_info</code></td>
             <td>
                 <code><a class='link' href='#UserProfileInfo'>UserProfileInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteAllTokens {#DeleteAllTokens}
+
+<p>Deletes and revokes all long lived and short lived tokens generated for
+an account and on behalf of a Fuchsia component. The component's OAuth
+configuration is provided in <code>app_config</code> and <code>user_profile_id</code>
+is a unique account identifier returned by the Authorize() or
+ListProfileIds() calls.</p>
+<p>Deletion of tokens involves three steps:</p>
+<ol>
+<li>Revoking credentials remotely at the auth provider.</li>
+<li>Deleting short lived tokens from the in-memory cache.</li>
+<li>Deleting persistent credentials stored locally on disk.</li>
+</ol>
+<p>If <code>force</code> is false then a failure at step 1 will terminate the method,
+ensuring client and server state remain consistent. If <code>force</code> is true
+then steps 2&amp;3 will be performed and the method will return OK even if
+step 1 fails, ensuring the local credentials are wiped in all
+circumstances.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>app_config</code></td>
+            <td>
+                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
+            </td>
+        </tr><tr>
+            <td><code>user_profile_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>force</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr></table>
 
@@ -330,56 +332,6 @@ token.</p>
             </td>
         </tr></table>
 
-### DeleteAllTokens {#DeleteAllTokens}
-
-<p>Deletes and revokes all long lived and short lived tokens generated for
-an account and on behalf of a Fuchsia component. The component's OAuth
-configuration is provided in <code>app_config</code> and <code>user_profile_id</code>
-is a unique account identifier returned by the Authorize() or
-ListProfileIds() calls.</p>
-<p>Deletion of tokens involves three steps:</p>
-<ol>
-<li>Revoking credentials remotely at the auth provider.</li>
-<li>Deleting short lived tokens from the in-memory cache.</li>
-<li>Deleting persistent credentials stored locally on disk.</li>
-</ol>
-<p>If <code>force</code> is false then a failure at step 1 will terminate the method,
-ensuring client and server state remain consistent. If <code>force</code> is true
-then steps 2&amp;3 will be performed and the method will return OK even if
-step 1 fails, ensuring the local credentials are wiped in all
-circumstances.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>app_config</code></td>
-            <td>
-                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>user_profile_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>force</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
 ### ListProfileIds {#ListProfileIds}
 
 <p>Returns a vector of all currently authorized user_profile_ids for a
@@ -411,88 +363,99 @@ component's OAuth configuration provided in <code>app_config</code>.</p>
             </td>
         </tr></table>
 
+## TokenManagerFactory {#TokenManagerFactory}
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#103)*
+
+<p>This interface provides a discoverable mechanism to create TokenManager
+instances for each user, and to supply auth provider configuration
+information using the structs defined in <code>auth_provider.fidl</code>.</p>
+
+### GetTokenManager {#GetTokenManager}
+
+<p>Creates an OAuth TokenManager instance scoped for the component specified
+by <code>application_url</code>, the Fuchsia user specified by <code>user_id</code>, and the list
+of auth providers specified in <code>auth_provider_configs</code>.</p>
+<p><code>auth_context_provider</code> is used to generate AuthenticationUIContexts during
+TokenManager methods that require UI, unless the caller of those methods
+supplies an alternative AuthenticationUIContext.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>user_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>application_url</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>auth_provider_configs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AuthProviderConfig'>AuthProviderConfig</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>auth_context_provider</code></td>
+            <td>
+                <code><a class='link' href='#AuthenticationContextProvider'>AuthenticationContextProvider</a></code>
+            </td>
+        </tr><tr>
+            <td><code>token_manager</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#TokenManager'>TokenManager</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
 
-### UserProfileInfo {#UserProfileInfo}
-*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#12)*
+### AppConfig {#AppConfig}
+*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#71)*
 
-<p>User attributes returned to callers on authorizing a new user at any auth
-provider. These attributes are generated by calling the auth provider's
-user profile apis.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>User identifier returned by the backend identity provider server to
-identify the user after successful authorization. Some identity providers
-send verified email address as the identifier, and some send an opaque
-string as the user identifier.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>display_name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>The name that is displayed on the base shell while logging in. Display
-name is fetched from user profile attributes as configured by the user at
-the given identity provider.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>url</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>User's profile url that is used by the base shell while logging in.
-Profile url is fetched from user profile attributes as configured by the
-user at the given identity provider.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>image_url</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>User's profile image url that is used by the base shell while logging in.
-Profile image url is fetched from user profile attributes as configured by
-the user at the given identity provider.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ServiceProviderAccount {#ServiceProviderAccount}
-*Defined in [fuchsia.auth/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/common.fidl#14)*
-
-<p>A unique identifier for an account with some service provider, comprised of
-the identity of the service provider and an account identity supplied by that
-service provider.</p>
+<p>Stores OAuth configuration details for a given client application. These
+details are used in the OAuth authorization step.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>identity_provider_domain</code></td>
+            <td><code>auth_provider_type</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td><p>The primary domain of the identity provider, such as &quot;www.google.com&quot;.</p>
+            <td><p>An OAuth identity provider matching a configuration set in
+AuthProviderConfig.auth_provider_type.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>user_profile_id</code></td>
+            <td><code>client_id</code></td>
             <td>
-                <code>string</code>
+                <code>string?</code>
             </td>
-            <td><p>User identifier as supplied by the identity provider. Some identity
-providers send verified email address as the identifier, some send an
-opaque string.</p>
+            <td><p>OAuth client id.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>client_secret</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>OAuth client secret.
+This field is optional and will only be used on calls to Authorize.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>redirect_uri</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>OAuth application's redirect uri.
+This field is optional and will only be used on calls to Authorize.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -542,47 +505,84 @@ Spotify: Uses Spotify as an identity provider.</p>
         </tr>
 </table>
 
-### AppConfig {#AppConfig}
-*Defined in [fuchsia.auth/token_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/token_manager.fidl#71)*
+### ServiceProviderAccount {#ServiceProviderAccount}
+*Defined in [fuchsia.auth/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/common.fidl#14)*
 
-<p>Stores OAuth configuration details for a given client application. These
-details are used in the OAuth authorization step.</p>
+<p>A unique identifier for an account with some service provider, comprised of
+the identity of the service provider and an account identity supplied by that
+service provider.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>auth_provider_type</code></td>
+            <td><code>identity_provider_domain</code></td>
             <td>
                 <code>string</code>
             </td>
-            <td><p>An OAuth identity provider matching a configuration set in
-AuthProviderConfig.auth_provider_type.</p>
+            <td><p>The primary domain of the identity provider, such as &quot;www.google.com&quot;.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>client_id</code></td>
+            <td><code>user_profile_id</code></td>
             <td>
-                <code>string?</code>
+                <code>string</code>
             </td>
-            <td><p>OAuth client id.</p>
+            <td><p>User identifier as supplied by the identity provider. Some identity
+providers send verified email address as the identifier, some send an
+opaque string.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### UserProfileInfo {#UserProfileInfo}
+*Defined in [fuchsia.auth/auth_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/auth_provider.fidl#12)*
+
+<p>User attributes returned to callers on authorizing a new user at any auth
+provider. These attributes are generated by calling the auth provider's
+user profile apis.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>User identifier returned by the backend identity provider server to
+identify the user after successful authorization. Some identity providers
+send verified email address as the identifier, and some send an opaque
+string as the user identifier.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>client_secret</code></td>
+            <td><code>display_name</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td><p>OAuth client secret.
-This field is optional and will only be used on calls to Authorize.</p>
+            <td><p>The name that is displayed on the base shell while logging in. Display
+name is fetched from user profile attributes as configured by the user at
+the given identity provider.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>redirect_uri</code></td>
+            <td><code>url</code></td>
             <td>
                 <code>string?</code>
             </td>
-            <td><p>OAuth application's redirect uri.
-This field is optional and will only be used on calls to Authorize.</p>
+            <td><p>User's profile url that is used by the base shell while logging in.
+Profile url is fetched from user profile attributes as configured by the
+user at the given identity provider.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>image_url</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>User's profile image url that is used by the base shell while logging in.
+Profile image url is fetched from user profile attributes as configured by
+the user at the given identity provider.</p>
 </td>
             <td>No default</td>
         </tr>

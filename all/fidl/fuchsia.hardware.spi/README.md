@@ -9,15 +9,16 @@
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#12)*
 
 
-### Transmit {#Transmit}
+### Exchange {#Exchange}
 
-<p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
+<p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
+buffer.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>data</code></td>
+            <td><code>txdata</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8196]</code>
             </td>
@@ -31,6 +32,11 @@
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>rxdata</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8196]</code>
             </td>
         </tr></table>
 
@@ -64,16 +70,15 @@
             </td>
         </tr></table>
 
-### Exchange {#Exchange}
+### Transmit {#Transmit}
 
-<p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
-buffer.</p>
+<p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>txdata</code></td>
+            <td><code>data</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[8196]</code>
             </td>
@@ -87,11 +92,6 @@ buffer.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>rxdata</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8196]</code>
             </td>
         </tr></table>
 

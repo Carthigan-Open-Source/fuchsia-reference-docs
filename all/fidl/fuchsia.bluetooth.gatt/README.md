@@ -5,490 +5,29 @@
 
 ## **PROTOCOLS**
 
-## RemoteService {#RemoteService}
-*Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#18)*
-
-
-### DiscoverCharacteristics {#DiscoverCharacteristics}
-
-<p>Returns the characteristics and characteristic descriptors that belong to
-this service.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>characteristics</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### ReadCharacteristic {#ReadCharacteristic}
-
-<p>Reads the value of the characteristic with <code>id</code> and returns it in the
-reply. If <code>status</code> indicates an error <code>value</code> will be empty.</p>
-<p>If the characteristic has a long value (i.e. larger than the current MTU)
-this method will return only the first (MTU - 1) bytes of the value. Use
-ReadLongCharacteristic() to read larger values or starting at a non-zero
-offset.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-### ReadLongCharacteristic {#ReadLongCharacteristic}
-
-<p>Reads the complete value of a characteristic with the given <code>id</code>. This
-procedure should be used if the characteristic is known to have a value
-that can not be read in a single request.</p>
-<p>Returns up to <code>max_bytes</code> octets of the characteristic value starting at
-the given <code>offset</code>.</p>
-<p>This may return an error if:
-a. <code>max_bytes</code> is 0;
-b. The <code>offset</code> is invalid;
-c. The characteristic does not have a long value;
-d. The server does not support the long read procedure.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>max_bytes</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[512]</code>
-            </td>
-        </tr></table>
-
-### WriteCharacteristic {#WriteCharacteristic}
-
-<p>Writes <code>value</code> to the characteristic with <code>id</code>. This operation may return
-an error if:
-a. The size of <code>value</code> exceeds the current MTU.
-b. The characteristic referred to by <code>id</code> does not have the 'write'
-property.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### WriteLongCharacteristic {#WriteLongCharacteristic}
-
-<p>Writes <code>value</code> to the characteristic with <code>id</code>, beginning at <code>offset</code> using
-the provided <code>write_options</code>.</p>
-<p>This procedure should be used if the value to be written is too long to
-fit in a single request or needs to be written at an offset. This may
-return an error if:
-a. The <code>offset</code> is invalid;
-b. The server does not support the long write procedure.</p>
-<p>Long Writes require multiple messages to the remote service and take longer
-to execute than Short Writes. It is not recommended to send a short write
-while a long write is in process to the same id and data range. The order
-of the responses from this function signify the order in which the remote
-service received them, not necessarily the order in which it is called.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[512]</code>
-            </td>
-        </tr><tr>
-            <td><code>write_options</code></td>
-            <td>
-                <code><a class='link' href='#WriteOptions'>WriteOptions</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### WriteCharacteristicWithoutResponse {#WriteCharacteristicWithoutResponse}
-
-<p>Writes <code>value</code> to the characteristic with <code>id</code> without soliciting an
-acknowledgement from the peer. This method has no response and its delivery
-cannot be confirmed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ReadDescriptor {#ReadDescriptor}
-
-<p>Reads the value of the characteristic descriptor with <code>id</code> and returns it
-in the reply. If <code>status</code> indicates an error, <code>value</code> can be ignored.</p>
-<p>If the descriptor has a long value (i.e. larger than the current MTU)
-this method will return only the first (MTU - 1) bytes of the value. Use
-ReadLongDescriptor() to read larger values or starting at a non-zero
-offset.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-### ReadLongDescriptor {#ReadLongDescriptor}
-
-<p>Reads the complete value of a characteristic descriptor with the given <code>id</code>.
-This procedure should be used if the descriptor is known to have a value
-that can not be read in a single request.</p>
-<p>Returns up to <code>max_bytes</code> octets of the characteristic value starting at
-the given <code>offset</code>.</p>
-<p>This may return an error if:
-a. <code>max_bytes</code> is 0;
-b. The <code>offset</code> is invalid;
-c. The server does not support the long read procedure.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>max_bytes</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-### WriteDescriptor {#WriteDescriptor}
-
-<p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>. This operation
-may return an error if:
-a. The size of <code>value</code> exceeds the current MTU.
-b. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
-Characteristic Configuration descriptor).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### WriteLongDescriptor {#WriteLongDescriptor}
-
-<p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>, beginning at
-<code>offset</code>. This procedure should be used if the value to be written is too
-long to fit in a single request or needs to be written at an offset. This
-may return an error if:
-a. The <code>offset</code> is invalid;
-b. The server does not support the long write procedure.
-c. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
-Characteristic Configuration descriptor).</p>
-<p>Long Writes require multiple messages to the remote service and take longer
-to execute than Short Writes. It is not recommended to send a short write
-while a long write is in process to the same id and data range. The order
-of the responses from this function signify the order in which the remote
-service received them, not necessarily the order in which it is called.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>offset</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[512]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### ReadByType {#ReadByType}
-
-<p>Reads characteristics and descriptors with the given <code>uuid</code>. If no values are
-read, <code>results</code> will be empty. If reading a value results in a permission error,
-the handle and error will be included in <code>results</code>.</p>
-<p>NOTE: Values in <code>results</code> will be truncated to <code>MAX_READ_BY_TYPE_VALUE_LENGTH</code>
-bytes. <code>ReadCharacteristic</code>, <code>ReadLongCharacteristic()</code>, <code>ReadDescriptor</code>, or
-<code>ReadLongDescriptor()</code> should be used to read the complete values.</p>
-<p>This method is useful for reading values before discovery has completed, thereby
-reducing latency.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>uuid</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#RemoteService_ReadByType_Result'>RemoteService_ReadByType_Result</a></code>
-            </td>
-        </tr></table>
-
-### NotifyCharacteristic {#NotifyCharacteristic}
-
-<p>Subscribe or unsubscribe to notifications/indications from the characteristic with
-the given <code>id</code>. Notifications or indications will be enabled if <code>enable</code> is
-true or disabled if <code>enable</code> is false and they have been enabled for this
-client.</p>
-<p>Either notifications or indications will be enabled depending on
-characteristic properties. Indications will be preferred if they are
-supported.</p>
-<p>This operation fails if the characteristic does not have the &quot;notify&quot; or
-&quot;indicate&quot; property or does not contain a Client Characteristic
-Configuration descriptor.</p>
-<p>On success, the OnCharacteristicValueUpdated event will be sent whenever
-the peer sends a notification or indication. The local host will
-automically confirm indications.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### OnCharacteristicValueUpdated {#OnCharacteristicValueUpdated}
-
-<p>Events:
-Called when a characteristic value notification or indication is received.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr></table>
-
 ## Client {#Client}
 *Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#156)*
+
+
+### ConnectToService {#ConnectToService}
+
+<p>Connects the RemoteService with the given identifier.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>service</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ### ListServices {#ListServices}
@@ -526,24 +65,57 @@ handle by calling ConnectToService().</p>
             </td>
         </tr></table>
 
-### ConnectToService {#ConnectToService}
+## LocalService {#LocalService}
+*Defined in [fuchsia.bluetooth.gatt/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/server.fidl#36)*
 
-<p>Connects the RemoteService with the given identifier.</p>
+<p>Interface for communicating with a published service.</p>
+
+### NotifyValue {#NotifyValue}
+
+<p>Sends a notification carrying the <code>value</code> of the characteristic with the
+given <code>characteristic_id</code> to the device with <code>peer_id</code>.</p>
+<p>If <code>confirm</code> is true, then this method sends an indication instead. If the
+peer fails to confirm the indication, the link between the peer and the
+local adapter will be closed.</p>
+<p>This method has no effect if the peer has not enabled notifications or
+indications on the requested characteristic.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>characteristic_id</code></td>
             <td>
                 <code>uint64</code>
             </td>
         </tr><tr>
-            <td><code>service</code></td>
+            <td><code>peer_id</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#RemoteService'>RemoteService</a>&gt;</code>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>confirm</code></td>
+            <td>
+                <code>bool</code>
             </td>
         </tr></table>
+
+
+
+### RemoveService {#RemoveService}
+
+<p>Removes the service that this interface instance corresponds to. Does
+nothing if the service is already removed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
@@ -689,15 +261,14 @@ characteristic with the WRITE_WITHOUT_RESPONSE property.</p>
 
 
 
-## LocalService {#LocalService}
-*Defined in [fuchsia.bluetooth.gatt/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/server.fidl#36)*
+## RemoteService {#RemoteService}
+*Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#18)*
 
-<p>Interface for communicating with a published service.</p>
 
-### RemoveService {#RemoveService}
+### DiscoverCharacteristics {#DiscoverCharacteristics}
 
-<p>Removes the service that this interface instance corresponds to. Does
-nothing if the service is already removed.</p>
+<p>Returns the characteristics and characteristic descriptors that belong to
+this service.</p>
 
 #### Request
 <table>
@@ -705,43 +276,472 @@ nothing if the service is already removed.</p>
     </table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>characteristics</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;</code>
+            </td>
+        </tr></table>
 
-### NotifyValue {#NotifyValue}
+### NotifyCharacteristic {#NotifyCharacteristic}
 
-<p>Sends a notification carrying the <code>value</code> of the characteristic with the
-given <code>characteristic_id</code> to the device with <code>peer_id</code>.</p>
-<p>If <code>confirm</code> is true, then this method sends an indication instead. If the
-peer fails to confirm the indication, the link between the peer and the
-local adapter will be closed.</p>
-<p>This method has no effect if the peer has not enabled notifications or
-indications on the requested characteristic.</p>
+<p>Subscribe or unsubscribe to notifications/indications from the characteristic with
+the given <code>id</code>. Notifications or indications will be enabled if <code>enable</code> is
+true or disabled if <code>enable</code> is false and they have been enabled for this
+client.</p>
+<p>Either notifications or indications will be enabled depending on
+characteristic properties. Indications will be preferred if they are
+supported.</p>
+<p>This operation fails if the characteristic does not have the &quot;notify&quot; or
+&quot;indicate&quot; property or does not contain a Client Characteristic
+Configuration descriptor.</p>
+<p>On success, the OnCharacteristicValueUpdated event will be sent whenever
+the peer sends a notification or indication. The local host will
+automically confirm indications.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>characteristic_id</code></td>
+            <td><code>id</code></td>
             <td>
                 <code>uint64</code>
             </td>
         </tr><tr>
-            <td><code>peer_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>confirm</code></td>
+            <td><code>enable</code></td>
             <td>
                 <code>bool</code>
             </td>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### OnCharacteristicValueUpdated {#OnCharacteristicValueUpdated}
+
+<p>Events:
+Called when a characteristic value notification or indication is received.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+### ReadByType {#ReadByType}
+
+<p>Reads characteristics and descriptors with the given <code>uuid</code>. If no values are
+read, <code>results</code> will be empty. If reading a value results in a permission error,
+the handle and error will be included in <code>results</code>.</p>
+<p>NOTE: Values in <code>results</code> will be truncated to <code>MAX_READ_BY_TYPE_VALUE_LENGTH</code>
+bytes. <code>ReadCharacteristic</code>, <code>ReadLongCharacteristic()</code>, <code>ReadDescriptor</code>, or
+<code>ReadLongDescriptor()</code> should be used to read the complete values.</p>
+<p>This method is useful for reading values before discovery has completed, thereby
+reducing latency.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>uuid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RemoteService_ReadByType_Result'>RemoteService_ReadByType_Result</a></code>
+            </td>
+        </tr></table>
+
+### ReadCharacteristic {#ReadCharacteristic}
+
+<p>Reads the value of the characteristic with <code>id</code> and returns it in the
+reply. If <code>status</code> indicates an error <code>value</code> will be empty.</p>
+<p>If the characteristic has a long value (i.e. larger than the current MTU)
+this method will return only the first (MTU - 1) bytes of the value. Use
+ReadLongCharacteristic() to read larger values or starting at a non-zero
+offset.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+### ReadDescriptor {#ReadDescriptor}
+
+<p>Reads the value of the characteristic descriptor with <code>id</code> and returns it
+in the reply. If <code>status</code> indicates an error, <code>value</code> can be ignored.</p>
+<p>If the descriptor has a long value (i.e. larger than the current MTU)
+this method will return only the first (MTU - 1) bytes of the value. Use
+ReadLongDescriptor() to read larger values or starting at a non-zero
+offset.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+### ReadLongCharacteristic {#ReadLongCharacteristic}
+
+<p>Reads the complete value of a characteristic with the given <code>id</code>. This
+procedure should be used if the characteristic is known to have a value
+that can not be read in a single request.</p>
+<p>Returns up to <code>max_bytes</code> octets of the characteristic value starting at
+the given <code>offset</code>.</p>
+<p>This may return an error if:
+a. <code>max_bytes</code> is 0;
+b. The <code>offset</code> is invalid;
+c. The characteristic does not have a long value;
+d. The server does not support the long read procedure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>max_bytes</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[512]</code>
+            </td>
+        </tr></table>
+
+### ReadLongDescriptor {#ReadLongDescriptor}
+
+<p>Reads the complete value of a characteristic descriptor with the given <code>id</code>.
+This procedure should be used if the descriptor is known to have a value
+that can not be read in a single request.</p>
+<p>Returns up to <code>max_bytes</code> octets of the characteristic value starting at
+the given <code>offset</code>.</p>
+<p>This may return an error if:
+a. <code>max_bytes</code> is 0;
+b. The <code>offset</code> is invalid;
+c. The server does not support the long read procedure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>max_bytes</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+### WriteCharacteristic {#WriteCharacteristic}
+
+<p>Writes <code>value</code> to the characteristic with <code>id</code>. This operation may return
+an error if:
+a. The size of <code>value</code> exceeds the current MTU.
+b. The characteristic referred to by <code>id</code> does not have the 'write'
+property.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### WriteCharacteristicWithoutResponse {#WriteCharacteristicWithoutResponse}
+
+<p>Writes <code>value</code> to the characteristic with <code>id</code> without soliciting an
+acknowledgement from the peer. This method has no response and its delivery
+cannot be confirmed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### WriteDescriptor {#WriteDescriptor}
+
+<p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>. This operation
+may return an error if:
+a. The size of <code>value</code> exceeds the current MTU.
+b. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
+Characteristic Configuration descriptor).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### WriteLongCharacteristic {#WriteLongCharacteristic}
+
+<p>Writes <code>value</code> to the characteristic with <code>id</code>, beginning at <code>offset</code> using
+the provided <code>write_options</code>.</p>
+<p>This procedure should be used if the value to be written is too long to
+fit in a single request or needs to be written at an offset. This may
+return an error if:
+a. The <code>offset</code> is invalid;
+b. The server does not support the long write procedure.</p>
+<p>Long Writes require multiple messages to the remote service and take longer
+to execute than Short Writes. It is not recommended to send a short write
+while a long write is in process to the same id and data range. The order
+of the responses from this function signify the order in which the remote
+service received them, not necessarily the order in which it is called.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[512]</code>
+            </td>
+        </tr><tr>
+            <td><code>write_options</code></td>
+            <td>
+                <code><a class='link' href='#WriteOptions'>WriteOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### WriteLongDescriptor {#WriteLongDescriptor}
+
+<p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>, beginning at
+<code>offset</code>. This procedure should be used if the value to be written is too
+long to fit in a single request or needs to be written at an offset. This
+may return an error if:
+a. The <code>offset</code> is invalid;
+b. The server does not support the long write procedure.
+c. <code>id</code> refers to an internally reserved descriptor type (e.g. the Client
+Characteristic Configuration descriptor).</p>
+<p>Long Writes require multiple messages to the remote service and take longer
+to execute than Short Writes. It is not recommended to send a short write
+while a long write is in process to the same id and data range. The order
+of the responses from this function signify the order in which the remote
+service received them, not necessarily the order in which it is called.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[512]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
 
 ## Server {#Server}
 *Defined in [fuchsia.bluetooth.gatt/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/server.fidl#54)*
@@ -794,59 +794,6 @@ that can be used to unregister the service.</p>
 
 ## **STRUCTS**
 
-### RemoteService_ReadByType_Response {#RemoteService_ReadByType_Response}
-*Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#131)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>results</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[189]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SecurityRequirements {#SecurityRequirements}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#55)*
-
-<p>Represents encryption, authentication, and authorization permissions that can
-be assigned to a specific access permission.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>encryption_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, the physical link must be encrypted to access this attribute.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>authentication_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, the physical link must be authenticated to access this
-attribute.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>authorization_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, the client needs to be authorized before accessing this
-attribute.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### AttributePermissions {#AttributePermissions}
 *Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#69)*
 
@@ -886,58 +833,6 @@ INDICATE characteristic properties. If a local characteristic has one of
 these properties then this field can not be null. Otherwise, this field
 must be left as null.</p>
 <p>This field is ignored for Descriptors.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ServiceInfo {#ServiceInfo}
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#104)*
-
-<p>Represents a local or remote GATT service.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Uniquely identifies this GATT service. This value will be ignored for local
-services. Remote services will always have an identifier.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>primary</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Indicates whether this is a primary or secondary service.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The 128-bit UUID that identifies the type of this service. This is a string
-in the canonical 8-4-4-4-12 format.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>characteristics</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;?</code>
-            </td>
-            <td><p>The characteristics of this service.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>includes</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;?</code>
-            </td>
-            <td><p>Ids of other services that are included by this service.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1037,43 +932,114 @@ discovered via read and write requests.</p>
         </tr>
 </table>
 
+### RemoteService_ReadByType_Response {#RemoteService_ReadByType_Response}
+*Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#131)*
 
-
-## **ENUMS**
-
-### ErrorCode {#ErrorCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#9)*
-
-<p>Codes that can be returned in the <code>protocol_error_code</code> field of a
-bluetooth.Error.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NO_ERROR</code></td>
-            <td><code>0</code></td>
-            <td><p>Indicates that the operation was successful.</p>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>results</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ReadByTypeResult'>ReadByTypeResult</a>&gt;[189]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SecurityRequirements {#SecurityRequirements}
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#55)*
+
+<p>Represents encryption, authentication, and authorization permissions that can
+be assigned to a specific access permission.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>encryption_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the physical link must be encrypted to access this attribute.</p>
 </td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>INVALID_OFFSET</code></td>
-            <td><code>1</code></td>
-            <td><p>Indicates that the offset used in a read or write request exceeds the
-bounds of the value.</p>
+            <td><code>authentication_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the physical link must be authenticated to access this
+attribute.</p>
 </td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>INVALID_VALUE_LENGTH</code></td>
-            <td><code>2</code></td>
-            <td><p>Indicates that the value given in a write request would exceed the maximum
-length allowed for the destionation characteristic or descriptor.</p>
+            <td><code>authorization_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, the client needs to be authorized before accessing this
+attribute.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ServiceInfo {#ServiceInfo}
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#104)*
+
+<p>Represents a local or remote GATT service.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Uniquely identifies this GATT service. This value will be ignored for local
+services. Remote services will always have an identifier.</p>
+</td>
+            <td>No default</td>
         </tr><tr>
-            <td><code>NOT_PERMITTED</code></td>
-            <td><code>3</code></td>
-            <td><p>Indicates that a read or write request is not permitted.</p>
+            <td><code>primary</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether this is a primary or secondary service.</p>
 </td>
-        </tr></table>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The 128-bit UUID that identifies the type of this service. This is a string
+in the canonical 8-4-4-4-12 format.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>characteristics</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Characteristic'>Characteristic</a>&gt;?</code>
+            </td>
+            <td><p>The characteristics of this service.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>includes</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;?</code>
+            </td>
+            <td><p>Ids of other services that are included by this service.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
 
 ### Error {#Error}
 Type: <code>uint32</code>
@@ -1124,6 +1090,40 @@ reading attributes individually.</p>
             <td><code>READ_NOT_PERMITTED</code></td>
             <td><code>8</code></td>
             <td><p>This attribute is not readable.</p>
+</td>
+        </tr></table>
+
+### ErrorCode {#ErrorCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.gatt/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#9)*
+
+<p>Codes that can be returned in the <code>protocol_error_code</code> field of a
+bluetooth.Error.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NO_ERROR</code></td>
+            <td><code>0</code></td>
+            <td><p>Indicates that the operation was successful.</p>
+</td>
+        </tr><tr>
+            <td><code>INVALID_OFFSET</code></td>
+            <td><code>1</code></td>
+            <td><p>Indicates that the offset used in a read or write request exceeds the
+bounds of the value.</p>
+</td>
+        </tr><tr>
+            <td><code>INVALID_VALUE_LENGTH</code></td>
+            <td><code>2</code></td>
+            <td><p>Indicates that the value given in a write request would exceed the maximum
+length allowed for the destionation characteristic or descriptor.</p>
+</td>
+        </tr><tr>
+            <td><code>NOT_PERMITTED</code></td>
+            <td><code>3</code></td>
+            <td><p>Indicates that a read or write request is not permitted.</p>
 </td>
         </tr></table>
 
@@ -1238,15 +1238,7 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/constants.fidl#7">MAX_VALUE_LENGTH</a></td>
-            <td>
-                    <code>512</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_READ_BY_TYPE_RESULTS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_READ_BY_TYPE_RESULTS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/constants.fidl#10">MAX_READ_BY_TYPE_RESULTS</a></td>
             <td>
                     <code>189</code>
@@ -1262,6 +1254,22 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
+    <tr id="MAX_VALUE_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/constants.fidl#7">MAX_VALUE_LENGTH</a></td>
+            <td>
+                    <code>512</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="kPropertyAuthenticatedSignedWrites">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#99">kPropertyAuthenticatedSignedWrites</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="kPropertyBroadcast">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#93">kPropertyBroadcast</a></td>
             <td>
@@ -1272,26 +1280,10 @@ The procedure is aborted if a value blob has not been reliably delivered to the 
 GATT procedures that are allowed for a particular characteristic.</p>
 </td>
         </tr>
-    <tr id="kPropertyRead">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#94">kPropertyRead</a></td>
+    <tr id="kPropertyIndicate">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#98">kPropertyIndicate</a></td>
             <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="kPropertyWriteWithoutResponse">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#95">kPropertyWriteWithoutResponse</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="kPropertyWrite">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#96">kPropertyWrite</a></td>
-            <td>
-                    <code>8</code>
+                    <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1304,18 +1296,10 @@ GATT procedures that are allowed for a particular characteristic.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="kPropertyIndicate">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#98">kPropertyIndicate</a></td>
+    <tr id="kPropertyRead">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#94">kPropertyRead</a></td>
             <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="kPropertyAuthenticatedSignedWrites">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#99">kPropertyAuthenticatedSignedWrites</a></td>
-            <td>
-                    <code>64</code>
+                    <code>2</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -1332,6 +1316,22 @@ GATT procedures that are allowed for a particular characteristic.</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#101">kPropertyWritableAuxiliaries</a></td>
             <td>
                     <code>512</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="kPropertyWrite">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#96">kPropertyWrite</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="kPropertyWriteWithoutResponse">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/types.fidl#95">kPropertyWriteWithoutResponse</a></td>
+            <td>
+                    <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

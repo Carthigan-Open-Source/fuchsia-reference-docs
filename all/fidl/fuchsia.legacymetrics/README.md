@@ -14,6 +14,21 @@ unable to upload events, it will try persisting them for later re-upload.
 For similar behavior, see Chromium's MetricsService:
 https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/components/metrics/metrics_service.cc</p>
 
+### OnCloseSoon {#OnCloseSoon}
+
+<p>Indicates that this service will close all connections soon. Upon
+receiving this event, each client should call Record() once for any
+available metrics and close its connection to this sevice. Otherwise,
+this service will close all incoming connections after a predefined
+timeout starting from the moment it broadcasts this event.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Record {#Record}
 
 <p>Processes and enqueues a batch of events for upload. Returns after the
@@ -30,21 +45,6 @@ requests.</p>
                 <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;</code>
             </td>
         </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnCloseSoon {#OnCloseSoon}
-
-<p>Indicates that this service will close all connections soon. Upon
-receiving this event, each client should call Record() once for any
-available metrics and close its connection to this sevice. Otherwise,
-this service will close all incoming connections after a predefined
-timeout starting from the moment it broadcasts this event.</p>
-
 
 
 #### Response
@@ -91,35 +91,6 @@ timeout starting from the moment it broadcasts this event.</p>
 
 
 ## **TABLES**
-
-### UserActionEvent {#UserActionEvent}
-
-
-*Defined in [fuchsia.legacymetrics/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/event.fidl#18)*
-
-<p>Event that occurs in response to a user action. See
-https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/README.md</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>Required timestamp of the event occurrence. See TimeTicks in
-https://cs.chromium.org/chromium/src/base/time/time.h</p>
-</td>
-        </tr></table>
 
 ### Histogram {#Histogram}
 
@@ -185,6 +156,35 @@ buffer serialized to its wire format.</p>
             <td><p>Event identifier required if it's not already included in binary <code>data</code>.
 This field takes precedence over any equivalent name included in binary
 <code>data</code>, if both are provided.</p>
+</td>
+        </tr></table>
+
+### UserActionEvent {#UserActionEvent}
+
+
+*Defined in [fuchsia.legacymetrics/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.legacymetrics/event.fidl#18)*
+
+<p>Event that occurs in response to a user action. See
+https://chromium.googlesource.com/chromium/src.git/+/HEAD/tools/metrics/actions/README.md</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>Required timestamp of the event occurrence. See TimeTicks in
+https://cs.chromium.org/chromium/src/base/time/time.h</p>
 </td>
         </tr></table>
 

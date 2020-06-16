@@ -56,15 +56,6 @@
 
 ## **STRUCTS**
 
-### Rpmb_Request_Response {#Rpmb_Request_Response}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#50)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### EmmcDeviceInfo {#EmmcDeviceInfo}
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#17)*
 
@@ -133,6 +124,15 @@ FRAME_SIZE if rx_frames is not null.</p>
         </tr>
 </table>
 
+### Rpmb_Request_Response {#Rpmb_Request_Response}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#50)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 
@@ -140,6 +140,19 @@ FRAME_SIZE if rx_frames is not null.</p>
 
 
 ## **UNIONS**
+
+### DeviceInfo {#DeviceInfo}
+*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#26)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>emmc_info</code></td>
+            <td>
+                <code><a class='link' href='#EmmcDeviceInfo'>EmmcDeviceInfo</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Rpmb_Request_Result {#Rpmb_Request_Result}
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#50)*
@@ -156,19 +169,6 @@ FRAME_SIZE if rx_frames is not null.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#26)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>emmc_info</code></td>
-            <td>
-                <code><a class='link' href='#EmmcDeviceInfo'>EmmcDeviceInfo</a></code>
             </td>
             <td></td>
         </tr></table>

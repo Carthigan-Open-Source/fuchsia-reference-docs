@@ -434,6 +434,14 @@
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="empty">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.lower.test.fidl#61">empty</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="encoder">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.lower.test.fidl#58">encoder</a></td>
             <td>
@@ -452,14 +460,6 @@
         </tr>
     <tr id="enum">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.lower.test.fidl#60">enum</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="empty">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.constants.lower.test.fidl#61">empty</a></td>
             <td>
                     <code>1</code>
                 </td>

@@ -10,15 +10,17 @@
 
 <p>Protocol for retrieving boot arguments.</p>
 
-### GetString {#GetString}
+### Collect {#Collect}
 
-<p>Get the value of a boot argument <code>key</code>.</p>
+<p>Get all boot arguments with keys starting with
+<code>prefix</code>. Returns a vector with strings of the form 'key=value'.
+TODO(fxb/33460) - remove Collect once boot arguments have been componentised.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>key</code></td>
+            <td><code>prefix</code></td>
             <td>
                 <code>string[64]</code>
             </td>
@@ -29,34 +31,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string[128]?</code>
-            </td>
-        </tr></table>
-
-### GetStrings {#GetStrings}
-
-<p>Get the values of a list of arguments specified in <code>keys</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>keys</code></td>
+            <td><code>results</code></td>
             <td>
                 <code>vector&lt;string&gt;[32]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>values</code></td>
-            <td>
-                <code>vector&lt;string&gt;[193]</code>
             </td>
         </tr></table>
 
@@ -120,17 +97,15 @@ or return <code>keys.defaultval</code> for each if not present.</p>
             </td>
         </tr></table>
 
-### Collect {#Collect}
+### GetString {#GetString}
 
-<p>Get all boot arguments with keys starting with
-<code>prefix</code>. Returns a vector with strings of the form 'key=value'.
-TODO(fxb/33460) - remove Collect once boot arguments have been componentised.</p>
+<p>Get the value of a boot argument <code>key</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>prefix</code></td>
+            <td><code>key</code></td>
             <td>
                 <code>string[64]</code>
             </td>
@@ -141,9 +116,34 @@ TODO(fxb/33460) - remove Collect once boot arguments have been componentised.</p
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>results</code></td>
+            <td><code>value</code></td>
+            <td>
+                <code>string[128]?</code>
+            </td>
+        </tr></table>
+
+### GetStrings {#GetStrings}
+
+<p>Get the values of a list of arguments specified in <code>keys</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>keys</code></td>
             <td>
                 <code>vector&lt;string&gt;[32]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;string&gt;[193]</code>
             </td>
         </tr></table>
 
@@ -252,31 +252,6 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
             </td>
         </tr></table>
 
-## WriteOnlyLog {#WriteOnlyLog}
-*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#18)*
-
-<p>Protocol for providing the kernel log, writable.</p>
-
-### Get {#Get}
-
-<p>Get write-only handle to the kernel <code>log</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>log</code></td>
-            <td>
-                <code>handle&lt;debuglog&gt;</code>
-            </td>
-        </tr></table>
-
 ## RootJob {#RootJob}
 *Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#13)*
 
@@ -354,6 +329,31 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             </td>
         </tr></table>
 
+## WriteOnlyLog {#WriteOnlyLog}
+*Defined in [fuchsia.boot/log.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/log.fidl#18)*
+
+<p>Protocol for providing the kernel log, writable.</p>
+
+### Get {#Get}
+
+<p>Get write-only handle to the kernel <code>log</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>log</code></td>
+            <td>
+                <code>handle&lt;debuglog&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -394,7 +394,15 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARGS_NAME_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ARGS_COLLECT_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#10">MAX_ARGS_COLLECT_LENGTH</a></td>
+            <td>
+                    <code>193</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_ARGS_NAME_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#7">MAX_ARGS_NAME_LENGTH</a></td>
             <td>
                     <code>64</code>
@@ -406,14 +414,6 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#8">MAX_ARGS_VALUE_LENGTH</a></td>
             <td>
                     <code>128</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_ARGS_COLLECT_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#10">MAX_ARGS_COLLECT_LENGTH</a></td>
-            <td>
-                    <code>193</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>

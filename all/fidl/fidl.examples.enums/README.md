@@ -9,24 +9,6 @@
 
 ## **ENUMS**
 
-### int8_enum {#int8_enum}
-Type: <code>int8</code>
-
-*Defined in [fidl.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/enums.test.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>kNegativeOne</code></td>
-            <td><code>-1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kOne</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
 ### int16_enum {#int16_enum}
 Type: <code>int16</code>
 
@@ -105,33 +87,21 @@ Type: <code>int64</code>
             <td></td>
         </tr></table>
 
-### uint8_enum {#uint8_enum}
-Type: <code>uint8</code>
+### int8_enum {#int8_enum}
+Type: <code>int8</code>
 
-*Defined in [fidl.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/enums.test.fidl#33)*
+*Defined in [fidl.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/enums.test.fidl#7)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>kNegativeOne</code></td>
+            <td><code>-1</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>kOne</code></td>
             <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kTwo</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kThree</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kFour</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>kFive</code></td>
-            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
@@ -246,6 +216,36 @@ Type: <code>uint64</code>
         </tr><tr>
             <td><code>kEight</code></td>
             <td><code>8</code></td>
+            <td></td>
+        </tr></table>
+
+### uint8_enum {#uint8_enum}
+Type: <code>uint8</code>
+
+*Defined in [fidl.examples.enums/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/enums.test.fidl#33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>kOne</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kTwo</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kThree</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kFour</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>kFive</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr></table>
 

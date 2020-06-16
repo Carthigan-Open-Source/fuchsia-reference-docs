@@ -5,104 +5,36 @@
 
 ## **PROTOCOLS**
 
-## Peer {#Peer}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#109)*
-
-<p>Protocol used to drive the state of a fake peer device.</p>
-
-### AssignConnectionStatus {#AssignConnectionStatus}
-
-<p>Assign a HCI <code>status</code> for the controller to generate in response to connection requests.
-Applies to all successive HCI_Create_Connection and HCI_LE_Create_Connection commands. The
-procedure is acknowledged with an empty response.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#HciError'>HciError</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### EmulateLeConnectionComplete {#EmulateLeConnectionComplete}
-
-<p>Emulates a LE connection event. Does nothing if the peer is already connected. The
-<code>role</code> parameter determines the link layer connection role.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>role</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ConnectionRole'>ConnectionRole</a></code>
-            </td>
-        </tr></table>
-
-
-
-### EmulateDisconnectionComplete {#EmulateDisconnectionComplete}
-
-<p>Emulate disconnection. Does nothing if the peer is not connected.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### WatchConnectionStates {#WatchConnectionStates}
-
-<p>Watch connection state changes using the
-<a href="/docs/development/api/fidl.md#delay-responses-using-hanging-gets">hanging get pattern</a>.
-Notifies the most recent controller connection state if there has been a change since the
-last time this method was called.</p>
-<p>Multiple calls to this method can be outstanding at a given time. All calls will resolve in
-a response as soon as there is a change to the connection state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>states</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ConnectionState'>ConnectionState</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ## HciEmulator {#HciEmulator}
 *Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#134)*
 
 <p>Protocol used to emulate a Bluetooth controller that supports the standard Bluetooth HCI.</p>
 
-### Publish {#Publish}
+### AddBredrPeer {#AddBredrPeer}
 
-<p>Publish a bt-hci device using the provided <code>settings</code>. Each HciEmulator instance can only
-manage a single bt-hci device. Returns Emulator.<code>HCI_ALREADY_PUBLISHED</code> if the device has
-already been published.</p>
+<p>Inserts a new BR/EDR peer device to be emulated by this controller. Once registered, the state
+of the fake peer can be driven and observed using the <code>peer</code> handle.</p>
+<p>A reply will be sent to acknowledge the creation of the fake peer. If a peer cannot be
+initialized (e.g. due to a missing required field in <code>parameters</code> or for containing an
+address that is already emulated) the <code>peer</code> handle will be closed and an error reply will
+be sent.</p>
+<p>The peer will appear in inquiry results and respond to requests according to its
+configuration as long as the <code>peer</code> channel is open. The emulator stops emulating this peer
+when the channel gets closed, which makes it no longer discoverable and not respond to any
+requests.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>settings</code></td>
+            <td><code>parameters</code></td>
             <td>
-                <code><a class='link' href='#EmulatorSettings'>EmulatorSettings</a></code>
+                <code><a class='link' href='#BredrPeerParameters'>BredrPeerParameters</a></code>
+            </td>
+        </tr><tr>
+            <td><code>peer</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Peer'>Peer</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -113,7 +45,7 @@ already been published.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#HciEmulator_Publish_Result'>HciEmulator_Publish_Result</a></code>
+                <code><a class='link' href='#HciEmulator_AddBredrPeer_Result'>HciEmulator_AddBredrPeer_Result</a></code>
             </td>
         </tr></table>
 
@@ -156,31 +88,19 @@ requests.</p>
             </td>
         </tr></table>
 
-### AddBredrPeer {#AddBredrPeer}
+### Publish {#Publish}
 
-<p>Inserts a new BR/EDR peer device to be emulated by this controller. Once registered, the state
-of the fake peer can be driven and observed using the <code>peer</code> handle.</p>
-<p>A reply will be sent to acknowledge the creation of the fake peer. If a peer cannot be
-initialized (e.g. due to a missing required field in <code>parameters</code> or for containing an
-address that is already emulated) the <code>peer</code> handle will be closed and an error reply will
-be sent.</p>
-<p>The peer will appear in inquiry results and respond to requests according to its
-configuration as long as the <code>peer</code> channel is open. The emulator stops emulating this peer
-when the channel gets closed, which makes it no longer discoverable and not respond to any
-requests.</p>
+<p>Publish a bt-hci device using the provided <code>settings</code>. Each HciEmulator instance can only
+manage a single bt-hci device. Returns Emulator.<code>HCI_ALREADY_PUBLISHED</code> if the device has
+already been published.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>parameters</code></td>
+            <td><code>settings</code></td>
             <td>
-                <code><a class='link' href='#BredrPeerParameters'>BredrPeerParameters</a></code>
-            </td>
-        </tr><tr>
-            <td><code>peer</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Peer'>Peer</a>&gt;</code>
+                <code><a class='link' href='#EmulatorSettings'>EmulatorSettings</a></code>
             </td>
         </tr></table>
 
@@ -191,7 +111,7 @@ requests.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#HciEmulator_AddBredrPeer_Result'>HciEmulator_AddBredrPeer_Result</a></code>
+                <code><a class='link' href='#HciEmulator_Publish_Result'>HciEmulator_Publish_Result</a></code>
             </td>
         </tr></table>
 
@@ -269,36 +189,89 @@ already pending.
             </td>
         </tr></table>
 
+## Peer {#Peer}
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#109)*
+
+<p>Protocol used to drive the state of a fake peer device.</p>
+
+### AssignConnectionStatus {#AssignConnectionStatus}
+
+<p>Assign a HCI <code>status</code> for the controller to generate in response to connection requests.
+Applies to all successive HCI_Create_Connection and HCI_LE_Create_Connection commands. The
+procedure is acknowledged with an empty response.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#HciError'>HciError</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### EmulateDisconnectionComplete {#EmulateDisconnectionComplete}
+
+<p>Emulate disconnection. Does nothing if the peer is not connected.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### EmulateLeConnectionComplete {#EmulateLeConnectionComplete}
+
+<p>Emulates a LE connection event. Does nothing if the peer is already connected. The
+<code>role</code> parameter determines the link layer connection role.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>role</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ConnectionRole'>ConnectionRole</a></code>
+            </td>
+        </tr></table>
+
+
+
+### WatchConnectionStates {#WatchConnectionStates}
+
+<p>Watch connection state changes using the
+<a href="/docs/development/api/fidl.md#delay-responses-using-hanging-gets">hanging get pattern</a>.
+Notifies the most recent controller connection state if there has been a change since the
+last time this method was called.</p>
+<p>Multiple calls to this method can be outstanding at a given time. All calls will resolve in
+a response as soon as there is a change to the connection state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>states</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ConnectionState'>ConnectionState</a>&gt;</code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### HciEmulator_Publish_Response {#HciEmulator_Publish_Response}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### HciEmulator_AddLowEnergyPeer_Response {#HciEmulator_AddLowEnergyPeer_Response}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#152)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### HciEmulator_AddBredrPeer_Response {#HciEmulator_AddBredrPeer_Response}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
 
 ### AclBufferSettings {#AclBufferSettings}
 *Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#37)*
@@ -342,44 +315,53 @@ already pending.
         </tr>
 </table>
 
+### HciEmulator_AddBredrPeer_Response {#HciEmulator_AddBredrPeer_Response}
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### HciEmulator_AddLowEnergyPeer_Response {#HciEmulator_AddLowEnergyPeer_Response}
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#152)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### HciEmulator_Publish_Response {#HciEmulator_Publish_Response}
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
 
-### LegacyAdvertisingType {#LegacyAdvertisingType}
-Type: <code>uint8</code>
+### ConnectionState {#ConnectionState}
+Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#31)*
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#103)*
 
-<p>LE legacy advertising types from Bluetooth Core Specification 5.1 Vol 2, Part E, Section 7.8.5.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ADV_IND</code></td>
-            <td><code>0</code></td>
-            <td><p>Connectable and scannable.</p>
-</td>
-        </tr><tr>
-            <td><code>ADV_DIRECT_IND</code></td>
+            <td><code>CONNECTED</code></td>
             <td><code>1</code></td>
-            <td><p>Connectable, high-duty cycle, directed.</p>
-</td>
+            <td></td>
         </tr><tr>
-            <td><code>ADV_SCAN_IND</code></td>
+            <td><code>DISCONNECTED</code></td>
             <td><code>2</code></td>
-            <td><p>Scannable, undirected.</p>
-</td>
-        </tr><tr>
-            <td><code>ADV_NONCONN_IND</code></td>
-            <td><code>3</code></td>
-            <td><p>Non-connectable, undirected</p>
-</td>
-        </tr><tr>
-            <td><code>SCAN_RSP</code></td>
-            <td><code>4</code></td>
-            <td><p>Scan response</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### EmulatorError {#EmulatorError}
@@ -443,24 +425,6 @@ Type: <code>uint32</code>
             <td><code>2</code></td>
             <td><p>Limits supported features and HCI commands to those that are required for LE only.</p>
 </td>
-        </tr></table>
-
-### ConnectionState {#ConnectionState}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#103)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CONNECTED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>DISCONNECTED</code></td>
-            <td><code>2</code></td>
-            <td></td>
         </tr></table>
 
 ### HciError {#HciError}
@@ -751,9 +715,82 @@ values are taken from Bluetooth Core Specification v5.1, Vol 2, Part D.</p>
             <td></td>
         </tr></table>
 
+### LegacyAdvertisingType {#LegacyAdvertisingType}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#31)*
+
+<p>LE legacy advertising types from Bluetooth Core Specification 5.1 Vol 2, Part E, Section 7.8.5.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ADV_IND</code></td>
+            <td><code>0</code></td>
+            <td><p>Connectable and scannable.</p>
+</td>
+        </tr><tr>
+            <td><code>ADV_DIRECT_IND</code></td>
+            <td><code>1</code></td>
+            <td><p>Connectable, high-duty cycle, directed.</p>
+</td>
+        </tr><tr>
+            <td><code>ADV_SCAN_IND</code></td>
+            <td><code>2</code></td>
+            <td><p>Scannable, undirected.</p>
+</td>
+        </tr><tr>
+            <td><code>ADV_NONCONN_IND</code></td>
+            <td><code>3</code></td>
+            <td><p>Non-connectable, undirected</p>
+</td>
+        </tr><tr>
+            <td><code>SCAN_RSP</code></td>
+            <td><code>4</code></td>
+            <td><p>Scan response</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
+
+### BredrPeerParameters {#BredrPeerParameters}
+
+
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#91)*
+
+<p>Parameters used to emulate a peer's behavior over the BR/EDR transport.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td><p>The BD_ADDR of the peer. This field is mandatory.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>connectable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When present and true, the peer will accept connection requests. The peer will ignore
+connection requests if not connectable.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>device_class</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
+            </td>
+            <td><p>The device class reported in the inquiry response for this peer during device discovery.</p>
+</td>
+        </tr></table>
 
 ### ControllerParameters {#ControllerParameters}
 
@@ -783,6 +820,125 @@ via GATT.</p>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
             </td>
             <td><p>The local &quot;Class of Device&quot; used during the BR/EDR inquiry procedure.</p>
+</td>
+        </tr></table>
+
+### EmulatorSettings {#EmulatorSettings}
+
+
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#46)*
+
+<p>Controller settings used by the emulator.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
+            </td>
+            <td><p>The <code>BD_ADDR</code> (BR/EDR) or LE Public Device Address. Defaults to &quot;00:00:00:00:00:00&quot;.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>hci_config</code></td>
+            <td>
+                <code><a class='link' href='#HciConfig'>HciConfig</a></code>
+            </td>
+            <td><p>Supported HCI command configuration. Defaults to &quot;<code>DUAL_MODE</code>&quot;.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>extended_advertising</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if the 5.0 extended advertising features are supported. Defaults to &quot;false&quot;.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>acl_buffer_settings</code></td>
+            <td>
+                <code><a class='link' href='#AclBufferSettings'>AclBufferSettings</a></code>
+            </td>
+            <td><p>The ACL-U data buffer settings. Defaults to
+data_packet_length: 1024
+total_num_data_packets: 5
+IF <code>hci_config</code> is set to <code>DUAL_MODE</code>. Defaults to null otherwise.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>le_acl_buffer_settings</code></td>
+            <td>
+                <code><a class='link' href='#AclBufferSettings'>AclBufferSettings</a></code>
+            </td>
+            <td><p>The LE-U ACL data buffer settings. Defaults to
+data_packet_length: 251
+total_num_data_packets: 5</p>
+</td>
+        </tr></table>
+
+### LeScanState {#LeScanState}
+
+
+*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#73)*
+
+<p>Represents the LE scan state. The fields are present if scan parameters have been
+configured.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if a scan is enabled.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>active</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if an active scan is enabled. Otherwise the scan is passive.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>interval</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>The scan interval and window parameters. These are defined in Bluetooth controller
+&quot;timeslices&quot; where 1 slice = 0.625 ms. Valid values range from 0x4 (2.5 ms) to 0x4000 (10.24
+ms).</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>window</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>filter_duplicates</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if duplicate filtering has been enabled.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>address_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#AddressType'>AddressType</a></code>
+            </td>
+            <td><p>The type of local device address used.</p>
 </td>
         </tr></table>
 
@@ -855,125 +1011,6 @@ This field is always present.</p>
             <td></td>
         </tr></table>
 
-### LeScanState {#LeScanState}
-
-
-*Defined in [fuchsia.bluetooth.test/controller_states.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#73)*
-
-<p>Represents the LE scan state. The fields are present if scan parameters have been
-configured.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if a scan is enabled.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>active</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if an active scan is enabled. Otherwise the scan is passive.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>interval</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td><p>The scan interval and window parameters. These are defined in Bluetooth controller
-&quot;timeslices&quot; where 1 slice = 0.625 ms. Valid values range from 0x4 (2.5 ms) to 0x4000 (10.24
-ms).</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>window</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>filter_duplicates</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if duplicate filtering has been enabled.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>address_type</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#AddressType'>AddressType</a></code>
-            </td>
-            <td><p>The type of local device address used.</p>
-</td>
-        </tr></table>
-
-### EmulatorSettings {#EmulatorSettings}
-
-
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#46)*
-
-<p>Controller settings used by the emulator.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The <code>BD_ADDR</code> (BR/EDR) or LE Public Device Address. Defaults to &quot;00:00:00:00:00:00&quot;.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>hci_config</code></td>
-            <td>
-                <code><a class='link' href='#HciConfig'>HciConfig</a></code>
-            </td>
-            <td><p>Supported HCI command configuration. Defaults to &quot;<code>DUAL_MODE</code>&quot;.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>extended_advertising</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if the 5.0 extended advertising features are supported. Defaults to &quot;false&quot;.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>acl_buffer_settings</code></td>
-            <td>
-                <code><a class='link' href='#AclBufferSettings'>AclBufferSettings</a></code>
-            </td>
-            <td><p>The ACL-U data buffer settings. Defaults to
-data_packet_length: 1024
-total_num_data_packets: 5
-IF <code>hci_config</code> is set to <code>DUAL_MODE</code>. Defaults to null otherwise.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>le_acl_buffer_settings</code></td>
-            <td>
-                <code><a class='link' href='#AclBufferSettings'>AclBufferSettings</a></code>
-            </td>
-            <td><p>The LE-U ACL data buffer settings. Defaults to
-data_packet_length: 251
-total_num_data_packets: 5</p>
-</td>
-        </tr></table>
-
 ### LowEnergyPeerParameters {#LowEnergyPeerParameters}
 
 
@@ -1021,62 +1058,25 @@ advertising packets and scan response events.</p>
 </td>
         </tr></table>
 
-### BredrPeerParameters {#BredrPeerParameters}
-
-
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#91)*
-
-<p>Parameters used to emulate a peer's behavior over the BR/EDR transport.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Address'>Address</a></code>
-            </td>
-            <td><p>The BD_ADDR of the peer. This field is mandatory.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>connectable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>When present and true, the peer will accept connection requests. The peer will ignore
-connection requests if not connectable.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>device_class</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#DeviceClass'>DeviceClass</a></code>
-            </td>
-            <td><p>The device class reported in the inquiry response for this peer during device discovery.</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
 
-### HciEmulator_Publish_Result {#HciEmulator_Publish_Result}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
+### HciEmulator_AddBredrPeer_Result {#HciEmulator_AddBredrPeer_Result}
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#HciEmulator_Publish_Response'>HciEmulator_Publish_Response</a></code>
+                <code><a class='link' href='#HciEmulator_AddBredrPeer_Response'>HciEmulator_AddBredrPeer_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#EmulatorError'>EmulatorError</a></code>
+                <code><a class='link' href='#EmulatorPeerError'>EmulatorPeerError</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -1100,21 +1100,21 @@ connection requests if not connectable.</p>
             <td></td>
         </tr></table>
 
-### HciEmulator_AddBredrPeer_Result {#HciEmulator_AddBredrPeer_Result}
-*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#166)*
+### HciEmulator_Publish_Result {#HciEmulator_Publish_Result}
+*Defined in [fuchsia.bluetooth.test/hci_emulator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/hci_emulator.fidl#138)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#HciEmulator_AddBredrPeer_Response'>HciEmulator_AddBredrPeer_Response</a></code>
+                <code><a class='link' href='#HciEmulator_Publish_Response'>HciEmulator_Publish_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#EmulatorPeerError'>EmulatorPeerError</a></code>
+                <code><a class='link' href='#EmulatorError'>EmulatorError</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -1126,15 +1126,13 @@ connection requests if not connectable.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_LOCAL_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#11">MAX_LOCAL_NAME_LENGTH</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_EXTENDED_ADVERTISING_DATA_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#16">MAX_EXTENDED_ADVERTISING_DATA_LENGTH</a></td>
             <td>
-                    <code>248</code>
+                    <code>251</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><p>The maximum size (in bytes) of a local name assigned using the HCI_Write_Local_Name command
-(see Core Specification v5.1, Vol 2, Part E, 7.3.11).</p>
-</td>
+            <td></td>
         </tr>
     <tr id="MAX_LEGACY_ADVERTISING_DATA_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#15">MAX_LEGACY_ADVERTISING_DATA_LENGTH</a></td>
@@ -1146,13 +1144,15 @@ connection requests if not connectable.</p>
 (see Core Specification v5.1, Vol 2, Part E, sections 7.3.11 &amp; 7.8.54).</p>
 </td>
         </tr>
-    <tr id="MAX_EXTENDED_ADVERTISING_DATA_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#16">MAX_EXTENDED_ADVERTISING_DATA_LENGTH</a></td>
+    <tr id="MAX_LOCAL_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.test/controller_states.fidl#11">MAX_LOCAL_NAME_LENGTH</a></td>
             <td>
-                    <code>251</code>
+                    <code>248</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td></td>
+            <td><p>The maximum size (in bytes) of a local name assigned using the HCI_Write_Local_Name command
+(see Core Specification v5.1, Vol 2, Part E, 7.3.11).</p>
+</td>
         </tr>
     
 </table>

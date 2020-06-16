@@ -5,154 +5,8 @@
 
 ## **PROTOCOLS**
 
-## Engine {#Engine}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#95)*
-
-<p>Manages fuchsia-pkg:// rewrite rules.</p>
-<p>When a package resolver is asked to resolve a fuchsia-pkg URL, it must first
-iterate through its sequence of rewrite rules (given by <a class='link' href='#List'>List</a>). The
-rewrite engine will rewrite the given URL with the first rule that:</p>
-<ul>
-<li>matches the given URL</li>
-<li>produces a valid URL when applied to the given URL
-If no rules match, the URL is resolved as-is.</li>
-</ul>
-<p>This interface is intended to be implemented by package resolver components,
-and used by repository administration tools.</p>
-
-### StartEditTransaction {#StartEditTransaction}
-
-<p>Begins a rule edit transaction.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>transaction</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#EditTransaction'>EditTransaction</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### List {#List}
-
-<p>Return an iterator over all rewrite rules.</p>
-<ul>
-<li>request <code>iterator</code> is a request for an iterator.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#RuleIterator'>RuleIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ListStatic {#ListStatic}
-
-<p>Return an iterator over all static (immutable) rewrite rules. These
-rules are handled as lower priority than dynamic rules and cannot be
-modified (although they can be overridden) by <a class='link' href='#EditTransaction'>EditTransaction</a>s.</p>
-<ul>
-<li>request <code>iterator</code> is a request for an iterator.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#RuleIterator'>RuleIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### TestApply {#TestApply}
-
-<p>Rewrite the given <code>url</code> with the current rewrite rule set, returning the
-<code>rewritten</code> url.  If no rules match or a rule matches but performs an
-identity transformation, this API returns <code>url</code> unchanged.</p>
-<p>This API is intended only for reflecting on rule side effects. Using
-this API to pre-apply the rules, then passing the result to
-<a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#PackageResolver.Resolve'>PackageResolver.Resolve</a> would apply the rules twice.</p>
-<ul>
-<li>request <code>url</code> the url to rewrite.</li>
-</ul>
-<ul>
-<li>response <code>rewritten</code> the rewritten url.</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_INVALID_ARGS</code> If <code>url</code> is not a valid <code>fuchsia-pkg://</code>
-URL. See <a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>.</li>
-</ul>
-<p><a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>:
-https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Engine_TestApply_Result'>Engine_TestApply_Result</a></code>
-            </td>
-        </tr></table>
-
 ## EditTransaction {#EditTransaction}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#129)*
-
-
-### ListDynamic {#ListDynamic}
-
-<p>Return an iterator over all dynamic (editable) rewrite rules. The
-iterator will reflect any changes made to the rewrite rules so far in
-this transaction.</p>
-<ul>
-<li>request <code>iterator</code> is a request for an iterator.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#RuleIterator'>RuleIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ResetAll {#ResetAll}
-
-<p>Removes all dynamically configured rewrite rules, leaving only any
-statically configured rules.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 
 ### Add {#Add}
@@ -214,6 +68,152 @@ before this one.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ListDynamic {#ListDynamic}
+
+<p>Return an iterator over all dynamic (editable) rewrite rules. The
+iterator will reflect any changes made to the rewrite rules so far in
+this transaction.</p>
+<ul>
+<li>request <code>iterator</code> is a request for an iterator.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RuleIterator'>RuleIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### ResetAll {#ResetAll}
+
+<p>Removes all dynamically configured rewrite rules, leaving only any
+statically configured rules.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## Engine {#Engine}
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#95)*
+
+<p>Manages fuchsia-pkg:// rewrite rules.</p>
+<p>When a package resolver is asked to resolve a fuchsia-pkg URL, it must first
+iterate through its sequence of rewrite rules (given by <a class='link' href='#List'>List</a>). The
+rewrite engine will rewrite the given URL with the first rule that:</p>
+<ul>
+<li>matches the given URL</li>
+<li>produces a valid URL when applied to the given URL
+If no rules match, the URL is resolved as-is.</li>
+</ul>
+<p>This interface is intended to be implemented by package resolver components,
+and used by repository administration tools.</p>
+
+### List {#List}
+
+<p>Return an iterator over all rewrite rules.</p>
+<ul>
+<li>request <code>iterator</code> is a request for an iterator.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RuleIterator'>RuleIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### ListStatic {#ListStatic}
+
+<p>Return an iterator over all static (immutable) rewrite rules. These
+rules are handled as lower priority than dynamic rules and cannot be
+modified (although they can be overridden) by <a class='link' href='#EditTransaction'>EditTransaction</a>s.</p>
+<ul>
+<li>request <code>iterator</code> is a request for an iterator.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#RuleIterator'>RuleIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### StartEditTransaction {#StartEditTransaction}
+
+<p>Begins a rule edit transaction.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>transaction</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#EditTransaction'>EditTransaction</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### TestApply {#TestApply}
+
+<p>Rewrite the given <code>url</code> with the current rewrite rule set, returning the
+<code>rewritten</code> url.  If no rules match or a rule matches but performs an
+identity transformation, this API returns <code>url</code> unchanged.</p>
+<p>This API is intended only for reflecting on rule side effects. Using
+this API to pre-apply the rules, then passing the result to
+<a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#PackageResolver.Resolve'>PackageResolver.Resolve</a> would apply the rules twice.</p>
+<ul>
+<li>request <code>url</code> the url to rewrite.</li>
+</ul>
+<ul>
+<li>response <code>rewritten</code> the rewritten url.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_INVALID_ARGS</code> If <code>url</code> is not a valid <code>fuchsia-pkg://</code>
+URL. See <a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>.</li>
+</ul>
+<p><a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>:
+https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>url</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Engine_TestApply_Result'>Engine_TestApply_Result</a></code>
             </td>
         </tr></table>
 

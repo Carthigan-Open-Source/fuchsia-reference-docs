@@ -5,6 +5,28 @@
 
 ## **PROTOCOLS**
 
+## CastCredentialsFactoryStoreProvider {#CastCredentialsFactoryStoreProvider}
+*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#26)*
+
+<p>This protocol exposes a method to connect to a directory containing
+Cast-specific factory data: public certificates and keys for
+authentication with Cast servers.</p>
+
+### GetFactoryStore {#GetFactoryStore}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## FactoryStoreProvider {#FactoryStoreProvider}
 *Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#18)*
 
@@ -30,34 +52,14 @@ before being exposed to clients.</p>
 
 
 
-## CastCredentialsFactoryStoreProvider {#CastCredentialsFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#26)*
+## MiscFactoryStoreProvider {#MiscFactoryStoreProvider}
+*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#60)*
 
 <p>This protocol exposes a method to connect to a directory containing
-Cast-specific factory data: public certificates and keys for
-authentication with Cast servers.</p>
-
-### GetFactoryStore {#GetFactoryStore}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dir</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## WidevineFactoryStoreProvider {#WidevineFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#34)*
-
-<p>This protocol exposes a method to connect to a directory containing
-Widevine-specific factory data: public certificates and keys for
-authentication with Widevine systems.</p>
+miscellaneous factory data such as tuning/calibration files, region-specific
+audio files, factory process metadata files, and more. Any raw files not
+covered by other FactoryStoreProviders or methods in fuchsia.hwinfo will
+appear here.</p>
 
 ### GetFactoryStore {#GetFactoryStore}
 
@@ -118,14 +120,12 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 
 
 
-## MiscFactoryStoreProvider {#MiscFactoryStoreProvider}
-*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#60)*
+## WidevineFactoryStoreProvider {#WidevineFactoryStoreProvider}
+*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#34)*
 
 <p>This protocol exposes a method to connect to a directory containing
-miscellaneous factory data such as tuning/calibration files, region-specific
-audio files, factory process metadata files, and more. Any raw files not
-covered by other FactoryStoreProviders or methods in fuchsia.hwinfo will
-appear here.</p>
+Widevine-specific factory data: public certificates and keys for
+authentication with Widevine systems.</p>
 
 ### GetFactoryStore {#GetFactoryStore}
 

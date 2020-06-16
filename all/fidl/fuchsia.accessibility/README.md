@@ -5,6 +5,28 @@
 
 ## **PROTOCOLS**
 
+## ColorTransform {#ColorTransform}
+*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#63)*
+
+<p>Allows a presentation owner to register a handler for color transforms. This API is implemented
+by the Accessibility manager and called by Root Presenter.</p>
+
+### RegisterColorTransformHandler {#RegisterColorTransformHandler}
+
+<p>Registers a handler for changes in the color transform configuration.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handler</code></td>
+            <td>
+                <code><a class='link' href='#ColorTransformHandler'>ColorTransformHandler</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## ColorTransformHandler {#ColorTransformHandler}
 *Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#55)*
 
@@ -30,28 +52,6 @@ to make changes to the screen's color transform.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-## ColorTransform {#ColorTransform}
-*Defined in [fuchsia.accessibility/color_transform.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/color_transform.fidl#63)*
-
-<p>Allows a presentation owner to register a handler for color transforms. This API is implemented
-by the Accessibility manager and called by Root Presenter.</p>
-
-### RegisterColorTransformHandler {#RegisterColorTransformHandler}
-
-<p>Registers a handler for changes in the color transform configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>handler</code></td>
-            <td>
-                <code><a class='link' href='#ColorTransformHandler'>ColorTransformHandler</a></code>
-            </td>
-        </tr></table>
-
-
 
 ## MagnificationHandler {#MagnificationHandler}
 *Defined in [fuchsia.accessibility/magnifier.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility/magnifier.fidl#9)*

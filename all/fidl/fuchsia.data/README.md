@@ -88,8 +88,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_VALUE_ITEMS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#8">MAX_NUM_VALUE_ITEMS</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#10">MAX_KEY_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>
@@ -104,8 +104,8 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_KEY_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#10">MAX_KEY_LENGTH</a></td>
+    <tr id="MAX_NUM_VALUE_ITEMS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.data/data.fidl#8">MAX_NUM_VALUE_ITEMS</a></td>
             <td>
                     <code>1024</code>
                 </td>

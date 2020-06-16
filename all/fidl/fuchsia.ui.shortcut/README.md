@@ -5,6 +5,35 @@
 
 ## **PROTOCOLS**
 
+## Listener {#Listener}
+*Defined in [fuchsia.ui.shortcut/registry.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.shortcut/registry.fidl#69)*
+
+<p>Client should implement this protocol to get notified of shortcut activation.</p>
+
+### OnShortcut {#OnShortcut}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ## Manager {#Manager}
 *Defined in [fuchsia.ui.shortcut/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.shortcut/manager.fidl#15)*
 
@@ -46,27 +75,6 @@ Returns true if shortcut was matched and client handled it, false otherwise.</p>
 <p>Components may request this service from their namespace to
 use shortcuts.</p>
 
-### SetView {#SetView}
-
-<p>Set shortcut activation listener.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>view_ref</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
-            </td>
-        </tr><tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#Listener'>Listener</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### RegisterShortcut {#RegisterShortcut}
 
 <p>Register new shortcut activation listener.</p>
@@ -87,34 +95,26 @@ use shortcuts.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## Listener {#Listener}
-*Defined in [fuchsia.ui.shortcut/registry.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.shortcut/registry.fidl#69)*
+### SetView {#SetView}
 
-<p>Client should implement this protocol to get notified of shortcut activation.</p>
-
-### OnShortcut {#OnShortcut}
-
+<p>Set shortcut activation listener.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>view_ref</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+        </tr><tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#Listener'>Listener</a></code>
             </td>
         </tr></table>
 
 
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>handled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
 
 
 

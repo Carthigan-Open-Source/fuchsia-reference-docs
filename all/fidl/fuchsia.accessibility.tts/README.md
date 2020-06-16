@@ -13,6 +13,21 @@ Assistive technology use an Engine to start producing speech output and
 set configuration parameters that control the speech.
 TODO(MI4-2452): Implement pause, stop and resume.</p>
 
+### Cancel {#Cancel}
+
+<p>Cancels current speech and also empties the queue.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Enqueue {#Enqueue}
 
 <p>Enqueues  an utterance to be spoken. Speech is not started until Speak
@@ -60,55 +75,6 @@ are all finished playing.</p>
             </td>
         </tr></table>
 
-### Cancel {#Cancel}
-
-<p>Cancels current speech and also empties the queue.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-## TtsManager {#TtsManager}
-*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl#12)*
-
-<p>An interface to manage TTS for assistive technology.</p>
-<p>The TTS Manager offers assistive technology a way to open a TTS engine to
-start producing speech output.</p>
-
-### OpenEngine {#OpenEngine}
-
-<p>A speaker is an assistive technology that wants to produce speech
-output. Only one speaker is allowed to have an open connection to the
-engine at a time. If already in use, BUSY error is returned.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>engine_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Engine'>Engine</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TtsManager_OpenEngine_Result'>TtsManager_OpenEngine_Result</a></code>
-            </td>
-        </tr></table>
-
 ## EngineRegistry {#EngineRegistry}
 *Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#9)*
 
@@ -145,9 +111,52 @@ already registered.</p>
             </td>
         </tr></table>
 
+## TtsManager {#TtsManager}
+*Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl#12)*
+
+<p>An interface to manage TTS for assistive technology.</p>
+<p>The TTS Manager offers assistive technology a way to open a TTS engine to
+start producing speech output.</p>
+
+### OpenEngine {#OpenEngine}
+
+<p>A speaker is an assistive technology that wants to produce speech
+output. Only one speaker is allowed to have an open connection to the
+engine at a time. If already in use, BUSY error is returned.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>engine_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Engine'>Engine</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TtsManager_OpenEngine_Result'>TtsManager_OpenEngine_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
+
+### EngineRegistry_RegisterEngine_Response {#EngineRegistry_RegisterEngine_Response}
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
 
 ### Engine_Enqueue_Response {#Engine_Enqueue_Response}
 *Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#46)*
@@ -169,15 +178,6 @@ already registered.</p>
 
 ### TtsManager_OpenEngine_Response {#TtsManager_OpenEngine_Response}
 *Defined in [fuchsia.accessibility.tts/tts_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_manager.fidl#16)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### EngineRegistry_RegisterEngine_Response {#EngineRegistry_RegisterEngine_Response}
-*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#17)*
 
 
 
@@ -224,27 +224,6 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### VoiceParameters {#VoiceParameters}
-
-
-*Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#23)*
-
-<p>Parameters of a voice.
-TODO(MI4-2453): Add extra voice parameters such as speech rate and  pitch.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>language</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a></code>
-            </td>
-            <td><p>The current selected language.</p>
-</td>
-        </tr></table>
-
 ### Utterance {#Utterance}
 
 
@@ -275,9 +254,49 @@ splitting when necessary into several utterances.</p>
 </td>
         </tr></table>
 
+### VoiceParameters {#VoiceParameters}
+
+
+*Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#23)*
+
+<p>Parameters of a voice.
+TODO(MI4-2453): Add extra voice parameters such as speech rate and  pitch.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>language</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#LocaleId'>LocaleId</a></code>
+            </td>
+            <td><p>The current selected language.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
+
+### EngineRegistry_RegisterEngine_Result {#EngineRegistry_RegisterEngine_Result}
+*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#17)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#EngineRegistry_RegisterEngine_Response'>EngineRegistry_RegisterEngine_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Engine_Enqueue_Result {#Engine_Enqueue_Result}
 *Defined in [fuchsia.accessibility.tts/tts.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts.fidl#46)*
@@ -326,25 +345,6 @@ splitting when necessary into several utterances.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TtsManager_OpenEngine_Response'>TtsManager_OpenEngine_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### EngineRegistry_RegisterEngine_Result {#EngineRegistry_RegisterEngine_Result}
-*Defined in [fuchsia.accessibility.tts/tts_registration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.tts/tts_registration.fidl#17)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#EngineRegistry_RegisterEngine_Response'>EngineRegistry_RegisterEngine_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

@@ -9,77 +9,6 @@
 *Defined in [fuchsia.camera2/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/manager.fidl#11)*
 
 
-### OnDeviceAvailable {#OnDeviceAvailable}
-
-<p>Notifies the client when a camera becomes available.  A number of these events will
-be sent when a client first connects to this protocol.
-<code>device_id</code> is used to identify the camera.  The device_id should not change throughout
-the lifetime of the camera.
-<code>last_known_camera</code> is set to true when the Camera Manager has notified the client
-of all the devices it currently knows about.
-<code>description</code> describes the properties of the camera.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr><tr>
-            <td><code>description</code></td>
-            <td>
-                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
-            </td>
-        </tr><tr>
-            <td><code>last_known_camera</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### OnDeviceUnavailable {#OnDeviceUnavailable}
-
-<p>Notifies the client when a camera becomes unavailable.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-### OnDeviceMuteChanged {#OnDeviceMuteChanged}
-
-<p>Notifies the client when a camera becomes muted or unmuted.
-<code>device_id</code> refers to the device_id from the description of a previous OnDeviceAvailable
-call.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr><tr>
-            <td><code>currently_muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
 ### AcknowledgeDeviceEvent {#AcknowledgeDeviceEvent}
 
 <p>AcknowledgeDeviceEvent must be called after any of the above events before more
@@ -146,6 +75,77 @@ The connection is considered to be successful once a response has been given, un
             </td>
         </tr></table>
 
+### OnDeviceAvailable {#OnDeviceAvailable}
+
+<p>Notifies the client when a camera becomes available.  A number of these events will
+be sent when a client first connects to this protocol.
+<code>device_id</code> is used to identify the camera.  The device_id should not change throughout
+the lifetime of the camera.
+<code>last_known_camera</code> is set to true when the Camera Manager has notified the client
+of all the devices it currently knows about.
+<code>description</code> describes the properties of the camera.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>description</code></td>
+            <td>
+                <code><a class='link' href='#DeviceInfo'>DeviceInfo</a></code>
+            </td>
+        </tr><tr>
+            <td><code>last_known_camera</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### OnDeviceMuteChanged {#OnDeviceMuteChanged}
+
+<p>Notifies the client when a camera becomes muted or unmuted.
+<code>device_id</code> refers to the device_id from the description of a previous OnDeviceAvailable
+call.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr><tr>
+            <td><code>currently_muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### OnDeviceUnavailable {#OnDeviceUnavailable}
+
+<p>Notifies the client when a camera becomes unavailable.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
 ## MuteControl {#MuteControl}
 *Defined in [fuchsia.camera2/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/manager.fidl#54)*
 
@@ -207,21 +207,9 @@ will not produce frames until the camera is unmuted.
 *Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#74)*
 
 
-### Start {#Start}
+### AcknowledgeFrameError {#AcknowledgeFrameError}
 
-<p>Control Operations
-Starts the streaming of frames.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Stop {#Stop}
-
-<p>Stops the streaming of frames.</p>
+<p>Provides flow control for receiving frame errors. See OnFrameAvailable comment.</p>
 
 #### Request
 <table>
@@ -230,21 +218,25 @@ Starts the streaming of frames.</p>
 
 
 
-### ReleaseFrame {#ReleaseFrame}
+### GetImageFormats {#GetImageFormats}
 
-<p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
+<p>Get the image formats that this stream supports.</p>
 
 #### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>buffer_id</code></td>
+            <td><code>image_formats</code></td>
             <td>
-                <code>uint32</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;[256]</code>
             </td>
         </tr></table>
-
-
 
 ### OnFrameAvailable {#OnFrameAvailable}
 
@@ -267,16 +259,48 @@ another OnFrameAvailable will be called with an error frame.</p>
             </td>
         </tr></table>
 
-### AcknowledgeFrameError {#AcknowledgeFrameError}
+### ReleaseFrame {#ReleaseFrame}
 
-<p>Provides flow control for receiving frame errors. See OnFrameAvailable comment.</p>
+<p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
 
 
+
+### SetImageFormat {#SetImageFormat}
+
+<p>Change the image format of the stream. This is called when clients want
+to dynamically change the resolution of the stream while the streaming is
+is going on.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_format_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### SetRegionOfInterest {#SetRegionOfInterest}
 
@@ -323,36 +347,10 @@ return an error.</p>
             </td>
         </tr></table>
 
-### SetImageFormat {#SetImageFormat}
+### Start {#Start}
 
-<p>Change the image format of the stream. This is called when clients want
-to dynamically change the resolution of the stream while the streaming is
-is going on.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_format_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetImageFormats {#GetImageFormats}
-
-<p>Get the image formats that this stream supports.</p>
+<p>Control Operations
+Starts the streaming of frames.</p>
 
 #### Request
 <table>
@@ -360,15 +358,17 @@ is going on.</p>
     </table>
 
 
-#### Response
+
+### Stop {#Stop}
+
+<p>Stops the streaming of frames.</p>
+
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_formats</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#ImageFormat_2'>ImageFormat_2</a>&gt;[256]</code>
-            </td>
-        </tr></table>
+    </table>
+
+
 
 
 
@@ -485,37 +485,6 @@ notification.</p>
 
 ## **TABLES**
 
-### StreamConstraints {#StreamConstraints}
-
-
-*Defined in [fuchsia.camera2/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/manager.fidl#66)*
-
-<p>These constraints are given to the Camera Manager when requesting a stream.  The
-Camera Manager will use these constraints to match an appropriate stream.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#StreamProperties'>StreamProperties</a></code>
-            </td>
-            <td><p>A table that describes the properties of the stream. Any properties specified will
-be considered requirements for matching streams.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>format_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>If specified, the stream will be created using this index for the initial format index.
-If unspecified, the first stream format will be used.</p>
-</td>
-        </tr></table>
-
 ### DeviceInfo {#DeviceInfo}
 
 
@@ -589,6 +558,37 @@ If unspecified, the first stream format will be used.</p>
             </td>
             <td><p>|image_format_index| references the index into the vector of available
 formats supported by the stream.</p>
+</td>
+        </tr></table>
+
+### StreamConstraints {#StreamConstraints}
+
+
+*Defined in [fuchsia.camera2/manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/manager.fidl#66)*
+
+<p>These constraints are given to the Camera Manager when requesting a stream.  The
+Camera Manager will use these constraints to match an appropriate stream.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#StreamProperties'>StreamProperties</a></code>
+            </td>
+            <td><p>A table that describes the properties of the stream. Any properties specified will
+be considered requirements for matching streams.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>format_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>If specified, the stream will be created using this index for the initial format index.
+If unspecified, the first stream format will be used.</p>
 </td>
         </tr></table>
 

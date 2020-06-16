@@ -42,245 +42,6 @@
 
 ## **STRUCTS**
 
-### this_is_a_struct {#this_is_a_struct}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### protocols_and_requests {#protocols_and_requests}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#26)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>nonnullable_protocol</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_protocol</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nonnullable_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### primitive_types {#primitive_types}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#33)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>b</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i8</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i16</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i32</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>i64</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u8</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u16</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u32</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>u64</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>f32</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>f64</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### default_values {#default_values}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#47)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>b1</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>true</td>
-        </tr><tr>
-            <td><code>b2</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>false</td>
-        </tr><tr>
-            <td><code>i8</code></td>
-            <td>
-                <code>int8</code>
-            </td>
-            <td></td>
-            <td>-23</td>
-        </tr><tr>
-            <td><code>i16</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-            <td></td>
-            <td>34</td>
-        </tr><tr>
-            <td><code>i32</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>-34595</td>
-        </tr><tr>
-            <td><code>i64</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>3948038</td>
-        </tr><tr>
-            <td><code>u8</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>u16</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>348</td>
-        </tr><tr>
-            <td><code>u32</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>9038</td>
-        </tr><tr>
-            <td><code>u64</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>19835</td>
-        </tr><tr>
-            <td><code>f32</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-            <td>1.3</td>
-        </tr><tr>
-            <td><code>f64</code></td>
-            <td>
-                <code>float64</code>
-            </td>
-            <td></td>
-            <td>5.4e-06</td>
-        </tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>hello</td>
-        </tr>
-</table>
-
 ### arrays {#arrays}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#65)*
 
@@ -536,6 +297,663 @@
             <td><code>handle_2</code></td>
             <td>
                 <code>[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### default_values {#default_values}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#47)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b1</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>true</td>
+        </tr><tr>
+            <td><code>b2</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>false</td>
+        </tr><tr>
+            <td><code>i8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>-23</td>
+        </tr><tr>
+            <td><code>i16</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>34</td>
+        </tr><tr>
+            <td><code>i32</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>-34595</td>
+        </tr><tr>
+            <td><code>i64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>3948038</td>
+        </tr><tr>
+            <td><code>u8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>u16</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>348</td>
+        </tr><tr>
+            <td><code>u32</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>9038</td>
+        </tr><tr>
+            <td><code>u64</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>19835</td>
+        </tr><tr>
+            <td><code>f32</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>1.3</td>
+        </tr><tr>
+            <td><code>f64</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>5.4e-06</td>
+        </tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>hello</td>
+        </tr>
+</table>
+
+### handles {#handles}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#241)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>handle_handle</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>process_handle</code></td>
+            <td>
+                <code>handle&lt;process&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>thread_handle</code></td>
+            <td>
+                <code>handle&lt;thread&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vmo_handle</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel_handle</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>event_handle</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>port_handle</code></td>
+            <td>
+                <code>handle&lt;port&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>interrupt_handle</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>debuglog_handle</code></td>
+            <td>
+                <code>handle&lt;debuglog&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>socket_handle</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>resource_handle</code></td>
+            <td>
+                <code>handle&lt;resource&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>eventpair_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>job_handle</code></td>
+            <td>
+                <code>handle&lt;job&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>vmar_handle</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>fifo_handle</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>guest_handle</code></td>
+            <td>
+                <code>handle&lt;guest&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>timer_handle</code></td>
+            <td>
+                <code>handle&lt;timer&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bti_handle</code></td>
+            <td>
+                <code>handle&lt;bti&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>profile_handle</code></td>
+            <td>
+                <code>handle&lt;profile&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_handle_handle</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_process_handle</code></td>
+            <td>
+                <code>handle&lt;process&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_thread_handle</code></td>
+            <td>
+                <code>handle&lt;thread&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_vmo_handle</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_channel_handle</code></td>
+            <td>
+                <code>handle&lt;channel&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_event_handle</code></td>
+            <td>
+                <code>handle&lt;event&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_port_handle</code></td>
+            <td>
+                <code>handle&lt;port&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_interrupt_handle</code></td>
+            <td>
+                <code>handle&lt;interrupt&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_debuglog_handle</code></td>
+            <td>
+                <code>handle&lt;debuglog&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_socket_handle</code></td>
+            <td>
+                <code>handle&lt;socket&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_resource_handle</code></td>
+            <td>
+                <code>handle&lt;resource&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_eventpair_handle</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_job_handle</code></td>
+            <td>
+                <code>handle&lt;job&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_vmar_handle</code></td>
+            <td>
+                <code>handle&lt;vmar&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_fifo_handle</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_guest_handle</code></td>
+            <td>
+                <code>handle&lt;guest&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_timer_handle</code></td>
+            <td>
+                <code>handle&lt;timer&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_bti_handle</code></td>
+            <td>
+                <code>handle&lt;bti&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_profile_handle</code></td>
+            <td>
+                <code>handle&lt;profile&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### primitive_types {#primitive_types}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i8</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i16</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i32</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>i64</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u8</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u16</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u32</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>u64</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>f32</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>f64</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### protocols {#protocols}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#367)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>i</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_i</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### protocols_and_requests {#protocols_and_requests}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>nonnullable_protocol</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_protocol</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nonnullable_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### requests {#requests}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#372)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>r</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_r</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### strings {#strings}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#285)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_s</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size_0_s</code></td>
+            <td>
+                <code>string[4]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size_1_s</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_size_0_s</code></td>
+            <td>
+                <code>string[4]?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_size_1_s</code></td>
+            <td>
+                <code>string[32]?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### structs {#structs}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#352)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_s</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### this_is_a_struct {#this_is_a_struct}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### unions {#unions}
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#357)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nullable_u</code></td>
+            <td>
+                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1391,378 +1809,6 @@
         </tr>
 </table>
 
-### handles {#handles}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#241)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>handle_handle</code></td>
-            <td>
-                <code>handle&lt;handle&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>process_handle</code></td>
-            <td>
-                <code>handle&lt;process&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>thread_handle</code></td>
-            <td>
-                <code>handle&lt;thread&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vmo_handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channel_handle</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>event_handle</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>port_handle</code></td>
-            <td>
-                <code>handle&lt;port&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>interrupt_handle</code></td>
-            <td>
-                <code>handle&lt;interrupt&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>debuglog_handle</code></td>
-            <td>
-                <code>handle&lt;debuglog&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>socket_handle</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>resource_handle</code></td>
-            <td>
-                <code>handle&lt;resource&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>eventpair_handle</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>job_handle</code></td>
-            <td>
-                <code>handle&lt;job&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>vmar_handle</code></td>
-            <td>
-                <code>handle&lt;vmar&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>fifo_handle</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>guest_handle</code></td>
-            <td>
-                <code>handle&lt;guest&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>timer_handle</code></td>
-            <td>
-                <code>handle&lt;timer&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bti_handle</code></td>
-            <td>
-                <code>handle&lt;bti&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>profile_handle</code></td>
-            <td>
-                <code>handle&lt;profile&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_handle_handle</code></td>
-            <td>
-                <code>handle&lt;handle&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_process_handle</code></td>
-            <td>
-                <code>handle&lt;process&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_thread_handle</code></td>
-            <td>
-                <code>handle&lt;thread&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_vmo_handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_channel_handle</code></td>
-            <td>
-                <code>handle&lt;channel&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_event_handle</code></td>
-            <td>
-                <code>handle&lt;event&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_port_handle</code></td>
-            <td>
-                <code>handle&lt;port&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_interrupt_handle</code></td>
-            <td>
-                <code>handle&lt;interrupt&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_debuglog_handle</code></td>
-            <td>
-                <code>handle&lt;debuglog&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_socket_handle</code></td>
-            <td>
-                <code>handle&lt;socket&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_resource_handle</code></td>
-            <td>
-                <code>handle&lt;resource&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_eventpair_handle</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_job_handle</code></td>
-            <td>
-                <code>handle&lt;job&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_vmar_handle</code></td>
-            <td>
-                <code>handle&lt;vmar&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_fifo_handle</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_guest_handle</code></td>
-            <td>
-                <code>handle&lt;guest&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_timer_handle</code></td>
-            <td>
-                <code>handle&lt;timer&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_bti_handle</code></td>
-            <td>
-                <code>handle&lt;bti&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_profile_handle</code></td>
-            <td>
-                <code>handle&lt;profile&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### strings {#strings}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#285)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_s</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size_0_s</code></td>
-            <td>
-                <code>string[4]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>size_1_s</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_size_0_s</code></td>
-            <td>
-                <code>string[4]?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_size_1_s</code></td>
-            <td>
-                <code>string[32]?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### structs {#structs}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#352)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_s</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_struct'>this_is_a_struct</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### unions {#unions}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#357)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_u</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_union'>this_is_a_union</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### xunions {#xunions}
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#362)*
 
@@ -1786,52 +1832,6 @@
         </tr>
 </table>
 
-### protocols {#protocols}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#367)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>i</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_i</code></td>
-            <td>
-                <code><a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### requests {#requests}
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#372)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>r</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nullable_r</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#this_is_a_protocol'>this_is_a_protocol</a>&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
@@ -1840,20 +1840,6 @@
 Type: <code>uint32</code>
 
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#294)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>x</code></td>
-            <td><code>23</code></td>
-            <td></td>
-        </tr></table>
-
-### i8_enum {#i8_enum}
-Type: <code>int8</code>
-
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#298)*
 
 
 
@@ -1906,10 +1892,10 @@ Type: <code>int64</code>
             <td></td>
         </tr></table>
 
-### u8_enum {#u8_enum}
-Type: <code>uint8</code>
+### i8_enum {#i8_enum}
+Type: <code>int8</code>
 
-*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#314)*
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#298)*
 
 
 
@@ -1952,6 +1938,20 @@ Type: <code>uint32</code>
 Type: <code>uint64</code>
 
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#326)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>x</code></td>
+            <td><code>23</code></td>
+            <td></td>
+        </tr></table>
+
+### u8_enum {#u8_enum}
+Type: <code>uint8</code>
+
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#314)*
 
 
 
@@ -2015,17 +2015,6 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### u8_bits {#u8_bits}
-Type: <code>uint8</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>x</td>
-            <td>1</td>
-            <td></td>
-        </tr></table>
-
 ### u16_bits {#u16_bits}
 Type: <code>uint16</code>
 
@@ -2067,6 +2056,17 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
+### u8_bits {#u8_bits}
+Type: <code>uint8</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>x</td>
+            <td>1</td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -2080,16 +2080,16 @@ Type: <code>uint64</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="vectors_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#106">vectors_size</a></td>
+    <tr id="strings_size">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#283">strings_size</a></td>
             <td>
                     <code>32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="strings_size">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#283">strings_size</a></td>
+    <tr id="vectors_size">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#106">vectors_size</a></td>
             <td>
                     <code>32</code>
                 </td>

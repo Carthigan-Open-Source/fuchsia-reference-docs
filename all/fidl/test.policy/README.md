@@ -5,6 +5,25 @@
 
 ## **PROTOCOLS**
 
+## ExitController {#ExitController}
+*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl#8)*
+
+
+### Exit {#Exit}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>code</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+
 ## ProtectedOperations {#ProtectedOperations}
 *Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#10)*
 
@@ -32,25 +51,6 @@
                 <code><a class='link' href='#ProtectedOperations_AmbientReplaceAsExecutable_Result'>ProtectedOperations_AmbientReplaceAsExecutable_Result</a></code>
             </td>
         </tr></table>
-
-## ExitController {#ExitController}
-*Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl#8)*
-
-
-### Exit {#Exit}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>code</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr></table>
-
-
 
 
 

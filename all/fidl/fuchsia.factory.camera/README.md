@@ -12,6 +12,36 @@
 procedures. The devices are exposed as servers; this is meant to receive calls from
 and send data back to a SL4F Facade.</p>
 
+### CaptureImage {#CaptureImage}
+
+<p>Instructs the device to save a frame from the stream, and send it back to the
+host.</p>
+<ul>
+<li>response <code>image_data</code> A blob of bytes representing the captured image.</li>
+<li>response <code>image_info</code> A struct outlining the image's properties, e.g.
+width/height, pixel format, etc.</li>
+</ul>
+<ul>
+<li>error A value indicating the type of failure, if any. This may occur if there
+is no camera or it is not streaming.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#CameraFactory_CaptureImage_Result'>CameraFactory_CaptureImage_Result</a></code>
+            </td>
+        </tr></table>
+
 ### DetectCamera {#DetectCamera}
 
 <p>Checks whether the device under test has a camera and provides information about
@@ -41,28 +71,6 @@ camera.</li>
                 <code><a class='link' href='#CameraFactory_DetectCamera_Result'>CameraFactory_DetectCamera_Result</a></code>
             </td>
         </tr></table>
-
-### Start {#Start}
-
-<p>Initializes the camera sensor (and associated MIPI) and connects to a stream.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Stop {#Stop}
-
-<p>Stops the camera sensor (and associated MIPI) stream.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
 
 ### SetConfig {#SetConfig}
 
@@ -117,19 +125,9 @@ is no camera or it is not streaming.</li>
             </td>
         </tr></table>
 
-### CaptureImage {#CaptureImage}
+### Start {#Start}
 
-<p>Instructs the device to save a frame from the stream, and send it back to the
-host.</p>
-<ul>
-<li>response <code>image_data</code> A blob of bytes representing the captured image.</li>
-<li>response <code>image_info</code> A struct outlining the image's properties, e.g.
-width/height, pixel format, etc.</li>
-</ul>
-<ul>
-<li>error A value indicating the type of failure, if any. This may occur if there
-is no camera or it is not streaming.</li>
-</ul>
+<p>Initializes the camera sensor (and associated MIPI) and connects to a stream.</p>
 
 #### Request
 <table>
@@ -137,15 +135,17 @@ is no camera or it is not streaming.</li>
     </table>
 
 
-#### Response
+
+### Stop {#Stop}
+
+<p>Stops the camera sensor (and associated MIPI) stream.</p>
+
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_CaptureImage_Result'>CameraFactory_CaptureImage_Result</a></code>
-            </td>
-        </tr></table>
+    </table>
+
+
 
 ### WriteCalibrationData {#WriteCalibrationData}
 
@@ -188,6 +188,29 @@ is no camera or it is not streaming.</li>
 
 ## **STRUCTS**
 
+### CameraFactory_CaptureImage_Response {#CameraFactory_CaptureImage_Response}
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>image_data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>image_info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CameraFactory_DetectCamera_Response {#CameraFactory_DetectCamera_Response}
 *Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#37)*
 
@@ -218,29 +241,6 @@ is no camera or it is not streaming.</li>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### CameraFactory_CaptureImage_Response {#CameraFactory_CaptureImage_Response}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>image_data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>image_info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### CameraFactory_WriteCalibrationData_Response {#CameraFactory_WriteCalibrationData_Response}
@@ -283,6 +283,25 @@ reached.</p>
 
 ## **UNIONS**
 
+### CameraFactory_CaptureImage_Result {#CameraFactory_CaptureImage_Result}
+*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CameraFactory_CaptureImage_Response'>CameraFactory_CaptureImage_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CameraFactoryError'>CameraFactoryError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### CameraFactory_DetectCamera_Result {#CameraFactory_DetectCamera_Result}
 *Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#37)*
 
@@ -311,25 +330,6 @@ reached.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#CameraFactory_SetConfig_Response'>CameraFactory_SetConfig_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactoryError'>CameraFactoryError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### CameraFactory_CaptureImage_Result {#CameraFactory_CaptureImage_Result}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_CaptureImage_Response'>CameraFactory_CaptureImage_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

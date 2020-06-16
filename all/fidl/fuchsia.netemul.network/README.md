@@ -5,14 +5,35 @@
 
 ## **PROTOCOLS**
 
-## NetworkManager {#NetworkManager}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#47)*
+## DeviceProxy {#DeviceProxy}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#118)*
 
-<p>Manages virtual networks.</p>
+<p>Simple interface to serve devices over fidl.</p>
 
-### ListNetworks {#ListNetworks}
+### ServeDevice {#ServeDevice}
 
-<p>Lists emulated networks by name.</p>
+<p>Fulfills the device request.
+The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## Endpoint {#Endpoint}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#136)*
+
+<p>Virtual ethernet endpoint.</p>
+
+### GetConfig {#GetConfig}
+
 
 #### Request
 <table>
@@ -24,52 +45,44 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>nets</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-### CreateNetwork {#CreateNetwork}
-
-<p>Creates a new network with given name and config.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
             <td><code>config</code></td>
             <td>
-                <code><a class='link' href='#NetworkConfig'>NetworkConfig</a></code>
+                <code><a class='link' href='#EndpointConfig'>EndpointConfig</a></code>
             </td>
         </tr></table>
+
+### GetDevice {#GetDevice}
+
+<p>Opens a channel with the underlying device protocol.
+The resulting <code>DeviceConnection</code> variant is defined by this <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>device</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>net</code></td>
-            <td>
-                <code><a class='link' href='#Network'>Network</a>?</code>
+                <code><a class='link' href='#DeviceConnection'>DeviceConnection</a></code>
             </td>
         </tr></table>
 
-### GetNetwork {#GetNetwork}
+### GetName {#GetName}
 
-<p>Gets a handle to a network.</p>
+<p>Gets endpoint name.</p>
 
 #### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -79,41 +92,46 @@
             </td>
         </tr></table>
 
+### GetProxy {#GetProxy}
+
+<p>Gets a proxy to open requests with zircon ethernet device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>proxy</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#DeviceProxy'>DeviceProxy</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### SetLinkUp {#SetLinkUp}
+
+<p>Sends link up or down signal</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>up</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>net</code></td>
-            <td>
-                <code><a class='link' href='#Network'>Network</a>?</code>
-            </td>
-        </tr></table>
+    </table>
 
 ## EndpointManager {#EndpointManager}
 *Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#77)*
 
 <p>Manages virtual endpoints.</p>
-
-### ListEndpoints {#ListEndpoints}
-
-<p>Lists endpoints by name.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>endp</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
 
 ### CreateEndpoint {#CreateEndpoint}
 
@@ -175,14 +193,64 @@
             </td>
         </tr></table>
 
+### ListEndpoints {#ListEndpoints}
+
+<p>Lists endpoints by name.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>endp</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
 ## FakeEndpoint {#FakeEndpoint}
 *Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#87)*
 
 <p>Fake endpoint can be added to a network to snoop or inject packets.</p>
 
+### Read {#Read}
+
+<p>Reads a single frame from the network.</p>
+<p>Blocks until new data is available to be read. FakeEndpoint will keep a limited amount of
+frames to be read, dropping the oldest ones if the data is not fetched fast enough. The
+number of dropped frames since the last call to <code>Read</code> is returned in <code>dropped_frames</code>.</p>
+<p>Issuing a second <code>Read</code> request when the first one is still pending will cause the channel
+to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>dropped_frames</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
 ### Write {#Write}
 
-<p>Write Data packet to network.</p>
+<p>Writes a frame to the network.</p>
 
 #### Request
 <table>
@@ -195,27 +263,56 @@
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
-### OnData {#OnData}
+## Network {#Network}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#102)*
 
-<p>Called when network receives a data packet.</p>
+<p>Virtual network.</p>
 
+### AttachEndpoint {#AttachEndpoint}
+
+<p>Attaches endpoint with given name to network.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>data</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
-## Network {#Network}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#95)*
+### CreateFakeEndpoint {#CreateFakeEndpoint}
 
-<p>Virtual network.</p>
+<p>Injects a fake endpoint.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ep</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#FakeEndpoint'>FakeEndpoint</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### GetConfig {#GetConfig}
 
@@ -257,56 +354,6 @@
             </td>
         </tr></table>
 
-### SetConfig {#SetConfig}
-
-<p>Updates network configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#NetworkConfig'>NetworkConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### AttachEndpoint {#AttachEndpoint}
-
-<p>Attaches endpoint with given name to network.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### RemoveEndpoint {#RemoveEndpoint}
 
 <p>Removes endpoint with given name from network.</p>
@@ -332,99 +379,17 @@
             </td>
         </tr></table>
 
-### CreateFakeEndpoint {#CreateFakeEndpoint}
+### SetConfig {#SetConfig}
 
-<p>Injects a fake endpoint.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ep</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#FakeEndpoint'>FakeEndpoint</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## DeviceProxy {#DeviceProxy}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#111)*
-
-<p>Simple interface to serve devices over fidl.</p>
-
-### ServeDevice {#ServeDevice}
-
-<p>Fulfills the device request.
-The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
+<p>Updates network configuration.</p>
 
 #### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## Endpoint {#Endpoint}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#129)*
-
-<p>Virtual ethernet endpoint.</p>
-
-### GetConfig {#GetConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>config</code></td>
             <td>
-                <code><a class='link' href='#EndpointConfig'>EndpointConfig</a></code>
-            </td>
-        </tr></table>
-
-### GetName {#GetName}
-
-<p>Gets endpoint name.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-### SetLinkUp {#SetLinkUp}
-
-<p>Sends link up or down signal</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>up</code></td>
-            <td>
-                <code>bool</code>
+                <code><a class='link' href='#NetworkConfig'>NetworkConfig</a></code>
             </td>
         </tr></table>
 
@@ -432,70 +397,17 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### GetDevice {#GetDevice}
-
-<p>Opens a channel with the underlying device protocol.
-The resulting <code>DeviceConnection</code> variant is defined by this <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>device</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#DeviceConnection'>DeviceConnection</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
-
-### GetProxy {#GetProxy}
-
-<p>Gets a proxy to open requests with zircon ethernet device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>proxy</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#DeviceProxy'>DeviceProxy</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-## SetupHandle {#SetupHandle}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#166)*
-
-<p>Handle returned when using NetworkContext.Setup for quick network configuration.
-Networks and endpoints created by Setup are tied to the lifecycle of the SetupHandle's channel.</p>
 
 ## NetworkContext {#NetworkContext}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#171)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#178)*
 
 <p>Main entry point to manage virtual networks and endpoints.</p>
-
-### GetNetworkManager {#GetNetworkManager}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>net_manager</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#NetworkManager'>NetworkManager</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 ### GetEndpointManager {#GetEndpointManager}
 
@@ -507,6 +419,21 @@ Networks and endpoints created by Setup are tied to the lifecycle of the SetupHa
             <td><code>endp_manager</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#EndpointManager'>EndpointManager</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### GetNetworkManager {#GetNetworkManager}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>net_manager</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#NetworkManager'>NetworkManager</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -545,62 +472,100 @@ the created networks and endpoints.</p>
             </td>
         </tr></table>
 
+## NetworkManager {#NetworkManager}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#47)*
+
+<p>Manages virtual networks.</p>
+
+### CreateNetwork {#CreateNetwork}
+
+<p>Creates a new network with given name and config.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#NetworkConfig'>NetworkConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>net</code></td>
+            <td>
+                <code><a class='link' href='#Network'>Network</a>?</code>
+            </td>
+        </tr></table>
+
+### GetNetwork {#GetNetwork}
+
+<p>Gets a handle to a network.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>net</code></td>
+            <td>
+                <code><a class='link' href='#Network'>Network</a>?</code>
+            </td>
+        </tr></table>
+
+### ListNetworks {#ListNetworks}
+
+<p>Lists emulated networks by name.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>nets</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
+## SetupHandle {#SetupHandle}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#173)*
+
+<p>Handle returned when using NetworkContext.Setup for quick network configuration.
+Networks and endpoints created by Setup are tied to the lifecycle of the SetupHandle's channel.</p>
+
 
 
 ## **STRUCTS**
-
-### LatencyConfig {#LatencyConfig}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#13)*
-
-<p>Provides emulated latency configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>average</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Average latency, in ms.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>std_dev</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Latency standard deviation, in ms.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ReorderConfig {#ReorderConfig}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#28)*
-
-<p>Provides emulated packet reordering configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>store_buff</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Size of buffer, in packets, to store and forward with randomized order.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>tick</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Tick/deadline in ms to empty buffer, regardless of full state.
-0 will cause buffer to flush only when full (dangerous).</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### EndpointConfig {#EndpointConfig}
 *Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#66)*
@@ -637,8 +602,69 @@ using endpoint name as seed.</p>
         </tr>
 </table>
 
+### EndpointSetup {#EndpointSetup}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#161)*
+
+<p>Convenience struct for creating endpoints along with network setup.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Endpoint name, must be unique in network context.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#EndpointConfig'>EndpointConfig</a>?</code>
+            </td>
+            <td><p>Optional endpoint config, if not provided defaults will be used.
+Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>link_up</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Start endpoint with link status up.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LatencyConfig {#LatencyConfig}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#13)*
+
+<p>Provides emulated latency configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>average</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Average latency, in ms.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>std_dev</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Latency standard deviation, in ms.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### NetworkSetup {#NetworkSetup}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#144)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#151)*
 
 <p>Convenience struct for creating entire network setups.</p>
 
@@ -671,36 +697,28 @@ using endpoint name as seed.</p>
         </tr>
 </table>
 
-### EndpointSetup {#EndpointSetup}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#154)*
+### ReorderConfig {#ReorderConfig}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#28)*
 
-<p>Convenience struct for creating endpoints along with network setup.</p>
+<p>Provides emulated packet reordering configuration.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
+            <td><code>store_buff</code></td>
             <td>
-                <code>string</code>
+                <code>uint32</code>
             </td>
-            <td><p>Endpoint name, must be unique in network context.</p>
+            <td><p>Size of buffer, in packets, to store and forward with randomized order.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>config</code></td>
+            <td><code>tick</code></td>
             <td>
-                <code><a class='link' href='#EndpointConfig'>EndpointConfig</a>?</code>
+                <code>uint64</code>
             </td>
-            <td><p>Optional endpoint config, if not provided defaults will be used.
-Default values are: mtu = 1500, backing = ETHERTAP, mac = randomized.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>link_up</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Start endpoint with link status up.</p>
+            <td><p>Tick/deadline in ms to empty buffer, regardless of full state.
+0 will cause buffer to flush only when full (dangerous).</p>
 </td>
             <td>No default</td>
         </tr>
@@ -776,23 +794,8 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
 
 ## **UNIONS**
 
-### LossConfig {#LossConfig}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#22)*
-
-<p>Provides emulated packet loss configuration.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>random_rate</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td><p>Rate of packet loss expressed as independent drop probability [0-100].</p>
-</td>
-        </tr></table>
-
 ### DeviceConnection {#DeviceConnection}
-*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#118)*
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#125)*
 
 <p>A connection to an endpoint's underlying protocol.</p>
 
@@ -810,6 +813,21 @@ The created <code>fuchsia.hardware.network.Device</code> always acts as a virtua
                 <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceInstance'>DeviceInstance</a></code>
             </td>
             <td><p>Set if the endpoint's backing is <code>NETWORK_DEVICE</code>.</p>
+</td>
+        </tr></table>
+
+### LossConfig {#LossConfig}
+*Defined in [fuchsia.netemul.network/network.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/network.fidl#22)*
+
+<p>Provides emulated packet loss configuration.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>random_rate</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>Rate of packet loss expressed as independent drop probability [0-100].</p>
 </td>
         </tr></table>
 

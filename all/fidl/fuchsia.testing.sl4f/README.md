@@ -38,22 +38,6 @@ a signel <code>FacadeProvider</code> instance.
 NOTE: The current implementation uses ComponentsV1 and only supports a single <code>FacadeProvider</code>
 instance. This is intended to change and may result in changes to the protocol.</p>
 
-### GetFacades {#GetFacades}
-
-<p>Connect to a <code>FacadeIterator</code> to obtain the list of facades hosted by this <code>FacadeProvider</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>iterator</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#FacadeIterator'>FacadeIterator</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### Execute {#Execute}
 
 <p>Executes ‘command’ on ‘facade’. Returns an optional result JSON blob and error string.</p>
@@ -93,6 +77,22 @@ instance. This is intended to change and may result in changes to the protocol.<
                 <code>string?</code>
             </td>
         </tr></table>
+
+### GetFacades {#GetFacades}
+
+<p>Connect to a <code>FacadeIterator</code> to obtain the list of facades hosted by this <code>FacadeProvider</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iterator</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#FacadeIterator'>FacadeIterator</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 
 

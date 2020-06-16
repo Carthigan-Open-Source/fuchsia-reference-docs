@@ -10,128 +10,6 @@
 
 <p>A service which provides profile information for the terminal.</p>
 
-### GetProfileList {#GetProfileList}
-
-<p>Returns the list of [ProfileEntry] objects.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>profile_list</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ProfileEntry'>ProfileEntry</a>&gt;[24]</code>
-            </td>
-        </tr></table>
-
-### SetDefault {#SetDefault}
-
-<p>Sets the profile with the given id as the default.</p>
-<p>This method can fail if a profile with the given id does not exist.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ProfileId'>ProfileId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Profiles_SetDefault_Result'>Profiles_SetDefault_Result</a></code>
-            </td>
-        </tr></table>
-
-### OnProfileListUpdated {#OnProfileListUpdated}
-
-<p>Event which is triggered when the list of profiles have been updated.</p>
-<p>Note: this method will not be called if properties of an individual
-profile are updated.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>profile_entries</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ProfileEntry'>ProfileEntry</a>&gt;[24]</code>
-            </td>
-        </tr></table>
-
-### GetProfile {#GetProfile}
-
-<p>Returns the profile with the given [id].</p>
-<p>If there is no profile with the given [name] an error will be returned.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ProfileId'>ProfileId</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Profiles_GetProfile_Result'>Profiles_GetProfile_Result</a></code>
-            </td>
-        </tr></table>
-
-### UpdateProfile {#UpdateProfile}
-
-<p>Updates the profile with the given id.</p>
-<p>This method will fail if a profile with the given id does not already
-exist. A Profile must be created with a call to [CreateProfile].</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#ProfileId'>ProfileId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>profile</code></td>
-            <td>
-                <code><a class='link' href='#Profile'>Profile</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Profiles_UpdateProfile_Result'>Profiles_UpdateProfile_Result</a></code>
-            </td>
-        </tr></table>
-
 ### CreateNew {#CreateNew}
 
 <p>Creates a new profile.</p>
@@ -180,6 +58,70 @@ event.</p>
 
 
 
+### GetProfile {#GetProfile}
+
+<p>Returns the profile with the given [id].</p>
+<p>If there is no profile with the given [name] an error will be returned.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#ProfileId'>ProfileId</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Profiles_GetProfile_Result'>Profiles_GetProfile_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetProfileList {#GetProfileList}
+
+<p>Returns the list of [ProfileEntry] objects.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>profile_list</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProfileEntry'>ProfileEntry</a>&gt;[24]</code>
+            </td>
+        </tr></table>
+
+### OnProfileListUpdated {#OnProfileListUpdated}
+
+<p>Event which is triggered when the list of profiles have been updated.</p>
+<p>Note: this method will not be called if properties of an individual
+profile are updated.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>profile_entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProfileEntry'>ProfileEntry</a>&gt;[24]</code>
+            </td>
+        </tr></table>
+
 ### OnProfileUpdated {#OnProfileUpdated}
 
 <p>Triggered when a given profile is updated.</p>
@@ -201,42 +143,100 @@ event.</p>
             </td>
         </tr></table>
 
+### SetDefault {#SetDefault}
 
+<p>Sets the profile with the given id as the default.</p>
+<p>This method can fail if a profile with the given id does not exist.</p>
 
-## **STRUCTS**
-
-### Profiles_SetDefault_Response {#Profiles_SetDefault_Response}
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#36)*
-
-
-
+#### Request
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#ProfileId'>ProfileId</a></code>
+            </td>
+        </tr></table>
 
-### Profiles_GetProfile_Response {#Profiles_GetProfile_Response}
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#47)*
 
-
-
+#### Response
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Profiles_SetDefault_Result'>Profiles_SetDefault_Result</a></code>
+            </td>
+        </tr></table>
+
+### UpdateProfile {#UpdateProfile}
+
+<p>Updates the profile with the given id.</p>
+<p>This method will fail if a profile with the given id does not already
+exist. A Profile must be created with a call to [CreateProfile].</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#ProfileId'>ProfileId</a></code>
+            </td>
+        </tr><tr>
             <td><code>profile</code></td>
             <td>
                 <code><a class='link' href='#Profile'>Profile</a></code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
+        </tr></table>
 
-### Profiles_UpdateProfile_Response {#Profiles_UpdateProfile_Response}
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#53)*
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Profiles_UpdateProfile_Result'>Profiles_UpdateProfile_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### Cursor {#Cursor}
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#125)*
+
+<p>A description of the terminal's cursor.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>color</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
+            </td>
+            <td><p>The color to render the cursor.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>style</code></td>
+            <td>
+                <code><a class='link' href='#CursorStyle'>CursorStyle</a></code>
+            </td>
+            <td><p>The cursors style.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>blink</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>whether the cursor should blink or not.</p>
+</td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### ProfileEntry {#ProfileEntry}
@@ -274,64 +274,43 @@ a profile that has been saved.</p>
         </tr>
 </table>
 
-### Cursor {#Cursor}
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#125)*
+### Profiles_GetProfile_Response {#Profiles_GetProfile_Response}
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#47)*
 
-<p>A description of the terminal's cursor.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>color</code></td>
+            <td><code>profile</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
+                <code><a class='link' href='#Profile'>Profile</a></code>
             </td>
-            <td><p>The color to render the cursor.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>style</code></td>
-            <td>
-                <code><a class='link' href='#CursorStyle'>CursorStyle</a></code>
-            </td>
-            <td><p>The cursors style.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>blink</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>whether the cursor should blink or not.</p>
-</td>
+            <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Profiles_SetDefault_Response {#Profiles_SetDefault_Response}
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Profiles_UpdateProfile_Response {#Profiles_UpdateProfile_Response}
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#53)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
 
 ## **ENUMS**
-
-### ProfileError {#ProfileError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#18)*
-
-<p>Common error code used across different settings.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NOT_FOUND</code></td>
-            <td><code>1</code></td>
-            <td><p>Indicates that the requested profile does not exist.</p>
-</td>
-        </tr><tr>
-            <td><code>NAME_ALREADY_EXISTS</code></td>
-            <td><code>2</code></td>
-            <td><p>Indicates that the profile with a given name already exists.</p>
-</td>
-        </tr></table>
 
 ### CursorStyle {#CursorStyle}
 Type: <code>uint32</code>
@@ -355,6 +334,27 @@ Type: <code>uint32</code>
             <td><code>VERTICAL_BAR</code></td>
             <td><code>3</code></td>
             <td><p>Renders the terminal's cursor as a single vertical bar.</p>
+</td>
+        </tr></table>
+
+### ProfileError {#ProfileError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#18)*
+
+<p>Common error code used across different settings.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NOT_FOUND</code></td>
+            <td><code>1</code></td>
+            <td><p>Indicates that the requested profile does not exist.</p>
+</td>
+        </tr><tr>
+            <td><code>NAME_ALREADY_EXISTS</code></td>
+            <td><code>2</code></td>
+            <td><p>Indicates that the profile with a given name already exists.</p>
 </td>
         </tr></table>
 
@@ -465,15 +465,15 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### Profiles_SetDefault_Result {#Profiles_SetDefault_Result}
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#36)*
+### Profiles_GetProfile_Result {#Profiles_GetProfile_Result}
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#47)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Profiles_SetDefault_Response'>Profiles_SetDefault_Response</a></code>
+                <code><a class='link' href='#Profiles_GetProfile_Response'>Profiles_GetProfile_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -484,15 +484,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### Profiles_GetProfile_Result {#Profiles_GetProfile_Result}
-*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#47)*
+### Profiles_SetDefault_Result {#Profiles_SetDefault_Result}
+*Defined in [fuchsia.terminal/profiles.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#36)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Profiles_GetProfile_Response'>Profiles_GetProfile_Response</a></code>
+                <code><a class='link' href='#Profiles_SetDefault_Response'>Profiles_SetDefault_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -529,15 +529,7 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PROFILE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#10">MAX_PROFILE_NAME_LENGTH</a></td>
-            <td>
-                    <code>128</code>
-                </td>
-                <td><code>int32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_ALLOWED_PROFILES">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ALLOWED_PROFILES">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#11">MAX_ALLOWED_PROFILES</a></td>
             <td>
                     <code>24</code>
@@ -549,6 +541,14 @@ Type: <code>uint32</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#12">MAX_ID_LENGTH</a></td>
             <td>
                     <code>36</code>
+                </td>
+                <td><code>int32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_PROFILE_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.terminal/profiles.fidl#10">MAX_PROFILE_NAME_LENGTH</a></td>
+            <td>
+                    <code>128</code>
                 </td>
                 <td><code>int32</code></td>
             <td></td>

@@ -85,26 +85,6 @@
 *Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#22)*
 
 
-### OnAccessPointStatusChange {#OnAccessPointStatusChange}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ap_state</code></td>
-            <td>
-                <code><a class='link' href='#ApState'>ApState</a></code>
-            </td>
-        </tr><tr>
-            <td><code>previous_ap_state</code></td>
-            <td>
-                <code><a class='link' href='#ApState'>ApState</a></code>
-            </td>
-        </tr></table>
-
 ### OnAccessPointClientUpdate {#OnAccessPointClientUpdate}
 
 
@@ -130,32 +110,29 @@
             </td>
         </tr></table>
 
+### OnAccessPointStatusChange {#OnAccessPointStatusChange}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ap_state</code></td>
+            <td>
+                <code><a class='link' href='#ApState'>ApState</a></code>
+            </td>
+        </tr><tr>
+            <td><code>previous_ap_state</code></td>
+            <td>
+                <code><a class='link' href='#ApState'>ApState</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### Status {#Status}
-*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#27)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#RequestStatus'>RequestStatus</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>message</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### AccessPointParams {#AccessPointParams}
 *Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#33)*
@@ -197,6 +174,29 @@
             <td><code>mac</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Status {#Status}
+*Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#RequestStatus'>RequestStatus</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>message</code></td>
+            <td>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>

@@ -5,39 +5,6 @@
 
 ## **PROTOCOLS**
 
-## GuestDiscovery {#GuestDiscovery}
-*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#15)*
-
-<p>Enables discovery of guest VM's for control in tests.</p>
-
-### GetGuest {#GetGuest}
-
-<p>Finds the guest VM specified by realm name/guest name pair and connects to it to enable
-file transfers and execution of commands.  If <code>realm_name</code> is null, <code>DEFAULT_REALM</code> is
-used instead.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>realm_name</code></td>
-            <td>
-                <code>string[1024]?</code>
-            </td>
-        </tr><tr>
-            <td><code>guest_name</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr><tr>
-            <td><code>guest</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#GuestInteraction'>GuestInteraction</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## CommandListener {#CommandListener}
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#30)*
 
@@ -80,71 +47,42 @@ or not the subprocess was successfully started.</p>
             </td>
         </tr></table>
 
+## GuestDiscovery {#GuestDiscovery}
+*Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#15)*
+
+<p>Enables discovery of guest VM's for control in tests.</p>
+
+### GetGuest {#GetGuest}
+
+<p>Finds the guest VM specified by realm name/guest name pair and connects to it to enable
+file transfers and execution of commands.  If <code>realm_name</code> is null, <code>DEFAULT_REALM</code> is
+used instead.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>realm_name</code></td>
+            <td>
+                <code>string[1024]?</code>
+            </td>
+        </tr><tr>
+            <td><code>guest_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr><tr>
+            <td><code>guest</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#GuestInteraction'>GuestInteraction</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## GuestInteraction {#GuestInteraction}
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#39)*
 
-
-### PutFile {#PutFile}
-
-<p>Take a local file from the Fuchsia host and transfer it to a destination
-location on the guest under test.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>local_file</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
-            </td>
-        </tr><tr>
-            <td><code>remote_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetFile {#GetFile}
-
-<p>Pull a file from the guest under test and copy it to the specified
-location on the Fuchsia host.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>remote_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr><tr>
-            <td><code>local_file</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
 
 ### ExecuteCommand {#ExecuteCommand}
 
@@ -188,6 +126,68 @@ error, and return code.</p>
 
 
 
+### GetFile {#GetFile}
+
+<p>Pull a file from the guest under test and copy it to the specified
+location on the Fuchsia host.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>remote_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr><tr>
+            <td><code>local_file</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### PutFile {#PutFile}
+
+<p>Take a local file from the Fuchsia host and transfer it to a destination
+location on the guest under test.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>local_file</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a></code>
+            </td>
+        </tr><tr>
+            <td><code>remote_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -229,18 +229,18 @@ error, and return code.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="GUEST_INTERACTION_MAX_LENGTH">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_REALM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#11">DEFAULT_REALM</a></td>
+            <td><code>gis_default</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="GUEST_INTERACTION_MAX_LENGTH">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#10">GUEST_INTERACTION_MAX_LENGTH</a></td>
             <td>
                     <code>1024</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="DEFAULT_REALM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#11">DEFAULT_REALM</a></td>
-            <td><code>gis_default</code></td>
-                    <td><code>String</code></td>
             <td></td>
         </tr>
     

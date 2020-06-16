@@ -5,46 +5,22 @@
 
 ## **PROTOCOLS**
 
-## AddMethod {#AddMethod}
-*Defined in [fidl.test.before/before.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/before.fidl#7)*
-
-
-### ExistingMethod {#ExistingMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## RemoveMethod {#RemoveMethod}
-*Defined in [fidl.test.before/before.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/before.fidl#11)*
-
-
-### ExistingMethod {#ExistingMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### OldMethod {#OldMethod}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## AddEvent {#AddEvent}
 *Defined in [fidl.test.before/before.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/before.fidl#16)*
+
+
+### ExistingMethod {#ExistingMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## AddMethod {#AddMethod}
+*Defined in [fidl.test.before/before.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/before.fidl#7)*
 
 
 ### ExistingMethod {#ExistingMethod}
@@ -80,6 +56,30 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+## RemoveMethod {#RemoveMethod}
+*Defined in [fidl.test.before/before.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/before.fidl#11)*
+
+
+### ExistingMethod {#ExistingMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### OldMethod {#OldMethod}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 
 

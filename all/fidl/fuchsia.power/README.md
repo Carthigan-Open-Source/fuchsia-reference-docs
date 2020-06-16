@@ -151,37 +151,6 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### ChargeStatus {#ChargeStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#22)*
-
-<p>The status of the battery with respect to charging.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNKNOWN</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NOT_CHARGING</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CHARGING</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>DISCHARGING</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>FULL</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr></table>
-
 ### ChargeSource {#ChargeSource}
 Type: <code>uint32</code>
 
@@ -213,12 +182,12 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### LevelStatus {#LevelStatus}
+### ChargeStatus {#ChargeStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#40)*
+*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#22)*
 
-<p>The general status of the battery level.</p>
+<p>The status of the battery with respect to charging.</p>
 
 
 <table>
@@ -227,19 +196,19 @@ Type: <code>uint32</code>
             <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>OK</code></td>
+            <td><code>NOT_CHARGING</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>WARNING</code></td>
+            <td><code>CHARGING</code></td>
             <td><code>2</code></td>
             <td></td>
         </tr><tr>
-            <td><code>LOW</code></td>
+            <td><code>DISCHARGING</code></td>
             <td><code>3</code></td>
             <td></td>
         </tr><tr>
-            <td><code>CRITICAL</code></td>
+            <td><code>FULL</code></td>
             <td><code>4</code></td>
             <td></td>
         </tr></table>
@@ -280,6 +249,37 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>UNSPECIFIED_FAILURE</code></td>
             <td><code>6</code></td>
+            <td></td>
+        </tr></table>
+
+### LevelStatus {#LevelStatus}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.power/battery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.power/battery.fidl#40)*
+
+<p>The general status of the battery level.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>OK</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WARNING</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LOW</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CRITICAL</code></td>
+            <td><code>4</code></td>
             <td></td>
         </tr></table>
 

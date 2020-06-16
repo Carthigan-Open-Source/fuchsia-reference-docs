@@ -9,21 +9,6 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#16)*
 
 
-### Kill {#Kill}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>errorcode</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
 ### ConnectToService {#ConnectToService}
 
 
@@ -44,16 +29,35 @@
 
 
 
-### SetServiceDirectory {#SetServiceDirectory}
+### GetProgramMetadata {#GetProgramMetadata}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>metadata</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ProgramMetadata'>ProgramMetadata</a>&gt;[20]</code>
+            </td>
+        </tr></table>
+
+### Kill {#Kill}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>channel</code></td>
+            <td><code>errorcode</code></td>
             <td>
-                <code>handle&lt;channel&gt;</code>
+                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -78,37 +82,23 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetProgramMetadata {#GetProgramMetadata}
+### SetServiceDirectory {#SetServiceDirectory}
 
 
 #### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>metadata</code></td>
+            <td><code>channel</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ProgramMetadata'>ProgramMetadata</a>&gt;[20]</code>
+                <code>handle&lt;channel&gt;</code>
             </td>
         </tr></table>
 
+
+
 ## MockRunner {#MockRunner}
 *Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#32)*
-
-
-### Crash {#Crash}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 
 ### ConnectToComponent {#ConnectToComponent}
@@ -128,6 +118,16 @@
                 <code>request&lt;<a class='link' href='#MockComponent'>MockComponent</a>&gt;</code>
             </td>
         </tr></table>
+
+
+
+### Crash {#Crash}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 

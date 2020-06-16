@@ -5,31 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Provider {#Provider}
-*Defined in [fuchsia.ui.activity/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/provider.fidl#12)*
-
-<p>The Provider protocol offers a subscription interface through
-which clients can watch for changes in the system's activity state.</p>
-
-### WatchState {#WatchState}
-
-<p>Subscribe to changes in the system's state.
-The server will always invoke listener.OnStateChanged at least once with
-the initial state, and after that invoke listener.OnStateChanged
-whenever the system's state changes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#Listener'>Listener</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## Listener {#Listener}
 *Defined in [fuchsia.ui.activity/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/provider.fidl#23)*
 
@@ -64,11 +39,63 @@ not receive new state until this acknowledgement is done.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## Provider {#Provider}
+*Defined in [fuchsia.ui.activity/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/provider.fidl#12)*
+
+<p>The Provider protocol offers a subscription interface through
+which clients can watch for changes in the system's activity state.</p>
+
+### WatchState {#WatchState}
+
+<p>Subscribe to changes in the system's state.
+The server will always invoke listener.OnStateChanged at least once with
+the initial state, and after that invoke listener.OnStateChanged
+whenever the system's state changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#Listener'>Listener</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## Tracker {#Tracker}
 *Defined in [fuchsia.ui.activity/tracker.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.activity/tracker.fidl#14)*
 
 <p>The Tracker protocol collects evidence of user activity and uses this
 evidence to set the system's activity state.</p>
+
+### EndOngoingActivity {#EndOngoingActivity}
+
+<p>Reports the end of an ongoing activity such as media playback.
+<code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
+<code>end_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>activity_id</code></td>
+            <td>
+                <code><a class='link' href='#OngoingActivityId'>OngoingActivityId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>end_time</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### ReportDiscreteActivity {#ReportDiscreteActivity}
 
@@ -118,33 +145,6 @@ passed to EndOngoingActivity.
             </td>
         </tr><tr>
             <td><code>start_time</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### EndOngoingActivity {#EndOngoingActivity}
-
-<p>Reports the end of an ongoing activity such as media playback.
-<code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
-<code>end_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>activity_id</code></td>
-            <td>
-                <code><a class='link' href='#OngoingActivityId'>OngoingActivityId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>end_time</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>

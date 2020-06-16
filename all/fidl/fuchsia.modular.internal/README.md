@@ -29,6 +29,18 @@ use the same ID.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### Shutdown {#Shutdown}
+
+<p>Kills the running instance of basemgr. Closes the channel with ZX_OK
+after successful shutdown.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### StartSessionWithRandomId {#StartSessionWithRandomId}
 
 <p>Starts a new session using a randomly generated session ID. This has no
@@ -41,10 +53,54 @@ effect if a session is already running.</p>
 
 
 
+## SessionContext {#SessionContext}
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#35)*
+
+<p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
+
+### GetPresentation {#GetPresentation}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>presentation</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#Presentation'>Presentation</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Logout {#Logout}
+
+<p>See detailed comments in SessionShellContext.Logout(). Logs out all the
+users in this session, then shut down the sessionmgr process.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### Restart {#Restart}
+
+<p>Restarts the session without logging out the users of the session.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### Shutdown {#Shutdown}
 
-<p>Kills the running instance of basemgr. Closes the channel with ZX_OK
-after successful shutdown.</p>
+<p>Shut down the sessionmgr process. This method should be called if the
+users of the session should remain logged in. Call Logout() if the intent
+is to also log out the users from the session.</p>
 
 #### Request
 <table>
@@ -123,62 +179,6 @@ tries to access won't be available.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#35)*
-
-<p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
-
-### Logout {#Logout}
-
-<p>See detailed comments in SessionShellContext.Logout(). Logs out all the
-users in this session, then shut down the sessionmgr process.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Restart {#Restart}
-
-<p>Restarts the session without logging out the users of the session.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Shutdown {#Shutdown}
-
-<p>Shut down the sessionmgr process. This method should be called if the
-users of the session should remain logged in. Call Logout() if the intent
-is to also log out the users from the session.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### GetPresentation {#GetPresentation}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>presentation</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#Presentation'>Presentation</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 
 

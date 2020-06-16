@@ -64,61 +64,6 @@
 
 ## **STRUCTS**
 
-### Int64Struct {#Int64Struct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>x</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### HasOptionalFieldStruct {#HasOptionalFieldStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#22)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>x</code></td>
-            <td>
-                <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Has2OptionalFieldStruct {#Has2OptionalFieldStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#26)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>x</code></td>
-            <td>
-                <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>y</code></td>
-            <td>
-                <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Empty {#Empty}
 *Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#31)*
 
@@ -158,16 +103,39 @@
         </tr>
 </table>
 
-### SampleXUnionInStruct {#SampleXUnionInStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#91)*
+### Has2OptionalFieldStruct {#Has2OptionalFieldStruct}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#26)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>xu</code></td>
+            <td><code>x</code></td>
             <td>
-                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
+                <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>y</code></td>
+            <td>
+                <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### HasOptionalFieldStruct {#HasOptionalFieldStruct}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>x</code></td>
+            <td>
+                <code><a class='link' href='#Int64Struct'>Int64Struct</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -204,6 +172,22 @@
         </tr>
 </table>
 
+### Int64Struct {#Int64Struct}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### OptionalXUnionInStruct {#OptionalXUnionInStruct}
 *Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#101)*
 
@@ -228,6 +212,22 @@
             <td><code>after</code></td>
             <td>
                 <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SampleXUnionInStruct {#SampleXUnionInStruct}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#91)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -301,10 +301,10 @@ Type: <code>uint32</code>
 
 ## **TABLES**
 
-### SimpleTable {#SimpleTable}
+### ComplexTable {#ComplexTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#52)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#79)*
 
 
 
@@ -312,62 +312,23 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>x</code></td>
+            <td><code>simple</code></td>
             <td>
-                <code>int64</code>
+                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code></code></td>
+            <td><code>u</code></td>
             <td>
-                <code></code>
+                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>3</td>
-            <td><code></code></td>
+            <td><code>strings</code></td>
             <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>y</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### OlderSimpleTable {#OlderSimpleTable}
-
-
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#62)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>x</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
+                <code>vector&lt;string&gt;</code>
             </td>
             <td></td>
         </tr></table>
@@ -432,42 +393,10 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ComplexTable {#ComplexTable}
+### OlderSimpleTable {#OlderSimpleTable}
 
 
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#79)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>simple</code></td>
-            <td>
-                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>u</code></td>
-            <td>
-                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>strings</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### XUnionInTable {#XUnionInTable}
-
-
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#107)*
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#62)*
 
 
 
@@ -475,23 +404,16 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>before</code></td>
+            <td><code>x</code></td>
             <td>
-                <code>string</code>
+                <code>int64</code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>xu</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>after</code></td>
-            <td>
-                <code>string</code>
+                <code></code>
             </td>
             <td></td>
         </tr></table>
@@ -528,19 +450,109 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### SimpleTable {#SimpleTable}
+
+
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#52)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>x</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>y</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### XUnionInTable {#XUnionInTable}
+
+
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#107)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>before</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>xu</code></td>
+            <td>
+                <code><a class='link' href='#SampleXUnion'>SampleXUnion</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>after</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
-### XUnionContainingEmptyStruct {#XUnionContainingEmptyStruct}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#34)*
+### SampleXUnion {#SampleXUnion}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#85)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>empty</code></td>
+            <td><code>i</code></td>
             <td>
-                <code><a class='link' href='#Empty'>Empty</a></code>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>su</code></td>
+            <td>
+                <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>st</code></td>
+            <td>
+                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -582,27 +594,15 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SampleXUnion {#SampleXUnion}
-*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#85)*
+### XUnionContainingEmptyStruct {#XUnionContainingEmptyStruct}
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#34)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>i</code></td>
+            <td><code>empty</code></td>
             <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>su</code></td>
-            <td>
-                <code><a class='link' href='#SimpleUnion'>SimpleUnion</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>st</code></td>
-            <td>
-                <code><a class='link' href='#SimpleTable'>SimpleTable</a></code>
+                <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -610,21 +610,6 @@ Type: <code>uint32</code>
 
 
 ## **BITS**
-
-### Uint32Bits {#Uint32Bits}
-Type: <code>uint32</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>ONE</td>
-            <td>1</td>
-            <td></td>
-        </tr><tr>
-            <td>TWO</td>
-            <td>2</td>
-            <td></td>
-        </tr></table>
 
 ### SampleBits {#SampleBits}
 Type: <code>uint32</code>
@@ -642,6 +627,21 @@ Type: <code>uint32</code>
         </tr><tr>
             <td>E</td>
             <td>8</td>
+            <td></td>
+        </tr></table>
+
+### Uint32Bits {#Uint32Bits}
+Type: <code>uint32</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>ONE</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>TWO</td>
+            <td>2</td>
             <td></td>
         </tr></table>
 

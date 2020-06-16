@@ -9,53 +9,6 @@
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl#24)*
 
 
-### GetPerformanceStateInfo {#GetPerformanceStateInfo}
-
-<p>Returns information about a given performance state for this performance
-domain.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_GetPerformanceStateInfo_Result'>Device_GetPerformanceStateInfo_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetNumLogicalCores {#GetNumLogicalCores}
-
-<p>Returns the number of logical cores contained within this performance
-domain.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
 ### GetLogicalCoreId {#GetLogicalCoreId}
 
 <p>Returns a global system-wide core ID for the nth core in this
@@ -83,25 +36,56 @@ n is the value returned by GetNumLogicalCores().</p>
             </td>
         </tr></table>
 
+### GetNumLogicalCores {#GetNumLogicalCores}
+
+<p>Returns the number of logical cores contained within this performance
+domain.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### GetPerformanceStateInfo {#GetPerformanceStateInfo}
+
+<p>Returns information about a given performance state for this performance
+domain.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetPerformanceStateInfo_Result'>Device_GetPerformanceStateInfo_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### Device_GetPerformanceStateInfo_Response {#Device_GetPerformanceStateInfo_Response}
-*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl#27)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#CpuPerformanceStateInfo'>CpuPerformanceStateInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### CpuPerformanceStateInfo {#CpuPerformanceStateInfo}
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl#16)*
@@ -122,6 +106,22 @@ n is the value returned by GetNumLogicalCores().</p>
             <td><code>voltage_uv</code></td>
             <td>
                 <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Device_GetPerformanceStateInfo_Response {#Device_GetPerformanceStateInfo_Response}
+*Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl#27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#CpuPerformanceStateInfo'>CpuPerformanceStateInfo</a></code>
             </td>
             <td></td>
             <td>No default</td>

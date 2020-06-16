@@ -5,38 +5,6 @@
 
 ## **PROTOCOLS**
 
-## ClientProvider {#ClientProvider}
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#76)*
-
-<p>Provides a method to create new clients.</p>
-
-### NewClient {#NewClient}
-
-<p>Provides a DHCPv6 client.</p>
-<ul>
-<li>request <code>params</code> the parameters to create the client with.</li>
-<li>request <code>request</code> the channel handle that can be used to control the
-newly created client. Will be closed if a client cannot be created,
-with an epitaph explaining the reason.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>params</code></td>
-            <td>
-                <code><a class='link' href='#NewClientParams'>NewClientParams</a></code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Client'>Client</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## Client {#Client}
 *Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#87)*
 
@@ -72,6 +40,38 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
             </td>
         </tr></table>
 
+## ClientProvider {#ClientProvider}
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#76)*
+
+<p>Provides a method to create new clients.</p>
+
+### NewClient {#NewClient}
+
+<p>Provides a DHCPv6 client.</p>
+<ul>
+<li>request <code>params</code> the parameters to create the client with.</li>
+<li>request <code>request</code> the channel handle that can be used to control the
+newly created client. Will be closed if a client cannot be created,
+with an epitaph explaining the reason.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#NewClientParams'>NewClientParams</a></code>
+            </td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Client'>Client</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
@@ -101,51 +101,6 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
-
-### Stateless {#Stateless}
-
-
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#26)*
-
-<p>A DHCPv6 operational model where the client only sends information
-requests and handles corresponding replies, as defined in
-<a href="https://tools.ietf.org/html/rfc8415#section-6.1">RFC 8415, Section 6.1</a>.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>options_to_request</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RequestableOptionCode'>RequestableOptionCode</a>&gt;[1]</code>
-            </td>
-            <td><p>A list of option codes to include in
-<a href="https://tools.ietf.org/html/rfc8415#section-21.7">Option Request Option</a>.</p>
-</td>
-        </tr></table>
-
-### OperationalModels {#OperationalModels}
-
-
-*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#38)*
-
-<p>Operational models for a client.</p>
-<p>The client will run all the provided models in parallel.</p>
-<p>See the full list of operational models in
-<a href="https://tools.ietf.org/html/rfc8415#section-6">RFC 8415, Section 6</a>.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>stateless</code></td>
-            <td>
-                <code><a class='link' href='#Stateless'>Stateless</a></code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### NewClientParams {#NewClientParams}
 
@@ -194,6 +149,51 @@ ID).</li>
             <td><p>The <a class='link' href='#OperationalModels'>OperationalModels</a> the client will start in.</p>
 <p>Client creation will fail if <code>models</code> is empty or unsupported.</p>
 <p>Required.</p>
+</td>
+        </tr></table>
+
+### OperationalModels {#OperationalModels}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#38)*
+
+<p>Operational models for a client.</p>
+<p>The client will run all the provided models in parallel.</p>
+<p>See the full list of operational models in
+<a href="https://tools.ietf.org/html/rfc8415#section-6">RFC 8415, Section 6</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>stateless</code></td>
+            <td>
+                <code><a class='link' href='#Stateless'>Stateless</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Stateless {#Stateless}
+
+
+*Defined in [fuchsia.net.dhcpv6/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/client.fidl#26)*
+
+<p>A DHCPv6 operational model where the client only sends information
+requests and handles corresponding replies, as defined in
+<a href="https://tools.ietf.org/html/rfc8415#section-6.1">RFC 8415, Section 6.1</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>options_to_request</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RequestableOptionCode'>RequestableOptionCode</a>&gt;[1]</code>
+            </td>
+            <td><p>A list of option codes to include in
+<a href="https://tools.ietf.org/html/rfc8415#section-21.7">Option Request Option</a>.</p>
 </td>
         </tr></table>
 
