@@ -9,9 +9,9 @@
 *Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl#19)*
 
 
-### GetDeviceSpeed {#GetDeviceSpeed}
+### GetConfiguration {#GetConfiguration}
 
-<p>Returns the speed of the USB device as a usb_speed_t value.</p>
+<p>Returns the device's current configuration.</p>
 
 #### Request
 <table>
@@ -23,29 +23,39 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>speed</code></td>
+            <td><code>configuration</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint8</code>
             </td>
         </tr></table>
 
-### GetDeviceDescriptor {#GetDeviceDescriptor}
+### GetConfigurationDescriptor {#GetConfigurationDescriptor}
 
-<p>Returns the device's USB device descriptor.</p>
+<p>Returns the device's USB configuration descriptor for the given configuration.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
             <td><code>desc</code></td>
             <td>
-                <code>uint8[18]</code>
+                <code>vector&lt;uint8&gt;[65536]</code>
             </td>
         </tr></table>
 
@@ -79,33 +89,85 @@
             </td>
         </tr></table>
 
-### GetConfigurationDescriptor {#GetConfigurationDescriptor}
+### GetDeviceDescriptor {#GetDeviceDescriptor}
 
-<p>Returns the device's USB configuration descriptor for the given configuration.</p>
+<p>Returns the device's USB device descriptor.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
             <td><code>desc</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[65536]</code>
+                <code>uint8[18]</code>
+            </td>
+        </tr></table>
+
+### GetDeviceId {#GetDeviceId}
+
+<p>Returns an implementation specific device ID for a USB device.
+For informational purposes only.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetDeviceSpeed {#GetDeviceSpeed}
+
+<p>Returns the speed of the USB device as a usb_speed_t value.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>speed</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetHubDeviceId {#GetHubDeviceId}
+
+<p>Returns the implementation specific device ID for the hub that a USB device is connected to.
+For informational purposes only.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>hub_device_id</code></td>
+            <td>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -162,20 +224,15 @@ language ID table.</p>
             </td>
         </tr></table>
 
-### SetInterface {#SetInterface}
+### SetConfiguration {#SetConfiguration}
 
-<p>Selects an alternate setting for an interface on a USB device.</p>
+<p>Sets the device's current configuration.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>interface_number</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-        </tr><tr>
-            <td><code>alt_setting</code></td>
+            <td><code>configuration</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -192,77 +249,20 @@ language ID table.</p>
             </td>
         </tr></table>
 
-### GetDeviceId {#GetDeviceId}
+### SetInterface {#SetInterface}
 
-<p>Returns an implementation specific device ID for a USB device.
-For informational purposes only.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### GetHubDeviceId {#GetHubDeviceId}
-
-<p>Returns the implementation specific device ID for the hub that a USB device is connected to.
-For informational purposes only.</p>
+<p>Selects an alternate setting for an interface on a USB device.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>hub_device_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-### GetConfiguration {#GetConfiguration}
-
-<p>Returns the device's current configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
+            <td><code>interface_number</code></td>
             <td>
                 <code>uint8</code>
             </td>
-        </tr></table>
-
-### SetConfiguration {#SetConfiguration}
-
-<p>Sets the device's current configuration.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configuration</code></td>
+        </tr><tr>
+            <td><code>alt_setting</code></td>
             <td>
                 <code>uint8</code>
             </td>

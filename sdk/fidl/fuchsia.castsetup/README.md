@@ -7,68 +7,6 @@ This API is not to be used within the Fuchsia tree.</p>
 
 ## **PROTOCOLS**
 
-## StateWatcher {#StateWatcher}
-*Defined in [fuchsia.castsetup/cast_setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/cast_setup.fidl#9)*
-
-<p>Interface that allows watching of changes to the cast setup state.</p>
-
-### Watch {#Watch}
-
-<p>Will immediately return on first call; subsequent calls will return on
-change.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-        </tr></table>
-
-## ApiRequestHandler {#ApiRequestHandler}
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#17)*
-
-<p>Registered API that handles an incoming request.</p>
-
-### HandleRequest {#HandleRequest}
-
-<p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
-The response <code>data</code> must be JSON.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response_code</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr></table>
-
 ## ApiRegistry {#ApiRegistry}
 *Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#31)*
 
@@ -111,6 +49,68 @@ adhere to.</p>
 
 
 
+## ApiRequestHandler {#ApiRequestHandler}
+*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#17)*
+
+<p>Registered API that handles an incoming request.</p>
+
+### HandleRequest {#HandleRequest}
+
+<p>Called to handle a request to this setup API. The request <code>data</code> is JSON.
+The response <code>data</code> must be JSON.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>data</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response_code</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+        </tr></table>
+
+## StateWatcher {#StateWatcher}
+*Defined in [fuchsia.castsetup/cast_setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/cast_setup.fidl#9)*
+
+<p>Interface that allows watching of changes to the cast setup state.</p>
+
+### Watch {#Watch}
+
+<p>Will immediately return on first call; subsequent calls will return on
+change.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#State'>State</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -118,6 +118,48 @@ adhere to.</p>
 
 
 ## **ENUMS**
+
+### ApiMode {#ApiMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#24)*
+
+<p>API operation mode to specify during registration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ACCEPTS_NO_DATA</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ACCEPTS_DATA</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### SecurityState {#SecurityState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#10)*
+
+<p>Specifies the required security for a client of the API.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SECURITY_STATE_NONE</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECURITY_STATE_ENCRYPTED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECURITY_STATE_TRUSTED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
 
 ### State {#State}
 Type: <code>uint32</code>
@@ -148,48 +190,6 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td><p>Setup is complete and device is connected.</p>
 </td>
-        </tr></table>
-
-### SecurityState {#SecurityState}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#10)*
-
-<p>Specifies the required security for a client of the API.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SECURITY_STATE_NONE</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SECURITY_STATE_ENCRYPTED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SECURITY_STATE_TRUSTED</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### ApiMode {#ApiMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.castsetup/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.castsetup/server.fidl#24)*
-
-<p>API operation mode to specify during registration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ACCEPTS_NO_DATA</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ACCEPTS_DATA</code></td>
-            <td><code>2</code></td>
-            <td></td>
         </tr></table>
 
 

@@ -84,6 +84,27 @@ Returning <code>HANDLED</code> will stop event propagation to other clients and 
 
 ## **ENUMS**
 
+### KeyEventStatus {#KeyEventStatus}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#34)*
+
+<p>Return type for clients key events listener.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>HANDLED</code></td>
+            <td><code>1</code></td>
+            <td><p>The key event was handled and its further propagation should be stopped.</p>
+</td>
+        </tr><tr>
+            <td><code>NOT_HANDLED</code></td>
+            <td><code>2</code></td>
+            <td><p>The key event wasn't handled and should be delivered to other clients or listeners.</p>
+</td>
+        </tr></table>
+
 ### KeyEventType {#KeyEventType}
 Type: <code>uint32</code>
 
@@ -116,27 +137,6 @@ Client should not handle this as a key press.</p>
             <td><p>Key was released while the client wasn't able to receive it, e.g device was disconnected
 or focus lost.
 Client should not handle this as a key release.</p>
-</td>
-        </tr></table>
-
-### KeyEventStatus {#KeyEventStatus}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.input3/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input3/keyboard.fidl#34)*
-
-<p>Return type for clients key events listener.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>HANDLED</code></td>
-            <td><code>1</code></td>
-            <td><p>The key event was handled and its further propagation should be stopped.</p>
-</td>
-        </tr><tr>
-            <td><code>NOT_HANDLED</code></td>
-            <td><code>2</code></td>
-            <td><p>The key event wasn't handled and should be delivered to other clients or listeners.</p>
 </td>
         </tr></table>
 

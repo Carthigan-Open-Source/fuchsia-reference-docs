@@ -17,6 +17,31 @@ support Linux-specific arguments to {Get,Set}SockOpt.</p>
 use the BSD sockets API to interact with sockets. We plan to change this protocol substantially
 and clients that couple directly to this protocol will make those changes more difficult.</p>
 
+### Bind {#Bind}
+
+<p>Sets the local address used for the socket.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Clone {#Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -74,6 +99,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
+### Connect {#Connect}
+
+<p>Initiates a connection to a remote address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Describe {#Describe}
 
 <p>Returns extra information about the type of the object.
@@ -93,51 +143,6 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a></code>
-            </td>
-        </tr></table>
-
-### OnOpen {#OnOpen}
-
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
-<p>Indicates the success or failure of the open operation, and optionally describes the
-object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
-(the same as would be returned by <code>Describe</code>).</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### Sync {#Sync}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -167,24 +172,62 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### GetPeerName {#GetPeerName}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>Retrieves the remote socket address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSockName {#GetSockName}
+
+<p>Retrieves the local socket address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSockOpt {#GetSockOpt}
+
+<p>Retrieves the value of a socket option.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>flags</code></td>
+            <td><code>level</code></td>
             <td>
-                <code>uint32</code>
+                <code>int16</code>
             </td>
         </tr><tr>
-            <td><code>attributes</code></td>
+            <td><code>optname</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+                <code>int16</code>
             </td>
         </tr></table>
 
@@ -193,9 +236,9 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#BaseSocket_GetSockOpt_Result'>BaseSocket_GetSockOpt_Result</a></code>
             </td>
         </tr></table>
 
@@ -259,17 +302,48 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### Bind {#Bind}
+### OnOpen {#OnOpen}
 
-<p>Sets the local address used for the socket.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>Indicates the success or failure of the open operation, and optionally describes the
+object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
+(the same as would be returned by <code>Describe</code>).</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### SetAttr {#SetAttr}
+
+<p>Updates information about the node.
+<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>addr</code></td>
+            <td><code>flags</code></td>
             <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
             </td>
         </tr></table>
 
@@ -278,74 +352,9 @@ meant as an in-progress replacement.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
-            </td>
-        </tr></table>
-
-### Connect {#Connect}
-
-<p>Initiates a connection to a remote address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetSockName {#GetSockName}
-
-<p>Retrieves the local socket address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetPeerName {#GetPeerName}
-
-<p>Retrieves the remote socket address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -384,33 +393,24 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#GetSockOpt}
+### Sync {#Sync}
 
-<p>Retrieves the value of a socket option.</p>
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method does not require any rights.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>level</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr><tr>
-            <td><code>optname</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#BaseSocket_GetSockOpt_Result'>BaseSocket_GetSockOpt_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -422,6 +422,31 @@ meant as an in-progress replacement.</p>
 additional information about the state of the socket such as readiness or shutdown-ness.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
 
+### Bind {#Bind}
+
+<p>Sets the local address used for the socket.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Clone {#Clone}
 
 <p>Create another connection to the same remote object.</p>
@@ -479,6 +504,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
+### Connect {#Connect}
+
+<p>Initiates a connection to a remote address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Describe {#Describe}
 
 <p>Returns extra information about the type of the object.
@@ -498,51 +548,6 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a></code>
-            </td>
-        </tr></table>
-
-### OnOpen {#OnOpen}
-
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
-<p>Indicates the success or failure of the open operation, and optionally describes the
-object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
-(the same as would be returned by <code>Describe</code>).</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### Sync {#Sync}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -572,24 +577,62 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### GetPeerName {#GetPeerName}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>Retrieves the remote socket address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSockName {#GetSockName}
+
+<p>Retrieves the local socket address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSockOpt {#GetSockOpt}
+
+<p>Retrieves the value of a socket option.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>flags</code></td>
+            <td><code>level</code></td>
             <td>
-                <code>uint32</code>
+                <code>int16</code>
             </td>
         </tr><tr>
-            <td><code>attributes</code></td>
+            <td><code>optname</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+                <code>int16</code>
             </td>
         </tr></table>
 
@@ -598,9 +641,9 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#BaseSocket_GetSockOpt_Result'>BaseSocket_GetSockOpt_Result</a></code>
             </td>
         </tr></table>
 
@@ -664,183 +707,27 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### Bind {#Bind}
+### OnOpen {#OnOpen}
 
-<p>Sets the local address used for the socket.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>Indicates the success or failure of the open operation, and optionally describes the
+object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
+(the same as would be returned by <code>Describe</code>).</p>
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
-            </td>
-        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
-            </td>
-        </tr></table>
-
-### Connect {#Connect}
-
-<p>Initiates a connection to a remote address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetSockName {#GetSockName}
-
-<p>Retrieves the local socket address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetPeerName {#GetPeerName}
-
-<p>Retrieves the remote socket address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
-            </td>
-        </tr></table>
-
-### SetSockOpt {#SetSockOpt}
-
-<p>Sets the value of a socket option.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>level</code></td>
-            <td>
-                <code>int16</code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr><tr>
-            <td><code>optname</code></td>
+            <td><code>info</code></td>
             <td>
-                <code>int16</code>
-            </td>
-        </tr><tr>
-            <td><code>optval</code></td>
-            <td>
-                <code><a class='link' href='#sockopt'>sockopt</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_SetSockOpt_Result'>BaseSocket_SetSockOpt_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetSockOpt {#GetSockOpt}
-
-<p>Retrieves the value of a socket option.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>level</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr><tr>
-            <td><code>optname</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetSockOpt_Result'>BaseSocket_GetSockOpt_Result</a></code>
-            </td>
-        </tr></table>
-
-### Shutdown {#Shutdown}
-
-<p>Shuts down part of the socket.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>how</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DatagramSocket_Shutdown_Result'>DatagramSocket_Shutdown_Result</a></code>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
             </td>
         </tr></table>
 
@@ -964,6 +851,211 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
+### SetAttr {#SetAttr}
+
+<p>Updates information about the node.
+<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetSockOpt {#SetSockOpt}
+
+<p>Sets the value of a socket option.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>level</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr><tr>
+            <td><code>optname</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr><tr>
+            <td><code>optval</code></td>
+            <td>
+                <code><a class='link' href='#sockopt'>sockopt</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_SetSockOpt_Result'>BaseSocket_SetSockOpt_Result</a></code>
+            </td>
+        </tr></table>
+
+### Shutdown {#Shutdown}
+
+<p>Shuts down part of the socket.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>how</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#DatagramSocket_Shutdown_Result'>DatagramSocket_Shutdown_Result</a></code>
+            </td>
+        </tr></table>
+
+### Sync {#Sync}
+
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method does not require any rights.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+## Provider {#Provider}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#92)*
+
+<p>Provider implements the POSIX sockets API.</p>
+
+### InterfaceIndexToName {#InterfaceIndexToName}
+
+<p>Looks up an interface by its index and returns its name. Returns <code>ZX_ERR_NOT_FOUND</code> if the
+specified index doesn't exist.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_InterfaceIndexToName_Result'>Provider_InterfaceIndexToName_Result</a></code>
+            </td>
+        </tr></table>
+
+### InterfaceNameToIndex {#InterfaceNameToIndex}
+
+<p>Looks up an interface by its name and returns its index. Returns <code>ZX_ERR_NOT_FOUND</code> if the
+specified name doesn't exist.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#interface_name'>interface_name</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_InterfaceNameToIndex_Result'>Provider_InterfaceNameToIndex_Result</a></code>
+            </td>
+        </tr></table>
+
+### Socket2 {#Socket2}
+
+<p>Requests a socket with the specified parameters. Error values are defined in errno.h.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr><tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_Socket2_Result'>Provider_Socket2_Result</a></code>
+            </td>
+        </tr></table>
+
 ## StreamSocket {#StreamSocket}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#80)*
 
@@ -973,6 +1065,56 @@ to and from the caller. Signals are used to communicate additional information a
 of the socket such as connectedness and the presence of incoming connections in the case of a
 listening socket.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
+
+### Accept {#Accept}
+
+<p>Accepts a buffered incoming connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocket_Accept_Result'>StreamSocket_Accept_Result</a></code>
+            </td>
+        </tr></table>
+
+### Bind {#Bind}
+
+<p>Sets the local address used for the socket.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Clone {#Clone}
 
@@ -1031,6 +1173,31 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
+### Connect {#Connect}
+
+<p>Initiates a connection to a remote address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Describe {#Describe}
 
 <p>Returns extra information about the type of the object.
@@ -1050,51 +1217,6 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a></code>
-            </td>
-        </tr></table>
-
-### OnOpen {#OnOpen}
-
-<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
-<p>Indicates the success or failure of the open operation, and optionally describes the
-object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
-(the same as would be returned by <code>Describe</code>).</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### Sync {#Sync}
-
-<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
-<p>This method does not require any rights.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -1124,24 +1246,62 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### GetPeerName {#GetPeerName}
 
-<p>Updates information about the node.
-<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
-<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
+<p>Retrieves the remote socket address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSockName {#GetSockName}
+
+<p>Retrieves the local socket address.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetSockOpt {#GetSockOpt}
+
+<p>Retrieves the value of a socket option.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>flags</code></td>
+            <td><code>level</code></td>
             <td>
-                <code>uint32</code>
+                <code>int16</code>
             </td>
         </tr><tr>
-            <td><code>attributes</code></td>
+            <td><code>optname</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
+                <code>int16</code>
             </td>
         </tr></table>
 
@@ -1150,9 +1310,35 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>s</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#BaseSocket_GetSockOpt_Result'>BaseSocket_GetSockOpt_Result</a></code>
+            </td>
+        </tr></table>
+
+### Listen {#Listen}
+
+<p>Begins listening for new incoming connections. At most <code>backlog</code> connections will be
+buffered.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>backlog</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocket_Listen_Result'>StreamSocket_Listen_Result</a></code>
             </td>
         </tr></table>
 
@@ -1216,17 +1402,48 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### Bind {#Bind}
+### OnOpen {#OnOpen}
 
-<p>Sets the local address used for the socket.</p>
+<p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
+<p>Indicates the success or failure of the open operation, and optionally describes the
+object. If the status is <code>ZX_OK</code>, <code>info</code> contains descriptive information about the object
+(the same as would be returned by <code>Describe</code>).</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeInfo'>NodeInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### SetAttr {#SetAttr}
+
+<p>Updates information about the node.
+<code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
+<p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>addr</code></td>
+            <td><code>flags</code></td>
             <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>attributes</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#NodeAttributes'>NodeAttributes</a></code>
             </td>
         </tr></table>
 
@@ -1235,74 +1452,9 @@ meant as an in-progress replacement.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#BaseSocket_Bind_Result'>BaseSocket_Bind_Result</a></code>
-            </td>
-        </tr></table>
-
-### Connect {#Connect}
-
-<p>Initiates a connection to a remote address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_Connect_Result'>BaseSocket_Connect_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetSockName {#GetSockName}
-
-<p>Retrieves the local socket address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetSockName_Result'>BaseSocket_GetSockName_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetPeerName {#GetPeerName}
-
-<p>Retrieves the remote socket address.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetPeerName_Result'>BaseSocket_GetPeerName_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -1341,176 +1493,24 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#GetSockOpt}
+### Sync {#Sync}
 
-<p>Retrieves the value of a socket option.</p>
+<p>Synchronizes updates to the node to the underlying media, if it exists.</p>
+<p>This method does not require any rights.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>level</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr><tr>
-            <td><code>optname</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#BaseSocket_GetSockOpt_Result'>BaseSocket_GetSockOpt_Result</a></code>
-            </td>
-        </tr></table>
-
-### Listen {#Listen}
-
-<p>Begins listening for new incoming connections. At most <code>backlog</code> connections will be
-buffered.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>backlog</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StreamSocket_Listen_Result'>StreamSocket_Listen_Result</a></code>
-            </td>
-        </tr></table>
-
-### Accept {#Accept}
-
-<p>Accepts a buffered incoming connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StreamSocket_Accept_Result'>StreamSocket_Accept_Result</a></code>
-            </td>
-        </tr></table>
-
-## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#92)*
-
-<p>Provider implements the POSIX sockets API.</p>
-
-### Socket2 {#Socket2}
-
-<p>Requests a socket with the specified parameters. Error values are defined in errno.h.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>domain</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code>int16</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_Socket2_Result'>Provider_Socket2_Result</a></code>
-            </td>
-        </tr></table>
-
-### InterfaceIndexToName {#InterfaceIndexToName}
-
-<p>Looks up an interface by its index and returns its name. Returns <code>ZX_ERR_NOT_FOUND</code> if the
-specified index doesn't exist.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>index</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_InterfaceIndexToName_Result'>Provider_InterfaceIndexToName_Result</a></code>
-            </td>
-        </tr></table>
-
-### InterfaceNameToIndex {#InterfaceNameToIndex}
-
-<p>Looks up an interface by its name and returns its index. Returns <code>ZX_ERR_NOT_FOUND</code> if the
-specified name doesn't exist.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code><a class='link' href='#interface_name'>interface_name</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Provider_InterfaceNameToIndex_Result'>Provider_InterfaceNameToIndex_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -1536,22 +1536,6 @@ specified name doesn't exist.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### BaseSocket_GetSockName_Response {#BaseSocket_GetSockName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#44)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### BaseSocket_GetPeerName_Response {#BaseSocket_GetPeerName_Response}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#46)*
 
@@ -1568,13 +1552,20 @@ specified name doesn't exist.</p>
         </tr>
 </table>
 
-### BaseSocket_SetSockOpt_Response {#BaseSocket_SetSockOpt_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#48)*
+### BaseSocket_GetSockName_Response {#BaseSocket_GetSockName_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#44)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='#sockaddr'>sockaddr</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### BaseSocket_GetSockOpt_Response {#BaseSocket_GetSockOpt_Response}
@@ -1593,8 +1584,8 @@ specified name doesn't exist.</p>
         </tr>
 </table>
 
-### DatagramSocket_Shutdown_Response {#DatagramSocket_Shutdown_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#63)*
+### BaseSocket_SetSockOpt_Response {#BaseSocket_SetSockOpt_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#48)*
 
 
 
@@ -1639,22 +1630,6 @@ specified name doesn't exist.</p>
         </tr>
 </table>
 
-### DatagramSocket_SendMsg_Response {#DatagramSocket_SendMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#67)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>len</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DatagramSocket_SendMsg2_Response {#DatagramSocket_SendMsg2_Response}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#69)*
 
@@ -1671,45 +1646,29 @@ specified name doesn't exist.</p>
         </tr>
 </table>
 
-### StreamSocket_Listen_Response {#StreamSocket_Listen_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#85)*
+### DatagramSocket_SendMsg_Response {#DatagramSocket_SendMsg_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#67)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>len</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DatagramSocket_Shutdown_Response {#DatagramSocket_Shutdown_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#63)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### StreamSocket_Accept_Response {#StreamSocket_Accept_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#87)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Provider_Socket2_Response {#Provider_Socket2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#94)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>s</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket'>BaseSocket</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
@@ -1742,6 +1701,47 @@ specified name doesn't exist.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Provider_Socket2_Response {#Provider_Socket2_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#94)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#BaseSocket'>BaseSocket</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StreamSocket_Accept_Response {#StreamSocket_Accept_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#87)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StreamSocket_Listen_Response {#StreamSocket_Listen_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#85)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -1790,25 +1790,6 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_GetSockName_Result {#BaseSocket_GetSockName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#44)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#BaseSocket_GetSockName_Response'>BaseSocket_GetSockName_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### BaseSocket_GetPeerName_Result {#BaseSocket_GetPeerName_Result}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#46)*
 
@@ -1828,15 +1809,15 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
-### BaseSocket_SetSockOpt_Result {#BaseSocket_SetSockOpt_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#48)*
+### BaseSocket_GetSockName_Result {#BaseSocket_GetSockName_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#44)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#BaseSocket_SetSockOpt_Response'>BaseSocket_SetSockOpt_Response</a></code>
+                <code><a class='link' href='#BaseSocket_GetSockName_Response'>BaseSocket_GetSockName_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1866,15 +1847,15 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
-### DatagramSocket_Shutdown_Result {#DatagramSocket_Shutdown_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#63)*
+### BaseSocket_SetSockOpt_Result {#BaseSocket_SetSockOpt_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#48)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#DatagramSocket_Shutdown_Response'>DatagramSocket_Shutdown_Response</a></code>
+                <code><a class='link' href='#BaseSocket_SetSockOpt_Response'>BaseSocket_SetSockOpt_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1904,25 +1885,6 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
-### DatagramSocket_SendMsg_Result {#DatagramSocket_SendMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#67)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DatagramSocket_SendMsg_Response'>DatagramSocket_SendMsg_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### DatagramSocket_SendMsg2_Result {#DatagramSocket_SendMsg2_Result}
 *Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#69)*
 
@@ -1942,15 +1904,15 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_Listen_Result {#StreamSocket_Listen_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#85)*
+### DatagramSocket_SendMsg_Result {#DatagramSocket_SendMsg_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#67)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#StreamSocket_Listen_Response'>StreamSocket_Listen_Response</a></code>
+                <code><a class='link' href='#DatagramSocket_SendMsg_Response'>DatagramSocket_SendMsg_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1961,34 +1923,15 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
-### StreamSocket_Accept_Result {#StreamSocket_Accept_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#87)*
+### DatagramSocket_Shutdown_Result {#DatagramSocket_Shutdown_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#63)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#StreamSocket_Accept_Response'>StreamSocket_Accept_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Provider_Socket2_Result {#Provider_Socket2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#94)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Provider_Socket2_Response'>Provider_Socket2_Response</a></code>
+                <code><a class='link' href='#DatagramSocket_Shutdown_Response'>DatagramSocket_Shutdown_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2037,6 +1980,63 @@ specified name doesn't exist.</p>
             <td></td>
         </tr></table>
 
+### Provider_Socket2_Result {#Provider_Socket2_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#94)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_Socket2_Response'>Provider_Socket2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### StreamSocket_Accept_Result {#StreamSocket_Accept_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#87)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocket_Accept_Response'>StreamSocket_Accept_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### StreamSocket_Listen_Result {#StreamSocket_Listen_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#85)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocket_Listen_Response'>StreamSocket_Listen_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -2061,7 +2061,13 @@ specified name doesn't exist.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="sockaddr">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="interface_name">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#23">interface_name</a></td>
+            <td>
+                <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
+            <td><p>An interface name as a sequence of bytes.</p>
+</td>
+        </tr><tr id="sockaddr">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#11">sockaddr</a></td>
             <td>
                 <code>vector</code></td>
@@ -2073,12 +2079,6 @@ specified name doesn't exist.</p>
                 <code>vector</code></td>
             <td><p>Chosen to be large enough to hold whatever we might want to cram in it. So long as we support
 socket options, we don't have a good sense of what we might want to send as payload.</p>
-</td>
-        </tr><tr id="interface_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#23">interface_name</a></td>
-            <td>
-                <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
-            <td><p>An interface name as a sequence of bytes.</p>
 </td>
         </tr></table>
 

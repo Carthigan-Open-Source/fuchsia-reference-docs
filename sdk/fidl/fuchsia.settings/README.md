@@ -12,6 +12,32 @@
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
+### Set {#Set}
+
+<p>Sets [AccessibilitySettings] settings. Any field not explicitly set in the table performs a
+no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Accessibility_Set_Result'>Accessibility_Set_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Watch {#Watch}
 
 <p>This call may fail if AccessibilitySettings are not accessible, possibly because of file
@@ -64,9 +90,16 @@ will be closed.</p>
             </td>
         </tr></table>
 
+## Audio {#Audio}
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#14)*
+
+<p>Settings related to audio.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
+
 ### Set {#Set}
 
-<p>Sets [AccessibilitySettings] settings. Any field not explicitly set in the table performs a
+<p>Sets audio settings. Any field not explicitly set in the table performs a
 no-op, and will not make any changes.</p>
 
 #### Request
@@ -75,7 +108,7 @@ no-op, and will not make any changes.</p>
     <tr>
             <td><code>settings</code></td>
             <td>
-                <code><a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a></code>
+                <code><a class='link' href='#AudioSettings'>AudioSettings</a></code>
             </td>
         </tr></table>
 
@@ -86,16 +119,9 @@ no-op, and will not make any changes.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Accessibility_Set_Result'>Accessibility_Set_Result</a></code>
+                <code><a class='link' href='#Audio_Set_Result'>Audio_Set_Result</a></code>
             </td>
         </tr></table>
-
-## Audio {#Audio}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#14)*
-
-<p>Settings related to audio.</p>
-<p>Supported SettingsEpitaph enums:
-REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Watch {#Watch}
 
@@ -140,32 +166,6 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Set {#Set}
-
-<p>Sets audio settings. Any field not explicitly set in the table performs a
-no-op, and will not make any changes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#AudioSettings'>AudioSettings</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Audio_Set_Result'>Audio_Set_Result</a></code>
-            </td>
-        </tr></table>
-
 ## Device {#Device}
 *Defined in [fuchsia.settings/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/device.fidl#12)*
 
@@ -204,6 +204,32 @@ will be closed.</p>
 <p>Settings related to display.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
+
+### Set {#Set}
+
+<p>Sets display settings. Any field not explicitly set in the table performs a
+no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Display_Set_Result'>Display_Set_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Watch {#Watch}
 
@@ -302,32 +328,6 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Set {#Set}
-
-<p>Sets display settings. Any field not explicitly set in the table performs a
-no-op, and will not make any changes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Display_Set_Result'>Display_Set_Result</a></code>
-            </td>
-        </tr></table>
-
 ## DoNotDisturb {#DoNotDisturb}
 *Defined in [fuchsia.settings/do_not_disturb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/do_not_disturb.fidl#16)*
 
@@ -338,29 +338,6 @@ paused, silent, or hidden. High-priority disruptions like alarms can be
 allowed.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
-
-### Watch {#Watch}
-
-<p>Gets the current <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a>. Returns immediately on first
-call; subsequent calls return when the values change.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a></code>
-            </td>
-        </tr></table>
 
 ### Set {#Set}
 
@@ -388,17 +365,10 @@ the table performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-## Input {#Input}
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#12)*
-
-<p>Settings related to input to the device.</p>
-<p>Supported SettingsEpitaph enums:
-REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
-
 ### Watch {#Watch}
 
-<p>Gets the current [InputDeviceSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
+<p>Gets the current <a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a>. Returns immediately on first
+call; subsequent calls return when the values change.</p>
 <p>If this call fails, it is considered a fatal error and the channel
 will be closed.</p>
 
@@ -414,9 +384,16 @@ will be closed.</p>
     <tr>
             <td><code>settings</code></td>
             <td>
-                <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+                <code><a class='link' href='#DoNotDisturbSettings'>DoNotDisturbSettings</a></code>
             </td>
         </tr></table>
+
+## Input {#Input}
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#12)*
+
+<p>Settings related to input to the device.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
 
 ### Set {#Set}
 
@@ -444,6 +421,29 @@ performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
+### Watch {#Watch}
+
+<p>Gets the current [InputDeviceSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#InputDeviceSettings'>InputDeviceSettings</a></code>
+            </td>
+        </tr></table>
+
 ## Intl {#Intl}
 *Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#16)*
 
@@ -452,6 +452,32 @@ temperature units.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR,
 FILE_READ_ERROR</p>
+
+### Set {#Set}
+
+<p>Sets [IntlSettings] settings. Any field not explicitly set in the table performs a
+no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#IntlSettings'>IntlSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Intl_Set_Result'>Intl_Set_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Watch {#Watch}
 
@@ -496,88 +522,9 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Set {#Set}
-
-<p>Sets [IntlSettings] settings. Any field not explicitly set in the table performs a
-no-op, and will not make any changes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#IntlSettings'>IntlSettings</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Intl_Set_Result'>Intl_Set_Result</a></code>
-            </td>
-        </tr></table>
-
 ## Light {#Light}
 *Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#78)*
 
-
-### WatchLightGroups {#WatchLightGroups}
-
-<p>Fetches information on the controllable light groups on the device.
-Returns immediately on first call; subsequent calls return when the
-value changes.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>groups</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#LightGroup'>LightGroup</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### WatchLightGroup {#WatchLightGroup}
-
-<p>Fetches information on an individual light group on the device with the
-given name. Returns immediately on first call; subsequent calls return
-when the value changes.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>group</code></td>
-            <td>
-                <code><a class='link' href='#LightGroup'>LightGroup</a></code>
-            </td>
-        </tr></table>
 
 ### SetLightGroupValues {#SetLightGroupValues}
 
@@ -614,6 +561,59 @@ call will still succeed, but the light's value may not change.</p>
             </td>
         </tr></table>
 
+### WatchLightGroup {#WatchLightGroup}
+
+<p>Fetches information on an individual light group on the device with the
+given name. Returns immediately on first call; subsequent calls return
+when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>group</code></td>
+            <td>
+                <code><a class='link' href='#LightGroup'>LightGroup</a></code>
+            </td>
+        </tr></table>
+
+### WatchLightGroups {#WatchLightGroups}
+
+<p>Fetches information on the controllable light groups on the device.
+Returns immediately on first call; subsequent calls return when the
+value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>groups</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LightGroup'>LightGroup</a>&gt;</code>
+            </td>
+        </tr></table>
+
 ## NightMode {#NightMode}
 *Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#18)*
 
@@ -628,29 +628,6 @@ mode, the following settings apply as per night mode parameters:</p>
 </ol>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
-
-### Watch {#Watch}
-
-<p>Gets the current <a class='link' href='#NightModeSettings'>NightModeSettings</a>. Returns immediately on first
-call; subsequent calls return when the values change.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#NightModeSettings'>NightModeSettings</a></code>
-            </td>
-        </tr></table>
 
 ### Set {#Set}
 
@@ -678,12 +655,61 @@ the table performs a no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
+### Watch {#Watch}
+
+<p>Gets the current <a class='link' href='#NightModeSettings'>NightModeSettings</a>. Returns immediately on first
+call; subsequent calls return when the values change.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#NightModeSettings'>NightModeSettings</a></code>
+            </td>
+        </tr></table>
+
 ## Privacy {#Privacy}
 *Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#12)*
 
 <p>Settings related to privacy.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
+
+### Set {#Set}
+
+<p>Sets the privacy settings.</p>
+<p>Any field not explicitly set in <code>settings</code> performs a no-op, and will not make any changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#PrivacySettings'>PrivacySettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Privacy_Set_Result'>Privacy_Set_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Watch {#Watch}
 
@@ -729,61 +755,12 @@ wait on a value change before returning the new value. This follows the hanging 
             </td>
         </tr></table>
 
-### Set {#Set}
-
-<p>Sets the privacy settings.</p>
-<p>Any field not explicitly set in <code>settings</code> performs a no-op, and will not make any changes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#PrivacySettings'>PrivacySettings</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Privacy_Set_Result'>Privacy_Set_Result</a></code>
-            </td>
-        </tr></table>
-
 ## Setup {#Setup}
 *Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#12)*
 
 <p>Settings that influence the device's setup behavior.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
-
-### Watch {#Watch}
-
-<p>Gets the current [SetupSettings]. Returns immediately on first call;
-subsequent calls return when the value changes.</p>
-<p>If this call fails, it is considered a fatal error and the channel
-will be closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#SetupSettings'>SetupSettings</a></code>
-            </td>
-        </tr></table>
 
 ### Set {#Set}
 
@@ -842,12 +819,61 @@ it is empty).</p>
             </td>
         </tr></table>
 
+### Watch {#Watch}
+
+<p>Gets the current [SetupSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SetupSettings'>SetupSettings</a></code>
+            </td>
+        </tr></table>
+
 ## System {#System}
 *Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#12)*
 
 <p>Settings related to the general system.</p>
 <p>Supported SettingsEpitaph enums:
 REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
+
+### Set {#Set}
+
+<p>Changes the settings specified in [SystemSettings]. Any field not set in the table will
+not perform any system operation.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SystemSettings'>SystemSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#System_Set_Result'>System_Set_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Watch {#Watch}
 
@@ -892,35 +918,18 @@ will be closed.</p>
             </td>
         </tr></table>
 
-### Set {#Set}
-
-<p>Changes the settings specified in [SystemSettings]. Any field not set in the table will
-not perform any system operation.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#SystemSettings'>SystemSettings</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#System_Set_Result'>System_Set_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
+
+### Accessibility_Set_Response {#Accessibility_Set_Response}
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
 
 ### Accessibility_Watch_Response {#Accessibility_Watch_Response}
 *Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
@@ -938,8 +947,8 @@ not perform any system operation.</p>
         </tr>
 </table>
 
-### Accessibility_Set_Response {#Accessibility_Set_Response}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
+### Audio_Set_Response {#Audio_Set_Response}
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#29)*
 
 
 
@@ -963,29 +972,13 @@ not perform any system operation.</p>
         </tr>
 </table>
 
-### Audio_Set_Response {#Audio_Set_Response}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#29)*
+### Display_Set_Response {#Display_Set_Response}
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Display_Watch_Response {#Display_Watch_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Display_WatchLightSensor_Response {#Display_WatchLightSensor_Response}
@@ -1004,13 +997,20 @@ not perform any system operation.</p>
         </tr>
 </table>
 
-### Display_Set_Response {#Display_Set_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
+### Display_Watch_Response {#Display_Watch_Response}
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### DoNotDisturb_Set_Response {#DoNotDisturb_Set_Response}
@@ -1024,6 +1024,15 @@ not perform any system operation.</p>
 
 ### Input_Set_Response {#Input_Set_Response}
 *Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Intl_Set_Response {#Intl_Set_Response}
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#31)*
 
 
 
@@ -1047,15 +1056,6 @@ not perform any system operation.</p>
         </tr>
 </table>
 
-### Intl_Set_Response {#Intl_Set_Response}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#31)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### Light_SetLightGroupValues_Response {#Light_SetLightGroupValues_Response}
 *Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
 
@@ -1067,6 +1067,15 @@ not perform any system operation.</p>
 
 ### NightMode_Set_Response {#NightMode_Set_Response}
 *Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Privacy_Set_Response {#Privacy_Set_Response}
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#30)*
 
 
 
@@ -1090,8 +1099,8 @@ not perform any system operation.</p>
         </tr>
 </table>
 
-### Privacy_Set_Response {#Privacy_Set_Response}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#30)*
+### Setup_Set2_Response {#Setup_Set2_Response}
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#28)*
 
 
 
@@ -1108,8 +1117,8 @@ not perform any system operation.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Setup_Set2_Response {#Setup_Set2_Response}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#28)*
+### System_Set_Response {#System_Set_Response}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#27)*
 
 
 
@@ -1133,47 +1142,30 @@ not perform any system operation.</p>
         </tr>
 </table>
 
-### System_Set_Response {#System_Set_Response}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#27)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 
 
 ## **ENUMS**
 
-### ColorBlindnessType {#ColorBlindnessType}
+### AudioStreamSettingSource {#AudioStreamSettingSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#61)*
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#33)*
 
+<p>The source of the volume settings. The volume is set according to the source.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
+            <td><code>USER</code></td>
             <td><code>0</code></td>
-            <td><p>No color blindness.</p>
+            <td><p>The volume is set by the user. When the <code>source</code> in AudioStreamSettings is
+set to this, the audio volume is set to <code>user_volume</code>.</p>
 </td>
         </tr><tr>
-            <td><code>PROTANOMALY</code></td>
+            <td><code>SYSTEM</code></td>
             <td><code>1</code></td>
-            <td><p>Red-green color blindness due to reduced sensitivity to red light.</p>
-</td>
-        </tr><tr>
-            <td><code>DEUTERANOMALY</code></td>
-            <td><code>2</code></td>
-            <td><p>Red-green color blindness due to reduced sensitivity to green light.</p>
-</td>
-        </tr><tr>
-            <td><code>TRITANOMALY</code></td>
-            <td><code>3</code></td>
-            <td><p>Blue-yellow color blindness. It is due to reduced sensitivity to blue
-light.</p>
+            <td><p>The system takes control of the volume. This is used when the system constantly
+calculates and changes the volume. The volume is not stored for this source.</p>
 </td>
         </tr></table>
 
@@ -1220,6 +1212,37 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### ColorBlindnessType {#ColorBlindnessType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#61)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td><p>No color blindness.</p>
+</td>
+        </tr><tr>
+            <td><code>PROTANOMALY</code></td>
+            <td><code>1</code></td>
+            <td><p>Red-green color blindness due to reduced sensitivity to red light.</p>
+</td>
+        </tr><tr>
+            <td><code>DEUTERANOMALY</code></td>
+            <td><code>2</code></td>
+            <td><p>Red-green color blindness due to reduced sensitivity to green light.</p>
+</td>
+        </tr><tr>
+            <td><code>TRITANOMALY</code></td>
+            <td><code>3</code></td>
+            <td><p>Blue-yellow color blindness. It is due to reduced sensitivity to blue
+light.</p>
+</td>
+        </tr></table>
+
 ### EdgeStyle {#EdgeStyle}
 Type: <code>uint32</code>
 
@@ -1256,53 +1279,23 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioStreamSettingSource {#AudioStreamSettingSource}
+### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#33)*
+*Defined in [fuchsia.settings/settings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/settings.fidl#8)*
 
-<p>The source of the volume settings. The volume is set according to the source.</p>
+<p>Common error code used across different settings.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>USER</code></td>
-            <td><code>0</code></td>
-            <td><p>The volume is set by the user. When the <code>source</code> in AudioStreamSettings is
-set to this, the audio volume is set to <code>user_volume</code>.</p>
-</td>
-        </tr><tr>
-            <td><code>SYSTEM</code></td>
+            <td><code>FAILED</code></td>
             <td><code>1</code></td>
-            <td><p>The system takes control of the volume. This is used when the system constantly
-calculates and changes the volume. The volume is not stored for this source.</p>
-</td>
-        </tr></table>
-
-### LowLightMode {#LowLightMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#71)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>DISABLE</code></td>
-            <td><code>0</code></td>
-            <td><p>Device should not be in low-light mode.</p>
-</td>
+            <td></td>
         </tr><tr>
-            <td><code>DISABLE_IMMEDIATELY</code></td>
-            <td><code>1</code></td>
-            <td><p>Device should not be in low-light mode and should transition
-out of it immediately.</p>
-</td>
-        </tr><tr>
-            <td><code>ENABLE</code></td>
+            <td><code>UNSUPPORTED</code></td>
             <td><code>2</code></td>
-            <td><p>Device should be in low-light mode.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### HourCycle {#HourCycle}
@@ -1341,32 +1334,6 @@ maximum number that the hour indicator will ever show.</p>
 </td>
         </tr></table>
 
-### LightType {#LightType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#12)*
-
-<p>Enum describing the possible types of values for controlling a light.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>BRIGHTNESS</code></td>
-            <td><code>1</code></td>
-            <td><p>This type of light supports setting brightness to a uint8_t value.</p>
-</td>
-        </tr><tr>
-            <td><code>RGB</code></td>
-            <td><code>2</code></td>
-            <td><p>This type of light supports setting an RGB value.</p>
-</td>
-        </tr><tr>
-            <td><code>SIMPLE</code></td>
-            <td><code>3</code></td>
-            <td><p>Light can only be turned on or off.</p>
-</td>
-        </tr></table>
-
 ### LightError {#LightError}
 Type: <code>uint32</code>
 
@@ -1398,23 +1365,82 @@ LightType.</p>
 </td>
         </tr></table>
 
-### Error {#Error}
+### LightType {#LightType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/settings.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/settings.fidl#8)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#12)*
 
-<p>Common error code used across different settings.</p>
+<p>Enum describing the possible types of values for controlling a light.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>FAILED</code></td>
+            <td><code>BRIGHTNESS</code></td>
             <td><code>1</code></td>
-            <td></td>
+            <td><p>This type of light supports setting brightness to a uint8_t value.</p>
+</td>
         </tr><tr>
-            <td><code>UNSUPPORTED</code></td>
+            <td><code>RGB</code></td>
             <td><code>2</code></td>
-            <td></td>
+            <td><p>This type of light supports setting an RGB value.</p>
+</td>
+        </tr><tr>
+            <td><code>SIMPLE</code></td>
+            <td><code>3</code></td>
+            <td><p>Light can only be turned on or off.</p>
+</td>
+        </tr></table>
+
+### LoginOverride {#LoginOverride}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#37)*
+
+<p>What preferred login behavior has been set.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>1</code></td>
+            <td><p>No override has been set.</p>
+</td>
+        </tr><tr>
+            <td><code>AUTOLOGIN_GUEST</code></td>
+            <td><code>2</code></td>
+            <td><p>Do not require an account and login always as guest.</p>
+</td>
+        </tr><tr>
+            <td><code>AUTH_PROVIDER</code></td>
+            <td><code>3</code></td>
+            <td><p>Requires a provisioned account through auth provider.</p>
+</td>
+        </tr></table>
+
+### LowLightMode {#LowLightMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#71)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DISABLE</code></td>
+            <td><code>0</code></td>
+            <td><p>Device should not be in low-light mode.</p>
+</td>
+        </tr><tr>
+            <td><code>DISABLE_IMMEDIATELY</code></td>
+            <td><code>1</code></td>
+            <td><p>Device should not be in low-light mode and should transition
+out of it immediately.</p>
+</td>
+        </tr><tr>
+            <td><code>ENABLE</code></td>
+            <td><code>2</code></td>
+            <td><p>Device should be in low-light mode.</p>
+</td>
         </tr></table>
 
 ### SettingsEpitaph {#SettingsEpitaph}
@@ -1442,32 +1468,6 @@ Type: <code>uint32</code>
             <td><code>FILE_READ_ERROR</code></td>
             <td><code>4</code></td>
             <td></td>
-        </tr></table>
-
-### LoginOverride {#LoginOverride}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#37)*
-
-<p>What preferred login behavior has been set.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>1</code></td>
-            <td><p>No override has been set.</p>
-</td>
-        </tr><tr>
-            <td><code>AUTOLOGIN_GUEST</code></td>
-            <td><code>2</code></td>
-            <td><p>Do not require an account and login always as guest.</p>
-</td>
-        </tr><tr>
-            <td><code>AUTH_PROVIDER</code></td>
-            <td><code>3</code></td>
-            <td><p>Requires a provisioned account through auth provider.</p>
-</td>
         </tr></table>
 
 
@@ -1535,6 +1535,134 @@ that explains what is happening visually while there is no dialogue.</p>
 </td>
         </tr></table>
 
+### AudioInput {#AudioInput}
+
+
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#75)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the audio input is muted. Takes into consideration the hardware state.</p>
+</td>
+        </tr></table>
+
+### AudioSettings {#AudioSettings}
+
+
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#66)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>streams</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioStreamSettings'>AudioStreamSettings</a>&gt;[5]</code>
+            </td>
+            <td><p>Contains the volume setting for all audio stream settings. There should only be
+one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>input</code></td>
+            <td>
+                <code><a class='link' href='#AudioInput'>AudioInput</a></code>
+            </td>
+            <td><p>To be deprecated in favor of fuchsia.settings.InputDeviceSettings.</p>
+</td>
+        </tr></table>
+
+### AudioStreamSettings {#AudioStreamSettings}
+
+
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#54)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>stream</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
+            </td>
+            <td><p>The audio stream which the settings are applying to.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#AudioStreamSettingSource'>AudioStreamSettingSource</a></code>
+            </td>
+            <td><p>The volume of <code>stream</code> is set according to the volume settings from <code>source</code>.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>user_volume</code></td>
+            <td>
+                <code><a class='link' href='#Volume'>Volume</a></code>
+            </td>
+            <td><p>User level volume setting. If the <code>source</code> is USER, then the volume is set to
+<code>user_volume</code>.</p>
+</td>
+        </tr></table>
+
+### CaptionFontStyle {#CaptionFontStyle}
+
+
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#95)*
+
+<p>Font, size, and color of closed captions text.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>family</code></td>
+            <td>
+                <code><a class='link' href='#CaptionFontFamily'>CaptionFontFamily</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>color</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
+            </td>
+            <td><p>47 CFR §79.103(c)(2) requires at least 3-bit RGB for user override of
+closed-captions color.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>relative_size</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Size of closed captions text relative to the default captions size. A
+range of [0.5, 2] is guaranteed to be supported (as 47 CFR §79.103(c)(4)
+establishes).</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>char_edge_style</code></td>
+            <td>
+                <code><a class='link' href='#EdgeStyle'>EdgeStyle</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### CaptionsSettings {#CaptionsSettings}
 
 
@@ -1584,163 +1712,6 @@ that explains what is happening visually while there is no dialogue.</p>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
             </td>
             <td><p>Background color of the closed captions window.</p>
-</td>
-        </tr></table>
-
-### CaptionFontStyle {#CaptionFontStyle}
-
-
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#95)*
-
-<p>Font, size, and color of closed captions text.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>family</code></td>
-            <td>
-                <code><a class='link' href='#CaptionFontFamily'>CaptionFontFamily</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>color</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgba'>ColorRgba</a></code>
-            </td>
-            <td><p>47 CFR §79.103(c)(2) requires at least 3-bit RGB for user override of
-closed-captions color.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>relative_size</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Size of closed captions text relative to the default captions size. A
-range of [0.5, 2] is guaranteed to be supported (as 47 CFR §79.103(c)(4)
-establishes).</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>char_edge_style</code></td>
-            <td>
-                <code><a class='link' href='#EdgeStyle'>EdgeStyle</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Volume {#Volume}
-
-
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#44)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>level</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>The volume level ranged [0.0, 1.0]. The level maps to a dbfs value from a volume
-curve in the setting service.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if the volume should be muted. If this is true, then the volume is silent,
-regardless of <code>level</code>.</p>
-</td>
-        </tr></table>
-
-### AudioStreamSettings {#AudioStreamSettings}
-
-
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#54)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>stream</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a></code>
-            </td>
-            <td><p>The audio stream which the settings are applying to.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>source</code></td>
-            <td>
-                <code><a class='link' href='#AudioStreamSettingSource'>AudioStreamSettingSource</a></code>
-            </td>
-            <td><p>The volume of <code>stream</code> is set according to the volume settings from <code>source</code>.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>user_volume</code></td>
-            <td>
-                <code><a class='link' href='#Volume'>Volume</a></code>
-            </td>
-            <td><p>User level volume setting. If the <code>source</code> is USER, then the volume is set to
-<code>user_volume</code>.</p>
-</td>
-        </tr></table>
-
-### AudioSettings {#AudioSettings}
-
-
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#66)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>streams</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#AudioStreamSettings'>AudioStreamSettings</a>&gt;[5]</code>
-            </td>
-            <td><p>Contains the volume setting for all audio stream settings. There should only be
-one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>input</code></td>
-            <td>
-                <code><a class='link' href='#AudioInput'>AudioInput</a></code>
-            </td>
-            <td><p>To be deprecated in favor of fuchsia.settings.InputDeviceSettings.</p>
-</td>
-        </tr></table>
-
-### AudioInput {#AudioInput}
-
-
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#75)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the audio input is muted. Takes into consideration the hardware state.</p>
 </td>
         </tr></table>
 
@@ -1815,33 +1786,6 @@ settings for either mode.</p>
 </td>
         </tr></table>
 
-### LightSensorData {#LightSensorData}
-
-
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#63)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>illuminance_lux</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td><p>Brightness from the light sensor measured in lux.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>color</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
-            </td>
-            <td><p>Color measured by light sensor in rgb.</p>
-</td>
-        </tr></table>
-
 ### DoNotDisturbSettings {#DoNotDisturbSettings}
 
 
@@ -1902,31 +1846,6 @@ fields.</p>
             <td></td>
         </tr></table>
 
-### Microphone {#Microphone}
-
-
-*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#31)*
-
-<p>Settings related to the microphone.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the microphone is muted.</p>
-<p>This is only tracking the software mute state. The service will pick up the hardware state
-and combine the two states to find the overall state. If either software or hardware is
-muted, the overall state is muted. The two may be different if the device should not
-listen regardless of hardware state, or if the software state is unmuted and the user
-turns the microphone off.</p>
-</td>
-        </tr></table>
-
 ### IntlSettings {#IntlSettings}
 
 
@@ -1969,25 +1888,6 @@ turns the microphone off.</p>
             </td>
             <td><p>The preferred hour cycle.</p>
 </td>
-        </tr></table>
-
-### LightState {#LightState}
-
-
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#24)*
-
-<p>State of a given light.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#LightValue'>LightValue</a></code>
-            </td>
-            <td></td>
         </tr></table>
 
 ### LightGroup {#LightGroup}
@@ -2036,6 +1936,77 @@ visible until the light group is back on.</p>
                 <code>vector&lt;<a class='link' href='#LightState'>LightState</a>&gt;</code>
             </td>
             <td><p>States of the lights in this group.</p>
+</td>
+        </tr></table>
+
+### LightSensorData {#LightSensorData}
+
+
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#63)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>illuminance_lux</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>Brightness from the light sensor measured in lux.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>color</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
+            </td>
+            <td><p>Color measured by light sensor in rgb.</p>
+</td>
+        </tr></table>
+
+### LightState {#LightState}
+
+
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#24)*
+
+<p>State of a given light.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#LightValue'>LightValue</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Microphone {#Microphone}
+
+
+*Defined in [fuchsia.settings/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/input.fidl#31)*
+
+<p>Settings related to the microphone.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the microphone is muted.</p>
+<p>This is only tracking the software mute state. The service will pick up the hardware state
+and combine the two states to find the overall state. If either software or hardware is
+muted, the overall state is muted. The two may be different if the device should not
+listen regardless of hardware state, or if the software state is unmuted and the user
+turns the microphone off.</p>
 </td>
         </tr></table>
 
@@ -2119,28 +2090,38 @@ over during setup.</p>
 </td>
         </tr></table>
 
+### Volume {#Volume}
 
 
-## **UNIONS**
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#44)*
 
-### Accessibility_Watch_Result {#Accessibility_Watch_Result}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>level</code></td>
             <td>
-                <code><a class='link' href='#Accessibility_Watch_Response'>Accessibility_Watch_Response</a></code>
+                <code>float32</code>
             </td>
-            <td></td>
+            <td><p>The volume level ranged [0.0, 1.0]. The level maps to a dbfs value from a volume
+curve in the setting service.</p>
+</td>
         </tr><tr>
-            <td><code>err</code></td>
+            <td>2</td>
+            <td><code>muted</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code>bool</code>
             </td>
-            <td></td>
+            <td><p>True if the volume should be muted. If this is true, then the volume is silent,
+regardless of <code>level</code>.</p>
+</td>
         </tr></table>
+
+
+
+## **UNIONS**
 
 ### Accessibility_Set_Result {#Accessibility_Set_Result}
 *Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
@@ -2161,15 +2142,15 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Audio_Watch_Result {#Audio_Watch_Result}
-*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#17)*
+### Accessibility_Watch_Result {#Accessibility_Watch_Result}
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Audio_Watch_Response'>Audio_Watch_Response</a></code>
+                <code><a class='link' href='#Accessibility_Watch_Response'>Accessibility_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2199,15 +2180,34 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Display_Watch_Result {#Display_Watch_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
+### Audio_Watch_Result {#Audio_Watch_Result}
+*Defined in [fuchsia.settings/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/audio.fidl#17)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Display_Watch_Response'>Display_Watch_Response</a></code>
+                <code><a class='link' href='#Audio_Watch_Response'>Audio_Watch_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Display_Set_Result {#Display_Set_Result}
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Display_Set_Response'>Display_Set_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2237,15 +2237,15 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Display_Set_Result {#Display_Set_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
+### Display_Watch_Result {#Display_Watch_Result}
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Display_Set_Response'>Display_Set_Response</a></code>
+                <code><a class='link' href='#Display_Watch_Response'>Display_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2294,25 +2294,6 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Intl_Watch_Result {#Intl_Watch_Result}
-*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#19)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Intl_Watch_Response'>Intl_Watch_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### Intl_Set_Result {#Intl_Set_Result}
 *Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#31)*
 
@@ -2332,21 +2313,21 @@ over during setup.</p>
             <td></td>
         </tr></table>
 
-### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
+### Intl_Watch_Result {#Intl_Watch_Result}
+*Defined in [fuchsia.settings/intl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/intl.fidl#19)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Light_SetLightGroupValues_Response'>Light_SetLightGroupValues_Response</a></code>
+                <code><a class='link' href='#Intl_Watch_Response'>Intl_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#LightError'>LightError</a></code>
+                <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -2382,6 +2363,25 @@ to 255, where 0 means the light is off.</p>
 </td>
         </tr></table>
 
+### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Light_SetLightGroupValues_Response'>Light_SetLightGroupValues_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#LightError'>LightError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### NightMode_Set_Result {#NightMode_Set_Result}
 *Defined in [fuchsia.settings/night_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/night_mode.fidl#28)*
 
@@ -2391,25 +2391,6 @@ to 255, where 0 means the light is off.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#NightMode_Set_Response'>NightMode_Set_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Privacy_Watch_Result {#Privacy_Watch_Result}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#15)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Privacy_Watch_Response'>Privacy_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2439,15 +2420,15 @@ to 255, where 0 means the light is off.</p>
             <td></td>
         </tr></table>
 
-### Setup_Set_Result {#Setup_Set_Result}
-*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#25)*
+### Privacy_Watch_Result {#Privacy_Watch_Result}
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#15)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
+                <code><a class='link' href='#Privacy_Watch_Response'>Privacy_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2477,15 +2458,15 @@ to 255, where 0 means the light is off.</p>
             <td></td>
         </tr></table>
 
-### System_Watch_Result {#System_Watch_Result}
-*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#15)*
+### Setup_Set_Result {#Setup_Set_Result}
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#25)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#System_Watch_Response'>System_Watch_Response</a></code>
+                <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -2505,6 +2486,25 @@ to 255, where 0 means the light is off.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#System_Set_Response'>System_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### System_Watch_Result {#System_Watch_Result}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#15)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#System_Watch_Response'>System_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

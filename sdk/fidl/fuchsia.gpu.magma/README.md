@@ -9,6 +9,72 @@
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#20)*
 
 
+### Connect {#Connect}
+
+<p>Get the magma ipc channels.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>client_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>primary_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>notification_channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+### DumpState {#DumpState}
+
+<p>Dumps driver and hardware state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dump_type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### GetUnitTestStatus {#GetUnitTestStatus}
+
+<p>For testing only - on non-test drivers this will close the channel.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ### Query {#Query}
 
 <p>Get a parameter.</p>
@@ -59,52 +125,6 @@
             </td>
         </tr></table>
 
-### Connect {#Connect}
-
-<p>Get the magma ipc channels.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>client_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>primary_channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>notification_channel</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-### DumpState {#DumpState}
-
-<p>Dumps driver and hardware state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dump_type</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
 ### TestRestart {#TestRestart}
 
 <p>For testing only.</p>
@@ -116,9 +136,15 @@
 
 
 
-### GetUnitTestStatus {#GetUnitTestStatus}
+## PerformanceCounterAccess {#PerformanceCounterAccess}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#134)*
 
-<p>For testing only - on non-test drivers this will close the channel.</p>
+<p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
+
+### GetPerformanceCountToken {#GetPerformanceCountToken}
+
+<p>This access token is not used as an event, but is instead passed to
+Primary.EnablePerformanceCounterAccess.</p>
 
 #### Request
 <table>
@@ -130,9 +156,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>access_token</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code>handle&lt;event&gt;</code>
             </td>
         </tr></table>
 
@@ -140,25 +166,28 @@
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#54)*
 
 
-### ImportBuffer {#ImportBuffer}
+### AccessPerformanceCounters {#AccessPerformanceCounters}
 
-<p>Imports a buffer for use in the system driver.</p>
+<p>Tries to enable performance counter FIDL messages. To be successful, |access_token| must
+have been returned by PerformanceCounterAccess.GetPerformanceCountToken() from the matching
+device.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>buffer</code></td>
+            <td><code>access_token</code></td>
             <td>
-                <code>handle&lt;vmo&gt;</code>
+                <code>handle&lt;event&gt;</code>
             </td>
         </tr></table>
 
 
 
-### ReleaseBuffer {#ReleaseBuffer}
+### CommitBuffer {#CommitBuffer}
 
-<p>Destroys the buffer with <code>buffer_id</code> within this connection.</p>
+<p>Ensures that <code>page_count</code> pages starting at <code>page_offset</code> from the beginning of the
+buffer are backed by physical memory.</p>
 
 #### Request
 <table>
@@ -168,47 +197,15 @@
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
-        </tr></table>
-
-
-
-### ImportObject {#ImportObject}
-
-<p>Imports an object for use in the system driver.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>object</code></td>
+        </tr><tr>
+            <td><code>page_offset</code></td>
             <td>
-                <code>handle&lt;handle&gt;</code>
+                <code>uint64</code>
             </td>
         </tr><tr>
-            <td><code>object_type</code></td>
+            <td><code>page_count</code></td>
             <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
-### ReleaseObject {#ReleaseObject}
-
-<p>Destroys the object with <code>object_id</code> within this connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>object_id</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-        </tr><tr>
-            <td><code>object_type</code></td>
-            <td>
-                <code>uint32</code>
+                <code>uint64</code>
             </td>
         </tr></table>
 
@@ -243,6 +240,17 @@
                 <code>uint32</code>
             </td>
         </tr></table>
+
+
+
+### EnableFlowControl {#EnableFlowControl}
+
+<p>Enables the events OnNotifyMessagesConsumed and OnNotifyMemoryImported.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
@@ -328,6 +336,63 @@
             </td>
         </tr></table>
 
+### ImportBuffer {#ImportBuffer}
+
+<p>Imports a buffer for use in the system driver.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### ImportObject {#ImportObject}
+
+<p>Imports an object for use in the system driver.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>object</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>object_type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### IsPerformanceCounterAccessEnabled {#IsPerformanceCounterAccessEnabled}
+
+<p>Returns true if any AccessPerformanceCounters message has succeeded.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### MapBufferGpu {#MapBufferGpu}
 
 <p>Maps <code>page_count</code> pages of <code>buffer</code> from <code>page_offset</code> onto the GPU in the connection's
@@ -366,124 +431,6 @@ specify how the GPU can access the buffer.</p>
 
 
 
-### UnmapBufferGpu {#UnmapBufferGpu}
-
-<p>Releases the mapping at <code>gpu_va</code> from the GPU.
-Buffers will also be implicitly unmapped when released.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_id</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-        </tr><tr>
-            <td><code>gpu_va</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### CommitBuffer {#CommitBuffer}
-
-<p>Ensures that <code>page_count</code> pages starting at <code>page_offset</code> from the beginning of the
-buffer are backed by physical memory.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_id</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-        </tr><tr>
-            <td><code>page_offset</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>page_count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### AccessPerformanceCounters {#AccessPerformanceCounters}
-
-<p>Tries to enable performance counter FIDL messages. To be successful, |access_token| must
-have been returned by PerformanceCounterAccess.GetPerformanceCountToken() from the matching
-device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>access_token</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### IsPerformanceCounterAccessEnabled {#IsPerformanceCounterAccessEnabled}
-
-<p>Returns true if any AccessPerformanceCounters message has succeeded.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### EnableFlowControl {#EnableFlowControl}
-
-<p>Enables the events OnNotifyMessagesConsumed and OnNotifyMemoryImported.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### OnNotifyMessagesConsumed {#OnNotifyMessagesConsumed}
-
-<p>Indicates the given number of messages were consumed by the server.
-The caller should limit the number of inflight messages:
-(messages sent - server consumed) &lt;= Max (see QueryId::MAXIMUM_INFLIGHT_PARAMS).
-Messages are actually consumed by the server as quickly as possible, however this event
-is sent by the server only when the consumed count reaches half the maximum.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
 ### OnNotifyMemoryImported {#OnNotifyMemoryImported}
 
 <p>Indicates the given number of buffer memory bytes were imported by the server.
@@ -508,35 +455,111 @@ ImportBuffer message regardless of its size.</p>
             </td>
         </tr></table>
 
-## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#134)*
+### OnNotifyMessagesConsumed {#OnNotifyMessagesConsumed}
 
-<p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
+<p>Indicates the given number of messages were consumed by the server.
+The caller should limit the number of inflight messages:
+(messages sent - server consumed) &lt;= Max (see QueryId::MAXIMUM_INFLIGHT_PARAMS).
+Messages are actually consumed by the server as quickly as possible, however this event
+is sent by the server only when the consumed count reaches half the maximum.</p>
 
-### GetPerformanceCountToken {#GetPerformanceCountToken}
-
-<p>This access token is not used as an event, but is instead passed to
-Primary.EnablePerformanceCounterAccess.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>access_token</code></td>
+            <td><code>count</code></td>
             <td>
-                <code>handle&lt;event&gt;</code>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### ReleaseBuffer {#ReleaseBuffer}
+
+<p>Destroys the buffer with <code>buffer_id</code> within this connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
         </tr></table>
 
 
 
+### ReleaseObject {#ReleaseObject}
+
+<p>Destroys the object with <code>object_id</code> within this connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>object_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>object_type</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### UnmapBufferGpu {#UnmapBufferGpu}
+
+<p>Releases the mapping at <code>gpu_va</code> from the GPU.
+Buffers will also be implicitly unmapped when released.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>gpu_va</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
+
+
 ## **STRUCTS**
+
+### CommandBuffer {#CommandBuffer}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>batch_buffer_resource_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>batch_start_offset</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Resource {#Resource}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#43)*
@@ -562,29 +585,6 @@ Primary.EnablePerformanceCounterAccess.</p>
             <td><code>length</code></td>
             <td>
                 <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CommandBuffer {#CommandBuffer}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#49)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>batch_buffer_resource_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>batch_start_offset</code></td>
-            <td>
-                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>

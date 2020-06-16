@@ -43,6 +43,25 @@ and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
 <p>TODO(SCN-1198): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
+### Attach {#Attach}
+
+<p>Attaches the View to Scenic's scene graph. Must only be called once per
+<code>View</code> lifetime.</p>
+<p>The View's implementation should pass the <code>view_token</code> to Scenic
+using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>view_token</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetConfig {#SetConfig}
 
 <p>Updates the View's configuration.</p>
@@ -58,25 +77,6 @@ View's client should set the configuration prior to calling
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#ViewConfig'>ViewConfig</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Attach {#Attach}
-
-<p>Attaches the View to Scenic's scene graph. Must only be called once per
-<code>View</code> lifetime.</p>
-<p>The View's implementation should pass the <code>view_token</code> to Scenic
-using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>view_token</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
             </td>
         </tr></table>
 

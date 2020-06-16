@@ -5,6 +5,36 @@
 
 ## **PROTOCOLS**
 
+## AttemptsMonitor {#AttemptsMonitor}
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#8)*
+
+<p>Monitors update attempts as they start.</p>
+
+### OnStart {#OnStart}
+
+<p>Emitted when a new update attempt has started.</p>
+<ul>
+<li>request <code>attempt_id</code> UUID identifying this update attempt.</li>
+<li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
+</ul>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attempt_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>monitor</code></td>
+            <td>
+                <code><a class='link' href='#Monitor'>Monitor</a></code>
+            </td>
+        </tr></table>
+
 ## Installer {#Installer}
 *Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#14)*
 
@@ -70,6 +100,82 @@ that attempt, every field in the result will be absent.</p>
             </td>
         </tr></table>
 
+### MonitorAllUpdates {#MonitorAllUpdates}
+
+<p>Monitor all update attempts as they start, as well as an in-progress
+attempt, if there is one.</p>
+<ul>
+<li>request <code>attempts_monitor</code> A protocol on which to receive <a class='link' href='#Monitor'>Monitor</a>
+instances as update attempts start.</li>
+<li>request <code>monitor_options</code> Configuration options to control the behavior of the
+given <a class='link' href='#Monitor'>Monitor</a>.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attempts_monitor</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AttemptsMonitor'>AttemptsMonitor</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>monitor_options</code></td>
+            <td>
+                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
+            </td>
+        </tr></table>
+
+
+
+### MonitorUpdate {#MonitorUpdate}
+
+<p>Attempt to monitor a specific update attempt, if it exists. This API
+will not start an update if one is not already running.</p>
+<ul>
+<li>request <code>attempt_id</code> UUID identifying the requested update attempt. If
+not given, monitor any active update attempt.</li>
+<li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
+<li>request <code>monitor_options</code> Configuration options to control the behavior of the
+given <a class='link' href='#Monitor'>Monitor</a>.</li>
+</ul>
+<ul>
+<li>response <code>attached</code> Whether or not the provided monitor was attached
+to an in-progress update attempt. If false, monitor will be closed
+by the server.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attempt_id</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+        </tr><tr>
+            <td><code>monitor</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>monitor_options</code></td>
+            <td>
+                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>attached</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### StartUpdate {#StartUpdate}
 
 <p>Start an update if one is not running, or attach to a pending update
@@ -125,112 +231,6 @@ attempts that start post-reboot.</li>
             </td>
         </tr></table>
 
-### MonitorUpdate {#MonitorUpdate}
-
-<p>Attempt to monitor a specific update attempt, if it exists. This API
-will not start an update if one is not already running.</p>
-<ul>
-<li>request <code>attempt_id</code> UUID identifying the requested update attempt. If
-not given, monitor any active update attempt.</li>
-<li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
-<li>request <code>monitor_options</code> Configuration options to control the behavior of the
-given <a class='link' href='#Monitor'>Monitor</a>.</li>
-</ul>
-<ul>
-<li>response <code>attached</code> Whether or not the provided monitor was attached
-to an in-progress update attempt. If false, monitor will be closed
-by the server.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>attempt_id</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor_options</code></td>
-            <td>
-                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>attached</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### MonitorAllUpdates {#MonitorAllUpdates}
-
-<p>Monitor all update attempts as they start, as well as an in-progress
-attempt, if there is one.</p>
-<ul>
-<li>request <code>attempts_monitor</code> A protocol on which to receive <a class='link' href='#Monitor'>Monitor</a>
-instances as update attempts start.</li>
-<li>request <code>monitor_options</code> Configuration options to control the behavior of the
-given <a class='link' href='#Monitor'>Monitor</a>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>attempts_monitor</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AttemptsMonitor'>AttemptsMonitor</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor_options</code></td>
-            <td>
-                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
-            </td>
-        </tr></table>
-
-
-
-## AttemptsMonitor {#AttemptsMonitor}
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#8)*
-
-<p>Monitors update attempts as they start.</p>
-
-### OnStart {#OnStart}
-
-<p>Emitted when a new update attempt has started.</p>
-<ul>
-<li>request <code>attempt_id</code> UUID identifying this update attempt.</li>
-<li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
-</ul>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>attempt_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor</code></td>
-            <td>
-                <code><a class='link' href='#Monitor'>Monitor</a></code>
-            </td>
-        </tr></table>
-
 ## Monitor {#Monitor}
 *Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#23)*
 
@@ -240,25 +240,6 @@ given <a class='link' href='#Monitor'>Monitor</a>.</li>
 the protocol that the client must consume. Clients that attach to an attempt
 will be sent any events they may have missed (by attaching to an update
 attempt after it has started, for example).</p>
-
-### OnStateEnter {#OnStateEnter}
-
-<p>Emitted when transitioning from one state to another.</p>
-<ul>
-<li>response <code>state</code> The new state.</li>
-</ul>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-        </tr></table>
 
 ### GetNextProgress {#GetNextProgress}
 
@@ -283,6 +264,25 @@ failed), this API immediately returns the final progress.</p>
             <td><code>progress</code></td>
             <td>
                 <code><a class='link' href='#Progress'>Progress</a></code>
+            </td>
+        </tr></table>
+
+### OnStateEnter {#OnStateEnter}
+
+<p>Emitted when transitioning from one state to another.</p>
+<ul>
+<li>response <code>state</code> The new state.</li>
+</ul>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#State'>State</a></code>
             </td>
         </tr></table>
 
@@ -396,6 +396,94 @@ these and will not transition out of them.</p>
 
 ## **TABLES**
 
+### MonitorOptions {#MonitorOptions}
+
+
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#109)*
+
+<p>Configuration options for the <a class='link' href='#Monitor'>Monitor</a> protocol.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>should_notify</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>True if events should be sent over the <a class='link' href='#Monitor'>Monitor</a> protocol. Assumed to
+be false if absent.</p>
+</td>
+        </tr></table>
+
+### Options {#Options}
+
+
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#103)*
+
+<p>Configuration options for an update attempt.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>initiator</code></td>
+            <td>
+                <code><a class='link' href='#Initiator'>Initiator</a></code>
+            </td>
+            <td><p>What initiated this update attempt. Required.</p>
+</td>
+        </tr></table>
+
+### Progress {#Progress}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#91)*
+
+<p>State of an update attempt.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#State'>State</a></code>
+            </td>
+            <td><p>The current state of the update. Always present.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>percent_complete</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>When not present, progress is not yet known. When present, must be less
+than or equal to <a class='link' href='#PERCENT_MAX'>PERCENT_MAX</a>.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>download_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of bytes that must be downloaded to apply this update.
+Populated during <a class='link' href='#State.PREPARE'>State.PREPARE</a>.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>bytes_downloaded</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of bytes downloaded during this update attempt. Less than or
+equal to <a class='link' href='#download_size'>download_size</a>.</p>
+</td>
+        </tr></table>
+
 ### UpdateResult {#UpdateResult}
 
 
@@ -453,94 +541,6 @@ these and will not transition out of them.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>When this update attempt started. Always present.</p>
-</td>
-        </tr></table>
-
-### Options {#Options}
-
-
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#103)*
-
-<p>Configuration options for an update attempt.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>initiator</code></td>
-            <td>
-                <code><a class='link' href='#Initiator'>Initiator</a></code>
-            </td>
-            <td><p>What initiated this update attempt. Required.</p>
-</td>
-        </tr></table>
-
-### MonitorOptions {#MonitorOptions}
-
-
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#109)*
-
-<p>Configuration options for the <a class='link' href='#Monitor'>Monitor</a> protocol.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>should_notify</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>True if events should be sent over the <a class='link' href='#Monitor'>Monitor</a> protocol. Assumed to
-be false if absent.</p>
-</td>
-        </tr></table>
-
-### Progress {#Progress}
-
-
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#91)*
-
-<p>State of an update attempt.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#State'>State</a></code>
-            </td>
-            <td><p>The current state of the update. Always present.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>percent_complete</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td><p>When not present, progress is not yet known. When present, must be less
-than or equal to <a class='link' href='#PERCENT_MAX'>PERCENT_MAX</a>.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>download_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The number of bytes that must be downloaded to apply this update.
-Populated during <a class='link' href='#State.PREPARE'>State.PREPARE</a>.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>bytes_downloaded</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The number of bytes downloaded during this update attempt. Less than or
-equal to <a class='link' href='#download_size'>download_size</a>.</p>
 </td>
         </tr></table>
 

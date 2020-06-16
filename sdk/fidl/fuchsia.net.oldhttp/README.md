@@ -28,33 +28,6 @@
 *Defined in [fuchsia.net.oldhttp/url_loader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.oldhttp/url_loader.fidl#21)*
 
 
-### Start {#Start}
-
-<p>Loads the given <code>request</code>, asynchronously producing <code>response</code>. Consult
-<code>response</code> to determine if the request resulted in an error, was
-redirected, or has a response body to be consumed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code><a class='link' href='#URLRequest'>URLRequest</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#URLResponse'>URLResponse</a></code>
-            </td>
-        </tr></table>
-
 ### FollowRedirect {#FollowRedirect}
 
 <p>If the request passed to <code>Start</code> had <code>auto_follow_redirects</code> set to false,
@@ -94,6 +67,33 @@ then upon receiving an URLResponse with a non-NULL <code>redirect_url</code> fie
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#URLLoaderStatus'>URLLoaderStatus</a></code>
+            </td>
+        </tr></table>
+
+### Start {#Start}
+
+<p>Loads the given <code>request</code>, asynchronously producing <code>response</code>. Consult
+<code>response</code> to determine if the request resulted in an error, was
+redirected, or has a response body to be consumed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>request</code></td>
+            <td>
+                <code><a class='link' href='#URLRequest'>URLRequest</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#URLResponse'>URLResponse</a></code>
             </td>
         </tr></table>
 

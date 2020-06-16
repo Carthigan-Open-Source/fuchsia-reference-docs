@@ -5,156 +5,6 @@
 
 ## **PROTOCOLS**
 
-## TestHarness {#TestHarness}
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#30)*
-
-<p>The <code>TestHarness</code> service is used to run the modular runtime under a
-hermetic environment and drive integration tests under it. Tests may use
-this service to intercept components and assume their role. Additionally,
-tests may use <code>TestHarness/ConnectToModularService()</code> to get capabilities
-for controlling stories (using PuppetMaster) and connecting to agents
-(using ComponentContext).</p>
-<p>Closing the <code>TestHarness</code> connection will kill the <code>TestHarness</code> environment
-including the modular runtime running under it.</p>
-<p>On error, this connection is closed with the following epitaphs:</p>
-<ul>
-<li><code>ZX_ERR_INVALID_ARGS</code>: Run() failed to execute succesfully.</li>
-<li><code>ZX_ERR_BAD_STATE</code>: Other methods are called before Run() is called.</li>
-<li><code>ZX_ERR_ALREADY_BOUND</code>: Run() was already called.</li>
-<li><code>ZX_ERR_ALREADY_EXISTS</code>: The same environment service is being provided
-twice.</li>
-</ul>
-
-### Run {#Run}
-
-<p>Initializes an instance of the modular runtime in an enclosed
-environment, configured with parameters provided in <code>spec</code>. Closing the
-<code>TestHarness</code> connection will kill the enclosed environment.</p>
-<p>This protocol connection is closed if Run() fails, with the following
-epitaphs:</p>
-<ul>
-<li><code>ZX_ERR_INVALID_ARGS</code>: <code>spec</code> is mal-formed.</li>
-<li><code>ZX_ERR_ALREADY_EXISTS</code>: The same environment service is being provided
-twice in <code>spec.env_services</code></li>
-<li><code>ZX_ERR_ALREADY_BOUND</code>: Run() was already called.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>spec</code></td>
-            <td>
-                <code><a class='link' href='#TestHarnessSpec'>TestHarnessSpec</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnNewComponent {#OnNewComponent}
-
-<p>This event is sent when a component specified in
-<code>TestHarnessSpec.components_to_intercept</code> is created.
-<code>startup_info.launch_info.url</code> contains the component URL.</p>
-<p>Closing <code>intercepted_component</code> will signal to the component manager
-that this component has exited unexpectedly. Prefer to use
-InterceptedComponent/Exit to provide exit code and reason.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>startup_info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#StartupInfo'>StartupInfo</a></code>
-            </td>
-        </tr><tr>
-            <td><code>intercepted_component</code></td>
-            <td>
-                <code><a class='link' href='#InterceptedComponent'>InterceptedComponent</a></code>
-            </td>
-        </tr></table>
-
-### ConnectToModularService {#ConnectToModularService}
-
-<p>Tests may use this method to connect to services provided by the modular
-runtime. These services share the same component namespace for any
-resources they create (e.g., entities, message queues, and module
-names).</p>
-<p>This protocol connection is closed with the following epitaphs:</p>
-<ul>
-<li><code>ZX_ERR_BAD_STATE</code>: if <code>ConnectToModularService()</code> is called before
-<code>Run()</code>.</li>
-<li><code>ZX_ERR_INVALID_ARGS</code>: if <code>service</code> is not set to a value.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service</code></td>
-            <td>
-                <code><a class='link' href='#ModularService'>ModularService</a></code>
-            </td>
-        </tr></table>
-
-
-
-### ConnectToEnvironmentService {#ConnectToEnvironmentService}
-
-<p>Connects to environment services injected into the TestHarness
-environment.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ParseConfig {#ParseConfig}
-
-<p>Parses a JSON modular configuration string into BasemgrConfig and
-SessionmgrConfig. This method may be called before <code>Run()</code> is called.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>basemgr_config</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#BasemgrConfig'>BasemgrConfig</a></code>
-            </td>
-        </tr><tr>
-            <td><code>sessionmgr_config</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#SessionmgrConfig'>SessionmgrConfig</a></code>
-            </td>
-        </tr></table>
-
 ## InterceptedComponent {#InterceptedComponent}
 *Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#85)*
 
@@ -198,6 +48,156 @@ is sent, and this InterceptedComponent handle is closed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## TestHarness {#TestHarness}
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#30)*
+
+<p>The <code>TestHarness</code> service is used to run the modular runtime under a
+hermetic environment and drive integration tests under it. Tests may use
+this service to intercept components and assume their role. Additionally,
+tests may use <code>TestHarness/ConnectToModularService()</code> to get capabilities
+for controlling stories (using PuppetMaster) and connecting to agents
+(using ComponentContext).</p>
+<p>Closing the <code>TestHarness</code> connection will kill the <code>TestHarness</code> environment
+including the modular runtime running under it.</p>
+<p>On error, this connection is closed with the following epitaphs:</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: Run() failed to execute succesfully.</li>
+<li><code>ZX_ERR_BAD_STATE</code>: Other methods are called before Run() is called.</li>
+<li><code>ZX_ERR_ALREADY_BOUND</code>: Run() was already called.</li>
+<li><code>ZX_ERR_ALREADY_EXISTS</code>: The same environment service is being provided
+twice.</li>
+</ul>
+
+### ConnectToEnvironmentService {#ConnectToEnvironmentService}
+
+<p>Connects to environment services injected into the TestHarness
+environment.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### ConnectToModularService {#ConnectToModularService}
+
+<p>Tests may use this method to connect to services provided by the modular
+runtime. These services share the same component namespace for any
+resources they create (e.g., entities, message queues, and module
+names).</p>
+<p>This protocol connection is closed with the following epitaphs:</p>
+<ul>
+<li><code>ZX_ERR_BAD_STATE</code>: if <code>ConnectToModularService()</code> is called before
+<code>Run()</code>.</li>
+<li><code>ZX_ERR_INVALID_ARGS</code>: if <code>service</code> is not set to a value.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#ModularService'>ModularService</a></code>
+            </td>
+        </tr></table>
+
+
+
+### OnNewComponent {#OnNewComponent}
+
+<p>This event is sent when a component specified in
+<code>TestHarnessSpec.components_to_intercept</code> is created.
+<code>startup_info.launch_info.url</code> contains the component URL.</p>
+<p>Closing <code>intercepted_component</code> will signal to the component manager
+that this component has exited unexpectedly. Prefer to use
+InterceptedComponent/Exit to provide exit code and reason.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>startup_info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#StartupInfo'>StartupInfo</a></code>
+            </td>
+        </tr><tr>
+            <td><code>intercepted_component</code></td>
+            <td>
+                <code><a class='link' href='#InterceptedComponent'>InterceptedComponent</a></code>
+            </td>
+        </tr></table>
+
+### ParseConfig {#ParseConfig}
+
+<p>Parses a JSON modular configuration string into BasemgrConfig and
+SessionmgrConfig. This method may be called before <code>Run()</code> is called.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>basemgr_config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#BasemgrConfig'>BasemgrConfig</a></code>
+            </td>
+        </tr><tr>
+            <td><code>sessionmgr_config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#SessionmgrConfig'>SessionmgrConfig</a></code>
+            </td>
+        </tr></table>
+
+### Run {#Run}
+
+<p>Initializes an instance of the modular runtime in an enclosed
+environment, configured with parameters provided in <code>spec</code>. Closing the
+<code>TestHarness</code> connection will kill the enclosed environment.</p>
+<p>This protocol connection is closed if Run() fails, with the following
+epitaphs:</p>
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code>: <code>spec</code> is mal-formed.</li>
+<li><code>ZX_ERR_ALREADY_EXISTS</code>: The same environment service is being provided
+twice in <code>spec.env_services</code></li>
+<li><code>ZX_ERR_ALREADY_BOUND</code>: Run() was already called.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>spec</code></td>
+            <td>
+                <code><a class='link' href='#TestHarnessSpec'>TestHarnessSpec</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
@@ -234,6 +234,84 @@ The service is retrieved from this component's /out/svc namespace.</p>
 
 
 ## **TABLES**
+
+### EnvironmentServicesSpec {#EnvironmentServicesSpec}
+
+
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#165)*
+
+<p>Options for configuring the test harness environment with services.</p>
+<p>If the same service is provided in more than one place, <code>TestHarness</code>
+connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>service_dir</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+            <td><p>A directory of services to be provided to the test harness environment.</p>
+<p>Optional.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>services_from_components</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ComponentService'>ComponentService</a>&gt;</code>
+            </td>
+            <td><p>A list of services provided by components to inject into the test
+harness environment. Multiple services may be provided by the same
+component, but only one instance of the component is launched to serve
+its services. Components are started when one of their services is
+requested, and are kept alive for the duration of the test harness
+environment's life.</p>
+<p>Optional.</p>
+</td>
+        </tr></table>
+
+### InterceptSpec {#InterceptSpec}
+
+
+*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#194)*
+
+<p>Describes a component to intercept. Malformed parameters result in closing
+<code>TestHarness</code> with a <code>ZX_ERR_INVALID_ARGS</code> epitaph.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>component_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+            <td><p>Required. Must be a valid component URL (e.g., fuchsia-pkg://..), or is
+considered malformed.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>extra_cmx_contents</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td><p>The .cmx contents of this component's manifest. A minimal manifest is
+constructed by default. If set, the contents of <code>extra_cmx_contents</code>
+override the default constructed manifest, which only has the required
+&quot;program.binary&quot; field defined.</p>
+<p><code>extra_cmx_contents</code> must be a valid .cmx JSON. Example:</p>
+<p>{
+&quot;sandbox&quot;: {
+&quot;services&quot;: [
+&quot;fuchsia.sys.Launcher&quot;,
+]
+}
+}</p>
+</td>
+        </tr></table>
 
 ### TestHarnessSpec {#TestHarnessSpec}
 
@@ -339,84 +417,6 @@ parent environment.</p>
                 <code></code>
             </td>
             <td></td>
-        </tr></table>
-
-### EnvironmentServicesSpec {#EnvironmentServicesSpec}
-
-
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#165)*
-
-<p>Options for configuring the test harness environment with services.</p>
-<p>If the same service is provided in more than one place, <code>TestHarness</code>
-connection is closed with a <code>ZX_ERR_ALREADY_EXISTS</code> epitaph.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>service_dir</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-            <td><p>A directory of services to be provided to the test harness environment.</p>
-<p>Optional.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>services_from_components</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ComponentService'>ComponentService</a>&gt;</code>
-            </td>
-            <td><p>A list of services provided by components to inject into the test
-harness environment. Multiple services may be provided by the same
-component, but only one instance of the component is launched to serve
-its services. Components are started when one of their services is
-requested, and are kept alive for the duration of the test harness
-environment's life.</p>
-<p>Optional.</p>
-</td>
-        </tr></table>
-
-### InterceptSpec {#InterceptSpec}
-
-
-*Defined in [fuchsia.modular.testing/test_harness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.testing/test_harness.fidl#194)*
-
-<p>Describes a component to intercept. Malformed parameters result in closing
-<code>TestHarness</code> with a <code>ZX_ERR_INVALID_ARGS</code> epitaph.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>component_url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
-            </td>
-            <td><p>Required. Must be a valid component URL (e.g., fuchsia-pkg://..), or is
-considered malformed.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>extra_cmx_contents</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td><p>The .cmx contents of this component's manifest. A minimal manifest is
-constructed by default. If set, the contents of <code>extra_cmx_contents</code>
-override the default constructed manifest, which only has the required
-&quot;program.binary&quot; field defined.</p>
-<p><code>extra_cmx_contents</code> must be a valid .cmx JSON. Example:</p>
-<p>{
-&quot;sandbox&quot;: {
-&quot;services&quot;: [
-&quot;fuchsia.sys.Launcher&quot;,
-]
-}
-}</p>
-</td>
         </tr></table>
 
 

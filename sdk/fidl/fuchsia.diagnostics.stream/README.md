@@ -51,6 +51,23 @@ records that are generated while the retriever drains the buffer. Double bufferi
 recommended to prevent excessive blocking, but this protocol does not mandate a specific
 approach to handling records generated while buffers are full.</p>
 
+### OnBufferDone {#OnBufferDone}
+
+<p>Asks the connected retriever to finish working with <code>buffer</code>, usually because the <code>Source</code>
+does not intend to write further records.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
 ### OnBufferInit {#OnBufferInit}
 
 <p>Notifies the connected retriever of a new stream buffer. Should be emitted as soon as each
@@ -66,23 +83,6 @@ buffer is (re)initialized.</p>
             <td><code>latest</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-### OnBufferDone {#OnBufferDone}
-
-<p>Asks the connected retriever to finish working with <code>buffer</code>, usually because the <code>Source</code>
-does not intend to write further records.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
         </tr></table>
 
@@ -107,6 +107,32 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
 
 
 ## **STRUCTS**
+
+### Argument {#Argument}
+*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#33)*
+
+<p>A named key-value pair in the diagnostic record.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+            <td><p>The name of the argument.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Value'>Value</a></code>
+            </td>
+            <td><p>The value of the argument.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Record {#Record}
 *Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#22)*
@@ -137,32 +163,6 @@ be re-sent via <code>OnBufferInit</code> after they're zeroed.</p>
                 <code>vector&lt;<a class='link' href='#Argument'>Argument</a>&gt;[15]</code>
             </td>
             <td><p>The key-value pairs which make up this record.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Argument {#Argument}
-*Defined in [fuchsia.diagnostics.stream/record.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics.stream/record.fidl#33)*
-
-<p>A named key-value pair in the diagnostic record.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-            <td><p>The name of the argument.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Value'>Value</a></code>
-            </td>
-            <td><p>The value of the argument.</p>
 </td>
             <td>No default</td>
         </tr>

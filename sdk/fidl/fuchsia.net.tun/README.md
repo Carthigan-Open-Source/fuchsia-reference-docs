@@ -5,208 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Device {#Device}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#159)*
-
-<p>Provides control over the created device.</p>
-<p>The lifetime of the device is tied to the channel over which this protocol is served; closing a
-<code>Device</code> channel will trigger the destruction and deallocation of the underlying device, as well
-as all associated endpoints.</p>
-
-### WriteFrame {#WriteFrame}
-
-<p>Writes a frame to the device (data coming from network-end).
-Returns <code>ZX_ERR_BAD_STATE</code> if the device is offline.</p>
-<p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
-<code>true</code>, calls to <code>WriteFrame</code> will block until there is one buffer available to fulfill the
-request. Up to <a class='link' href='#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls to <code>WriteFrame</code> may be
-enqueued in such a way, after which <code>ZX_ERR_NO_RESOURCES</code> is returned.</p>
-<p>Alternatively, if <code>blocking</code> is set to <code>false</code> calls to <code>WriteFrame</code> will return
-<code>ZX_ERR_SHOULD_WAIT</code> if there are no buffers available to fulfill the request.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>frame</code></td>
-            <td>
-                <code><a class='link' href='#Frame'>Frame</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_WriteFrame_Result'>Device_WriteFrame_Result</a></code>
-            </td>
-        </tr></table>
-
-### ReadFrame {#ReadFrame}
-
-<p>Gets the next frame from the device (data coming from host-end).</p>
-<p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
-<code>true</code>, calls to <code>ReadFrame</code> will block until there is a frame available to be read. Up to
-<a class='link' href='#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls to <code>ReadFrame</code> may be enqueued in such a
-way, after which <code>ZX_ERR_NO_RESOURCES</code> is returned.</p>
-<p>Alternatively, if <code>blocking</code> is set to <code>false</code> calls to <code>ReadFrame</code> will return
-<code>ZX_ERR_SHOULD_WAIT</code> if there are no frames to be read.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Device_ReadFrame_Result'>Device_ReadFrame_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetSignals {#GetSignals}
-
-<p>Retrieves an eventpair that is signalled with <code>SIGNAL_READABLE</code> and <code>SIGNAL_WRITABLE</code> when
-read and write buffers are available, respectively.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>signals</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-        </tr></table>
-
-### GetState {#GetState}
-
-<p>Gets a snapshot of the device's internal state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#InternalState'>InternalState</a></code>
-            </td>
-        </tr></table>
-
-### WatchState {#WatchState}
-
-<p>Observes changes to internal state.</p>
-<p>The first call will always return the current internal state, subsequent calls will block
-until the internal state differs from the last one returned from a <code>WatchState</code> call.</p>
-<p><code>WatchState</code> does not provide full history of internal state changes. It is possible that
-intermediary internal state changes are missed in between <code>WatchState</code> calls.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#InternalState'>InternalState</a></code>
-            </td>
-        </tr></table>
-
-### SetOnline {#SetOnline}
-
-<p>Sets the device's online status.</p>
-<p>The online status is visible through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device.GetStatus'>Device.GetStatus</a>. Once
-<code>SetOnline</code> returns, the status reported through <code>GetStatus</code> is guaranteed to be the one
-passed to <code>SetOnline</code>, no guarantees can be made otherwise due to the asynchronous nature of
-multi-channel operations.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>online</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### ConnectProtocols {#ConnectProtocols}
-
-<p>Connects to the requested protocols for this <code>Device</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>protos</code></td>
-            <td>
-                <code><a class='link' href='#Protocols'>Protocols</a></code>
-            </td>
-        </tr></table>
-
-
-
-## DevicePair {#DevicePair}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#227)*
-
-<p>Provides control over a pair of network devices.</p>
-<p>A <code>DevicePair</code> is a simpler version of <code>Device</code> that &quot;shorts&quot; two network device interfaces,
-named its &quot;left&quot; and &quot;right&quot; ends. The internal state of a <code>DevicePair</code> is not accessible, like
-it is for <code>Device</code> and it provides a more streamlined (and considerably faster) pair of
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a>s  (and optionally
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>s). The transmit side of the left end is connected to
-the receive side of the right end, and vice-versa. A <code>DevicePair</code>'s online signal is handled
-internally (online if any of the ends has an active data session), and if MAC addresses are
-provided on creation, the only supported MAC filtering mode is <code>PROMISCUOUS</code>. The lifetime of
-the underlying devices is tied to the <code>DevicePair</code> channel, closing a <code>DevicePair</code> channel will
-trigger the destruction and deallocation of the underlying devices.</p>
-
-### ConnectProtocols {#ConnectProtocols}
-
-<p>Connects to the requested protocols of this <code>DevicePair</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>requests</code></td>
-            <td>
-                <code><a class='link' href='#DevicePairEnds'>DevicePairEnds</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## Control {#Control}
 *Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#235)*
 
@@ -259,18 +57,211 @@ with an error epitaph.</p>
 
 
 
+## Device {#Device}
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#159)*
+
+<p>Provides control over the created device.</p>
+<p>The lifetime of the device is tied to the channel over which this protocol is served; closing a
+<code>Device</code> channel will trigger the destruction and deallocation of the underlying device, as well
+as all associated endpoints.</p>
+
+### ConnectProtocols {#ConnectProtocols}
+
+<p>Connects to the requested protocols for this <code>Device</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>protos</code></td>
+            <td>
+                <code><a class='link' href='#Protocols'>Protocols</a></code>
+            </td>
+        </tr></table>
+
+
+
+### GetSignals {#GetSignals}
+
+<p>Retrieves an eventpair that is signalled with <code>SIGNAL_READABLE</code> and <code>SIGNAL_WRITABLE</code> when
+read and write buffers are available, respectively.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>signals</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+        </tr></table>
+
+### GetState {#GetState}
+
+<p>Gets a snapshot of the device's internal state.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#InternalState'>InternalState</a></code>
+            </td>
+        </tr></table>
+
+### ReadFrame {#ReadFrame}
+
+<p>Gets the next frame from the device (data coming from host-end).</p>
+<p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
+<code>true</code>, calls to <code>ReadFrame</code> will block until there is a frame available to be read. Up to
+<a class='link' href='#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls to <code>ReadFrame</code> may be enqueued in such a
+way, after which <code>ZX_ERR_NO_RESOURCES</code> is returned.</p>
+<p>Alternatively, if <code>blocking</code> is set to <code>false</code> calls to <code>ReadFrame</code> will return
+<code>ZX_ERR_SHOULD_WAIT</code> if there are no frames to be read.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_ReadFrame_Result'>Device_ReadFrame_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetOnline {#SetOnline}
+
+<p>Sets the device's online status.</p>
+<p>The online status is visible through <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device.GetStatus'>Device.GetStatus</a>. Once
+<code>SetOnline</code> returns, the status reported through <code>GetStatus</code> is guaranteed to be the one
+passed to <code>SetOnline</code>, no guarantees can be made otherwise due to the asynchronous nature of
+multi-channel operations.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>online</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### WatchState {#WatchState}
+
+<p>Observes changes to internal state.</p>
+<p>The first call will always return the current internal state, subsequent calls will block
+until the internal state differs from the last one returned from a <code>WatchState</code> call.</p>
+<p><code>WatchState</code> does not provide full history of internal state changes. It is possible that
+intermediary internal state changes are missed in between <code>WatchState</code> calls.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#InternalState'>InternalState</a></code>
+            </td>
+        </tr></table>
+
+### WriteFrame {#WriteFrame}
+
+<p>Writes a frame to the device (data coming from network-end).
+Returns <code>ZX_ERR_BAD_STATE</code> if the device is offline.</p>
+<p>If the device was created with the <a class='link' href='#DeviceConfig.blocking'>DeviceConfig.blocking</a> option set to
+<code>true</code>, calls to <code>WriteFrame</code> will block until there is one buffer available to fulfill the
+request. Up to <a class='link' href='#MAX_PENDING_OPERATIONS'>MAX_PENDING_OPERATIONS</a> calls to <code>WriteFrame</code> may be
+enqueued in such a way, after which <code>ZX_ERR_NO_RESOURCES</code> is returned.</p>
+<p>Alternatively, if <code>blocking</code> is set to <code>false</code> calls to <code>WriteFrame</code> will return
+<code>ZX_ERR_SHOULD_WAIT</code> if there are no buffers available to fulfill the request.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>frame</code></td>
+            <td>
+                <code><a class='link' href='#Frame'>Frame</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteFrame_Result'>Device_WriteFrame_Result</a></code>
+            </td>
+        </tr></table>
+
+## DevicePair {#DevicePair}
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#227)*
+
+<p>Provides control over a pair of network devices.</p>
+<p>A <code>DevicePair</code> is a simpler version of <code>Device</code> that &quot;shorts&quot; two network device interfaces,
+named its &quot;left&quot; and &quot;right&quot; ends. The internal state of a <code>DevicePair</code> is not accessible, like
+it is for <code>Device</code> and it provides a more streamlined (and considerably faster) pair of
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a>s  (and optionally
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>s). The transmit side of the left end is connected to
+the receive side of the right end, and vice-versa. A <code>DevicePair</code>'s online signal is handled
+internally (online if any of the ends has an active data session), and if MAC addresses are
+provided on creation, the only supported MAC filtering mode is <code>PROMISCUOUS</code>. The lifetime of
+the underlying devices is tied to the <code>DevicePair</code> channel, closing a <code>DevicePair</code> channel will
+trigger the destruction and deallocation of the underlying devices.</p>
+
+### ConnectProtocols {#ConnectProtocols}
+
+<p>Connects to the requested protocols of this <code>DevicePair</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>requests</code></td>
+            <td>
+                <code><a class='link' href='#DevicePairEnds'>DevicePairEnds</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
-
-### Device_WriteFrame_Response {#Device_WriteFrame_Response}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#170)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
 
 ### Device_ReadFrame_Response {#Device_ReadFrame_Response}
 *Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#180)*
@@ -286,6 +277,15 @@ with an error epitaph.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### Device_WriteFrame_Response {#Device_WriteFrame_Response}
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#170)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### FrameMetadata {#FrameMetadata}
@@ -480,94 +480,32 @@ support the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware
 </td>
         </tr></table>
 
-### MacState {#MacState}
+### DevicePairEnds {#DevicePairEnds}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#96)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#208)*
 
-<p>State associated with Mac Address filtering.</p>
-<p>Devices never perform any MAC address filtering, but they implement the
-<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> interface and store the values to be retrieved
-through the <a class='link' href='#InternalState'>InternalState</a> structure.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>mode</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacFilterMode'>MacFilterMode</a></code>
-            </td>
-            <td><p>The currently configured MAC Address filtering mode.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>multicast_filters</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[64]</code>
-            </td>
-            <td><p>The full list of configured multicast address filtering.</p>
-</td>
-        </tr></table>
-
-### InternalState {#InternalState}
-
-
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#104)*
-
-<p>Internal device state.</p>
+<p>A collection of connection requests to ends of a <a class='link' href='#DevicePair'>DevicePair</a>.</p>
+<p>Used to connect to a <code>DevicePair</code> through <a class='link' href='#DevicePair.ConnectProtocols'>DevicePair.ConnectProtocols</a>.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>mac</code></td>
+            <td><code>left</code></td>
             <td>
-                <code><a class='link' href='#MacState'>MacState</a></code>
+                <code><a class='link' href='#Protocols'>Protocols</a></code>
             </td>
-            <td><p>Mac addressing state. Will only be provided if <code>mac</code> is provided in the <code>Config</code>
-structure upon creation of the device.</p>
+            <td><p>Connection request to protocols on the left end.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>has_session</code></td>
+            <td><code>right</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#Protocols'>Protocols</a></code>
             </td>
-            <td><p><code>true</code> if there is a session currently opened and running with the <code>Device</code>'s network device
-endpoint.</p>
-</td>
-        </tr></table>
-
-### Protocols {#Protocols}
-
-
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#130)*
-
-<p>Collection of request protocols that tun devices can offer.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>network_device</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a>&gt;</code>
-            </td>
-            <td><p>Connection request to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a> protocol.</p>
-<p>The request is always fulfilled.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>mac_addressing</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>&gt;</code>
-            </td>
-            <td><p>Connection request to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> protocol.</p>
-<p>The request will be immediately closed if the device was not created with a MAC address.</p>
+            <td><p>Connection request to protocols on the right end.</p>
 </td>
         </tr></table>
 
@@ -609,57 +547,100 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
 </td>
         </tr></table>
 
-### DevicePairEnds {#DevicePairEnds}
+### InternalState {#InternalState}
 
 
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#208)*
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#104)*
 
-<p>A collection of connection requests to ends of a <a class='link' href='#DevicePair'>DevicePair</a>.</p>
-<p>Used to connect to a <code>DevicePair</code> through <a class='link' href='#DevicePair.ConnectProtocols'>DevicePair.ConnectProtocols</a>.</p>
+<p>Internal device state.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>left</code></td>
+            <td><code>mac</code></td>
             <td>
-                <code><a class='link' href='#Protocols'>Protocols</a></code>
+                <code><a class='link' href='#MacState'>MacState</a></code>
             </td>
-            <td><p>Connection request to protocols on the left end.</p>
+            <td><p>Mac addressing state. Will only be provided if <code>mac</code> is provided in the <code>Config</code>
+structure upon creation of the device.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>right</code></td>
+            <td><code>has_session</code></td>
             <td>
-                <code><a class='link' href='#Protocols'>Protocols</a></code>
+                <code>bool</code>
             </td>
-            <td><p>Connection request to protocols on the right end.</p>
+            <td><p><code>true</code> if there is a session currently opened and running with the <code>Device</code>'s network device
+endpoint.</p>
+</td>
+        </tr></table>
+
+### MacState {#MacState}
+
+
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#96)*
+
+<p>State associated with Mac Address filtering.</p>
+<p>Devices never perform any MAC address filtering, but they implement the
+<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> interface and store the values to be retrieved
+through the <a class='link' href='#InternalState'>InternalState</a> structure.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacFilterMode'>MacFilterMode</a></code>
+            </td>
+            <td><p>The currently configured MAC Address filtering mode.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>multicast_filters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[64]</code>
+            </td>
+            <td><p>The full list of configured multicast address filtering.</p>
+</td>
+        </tr></table>
+
+### Protocols {#Protocols}
+
+
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#130)*
+
+<p>Collection of request protocols that tun devices can offer.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>network_device</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a>&gt;</code>
+            </td>
+            <td><p>Connection request to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#Device'>Device</a> protocol.</p>
+<p>The request is always fulfilled.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>mac_addressing</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a>&gt;</code>
+            </td>
+            <td><p>Connection request to the <a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#MacAddressing'>MacAddressing</a> protocol.</p>
+<p>The request will be immediately closed if the device was not created with a MAC address.</p>
 </td>
         </tr></table>
 
 
 
 ## **UNIONS**
-
-### Device_WriteFrame_Result {#Device_WriteFrame_Result}
-*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#170)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Device_WriteFrame_Response'>Device_WriteFrame_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### Device_ReadFrame_Result {#Device_ReadFrame_Result}
 *Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#180)*
@@ -670,6 +651,25 @@ present when returned by <a class='link' href='#Device.ReadFrame'>Device.ReadFra
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Device_ReadFrame_Response'>Device_ReadFrame_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Device_WriteFrame_Result {#Device_WriteFrame_Result}
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#170)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_WriteFrame_Response'>Device_WriteFrame_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -708,7 +708,16 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MULTICAST_FILTERS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_MTU">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#38">MAX_MTU</a></td>
+            <td>
+                    <code>16384</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum supported MTU.</p>
+</td>
+        </tr>
+    <tr id="MAX_MULTICAST_FILTERS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#15">MAX_MULTICAST_FILTERS</a></td>
             <td>
                     <code>64</code>
@@ -725,15 +734,6 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of pending <a class='link' href='#Device.WriteFrame'>Device.WriteFrame</a> or
 <a class='link' href='#Device.ReadFrame'>Device.ReadFrame</a> that are allowed.</p>
-</td>
-        </tr>
-    <tr id="MAX_MTU">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#38">MAX_MTU</a></td>
-            <td>
-                    <code>16384</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum supported MTU.</p>
 </td>
         </tr>
     

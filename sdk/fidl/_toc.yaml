@@ -15,8 +15,6 @@ toc:
     path: /reference/fidl/fuchsia.accessibility.gesture
   - title: fuchsia.accessibility.semantics
     path: /reference/fidl/fuchsia.accessibility.semantics
-  - title: fuchsia.auth
-    path: /reference/fidl/fuchsia.auth
   - title: fuchsia.auth.oldtokens
     path: /reference/fidl/fuchsia.auth.oldtokens
   - title: fuchsia.blobfs

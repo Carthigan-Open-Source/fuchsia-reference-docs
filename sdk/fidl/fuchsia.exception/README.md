@@ -55,6 +55,152 @@ limbo, meaning that the system is now ready to capture crashing processes.
 As the debugger got a notification that the limbo is now active, it can
 correctly handle newly excepted processes and do its normal workflow.</p>
 
+### AppendFilters {#AppendFilters}
+
+<p>Adds filters to the limbo. Filters determine what processes the limbo
+will store when receiving an exception. Repeated filters will be
+ignored. Filters work by &quot;filtering out&quot; processes. It means that if a
+filter matches, that process won't get included.</p>
+<p>Filters work by substring matching. This means that a process name has
+to have the filter as a substring in order to match it. Example:</p>
+<p>Filter = &quot;dev&quot;.
+Process = &quot;process&quot; won't match.
+Process = &quot;devcoordinator&quot; will match.</p>
+<p>Adding filters is transactional: either all of them go in, or none at
+all. The maximum amount of filters is determined by
+<code>MAX_FILTERS_PER_CALL</code>. If the maximum is exceeded, ZX_ERR_NO_RESOURCES
+is returned.</p>
+<p>Changing filters have no effect on processes that are currently waiting
+on an exception, but rather which future processes that will remain in
+the limbo.</p>
+<p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filters</code></td>
+            <td>
+                <code>vector&lt;string&gt;[32]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ProcessLimbo_AppendFilters_Result'>ProcessLimbo_AppendFilters_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetFilters {#GetFilters}
+
+<p>Returns filters that are currently active within the limbo. If the limbo
+is inactive, it will return an empty vector.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filters</code></td>
+            <td>
+                <code>vector&lt;string&gt;[32]</code>
+            </td>
+        </tr></table>
+
+### ReleaseProcess {#ReleaseProcess}
+
+<p>Removes the process from limbo, releasing the exception. This will make
+it &quot;bubble up&quot; beyond the scope of of this limbo, making it
+unretrievable in the future from here.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>process_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ProcessLimbo_ReleaseProcess_Result'>ProcessLimbo_ReleaseProcess_Result</a></code>
+            </td>
+        </tr></table>
+
+### RemoveFilters {#RemoveFilters}
+
+<p>Removes filters to the limbo. Any filters that are not currently present
+on the limbo will be ignored.</p>
+<p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filters</code></td>
+            <td>
+                <code>vector&lt;string&gt;[32]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ProcessLimbo_RemoveFilters_Result'>ProcessLimbo_RemoveFilters_Result</a></code>
+            </td>
+        </tr></table>
+
+### RetrieveException {#RetrieveException}
+
+<p>Removes the process from limbo and retrieves the exception handle and
+associated metadata from an exception.</p>
+<p>Use <code>ListProcessesWaitingOnException</code> to choose a <code>process_koid</code> from the
+list of available exceptions.</p>
+<p>Returns ZX_ERR_NOT_FOUND if the process is not waiting on an exception.
+Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>process_koid</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ProcessLimbo_RetrieveException_Result'>ProcessLimbo_RetrieveException_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetActive {#SetActive}
 
 <p>Set the active state of the limbo. Will trigger the <code>WatchActive</code> event
@@ -133,152 +279,6 @@ right, so no modification will be able to be done on them.</p>
             </td>
         </tr></table>
 
-### RetrieveException {#RetrieveException}
-
-<p>Removes the process from limbo and retrieves the exception handle and
-associated metadata from an exception.</p>
-<p>Use <code>ListProcessesWaitingOnException</code> to choose a <code>process_koid</code> from the
-list of available exceptions.</p>
-<p>Returns ZX_ERR_NOT_FOUND if the process is not waiting on an exception.
-Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>process_koid</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ProcessLimbo_RetrieveException_Result'>ProcessLimbo_RetrieveException_Result</a></code>
-            </td>
-        </tr></table>
-
-### ReleaseProcess {#ReleaseProcess}
-
-<p>Removes the process from limbo, releasing the exception. This will make
-it &quot;bubble up&quot; beyond the scope of of this limbo, making it
-unretrievable in the future from here.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>process_koid</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ProcessLimbo_ReleaseProcess_Result'>ProcessLimbo_ReleaseProcess_Result</a></code>
-            </td>
-        </tr></table>
-
-### AppendFilters {#AppendFilters}
-
-<p>Adds filters to the limbo. Filters determine what processes the limbo
-will store when receiving an exception. Repeated filters will be
-ignored. Filters work by &quot;filtering out&quot; processes. It means that if a
-filter matches, that process won't get included.</p>
-<p>Filters work by substring matching. This means that a process name has
-to have the filter as a substring in order to match it. Example:</p>
-<p>Filter = &quot;dev&quot;.
-Process = &quot;process&quot; won't match.
-Process = &quot;devcoordinator&quot; will match.</p>
-<p>Adding filters is transactional: either all of them go in, or none at
-all. The maximum amount of filters is determined by
-<code>MAX_FILTERS_PER_CALL</code>. If the maximum is exceeded, ZX_ERR_NO_RESOURCES
-is returned.</p>
-<p>Changing filters have no effect on processes that are currently waiting
-on an exception, but rather which future processes that will remain in
-the limbo.</p>
-<p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>filters</code></td>
-            <td>
-                <code>vector&lt;string&gt;[32]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ProcessLimbo_AppendFilters_Result'>ProcessLimbo_AppendFilters_Result</a></code>
-            </td>
-        </tr></table>
-
-### RemoveFilters {#RemoveFilters}
-
-<p>Removes filters to the limbo. Any filters that are not currently present
-on the limbo will be ignored.</p>
-<p>Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>filters</code></td>
-            <td>
-                <code>vector&lt;string&gt;[32]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ProcessLimbo_RemoveFilters_Result'>ProcessLimbo_RemoveFilters_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetFilters {#GetFilters}
-
-<p>Returns filters that are currently active within the limbo. If the limbo
-is inactive, it will return an empty vector.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>filters</code></td>
-            <td>
-                <code>vector&lt;string&gt;[32]</code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
@@ -315,20 +315,31 @@ Maps to <code>zx_exception_info_t</code>.</p>
         </tr>
 </table>
 
-### ProcessLimbo_WatchProcessesWaitingOnException_Response {#ProcessLimbo_WatchProcessesWaitingOnException_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#56)*
+### ProcessLimbo_AppendFilters_Response {#ProcessLimbo_AppendFilters_Response}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#95)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>exception_list</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ProcessExceptionMetadata'>ProcessExceptionMetadata</a>&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ProcessLimbo_ReleaseProcess_Response {#ProcessLimbo_ReleaseProcess_Response}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#71)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### ProcessLimbo_RemoveFilters_Response {#ProcessLimbo_RemoveFilters_Response}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#101)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### ProcessLimbo_RetrieveException_Response {#ProcessLimbo_RetrieveException_Response}
@@ -347,31 +358,20 @@ Maps to <code>zx_exception_info_t</code>.</p>
         </tr>
 </table>
 
-### ProcessLimbo_ReleaseProcess_Response {#ProcessLimbo_ReleaseProcess_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#71)*
+### ProcessLimbo_WatchProcessesWaitingOnException_Response {#ProcessLimbo_WatchProcessesWaitingOnException_Response}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#56)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ProcessLimbo_AppendFilters_Response {#ProcessLimbo_AppendFilters_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#95)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ProcessLimbo_RemoveFilters_Response {#ProcessLimbo_RemoveFilters_Response}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#101)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>exception_list</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ProcessExceptionMetadata'>ProcessExceptionMetadata</a>&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 
@@ -526,34 +526,15 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 
 ## **UNIONS**
 
-### ProcessLimbo_WatchProcessesWaitingOnException_Result {#ProcessLimbo_WatchProcessesWaitingOnException_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#56)*
+### ProcessLimbo_AppendFilters_Result {#ProcessLimbo_AppendFilters_Result}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#95)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#ProcessLimbo_WatchProcessesWaitingOnException_Response'>ProcessLimbo_WatchProcessesWaitingOnException_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ProcessLimbo_RetrieveException_Result {#ProcessLimbo_RetrieveException_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#66)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#ProcessLimbo_RetrieveException_Response'>ProcessLimbo_RetrieveException_Response</a></code>
+                <code><a class='link' href='#ProcessLimbo_AppendFilters_Response'>ProcessLimbo_AppendFilters_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -583,15 +564,15 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td></td>
         </tr></table>
 
-### ProcessLimbo_AppendFilters_Result {#ProcessLimbo_AppendFilters_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#95)*
+### ProcessLimbo_RemoveFilters_Result {#ProcessLimbo_RemoveFilters_Result}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#101)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#ProcessLimbo_AppendFilters_Response'>ProcessLimbo_AppendFilters_Response</a></code>
+                <code><a class='link' href='#ProcessLimbo_RemoveFilters_Response'>ProcessLimbo_RemoveFilters_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -602,15 +583,34 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
             <td></td>
         </tr></table>
 
-### ProcessLimbo_RemoveFilters_Result {#ProcessLimbo_RemoveFilters_Result}
-*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#101)*
+### ProcessLimbo_RetrieveException_Result {#ProcessLimbo_RetrieveException_Result}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#66)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#ProcessLimbo_RemoveFilters_Response'>ProcessLimbo_RemoveFilters_Response</a></code>
+                <code><a class='link' href='#ProcessLimbo_RetrieveException_Response'>ProcessLimbo_RetrieveException_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ProcessLimbo_WatchProcessesWaitingOnException_Result {#ProcessLimbo_WatchProcessesWaitingOnException_Result}
+*Defined in [fuchsia.exception/process_limbo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#56)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ProcessLimbo_WatchProcessesWaitingOnException_Response'>ProcessLimbo_WatchProcessesWaitingOnException_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -638,16 +638,16 @@ Only has ZX_RIGHT_READ and ZX_RIGHT_GET_PROPERTY rights.</p>
 call to <code>ListProcessesWaitingOnException</code>.</p>
 </td>
         </tr>
-    <tr id="MAX_FILTER_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#13">MAX_FILTER_LENGTH</a></td>
+    <tr id="MAX_FILTERS_PER_CALL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#14">MAX_FILTERS_PER_CALL</a></td>
             <td>
                     <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_FILTERS_PER_CALL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#14">MAX_FILTERS_PER_CALL</a></td>
+    <tr id="MAX_FILTER_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.exception/process_limbo.fidl#13">MAX_FILTER_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>

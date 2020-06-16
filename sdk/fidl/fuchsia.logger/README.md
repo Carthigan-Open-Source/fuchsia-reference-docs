@@ -10,7 +10,7 @@
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
-### Listen {#Listen}
+### DumpLogs {#DumpLogs}
 
 
 #### Request
@@ -30,7 +30,29 @@
 
 
 
-### DumpLogs {#DumpLogs}
+### DumpLogsSafe {#DumpLogsSafe}
+
+<p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
+A null <code>options</code> indicates no filtering is requested.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>log_listener</code></td>
+            <td>
+                <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
+            </td>
+        </tr></table>
+
+
+
+### Listen {#Listen}
 
 
 #### Request
@@ -72,73 +94,20 @@ filtering is requested.</p>
 
 
 
-### DumpLogsSafe {#DumpLogsSafe}
-
-<p>Dumps all cached logs by calling LogMany() followed by Done() on <code>log_listener</code>.
-A null <code>options</code> indicates no filtering is requested.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>log_listener</code></td>
-            <td>
-                <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
-            </td>
-        </tr></table>
-
-
-
-## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#118)*
-
-<p>Drains a program's logs.</p>
-
-### Connect {#Connect}
-
-<p>Send this socket to be drained.</p>
-<p>See //zircon/system/ulib/syslog/include/syslog/wire_format.h for what is expected to be
-received over the socket.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### ConnectStructured {#ConnectStructured}
-
-<p>Send this socket to be drained, using the structured logs format.</p>
-<p>See //docs/development/logs/encodings.md for what is expected to be recieved over the
-socket.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>socket</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## LogListener {#LogListener}
 *Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#138)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
+
+### Done {#Done}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 ### Log {#Log}
 
@@ -170,8 +139,14 @@ socket.</p>
 
 
 
+## LogListenerSafe {#LogListenerSafe}
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#145)*
+
+<p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
+
 ### Done {#Done}
 
+<p>Called when this listener was passed to <code>DumpLogsSafe()</code> and all cached logs have been sent.</p>
 
 #### Request
 <table>
@@ -179,11 +154,6 @@ socket.</p>
     </table>
 
 
-
-## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#145)*
-
-<p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
 ### Log {#Log}
 
@@ -230,14 +200,44 @@ each batch in order to continue receiving future messages.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Done {#Done}
+## LogSink {#LogSink}
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#118)*
 
-<p>Called when this listener was passed to <code>DumpLogsSafe()</code> and all cached logs have been sent.</p>
+<p>Drains a program's logs.</p>
+
+### Connect {#Connect}
+
+<p>Send this socket to be drained.</p>
+<p>See //zircon/system/ulib/syslog/include/syslog/wire_format.h for what is expected to be
+received over the socket.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### ConnectStructured {#ConnectStructured}
+
+<p>Send this socket to be drained, using the structured logs format.</p>
+<p>See //docs/development/logs/encodings.md for what is expected to be recieved over the
+socket.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>socket</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr></table>
 
 
 
@@ -455,13 +455,13 @@ printable logs.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LOG_SEVERITY_STEP_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#36">LOG_SEVERITY_STEP_SIZE</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="LOG_LEVEL_DEFAULT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#45">LOG_LEVEL_DEFAULT</a></td>
             <td>
-                    <code>16</code>
+                    <code>48</code>
                 </td>
                 <td><code>uint8</code></td>
-            <td><p>The interval between discrete log severity levels</p>
+            <td><p>Default log level used to initialize loggers.</p>
 </td>
         </tr>
     <tr id="LOG_SEVERITY_MAX_STEP">
@@ -473,6 +473,15 @@ printable logs.</p>
             <td><p>Maximum available log severity.</p>
 </td>
         </tr>
+    <tr id="LOG_SEVERITY_STEP_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#36">LOG_SEVERITY_STEP_SIZE</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>The interval between discrete log severity levels</p>
+</td>
+        </tr>
     <tr id="LOG_VERBOSITY_STEP_SIZE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#42">LOG_VERBOSITY_STEP_SIZE</a></td>
             <td>
@@ -480,42 +489,6 @@ printable logs.</p>
                 </td>
                 <td><code>uint8</code></td>
             <td><p>The interval between discrete log verbosity levels</p>
-</td>
-        </tr>
-    <tr id="LOG_LEVEL_DEFAULT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#45">LOG_LEVEL_DEFAULT</a></td>
-            <td>
-                    <code>48</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Default log level used to initialize loggers.</p>
-</td>
-        </tr>
-    <tr id="MAX_TAGS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#48">MAX_TAGS</a></td>
-            <td>
-                    <code>5</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Max number of tags that can be passed to filter by listener.</p>
-</td>
-        </tr>
-    <tr id="MAX_TAG_LEN_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#51">MAX_TAG_LEN_BYTES</a></td>
-            <td>
-                    <code>63</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Max tag length that can be passed to filter by listener.</p>
-</td>
-        </tr>
-    <tr id="MAX_TAGS_PER_LOG_MESSAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#76">MAX_TAGS_PER_LOG_MESSAGE</a></td>
-            <td>
-                    <code>5</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Max tags that will be attached to a LogMessage.</p>
 </td>
         </tr>
     <tr id="MAX_DATAGRAM_LEN_BYTES">
@@ -534,6 +507,33 @@ printable logs.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Max log bytes per call to a listener.</p>
+</td>
+        </tr>
+    <tr id="MAX_TAGS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#48">MAX_TAGS</a></td>
+            <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Max number of tags that can be passed to filter by listener.</p>
+</td>
+        </tr>
+    <tr id="MAX_TAGS_PER_LOG_MESSAGE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#76">MAX_TAGS_PER_LOG_MESSAGE</a></td>
+            <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Max tags that will be attached to a LogMessage.</p>
+</td>
+        </tr>
+    <tr id="MAX_TAG_LEN_BYTES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#51">MAX_TAG_LEN_BYTES</a></td>
+            <td>
+                    <code>63</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Max tag length that can be passed to filter by listener.</p>
 </td>
         </tr>
     

@@ -11,87 +11,6 @@
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
-### GetInfo {#GetInfo}
-
-<p>Get information about the underlying block device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#BlockInfo'>BlockInfo</a>?</code>
-            </td>
-        </tr></table>
-
-### GetStats {#GetStats}
-
-<p>Returns stats about the block device on the provided buffer and optionally
-clears the counters.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>clear</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>stats</code></td>
-            <td>
-                <code><a class='link' href='#BlockStats'>BlockStats</a>?</code>
-            </td>
-        </tr></table>
-
-### GetFifo {#GetFifo}
-
-<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>fifo</code></td>
-            <td>
-                <code>handle&lt;fifo&gt;?</code>
-            </td>
-        </tr></table>
-
 ### AttachVmo {#AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
@@ -149,6 +68,87 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
+### GetFifo {#GetFifo}
+
+<p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>fifo</code></td>
+            <td>
+                <code>handle&lt;fifo&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetInfo {#GetInfo}
+
+<p>Get information about the underlying block device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#BlockInfo'>BlockInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### GetStats {#GetStats}
+
+<p>Returns stats about the block device on the provided buffer and optionally
+clears the counters.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>clear</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='#BlockStats'>BlockStats</a>?</code>
+            </td>
+        </tr></table>
+
 ### RebindDevice {#RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
@@ -168,6 +168,53 @@ this is going to move into the device FIDL API.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+## Ftl {#Ftl}
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#16)*
+
+
+### Format {#Format}
+
+<p>Discards previous contents and reinitializes the device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetVmo {#GetVmo}
+
+<p>Requests the inspect vmo from the entity.</p>
+<ul>
+<li>|vmo| has |ZX_RIGHTS_DUPLICATE|, |ZX_RIGHTS_TRANSFER|, |ZX_RIGHTS_READ|</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#InspectVmoProvider_GetVmo_Result'>InspectVmoProvider_GetVmo_Result</a></code>
             </td>
         </tr></table>
 
@@ -196,53 +243,6 @@ this is going to move into the device FIDL API.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#InspectVmoProvider_GetVmo_Result'>InspectVmoProvider_GetVmo_Result</a></code>
-            </td>
-        </tr></table>
-
-## Ftl {#Ftl}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#16)*
-
-
-### GetVmo {#GetVmo}
-
-<p>Requests the inspect vmo from the entity.</p>
-<ul>
-<li>|vmo| has |ZX_RIGHTS_DUPLICATE|, |ZX_RIGHTS_TRANSFER|, |ZX_RIGHTS_READ|</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#InspectVmoProvider_GetVmo_Result'>InspectVmoProvider_GetVmo_Result</a></code>
-            </td>
-        </tr></table>
-
-### Format {#Format}
-
-<p>Discards previous contents and reinitializes the device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 
@@ -360,6 +360,22 @@ to be transferred.</p>
         </tr>
 </table>
 
+### InspectVmoProvider_GetVmo_Response {#InspectVmoProvider_GetVmo_Response}
+*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### VmoId {#VmoId}
 *Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#69)*
 
@@ -373,22 +389,6 @@ by a block device server.</p>
             <td><code>id</code></td>
             <td>
                 <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### InspectVmoProvider_GetVmo_Response {#InspectVmoProvider_GetVmo_Response}
-*Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#13)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -429,7 +429,16 @@ by a block device server.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FLAG_READONLY">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FLAG_BOOTPART">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#16">FLAG_BOOTPART</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>The device has a bootdata partition map.</p>
+</td>
+        </tr>
+    <tr id="FLAG_READONLY">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#10">FLAG_READONLY</a></td>
             <td>
                     <code>1</code>
@@ -445,15 +454,6 @@ by a block device server.</p>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>The block device may be removed from the device during operation.</p>
-</td>
-        </tr>
-    <tr id="FLAG_BOOTPART">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#16">FLAG_BOOTPART</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>The device has a bootdata partition map.</p>
 </td>
         </tr>
     <tr id="FLAG_TRIM_SUPPORT">

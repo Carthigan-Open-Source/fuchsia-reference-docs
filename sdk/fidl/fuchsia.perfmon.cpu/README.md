@@ -9,6 +9,74 @@
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#134)*
 
 
+### GetAllocation {#GetAllocation}
+
+<p>Return the trace allocation configuration, if there is one.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>allocation</code></td>
+            <td>
+                <code><a class='link' href='#Allocation'>Allocation</a>?</code>
+            </td>
+        </tr></table>
+
+### GetBufferHandle {#GetBufferHandle}
+
+<p>Return a handle of a trace buffer, if it exists, and if <code>descriptor</code>
+is valid.
+<code>descriptor</code> is (0, 1, 2, ..., <code>num_buffers</code>-1)</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>descriptor</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetConfig {#GetConfig}
+
+<p>Fetch performance monitor specification for a cpu, if it exists.
+Must be called with data collection off and after <code>StageConfig()</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#Config'>Config</a>?</code>
+            </td>
+        </tr></table>
+
 ### GetProperties {#GetProperties}
 
 <p>Fetch the performance monitor properties of the system.</p>
@@ -57,44 +125,6 @@ later by <code>StageConfig()</code>.</p>
             </td>
         </tr></table>
 
-### Terminate {#Terminate}
-
-<p>Free all trace buffers and any other resources allocated for the trace.
-This is also done when the connection is closed.
-Tracing is first stopped if not already stopped.
-May be called multiple times.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### GetAllocation {#GetAllocation}
-
-<p>Return the trace allocation configuration, if there is one.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>allocation</code></td>
-            <td>
-                <code><a class='link' href='#Allocation'>Allocation</a>?</code>
-            </td>
-        </tr></table>
-
 ### StageConfig {#StageConfig}
 
 <p>Stage performance monitor specification for a cpu.
@@ -120,54 +150,6 @@ the values for subsequent use by <code>Start()</code>.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Controller_StageConfig_Result'>Controller_StageConfig_Result</a></code>
-            </td>
-        </tr></table>
-
-### GetConfig {#GetConfig}
-
-<p>Fetch performance monitor specification for a cpu, if it exists.
-Must be called with data collection off and after <code>StageConfig()</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#Config'>Config</a>?</code>
-            </td>
-        </tr></table>
-
-### GetBufferHandle {#GetBufferHandle}
-
-<p>Return a handle of a trace buffer, if it exists, and if <code>descriptor</code>
-is valid.
-<code>descriptor</code> is (0, 1, 2, ..., <code>num_buffers</code>-1)</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>descriptor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
             </td>
         </tr></table>
 
@@ -211,9 +193,75 @@ May be called multiple times.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### Terminate {#Terminate}
+
+<p>Free all trace buffers and any other resources allocated for the trace.
+This is also done when the connection is closed.
+Tracing is first stopped if not already stopped.
+May be called multiple times.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
+
+### Allocation {#Allocation}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#124)*
+
+<p>The allocation configuration for a data collection run.
+This is generally the first call to allocate resources for a trace,
+&quot;trace&quot; is used generically here: == &quot;data collection run&quot;.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>num_buffers</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of buffers to allocate for trace data.
+This must be #cpus for now.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>buffer_size_in_pages</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The size of each buffer in 4K pages.
+Each cpu gets same buffer size.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Config {#Config}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#116)*
+
+<p>Passed to <code>StageConfig()</code> to select the data to be collected.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>events</code></td>
+            <td>
+                <code>[32]</code>
+            </td>
+            <td><p>Events to collect data for.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Controller_Initialize_Response {#Controller_Initialize_Response}
 *Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#142)*
@@ -240,6 +288,50 @@ May be called multiple times.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### EventConfig {#EventConfig}
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#95)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#EventId'>EventId</a></code>
+            </td>
+            <td><p>Event to collect data for.
+The values are architecture specific ids.
+Each event may appear at most once.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rate</code></td>
+            <td>
+                <code><a class='link' href='#EventRate'>EventRate</a></code>
+            </td>
+            <td><p>Sampling rate.</p>
+<ul>
+<li>If rate is non-zero then when the event gets this many hits data is
+collected (e.g., pc, time).
+The rate can be non-zero for counting based events only.</li>
+<li>If rate is zero then:
+If there is a timebase event then data for this event is collected
+when data for the timebase event is collected.
+Otherwise data for the event is collected once, when tracing stops.</li>
+</ul>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#EventConfigFlags'>EventConfigFlags</a></code>
+            </td>
+            <td><p>Flags for the event.</p>
+</td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Properties {#Properties}
@@ -338,98 +430,6 @@ These values are for informational/display purposes.</p>
         </tr>
 </table>
 
-### EventConfig {#EventConfig}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#95)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code><a class='link' href='#EventId'>EventId</a></code>
-            </td>
-            <td><p>Event to collect data for.
-The values are architecture specific ids.
-Each event may appear at most once.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>rate</code></td>
-            <td>
-                <code><a class='link' href='#EventRate'>EventRate</a></code>
-            </td>
-            <td><p>Sampling rate.</p>
-<ul>
-<li>If rate is non-zero then when the event gets this many hits data is
-collected (e.g., pc, time).
-The rate can be non-zero for counting based events only.</li>
-<li>If rate is zero then:
-If there is a timebase event then data for this event is collected
-when data for the timebase event is collected.
-Otherwise data for the event is collected once, when tracing stops.</li>
-</ul>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#EventConfigFlags'>EventConfigFlags</a></code>
-            </td>
-            <td><p>Flags for the event.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Config {#Config}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#116)*
-
-<p>Passed to <code>StageConfig()</code> to select the data to be collected.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>events</code></td>
-            <td>
-                <code>[32]</code>
-            </td>
-            <td><p>Events to collect data for.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Allocation {#Allocation}
-*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#124)*
-
-<p>The allocation configuration for a data collection run.
-This is generally the first call to allocate resources for a trace,
-&quot;trace&quot; is used generically here: == &quot;data collection run&quot;.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>num_buffers</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The number of buffers to allocate for trace data.
-This must be #cpus for now.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>buffer_size_in_pages</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The size of each buffer in 4K pages.
-Each cpu gets same buffer size.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 
@@ -499,18 +499,6 @@ Each cpu gets same buffer size.</p>
 
 ## **BITS**
 
-### PropertyFlags {#PropertyFlags}
-Type: <code>uint64</code>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td>HAS_LAST_BRANCH</td>
-            <td>1</td>
-            <td><p>The architecture supports LBR records (Last Branch Records).</p>
-</td>
-        </tr></table>
-
 ### EventConfigFlags {#EventConfigFlags}
 Type: <code>uint32</code>
 
@@ -549,6 +537,18 @@ This is only available when the underlying system supports it.</p>
 </td>
         </tr></table>
 
+### PropertyFlags {#PropertyFlags}
+Type: <code>uint64</code>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>HAS_LAST_BRANCH</td>
+            <td>1</td>
+            <td><p>The architecture supports LBR records (Last Branch Records).</p>
+</td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -580,15 +580,15 @@ Typically the h/w supports less than this, e.g., 7 or so.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventRate">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#10">EventRate</a></td>
-            <td>
-                <code>uint32</code></td>
-            <td></td>
-        </tr><tr id="EventId">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EventId">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#19">EventId</a></td>
             <td>
                 <code>uint16</code></td>
+            <td></td>
+        </tr><tr id="EventRate">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#10">EventRate</a></td>
+            <td>
+                <code>uint32</code></td>
             <td></td>
         </tr></table>
 

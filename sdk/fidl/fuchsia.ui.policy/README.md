@@ -99,12 +99,12 @@ Experimental.</p>
 added to a view tree, leaving any window management concerns up to the
 discretion of the presenter implementation.</p>
 
-### PresentView {#PresentView}
+### PresentOrReplaceView {#PresentOrReplaceView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
-Each call to <code>PresentView</code> creates a new <code>Presentation</code>. Having more than one simultaneous
-<code>Presentation</code> (i.e. calling <code>PresentView</code> more than once) is deprecated, and will
-print a warning. In the future, this will result in an error and the channel being closed.</p>
+Destroys any existing presentations and replaces them with the new one.
+This is true whether the existing view was created by a call to
+PresentOrReplaceView or to PresentView.</p>
 
 #### Request
 <table>
@@ -123,12 +123,12 @@ print a warning. In the future, this will result in an error and the channel bei
 
 
 
-### PresentOrReplaceView {#PresentOrReplaceView}
+### PresentView {#PresentView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
-Destroys any existing presentations and replaces them with the new one.
-This is true whether the existing view was created by a call to
-PresentOrReplaceView or to PresentView.</p>
+Each call to <code>PresentView</code> creates a new <code>Presentation</code>. Having more than one simultaneous
+<code>Presentation</code> (i.e. calling <code>PresentView</code> more than once) is deprecated, and will
+print a warning. In the future, this will result in an error and the channel being closed.</p>
 
 #### Request
 <table>

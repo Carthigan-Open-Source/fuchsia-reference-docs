@@ -43,6 +43,174 @@ processed by the networking stack where the DoS would first manifest.</p>
 
 ## **PROTOCOLS**
 
+## Controller {#Controller}
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#86)*
+
+<p>Modify the neighbor table and related interface configuration.</p>
+
+### AddEntry {#AddEntry}
+
+<p>Create a static entry. If a conflict is found, overwrite the existing
+entry. Conflicts occur when two entries have the same interface
+identifier and IP address.</p>
+<ul>
+<li>request <code>interface</code> identifier for the interface used for
+communicating with the neighbor.</li>
+<li>request <code>neighbor</code> IP address of the neighbor.</li>
+<li>request <code>mac</code> MAC address of the neighbor.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
+<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
+table (e.g. point-to-point links).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>interface</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceID'>InterfaceID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>neighbor</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mac</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_AddEntry_Result'>Controller_AddEntry_Result</a></code>
+            </td>
+        </tr></table>
+
+### ClearEntries {#ClearEntries}
+
+<p>Delete all dynamic and static entries belonging to an interface.</p>
+<ul>
+<li>request <code>interface</code> identifier for the interface associated with the
+entries to be deleted.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
+<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
+table (e.g. point-to-point links).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>interface</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceID'>InterfaceID</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ClearEntries_Result'>Controller_ClearEntries_Result</a></code>
+            </td>
+        </tr></table>
+
+### RemoveEntry {#RemoveEntry}
+
+<p>Delete a dynamic or static entry.</p>
+<ul>
+<li>request <code>interface</code> identifier for the interface associated with the
+entry to be deleted.</li>
+<li>request <code>neighbor</code> IP address of the entry to be deleted.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if no entries match <code>interface</code> and
+<code>neighbor</code>.</li>
+<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
+table (e.g. point-to-point links).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>interface</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceID'>InterfaceID</a></code>
+            </td>
+        </tr><tr>
+            <td><code>neighbor</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_RemoveEntry_Result'>Controller_RemoveEntry_Result</a></code>
+            </td>
+        </tr></table>
+
+### UpdateUnreachabilityConfig {#UpdateUnreachabilityConfig}
+
+<p>Change the configuration of the neighbor discovery algorithm for an
+interface.</p>
+<ul>
+<li>request <code>config</code> used for updating the configuration for an interface.
+Only the specified fields will be changed. All other fields will
+remain the same as the original configuration.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>config</code> references an interface that
+does not exist.</li>
+<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>config</code> references an interface that
+does not keep a neighbor table (e.g. point-to-point links).</li>
+<li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>config</code> contains an invalid value,
+see <a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a> for the list of
+constraints.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#InterfaceUnreachabilityConfig'>InterfaceUnreachabilityConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Result'>Controller_UpdateUnreachabilityConfig_Result</a></code>
+            </td>
+        </tr></table>
+
 ## EntryIterator {#EntryIterator}
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#28)*
 
@@ -98,6 +266,26 @@ invocation of this method.</li>
 
 <p>Inspect the neighbor table and related interface configuration.</p>
 
+### GetUnreachabilityConfigs {#GetUnreachabilityConfigs}
+
+<p>View the current configurations of all interfaces.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>configs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InterfaceUnreachabilityConfig'>InterfaceUnreachabilityConfig</a>&gt;[259]</code>
+            </td>
+        </tr></table>
+
 ### OpenEntryIterator {#OpenEntryIterator}
 
 <p>Open a connection to an <a class='link' href='#EntryIterator'>EntryIterator</a> for listing existing entries
@@ -125,220 +313,12 @@ and optionally watching for state changes.</p>
 
 
 
-### GetUnreachabilityConfigs {#GetUnreachabilityConfigs}
-
-<p>View the current configurations of all interfaces.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>configs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#InterfaceUnreachabilityConfig'>InterfaceUnreachabilityConfig</a>&gt;[259]</code>
-            </td>
-        </tr></table>
-
-## Controller {#Controller}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#86)*
-
-<p>Modify the neighbor table and related interface configuration.</p>
-
-### AddEntry {#AddEntry}
-
-<p>Create a static entry. If a conflict is found, overwrite the existing
-entry. Conflicts occur when two entries have the same interface
-identifier and IP address.</p>
-<ul>
-<li>request <code>interface</code> identifier for the interface used for
-communicating with the neighbor.</li>
-<li>request <code>neighbor</code> IP address of the neighbor.</li>
-<li>request <code>mac</code> MAC address of the neighbor.</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
-table (e.g. point-to-point links).</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>interface</code></td>
-            <td>
-                <code><a class='link' href='#InterfaceID'>InterfaceID</a></code>
-            </td>
-        </tr><tr>
-            <td><code>neighbor</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-        </tr><tr>
-            <td><code>mac</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#MacAddress'>MacAddress</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_AddEntry_Result'>Controller_AddEntry_Result</a></code>
-            </td>
-        </tr></table>
-
-### RemoveEntry {#RemoveEntry}
-
-<p>Delete a dynamic or static entry.</p>
-<ul>
-<li>request <code>interface</code> identifier for the interface associated with the
-entry to be deleted.</li>
-<li>request <code>neighbor</code> IP address of the entry to be deleted.</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_NOT_FOUND</code> if no entries match <code>interface</code> and
-<code>neighbor</code>.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
-table (e.g. point-to-point links).</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>interface</code></td>
-            <td>
-                <code><a class='link' href='#InterfaceID'>InterfaceID</a></code>
-            </td>
-        </tr><tr>
-            <td><code>neighbor</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_RemoveEntry_Result'>Controller_RemoveEntry_Result</a></code>
-            </td>
-        </tr></table>
-
-### ClearEntries {#ClearEntries}
-
-<p>Delete all dynamic and static entries belonging to an interface.</p>
-<ul>
-<li>request <code>interface</code> identifier for the interface associated with the
-entries to be deleted.</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
-table (e.g. point-to-point links).</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>interface</code></td>
-            <td>
-                <code><a class='link' href='#InterfaceID'>InterfaceID</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_ClearEntries_Result'>Controller_ClearEntries_Result</a></code>
-            </td>
-        </tr></table>
-
-### UpdateUnreachabilityConfig {#UpdateUnreachabilityConfig}
-
-<p>Change the configuration of the neighbor discovery algorithm for an
-interface.</p>
-<ul>
-<li>request <code>config</code> used for updating the configuration for an interface.
-Only the specified fields will be changed. All other fields will
-remain the same as the original configuration.</li>
-</ul>
-<ul>
-<li>error <code>ZX_ERR_NOT_FOUND</code> if <code>config</code> references an interface that
-does not exist.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>config</code> references an interface that
-does not keep a neighbor table (e.g. point-to-point links).</li>
-<li>error <code>ZX_ERR_INVALID_ARGS</code> if <code>config</code> contains an invalid value,
-see <a class='link' href='#UnreachabilityConfig'>UnreachabilityConfig</a> for the list of
-constraints.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#InterfaceUnreachabilityConfig'>InterfaceUnreachabilityConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Result'>Controller_UpdateUnreachabilityConfig_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
 
-### IdleEvent {#IdleEvent}
-*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#74)*
-
-<p>Empty event for indicating there are no more <a class='link' href='#EntryIteratorItem.existing'>EntryIteratorItem.existing</a>
-items to yield.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 ### Controller_AddEntry_Response {#Controller_AddEntry_Response}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#99)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Controller_RemoveEntry_Response {#Controller_RemoveEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
 
 
 
@@ -355,9 +335,29 @@ items to yield.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Controller_RemoveEntry_Response {#Controller_RemoveEntry_Response}
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Controller_UpdateUnreachabilityConfig_Response {#Controller_UpdateUnreachabilityConfig_Response}
 *Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#136)*
 
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### IdleEvent {#IdleEvent}
+*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#74)*
+
+<p>Empty event for indicating there are no more <a class='link' href='#EntryIteratorItem.existing'>EntryIteratorItem.existing</a>
+items to yield.</p>
 
 
 <table>
@@ -397,101 +397,10 @@ Unreachability Detection (NUD), as defined by RFC 4861 section 7.3.</p>
 
 ## **TABLES**
 
-### EntryIteratorOptions {#EntryIteratorOptions}
-
-
-*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#8)*
-
-<p>Options for modifying the behavior of an <a class='link' href='#EntryIterator'>EntryIterator</a>.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>watch_for_changes</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Changes the behavior of the <a class='link' href='#EntryIterator'>EntryIterator</a> to watch for state changes
-in the neighbor table after opening the iterator. State change events
-will only be queued after the <a class='link' href='#IdleEvent'>IdleEvent</a>.</p>
-<p>Defaults to false.</p>
-</td>
-        </tr></table>
-
-### IncompleteState {#IncompleteState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#56)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ReachableState {#ReachableState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#59)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>expires_at</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
-            </td>
-            <td><p>When reachability expires and the entry should be considered stale; when
-to transition from <code>reachable</code> to <code>stale</code> <a class='link' href='#EntryState'>EntryState</a>.</p>
-<p>This is not the only way to transition into <a class='link' href='#EntryState.stale'>EntryState.stale</a>. The
-entry will transition into <code>stale</code> before this time when an unsolicited
-reachability confirmation is received with a different MAC address than
-the one cached.</p>
-</td>
-        </tr></table>
-
-### StaleState {#StaleState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#70)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
 ### DelayState {#DelayState}
 
 
 *Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#73)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### ProbeState {#ProbeState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#76)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### StaticState {#StaticState}
-
-
-*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#79)*
 
 
 
@@ -562,6 +471,97 @@ Absent for dynamic entries in <a class='link' href='#EntryState.incomplete'>Entr
             <td><p>Timestamp when this entry has changed <code>state</code>.</p>
 </td>
         </tr></table>
+
+### EntryIteratorOptions {#EntryIteratorOptions}
+
+
+*Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#8)*
+
+<p>Options for modifying the behavior of an <a class='link' href='#EntryIterator'>EntryIterator</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>watch_for_changes</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Changes the behavior of the <a class='link' href='#EntryIterator'>EntryIterator</a> to watch for state changes
+in the neighbor table after opening the iterator. State change events
+will only be queued after the <a class='link' href='#IdleEvent'>IdleEvent</a>.</p>
+<p>Defaults to false.</p>
+</td>
+        </tr></table>
+
+### IncompleteState {#IncompleteState}
+
+
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#56)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ProbeState {#ProbeState}
+
+
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#76)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### ReachableState {#ReachableState}
+
+
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#59)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>expires_at</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+            <td><p>When reachability expires and the entry should be considered stale; when
+to transition from <code>reachable</code> to <code>stale</code> <a class='link' href='#EntryState'>EntryState</a>.</p>
+<p>This is not the only way to transition into <a class='link' href='#EntryState.stale'>EntryState.stale</a>. The
+entry will transition into <code>stale</code> before this time when an unsolicited
+reachability confirmation is received with a different MAC address than
+the one cached.</p>
+</td>
+        </tr></table>
+
+### StaleState {#StaleState}
+
+
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#70)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### StaticState {#StaticState}
+
+
+*Defined in [fuchsia.net.neighbor/entry-state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-state.fidl#79)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
 
 ### UnreachabilityConfig {#UnreachabilityConfig}
 
@@ -715,6 +715,82 @@ determines its link-layer address has changed.</p>
 
 ## **UNIONS**
 
+### Controller_AddEntry_Result {#Controller_AddEntry_Result}
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#99)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_AddEntry_Response'>Controller_AddEntry_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Controller_ClearEntries_Result {#Controller_ClearEntries_Result}
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#120)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_ClearEntries_Response'>Controller_ClearEntries_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Controller_RemoveEntry_Result {#Controller_RemoveEntry_Result}
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_RemoveEntry_Response'>Controller_RemoveEntry_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Controller_UpdateUnreachabilityConfig_Result {#Controller_UpdateUnreachabilityConfig_Result}
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#136)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Response'>Controller_UpdateUnreachabilityConfig_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### EntryIteratorItem {#EntryIteratorItem}
 *Defined in [fuchsia.net.neighbor/entry-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#54)*
 
@@ -833,82 +909,6 @@ do not expire and are not deleted until explicitly removed with
 </td>
         </tr></table>
 
-### Controller_AddEntry_Result {#Controller_AddEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#99)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_AddEntry_Response'>Controller_AddEntry_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Controller_RemoveEntry_Result {#Controller_RemoveEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_RemoveEntry_Response'>Controller_RemoveEntry_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Controller_ClearEntries_Result {#Controller_ClearEntries_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#120)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_ClearEntries_Response'>Controller_ClearEntries_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Controller_UpdateUnreachabilityConfig_Result {#Controller_UpdateUnreachabilityConfig_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#136)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Controller_UpdateUnreachabilityConfig_Response'>Controller_UpdateUnreachabilityConfig_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 
 
 
@@ -916,17 +916,7 @@ do not expire and are not deleted until explicitly removed with
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ITEM_BATCH_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#90">MAX_ITEM_BATCH_SIZE</a></td>
-            <td>
-                    <code>314</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>The maximum number of <a class='link' href='#EntryIteratorItem'>EntryIteratorItem</a> returned in a
-<a class='link' href='#EntryIterator.GetNext'>EntryIterator.GetNext</a> response.</p>
-</td>
-        </tr>
-    <tr id="DEFAULT_BASE_REACHABLE_TIME">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_BASE_REACHABLE_TIME">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#113">DEFAULT_BASE_REACHABLE_TIME</a></td>
             <td>
                     <code>30000000000</code>
@@ -934,16 +924,6 @@ do not expire and are not deleted until explicitly removed with
                 <td><code>int64</code></td>
             <td><p>Default value for <a class='link' href='#UnreachabilityConfig.base_reachable_time'>UnreachabilityConfig.base_reachable_time</a> as
 recommended by RFC 4861 section 10.</p>
-</td>
-        </tr>
-    <tr id="DEFAULT_RETRANSMIT_TIMER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#117">DEFAULT_RETRANSMIT_TIMER</a></td>
-            <td>
-                    <code>1000000000</code>
-                </td>
-                <td><code>int64</code></td>
-            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.retransmit_timer'>UnreachabilityConfig.retransmit_timer</a> as recommended
-by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_DELAY_FIRST_PROBE_TIME">
@@ -967,14 +947,14 @@ recommended by RFC
 recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
-    <tr id="DEFAULT_MIN_RANDOM_FACTOR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#130">DEFAULT_MIN_RANDOM_FACTOR</a></td>
+    <tr id="DEFAULT_MAX_MULITCAST_PROBES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#138">DEFAULT_MAX_MULITCAST_PROBES</a></td>
             <td>
-                    <code>0.5</code>
+                    <code>3</code>
                 </td>
-                <td><code>float32</code></td>
-            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.min_random_factor'>UnreachabilityConfig.min_random_factor</a> as recommended
-by RFC 4861 section 10.</p>
+                <td><code>uint32</code></td>
+            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_multicast_probes'>UnreachabilityConfig.max_multicast_probes</a> as
+recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="DEFAULT_MAX_RANDOM_FACTOR">
@@ -987,13 +967,13 @@ by RFC 4861 section 10.</p>
 by RFC 4861 section 10.</p>
 </td>
         </tr>
-    <tr id="DEFAULT_MAX_MULITCAST_PROBES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#138">DEFAULT_MAX_MULITCAST_PROBES</a></td>
+    <tr id="DEFAULT_MAX_REACHABILITY_CONFIRMATIONS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#146">DEFAULT_MAX_REACHABILITY_CONFIRMATIONS</a></td>
             <td>
                     <code>3</code>
                 </td>
                 <td><code>uint32</code></td>
-            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_multicast_probes'>UnreachabilityConfig.max_multicast_probes</a> as
+            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_reachability_confirmations'>UnreachabilityConfig.max_reachability_confirmations</a> as
 recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
@@ -1007,14 +987,24 @@ recommended by RFC 4861 section 10.</p>
 recommended by RFC 4861 section 10.</p>
 </td>
         </tr>
-    <tr id="DEFAULT_MAX_REACHABILITY_CONFIRMATIONS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#146">DEFAULT_MAX_REACHABILITY_CONFIRMATIONS</a></td>
+    <tr id="DEFAULT_MIN_RANDOM_FACTOR">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#130">DEFAULT_MIN_RANDOM_FACTOR</a></td>
             <td>
-                    <code>3</code>
+                    <code>0.5</code>
                 </td>
-                <td><code>uint32</code></td>
-            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.max_reachability_confirmations'>UnreachabilityConfig.max_reachability_confirmations</a> as
-recommended by RFC 4861 section 10.</p>
+                <td><code>float32</code></td>
+            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.min_random_factor'>UnreachabilityConfig.min_random_factor</a> as recommended
+by RFC 4861 section 10.</p>
+</td>
+        </tr>
+    <tr id="DEFAULT_RETRANSMIT_TIMER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/unreachability-config.fidl#117">DEFAULT_RETRANSMIT_TIMER</a></td>
+            <td>
+                    <code>1000000000</code>
+                </td>
+                <td><code>int64</code></td>
+            <td><p>Default value for <a class='link' href='#UnreachabilityConfig.retransmit_timer'>UnreachabilityConfig.retransmit_timer</a> as recommended
+by RFC 4861 section 10.</p>
 </td>
         </tr>
     <tr id="MAX_INTERFACE_CONFIG_BATCH_SIZE">
@@ -1025,6 +1015,16 @@ recommended by RFC 4861 section 10.</p>
                 <td><code>uint64</code></td>
             <td><p>The maximum number of <a class='link' href='#InterfaceUnreachabilityConfig'>InterfaceUnreachabilityConfig</a> returned in a
 <a class='link' href='#View.GetUnreachabilityConfigs'>View.GetUnreachabilityConfigs</a> response.</p>
+</td>
+        </tr>
+    <tr id="MAX_ITEM_BATCH_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/entry-iterator.fidl#90">MAX_ITEM_BATCH_SIZE</a></td>
+            <td>
+                    <code>314</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum number of <a class='link' href='#EntryIteratorItem'>EntryIteratorItem</a> returned in a
+<a class='link' href='#EntryIterator.GetNext'>EntryIterator.GetNext</a> response.</p>
 </td>
         </tr>
     

@@ -5,42 +5,22 @@
 
 ## **PROTOCOLS**
 
-## Test {#Test}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#23)*
-
-
-### RunTests {#RunTests}
-
-<p>Execute the tests for this device. Returns the status from the test. If
-used as part of the Device protocol then Test output will be streamed to
-the socket set by SetOutputSocket().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>report</code></td>
-            <td>
-                <code><a class='link' href='#TestReport'>TestReport</a></code>
-            </td>
-        </tr></table>
-
 ## Device {#Device}
 *Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#32)*
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
+### Destroy {#Destroy}
+
+<p>Unload this device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### RunTests {#RunTests}
 
 <p>Execute the tests for this device. Returns the status from the test. If
@@ -67,22 +47,6 @@ the socket set by SetOutputSocket().</p>
                 <code><a class='link' href='#TestReport'>TestReport</a></code>
             </td>
         </tr></table>
-
-### SetOutputSocket {#SetOutputSocket}
-
-<p>Set a socket to stream test output to.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>sock</code></td>
-            <td>
-                <code>handle&lt;socket&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 ### SetChannel {#SetChannel}
 
@@ -100,14 +64,19 @@ the socket set by SetOutputSocket().</p>
 
 
 
-### Destroy {#Destroy}
+### SetOutputSocket {#SetOutputSocket}
 
-<p>Unload this device.</p>
+<p>Set a socket to stream test output to.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>sock</code></td>
+            <td>
+                <code>handle&lt;socket&gt;</code>
+            </td>
+        </tr></table>
 
 
 
@@ -151,6 +120,37 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
             <td><code>path</code></td>
             <td>
                 <code>string[1024]?</code>
+            </td>
+        </tr></table>
+
+## Test {#Test}
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#23)*
+
+
+### RunTests {#RunTests}
+
+<p>Execute the tests for this device. Returns the status from the test. If
+used as part of the Device protocol then Test output will be streamed to
+the socket set by SetOutputSocket().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>report</code></td>
+            <td>
+                <code><a class='link' href='#TestReport'>TestReport</a></code>
             </td>
         </tr></table>
 

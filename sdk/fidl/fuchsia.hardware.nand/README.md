@@ -5,6 +5,30 @@
 
 ## **PROTOCOLS**
 
+## RamNand {#RamNand}
+*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#74)*
+
+
+### Unlink {#Unlink}
+
+<p>Removes the device.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 ## RamNandCtl {#RamNandCtl}
 *Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#67)*
 
@@ -37,30 +61,6 @@ topological name, just the last component).</p>
             <td><code>name</code></td>
             <td>
                 <code>string[32]</code>
-            </td>
-        </tr></table>
-
-## RamNand {#RamNand}
-*Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#74)*
-
-
-### Unlink {#Unlink}
-
-<p>Removes the device.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr></table>
 

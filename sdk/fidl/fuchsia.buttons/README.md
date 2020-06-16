@@ -38,6 +38,29 @@ notifications of state change.</p>
             </td>
         </tr></table>
 
+### OnNotify {#OnNotify}
+
+<p>Notify event. Called when state of previously registered button changes.
+<code>type</code> : Button type.
+<code>pressed</code> : True if button is pressed.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#ButtonType'>ButtonType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>pressed</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### RegisterNotify {#RegisterNotify}
 
 <p>Registers to receive notifications of a state change for some buttons.
@@ -66,29 +89,6 @@ in subsequent calls are removed.
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Buttons_RegisterNotify_Result'>Buttons_RegisterNotify_Result</a></code>
-            </td>
-        </tr></table>
-
-### OnNotify {#OnNotify}
-
-<p>Notify event. Called when state of previously registered button changes.
-<code>type</code> : Button type.
-<code>pressed</code> : True if button is pressed.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#ButtonType'>ButtonType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>pressed</code></td>
-            <td>
-                <code>bool</code>
             </td>
         </tr></table>
 

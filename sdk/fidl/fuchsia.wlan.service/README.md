@@ -11,29 +11,19 @@
 <p>Stub interface; eventually to be replaced by something based on the 802.11
 SME / MSGCF.</p>
 
-### Scan {#Scan}
+### ClearSavedNetworks {#ClearSavedNetworks}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>req</code></td>
-            <td>
-                <code><a class='link' href='#ScanRequest'>ScanRequest</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ScanResult'>ScanResult</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 ### Connect {#Connect}
 
@@ -78,22 +68,27 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### Status {#Status}
+### Scan {#Scan}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#ScanRequest'>ScanRequest</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#WlanStatus'>WlanStatus</a></code>
+                <code><a class='link' href='#ScanResult'>ScanResult</a></code>
             </td>
         </tr></table>
 
@@ -109,25 +104,6 @@ SME / MSGCF.</p>
                 <code><a class='link' href='#BssConfig'>BssConfig</a></code>
             </td>
         </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-        </tr></table>
-
-### StopBss {#StopBss}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 #### Response
@@ -159,7 +135,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### ClearSavedNetworks {#ClearSavedNetworks}
+### Status {#Status}
 
 
 #### Request
@@ -171,34 +147,35 @@ SME / MSGCF.</p>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#WlanStatus'>WlanStatus</a></code>
+            </td>
+        </tr></table>
+
+### StopBss {#StopBss}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+        </tr></table>
 
 
 
 ## **STRUCTS**
-
-### Error {#Error}
-*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>code</code></td>
-            <td>
-                <code><a class='link' href='#ErrCode'>ErrCode</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>description</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### AP {#AP}
 *Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#23)*
@@ -251,39 +228,37 @@ SME / MSGCF.</p>
         </tr>
 </table>
 
-### ScanRequest {#ScanRequest}
-*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#32)*
+### BssConfig {#BssConfig}
+*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#66)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>timeout</code></td>
+            <td><code>ssid</code></td>
             <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ScanResult {#ScanResult}
-*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#37)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>aps</code></td>
+            <td><code>beaconPeriod</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AP'>AP</a>&gt;?</code>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>dtimPeriod</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -327,6 +302,91 @@ SME / MSGCF.</p>
         </tr>
 </table>
 
+### Error {#Error}
+*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>code</code></td>
+            <td>
+                <code><a class='link' href='#ErrCode'>ErrCode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>description</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ScanRequest {#ScanRequest}
+*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>timeout</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ScanResult {#ScanResult}
+*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>aps</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AP'>AP</a>&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WlanStats {#WlanStats}
+*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#73)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceStats'>IfaceStats</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### WlanStatus {#WlanStatus}
 *Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#60)*
 
@@ -351,66 +411,6 @@ SME / MSGCF.</p>
             <td><code>current_ap</code></td>
             <td>
                 <code><a class='link' href='#AP'>AP</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### BssConfig {#BssConfig}
-*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#66)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ssid</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>beaconPeriod</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>dtimPeriod</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### WlanStats {#WlanStats}
-*Defined in [fuchsia.wlan.service/wlan_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.service/wlan_service.fidl#73)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>stats</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.wlan.stats/'>fuchsia.wlan.stats</a>/<a class='link' href='../fuchsia.wlan.stats/#IfaceStats'>IfaceStats</a></code>
             </td>
             <td></td>
             <td>No default</td>

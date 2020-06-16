@@ -12,113 +12,6 @@
 settings are scoped to the device, but will eventually be scoped to the user
 as is applicable.</p>
 
-### Listen {#Listen}
-
-<p>Begins listening to changes to a given settings object. This may cause the
-SetUiService to connect to any applicable device services until all listeners
-for a given type are closed.
-The service will call the listener with the current state immediately on
-initialization.
-DEPRECATED: To be removed in favor of Watch</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#SettingListener'>SettingListener</a></code>
-            </td>
-        </tr></table>
-
-
-
-### Watch {#Watch}
-
-<p>Returns immediately on first call. Subsequent calls will be delayed until
-there is an updated value available.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>setting</code></td>
-            <td>
-                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
-            </td>
-        </tr></table>
-
-### Update {#Update}
-
-<p>Sets the value of a given settings object. Returns once operation
-has completed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#UpdateResponse'>UpdateResponse</a></code>
-            </td>
-        </tr></table>
-
-### Mutate {#Mutate}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>settingType</code></td>
-            <td>
-                <code><a class='link' href='#SettingType'>SettingType</a></code>
-            </td>
-        </tr><tr>
-            <td><code>mutation</code></td>
-            <td>
-                <code><a class='link' href='#Mutation'>Mutation</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#MutationResponse'>MutationResponse</a></code>
-            </td>
-        </tr></table>
-
 ### InteractiveMutate {#InteractiveMutate}
 
 
@@ -153,6 +46,113 @@ has completed.</p>
             </td>
         </tr></table>
 
+### Listen {#Listen}
+
+<p>Begins listening to changes to a given settings object. This may cause the
+SetUiService to connect to any applicable device services until all listeners
+for a given type are closed.
+The service will call the listener with the current state immediately on
+initialization.
+DEPRECATED: To be removed in favor of Watch</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settingType</code></td>
+            <td>
+                <code><a class='link' href='#SettingType'>SettingType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#SettingListener'>SettingListener</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Mutate {#Mutate}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settingType</code></td>
+            <td>
+                <code><a class='link' href='#SettingType'>SettingType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>mutation</code></td>
+            <td>
+                <code><a class='link' href='#Mutation'>Mutation</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#MutationResponse'>MutationResponse</a></code>
+            </td>
+        </tr></table>
+
+### Update {#Update}
+
+<p>Sets the value of a given settings object. Returns once operation
+has completed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#UpdateResponse'>UpdateResponse</a></code>
+            </td>
+        </tr></table>
+
+### Watch {#Watch}
+
+<p>Returns immediately on first call. Subsequent calls will be delayed until
+there is an updated value available.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settingType</code></td>
+            <td>
+                <code><a class='link' href='#SettingType'>SettingType</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>setting</code></td>
+            <td>
+                <code><a class='link' href='#SettingsObject'>SettingsObject</a></code>
+            </td>
+        </tr></table>
+
 ## SettingListener {#SettingListener}
 *Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#55)*
 
@@ -177,91 +177,34 @@ has completed.</p>
 
 ## **STRUCTS**
 
-### StringMutation {#StringMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#15)*
+### AccountMutationHandles {#AccountMutationHandles}
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#77)*
 
-<p>Configuration for string mutations.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>operation</code></td>
+            <td><code>view_holder_token</code></td>
             <td>
-                <code><a class='link' href='#StringOperation'>StringOperation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>string</code>
+                <code>handle&lt;eventpair&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### WirelessMutation {#WirelessMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#39)*
+### ConnectedState {#ConnectedState}
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#157)*
 
-<p>Configuration for wireless mutations.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>operation</code></td>
-            <td>
-                <code><a class='link' href='#WirelessOperation'>WirelessOperation</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>network_id</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>password</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TimeZoneMutation {#TimeZoneMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#46)*
-
-<p>Configuration for time zone mutation.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
+            <td><code>reachability</code></td>
             <td>
-                <code><a class='link' href='#TimeZoneInfo'>TimeZoneInfo</a></code>
+                <code><a class='link' href='#Reachability'>Reachability</a></code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LocalesMutation {#LocalesMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#51)*
-
-<p>Mutation that replaces the existing list of locales with a new list.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>locales</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>See IntlSettings.locales for format.</p>
+            <td><p>The current level of connection access.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -284,33 +227,71 @@ has completed.</p>
         </tr>
 </table>
 
-### TemperatureUnitMutation {#TemperatureUnitMutation}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#62)*
+### IntlSettings {#IntlSettings}
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#176)*
 
-<p>Mutation that changes the <code>TemperatureUnit</code>.</p>
+<p>Collection of internationalization-related settings stored in Stash.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>locales</code></td>
+            <td>
+                <code>vector&lt;string&gt;[10]</code>
+            </td>
+            <td><p>An ordered list of the user's preferred locales, encoded as Unicode BCP-47 locale
+identifiers <em>without extensions</em>.
+Supports language-Script-REGION-variant.</p>
+<p>Examples: &quot;fr&quot;, &quot;en-US&quot;, &quot;sr-Latn-BA&quot;, &quot;sl-nedis&quot;</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>hour_cycle</code></td>
+            <td>
+                <code><a class='link' href='#HourCycle'>HourCycle</a></code>
+            </td>
+            <td><p>The user's preferred hour cycle, 12 hours or 24 hours.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
             <td><code>temperature_unit</code></td>
             <td>
                 <code><a class='link' href='#TemperatureUnit'>TemperatureUnit</a></code>
             </td>
-            <td></td>
+            <td><p>The user's preferred temperature unit.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
 
-### AccountMutationHandles {#AccountMutationHandles}
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#77)*
+### LocalesMutation {#LocalesMutation}
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#51)*
+
+<p>Mutation that replaces the existing list of locales with a new list.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>locales</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>See IntlSettings.locales for format.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MutationResponse {#MutationResponse}
+*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#22)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>view_holder_token</code></td>
+            <td><code>return_code</code></td>
             <td>
-                <code>handle&lt;eventpair&gt;</code>
+                <code><a class='link' href='#ReturnCode'>ReturnCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -340,60 +321,43 @@ has completed.</p>
         </tr>
 </table>
 
-### UpdateResponse {#UpdateResponse}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#18)*
+### StringMutation {#StringMutation}
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#15)*
 
+<p>Configuration for string mutations.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>return_code</code></td>
+            <td><code>operation</code></td>
             <td>
-                <code><a class='link' href='#ReturnCode'>ReturnCode</a></code>
+                <code><a class='link' href='#StringOperation'>StringOperation</a></code>
             </td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### MutationResponse {#MutationResponse}
-*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#22)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>return_code</code></td>
-            <td>
-                <code><a class='link' href='#ReturnCode'>ReturnCode</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TimeZoneInfo {#TimeZoneInfo}
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#48)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>current</code></td>
-            <td>
-                <code><a class='link' href='#TimeZone'>TimeZone</a>?</code>
-            </td>
-            <td><p>The current time zone. Will be absent if no time zone is currently set.
-To update the time zone, set this value.</p>
-</td>
             <td>No default</td>
         </tr><tr>
-            <td><code>available</code></td>
+            <td><code>value</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#TimeZone'>TimeZone</a>&gt;</code>
+                <code>string</code>
             </td>
-            <td><p>An ordered list of the available time zones.</p>
-</td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TemperatureUnitMutation {#TemperatureUnitMutation}
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#62)*
+
+<p>Mutation that changes the <code>TemperatureUnit</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>temperature_unit</code></td>
+            <td>
+                <code><a class='link' href='#TemperatureUnit'>TemperatureUnit</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -427,6 +391,65 @@ To update the time zone, set this value.</p>
             </td>
             <td><p>List of sample locations for which the time zone is valid.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TimeZoneInfo {#TimeZoneInfo}
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#48)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>current</code></td>
+            <td>
+                <code><a class='link' href='#TimeZone'>TimeZone</a>?</code>
+            </td>
+            <td><p>The current time zone. Will be absent if no time zone is currently set.
+To update the time zone, set this value.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>available</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TimeZone'>TimeZone</a>&gt;</code>
+            </td>
+            <td><p>An ordered list of the available time zones.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TimeZoneMutation {#TimeZoneMutation}
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#46)*
+
+<p>Configuration for time zone mutation.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#TimeZoneInfo'>TimeZoneInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### UpdateResponse {#UpdateResponse}
+*Defined in [fuchsia.setui/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/service.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>return_code</code></td>
+            <td>
+                <code><a class='link' href='#ReturnCode'>ReturnCode</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -467,6 +490,37 @@ To update the time zone, set this value.</p>
             </td>
             <td><p>The current connection state of the access point.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### WirelessMutation {#WirelessMutation}
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#39)*
+
+<p>Configuration for wireless mutations.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>operation</code></td>
+            <td>
+                <code><a class='link' href='#WirelessOperation'>WirelessOperation</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>network_id</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>password</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -537,78 +591,9 @@ To update the time zone, set this value.</p>
         </tr>
 </table>
 
-### ConnectedState {#ConnectedState}
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#157)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>reachability</code></td>
-            <td>
-                <code><a class='link' href='#Reachability'>Reachability</a></code>
-            </td>
-            <td><p>The current level of connection access.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### IntlSettings {#IntlSettings}
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#176)*
-
-<p>Collection of internationalization-related settings stored in Stash.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>locales</code></td>
-            <td>
-                <code>vector&lt;string&gt;[10]</code>
-            </td>
-            <td><p>An ordered list of the user's preferred locales, encoded as Unicode BCP-47 locale
-identifiers <em>without extensions</em>.
-Supports language-Script-REGION-variant.</p>
-<p>Examples: &quot;fr&quot;, &quot;en-US&quot;, &quot;sr-Latn-BA&quot;, &quot;sl-nedis&quot;</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>hour_cycle</code></td>
-            <td>
-                <code><a class='link' href='#HourCycle'>HourCycle</a></code>
-            </td>
-            <td><p>The user's preferred hour cycle, 12 hours or 24 hours.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>temperature_unit</code></td>
-            <td>
-                <code><a class='link' href='#TemperatureUnit'>TemperatureUnit</a></code>
-            </td>
-            <td><p>The user's preferred temperature unit.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 ## **ENUMS**
-
-### StringOperation {#StringOperation}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#10)*
-
-<p>operations supported by string settings.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UPDATE</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
 
 ### AccountOperation {#AccountOperation}
 Type: <code>uint32</code>
@@ -629,23 +614,101 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### WirelessOperation {#WirelessOperation}
+### ConnectionStatus {#ConnectionStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#33)*
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#68)*
 
-<p>Operations supported by wireless settings.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CONNECT</code></td>
-            <td><code>1</code></td>
+            <td><code>UNKNOWN</code></td>
+            <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>DISCONNECT</code></td>
+            <td><code>DISCONNECTED</code></td>
+            <td><code>1</code></td>
+            <td><p>The connection is at a resting disconnected state.</p>
+</td>
+        </tr><tr>
+            <td><code>CONNECTING</code></td>
             <td><code>2</code></td>
+            <td><p>The connection is being established.</p>
+</td>
+        </tr><tr>
+            <td><code>CONNECTED</code></td>
+            <td><code>3</code></td>
+            <td><p>The connection is active.</p>
+</td>
+        </tr><tr>
+            <td><code>DISCONNECTING</code></td>
+            <td><code>4</code></td>
+            <td><p>The connection is in the process of being disconnected.</p>
+</td>
+        </tr></table>
+
+### HourCycle {#HourCycle}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#162)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>H12</code></td>
+            <td><code>0</code></td>
+            <td><p>12-hour clock</p>
+</td>
+        </tr><tr>
+            <td><code>H23</code></td>
+            <td><code>1</code></td>
+            <td><p>24-hour clock (from 0:00:00 to 23:59:59)</p>
+</td>
+        </tr></table>
+
+### LoginOverride {#LoginOverride}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
             <td></td>
+        </tr><tr>
+            <td><code>AUTOLOGIN_GUEST</code></td>
+            <td><code>1</code></td>
+            <td><p>Do not require an account and login always as guest.</p>
+</td>
+        </tr><tr>
+            <td><code>AUTH_PROVIDER</code></td>
+            <td><code>2</code></td>
+            <td><p>Requires a provisioned account through auth provider.</p>
+</td>
+        </tr></table>
+
+### Reachability {#Reachability}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#150)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNKNOWN</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WAN</code></td>
+            <td><code>1</code></td>
+            <td><p>we have access to the wide area network.</p>
+</td>
         </tr></table>
 
 ### ReturnCode {#ReturnCode}
@@ -704,62 +767,56 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### LoginOverride {#LoginOverride}
+### StringOperation {#StringOperation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#35)*
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#10)*
 
+<p>operations supported by string settings.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>AUTOLOGIN_GUEST</code></td>
+            <td><code>UPDATE</code></td>
             <td><code>1</code></td>
-            <td><p>Do not require an account and login always as guest.</p>
-</td>
-        </tr><tr>
-            <td><code>AUTH_PROVIDER</code></td>
-            <td><code>2</code></td>
-            <td><p>Requires a provisioned account through auth provider.</p>
-</td>
+            <td></td>
         </tr></table>
 
-### ConnectionStatus {#ConnectionStatus}
+### TemperatureUnit {#TemperatureUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#68)*
+*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#169)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNKNOWN</code></td>
+            <td><code>CELSIUS</code></td>
             <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>DISCONNECTED</code></td>
+            <td><code>FAHRENHEIT</code></td>
             <td><code>1</code></td>
-            <td><p>The connection is at a resting disconnected state.</p>
-</td>
+            <td></td>
+        </tr></table>
+
+### WirelessOperation {#WirelessOperation}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.setui/mutations.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/mutations.fidl#33)*
+
+<p>Operations supported by wireless settings.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>CONNECT</code></td>
+            <td><code>1</code></td>
+            <td></td>
         </tr><tr>
-            <td><code>CONNECTING</code></td>
+            <td><code>DISCONNECT</code></td>
             <td><code>2</code></td>
-            <td><p>The connection is being established.</p>
-</td>
-        </tr><tr>
-            <td><code>CONNECTED</code></td>
-            <td><code>3</code></td>
-            <td><p>The connection is active.</p>
-</td>
-        </tr><tr>
-            <td><code>DISCONNECTING</code></td>
-            <td><code>4</code></td>
-            <td><p>The connection is in the process of being disconnected.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### WirelessSecurity {#WirelessSecurity}
@@ -859,63 +916,6 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>CCMP</code></td>
             <td><code>4</code></td>
-            <td></td>
-        </tr></table>
-
-### Reachability {#Reachability}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#150)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNKNOWN</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>WAN</code></td>
-            <td><code>1</code></td>
-            <td><p>we have access to the wide area network.</p>
-</td>
-        </tr></table>
-
-### HourCycle {#HourCycle}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#162)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>H12</code></td>
-            <td><code>0</code></td>
-            <td><p>12-hour clock</p>
-</td>
-        </tr><tr>
-            <td><code>H23</code></td>
-            <td><code>1</code></td>
-            <td><p>24-hour clock (from 0:00:00 to 23:59:59)</p>
-</td>
-        </tr></table>
-
-### TemperatureUnit {#TemperatureUnit}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.setui/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.setui/types.fidl#169)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CELSIUS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>FAHRENHEIT</code></td>
-            <td><code>1</code></td>
             <td></td>
         </tr></table>
 

@@ -5,57 +5,22 @@
 
 ## **PROTOCOLS**
 
-## ScanTransaction {#ScanTransaction}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#44)*
+## ApSme {#ApSme}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#150)*
 
 
-### OnResult {#OnResult}
+### Start {#Start}
 
 
-
-
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>aps</code></td>
+            <td><code>config</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#BssInfo'>BssInfo</a>&gt;</code>
+                <code><a class='link' href='#ApConfig'>ApConfig</a></code>
             </td>
         </tr></table>
-
-### OnFinished {#OnFinished}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnError {#OnError}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#ScanError'>ScanError</a></code>
-            </td>
-        </tr></table>
-
-## ConnectTransaction {#ConnectTransaction}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#68)*
-
-
-### OnFinished {#OnFinished}
-
-
 
 
 #### Response
@@ -64,32 +29,45 @@
     <tr>
             <td><code>code</code></td>
             <td>
-                <code><a class='link' href='#ConnectResultCode'>ConnectResultCode</a></code>
+                <code><a class='link' href='#StartApResultCode'>StartApResultCode</a></code>
             </td>
         </tr></table>
 
-## ClientSme {#ClientSme}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#115)*
-
-
-### Scan {#Scan}
+### Status {#Status}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>req</code></td>
+            <td><code>resp</code></td>
             <td>
-                <code><a class='link' href='#ScanRequest'>ScanRequest</a></code>
-            </td>
-        </tr><tr>
-            <td><code>txn</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ScanTransaction'>ScanTransaction</a>&gt;</code>
+                <code><a class='link' href='#ApStatusResponse'>ApStatusResponse</a></code>
             </td>
         </tr></table>
 
+### Stop {#Stop}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## ClientSme {#ClientSme}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#115)*
 
 
 ### Connect {#Connect}
@@ -126,6 +104,26 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### Scan {#Scan}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>req</code></td>
+            <td>
+                <code><a class='link' href='#ScanRequest'>ScanRequest</a></code>
+            </td>
+        </tr><tr>
+            <td><code>txn</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#ScanTransaction'>ScanTransaction</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### Status {#Status}
 
 
@@ -145,22 +143,13 @@
             </td>
         </tr></table>
 
-## ApSme {#ApSme}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#150)*
+## ConnectTransaction {#ConnectTransaction}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#68)*
 
 
-### Start {#Start}
+### OnFinished {#OnFinished}
 
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#ApConfig'>ApConfig</a></code>
-            </td>
-        </tr></table>
 
 
 #### Response
@@ -169,25 +158,15 @@
     <tr>
             <td><code>code</code></td>
             <td>
-                <code><a class='link' href='#StartApResultCode'>StartApResultCode</a></code>
+                <code><a class='link' href='#ConnectResultCode'>ConnectResultCode</a></code>
             </td>
         </tr></table>
 
-### Stop {#Stop}
+## MeshSme {#MeshSme}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#179)*
 
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### Status {#Status}
+### GetMeshPathTable {#GetMeshPathTable}
 
 
 #### Request
@@ -200,15 +179,16 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>resp</code></td>
+            <td><code>code</code></td>
             <td>
-                <code><a class='link' href='#ApStatusResponse'>ApStatusResponse</a></code>
+                <code><a class='link' href='#GetMeshPathTableResultCode'>GetMeshPathTableResultCode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.wlan.mesh/'>fuchsia.wlan.mesh</a>/<a class='link' href='../fuchsia.wlan.mesh/#MeshPathTable'>MeshPathTable</a></code>
             </td>
         </tr></table>
-
-## MeshSme {#MeshSme}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#179)*
-
 
 ### Join {#Join}
 
@@ -253,33 +233,129 @@
             </td>
         </tr></table>
 
-### GetMeshPathTable {#GetMeshPathTable}
+## ScanTransaction {#ScanTransaction}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#44)*
 
 
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
+### OnError {#OnError}
+
+
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>code</code></td>
+            <td><code>error</code></td>
             <td>
-                <code><a class='link' href='#GetMeshPathTableResultCode'>GetMeshPathTableResultCode</a></code>
+                <code><a class='link' href='#ScanError'>ScanError</a></code>
             </td>
-        </tr><tr>
-            <td><code>path</code></td>
+        </tr></table>
+
+### OnFinished {#OnFinished}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnResult {#OnResult}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>aps</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.wlan.mesh/'>fuchsia.wlan.mesh</a>/<a class='link' href='../fuchsia.wlan.mesh/#MeshPathTable'>MeshPathTable</a></code>
+                <code>vector&lt;<a class='link' href='#BssInfo'>BssInfo</a>&gt;</code>
             </td>
         </tr></table>
 
 
 
 ## **STRUCTS**
+
+### Ap {#Ap}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#140)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ssid</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>num_clients</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ApConfig {#ApConfig}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#122)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ssid</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>password</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>radio_cfg</code></td>
+            <td>
+                <code><a class='link' href='#RadioConfig'>RadioConfig</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ApStatusResponse {#ApStatusResponse}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#146)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>running_ap</code></td>
+            <td>
+                <code><a class='link' href='#Ap'>Ap</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### BssInfo {#BssInfo}
 *Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#24)*
@@ -339,46 +415,96 @@
         </tr>
 </table>
 
-### ScanError {#ScanError}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#39)*
+### ClientStatusResponse {#ClientStatusResponse}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#109)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>code</code></td>
+            <td><code>connected_to</code></td>
             <td>
-                <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>
+                <code><a class='link' href='#BssInfo'>BssInfo</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>message</code></td>
+            <td><code>connecting_to_ssid</code></td>
             <td>
-                <code>string</code>
+                <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### ScanRequest {#ScanRequest}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#51)*
+### ConnectRequest {#ConnectRequest}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#98)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>timeout</code></td>
+            <td><code>ssid</code></td>
             <td>
-                <code>uint8</code>
+                <code>vector&lt;uint8&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>scan_type</code></td>
+            <td><code>credential</code></td>
+            <td>
+                <code><a class='link' href='#Credential'>Credential</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>radio_cfg</code></td>
+            <td>
+                <code><a class='link' href='#RadioConfig'>RadioConfig</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>deprecated_scan_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ScanType'>ScanType</a></code>
+            </td>
+            <td><p>Deprecated. SME makes internal decision on whether to perform a passive or active
+scan during connect. Setting this field will not affect anything for FullMAC, but
+currently SoftMAC still honor this argument.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Empty {#Empty}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#83)*
+
+<p>Empty struct used as credential value for open networks.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### MeshConfig {#MeshConfig}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#156)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>mesh_id</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[32]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -436,172 +562,46 @@
         </tr>
 </table>
 
-### Empty {#Empty}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#83)*
-
-<p>Empty struct used as credential value for open networks.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ConnectRequest {#ConnectRequest}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#98)*
+### ScanError {#ScanError}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#39)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ssid</code></td>
+            <td><code>code</code></td>
             <td>
-                <code>vector&lt;uint8&gt;[32]</code>
+                <code><a class='link' href='#ScanErrorCode'>ScanErrorCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>credential</code></td>
+            <td><code>message</code></td>
             <td>
-                <code><a class='link' href='#Credential'>Credential</a></code>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ScanRequest {#ScanRequest}
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>timeout</code></td>
+            <td>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>radio_cfg</code></td>
-            <td>
-                <code><a class='link' href='#RadioConfig'>RadioConfig</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>deprecated_scan_type</code></td>
+            <td><code>scan_type</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.wlan.common/'>fuchsia.wlan.common</a>/<a class='link' href='../fuchsia.wlan.common/#ScanType'>ScanType</a></code>
-            </td>
-            <td><p>Deprecated. SME makes internal decision on whether to perform a passive or active
-scan during connect. Setting this field will not affect anything for FullMAC, but
-currently SoftMAC still honor this argument.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ClientStatusResponse {#ClientStatusResponse}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#109)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>connected_to</code></td>
-            <td>
-                <code><a class='link' href='#BssInfo'>BssInfo</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>connecting_to_ssid</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ApConfig {#ApConfig}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#122)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ssid</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>password</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[64]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>radio_cfg</code></td>
-            <td>
-                <code><a class='link' href='#RadioConfig'>RadioConfig</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Ap {#Ap}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#140)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ssid</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>num_clients</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ApStatusResponse {#ApStatusResponse}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#146)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>running_ap</code></td>
-            <td>
-                <code><a class='link' href='#Ap'>Ap</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### MeshConfig {#MeshConfig}
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#156)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mesh_id</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[32]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -611,6 +611,98 @@ currently SoftMAC still honor this argument.</p>
 
 
 ## **ENUMS**
+
+### ConnectResultCode {#ConnectResultCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SUCCESS</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CANCELED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FAILED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BAD_CREDENTIALS</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
+### GetMeshPathTableResultCode {#GetMeshPathTableResultCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#174)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SUCCESS</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INTERNAL_ERROR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### JoinMeshResultCode {#JoinMeshResultCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#161)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SUCCESS</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CANCELED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INTERNAL_ERROR</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INVALID_ARGUMENTS</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DFS_UNSUPPORTED</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
+### LeaveMeshResultCode {#LeaveMeshResultCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#169)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SUCCESS</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INTERNAL_ERROR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
 
 ### Protection {#Protection}
 Type: <code>uint32</code>
@@ -681,32 +773,6 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ConnectResultCode {#ConnectResultCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#56)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CANCELED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>FAILED</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>BAD_CREDENTIALS</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr></table>
-
 ### StartApResultCode {#StartApResultCode}
 Type: <code>uint32</code>
 
@@ -746,72 +812,6 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>DFS_UNSUPPORTED</code></td>
             <td><code>7</code></td>
-            <td></td>
-        </tr></table>
-
-### JoinMeshResultCode {#JoinMeshResultCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#161)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CANCELED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INTERNAL_ERROR</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INVALID_ARGUMENTS</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>DFS_UNSUPPORTED</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr></table>
-
-### LeaveMeshResultCode {#LeaveMeshResultCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#169)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INTERNAL_ERROR</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### GetMeshPathTableResultCode {#GetMeshPathTableResultCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.wlan.sme/sme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.sme/sme.fidl#174)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUCCESS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INTERNAL_ERROR</code></td>
-            <td><code>1</code></td>
             <td></td>
         </tr></table>
 

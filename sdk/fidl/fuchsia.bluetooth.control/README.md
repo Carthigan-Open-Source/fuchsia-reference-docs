@@ -10,42 +10,17 @@
 
 <p>Primary Bluetooth control service to access bluetooth</p>
 
-### IsBluetoothAvailable {#IsBluetoothAvailable}
+### Connect {#Connect}
 
-<p>Returns whether or not Bluetooth is currently available on the system.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>available</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### SetPairingDelegate {#SetPairingDelegate}
-
-<p>Registers a delegate to handle pairing requests.
-Indicate the capability type of the PairingDelegate using <code>in</code> and <code>out</code>.
-If your input/output capability is variable, call this function when it
-changes to update.
-Setting a pairing delegate closes the previously assigned pairing Delegate.</p>
-<p>To disable pairing, set <code>delegate</code> to null.</p>
+<p>Attempt to connect to the remote <code>device_id</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>delegate</code></td>
+            <td><code>device_id</code></td>
             <td>
-                <code><a class='link' href='#PairingDelegate'>PairingDelegate</a>?</code>
+                <code>string</code>
             </td>
         </tr></table>
 
@@ -54,42 +29,48 @@ Setting a pairing delegate closes the previously assigned pairing Delegate.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>success</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
             </td>
         </tr></table>
 
-### GetAdapters {#GetAdapters}
+### Disconnect {#Disconnect}
 
-<p>Returns information about all local adapters that are known to the system.</p>
+<p>Disconnect a previously-connected device.
+Note: This does not remove a device bond, see Control::Forget.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>adapters</code></td>
+            <td><code>status</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AdapterInfo'>AdapterInfo</a>&gt;?</code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
             </td>
         </tr></table>
 
-### SetActiveAdapter {#SetActiveAdapter}
+### Forget {#Forget}
 
-<p>Sets the local adapter with the given <code>identifier</code> to act as the backing
-adapter for all Bluetooth interfaces.</p>
+<p>Forget <code>device_id</code> completely, removing all bonding information.
+This will disconnect a device if it is connected.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>identifier</code></td>
+            <td><code>device_id</code></td>
             <td>
                 <code>string</code>
             </td>
@@ -126,6 +107,182 @@ adapter for all Bluetooth interfaces.</p>
             </td>
         </tr></table>
 
+### GetAdapters {#GetAdapters}
+
+<p>Returns information about all local adapters that are known to the system.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>adapters</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AdapterInfo'>AdapterInfo</a>&gt;?</code>
+            </td>
+        </tr></table>
+
+### GetKnownRemoteDevices {#GetKnownRemoteDevices}
+
+<p>Retrieve the set of known remote devices.
+Note: These devices are not guaranteed to still be reachable.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RemoteDevice'>RemoteDevice</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### IsBluetoothAvailable {#IsBluetoothAvailable}
+
+<p>Returns whether or not Bluetooth is currently available on the system.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>available</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### OnActiveAdapterChanged {#OnActiveAdapterChanged}
+
+<p>Sent when the active adapter has been updated. If <code>active_adapter</code> is
+null, then no adapter is currently active.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>adapter</code></td>
+            <td>
+                <code><a class='link' href='#AdapterInfo'>AdapterInfo</a>?</code>
+            </td>
+        </tr></table>
+
+### OnAdapterRemoved {#OnAdapterRemoved}
+
+<p>Sent when an adapter with the given <code>identifier</code> has been removed from
+the system.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+### OnAdapterUpdated {#OnAdapterUpdated}
+
+<p>Sent when an adapter has been updated.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>adapter</code></td>
+            <td>
+                <code><a class='link' href='#AdapterInfo'>AdapterInfo</a></code>
+            </td>
+        </tr></table>
+
+### OnDeviceRemoved {#OnDeviceRemoved}
+
+<p>Sent when a peer is removed.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+### OnDeviceUpdated {#OnDeviceUpdated}
+
+<p>Sent when a peer is updated.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#RemoteDevice'>RemoteDevice</a></code>
+            </td>
+        </tr></table>
+
+### Pair {#Pair}
+
+<p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>. Returns an error
+variant of fuchsia.bluetooth.Status if no connected peer with <code>id</code> is found or the pairing
+procedure fails. If already paired, this will do nothing unless the pairing is over LE and
+the PairingOptions.le_security_level is more secure than the current security level.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#PairingOptions'>PairingOptions</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
 ### RequestDiscovery {#RequestDiscovery}
 
 <p>If <code>discovery</code> is true, active discovery is requested.
@@ -156,39 +313,18 @@ If an error occurs when starting discovery, it is reflected in <code>status</cod
             </td>
         </tr></table>
 
-### GetKnownRemoteDevices {#GetKnownRemoteDevices}
+### SetActiveAdapter {#SetActiveAdapter}
 
-<p>Retrieve the set of known remote devices.
-Note: These devices are not guaranteed to still be reachable.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RemoteDevice'>RemoteDevice</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### SetName {#SetName}
-
-<p>Sets the public Bluetooth name for this device, or resets to the default
-name if <code>name</code> is not present.</p>
+<p>Sets the local adapter with the given <code>identifier</code> to act as the backing
+adapter for all Bluetooth interfaces.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>name</code></td>
+            <td><code>identifier</code></td>
             <td>
-                <code>string?</code>
+                <code>string</code>
             </td>
         </tr></table>
 
@@ -254,116 +390,6 @@ Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/
             </td>
         </tr></table>
 
-### Connect {#Connect}
-
-<p>Attempt to connect to the remote <code>device_id</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### Disconnect {#Disconnect}
-
-<p>Disconnect a previously-connected device.
-Note: This does not remove a device bond, see Control::Forget.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### Pair {#Pair}
-
-<p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>. Returns an error
-variant of fuchsia.bluetooth.Status if no connected peer with <code>id</code> is found or the pairing
-procedure fails. If already paired, this will do nothing unless the pairing is over LE and
-the PairingOptions.le_security_level is more secure than the current security level.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#PairingOptions'>PairingOptions</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### Forget {#Forget}
-
-<p>Forget <code>device_id</code> completely, removing all bonding information.
-This will disconnect a device if it is connected.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
 ### SetIOCapabilities {#SetIOCapabilities}
 
 <p>Set local IO Capabilities to use during pairing.</p>
@@ -385,90 +411,109 @@ This will disconnect a device if it is connected.</p>
 
 
 
-### OnActiveAdapterChanged {#OnActiveAdapterChanged}
+### SetName {#SetName}
 
-<p>Sent when the active adapter has been updated. If <code>active_adapter</code> is
-null, then no adapter is currently active.</p>
+<p>Sets the public Bluetooth name for this device, or resets to the default
+name if <code>name</code> is not present.</p>
 
-
-
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>adapter</code></td>
+            <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#AdapterInfo'>AdapterInfo</a>?</code>
+                <code>string?</code>
             </td>
         </tr></table>
 
-### OnAdapterUpdated {#OnAdapterUpdated}
-
-<p>Sent when an adapter has been updated.</p>
-
-
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>adapter</code></td>
+            <td><code>status</code></td>
             <td>
-                <code><a class='link' href='#AdapterInfo'>AdapterInfo</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
             </td>
         </tr></table>
 
-### OnAdapterRemoved {#OnAdapterRemoved}
+### SetPairingDelegate {#SetPairingDelegate}
 
-<p>Sent when an adapter with the given <code>identifier</code> has been removed from
-the system.</p>
+<p>Registers a delegate to handle pairing requests.
+Indicate the capability type of the PairingDelegate using <code>in</code> and <code>out</code>.
+If your input/output capability is variable, call this function when it
+changes to update.
+Setting a pairing delegate closes the previously assigned pairing Delegate.</p>
+<p>To disable pairing, set <code>delegate</code> to null.</p>
 
-
-
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>identifier</code></td>
+            <td><code>delegate</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#PairingDelegate'>PairingDelegate</a>?</code>
             </td>
         </tr></table>
 
-### OnDeviceUpdated {#OnDeviceUpdated}
-
-<p>Sent when a peer is updated.</p>
-
-
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>device</code></td>
+            <td><code>success</code></td>
             <td>
-                <code><a class='link' href='#RemoteDevice'>RemoteDevice</a></code>
-            </td>
-        </tr></table>
-
-### OnDeviceRemoved {#OnDeviceRemoved}
-
-<p>Sent when a peer is removed.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>identifier</code></td>
-            <td>
-                <code>string</code>
+                <code>bool</code>
             </td>
         </tr></table>
 
 ## PairingDelegate {#PairingDelegate}
 *Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#55)*
+
+
+### OnLocalKeypress {#OnLocalKeypress}
+
+<p>The delegate can send this event to notify the peer of local keypresses
+during pairing using PairingMethod.PASSKEY_ENTRY.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>keypress</code></td>
+            <td>
+                <code><a class='link' href='#PairingKeypressType'>PairingKeypressType</a></code>
+            </td>
+        </tr></table>
+
+### OnPairingComplete {#OnPairingComplete}
+
+<p>Called if the pairing procedure for the device with the given ID is completed.
+This can be due to successful completion or an error (e.g. due to cancellation
+by the peer, a timeout, or disconnection) which is indicated by <code>status</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ### OnPairingRequest {#OnPairingRequest}
@@ -515,29 +560,6 @@ event has already been sent for <code>device</code>.</p>
             </td>
         </tr></table>
 
-### OnPairingComplete {#OnPairingComplete}
-
-<p>Called if the pairing procedure for the device with the given ID is completed.
-This can be due to successful completion or an error (e.g. due to cancellation
-by the peer, a timeout, or disconnection) which is indicated by <code>status</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### OnRemoteKeypress {#OnRemoteKeypress}
 
 <p>Called to notify keypresses from the peer device during pairing using
@@ -563,134 +585,210 @@ once for each key-press.</p>
 
 
 
-### OnLocalKeypress {#OnLocalKeypress}
-
-<p>The delegate can send this event to notify the peer of local keypresses
-during pairing using PairingMethod.PASSKEY_ENTRY.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>keypress</code></td>
-            <td>
-                <code><a class='link' href='#PairingKeypressType'>PairingKeypressType</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
 
-### SecurityProperties {#SecurityProperties}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#7)*
+### AdapterInfo {#AdapterInfo}
+*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#11)*
+
+<p>Bluetooth controller and its associated host-subsystem state that is present
+on the current platform.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>UUID that uniquely identifies this adapter on the current system.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>technology</code></td>
+            <td>
+                <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
+            </td>
+            <td><p>The Bluetooth technologies that are supported by this adapter.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Public Bluetooth device address which can be displayed to the user.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>state</code></td>
+            <td>
+                <code><a class='link' href='#AdapterState'>AdapterState</a>?</code>
+            </td>
+            <td><p>The current adapter state. This field is only present when an AdapterInfo
+is obtained via the Control and ControlDelegate interfaces. If present,
+all optional members of <code>state</code> will also be present.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AdapterState {#AdapterState}
+*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#29)*
+
+<p>Contains static global information about a local Bluetooth adapter,
+including its current state.  Each adapter instance represents a physical</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>local_name</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>discoverable</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Bool'>Bool</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>discovering</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Bool'>Bool</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>local_service_uuids</code></td>
+            <td>
+                <code>vector&lt;string&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BREDRData {#BREDRData}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#71)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>authenticated</code></td>
+            <td><code>address</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>piconet_leader</code></td>
             <td>
                 <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>secure_connections</code></td>
+            <td><code>services</code></td>
             <td>
-                <code>bool</code>
+                <code>vector&lt;string&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>encryption_key_size</code></td>
+            <td><code>link_key</code></td>
             <td>
-                <code>uint8</code>
+                <code><a class='link' href='#LTK'>LTK</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### RemoteKey {#RemoteKey}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#14)*
+### BondingData {#BondingData}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#89)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>security_properties</code></td>
+            <td><code>identifier</code></td>
             <td>
-                <code><a class='link' href='#SecurityProperties'>SecurityProperties</a></code>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
+            <td><code>local_address</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>le</code></td>
+            <td>
+                <code><a class='link' href='#LEData'>LEData</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bredr</code></td>
+            <td>
+                <code><a class='link' href='#BREDRData'>BREDRData</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DeviceClass {#DeviceClass}
+*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#50)*
+
+<p>Device Class represents the Major and Minor Device Class and Service Class of an adapter
+Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/baseband</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
             <td>
-                <code>uint8[16]</code>
+                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### LocalKey {#LocalKey}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#23)*
+### HostData {#HostData}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#108)*
 
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>uint8[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LTK {#LTK}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#29)*
-
+<p>Represents persistent local host data.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
+            <td><code>irk</code></td>
             <td>
-                <code><a class='link' href='#RemoteKey'>RemoteKey</a></code>
+                <code><a class='link' href='#LocalKey'>LocalKey</a>?</code>
             </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>key_size</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>ediv</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>rand</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
+            <td><p>The local Identity Resolving Key used by a bt-host device to generate Resolvable Private
+Addresses when privacy is enabled.</p>
+<p>NOTE: This key is distributed to LE peers during pairing procedures. The client must take
+care to assign an IRK that consistent with the local bt-host identity.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -783,204 +881,53 @@ during pairing using PairingMethod.PASSKEY_ENTRY.</p>
         </tr>
 </table>
 
-### BREDRData {#BREDRData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#71)*
+### LTK {#LTK}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#29)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>address</code></td>
+            <td><code>key</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#RemoteKey'>RemoteKey</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>piconet_leader</code></td>
+            <td><code>key_size</code></td>
             <td>
-                <code>bool</code>
+                <code>uint8</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>services</code></td>
+            <td><code>ediv</code></td>
             <td>
-                <code>vector&lt;string&gt;</code>
+                <code>uint16</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>link_key</code></td>
+            <td><code>rand</code></td>
             <td>
-                <code><a class='link' href='#LTK'>LTK</a>?</code>
+                <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### BondingData {#BondingData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#89)*
+### LocalKey {#LocalKey}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#23)*
 
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>identifier</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>local_address</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>le</code></td>
-            <td>
-                <code><a class='link' href='#LEData'>LEData</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bredr</code></td>
-            <td>
-                <code><a class='link' href='#BREDRData'>BREDRData</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### HostData {#HostData}
-*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#108)*
-
-<p>Represents persistent local host data.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>irk</code></td>
-            <td>
-                <code><a class='link' href='#LocalKey'>LocalKey</a>?</code>
-            </td>
-            <td><p>The local Identity Resolving Key used by a bt-host device to generate Resolvable Private
-Addresses when privacy is enabled.</p>
-<p>NOTE: This key is distributed to LE peers during pairing procedures. The client must take
-care to assign an IRK that consistent with the local bt-host identity.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AdapterInfo {#AdapterInfo}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#11)*
-
-<p>Bluetooth controller and its associated host-subsystem state that is present
-on the current platform.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>identifier</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>UUID that uniquely identifies this adapter on the current system.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>technology</code></td>
-            <td>
-                <code><a class='link' href='#TechnologyType'>TechnologyType</a></code>
-            </td>
-            <td><p>The Bluetooth technologies that are supported by this adapter.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>address</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Public Bluetooth device address which can be displayed to the user.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>state</code></td>
-            <td>
-                <code><a class='link' href='#AdapterState'>AdapterState</a>?</code>
-            </td>
-            <td><p>The current adapter state. This field is only present when an AdapterInfo
-is obtained via the Control and ControlDelegate interfaces. If present,
-all optional members of <code>state</code> will also be present.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AdapterState {#AdapterState}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#29)*
-
-<p>Contains static global information about a local Bluetooth adapter,
-including its current state.  Each adapter instance represents a physical</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>local_name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>discoverable</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Bool'>Bool</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>discovering</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Bool'>Bool</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>local_service_uuids</code></td>
-            <td>
-                <code>vector&lt;string&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.bluetooth.control/control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/control.fidl#50)*
-
-<p>Device Class represents the Major and Minor Device Class and Service Class of an adapter
-Values are defined in https://www.bluetooth.com/specifications/assigned-numbers/baseband</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint8[16]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1082,6 +1029,59 @@ adapter and this device.</p>
         </tr>
 </table>
 
+### RemoteKey {#RemoteKey}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#14)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>security_properties</code></td>
+            <td>
+                <code><a class='link' href='#SecurityProperties'>SecurityProperties</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint8[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SecurityProperties {#SecurityProperties}
+*Defined in [fuchsia.bluetooth.control/bonding.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/bonding.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>authenticated</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>secure_connections</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>encryption_key_size</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -1106,136 +1106,6 @@ Type: <code>uint8</code>
             <td><code>BREDR</code></td>
             <td><code>2</code></td>
             <td></td>
-        </tr></table>
-
-### InputCapabilityType {#InputCapabilityType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#11)*
-
-<p>Input and Output Capabilities for pairing exchanges.
-See Volume 3, Part C, Table 5.3 and 5.4</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CONFIRMATION</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>KEYBOARD</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### OutputCapabilityType {#OutputCapabilityType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#17)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>DISPLAY</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### PairingMethod {#PairingMethod}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#24)*
-
-<p>Different types required by the Security Manager for pairing methods.
-Bluetooth SIG has different requirements for different device capabilities.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>CONSENT</code></td>
-            <td><code>0</code></td>
-            <td><p>The user is asked to accept or reject pairing.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_DISPLAY</code></td>
-            <td><code>1</code></td>
-            <td><p>The user is shown a 6-digit numerical passkey which they must enter on the
-peer device.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_COMPARISON</code></td>
-            <td><code>2</code></td>
-            <td><p>The user is shown a 6-digit numerical passkey which will also shown on the
-peer device. The user must compare the passkeys and accept the pairing if
-the passkeys match.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_ENTRY</code></td>
-            <td><code>3</code></td>
-            <td><p>The user is asked to enter a 6-digit passkey.</p>
-</td>
-        </tr></table>
-
-### PairingKeypressType {#PairingKeypressType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#41)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>DIGIT_ENTERED</code></td>
-            <td><code>0</code></td>
-            <td><p>The user has entered a single digit.</p>
-</td>
-        </tr><tr>
-            <td><code>DIGIT_ERASED</code></td>
-            <td><code>1</code></td>
-            <td><p>The user has erased a single digit.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_CLEARED</code></td>
-            <td><code>2</code></td>
-            <td><p>The user has cleared the entire passkey.</p>
-</td>
-        </tr><tr>
-            <td><code>PASSKEY_ENTERED</code></td>
-            <td><code>3</code></td>
-            <td><p>The user has finished entering the passkey.</p>
-</td>
-        </tr></table>
-
-### PairingSecurityLevel {#PairingSecurityLevel}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.bluetooth.control/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_options.fidl#9)*
-
-<p>The security level required for this pairing - corresponds to the security
-levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ENCRYPTED</code></td>
-            <td><code>1</code></td>
-            <td><p>Encrypted without MITM protection (unauthenticated)</p>
-</td>
-        </tr><tr>
-            <td><code>AUTHENTICATED</code></td>
-            <td><code>2</code></td>
-            <td><p>Encrypted with MITM protection (authenticated), although this level of security does not
-fully protect against passive eavesdroppers</p>
-</td>
         </tr></table>
 
 ### Appearance {#Appearance}
@@ -1463,6 +1333,136 @@ https://www.bluetooth.com/specifications/gatt/viewer?attributeXmlFile=org.blueto
             <td><code>SPORTS_ACTIVITY_LOCATION_AND_NAV_POD</code></td>
             <td><code>5188</code></td>
             <td></td>
+        </tr></table>
+
+### InputCapabilityType {#InputCapabilityType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#11)*
+
+<p>Input and Output Capabilities for pairing exchanges.
+See Volume 3, Part C, Table 5.3 and 5.4</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CONFIRMATION</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>KEYBOARD</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### OutputCapabilityType {#OutputCapabilityType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DISPLAY</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### PairingKeypressType {#PairingKeypressType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DIGIT_ENTERED</code></td>
+            <td><code>0</code></td>
+            <td><p>The user has entered a single digit.</p>
+</td>
+        </tr><tr>
+            <td><code>DIGIT_ERASED</code></td>
+            <td><code>1</code></td>
+            <td><p>The user has erased a single digit.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_CLEARED</code></td>
+            <td><code>2</code></td>
+            <td><p>The user has cleared the entire passkey.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_ENTERED</code></td>
+            <td><code>3</code></td>
+            <td><p>The user has finished entering the passkey.</p>
+</td>
+        </tr></table>
+
+### PairingMethod {#PairingMethod}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.control/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_delegate.fidl#24)*
+
+<p>Different types required by the Security Manager for pairing methods.
+Bluetooth SIG has different requirements for different device capabilities.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>CONSENT</code></td>
+            <td><code>0</code></td>
+            <td><p>The user is asked to accept or reject pairing.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_DISPLAY</code></td>
+            <td><code>1</code></td>
+            <td><p>The user is shown a 6-digit numerical passkey which they must enter on the
+peer device.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_COMPARISON</code></td>
+            <td><code>2</code></td>
+            <td><p>The user is shown a 6-digit numerical passkey which will also shown on the
+peer device. The user must compare the passkeys and accept the pairing if
+the passkeys match.</p>
+</td>
+        </tr><tr>
+            <td><code>PASSKEY_ENTRY</code></td>
+            <td><code>3</code></td>
+            <td><p>The user is asked to enter a 6-digit passkey.</p>
+</td>
+        </tr></table>
+
+### PairingSecurityLevel {#PairingSecurityLevel}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.control/pairing_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.control/pairing_options.fidl#9)*
+
+<p>The security level required for this pairing - corresponds to the security
+levels defined in the Security Manager Protocol in Vol 3, Part H, Section 2.3.1</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ENCRYPTED</code></td>
+            <td><code>1</code></td>
+            <td><p>Encrypted without MITM protection (unauthenticated)</p>
+</td>
+        </tr><tr>
+            <td><code>AUTHENTICATED</code></td>
+            <td><code>2</code></td>
+            <td><p>Encrypted with MITM protection (authenticated), although this level of security does not
+fully protect against passive eavesdroppers</p>
+</td>
         </tr></table>
 
 ### TechnologyType {#TechnologyType}

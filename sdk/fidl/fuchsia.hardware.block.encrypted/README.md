@@ -15,44 +15,6 @@ This protocol allows the caller to make requests to unseal the device (by
 providing the appropriate key) and to seal the device (rendering its
 contents inaccessible).</p>
 
-### Unseal {#Unseal}
-
-<p>Attempts to unseal the device by using the provided master key to unwrap
-the data key wrapped in the specified key slot.  If the key provided was
-the correct key for this slot, then the device node responding to this
-protocol will create an unsealed zxcrypt device as a child of itself in
-the device tree before returning success.
-Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>slot</code> is invalid.
-Returns <code>ZX_ERR_BAD_STATE</code> and keeps the device open if the device is already unsealed.
-Returns other errors if operations on the underlying block device return errors.
-Returns <code>ZX_OK</code> on success.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>key</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[256]</code>
-            </td>
-        </tr><tr>
-            <td><code>slot</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### Seal {#Seal}
 
 <p>Seals the device, causing any previously-created child zxcrypt Device to
@@ -91,6 +53,44 @@ Returns other errors if operations on the underlying block device return errors.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Unseal {#Unseal}
+
+<p>Attempts to unseal the device by using the provided master key to unwrap
+the data key wrapped in the specified key slot.  If the key provided was
+the correct key for this slot, then the device node responding to this
+protocol will create an unsealed zxcrypt device as a child of itself in
+the device tree before returning success.
+Returns <code>ZX_ERR_INVALID_ARGS</code> if <code>slot</code> is invalid.
+Returns <code>ZX_ERR_BAD_STATE</code> and keeps the device open if the device is already unsealed.
+Returns other errors if operations on the underlying block device return errors.
+Returns <code>ZX_OK</code> on success.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>key</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>slot</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
 
 
 #### Response

@@ -12,32 +12,6 @@
 which allows setting up a given configuration
 and setting up a stream.</p>
 
-### GetNextConfig {#GetNextConfig}
-
-<p>Returns the next available configuration which the camera driver supports.
-Returns ZX_ERR_STOP if no new configurations are available.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#Config'>Config</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### CreateStream {#CreateStream}
 
 <p>Set a particular configuration and create the requested stream.
@@ -84,9 +58,8 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 
-### EnableStreaming {#EnableStreaming}
+### DisableStreaming {#DisableStreaming}
 
-<p>Enable/Disable Streaming</p>
 
 #### Request
 <table>
@@ -95,8 +68,9 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 
-### DisableStreaming {#DisableStreaming}
+### EnableStreaming {#EnableStreaming}
 
+<p>Enable/Disable Streaming</p>
 
 #### Request
 <table>
@@ -124,9 +98,52 @@ the HAL will just be creating this new stream while the other stream still exist
             </td>
         </tr></table>
 
+### GetNextConfig {#GetNextConfig}
+
+<p>Returns the next available configuration which the camera driver supports.
+Returns ZX_ERR_STOP if no new configurations are available.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#Config'>Config</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
+
+### Config {#Config}
+*Defined in [fuchsia.camera2.hal/hal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2.hal/hal.fidl#37)*
+
+<p>Represents one configuration</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>stream_configs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### StreamConfig {#StreamConfig}
 *Defined in [fuchsia.camera2.hal/hal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2.hal/hal.fidl#18)*
@@ -171,23 +188,6 @@ We would need to change the resolution runtime, without stopping the
 streaming. This provides a list of resolutions a stream would be providing.
 At least one format must be provided.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Config {#Config}
-*Defined in [fuchsia.camera2.hal/hal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2.hal/hal.fidl#37)*
-
-<p>Represents one configuration</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>stream_configs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StreamConfig'>StreamConfig</a>&gt;[64]</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>

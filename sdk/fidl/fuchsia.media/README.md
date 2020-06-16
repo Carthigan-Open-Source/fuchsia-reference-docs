@@ -35,21 +35,6 @@ It returns immediately the first time that it is called.</p>
 *Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#8)*
 
 
-### CreateAudioRenderer {#CreateAudioRenderer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>audio_renderer_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### CreateAudioCapturer {#CreateAudioCapturer}
 
 <p>Create an AudioCapturer which either captures from the current default
@@ -73,16 +58,16 @@ device based on value passed for the loopback flag.</p>
 
 
 
-### SetSystemMute {#SetSystemMute}
+### CreateAudioRenderer {#CreateAudioRenderer}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>muted</code></td>
+            <td><code>audio_renderer_request</code></td>
             <td>
-                <code>bool</code>
+                <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -98,6 +83,21 @@ device based on value passed for the loopback flag.</p>
             <td><code>gain_db</code></td>
             <td>
                 <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetSystemMute {#SetSystemMute}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
             </td>
         </tr></table>
 
@@ -332,109 +332,17 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### RemovePayloadBuffer {#RemovePayloadBuffer}
+### BindGainControl {#BindGainControl}
 
-<p>Removes a payload buffer from the current buffer set associated with the
-connection.</p>
-<p>A buffer with ID <code>id</code> must exist in the current set when this method is
-invoked, otherwise the service will will close the connection.</p>
+<p>Binds to the gain control for this AudioCapturer.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>gain_control_request</code></td>
             <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
-### OnPacketProduced {#OnPacketProduced}
-
-<p>Delivers a packet produced by the service. When the client is done with
-the payload memory, the client must call <code>ReleasePacket</code> to release the
-payload memory.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-### OnEndOfStream {#OnEndOfStream}
-
-<p>Indicates that the stream has ended.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### ReleasePacket {#ReleasePacket}
-
-<p>Releases payload memory associated with a packet previously delivered
-via <code>OnPacketProduced</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-
-### DiscardAllPackets {#DiscardAllPackets}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### SetPcmStreamType {#SetPcmStreamType}
-
-<p>Sets the stream type of the stream to be delivered.  Causes the source
-material to be reformatted/resampled if needed in order to produce the
-requested stream type. Note that the stream type may not be changed
-after the payload buffer has been established.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>stream_type</code></td>
-            <td>
-                <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
+                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -476,30 +384,8 @@ input to capture into.</p>
             </td>
         </tr></table>
 
-### StartAsyncCapture {#StartAsyncCapture}
+### DiscardAllPackets {#DiscardAllPackets}
 
-<p>Place the AudioCapturer into 'async' capture mode and begin to produce
-packets of exactly 'frames_per_packet' number of frames each. The
-OnPacketProduced event (of StreamSink) will be used to inform the client
-of produced packets.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>frames_per_packet</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
-### StopAsyncCapture {#StopAsyncCapture}
-
-<p>Stop capturing in 'async' capture mode and (optionally) deliver a
-callback that may be used by the client if explicit synchronization
-is needed.</p>
 
 #### Request
 <table>
@@ -512,29 +398,13 @@ is needed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StopAsyncCaptureNoReply {#StopAsyncCaptureNoReply}
+### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-
-
-### BindGainControl {#BindGainControl}
-
-<p>Binds to the gain control for this AudioCapturer.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>gain_control_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
-            </td>
-        </tr></table>
 
 
 
@@ -558,6 +428,114 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
                 <code>handle&lt;clock&gt;</code>
             </td>
         </tr></table>
+
+### GetStreamType {#GetStreamType}
+
+<p>Gets the currently configured stream type. Note: for an AudioCapturer
+which was just created and has not yet had its stream type explicitly
+set, this will retrieve the stream type -- at the time the AudioCapturer
+was created -- of the source (input or looped-back output) to which the
+AudioCapturer is bound.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_type</code></td>
+            <td>
+                <code><a class='link' href='#StreamType'>StreamType</a></code>
+            </td>
+        </tr></table>
+
+### OnEndOfStream {#OnEndOfStream}
+
+<p>Indicates that the stream has ended.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnPacketProduced {#OnPacketProduced}
+
+<p>Delivers a packet produced by the service. When the client is done with
+the payload memory, the client must call <code>ReleasePacket</code> to release the
+payload memory.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+### ReleasePacket {#ReleasePacket}
+
+<p>Releases payload memory associated with a packet previously delivered
+via <code>OnPacketProduced</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+
+### RemovePayloadBuffer {#RemovePayloadBuffer}
+
+<p>Removes a payload buffer from the current buffer set associated with the
+connection.</p>
+<p>A buffer with ID <code>id</code> must exist in the current set when this method is
+invoked, otherwise the service will will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetPcmStreamType {#SetPcmStreamType}
+
+<p>Sets the stream type of the stream to be delivered.  Causes the source
+material to be reformatted/resampled if needed in order to produce the
+requested stream type. Note that the stream type may not be changed
+after the payload buffer has been established.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_type</code></td>
+            <td>
+                <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
+            </td>
+        </tr></table>
+
+
 
 ### SetReferenceClock {#SetReferenceClock}
 
@@ -606,13 +584,30 @@ Capturer is created with the FOREGROUND usage.</p>
 
 
 
-### GetStreamType {#GetStreamType}
+### StartAsyncCapture {#StartAsyncCapture}
 
-<p>Gets the currently configured stream type. Note: for an AudioCapturer
-which was just created and has not yet had its stream type explicitly
-set, this will retrieve the stream type -- at the time the AudioCapturer
-was created -- of the source (input or looped-back output) to which the
-AudioCapturer is bound.</p>
+<p>Place the AudioCapturer into 'async' capture mode and begin to produce
+packets of exactly 'frames_per_packet' number of frames each. The
+OnPacketProduced event (of StreamSink) will be used to inform the client
+of produced packets.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>frames_per_packet</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### StopAsyncCapture {#StopAsyncCapture}
+
+<p>Stop capturing in 'async' capture mode and (optionally) deliver a
+callback that may be used by the client if explicit synchronization
+is needed.</p>
 
 #### Request
 <table>
@@ -623,38 +618,15 @@ AudioCapturer is bound.</p>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>stream_type</code></td>
-            <td>
-                <code><a class='link' href='#StreamType'>StreamType</a></code>
-            </td>
-        </tr></table>
+    </table>
 
-## SessionAudioConsumerFactory {#SessionAudioConsumerFactory}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#12)*
+### StopAsyncCaptureNoReply {#StopAsyncCaptureNoReply}
 
-<p>Interface for creating audio consumers bound to a session</p>
-
-### CreateAudioConsumer {#CreateAudioConsumer}
-
-<p>Creates an <code>AudioConsumer</code> which is an interface for playing audio bound
-to a particular session. <code>session_id</code> is the identifier of the media session
-for which audio is to be rendered.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>audio_consumer_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
-            </td>
-        </tr></table>
+    </table>
 
 
 
@@ -662,6 +634,22 @@ for which audio is to be rendered.</p>
 *Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#23)*
 
 <p>Interface for playing and controlling audio</p>
+
+### BindVolumeControl {#BindVolumeControl}
+
+<p>Binds to this <code>AudioConsumer</code> volume control for control and notifications.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>volume_control_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### CreateStreamSink {#CreateStreamSink}
 
@@ -712,6 +700,24 @@ the second stream sink is used, and so on.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### SetRate {#SetRate}
+
+<p>Requests to change the playback rate of the renderer. 1.0 means normal
+playback. Negative rates are not supported. The new rate will be
+reflected in the updated status. The default rate of any newly created <code>StreamSink</code> is 1.0.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rate</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
 
 ### Start {#Start}
 
@@ -770,40 +776,6 @@ be reflected in the updated status.</p>
 
 
 
-### SetRate {#SetRate}
-
-<p>Requests to change the playback rate of the renderer. 1.0 means normal
-playback. Negative rates are not supported. The new rate will be
-reflected in the updated status. The default rate of any newly created <code>StreamSink</code> is 1.0.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rate</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-
-### BindVolumeControl {#BindVolumeControl}
-
-<p>Binds to this <code>AudioConsumer</code> volume control for control and notifications.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>volume_control_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### WatchStatus {#WatchStatus}
 
 <p>Gets the current status of the consumer using the long get pattern. The consumer responds
@@ -830,17 +802,45 @@ and thereafter with respect to the previously-reported status value.</p>
 *Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#82)*
 
 
-### CreateAudioRenderer {#CreateAudioRenderer}
+### BindUsageVolumeControl {#BindUsageVolumeControl}
 
-<p>Create an AudioRenderer which outputs audio to the default device.</p>
+<p>Binds to a volume control protocol for the given usage.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>audio_out_request</code></td>
+            <td><code>usage</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>volume_control</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### CreateAudioCapturer {#CreateAudioCapturer}
+
+<p>Create an AudioCapturer which either captures from the current default
+audio input device, or loops-back from the current default audio output
+device based on value passed for the loopback flag.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>loopback</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>audio_in_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -880,24 +880,129 @@ can be created.</p>
 
 
 
-### CreateAudioCapturer {#CreateAudioCapturer}
+### CreateAudioRenderer {#CreateAudioRenderer}
 
-<p>Create an AudioCapturer which either captures from the current default
-audio input device, or loops-back from the current default audio output
-device based on value passed for the loopback flag.</p>
+<p>Create an AudioRenderer which outputs audio to the default device.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>loopback</code></td>
+            <td><code>audio_out_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AudioRenderer'>AudioRenderer</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### EnableDeviceSettings {#EnableDeviceSettings}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enabled</code></td>
             <td>
                 <code>bool</code>
             </td>
-        </tr><tr>
-            <td><code>audio_in_request</code></td>
+        </tr></table>
+
+
+
+### LoadDefaults {#LoadDefaults}
+
+<p>Re-loads the platform policy configuration.  Falls back to a default config if the platform
+does not provide a config.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### ResetInteractions {#ResetInteractions}
+
+<p>Re-initializes the set of rules that are currently governing the interaction of streams in
+audio_core.  The default behavior is 'NONE'.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### SetCaptureUsageGain {#SetCaptureUsageGain}
+
+<p>Set the Usage gain applied to Capturers. By default, the gain for all
+capture usages is set to Unity (0 db).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#AudioCapturer'>AudioCapturer</a>&gt;</code>
+                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetInteraction {#SetInteraction}
+
+<p>SetInteraction allows changing how audio_core handles interactions of multiple active
+streams simultaneously.  If streams of Usage <code>active</code> are processing audio, and streams of
+Usage <code>affected</code> are as well, the Behavior specified will be applied to the streams of Usage
+<code>affected</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>active</code></td>
+            <td>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>affected</code></td>
+            <td>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>behavior</code></td>
+            <td>
+                <code><a class='link' href='#Behavior'>Behavior</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetRenderUsageGain {#SetRenderUsageGain}
+
+<p>Set the Usage gain applied to Renderers. By default, the gain for all
+render usages is set to Unity (0 db).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
             </td>
         </tr></table>
 
@@ -972,345 +1077,9 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
             </td>
         </tr></table>
 
-### EnableDeviceSettings {#EnableDeviceSettings}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-
-### SetRenderUsageGain {#SetRenderUsageGain}
-
-<p>Set the Usage gain applied to Renderers. By default, the gain for all
-render usages is set to Unity (0 db).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-
-### SetCaptureUsageGain {#SetCaptureUsageGain}
-
-<p>Set the Usage gain applied to Capturers. By default, the gain for all
-capture usages is set to Unity (0 db).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-
-### BindUsageVolumeControl {#BindUsageVolumeControl}
-
-<p>Binds to a volume control protocol for the given usage.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#Usage'>Usage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>volume_control</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#VolumeControl'>VolumeControl</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### SetInteraction {#SetInteraction}
-
-<p>SetInteraction allows changing how audio_core handles interactions of multiple active
-streams simultaneously.  If streams of Usage <code>active</code> are processing audio, and streams of
-Usage <code>affected</code> are as well, the Behavior specified will be applied to the streams of Usage
-<code>affected</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>active</code></td>
-            <td>
-                <code><a class='link' href='#Usage'>Usage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>affected</code></td>
-            <td>
-                <code><a class='link' href='#Usage'>Usage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>behavior</code></td>
-            <td>
-                <code><a class='link' href='#Behavior'>Behavior</a></code>
-            </td>
-        </tr></table>
-
-
-
-### ResetInteractions {#ResetInteractions}
-
-<p>Re-initializes the set of rules that are currently governing the interaction of streams in
-audio_core.  The default behavior is 'NONE'.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### LoadDefaults {#LoadDefaults}
-
-<p>Re-loads the platform policy configuration.  Falls back to a default config if the platform
-does not provide a config.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## AudioDeviceEnumerator {#AudioDeviceEnumerator}
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#41)*
 
-
-### GetDevices {#GetDevices}
-
-<p>Obtain the list of currently active audio devices.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>devices</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#AudioDeviceInfo'>AudioDeviceInfo</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### OnDeviceAdded {#OnDeviceAdded}
-
-<p>Events sent when devices are added or removed, or when properties of a
-device change.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='#AudioDeviceInfo'>AudioDeviceInfo</a></code>
-            </td>
-        </tr></table>
-
-### OnDeviceRemoved {#OnDeviceRemoved}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### OnDeviceGainChanged {#OnDeviceGainChanged}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>gain_info</code></td>
-            <td>
-                <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
-            </td>
-        </tr></table>
-
-### OnDefaultDeviceChanged {#OnDefaultDeviceChanged}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>old_default_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>new_default_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### GetDeviceGain {#GetDeviceGain}
-
-<p>Gain/Mute/AGC control</p>
-<p>Note that each of these operations requires a device_token in order to
-target the proper input/output.</p>
-<p>The Get command returns the device_token of the device whose gain is
-being reported, or <code>ZX_KOID_INVALID</code> in the case that the requested
-device_token was invalid or the device had been removed from the system
-before the Get command could be processed.</p>
-<p>Set commands which are given an invalid device token are ignored and
-have no effect on the system. In addition, users do not need to control
-all of the gain settings for an audio device with each call. Only the
-settings with a corresponding flag set in the set_flags parameter will
-be affected. For example, passing SetAudioGainFlag_MuteValid will cause
-a SetDeviceGain call to care only about the mute setting in the
-gain_info structure, while passing (SetAudioGainFlag_GainValid |
-SetAudioGainFlag_MuteValid) will cause both the mute and the gain
-status to be changed simultaneously.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>gain_info</code></td>
-            <td>
-                <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
-            </td>
-        </tr></table>
-
-### SetDeviceGain {#SetDeviceGain}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>gain_info</code></td>
-            <td>
-                <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
-            </td>
-        </tr><tr>
-            <td><code>valid_flags</code></td>
-            <td>
-                <code><a class='link' href='#AudioGainValidFlags'>AudioGainValidFlags</a></code>
-            </td>
-        </tr></table>
-
-
-
-### GetDefaultInputDevice {#GetDefaultInputDevice}
-
-<p>Default Device</p>
-<p>Fetch the device ID of the current default input or output device, or
-<code>ZX_KOID_INVALID</code> if no such device exists.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-### GetDefaultOutputDevice {#GetDefaultOutputDevice}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_token</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
 
 ### AddDeviceByChannel {#AddDeviceByChannel}
 
@@ -1362,6 +1131,209 @@ status to be changed simultaneously.</p>
 
 
 
+### GetDefaultInputDevice {#GetDefaultInputDevice}
+
+<p>Default Device</p>
+<p>Fetch the device ID of the current default input or output device, or
+<code>ZX_KOID_INVALID</code> if no such device exists.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### GetDefaultOutputDevice {#GetDefaultOutputDevice}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### GetDeviceGain {#GetDeviceGain}
+
+<p>Gain/Mute/AGC control</p>
+<p>Note that each of these operations requires a device_token in order to
+target the proper input/output.</p>
+<p>The Get command returns the device_token of the device whose gain is
+being reported, or <code>ZX_KOID_INVALID</code> in the case that the requested
+device_token was invalid or the device had been removed from the system
+before the Get command could be processed.</p>
+<p>Set commands which are given an invalid device token are ignored and
+have no effect on the system. In addition, users do not need to control
+all of the gain settings for an audio device with each call. Only the
+settings with a corresponding flag set in the set_flags parameter will
+be affected. For example, passing SetAudioGainFlag_MuteValid will cause
+a SetDeviceGain call to care only about the mute setting in the
+gain_info structure, while passing (SetAudioGainFlag_GainValid |
+SetAudioGainFlag_MuteValid) will cause both the mute and the gain
+status to be changed simultaneously.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>gain_info</code></td>
+            <td>
+                <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
+            </td>
+        </tr></table>
+
+### GetDevices {#GetDevices}
+
+<p>Obtain the list of currently active audio devices.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>devices</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioDeviceInfo'>AudioDeviceInfo</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### OnDefaultDeviceChanged {#OnDefaultDeviceChanged}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>old_default_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>new_default_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### OnDeviceAdded {#OnDeviceAdded}
+
+<p>Events sent when devices are added or removed, or when properties of a
+device change.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#AudioDeviceInfo'>AudioDeviceInfo</a></code>
+            </td>
+        </tr></table>
+
+### OnDeviceGainChanged {#OnDeviceGainChanged}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>gain_info</code></td>
+            <td>
+                <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
+            </td>
+        </tr></table>
+
+### OnDeviceRemoved {#OnDeviceRemoved}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+### SetDeviceGain {#SetDeviceGain}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_token</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>gain_info</code></td>
+            <td>
+                <code><a class='link' href='#AudioGainInfo'>AudioGainInfo</a></code>
+            </td>
+        </tr><tr>
+            <td><code>valid_flags</code></td>
+            <td>
+                <code><a class='link' href='#AudioGainValidFlags'>AudioGainValidFlags</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## AudioRenderer {#AudioRenderer}
 *Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#23)*
 
@@ -1401,77 +1373,19 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### RemovePayloadBuffer {#RemovePayloadBuffer}
+### BindGainControl {#BindGainControl}
 
-<p>Removes a payload buffer from the current buffer set associated with the
-connection.</p>
-<p>A buffer with ID <code>id</code> must exist in the current set when this method is
-invoked, otherwise the service will will close the connection.</p>
+<p>Binds to the gain control for this AudioRenderer.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>gain_control_request</code></td>
             <td>
-                <code>uint32</code>
+                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
             </td>
         </tr></table>
-
-
-
-### SendPacket {#SendPacket}
-
-<p>Sends a packet to the service. The response is sent when the service is
-done with the associated payload memory.</p>
-<p><code>packet</code> must be valid for the current buffer set, otherwise the service
-will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### SendPacketNoReply {#SendPacketNoReply}
-
-<p>Sends a packet to the service. This interface doesn't define how the
-client knows when the sink is done with the associated payload memory.
-The inheriting interface must define that.</p>
-<p><code>packet</code> must be valid for the current buffer set, otherwise the service
-will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-
-### EndOfStream {#EndOfStream}
-
-<p>Indicates the stream has ended. The precise semantics of this method are
-determined by the inheriting interface.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 
@@ -1501,201 +1415,6 @@ and not yet released.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-
-
-### BindGainControl {#BindGainControl}
-
-<p>Binds to the gain control for this AudioRenderer.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>gain_control_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.media.audio/'>fuchsia.media.audio</a>/<a class='link' href='../fuchsia.media.audio/#GainControl'>GainControl</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### SetPtsUnits {#SetPtsUnits}
-
-<p>Sets the units used by the presentation (media) timeline. By default, PTS units are
-nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>tick_per_second_numerator</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>tick_per_second_denominator</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
-### SetPtsContinuityThreshold {#SetPtsContinuityThreshold}
-
-<p>Sets the maximum threshold (in seconds) between explicit user-provided PTS
-and expected PTS (determined using interpolation). Beyond this threshold,
-a stream is no longer considered 'continuous' by the renderer.</p>
-<p>Defaults to an interval of half a PTS 'tick', using the currently-defined PTS units.
-Most users should not need to change this value from its default.</p>
-<p>Example:
-A user is playing back 48KHz audio from a container, which also contains
-video and needs to be synchronized with the audio. The timestamps are
-provided explicitly per packet by the container, and expressed in mSec
-units. This means that a single tick of the media timeline (1 mSec)
-represents exactly 48 frames of audio. The application in this scenario
-delivers packets of audio to the AudioRenderer, each with exactly 470
-frames of audio, and each with an explicit timestamp set to the best
-possible representation of the presentation time (given this media
-clock's resolution). So, starting from zero, the timestamps would be..</p>
-<p>[ 0, 10, 20, 29, 39, 49, 59, 69, 78, 88, ... ]</p>
-<p>In this example, attempting to use the presentation time to compute the
-starting frame number of the audio in the packet would be wrong the
-majority of the time. The first timestamp is correct (by definition), but
-it will be 24 packets before the timestamps and frame numbers come back
-into alignment (the 24th packet would start with the 11280th audio frame
-and have a PTS of exactly 235).</p>
-<p>One way to fix this situation is to set the PTS continuity threshold
-(henceforth, CT) for the stream to be equal to 1/2 of the time taken by
-the number of frames contained within a single tick of the media clock,
-rounded up. In this scenario, that would be 24.0 frames of audio, or 500
-uSec. Any packets whose expected PTS was within +/-CT frames of the
-explicitly provided PTS would be considered to be a continuation of the
-previous frame of audio. For this example, calling 'SetPtsContinuityThreshold(0.0005)'
-would work well.</p>
-<p>Other possible uses:
-Users who are scheduling audio explicitly, relative to a clock which has
-not been configured as the reference clock, can use this value to control
-the maximum acceptable synchronization error before a discontinuity is
-introduced. E.g., if a user is scheduling audio based on a recovered
-common media clock, and has not published that clock as the reference
-clock, and they set the CT to 20mSec, then up to 20mSec of drift error
-can accumulate before the AudioRenderer deliberately inserts a
-presentation discontinuity to account for the error.</p>
-<p>Users whose need to deal with a container where their timestamps may be
-even less correct than +/- 1/2 of a PTS tick may set this value to
-something larger. This should be the maximum level of inaccuracy present
-in the container timestamps, if known. Failing that, it could be set to
-the maximum tolerable level of drift error before absolute timestamps are
-explicitly obeyed. Finally, a user could set this number to a very large
-value (86400.0 seconds, for example) to effectively cause <em>all</em>
-timestamps to be ignored after the first, thus treating all audio as
-continuous with previously delivered packets. Conversely, users who wish
-to <em>always</em> explicitly schedule their audio packets exactly may specify
-a CT of 0.</p>
-<p>Note: explicitly specifying high-frequency PTS units reduces the default
-continuity threshold accordingly. Internally, this threshold is stored as an
-integer of 1/8192 subframes. The default threshold is computed as follows:
-RoundUp((AudioFPS/PTSTicksPerSec) * 4096) / (AudioFPS * 8192)
-For this reason, specifying PTS units with a frequency greater than 8192x
-the frame rate (or NOT calling SetPtsUnits, which accepts the default PTS
-unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>threshold_seconds</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-
-### GetReferenceClock {#GetReferenceClock}
-
-<p>Retrieves the stream's reference clock. The returned handle will have READ, DUPLICATE
-and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINUOUS.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reference_clock</code></td>
-            <td>
-                <code>handle&lt;clock&gt;</code>
-            </td>
-        </tr></table>
-
-### SetReferenceClock {#SetReferenceClock}
-
-<p>Sets the reference clock that controls this renderer's playback rate. If the input
-parameter is valid, it must have READ, DUPLICATE, TRANSFER rights and refer to a clock
-that is MONOTONIC and CONTINUOUS. If instead ZX_HANDLE_INVALID is passed, then this
-renderer will use the so-called 'optimal' clock generated by AudioCore for this stream.</p>
-<p>Calling |SetReferenceClock| when packets are queued (even if paused) will cause a reference
-timeline discontinuity, with packets discarded or delayed (based on the direction of the
-timeline discontinuity). Thus, this is disallowed.
-If the reference clock must be changed during playback, DiscardAllPackets must first be
-called, and its completion callback returned, to guarantee that no submitted packets are
-outstanding.  Alternately, if the reference clock is initially CLOCK_MONOTONIC but may at
-some point diverge, a client could create a clone of CLOCK_MONOTONIC and set this as the
-reference clock, subseqently adjusting its rate only if needed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reference_clock</code></td>
-            <td>
-                <code>handle&lt;clock&gt;?</code>
-            </td>
-        </tr></table>
-
-
-
-### SetUsage {#SetUsage}
-
-<p>Sets the usage of the render stream. This method may not be called after
-<code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetPcmStreamType {#SetPcmStreamType}
-
-<p>Sets the type of the stream to be delivered by the client. Using this method implies
-that the stream encoding is <code>AUDIO_ENCODING_LPCM</code>.</p>
-<p>This must be called before <code>Play</code> or <code>PlayNoReply</code>. After a call to <code>SetPcmStreamType</code>,
-the client must then send an <code>AddPayloadBuffer</code> request, then the various <code>StreamSink</code>
-methods such as <code>SendPacket</code>/<code>SendPacketNoReply</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
-            </td>
-        </tr></table>
 
 
 
@@ -1732,20 +1451,17 @@ need to be skipped in order to present the packet at the scheduled time.</p>
 
 
 
-### OnMinLeadTimeChanged {#OnMinLeadTimeChanged}
+### EndOfStream {#EndOfStream}
 
+<p>Indicates the stream has ended. The precise semantics of this method are
+determined by the inheriting interface.</p>
 
-
-
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>min_lead_time_nsec</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr></table>
+    </table>
+
+
 
 ### GetMinLeadTime {#GetMinLeadTime}
 
@@ -1772,6 +1488,79 @@ response to <code>SetPcmStreamType</code>.</p>
             </td>
         </tr></table>
 
+### GetReferenceClock {#GetReferenceClock}
+
+<p>Retrieves the stream's reference clock. The returned handle will have READ, DUPLICATE
+and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINUOUS.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reference_clock</code></td>
+            <td>
+                <code>handle&lt;clock&gt;</code>
+            </td>
+        </tr></table>
+
+### OnMinLeadTimeChanged {#OnMinLeadTimeChanged}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>min_lead_time_nsec</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+### Pause {#Pause}
+
+<p>Immediately put the AudioRenderer into the paused state and then report
+the relationship between the media and reference timelines which was
+established (if requested).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reference_time</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr><tr>
+            <td><code>media_time</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+        </tr></table>
+
+### PauseNoReply {#PauseNoReply}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ### Play {#Play}
 
 <p>Immediately put the AudioRenderer into a playing state. Start the advance
@@ -1789,10 +1578,11 @@ relationship between 1) the user-defined media (or presentation) timeline
 for this particular AudioRenderer, and 2) the real-world system reference
 timeline. To communicate how to translate between timelines, the Play()
 callback provides an equivalent timestamp in each time domain. The first
-value ('reference_time') is given in terms of the local system clock; the
-second value ('media_time') is what media instant exactly corresponds to
-that local time. Restated, the frame at 'media_time' in the audio stream
-should be presented at system local time 'reference_time'.</p>
+value ('reference_time') is given in terms of this renderer's reference
+clock; the second value ('media_time') is what media instant exactly
+corresponds to that local time. Restated, the frame at 'media_time' in
+the audio stream should be presented at 'reference_time' according to
+the reference clock.</p>
 <p>Note: on calling this API, media_time immediately starts advancing. It is
 possible (if uncommon) for a caller to specify a system time that is
 far in the past, or far into the future. This, along with the specified
@@ -1925,40 +1715,223 @@ clock) 'reference_time'. Here the user would call
 
 
 
-### Pause {#Pause}
+### RemovePayloadBuffer {#RemovePayloadBuffer}
 
-<p>Immediately put the AudioRenderer into the paused state and then report
-the relationship between the media and reference timelines which was
-established (if requested).</p>
+<p>Removes a payload buffer from the current buffer set associated with the
+connection.</p>
+<p>A buffer with ID <code>id</code> must exist in the current set when this method is
+invoked, otherwise the service will will close the connection.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### SendPacket {#SendPacket}
+
+<p>Sends a packet to the service. The response is sent when the service is
+done with the associated payload memory.</p>
+<p><code>packet</code> must be valid for the current buffer set, otherwise the service
+will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reference_time</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr><tr>
-            <td><code>media_time</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-        </tr></table>
+    </table>
 
-### PauseNoReply {#PauseNoReply}
+### SendPacketNoReply {#SendPacketNoReply}
 
+<p>Sends a packet to the service. This interface doesn't define how the
+client knows when the sink is done with the associated payload memory.
+The inheriting interface must define that.</p>
+<p><code>packet</code> must be valid for the current buffer set, otherwise the service
+will close the connection.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetPcmStreamType {#SetPcmStreamType}
+
+<p>Sets the type of the stream to be delivered by the client. Using this method implies
+that the stream encoding is <code>AUDIO_ENCODING_LPCM</code>.</p>
+<p>This must be called before <code>Play</code> or <code>PlayNoReply</code>. After a call to <code>SetPcmStreamType</code>,
+the client must then send an <code>AddPayloadBuffer</code> request, then the various <code>StreamSink</code>
+methods such as <code>SendPacket</code>/<code>SendPacketNoReply</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#AudioStreamType'>AudioStreamType</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetPtsContinuityThreshold {#SetPtsContinuityThreshold}
+
+<p>Sets the maximum threshold (in seconds) between explicit user-provided PTS
+and expected PTS (determined using interpolation). Beyond this threshold,
+a stream is no longer considered 'continuous' by the renderer.</p>
+<p>Defaults to an interval of half a PTS 'tick', using the currently-defined PTS units.
+Most users should not need to change this value from its default.</p>
+<p>Example:
+A user is playing back 48KHz audio from a container, which also contains
+video and needs to be synchronized with the audio. The timestamps are
+provided explicitly per packet by the container, and expressed in mSec
+units. This means that a single tick of the media timeline (1 mSec)
+represents exactly 48 frames of audio. The application in this scenario
+delivers packets of audio to the AudioRenderer, each with exactly 470
+frames of audio, and each with an explicit timestamp set to the best
+possible representation of the presentation time (given this media
+clock's resolution). So, starting from zero, the timestamps would be..</p>
+<p>[ 0, 10, 20, 29, 39, 49, 59, 69, 78, 88, ... ]</p>
+<p>In this example, attempting to use the presentation time to compute the
+starting frame number of the audio in the packet would be wrong the
+majority of the time. The first timestamp is correct (by definition), but
+it will be 24 packets before the timestamps and frame numbers come back
+into alignment (the 24th packet would start with the 11280th audio frame
+and have a PTS of exactly 235).</p>
+<p>One way to fix this situation is to set the PTS continuity threshold
+(henceforth, CT) for the stream to be equal to 1/2 of the time taken by
+the number of frames contained within a single tick of the media clock,
+rounded up. In this scenario, that would be 24.0 frames of audio, or 500
+uSec. Any packets whose expected PTS was within +/-CT frames of the
+explicitly provided PTS would be considered to be a continuation of the
+previous frame of audio. For this example, calling 'SetPtsContinuityThreshold(0.0005)'
+would work well.</p>
+<p>Other possible uses:
+Users who are scheduling audio explicitly, relative to a clock which has
+not been configured as the reference clock, can use this value to control
+the maximum acceptable synchronization error before a discontinuity is
+introduced. E.g., if a user is scheduling audio based on a recovered
+common media clock, and has not published that clock as the reference
+clock, and they set the CT to 20mSec, then up to 20mSec of drift error
+can accumulate before the AudioRenderer deliberately inserts a
+presentation discontinuity to account for the error.</p>
+<p>Users whose need to deal with a container where their timestamps may be
+even less correct than +/- 1/2 of a PTS tick may set this value to
+something larger. This should be the maximum level of inaccuracy present
+in the container timestamps, if known. Failing that, it could be set to
+the maximum tolerable level of drift error before absolute timestamps are
+explicitly obeyed. Finally, a user could set this number to a very large
+value (86400.0 seconds, for example) to effectively cause <em>all</em>
+timestamps to be ignored after the first, thus treating all audio as
+continuous with previously delivered packets. Conversely, users who wish
+to <em>always</em> explicitly schedule their audio packets exactly may specify
+a CT of 0.</p>
+<p>Note: explicitly specifying high-frequency PTS units reduces the default
+continuity threshold accordingly. Internally, this threshold is stored as an
+integer of 1/8192 subframes. The default threshold is computed as follows:
+RoundUp((AudioFPS/PTSTicksPerSec) * 4096) / (AudioFPS * 8192)
+For this reason, specifying PTS units with a frequency greater than 8192x
+the frame rate (or NOT calling SetPtsUnits, which accepts the default PTS
+unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>threshold_seconds</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetPtsUnits {#SetPtsUnits}
+
+<p>Sets the units used by the presentation (media) timeline. By default, PTS units are
+nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>tick_per_second_numerator</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>tick_per_second_denominator</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### SetReferenceClock {#SetReferenceClock}
+
+<p>Sets the reference clock that controls this renderer's playback rate. If the input
+parameter is valid, it must have READ, DUPLICATE, TRANSFER rights and refer to a clock
+that is MONOTONIC and CONTINUOUS. If instead ZX_HANDLE_INVALID is passed, then this
+renderer will use the so-called 'optimal' clock generated by AudioCore for this stream.</p>
+<p>Calling |SetReferenceClock| when packets are queued (even if paused) will cause a reference
+timeline discontinuity, with packets discarded or delayed (based on the direction of the
+timeline discontinuity). Thus, this is disallowed.
+If the reference clock must be changed during playback, DiscardAllPackets must first be
+called, and its completion callback returned, to guarantee that no submitted packets are
+outstanding.  Alternately, if the reference clock is initially CLOCK_MONOTONIC but may at
+some point diverge, a client could create a clone of CLOCK_MONOTONIC and set this as the
+reference clock, subseqently adjusting its rate only if needed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reference_clock</code></td>
+            <td>
+                <code>handle&lt;clock&gt;?</code>
+            </td>
+        </tr></table>
+
+
+
+### SetUsage {#SetUsage}
+
+<p>Sets the usage of the render stream. This method may not be called after
+<code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
+            </td>
+        </tr></table>
 
 
 
@@ -2012,6 +1985,167 @@ was selected. Returns 0 if no deadline profile was selected.</p>
             </td>
         </tr></table>
 
+## SessionAudioConsumerFactory {#SessionAudioConsumerFactory}
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#12)*
+
+<p>Interface for creating audio consumers bound to a session</p>
+
+### CreateAudioConsumer {#CreateAudioConsumer}
+
+<p>Creates an <code>AudioConsumer</code> which is an interface for playing audio bound
+to a particular session. <code>session_id</code> is the identifier of the media session
+for which audio is to be rendered.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>audio_consumer_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## SimpleStreamSink {#SimpleStreamSink}
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#96)*
+
+<p>A StreamSink that uses StreamBufferSet for buffer management.</p>
+
+### AddPayloadBuffer {#AddPayloadBuffer}
+
+<p>Adds a payload buffer to the current buffer set associated with the
+connection. A <code>StreamPacket</code> struct reference a payload buffer in the
+current set by ID using the <code>StreamPacket.payload_buffer_id</code> field.</p>
+<p>A buffer with ID <code>id</code> must not be in the current set when this method is
+invoked, otherwise the service will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>payload_buffer</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### DiscardAllPackets {#DiscardAllPackets}
+
+<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
+and not yet released. The response is sent after all packets have been
+released.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+
+<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
+and not yet released.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### EndOfStream {#EndOfStream}
+
+<p>Indicates the stream has ended. The precise semantics of this method are
+determined by the inheriting interface.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### RemovePayloadBuffer {#RemovePayloadBuffer}
+
+<p>Removes a payload buffer from the current buffer set associated with the
+connection.</p>
+<p>A buffer with ID <code>id</code> must exist in the current set when this method is
+invoked, otherwise the service will will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### SendPacket {#SendPacket}
+
+<p>Sends a packet to the service. The response is sent when the service is
+done with the associated payload memory.</p>
+<p><code>packet</code> must be valid for the current buffer set, otherwise the service
+will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SendPacketNoReply {#SendPacketNoReply}
+
+<p>Sends a packet to the service. This interface doesn't define how the
+client knows when the sink is done with the associated payload memory.
+The inheriting interface must define that.</p>
+<p><code>packet</code> must be valid for the current buffer set, otherwise the service
+will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## StreamBufferSet {#StreamBufferSet}
 *Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#16)*
 
@@ -2060,307 +2194,6 @@ invoked, otherwise the service will will close the connection.</p>
                 <code>uint32</code>
             </td>
         </tr></table>
-
-
-
-## StreamSink {#StreamSink}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#36)*
-
-<p>Consumes a stream of packets. This interface is typically inherited along
-with <code>StreamBufferSet</code> to enable the transport of elementary streams from
-clients to services.</p>
-
-### SendPacket {#SendPacket}
-
-<p>Sends a packet to the service. The response is sent when the service is
-done with the associated payload memory.</p>
-<p><code>packet</code> must be valid for the current buffer set, otherwise the service
-will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### SendPacketNoReply {#SendPacketNoReply}
-
-<p>Sends a packet to the service. This interface doesn't define how the
-client knows when the sink is done with the associated payload memory.
-The inheriting interface must define that.</p>
-<p><code>packet</code> must be valid for the current buffer set, otherwise the service
-will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-
-### EndOfStream {#EndOfStream}
-
-<p>Indicates the stream has ended. The precise semantics of this method are
-determined by the inheriting interface.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### DiscardAllPackets {#DiscardAllPackets}
-
-<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
-and not yet released. The response is sent after all packets have been
-released.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
-
-<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
-and not yet released.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## StreamSource {#StreamSource}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#69)*
-
-<p>Produces a stream of packets. This interface is typically inherited along
-with <code>StreamBufferSet</code> to enable the transport of elementary streams from
-services to clients.</p>
-
-### OnPacketProduced {#OnPacketProduced}
-
-<p>Delivers a packet produced by the service. When the client is done with
-the payload memory, the client must call <code>ReleasePacket</code> to release the
-payload memory.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-### OnEndOfStream {#OnEndOfStream}
-
-<p>Indicates that the stream has ended.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### ReleasePacket {#ReleasePacket}
-
-<p>Releases payload memory associated with a packet previously delivered
-via <code>OnPacketProduced</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-
-### DiscardAllPackets {#DiscardAllPackets}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## SimpleStreamSink {#SimpleStreamSink}
-*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#96)*
-
-<p>A StreamSink that uses StreamBufferSet for buffer management.</p>
-
-### AddPayloadBuffer {#AddPayloadBuffer}
-
-<p>Adds a payload buffer to the current buffer set associated with the
-connection. A <code>StreamPacket</code> struct reference a payload buffer in the
-current set by ID using the <code>StreamPacket.payload_buffer_id</code> field.</p>
-<p>A buffer with ID <code>id</code> must not be in the current set when this method is
-invoked, otherwise the service will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>payload_buffer</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### RemovePayloadBuffer {#RemovePayloadBuffer}
-
-<p>Removes a payload buffer from the current buffer set associated with the
-connection.</p>
-<p>A buffer with ID <code>id</code> must exist in the current set when this method is
-invoked, otherwise the service will will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
-### SendPacket {#SendPacket}
-
-<p>Sends a packet to the service. The response is sent when the service is
-done with the associated payload memory.</p>
-<p><code>packet</code> must be valid for the current buffer set, otherwise the service
-will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### SendPacketNoReply {#SendPacketNoReply}
-
-<p>Sends a packet to the service. This interface doesn't define how the
-client knows when the sink is done with the associated payload memory.
-The inheriting interface must define that.</p>
-<p><code>packet</code> must be valid for the current buffer set, otherwise the service
-will close the connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
-            </td>
-        </tr></table>
-
-
-
-### EndOfStream {#EndOfStream}
-
-<p>Indicates the stream has ended. The precise semantics of this method are
-determined by the inheriting interface.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### DiscardAllPackets {#DiscardAllPackets}
-
-<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
-and not yet released. The response is sent after all packets have been
-released.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
-
-<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
-and not yet released.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 
@@ -2468,6 +2301,114 @@ doing so can sometimes skip over re-allocation of buffers. This can be a
 useful thing to do for cases like seeking to a new location - at the
 StreamProcessor interface that can look like switching to a new stream.</p>
 
+### AddInputBuffer {#AddInputBuffer}
+
+<p>The client is required to add all the input buffers before sending any
+message that starts a new stream else the stream processor will close
+the StreamProcessor channel.</p>
+<p>When the last buffer is added with this message, all the input packets
+effectively jump from non-existent to free with the client.  The
+StreamProcessor will not generate an OnFreeInputPacket() for each new
+input packet.  The client can immediately start sending
+QueueInputPacket() after sending the last AddInputBuffer().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='#StreamBuffer'>StreamBuffer</a></code>
+            </td>
+        </tr></table>
+
+
+
+### AddOutputBuffer {#AddOutputBuffer}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='#StreamBuffer'>StreamBuffer</a></code>
+            </td>
+        </tr></table>
+
+
+
+### CloseCurrentStream {#CloseCurrentStream}
+
+<p>This &quot;closes&quot; the current stream, leaving no current stream.  In
+addition, this message can optionally release input buffers or output
+buffers.</p>
+<p>If there has never been any active stream, the stream_lifetime_ordinal
+must be zero or the server will close the channel.  If there has been an
+active stream, the stream_lifetime_ordinal must be the most recent
+active stream whether that stream is still active or not.  Else the
+server will close the channel.</p>
+<p>Multiple of this message without any new active stream in between is not
+to be considered an error, which allows a client to use this message to
+close the current stream to stop wasting processing power on a stream the
+user no longer cares about, then later decide that buffers should be
+released and send this message again with release_input_buffers and/or
+release_output_buffers true to get the buffers released, if the client is
+interested in trying to avoid overlap in resource usage between old
+buffers and new buffers (not all clients are).</p>
+<p>See also Sync().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>release_input_buffers</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>release_output_buffers</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+
+### CompleteOutputBufferPartialSettings {#CompleteOutputBufferPartialSettings}
+
+<p>After SetOutputBufferPartialSettings(), the server won't send
+OnOutputConstraints(), OnOutputFormat(), OnOutputPacket(), or
+OnOutputEndOfStream() until after the client sends
+CompleteOutputBufferPartialSettings().</p>
+<p>Some clients may be able to send
+CompleteOutputBufferPartialSettings() immediately after
+SetOutputBufferPartialSettings() - in that case the client needs to be
+prepared to receive output without knowing the buffer count or packet
+count yet - such clients may internally delay processing the received
+output until the client has heard from sysmem (which is when the client
+will learn the buffer count and packet count).</p>
+<p>Other clients may first wait for sysmem to allocate, prepare to receive
+output, and then send CompleteOutputBufferPartialSettings().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ### EnableOnStreamFailed {#EnableOnStreamFailed}
 
 <p>Permit the server to use OnStreamFailed() instead of the server just
@@ -2483,34 +2424,45 @@ OnStreamFailed().</p>
 
 
 
-### OnStreamFailed {#OnStreamFailed}
+### FlushEndOfStreamAndCloseStream {#FlushEndOfStreamAndCloseStream}
 
-<p>The stream has failed, but the StreamProcessor instance is still usable
-for a new stream.</p>
-<p>This message is only ever sent by the server if the client previously
-sent EnableOnStreamFailed().  If the client didn't send
-EnableOnStreamFailed() then the server closes the StreamProcessor
-channel instead.</p>
-<p>StreamProcessor server implementations are encouraged to handle stream
-errors (and ideally to also report them via error_ bools of
-OnOutputPacket() and OnOutputEndOfStream()) without failing the whole
-stream, but if a stream processor server is unable to do that, but still
-can cleanly contain the failure to the stream, the stream processor
-server can (assuming EnableOnStreamFailed() was called) use
-OnStreamFailed() to indicate the stream failure to the client without
-closing the StreamProcessor channel.</p>
-<p>An ideal StreamProcessor server handles problems with input data without
-sending this message, but sending this message is preferred vs. closing
-the server end of the StreamProcessor channel if the StreamProcessor
-server can 100% reliably contain the stream failure to the stream,
-without any adverse impact to any later stream.</p>
-<p>No further messages will arrive from the server regarding the failed
-stream.  This includes any OnOutputEndOfStream() that the client would
-have otherwise expected.</p>
+<p>This message is optional.</p>
+<p>This message is only valid after QueueInputEndOfStream() for this stream.
+The stream_lifetime_ordinal input parameter must match the
+stream_lifetime_ordinal of the QueueInputEndOfStream(), else the server
+will close the channel.</p>
+<p>A client can use this message to flush through (not discard) the last
+input data of a stream so that the stream processor server generates
+corresponding output data for all the input data before the server moves
+on to the next stream, without forcing the client to wait for
+OnOutputEndOfStream() before queueing data of another stream.</p>
+<p>The difference between QueueInputEndOfStream() and
+FlushEndOfStreamAndCloseStream():  QueueInputEndOfStream() is a promise
+from the client that there will not be any more input data for the
+stream (and this info is needed by some stream processors for the stream
+processor to ever emit the very last output data).  The
+QueueInputEndOfStream() having been sent doesn't prevent the client from
+later completely discarding the rest of the current stream by closing
+the current stream (with or without a stream switch).  In contrast,
+FlushEndOfStreamAndCloseStream() is a request from the client that all
+the previously-queued input data be processed including the logical
+&quot;EndOfStream&quot; showing up as OnOutputEndOfStream() (in success case)
+before moving on to any newer stream - this essentially changes the
+close-stream handling from discard to flush-through for this stream
+only.</p>
+<p>A client using this message can start providing input data for a new
+stream without that causing discard of old stream data.  That's the
+purpose of this message - to allow a client to flush through (not
+discard) the old stream's last data (instead of the default when closing
+or switching streams which is discard).</p>
+<p>Because the old stream is not done processing yet and the old stream's
+data is not being discarded, the client must be prepared to continue to
+process OnOutputConstraints() messages until the stream_lifetime_ordinal
+is done. The client will know the stream_lifetime_ordinal is done when
+OnOutputEndOfStream(), OnStreamFailed(), or the StreamProcessor channel
+closes.</p>
 
-
-
-#### Response
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -2518,10 +2470,30 @@ have otherwise expected.</p>
             <td>
                 <code>uint64</code>
             </td>
-        </tr><tr>
-            <td><code>error</code></td>
+        </tr></table>
+
+
+
+### OnFreeInputPacket {#OnFreeInputPacket}
+
+<p>The server sends this message when the stream processor is done
+consuming this packet and the packet can be re-filled by the client.</p>
+<p>This is not sent for all packets when a new buffer_lifetime_ordinal
+starts as in that case all the packets are initially free with the
+client.</p>
+<p>After receiving the available input buffer via this event, the stream
+processor client can call later call QueueInputBuffer with appropriate
+offset and length set.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>free_input_packet</code></td>
             <td>
-                <code><a class='link' href='#StreamError'>StreamError</a></code>
+                <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
             </td>
         </tr></table>
 
@@ -2561,99 +2533,6 @@ values.</p>
                 <code><a class='link' href='#StreamBufferConstraints'>StreamBufferConstraints</a></code>
             </td>
         </tr></table>
-
-### SetInputBufferSettings {#SetInputBufferSettings}
-
-<p>Clients should use SetInputBufferPartialSettings() instead.</p>
-<p>Configuring input buffers (the old way) consists of calling
-SetInputBufferSettings() followed by a number of calls to
-AddInputBuffer() equal to the number of buffers set via
-SetInputBufferSettings().  In buffer-per-packet mode, this is the same as
-the number of packets.  In single-buffer mode, this is 1.</p>
-<p>After OnInputConstraints(), the client uses these two methods to set up
-input buffers and packets.</p>
-<p>Configuring input buffers is required before QueueInputPacket().</p>
-<p>The client can also re-set-up input buffers any time there is no current
-stream.  The client need not wait until all previously-set-up input
-buffers are with the client via OnFreeInputPacket().  The old
-buffer_lifetime_ordinal just ends.</p>
-<p>The recommended way to de-overlap resource usage (when/if the client
-wants to) is to send CloseCurrentStream() with release_input_buffers
-true then send Sync() and wait for its response before allocating any
-new buffers. How to cause other parts of the system to release their
-references on low-level buffers is outside the scope of this interface.</p>
-<p>This call ends any previous buffer_lifetime_ordinal, and starts a new
-one.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>input_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
-            </td>
-        </tr></table>
-
-
-
-### AddInputBuffer {#AddInputBuffer}
-
-<p>The client is required to add all the input buffers before sending any
-message that starts a new stream else the stream processor will close
-the StreamProcessor channel.</p>
-<p>When the last buffer is added with this message, all the input packets
-effectively jump from non-existent to free with the client.  The
-StreamProcessor will not generate an OnFreeInputPacket() for each new
-input packet.  The client can immediately start sending
-QueueInputPacket() after sending the last AddInputBuffer().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='#StreamBuffer'>StreamBuffer</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetInputBufferPartialSettings {#SetInputBufferPartialSettings}
-
-<p>This is the replacement for SetInputBufferSettings().</p>
-<p>When the client is using sysmem to allocate buffers, this message is
-used instead of SetInputBufferSettings()+AddInputBuffer().  Instead, a
-single SetInputBufferPartialSettings() provides the StreamProcessor with
-the client-specified input settings and a BufferCollectionToken which
-the StreamProcessor will use to convey constraints to sysmem.  Both the
-client and the StreamProcessor will be informed of the allocated buffers
-directly by sysmem via their BufferCollection channel (not via the
-StreamProcessor channel).</p>
-<p>The client must not QueueInput...() until after sysmem informs the client
-that buffer allocation has completed and was successful.</p>
-<p>The server should be prepared to see QueueInput...() before the server
-has necessarily heard from sysmem that the buffers are allocated - the
-server must tolerate either ordering, as the QueueInput...() and
-notification of sysmem allocation completion arrive on different
-channels, so the client having heard that allocation is complete doesn't
-mean the server knows that allocation is complete yet.  However, the
-server can expect that allocation is in fact complete and can expect to
-get the allocation information from sysmem immediately upon requesting
-the information from sysmem.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>input_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferPartialSettings'>StreamBufferPartialSettings</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### OnOutputConstraints {#OnOutputConstraints}
 
@@ -2735,6 +2614,50 @@ to OnOutputFormat().</p>
             </td>
         </tr></table>
 
+### OnOutputEndOfStream {#OnOutputEndOfStream}
+
+<p>After QueueInputEndOfStream() is sent by the StreamProcessor client,
+within a reasonable duration the corresponding OnOutputEndOfStream()
+will be sent by the StreamProcessor server.  Similar to
+QueueInputEndOfStream(), OnOutputEndOfStream() is sent a maximum of once
+per stream.</p>
+<p>No more stream data for this stream will be sent after this message.  All
+input data for this stream was processed.</p>
+<p>While a StreamProcessor client is not required to
+QueueInputEndOfStream() (unless the client wants to use
+FlushEndOfStreamAndCloseStream()), if a StreamProcessor server receives
+QueueInputEndOfStream(), and the client hasn't closed the stream, the
+StreamProcessor server must generate a corresponding
+OnOutputEndOfStream() if nothing went wrong, or must send
+OnStreamFailed(), or must close the server end of the StreamProcessor
+channel.  An ideal StreamProcessor server would handle and report stream
+errors via the error_ flags and complete stream processing without
+sending OnStreamFailed(), but in any case, the above-listed options are
+the only ways that an OnOutputEndOfStream() won't happen after
+QueueInputEndOfStream().</p>
+<p>There will be no more OnOutputPacket() or OnOutputConstraints() messages
+for this stream_lifetime_ordinal after this message - if a server doesn't
+follow this rule, a client should close the StreamProcessor channel.</p>
+<p>The error_detected_before bool has the same semantics as the
+error_detected_before bool in OnOutputPacket().</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>error_detected_before</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### OnOutputFormat {#OnOutputFormat}
 
 <p>This message is sent by the server before the first output packet of any
@@ -2792,243 +2715,6 @@ SetOutputBufferPartialSettings() etc).</p>
             </td>
         </tr></table>
 
-### SetOutputBufferSettings {#SetOutputBufferSettings}
-
-<p>These are not permitted until after the first OnOutputConstraints().</p>
-<p>Roughly speaking, these messages are sent in response to
-OnOutputConstraints() with buffer_constraints_action_required true.</p>
-<p>Configuring output buffers consists of calling SetOutputBufferSettings()
-followed by a number of calls to AddOutputBuffer() equal to the number
-of buffers set via SetOutputBufferSettings().  In buffer-per-packet
-mode, this is the same as the number of packets.  In single-buffer mode,
-this is 1.</p>
-<p>Configuring output buffers is <em>required</em> after OnOutputConstraints() is
-received by the client with buffer_constraints_action_required true and
-stream_lifetime_ordinal equal to the client's current
-stream_lifetime_ordinal (even if there is an active stream), and is
-<em>permitted</em> any time there is no current stream.</p>
-<p>Closing the current stream occurs on the StreamControl ordering domain,
-so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
-subsequent Sync() completion must be received by the client before the
-client knows that there's no longer a current stream.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>output_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
-            </td>
-        </tr></table>
-
-
-
-### AddOutputBuffer {#AddOutputBuffer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='#StreamBuffer'>StreamBuffer</a></code>
-            </td>
-        </tr></table>
-
-
-
-### SetOutputBufferPartialSettings {#SetOutputBufferPartialSettings}
-
-<p>This is the replacement for SetOutputBufferSettings().</p>
-<p>When the client is using sysmem to allocate buffers, this message is
-used instead of SetOutputBufferSettings()+AddOutputBuffer(). Instead, a
-single SetOutputBufferPartialSettings() provides the StreamProcessor
-with the client-specified output settings and a BufferCollectionToken
-which the StreamProcessor will use to convey constraints to sysmem.
-Both the client and the StreamProcessor will be informed of the
-allocated buffers directly by sysmem via their BufferCollection channel
-(not via the StreamProcessor channel).</p>
-<p>Configuring output buffers is <em>required</em> after OnOutputConstraints() is
-received by the client with buffer_constraints_action_required true and
-stream_lifetime_ordinal equal to the client's current
-stream_lifetime_ordinal (even if there is an active stream), and is
-<em>permitted</em> any time there is no current stream.</p>
-<p>Closing the current stream occurs on the StreamControl ordering domain,
-so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
-subsequent Sync() completion must be received by the client before the
-client knows that there's no longer a current stream.</p>
-<p>See also CompleteOutputBufferPartialSettings().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>output_settings</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferPartialSettings'>StreamBufferPartialSettings</a></code>
-            </td>
-        </tr></table>
-
-
-
-### CompleteOutputBufferPartialSettings {#CompleteOutputBufferPartialSettings}
-
-<p>After SetOutputBufferPartialSettings(), the server won't send
-OnOutputConstraints(), OnOutputFormat(), OnOutputPacket(), or
-OnOutputEndOfStream() until after the client sends
-CompleteOutputBufferPartialSettings().</p>
-<p>Some clients may be able to send
-CompleteOutputBufferPartialSettings() immediately after
-SetOutputBufferPartialSettings() - in that case the client needs to be
-prepared to receive output without knowing the buffer count or packet
-count yet - such clients may internally delay processing the received
-output until the client has heard from sysmem (which is when the client
-will learn the buffer count and packet count).</p>
-<p>Other clients may first wait for sysmem to allocate, prepare to receive
-output, and then send CompleteOutputBufferPartialSettings().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### FlushEndOfStreamAndCloseStream {#FlushEndOfStreamAndCloseStream}
-
-<p>This message is optional.</p>
-<p>This message is only valid after QueueInputEndOfStream() for this stream.
-The stream_lifetime_ordinal input parameter must match the
-stream_lifetime_ordinal of the QueueInputEndOfStream(), else the server
-will close the channel.</p>
-<p>A client can use this message to flush through (not discard) the last
-input data of a stream so that the stream processor server generates
-corresponding output data for all the input data before the server moves
-on to the next stream, without forcing the client to wait for
-OnOutputEndOfStream() before queueing data of another stream.</p>
-<p>The difference between QueueInputEndOfStream() and
-FlushEndOfStreamAndCloseStream():  QueueInputEndOfStream() is a promise
-from the client that there will not be any more input data for the
-stream (and this info is needed by some stream processors for the stream
-processor to ever emit the very last output data).  The
-QueueInputEndOfStream() having been sent doesn't prevent the client from
-later completely discarding the rest of the current stream by closing
-the current stream (with or without a stream switch).  In contrast,
-FlushEndOfStreamAndCloseStream() is a request from the client that all
-the previously-queued input data be processed including the logical
-&quot;EndOfStream&quot; showing up as OnOutputEndOfStream() (in success case)
-before moving on to any newer stream - this essentially changes the
-close-stream handling from discard to flush-through for this stream
-only.</p>
-<p>A client using this message can start providing input data for a new
-stream without that causing discard of old stream data.  That's the
-purpose of this message - to allow a client to flush through (not
-discard) the old stream's last data (instead of the default when closing
-or switching streams which is discard).</p>
-<p>Because the old stream is not done processing yet and the old stream's
-data is not being discarded, the client must be prepared to continue to
-process OnOutputConstraints() messages until the stream_lifetime_ordinal
-is done. The client will know the stream_lifetime_ordinal is done when
-OnOutputEndOfStream(), OnStreamFailed(), or the StreamProcessor channel
-closes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>stream_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr></table>
-
-
-
-### CloseCurrentStream {#CloseCurrentStream}
-
-<p>This &quot;closes&quot; the current stream, leaving no current stream.  In
-addition, this message can optionally release input buffers or output
-buffers.</p>
-<p>If there has never been any active stream, the stream_lifetime_ordinal
-must be zero or the server will close the channel.  If there has been an
-active stream, the stream_lifetime_ordinal must be the most recent
-active stream whether that stream is still active or not.  Else the
-server will close the channel.</p>
-<p>Multiple of this message without any new active stream in between is not
-to be considered an error, which allows a client to use this message to
-close the current stream to stop wasting processing power on a stream the
-user no longer cares about, then later decide that buffers should be
-released and send this message again with release_input_buffers and/or
-release_output_buffers true to get the buffers released, if the client is
-interested in trying to avoid overlap in resource usage between old
-buffers and new buffers (not all clients are).</p>
-<p>See also Sync().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>stream_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-        </tr><tr>
-            <td><code>release_input_buffers</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr><tr>
-            <td><code>release_output_buffers</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-
-### Sync {#Sync}
-
-<p>On completion, all previous StreamProcessor calls have done what they're
-going to do server-side, <em>except</em> for processing of data queued using
-QueueInputPacket().</p>
-<p>The main purpose of this call is to enable the client to wait until
-CloseCurrentStream() with release_input_buffers and/or
-release_output_buffers set to true to take effect, before the client
-allocates new buffers and re-sets-up input and/or output buffers.  This
-de-overlapping of resource usage can be worthwhile for media buffers
-which can consume resource types whose overall pools aren't necessarily
-vast in comparison to resources consumed.  Especially if a client is
-reconfiguring buffers multiple times.</p>
-<p>Note that Sync() prior to allocating new media buffers is not alone
-sufficient to achieve non-overlap of media buffer resource usage system
-wide, but it can be a useful part of achieving that.</p>
-<p>The Sync() transits the Output ordering domain and the StreamControl
-ordering domain, but not the InputData ordering domain.</p>
-<p>This request can be used to avoid hitting kMaxInFlightStreams which is
-presently 10.  A client that stays &lt;= 8 in-flight streams will
-comfortably stay under the limit of 10.  While the protocol permits
-repeated SetInputBufferSettings() and the like, a client that spams the
-channel can expect that the channel will just close if the server or the
-channel itself gets too far behind.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ### OnOutputPacket {#OnOutputPacket}
 
 <p>This is how the stream processor emits an output packet to the stream
@@ -3080,56 +2766,30 @@ output_packet.</p>
             </td>
         </tr></table>
 
-### RecycleOutputPacket {#RecycleOutputPacket}
+### OnStreamFailed {#OnStreamFailed}
 
-<p>After the client is done with an output packet, the client needs to tell
-the stream processor that the output packet can be re-used for more
-output, via this method.</p>
-<p>It's not permitted to recycle an output packet that's already free with
-the stream processor server.  It's permitted but discouraged for a
-client to recycle an output packet that has been deallocated by an
-explicit or implicit output buffer de-configuration().  See
-buffer_lifetime_ordinal for more on that. A server must ignore any such
-stale RecycleOutputPacket() calls.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>available_output_packet</code></td>
-            <td>
-                <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnOutputEndOfStream {#OnOutputEndOfStream}
-
-<p>After QueueInputEndOfStream() is sent by the StreamProcessor client,
-within a reasonable duration the corresponding OnOutputEndOfStream()
-will be sent by the StreamProcessor server.  Similar to
-QueueInputEndOfStream(), OnOutputEndOfStream() is sent a maximum of once
-per stream.</p>
-<p>No more stream data for this stream will be sent after this message.  All
-input data for this stream was processed.</p>
-<p>While a StreamProcessor client is not required to
-QueueInputEndOfStream() (unless the client wants to use
-FlushEndOfStreamAndCloseStream()), if a StreamProcessor server receives
-QueueInputEndOfStream(), and the client hasn't closed the stream, the
-StreamProcessor server must generate a corresponding
-OnOutputEndOfStream() if nothing went wrong, or must send
-OnStreamFailed(), or must close the server end of the StreamProcessor
-channel.  An ideal StreamProcessor server would handle and report stream
-errors via the error_ flags and complete stream processing without
-sending OnStreamFailed(), but in any case, the above-listed options are
-the only ways that an OnOutputEndOfStream() won't happen after
-QueueInputEndOfStream().</p>
-<p>There will be no more OnOutputPacket() or OnOutputConstraints() messages
-for this stream_lifetime_ordinal after this message - if a server doesn't
-follow this rule, a client should close the StreamProcessor channel.</p>
-<p>The error_detected_before bool has the same semantics as the
-error_detected_before bool in OnOutputPacket().</p>
+<p>The stream has failed, but the StreamProcessor instance is still usable
+for a new stream.</p>
+<p>This message is only ever sent by the server if the client previously
+sent EnableOnStreamFailed().  If the client didn't send
+EnableOnStreamFailed() then the server closes the StreamProcessor
+channel instead.</p>
+<p>StreamProcessor server implementations are encouraged to handle stream
+errors (and ideally to also report them via error_ bools of
+OnOutputPacket() and OnOutputEndOfStream()) without failing the whole
+stream, but if a stream processor server is unable to do that, but still
+can cleanly contain the failure to the stream, the stream processor
+server can (assuming EnableOnStreamFailed() was called) use
+OnStreamFailed() to indicate the stream failure to the client without
+closing the StreamProcessor channel.</p>
+<p>An ideal StreamProcessor server handles problems with input data without
+sending this message, but sending this message is preferred vs. closing
+the server end of the StreamProcessor channel if the StreamProcessor
+server can 100% reliably contain the stream failure to the stream,
+without any adverse impact to any later stream.</p>
+<p>No further messages will arrive from the server regarding the failed
+stream.  This includes any OnOutputEndOfStream() that the client would
+have otherwise expected.</p>
 
 
 
@@ -3142,11 +2802,58 @@ error_detected_before bool in OnOutputPacket().</p>
                 <code>uint64</code>
             </td>
         </tr><tr>
-            <td><code>error_detected_before</code></td>
+            <td><code>error</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#StreamError'>StreamError</a></code>
             </td>
         </tr></table>
+
+### QueueInputEndOfStream {#QueueInputEndOfStream}
+
+<p>Inform the server that all QueueInputPacket() messages for this stream
+have been sent.</p>
+<p>If the stream isn't closed first (by the client, or by OnStreamFailed(),
+or StreamProcessor channel closing), there will later be a corresponding
+OnOutputEndOfStream().</p>
+<p>The corresponding OnOutputEndOfStream() message will be generated only if
+the server finishes processing the stream before the server sees the
+client close the stream (such as by starting a new stream).  A way to
+force the server to finish the stream before closing is to use
+FlushEndOfStreamAndCloseStream() after QueueInputEndOfStream() before any
+new stream.  Another way to force the server to finish the stream before
+closing is to wait for the OnOutputEndOfStream() before taking any action
+that closes the stream.</p>
+<p>In addition to serving as an &quot;EndOfStream&quot; marker to make it obvious
+client-side when all input data has been processed, if a client never
+sends QueueInputEndOfStream(), no amount of waiting will necessarily
+result in all input data getting processed through to the output.  Some
+stream processors have some internally-delayed data which only gets
+pushed through by additional input data <em>or</em> by this EndOfStream marker.
+In that sense, this message can be viewed as a flush-through at
+InputData domain level, but the flush-through only takes effect if the
+stream processor even gets that far before the stream is just closed at
+StreamControl domain level.  This message is not alone sufficient to act
+as an overall flush-through at StreamControl level. For that, send this
+message first and then send FlushEndOfStreamAndCloseStream() (at which
+point it becomes possible to queue input data for a new stream without
+causing discard of this older stream's data), or wait for the
+OnOutputEndOfStream() before closing the current stream.</p>
+<p>If a client sends QueueInputPacket(), QueueInputFormatDetails(),
+QueueInputEndOfStream() for this stream after the first
+QueueInputEndOfStream() for this stream, a server should close the
+StreamProcessor channel.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
 
 ### QueueInputFormatDetails {#QueueInputFormatDetails}
 
@@ -3214,16 +2921,340 @@ generate the first OnOutputConstraints().</p>
 
 
 
-### OnFreeInputPacket {#OnFreeInputPacket}
+### RecycleOutputPacket {#RecycleOutputPacket}
 
-<p>The server sends this message when the stream processor is done
-consuming this packet and the packet can be re-filled by the client.</p>
-<p>This is not sent for all packets when a new buffer_lifetime_ordinal
-starts as in that case all the packets are initially free with the
-client.</p>
-<p>After receiving the available input buffer via this event, the stream
-processor client can call later call QueueInputBuffer with appropriate
-offset and length set.</p>
+<p>After the client is done with an output packet, the client needs to tell
+the stream processor that the output packet can be re-used for more
+output, via this method.</p>
+<p>It's not permitted to recycle an output packet that's already free with
+the stream processor server.  It's permitted but discouraged for a
+client to recycle an output packet that has been deallocated by an
+explicit or implicit output buffer de-configuration().  See
+buffer_lifetime_ordinal for more on that. A server must ignore any such
+stale RecycleOutputPacket() calls.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>available_output_packet</code></td>
+            <td>
+                <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetInputBufferPartialSettings {#SetInputBufferPartialSettings}
+
+<p>This is the replacement for SetInputBufferSettings().</p>
+<p>When the client is using sysmem to allocate buffers, this message is
+used instead of SetInputBufferSettings()+AddInputBuffer().  Instead, a
+single SetInputBufferPartialSettings() provides the StreamProcessor with
+the client-specified input settings and a BufferCollectionToken which
+the StreamProcessor will use to convey constraints to sysmem.  Both the
+client and the StreamProcessor will be informed of the allocated buffers
+directly by sysmem via their BufferCollection channel (not via the
+StreamProcessor channel).</p>
+<p>The client must not QueueInput...() until after sysmem informs the client
+that buffer allocation has completed and was successful.</p>
+<p>The server should be prepared to see QueueInput...() before the server
+has necessarily heard from sysmem that the buffers are allocated - the
+server must tolerate either ordering, as the QueueInput...() and
+notification of sysmem allocation completion arrive on different
+channels, so the client having heard that allocation is complete doesn't
+mean the server knows that allocation is complete yet.  However, the
+server can expect that allocation is in fact complete and can expect to
+get the allocation information from sysmem immediately upon requesting
+the information from sysmem.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>input_settings</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferPartialSettings'>StreamBufferPartialSettings</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetInputBufferSettings {#SetInputBufferSettings}
+
+<p>Clients should use SetInputBufferPartialSettings() instead.</p>
+<p>Configuring input buffers (the old way) consists of calling
+SetInputBufferSettings() followed by a number of calls to
+AddInputBuffer() equal to the number of buffers set via
+SetInputBufferSettings().  In buffer-per-packet mode, this is the same as
+the number of packets.  In single-buffer mode, this is 1.</p>
+<p>After OnInputConstraints(), the client uses these two methods to set up
+input buffers and packets.</p>
+<p>Configuring input buffers is required before QueueInputPacket().</p>
+<p>The client can also re-set-up input buffers any time there is no current
+stream.  The client need not wait until all previously-set-up input
+buffers are with the client via OnFreeInputPacket().  The old
+buffer_lifetime_ordinal just ends.</p>
+<p>The recommended way to de-overlap resource usage (when/if the client
+wants to) is to send CloseCurrentStream() with release_input_buffers
+true then send Sync() and wait for its response before allocating any
+new buffers. How to cause other parts of the system to release their
+references on low-level buffers is outside the scope of this interface.</p>
+<p>This call ends any previous buffer_lifetime_ordinal, and starts a new
+one.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>input_settings</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetOutputBufferPartialSettings {#SetOutputBufferPartialSettings}
+
+<p>This is the replacement for SetOutputBufferSettings().</p>
+<p>When the client is using sysmem to allocate buffers, this message is
+used instead of SetOutputBufferSettings()+AddOutputBuffer(). Instead, a
+single SetOutputBufferPartialSettings() provides the StreamProcessor
+with the client-specified output settings and a BufferCollectionToken
+which the StreamProcessor will use to convey constraints to sysmem.
+Both the client and the StreamProcessor will be informed of the
+allocated buffers directly by sysmem via their BufferCollection channel
+(not via the StreamProcessor channel).</p>
+<p>Configuring output buffers is <em>required</em> after OnOutputConstraints() is
+received by the client with buffer_constraints_action_required true and
+stream_lifetime_ordinal equal to the client's current
+stream_lifetime_ordinal (even if there is an active stream), and is
+<em>permitted</em> any time there is no current stream.</p>
+<p>Closing the current stream occurs on the StreamControl ordering domain,
+so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
+subsequent Sync() completion must be received by the client before the
+client knows that there's no longer a current stream.</p>
+<p>See also CompleteOutputBufferPartialSettings().</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>output_settings</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferPartialSettings'>StreamBufferPartialSettings</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SetOutputBufferSettings {#SetOutputBufferSettings}
+
+<p>These are not permitted until after the first OnOutputConstraints().</p>
+<p>Roughly speaking, these messages are sent in response to
+OnOutputConstraints() with buffer_constraints_action_required true.</p>
+<p>Configuring output buffers consists of calling SetOutputBufferSettings()
+followed by a number of calls to AddOutputBuffer() equal to the number
+of buffers set via SetOutputBufferSettings().  In buffer-per-packet
+mode, this is the same as the number of packets.  In single-buffer mode,
+this is 1.</p>
+<p>Configuring output buffers is <em>required</em> after OnOutputConstraints() is
+received by the client with buffer_constraints_action_required true and
+stream_lifetime_ordinal equal to the client's current
+stream_lifetime_ordinal (even if there is an active stream), and is
+<em>permitted</em> any time there is no current stream.</p>
+<p>Closing the current stream occurs on the StreamControl ordering domain,
+so after a CloseCurrentStream() or FlushEndOfStreamAndCloseStream(), a
+subsequent Sync() completion must be received by the client before the
+client knows that there's no longer a current stream.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>output_settings</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
+            </td>
+        </tr></table>
+
+
+
+### Sync {#Sync}
+
+<p>On completion, all previous StreamProcessor calls have done what they're
+going to do server-side, <em>except</em> for processing of data queued using
+QueueInputPacket().</p>
+<p>The main purpose of this call is to enable the client to wait until
+CloseCurrentStream() with release_input_buffers and/or
+release_output_buffers set to true to take effect, before the client
+allocates new buffers and re-sets-up input and/or output buffers.  This
+de-overlapping of resource usage can be worthwhile for media buffers
+which can consume resource types whose overall pools aren't necessarily
+vast in comparison to resources consumed.  Especially if a client is
+reconfiguring buffers multiple times.</p>
+<p>Note that Sync() prior to allocating new media buffers is not alone
+sufficient to achieve non-overlap of media buffer resource usage system
+wide, but it can be a useful part of achieving that.</p>
+<p>The Sync() transits the Output ordering domain and the StreamControl
+ordering domain, but not the InputData ordering domain.</p>
+<p>This request can be used to avoid hitting kMaxInFlightStreams which is
+presently 10.  A client that stays &lt;= 8 in-flight streams will
+comfortably stay under the limit of 10.  While the protocol permits
+repeated SetInputBufferSettings() and the like, a client that spams the
+channel can expect that the channel will just close if the server or the
+channel itself gets too far behind.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## StreamSink {#StreamSink}
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#36)*
+
+<p>Consumes a stream of packets. This interface is typically inherited along
+with <code>StreamBufferSet</code> to enable the transport of elementary streams from
+clients to services.</p>
+
+### DiscardAllPackets {#DiscardAllPackets}
+
+<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
+and not yet released. The response is sent after all packets have been
+released.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+
+<p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
+and not yet released.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### EndOfStream {#EndOfStream}
+
+<p>Indicates the stream has ended. The precise semantics of this method are
+determined by the inheriting interface.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### SendPacket {#SendPacket}
+
+<p>Sends a packet to the service. The response is sent when the service is
+done with the associated payload memory.</p>
+<p><code>packet</code> must be valid for the current buffer set, otherwise the service
+will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SendPacketNoReply {#SendPacketNoReply}
+
+<p>Sends a packet to the service. This interface doesn't define how the
+client knows when the sink is done with the associated payload memory.
+The inheriting interface must define that.</p>
+<p><code>packet</code> must be valid for the current buffer set, otherwise the service
+will close the connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+
+## StreamSource {#StreamSource}
+*Defined in [fuchsia.media/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#69)*
+
+<p>Produces a stream of packets. This interface is typically inherited along
+with <code>StreamBufferSet</code> to enable the transport of elementary streams from
+services to clients.</p>
+
+### DiscardAllPackets {#DiscardAllPackets}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### OnEndOfStream {#OnEndOfStream}
+
+<p>Indicates that the stream has ended.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### OnPacketProduced {#OnPacketProduced}
+
+<p>Delivers a packet produced by the service. When the client is done with
+the payload memory, the client must call <code>ReleasePacket</code> to release the
+payload memory.</p>
 
 
 
@@ -3231,54 +3262,122 @@ offset and length set.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>free_input_packet</code></td>
+            <td><code>packet</code></td>
             <td>
-                <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
             </td>
         </tr></table>
 
-### QueueInputEndOfStream {#QueueInputEndOfStream}
+### ReleasePacket {#ReleasePacket}
 
-<p>Inform the server that all QueueInputPacket() messages for this stream
-have been sent.</p>
-<p>If the stream isn't closed first (by the client, or by OnStreamFailed(),
-or StreamProcessor channel closing), there will later be a corresponding
-OnOutputEndOfStream().</p>
-<p>The corresponding OnOutputEndOfStream() message will be generated only if
-the server finishes processing the stream before the server sees the
-client close the stream (such as by starting a new stream).  A way to
-force the server to finish the stream before closing is to use
-FlushEndOfStreamAndCloseStream() after QueueInputEndOfStream() before any
-new stream.  Another way to force the server to finish the stream before
-closing is to wait for the OnOutputEndOfStream() before taking any action
-that closes the stream.</p>
-<p>In addition to serving as an &quot;EndOfStream&quot; marker to make it obvious
-client-side when all input data has been processed, if a client never
-sends QueueInputEndOfStream(), no amount of waiting will necessarily
-result in all input data getting processed through to the output.  Some
-stream processors have some internally-delayed data which only gets
-pushed through by additional input data <em>or</em> by this EndOfStream marker.
-In that sense, this message can be viewed as a flush-through at
-InputData domain level, but the flush-through only takes effect if the
-stream processor even gets that far before the stream is just closed at
-StreamControl domain level.  This message is not alone sufficient to act
-as an overall flush-through at StreamControl level. For that, send this
-message first and then send FlushEndOfStreamAndCloseStream() (at which
-point it becomes possible to queue input data for a new stream without
-causing discard of this older stream's data), or wait for the
-OnOutputEndOfStream() before closing the current stream.</p>
-<p>If a client sends QueueInputPacket(), QueueInputFormatDetails(),
-QueueInputEndOfStream() for this stream after the first
-QueueInputEndOfStream() for this stream, a server should close the
-StreamProcessor channel.</p>
+<p>Releases payload memory associated with a packet previously delivered
+via <code>OnPacketProduced</code>.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>stream_lifetime_ordinal</code></td>
+            <td><code>packet</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+
+## UsageGainListener {#UsageGainListener}
+*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#75)*
+
+<p>A protocol for watching changes to usage gain settings.</p>
+<p>The channel will close when the device is not present.</p>
+
+### OnGainMuteChanged {#OnGainMuteChanged}
+
+<p>Called immediately on connection and afterward any time
+the usage gain setting changes.</p>
+<p>Clients must respond to acknowledge the event. Clients that do not acknowledge their
+events will eventually be disconnected.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>muted</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>gain_dbfs</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## UsageGainReporter {#UsageGainReporter}
+*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#54)*
+
+<p>A protocol for setting up watchers of usage gain.</p>
+
+### RegisterListener {#RegisterListener}
+
+<p>Connects a listener to a stream of usage gain setting changes
+for <code>usage</code> on the device identified by <code>device_token</code>. Usage
+Gain is not set directly by any client; it is a translation of
+the usage volume setting for each device.</p>
+<p>Devices may map the same volume level to different dbfs, so
+a <code>device_unique_id</code> is needed to indentify the device.</p>
+<p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
+and their unique ids if it is necessary for a client to select
+an id at runtime.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_unique_id</code></td>
+            <td>
+                <code>string[36]</code>
+            </td>
+        </tr><tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>usage_gain_listener</code></td>
+            <td>
+                <code><a class='link' href='#UsageGainListener'>UsageGainListener</a></code>
+            </td>
+        </tr></table>
+
+
+
+## UsageReporter {#UsageReporter}
+*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#46)*
+
+<p>A protocol for setting up watchers of audio usages.</p>
+
+### Watch {#Watch}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#Usage'>Usage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>usage_watcher</code></td>
+            <td>
+                <code><a class='link' href='#UsageWatcher'>UsageWatcher</a></code>
             </td>
         </tr></table>
 
@@ -3320,110 +3419,104 @@ events will eventually be disconnected.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-## UsageReporter {#UsageReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#46)*
-
-<p>A protocol for setting up watchers of audio usages.</p>
-
-### Watch {#Watch}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#Usage'>Usage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>usage_watcher</code></td>
-            <td>
-                <code><a class='link' href='#UsageWatcher'>UsageWatcher</a></code>
-            </td>
-        </tr></table>
-
-
-
-## UsageGainReporter {#UsageGainReporter}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#54)*
-
-<p>A protocol for setting up watchers of usage gain.</p>
-
-### RegisterListener {#RegisterListener}
-
-<p>Connects a listener to a stream of usage gain setting changes
-for <code>usage</code> on the device identified by <code>device_token</code>. Usage
-Gain is not set directly by any client; it is a translation of
-the usage volume setting for each device.</p>
-<p>Devices may map the same volume level to different dbfs, so
-a <code>device_unique_id</code> is needed to indentify the device.</p>
-<p><code>AudioDeviceEnumerator</code> provides programmatic access to devices
-and their unique ids if it is necessary for a client to select
-an id at runtime.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_unique_id</code></td>
-            <td>
-                <code>string[36]</code>
-            </td>
-        </tr><tr>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#Usage'>Usage</a></code>
-            </td>
-        </tr><tr>
-            <td><code>usage_gain_listener</code></td>
-            <td>
-                <code><a class='link' href='#UsageGainListener'>UsageGainListener</a></code>
-            </td>
-        </tr></table>
-
-
-
-## UsageGainListener {#UsageGainListener}
-*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#75)*
-
-<p>A protocol for watching changes to usage gain settings.</p>
-<p>The channel will close when the device is not present.</p>
-
-### OnGainMuteChanged {#OnGainMuteChanged}
-
-<p>Called immediately on connection and afterward any time
-the usage gain setting changes.</p>
-<p>Clients must respond to acknowledge the event. Clients that do not acknowledge their
-events will eventually be disconnected.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>muted</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr><tr>
-            <td><code>gain_dbfs</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 
 ## **STRUCTS**
 
-### Void {#Void}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#131)*
+### AacConstantBitRate {#AacConstantBitRate}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#530)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>bit_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Bits per second</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AacEncoderSettings {#AacEncoderSettings}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#557)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>transport</code></td>
+            <td>
+                <code><a class='link' href='#AacTransport'>AacTransport</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel_mode</code></td>
+            <td>
+                <code><a class='link' href='#AacChannelMode'>AacChannelMode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bit_rate</code></td>
+            <td>
+                <code><a class='link' href='#AacBitRate'>AacBitRate</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>aot</code></td>
+            <td>
+                <code><a class='link' href='#AacAudioObjectType'>AacAudioObjectType</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AacTransportAdts {#AacTransportAdts}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#516)*
+
+<p>AAC inside ADTS</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AacTransportLatm {#AacTransportLatm}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#510)*
+
+<p>AAC inside LATM</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>mux_config_present</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether MuxConfiguration stream element is present</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AacTransportRaw {#AacTransportRaw}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#506)*
+
+<p>Raw AAC access units.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### AudioCompressedFormatAac {#AudioCompressedFormatAac}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#98)*
 
 
 
@@ -3431,27 +3524,13 @@ events will eventually be disconnected.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### AudioGainInfo {#AudioGainInfo}
-*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#16)*
+### AudioCompressedFormatSbc {#AudioCompressedFormatSbc}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#101)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>gain_db</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code><a class='link' href='#AudioGainInfoFlags'>AudioGainInfoFlags</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### AudioDeviceInfo {#AudioDeviceInfo}
@@ -3505,6 +3584,117 @@ events will eventually be disconnected.</p>
         </tr>
 </table>
 
+### AudioGainInfo {#AudioGainInfo}
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>gain_db</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#AudioGainInfoFlags'>AudioGainInfoFlags</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### AudioStreamType {#AudioStreamType}
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#83)*
+
+<p>Describes the type of an audio elementary stream.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>sample_format</code></td>
+            <td>
+                <code><a class='link' href='#AudioSampleFormat'>AudioSampleFormat</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channels</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>frames_per_second</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Compression {#Compression}
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#66)*
+
+<p>Describes the compression applied to a stream. This type can be used in conjunction with
+<code>AudioStreamType</code> or <code>VideoStreamType</code> to represent a medium-specific compressed type.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#CompressionType'>CompressionType</a></code>
+            </td>
+            <td><p>The type of compression applied to the stream. This is generally one of the <em><em>ENCODING</em></em>
+values, though <code>AUDIO_ENCODING_LPCM</code> and <code>VIDEO_ENCODING_UNCOMPRESSED</code> must not be used,
+because those encodings are regarded as uncompressed.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>parameters</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[8192]?</code>
+            </td>
+            <td><p>Type-specific, opaque ‘out-of-band’ parameters describing the compression of the stream.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### EncryptionPattern {#EncryptionPattern}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#374)*
+
+<p>EncryptionPattern</p>
+<p>Pattern encryption utilizes a pattern of encrypted and clear 16 byte blocks
+over the protected range of a subsample (the encrypted_bytes of a
+<code>SubsampleEntry</code>). This structure specifies the number of encrypted data
+blocks followed by the number of clear data blocks.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>clear_blocks</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>encrypted_blocks</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Metadata {#Metadata}
 *Defined in [fuchsia.media/metadata.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#8)*
 
@@ -3515,6 +3705,79 @@ events will eventually be disconnected.</p>
             <td><code>properties</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Property'>Property</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Parameter {#Parameter}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#34)*
+
+<p>Parameter</p>
+<p>Generic parameter.</p>
+<p>We want to minimize use of this generic &quot;Parameter&quot; structure by natively
+defining as many stream-specific parameter semantics as we can.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>scope</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Value'>Value</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PcmFormat {#PcmFormat}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#160)*
+
+<p>PcmFormat</p>
+<p>PCM audio format details.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>pcm_mode</code></td>
+            <td>
+                <code><a class='link' href='#AudioPcmMode'>AudioPcmMode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bits_per_sample</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>frames_per_second</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel_map</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioChannelId'>AudioChannelId</a>&gt;[16]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3540,6 +3803,57 @@ events will eventually be disconnected.</p>
                 <code>string</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SbcEncoderSettings {#SbcEncoderSettings}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#496)*
+
+<p>Settings for an SBC Encoder.</p>
+<p>SBC Encoders take signed little endian 16 bit linear PCM samples and
+return encoded SBC frames. SBC encoder PCM data in batches of
+<code>sub_bands * block_count</code> PCM frames. This encoder will accept PCM data on
+arbitrary frame boundaries, but the output flushed when EOS is queued may be
+zero-padded to make a full batch for encoding.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>sub_bands</code></td>
+            <td>
+                <code><a class='link' href='#SbcSubBands'>SbcSubBands</a></code>
+            </td>
+            <td></td>
+            <td><a class='link' href='#SbcSubBands.SUB_BANDS_8'>SbcSubBands.SUB_BANDS_8</a></td>
+        </tr><tr>
+            <td><code>allocation</code></td>
+            <td>
+                <code><a class='link' href='#SbcAllocation'>SbcAllocation</a></code>
+            </td>
+            <td></td>
+            <td><a class='link' href='#SbcAllocation.ALLOC_LOUDNESS'>SbcAllocation.ALLOC_LOUDNESS</a></td>
+        </tr><tr>
+            <td><code>block_count</code></td>
+            <td>
+                <code><a class='link' href='#SbcBlockCount'>SbcBlockCount</a></code>
+            </td>
+            <td></td>
+            <td><a class='link' href='#SbcBlockCount.BLOCK_COUNT_4'>SbcBlockCount.BLOCK_COUNT_4</a></td>
+        </tr><tr>
+            <td><code>channel_mode</code></td>
+            <td>
+                <code><a class='link' href='#SbcChannelMode'>SbcChannelMode</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>bit_pool</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>SBC bit pool value.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3630,93 +3944,234 @@ encoding) may differ from segment to segment.</p>
         </tr>
 </table>
 
-### Parameter {#Parameter}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#34)*
+### StreamType {#StreamType}
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#14)*
 
-<p>Parameter</p>
-<p>Generic parameter.</p>
-<p>We want to minimize use of this generic &quot;Parameter&quot; structure by natively
-defining as many stream-specific parameter semantics as we can.</p>
+<p>Describes the type of an elementary stream.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>scope</code></td>
+            <td><code>medium_specific</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#MediumSpecificStreamType'>MediumSpecificStreamType</a></code>
+            </td>
+            <td><p>Medium-specific type information.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>encoding</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td><p>Encoding (see constants below). This value is represented as a string
+so that new encodings can be introduced without modifying this file.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>encoding_parameters</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;?</code>
+            </td>
+            <td><p>Encoding-specific parameters, sometimes referred to as 'out-of-band
+data'. Typically, this data is associated with a compressed stream and
+provides parameters required to decompress the stream. This data is
+generally opaque to all parties except the producer and consumer of the
+stream.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SubpictureStreamType {#SubpictureStreamType}
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#153)*
+
+<p>Describes the type of a subpicture elementary stream.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### SubsampleEntry {#SubsampleEntry}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#363)*
+
+<p>SubsampleEntry</p>
+<p>A subsample is a byte range within a sample consisting of a clear byte range
+followed by an encrypted byte range. This structure specifies the size of
+each range in the subsample.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>clear_bytes</code></td>
+            <td>
+                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>name</code></td>
+            <td><code>encrypted_bytes</code></td>
             <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Value'>Value</a></code>
+                <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### AudioCompressedFormatAac {#AudioCompressedFormatAac}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#98)*
+### TextStreamType {#TextStreamType}
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#145)*
 
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AudioCompressedFormatSbc {#AudioCompressedFormatSbc}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#101)*
-
+<p>Describes the type of a text elementary stream.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### PcmFormat {#PcmFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#160)*
+### TimelineFunction {#TimelineFunction}
+*Defined in [fuchsia.media/timeline_function.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/timeline_function.fidl#42)*
 
-<p>PcmFormat</p>
-<p>PCM audio format details.</p>
+<p>A TimelineFunction represents a relationship between a subject timeline and a
+reference timeline with a linear relation.</p>
+<p>For example, consider a common use case in which reference time is the
+monotonic clock of a system and subject time is intended presentation time
+for some media such as a video.</p>
+<p><code>reference_time</code> is the value of the monotonic clock at the beginning of
+playback. <code>subject_time</code> is 0 assuming playback starts at the beginning of
+the media. We then choose a <code>reference_delta</code> and <code>subject_delta</code> so that
+<code>subject_delta</code> / <code>reference_delta</code> represents the desired playback rate,
+e.g. 0/1 for paused and 1/1 for normal playback.</p>
+<h2>Formulas</h2>
+<p>With a function we can determine the subject timeline value <code>s</code> in terms of
+reference timeline value <code>r</code> with this formula (where <code>reference_delta</code> &gt; 0):</p>
+<p>s = (r - reference_time) * (subject_delta / reference_delta) + subject_time</p>
+<p>And similarly we can find the reference timeline value <code>r</code> in terms of
+subject timeline value <code>s</code> with this formula (where <code>subject_delta</code> &gt; 0):</p>
+<p>r = (s - subject_time) * (reference_delta / subject_delta) + referenc_time</p>
+<h2>Choosing time values</h2>
+<p>Time values can be arbitrary and our linear relation will of course be the
+same, but we can use them to represent the bounds of pieces in a piecewise
+linear relation.</p>
+<p>For example, if a user performs skip-chapter, we might want to describe
+this with a TimelineFunction whose <code>subject_time</code> is the time to skip to,
+<code>reference_time</code> is now plus some epsilon, and delta ratio is 1/1 for normal
+playback rate.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>pcm_mode</code></td>
+            <td><code>subject_time</code></td>
             <td>
-                <code><a class='link' href='#AudioPcmMode'>AudioPcmMode</a></code>
+                <code>int64</code>
+            </td>
+            <td><p>A value from the subject timeline that correlates to reference_time.</p>
+</td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>reference_time</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>A value from the reference timeline that correlates to subject_time.</p>
+</td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>subject_delta</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The change in the subject timeline corresponding to reference_delta.</p>
+</td>
+            <td>0</td>
+        </tr><tr>
+            <td><code>reference_delta</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The change in the reference timeline corresponding to subject_delta.
+Cannot be zero.</p>
+</td>
+            <td>1</td>
+        </tr>
+</table>
+
+### VideoStreamType {#VideoStreamType}
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#109)*
+
+<p>Describes the type of a video elementary stream.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>pixel_format</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#PixelFormat'>PixelFormat</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>bits_per_sample</code></td>
+            <td><code>color_space</code></td>
+            <td>
+                <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Dimensions of the video frames as displayed in pixels.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>frames_per_second</code></td>
+            <td><code>coded_width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Dimensions of the video frames as encoded in pixels. These values must
+be equal to or greater than the respective width/height values.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>coded_height</code></td>
             <td>
                 <code>uint32</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>channel_map</code></td>
+            <td><code>pixel_aspect_ratio_width</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#AudioChannelId'>AudioChannelId</a>&gt;[16]</code>
+                <code>uint32</code>
+            </td>
+            <td><p>The aspect ratio of a single pixel as frames are intended to be
+displayed.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>pixel_aspect_ratio_height</code></td>
+            <td>
+                <code>uint32</code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>stride</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The number of bytes per 'coded' row in the primary video plane.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -3872,472 +4327,254 @@ defining as many stream-specific parameter semantics as we can.</p>
         </tr>
 </table>
 
-### SubsampleEntry {#SubsampleEntry}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#363)*
+### Void {#Void}
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#131)*
 
-<p>SubsampleEntry</p>
-<p>A subsample is a byte range within a sample consisting of a clear byte range
-followed by an encrypted byte range. This structure specifies the size of
-each range in the subsample.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>clear_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>encrypted_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### EncryptionPattern {#EncryptionPattern}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#374)*
-
-<p>EncryptionPattern</p>
-<p>Pattern encryption utilizes a pattern of encrypted and clear 16 byte blocks
-over the protected range of a subsample (the encrypted_bytes of a
-<code>SubsampleEntry</code>). This structure specifies the number of encrypted data
-blocks followed by the number of clear data blocks.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>clear_blocks</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>encrypted_blocks</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SbcEncoderSettings {#SbcEncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#496)*
-
-<p>Settings for an SBC Encoder.</p>
-<p>SBC Encoders take signed little endian 16 bit linear PCM samples and
-return encoded SBC frames. SBC encoder PCM data in batches of
-<code>sub_bands * block_count</code> PCM frames. This encoder will accept PCM data on
-arbitrary frame boundaries, but the output flushed when EOS is queued may be
-zero-padded to make a full batch for encoding.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>sub_bands</code></td>
-            <td>
-                <code><a class='link' href='#SbcSubBands'>SbcSubBands</a></code>
-            </td>
-            <td></td>
-            <td><a class='link' href='#SbcSubBands.SUB_BANDS_8'>SbcSubBands.SUB_BANDS_8</a></td>
-        </tr><tr>
-            <td><code>allocation</code></td>
-            <td>
-                <code><a class='link' href='#SbcAllocation'>SbcAllocation</a></code>
-            </td>
-            <td></td>
-            <td><a class='link' href='#SbcAllocation.ALLOC_LOUDNESS'>SbcAllocation.ALLOC_LOUDNESS</a></td>
-        </tr><tr>
-            <td><code>block_count</code></td>
-            <td>
-                <code><a class='link' href='#SbcBlockCount'>SbcBlockCount</a></code>
-            </td>
-            <td></td>
-            <td><a class='link' href='#SbcBlockCount.BLOCK_COUNT_4'>SbcBlockCount.BLOCK_COUNT_4</a></td>
-        </tr><tr>
-            <td><code>channel_mode</code></td>
-            <td>
-                <code><a class='link' href='#SbcChannelMode'>SbcChannelMode</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bit_pool</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>SBC bit pool value.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AacTransportRaw {#AacTransportRaw}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#506)*
-
-<p>Raw AAC access units.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AacTransportLatm {#AacTransportLatm}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#510)*
-
-<p>AAC inside LATM</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mux_config_present</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether MuxConfiguration stream element is present</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AacTransportAdts {#AacTransportAdts}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#516)*
-
-<p>AAC inside ADTS</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### AacConstantBitRate {#AacConstantBitRate}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#530)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bit_rate</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Bits per second</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AacEncoderSettings {#AacEncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#557)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>transport</code></td>
-            <td>
-                <code><a class='link' href='#AacTransport'>AacTransport</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channel_mode</code></td>
-            <td>
-                <code><a class='link' href='#AacChannelMode'>AacChannelMode</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>bit_rate</code></td>
-            <td>
-                <code><a class='link' href='#AacBitRate'>AacBitRate</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>aot</code></td>
-            <td>
-                <code><a class='link' href='#AacAudioObjectType'>AacAudioObjectType</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StreamType {#StreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#14)*
-
-<p>Describes the type of an elementary stream.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>medium_specific</code></td>
-            <td>
-                <code><a class='link' href='#MediumSpecificStreamType'>MediumSpecificStreamType</a></code>
-            </td>
-            <td><p>Medium-specific type information.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>encoding</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-            <td><p>Encoding (see constants below). This value is represented as a string
-so that new encodings can be introduced without modifying this file.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>encoding_parameters</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;?</code>
-            </td>
-            <td><p>Encoding-specific parameters, sometimes referred to as 'out-of-band
-data'. Typically, this data is associated with a compressed stream and
-provides parameters required to decompress the stream. This data is
-generally opaque to all parties except the producer and consumer of the
-stream.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Compression {#Compression}
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#66)*
-
-<p>Describes the compression applied to a stream. This type can be used in conjunction with
-<code>AudioStreamType</code> or <code>VideoStreamType</code> to represent a medium-specific compressed type.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#CompressionType'>CompressionType</a></code>
-            </td>
-            <td><p>The type of compression applied to the stream. This is generally one of the <em><em>ENCODING</em></em>
-values, though <code>AUDIO_ENCODING_LPCM</code> and <code>VIDEO_ENCODING_UNCOMPRESSED</code> must not be used,
-because those encodings are regarded as uncompressed.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>parameters</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[8192]?</code>
-            </td>
-            <td><p>Type-specific, opaque ‘out-of-band’ parameters describing the compression of the stream.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AudioStreamType {#AudioStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#83)*
-
-<p>Describes the type of an audio elementary stream.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>sample_format</code></td>
-            <td>
-                <code><a class='link' href='#AudioSampleFormat'>AudioSampleFormat</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>channels</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>frames_per_second</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### VideoStreamType {#VideoStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#109)*
-
-<p>Describes the type of a video elementary stream.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>pixel_format</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#PixelFormat'>PixelFormat</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>color_space</code></td>
-            <td>
-                <code><a class='link' href='#ColorSpace'>ColorSpace</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Dimensions of the video frames as displayed in pixels.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>coded_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Dimensions of the video frames as encoded in pixels. These values must
-be equal to or greater than the respective width/height values.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>coded_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>pixel_aspect_ratio_width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The aspect ratio of a single pixel as frames are intended to be
-displayed.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>pixel_aspect_ratio_height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>stride</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The number of bytes per 'coded' row in the primary video plane.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TextStreamType {#TextStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#145)*
-
-<p>Describes the type of a text elementary stream.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### SubpictureStreamType {#SubpictureStreamType}
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#153)*
-
-<p>Describes the type of a subpicture elementary stream.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TimelineFunction {#TimelineFunction}
-*Defined in [fuchsia.media/timeline_function.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/timeline_function.fidl#42)*
-
-<p>A TimelineFunction represents a relationship between a subject timeline and a
-reference timeline with a linear relation.</p>
-<p>For example, consider a common use case in which reference time is the
-monotonic clock of a system and subject time is intended presentation time
-for some media such as a video.</p>
-<p><code>reference_time</code> is the value of the monotonic clock at the beginning of
-playback. <code>subject_time</code> is 0 assuming playback starts at the beginning of
-the media. We then choose a <code>reference_delta</code> and <code>subject_delta</code> so that
-<code>subject_delta</code> / <code>reference_delta</code> represents the desired playback rate,
-e.g. 0/1 for paused and 1/1 for normal playback.</p>
-<h2>Formulas</h2>
-<p>With a function we can determine the subject timeline value <code>s</code> in terms of
-reference timeline value <code>r</code> with this formula (where <code>reference_delta</code> &gt; 0):</p>
-<p>s = (r - reference_time) * (subject_delta / reference_delta) + subject_time</p>
-<p>And similarly we can find the reference timeline value <code>r</code> in terms of
-subject timeline value <code>s</code> with this formula (where <code>subject_delta</code> &gt; 0):</p>
-<p>r = (s - subject_time) * (reference_delta / subject_delta) + referenc_time</p>
-<h2>Choosing time values</h2>
-<p>Time values can be arbitrary and our linear relation will of course be the
-same, but we can use them to represent the bounds of pieces in a piecewise
-linear relation.</p>
-<p>For example, if a user performs skip-chapter, we might want to describe
-this with a TimelineFunction whose <code>subject_time</code> is the time to skip to,
-<code>reference_time</code> is now plus some epsilon, and delta ratio is 1/1 for normal
-playback rate.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>subject_time</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>A value from the subject timeline that correlates to reference_time.</p>
-</td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>reference_time</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td><p>A value from the reference timeline that correlates to subject_time.</p>
-</td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>subject_delta</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The change in the subject timeline corresponding to reference_delta.</p>
-</td>
-            <td>0</td>
-        </tr><tr>
-            <td><code>reference_delta</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The change in the reference timeline corresponding to subject_delta.
-Cannot be zero.</p>
-</td>
-            <td>1</td>
-        </tr>
 </table>
 
 
 
 ## **ENUMS**
+
+### AacAudioObjectType {#AacAudioObjectType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#552)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MPEG2_AAC_LC</code></td>
+            <td><code>0</code></td>
+            <td><p>MPEG-2 Low Complexity</p>
+</td>
+        </tr></table>
+
+### AacChannelMode {#AacChannelMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#525)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MONO</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STEREO</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### AacVariableBitRate {#AacVariableBitRate}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#539)*
+
+<p>Variable bit rate modes. The actual resulting bitrate
+varies based on input signal and other encoding settings.</p>
+<p>See https://wiki.hydrogenaud.io/index.php?title=Fraunhofer_FDK_AAC#Bitrate_Modes</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>V1</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>V2</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>V3</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>V4</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>V5</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr></table>
+
+### AudioBitrateMode {#AudioBitrateMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#88)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UNSPECIFIED</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CBR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>VBR</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### AudioCaptureUsage {#AudioCaptureUsage}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#40)*
+
+<p>Usages annotating the purpose of the stream being used to capture audio. The
+AudioCaptureUsage is used by audio policy to dictate how audio streams
+interact with each other.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>BACKGROUND</code></td>
+            <td><code>0</code></td>
+            <td><p>Stream is used to capture audio while in the background.  These streams
+may be active at any the time and are considered privileged.
+Example: Listening for Hotwords</p>
+</td>
+        </tr><tr>
+            <td><code>FOREGROUND</code></td>
+            <td><code>1</code></td>
+            <td><p>Stream is intended to be used for normal capture functionality. Streams
+that are used for audio capture while the stream creator is in the
+foreground should use this.
+Example: Voice Recorder</p>
+</td>
+        </tr><tr>
+            <td><code>SYSTEM_AGENT</code></td>
+            <td><code>2</code></td>
+            <td><p>Stream is for interaction with a system agent.  This should only be used
+once a user has signalled their intent to have the interaction with an
+interested party.
+Examples: Assistant, Siri, Alexa</p>
+</td>
+        </tr><tr>
+            <td><code>COMMUNICATION</code></td>
+            <td><code>3</code></td>
+            <td><p>Stream is intended to be used for some form of real time user to user
+communication. Voice/Video chat should use this.</p>
+</td>
+        </tr></table>
+
+### AudioChannelId {#AudioChannelId}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#132)*
+
+<p>AudioChannelId</p>
+<p>Used in specifying which audio channel is for which speaker location / type.</p>
+<p>TODO(dustingreen): Do we need more channel IDs than this?</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SKIP</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LF</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RF</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CF</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LS</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RS</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LFE</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CS</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LR</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>RR</code></td>
+            <td><code>9</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>END_DEFINED</code></td>
+            <td><code>10</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>EXTENDED_CHANNEL_ID_BASE</code></td>
+            <td><code>1862270976</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MAX</code></td>
+            <td><code>2147483647</code></td>
+            <td></td>
+        </tr></table>
+
+### AudioOutputRoutingPolicy {#AudioOutputRoutingPolicy}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#189)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ALL_PLUGGED_OUTPUTS</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>LAST_PLUGGED_OUTPUT</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### AudioPcmMode {#AudioPcmMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#108)*
+
+<p>AudioPcmMode</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>LINEAR</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ALAW</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MULAW</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
 
 ### AudioRenderUsage {#AudioRenderUsage}
 Type: <code>uint32</code>
@@ -4384,45 +4621,34 @@ communication. Voice/Video chat should use this.</p>
 </td>
         </tr></table>
 
-### AudioCaptureUsage {#AudioCaptureUsage}
+### AudioSampleFormat {#AudioSampleFormat}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#40)*
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#91)*
 
-<p>Usages annotating the purpose of the stream being used to capture audio. The
-AudioCaptureUsage is used by audio policy to dictate how audio streams
-interact with each other.</p>
+<p>Enumerates the supported audio sample formats.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>BACKGROUND</code></td>
-            <td><code>0</code></td>
-            <td><p>Stream is used to capture audio while in the background.  These streams
-may be active at any the time and are considered privileged.
-Example: Listening for Hotwords</p>
-</td>
-        </tr><tr>
-            <td><code>FOREGROUND</code></td>
+            <td><code>UNSIGNED_8</code></td>
             <td><code>1</code></td>
-            <td><p>Stream is intended to be used for normal capture functionality. Streams
-that are used for audio capture while the stream creator is in the
-foreground should use this.
-Example: Voice Recorder</p>
+            <td><p>8-bit unsigned samples, sample size 1 byte.</p>
 </td>
         </tr><tr>
-            <td><code>SYSTEM_AGENT</code></td>
+            <td><code>SIGNED_16</code></td>
             <td><code>2</code></td>
-            <td><p>Stream is for interaction with a system agent.  This should only be used
-once a user has signalled their intent to have the interaction with an
-interested party.
-Examples: Assistant, Siri, Alexa</p>
+            <td><p>16-bit signed samples, host-endian, sample size 2 bytes.</p>
 </td>
         </tr><tr>
-            <td><code>COMMUNICATION</code></td>
+            <td><code>SIGNED_24_IN_32</code></td>
             <td><code>3</code></td>
-            <td><p>Stream is intended to be used for some form of real time user to user
-communication. Voice/Video chat should use this.</p>
+            <td><p>24-bit signed samples in 32 bits, host-endian, sample size 4 bytes.</p>
+</td>
+        </tr><tr>
+            <td><code>FLOAT</code></td>
+            <td><code>4</code></td>
+            <td><p>32-bit floating-point samples, sample size 4 bytes.</p>
 </td>
         </tr></table>
 
@@ -4452,21 +4678,121 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
-### AudioOutputRoutingPolicy {#AudioOutputRoutingPolicy}
+### ColorSpace {#ColorSpace}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#189)*
+*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#133)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ALL_PLUGGED_OUTPUTS</code></td>
+            <td><code>UNKNOWN</code></td>
             <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>LAST_PLUGGED_OUTPUT</code></td>
+            <td><code>NOT_APPLICABLE</code></td>
             <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>JPEG</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HD_REC709</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SD_REC601</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
+### SbcAllocation {#SbcAllocation}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#477)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ALLOC_LOUDNESS</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ALLOC_SNR</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
+### SbcBlockCount {#SbcBlockCount}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#470)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>BLOCK_COUNT_4</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BLOCK_COUNT_8</code></td>
+            <td><code>8</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BLOCK_COUNT_12</code></td>
+            <td><code>12</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BLOCK_COUNT_16</code></td>
+            <td><code>16</code></td>
+            <td></td>
+        </tr></table>
+
+### SbcChannelMode {#SbcChannelMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#482)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MONO</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>DUAL</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STEREO</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>JOINT_STEREO</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
+### SbcSubBands {#SbcSubBands}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#465)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SUB_BANDS_4</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SUB_BANDS_8</code></td>
+            <td><code>8</code></td>
             <td></td>
         </tr></table>
 
@@ -4536,116 +4862,6 @@ client may try again later if that key becomes available.</p>
 </td>
         </tr></table>
 
-### AudioBitrateMode {#AudioBitrateMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#88)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNSPECIFIED</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CBR</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>VBR</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### AudioPcmMode {#AudioPcmMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#108)*
-
-<p>AudioPcmMode</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>LINEAR</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ALAW</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>MULAW</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### AudioChannelId {#AudioChannelId}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#132)*
-
-<p>AudioChannelId</p>
-<p>Used in specifying which audio channel is for which speaker location / type.</p>
-<p>TODO(dustingreen): Do we need more channel IDs than this?</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SKIP</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>LF</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>RF</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CF</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>LS</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>RS</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>LFE</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>CS</code></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>LR</code></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>RR</code></td>
-            <td><code>9</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>END_DEFINED</code></td>
-            <td><code>10</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>EXTENDED_CHANNEL_ID_BASE</code></td>
-            <td><code>1862270976</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>MAX</code></td>
-            <td><code>2147483647</code></td>
-            <td></td>
-        </tr></table>
-
 ### VideoColorSpace {#VideoColorSpace}
 Type: <code>uint32</code>
 
@@ -4660,257 +4876,9 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SbcSubBands {#SbcSubBands}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#465)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SUB_BANDS_4</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SUB_BANDS_8</code></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr></table>
-
-### SbcBlockCount {#SbcBlockCount}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#470)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>BLOCK_COUNT_4</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>BLOCK_COUNT_8</code></td>
-            <td><code>8</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>BLOCK_COUNT_12</code></td>
-            <td><code>12</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>BLOCK_COUNT_16</code></td>
-            <td><code>16</code></td>
-            <td></td>
-        </tr></table>
-
-### SbcAllocation {#SbcAllocation}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#477)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ALLOC_LOUDNESS</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ALLOC_SNR</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### SbcChannelMode {#SbcChannelMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#482)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MONO</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>DUAL</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>STEREO</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>JOINT_STEREO</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr></table>
-
-### AacChannelMode {#AacChannelMode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#525)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MONO</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>STEREO</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
-### AacVariableBitRate {#AacVariableBitRate}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#539)*
-
-<p>Variable bit rate modes. The actual resulting bitrate
-varies based on input signal and other encoding settings.</p>
-<p>See https://wiki.hydrogenaud.io/index.php?title=Fraunhofer_FDK_AAC#Bitrate_Modes</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>V1</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>V2</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>V3</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>V4</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>V5</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr></table>
-
-### AacAudioObjectType {#AacAudioObjectType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#552)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MPEG2_AAC_LC</code></td>
-            <td><code>0</code></td>
-            <td><p>MPEG-2 Low Complexity</p>
-</td>
-        </tr></table>
-
-### AudioSampleFormat {#AudioSampleFormat}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#91)*
-
-<p>Enumerates the supported audio sample formats.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNSIGNED_8</code></td>
-            <td><code>1</code></td>
-            <td><p>8-bit unsigned samples, sample size 1 byte.</p>
-</td>
-        </tr><tr>
-            <td><code>SIGNED_16</code></td>
-            <td><code>2</code></td>
-            <td><p>16-bit signed samples, host-endian, sample size 2 bytes.</p>
-</td>
-        </tr><tr>
-            <td><code>SIGNED_24_IN_32</code></td>
-            <td><code>3</code></td>
-            <td><p>24-bit signed samples in 32 bits, host-endian, sample size 4 bytes.</p>
-</td>
-        </tr><tr>
-            <td><code>FLOAT</code></td>
-            <td><code>4</code></td>
-            <td><p>32-bit floating-point samples, sample size 4 bytes.</p>
-</td>
-        </tr></table>
-
-### ColorSpace {#ColorSpace}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.media/stream_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#133)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNKNOWN</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NOT_APPLICABLE</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>JPEG</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>HD_REC709</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SD_REC601</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr></table>
-
 
 
 ## **TABLES**
-
-### LoopbackAudioCapturerConfiguration {#LoopbackAudioCapturerConfiguration}
-
-
-*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#12)*
-
-<p>Configuration for a capturer which will receive a loopback stream
-a system output.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
-### InputAudioCapturerConfiguration {#InputAudioCapturerConfiguration}
-
-
-*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#17)*
-
-<p>Configuration for a capturer which will receive a stream from an
-input device.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>usage</code></td>
-            <td>
-                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### AudioConsumerStatus {#AudioConsumerStatus}
 
@@ -4966,6 +4934,28 @@ packet can be. Values outside this range will be clipped.</p>
 <code>media_time</code> provided to <code>AudioConsumer.Start</code> and the pts on the first
 packet can be. Values outside this range will be clipped.</p>
 </td>
+        </tr></table>
+
+### DecryptedFormat {#DecryptedFormat}
+
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#440)*
+
+<p>DecryptedFormat</p>
+<p>This describes the format of the decrypted content. It is required to be
+sent by the StreamProcessor server prior to the delivery of output packets.
+Currently, there is no additional format details for decrypted output.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>ignore_this_field</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### EncryptedFormat {#EncryptedFormat}
@@ -5084,82 +5074,6 @@ a decryptor.</li>
 </td>
         </tr></table>
 
-### DecryptedFormat {#DecryptedFormat}
-
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#440)*
-
-<p>DecryptedFormat</p>
-<p>This describes the format of the decrypted content. It is required to be
-sent by the StreamProcessor server prior to the delivery of output packets.
-Currently, there is no additional format details for decrypted output.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>ignore_this_field</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### H264EncoderSettings {#H264EncoderSettings}
-
-
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#564)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>bit_rate</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
-omitted.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>frame_rate</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>gop_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>variable_frame_rate</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether to enable frame rate adjustments in order to meet target bitrate.
-False if omitted.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>min_frame_rate</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. Defaults
-to 10 if omitted.</p>
-</td>
-        </tr></table>
-
 ### FormatDetails {#FormatDetails}
 
 
@@ -5234,6 +5148,376 @@ timestamps on input, or due to input being provided in increments of the
 encoder's input chunk size (based on the encoder settings and calculated
 independently by the client).  Set if timestamp extrapolation is known to be
 needed or known to be acceptable to the client.</p>
+</td>
+        </tr></table>
+
+### H264EncoderSettings {#H264EncoderSettings}
+
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#564)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>bit_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
+omitted.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>frame_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>gop_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>variable_frame_rate</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether to enable frame rate adjustments in order to meet target bitrate.
+False if omitted.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>min_frame_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. Defaults
+to 10 if omitted.</p>
+</td>
+        </tr></table>
+
+### InputAudioCapturerConfiguration {#InputAudioCapturerConfiguration}
+
+
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#17)*
+
+<p>Configuration for a capturer which will receive a stream from an
+input device.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LoopbackAudioCapturerConfiguration {#LoopbackAudioCapturerConfiguration}
+
+
+*Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#12)*
+
+<p>Configuration for a capturer which will receive a loopback stream
+a system output.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### Packet {#Packet}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#707)*
+
+<p>A Packet represents a chunk of input or output data to or from a stream
+processor.</p>
+<p>stream processor output:</p>
+<p>While the Packet is outstanding with the client via OnOutputPacket(), the
+stream processor will avoid modifying the referenced output data.  After the
+client calls RecycleOutputPacket(packet_index), the stream processor is
+notified that the client is again ok with the referenced data changing.</p>
+<p>stream processor input:</p>
+<p>The client initially has all packet_index(es) available to fill, and later
+gets packet_index(s) that are again ready to fill via OnFreeInputPacket().
+The client must not modify the referenced data in between QueueInputPacket()
+and OnFreeInputPacket().</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>header</code></td>
+            <td>
+                <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Which buffer this packet refers to.  For single-buffer mode this will
+always be 0, but for multi-buffer mode, a given in-flight interval of a
+packet can refer to any buffer.  The packet has an associated buffer only
+while the packet is in-flight, not while the packet is free.</p>
+<p>The default value makes accidental inappropriate use of index 0 less
+likely (will tend to complain in an obvious way if not filled out
+instead of a non-obvious data corruption when decoding buffer 0
+repeatedly instead of the correct buffers).</p>
+<p>TODO(dustingreen): Try to make FIDL table defaults have meaning, and not
+complain about !has when accessing the field.  For now the default
+specified here does nothing.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>stream_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The value 1 is the lowest permitted value after stream processor
+creation.  Values sent by the client must be odd.  Values must only
+increase.</p>
+<p>A stream_lifetime_ordinal represents the lifetime of a stream.  All
+messages that are specific to a stream have the stream_lifetime_ordinal
+value and the value is the same for all messages relating to a given
+stream.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>start_offset</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Which part of the relevant buffer is this packet using.  These are valid
+for input data that's in-flight to the stream processor, and are valid
+for output data from the stream processor.</p>
+<p>For compressed formats and uncompressed audio, the data in
+[start_offset, start_offset + valid_length_bytes) is the contiguously
+valid data referred to by this packet.</p>
+<p>For uncompressed video frames, FormatDetails is the primary means of
+determining which bytes are relevant.  The offsets in FormatDetails
+are relative to the start_offset here.  The valid_length_bytes must be
+large enough to include the full last line of pixel data, including the
+full line stride of the last line (not just the width in pixels of the
+last line).</p>
+<p>Despite these being filled out, some uncompressed video buffers are of
+types that are not readable by the CPU.  These fields being here don't
+imply there's any way for the CPU to read an uncompressed frame.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>valid_length_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>This must be &gt; 0.</p>
+<p>The semantics for valid data per packet vary depending on data type as
+follows.</p>
+<p>uncompressed video - A video frame can't be split across packets.  Each
+packet is one video frame.</p>
+<p>uncompressed audio - Regardless of float or int, linear or uLaw, or
+number of channels, a packet must contain an non-negative number of
+complete audio frames, where a single audio frame consists of data for
+all the channels for the same single point in time.  Any
+stream-processor-specific internal details re. lower rate sampling for
+LFE channel or the like should be hidden by the StreamProcessor server
+implementation.</p>
+<p>compressed data input - A packet must contain at least one byte of data.
+See also stream_input_bytes_min.  Splitting AUs at arbitrary byte
+boundaries is permitted, including at boundaries that are in AU headers.</p>
+<p>compressed data output - The stream processor is not required to fully
+fill each output packet's buffer.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>timestamp_ish</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>This value is not strictly speaking a timestamp.  It is an arbitrary
+unsigned 64-bit number that, under some circumstances, will be passed by
+a stream processor unmodified from an input packet to the
+exactly-corresponding output packet.</p>
+<p>For timestamp_ish values to be propagated from input to output the
+following conditions must be true:</p>
+<ul>
+<li>promise_separate_access_units_on_input must be true</li>
+<li>has_timestamp_ish must be true for a given input packet, to have that
+timestamp_ish value (potentially) propagate through to an output</li>
+<li>the StreamProcessor instance itself decides (async) that the input
+packet generates an output packet - if a given input never generates
+an output packet then the timestamp_ish value on the input will never
+show up on any output packet - depending on the characteristics of the
+input and output formats, and whether a decoder is willing to join
+mid-stream, etc this can be more or less likely to occur, but clients
+should be written to accommodate timestamp_ish values that are fed on
+input but never show up on output, at least to a reasonable degree
+(not crashing, not treating as an error).</li>
+</ul>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>start_access_unit</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>start_access_unit</p>
+<p>If promise_separate_access_units_on_input (TODO(dustingreen): or any
+similar mode for output) is true, this bool must be set appropriately
+depending on whether byte 0 <em>is</em> or <em>is not</em> the start of an access
+unit. The client is required to know, and required to set this boolean
+properly. The server is allowed to infer that when this boolean is
+false, byte 0 is the first byte of a continuation of a
+previously-started AU.  (The byte at start_offset is &quot;byte 0&quot;.)</p>
+<p>If promise_separate_access_units_on_input is false, this boolean is
+ignored.</p>
+</td>
+        </tr><tr>
+            <td>8</td>
+            <td><code>known_end_access_unit</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>known_end_access_unit</p>
+<p>A client is never required to set this boolean to true.</p>
+<p>If promise_separate_access_units_on_input is true, for input data, this
+boolean must be false if the last byte of this packet is not the last
+byte of an AU, and this boolean <em>may</em> be true if the last byte of this
+packet is the last byte of an AU.  A client delivering one AU at a time
+that's interested in the lowest possible latency via the decoder should
+set this boolean to true when it can be set to true.</p>
+<p>If promise_separate_access_units_on_input is false, this boolean is
+ignored.</p>
+</td>
+        </tr></table>
+
+### PacketHeader {#PacketHeader}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#654)*
+
+<p>PacketHeader</p>
+<p>When referring to a free packet, we use PacketHeader alone instead of
+Packet, since while a packet is free it doesn't really have meaningful
+offset or length etc.</p>
+<p>A populated Packet also has a PacketHeader.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>This is which buffer configuration lifetime this header is referring to.</p>
+<p>A packet_index is only really meaningful with respect to a particular
+buffer_lifetime_ordinal.</p>
+<p>See StreamBufferSettings.buffer_lifetime_ordinal.</p>
+<p>For QueueInputPacket(), a server receiving a buffer_lifetime_ordinal that
+isn't the current input buffer_lifetime_ordinal will close the channel.</p>
+<p>For OnFreeInputPacket() and RecycleOutputPacket(), the receiver (client
+or server) must ignore a message with stale buffer_lifetime_ordinal.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>packet_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The overall set of packet_index values is densely packed from 0..count-1
+for input and output separately.  They can be queued in any order.</p>
+<p>Both the client and server should validate the packet_index against the
+known bound and disconnect if it's out of bounds.</p>
+<p>When running in single-buffer mode, the buffer index is always 0.</p>
+<p>The packet_index values don't imply anything about order of use of
+packets. The client should not expect the ordering to remain the same
+over time - the stream processor is free to hold on to an input or
+output packet for a while during which other packet_index values may be
+used multiple times.</p>
+<p>For a given properly-functioning StreamProcessor instance, packet_index
+values will be unique among concurrently-outstanding packets.  Servers
+should validate that a client isn't double-using a packet and clients
+should validate as necessary to avoid undefined or unexpected client
+behavior.</p>
+</td>
+        </tr></table>
+
+### StreamBuffer {#StreamBuffer}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#586)*
+
+<p>The StreamBuffer struct represents a pre-configured buffer.</p>
+<p>Both input and output uses StreamBuffer(s), but the two sets of buffers are
+separate.</p>
+<p>The client uses SetInputBufferSettings() + AddInputBuffer() * N to inform
+the stream processor about all the input buffers.</p>
+<p>The client uses SetOutputBufferSettings() + AddOutputBuffer() * N to inform
+the stream processor about all the output buffers.</p>
+<p>When <code>single_buffer_mode</code> is true, there is only buffer_index 0 shared by all
+packet(s) of the relevant input or output.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>When using AddOutputBuffer()/AddInputBuffer(), this must match the
+buffer_lifetime_ordinal of the most recent
+SetOutputBufferSettings()/SetInputBufferSettings().</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>buffer_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Buffers must be added via AddOutputBuffer() / AddInputBuffer() in order
+by buffer_index. The buffer_index is always equal to 0 if
+<code>single_buffer_mode</code> is true.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferData'>StreamBufferData</a></code>
+            </td>
+            <td><p>For each new buffer_lifetime_ordinal, a client must use new low-level
+buffers.  This rule exists for multiple very good reasons, and is
+relevant to mid-stream changes, changes on stream boundaries, and both
+input and output buffers.  A new buffer_lifetime_ordinal needs new
+low-level buffers, not just new StreamBuffer(s).  If you find yourself
+copying compressed input data into new low-level input buffers solely
+due to this rule, consider asking the source of the data for the ability
+to directly fill new VMOs.  The rule exists for good reasons, even for
+input buffers.</p>
+<p>The previous paragraph does not prohibit carving up VMOs into sub-pieces
+and using different sub-pieces as different StreamBuffer(s), with some
+VMOs used for more than one StreamBuffer and possibly others used for
+only one StreamBuffer.  While this is permitted and enables some
+optimizations, it's not expected to be particularly common.</p>
 </td>
         </tr></table>
 
@@ -5472,6 +5756,323 @@ allocated using zx_vmo_create_contiguous().</p>
 </td>
         </tr></table>
 
+### StreamBufferDataVmo {#StreamBufferDataVmo}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#630)*
+
+<p>StreamBufferDataVmo</p>
+<p>Details for a buffer backed by a VMO.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>vmo_handle</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+            <td><p>The same VMO can be used by more than one StreamBuffer (only of the same
+buffer_lifetime_ordinal), but each vmo_handle must be a separate handle.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>vmo_usable_start</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's size
+in bytes.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>vmo_usable_size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>VMO-relative offset that's one past the last usable byte.  This can point
+one byte beyond the end of the VMO if desired.  In other words, this can
+be equal to the VMO's size, to indicate that the last byte of the VMO is
+usable (and possibly many byte before that, depending on
+vmo_usable_start).</p>
+</td>
+        </tr></table>
+
+### StreamBufferPartialSettings {#StreamBufferPartialSettings}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#494)*
+
+<p>This struct is used instead of StreamBufferSettings when sysmem is used to
+allocate buffers.  The settings in StreamBufferSettings that are missing from
+StreamBufferPartialSettings can be conveyed from the client directly to
+sysmem.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The containing message starts a new buffer_lifetime_ordinal.</p>
+<p>There is a separate buffer_lifetime_ordinal for input vs. output.</p>
+<p>Re-use of the same value is not allowed.  Values must be odd.  Values
+must only increase (increasing by more than 2 is permitted).</p>
+<p>A buffer_lifetime_ordinal lifetime starts at SetInputBufferSettings() or
+SetOutputBufferSettings(), and ends at the earlier of
+CloseCurrentStream() with release_input_buffers/release_output_buffers
+set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
+case of mid-stream output config change.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>buffer_constraints_version_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>This value indicates which version of constraints the client is/was aware
+of so far.</p>
+<p>For input, this must always be 0 because constraints don't change for
+input (settings can change, but there's no settings vs current
+constraints synchronization issue on input).</p>
+<p>For output, this allows the server to know when the client is
+sufficiently caught up before the server will generate any more output.</p>
+<p>When there is no active stream, a client is permitted to re-configure
+buffers again using the same buffer_constraints_version_ordinal.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>single_buffer_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, there is only one buffer, but still typically more than one
+packet.  If false, the # of packets == the number of buffers.</p>
+<p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
+referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
+efficient for that case since only one mapping is created.</p>
+<p>This setting is specified by the client, and influences the constraints
+delivered from the StreamProcessor to sysmem (whether there's more than
+one buffer allocated overall or not).  For <code>single_buffer_mode</code> true, the
+StreamProcessor is the one to ask sysmem for a buffer - the client should
+refrain from doing so or the StreamProcessor will just fail when more
+than one buffer gets allocated by sysmem.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>packet_count_for_server</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>When <code>single_buffer_mode</code> is false:</p>
+<p>The actual packet count will be
+max(packet_count_for_server + packet_count_for_client, sysmem_buffers).
+The sysmem_buffers is BufferCollectionInfo.buffer_count from sysmem if
+using sysmem, or 0 if not using sysmem.</p>
+<p>When <code>single_buffer_mode</code> is true:</p>
+<p>The actual packet count is packet_count_for_server +
+packet_count_for_client.</p>
+<p>If not using sysmem, or if using <code>single_buffer_mode</code>, these fields must be
+set and consistent with correpsonding fields in StreamBufferConstraints.</p>
+<p>If <code>single_buffer_mode</code> false and using sysmem, these fields can both be
+non-set, or can both be set and consistent with correpsonding fields in
+StreamBufferConstraints.  If not set, the value used for the fields in
+the &quot;max&quot; expression above is 0, so buffer_count.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>packet_count_for_client</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>sysmem_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+            <td><p>The client end of a BufferCollectionToken channel, which the
+StreamProcessor will use to deliver constraints to sysmem and learn of
+buffers allocated by sysmem.</p>
+<p>The client guarantees that the token is already known to sysmem (via
+BufferCollectionToken.Sync(), BufferCollection.Sync(), or
+BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
+</td>
+        </tr></table>
+
+### StreamBufferSettings {#StreamBufferSettings}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#392)*
+
+<p>See relevant corresponding constraints in StreamBufferConstraints.  The
+settings must satisfy the constraints.</p>
+<p>The client informs the stream processor of these settings and then
+separately informs the stream processor of each buffer.</p>
+<p>The total packet count is split into two pieces to disambiguate how many
+packets are allocated for the client to hold onto for whatever reason,
+vs. how many packets are allocated for the server to hold onto for
+whatever reason.</p>
+<p>Extra packets to provide slack for performance reasons can be in either
+category, but typically packet_count_for_server_recommended will already
+include any performance-relevant slack for the server's benefit.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>buffer_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The containing message starts a new buffer_lifetime_ordinal.</p>
+<p>There is a separate buffer_lifetime_ordinal for input vs. output.</p>
+<p>Re-use of the same value is not allowed.  Values must be odd.  Values
+must only increase (increasing by more than 2 is permitted).</p>
+<p>A buffer_lifetime_ordinal lifetime starts at SetInputBufferSettings() or
+SetOutputBufferSettings(), and ends at the earlier of
+CloseCurrentStream() with release_input_buffers/release_output_buffers
+set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
+case of mid-stream output config change.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>buffer_constraints_version_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>This value indicates which version of constraints the client is/was aware
+of so far.</p>
+<p>For input, this must always be 0 because constraints don't change for
+input (settings can change, but there's no settings vs current
+constraints synchronization issue on input).</p>
+<p>For output, this allows the server to know when the client is
+sufficiently caught up before the server will generate any more output.</p>
+<p>When there is no active stream, a client is permitted to re-configure
+buffers again using the same buffer_constraints_version_ordinal.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>packet_count_for_server</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>How many packets the client is allocating for the stream processor
+server's use. This must be &gt;=
+StreamBufferConstraints.packet_count_for_server_min.  If constraints
+change such that this would no longer be true, the server will send an
+OnOutputConstraints() event.</p>
+<p>The stream processor server is allowed to demand that all of
+packet_count_for_server become free before making further progress, even
+if packet_count_for_server is &gt; packet_count_for_server_min.</p>
+<p>A reasonable value for this is
+StreamBufferConstraints.packet_count_for_server_recommended.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>packet_count_for_client</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>This must be at least 1.  The server will close the channel if this is 0.</p>
+<p>How many packets the client is allocating for the client's use.  The
+client may hold onto this many packets for arbitrarily-long duration
+without handing these packets to the stream processor, and despite doing
+so, the stream processor will continue to make progress and function
+normally without getting stuck.  The client holding onto additional
+packets transiently is ok, but the client needs to hand those additional
+packets back to the stream processor eventually if the client wants the
+stream processor to make further progress.</p>
+<p>In addition to this value needing to include at least as many packets as
+the client ever intends to concurrently camp on indefinitely, any extra
+slack to benefit client-side performance should also be included here.</p>
+<p>A typical value for this could be at least 2, but it depends strongly on
+client implementation and overall client buffering goals.  It is up to
+the client to determine how many packets are needed in this category by
+any parts of the overall system that will be holding onto packets for
+any reason.  Those parts of the system should have a documented and
+possibly queryable defined value to help determine this number.  Setting
+this value lower than it actually needs to be can result in the stream
+processor not making progress as it sits waiting for packets, with the
+client unable to recycle any more packets to the stream processor.  That
+situation can be difficult to diagnose, while excessively-large values
+here are wasteful, so care is warranted to set this value properly.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>per_packet_buffer_bytes</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>In buffer-per-packet mode, we require that each buffer have usable bytes
+equal to per_packet_buffer_bytes.  Use of differently-sized low-level
+buffers is possible, but the size of the portion used via the
+StreamProcessor interface per StreamBuffer must be the same for all the
+buffers.</p>
+<p>In single-buffer mode, we require the portion of the low-level buffer
+used via the StreamProcessor interface to be size
+(packet_count_for_server + packet_count_for_client) *
+per_packet_buffer_bytes.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>single_buffer_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true there is only one buffer, with index 0, which all packets
+must explicitly refer to with buffer_index == 0.</p>
+<p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
+referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
+efficient for that case since only one mapping is created.</p>
+</td>
+        </tr></table>
+
+### StreamOutputConfig {#StreamOutputConfig}
+
+
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#330)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>stream_lifetime_ordinal</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>buffer_constraints_action_required</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>buffer_constraints</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferConstraints'>StreamBufferConstraints</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>format_details</code></td>
+            <td>
+                <code><a class='link' href='#FormatDetails'>FormatDetails</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
@@ -5630,618 +6231,6 @@ have a mid-stream format change.</p>
 </td>
         </tr></table>
 
-### StreamOutputConfig {#StreamOutputConfig}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#330)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>stream_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffer_constraints_action_required</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>buffer_constraints</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferConstraints'>StreamBufferConstraints</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>format_details</code></td>
-            <td>
-                <code><a class='link' href='#FormatDetails'>FormatDetails</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StreamBufferSettings {#StreamBufferSettings}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#392)*
-
-<p>See relevant corresponding constraints in StreamBufferConstraints.  The
-settings must satisfy the constraints.</p>
-<p>The client informs the stream processor of these settings and then
-separately informs the stream processor of each buffer.</p>
-<p>The total packet count is split into two pieces to disambiguate how many
-packets are allocated for the client to hold onto for whatever reason,
-vs. how many packets are allocated for the server to hold onto for
-whatever reason.</p>
-<p>Extra packets to provide slack for performance reasons can be in either
-category, but typically packet_count_for_server_recommended will already
-include any performance-relevant slack for the server's benefit.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>buffer_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The containing message starts a new buffer_lifetime_ordinal.</p>
-<p>There is a separate buffer_lifetime_ordinal for input vs. output.</p>
-<p>Re-use of the same value is not allowed.  Values must be odd.  Values
-must only increase (increasing by more than 2 is permitted).</p>
-<p>A buffer_lifetime_ordinal lifetime starts at SetInputBufferSettings() or
-SetOutputBufferSettings(), and ends at the earlier of
-CloseCurrentStream() with release_input_buffers/release_output_buffers
-set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
-case of mid-stream output config change.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffer_constraints_version_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>This value indicates which version of constraints the client is/was aware
-of so far.</p>
-<p>For input, this must always be 0 because constraints don't change for
-input (settings can change, but there's no settings vs current
-constraints synchronization issue on input).</p>
-<p>For output, this allows the server to know when the client is
-sufficiently caught up before the server will generate any more output.</p>
-<p>When there is no active stream, a client is permitted to re-configure
-buffers again using the same buffer_constraints_version_ordinal.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>packet_count_for_server</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>How many packets the client is allocating for the stream processor
-server's use. This must be &gt;=
-StreamBufferConstraints.packet_count_for_server_min.  If constraints
-change such that this would no longer be true, the server will send an
-OnOutputConstraints() event.</p>
-<p>The stream processor server is allowed to demand that all of
-packet_count_for_server become free before making further progress, even
-if packet_count_for_server is &gt; packet_count_for_server_min.</p>
-<p>A reasonable value for this is
-StreamBufferConstraints.packet_count_for_server_recommended.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>packet_count_for_client</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>This must be at least 1.  The server will close the channel if this is 0.</p>
-<p>How many packets the client is allocating for the client's use.  The
-client may hold onto this many packets for arbitrarily-long duration
-without handing these packets to the stream processor, and despite doing
-so, the stream processor will continue to make progress and function
-normally without getting stuck.  The client holding onto additional
-packets transiently is ok, but the client needs to hand those additional
-packets back to the stream processor eventually if the client wants the
-stream processor to make further progress.</p>
-<p>In addition to this value needing to include at least as many packets as
-the client ever intends to concurrently camp on indefinitely, any extra
-slack to benefit client-side performance should also be included here.</p>
-<p>A typical value for this could be at least 2, but it depends strongly on
-client implementation and overall client buffering goals.  It is up to
-the client to determine how many packets are needed in this category by
-any parts of the overall system that will be holding onto packets for
-any reason.  Those parts of the system should have a documented and
-possibly queryable defined value to help determine this number.  Setting
-this value lower than it actually needs to be can result in the stream
-processor not making progress as it sits waiting for packets, with the
-client unable to recycle any more packets to the stream processor.  That
-situation can be difficult to diagnose, while excessively-large values
-here are wasteful, so care is warranted to set this value properly.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>per_packet_buffer_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>In buffer-per-packet mode, we require that each buffer have usable bytes
-equal to per_packet_buffer_bytes.  Use of differently-sized low-level
-buffers is possible, but the size of the portion used via the
-StreamProcessor interface per StreamBuffer must be the same for all the
-buffers.</p>
-<p>In single-buffer mode, we require the portion of the low-level buffer
-used via the StreamProcessor interface to be size
-(packet_count_for_server + packet_count_for_client) *
-per_packet_buffer_bytes.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>single_buffer_mode</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true there is only one buffer, with index 0, which all packets
-must explicitly refer to with buffer_index == 0.</p>
-<p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
-referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
-efficient for that case since only one mapping is created.</p>
-</td>
-        </tr></table>
-
-### StreamBufferPartialSettings {#StreamBufferPartialSettings}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#494)*
-
-<p>This struct is used instead of StreamBufferSettings when sysmem is used to
-allocate buffers.  The settings in StreamBufferSettings that are missing from
-StreamBufferPartialSettings can be conveyed from the client directly to
-sysmem.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>buffer_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The containing message starts a new buffer_lifetime_ordinal.</p>
-<p>There is a separate buffer_lifetime_ordinal for input vs. output.</p>
-<p>Re-use of the same value is not allowed.  Values must be odd.  Values
-must only increase (increasing by more than 2 is permitted).</p>
-<p>A buffer_lifetime_ordinal lifetime starts at SetInputBufferSettings() or
-SetOutputBufferSettings(), and ends at the earlier of
-CloseCurrentStream() with release_input_buffers/release_output_buffers
-set or SetOutputBufferSettings() with new buffer_lifetime_ordinal in the
-case of mid-stream output config change.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffer_constraints_version_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>This value indicates which version of constraints the client is/was aware
-of so far.</p>
-<p>For input, this must always be 0 because constraints don't change for
-input (settings can change, but there's no settings vs current
-constraints synchronization issue on input).</p>
-<p>For output, this allows the server to know when the client is
-sufficiently caught up before the server will generate any more output.</p>
-<p>When there is no active stream, a client is permitted to re-configure
-buffers again using the same buffer_constraints_version_ordinal.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>single_buffer_mode</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>If true, there is only one buffer, but still typically more than one
-packet.  If false, the # of packets == the number of buffers.</p>
-<p>While it's possible to set up <code>single_buffer_mode</code> false with each buffer
-referring to the same underlying VMO, <code>single_buffer_mode</code> true is more
-efficient for that case since only one mapping is created.</p>
-<p>This setting is specified by the client, and influences the constraints
-delivered from the StreamProcessor to sysmem (whether there's more than
-one buffer allocated overall or not).  For <code>single_buffer_mode</code> true, the
-StreamProcessor is the one to ask sysmem for a buffer - the client should
-refrain from doing so or the StreamProcessor will just fail when more
-than one buffer gets allocated by sysmem.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>packet_count_for_server</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>When <code>single_buffer_mode</code> is false:</p>
-<p>The actual packet count will be
-max(packet_count_for_server + packet_count_for_client, sysmem_buffers).
-The sysmem_buffers is BufferCollectionInfo.buffer_count from sysmem if
-using sysmem, or 0 if not using sysmem.</p>
-<p>When <code>single_buffer_mode</code> is true:</p>
-<p>The actual packet count is packet_count_for_server +
-packet_count_for_client.</p>
-<p>If not using sysmem, or if using <code>single_buffer_mode</code>, these fields must be
-set and consistent with correpsonding fields in StreamBufferConstraints.</p>
-<p>If <code>single_buffer_mode</code> false and using sysmem, these fields can both be
-non-set, or can both be set and consistent with correpsonding fields in
-StreamBufferConstraints.  If not set, the value used for the fields in
-the &quot;max&quot; expression above is 0, so buffer_count.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>packet_count_for_client</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>sysmem_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
-            </td>
-            <td><p>The client end of a BufferCollectionToken channel, which the
-StreamProcessor will use to deliver constraints to sysmem and learn of
-buffers allocated by sysmem.</p>
-<p>The client guarantees that the token is already known to sysmem (via
-BufferCollectionToken.Sync(), BufferCollection.Sync(), or
-BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
-</td>
-        </tr></table>
-
-### StreamBuffer {#StreamBuffer}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#586)*
-
-<p>The StreamBuffer struct represents a pre-configured buffer.</p>
-<p>Both input and output uses StreamBuffer(s), but the two sets of buffers are
-separate.</p>
-<p>The client uses SetInputBufferSettings() + AddInputBuffer() * N to inform
-the stream processor about all the input buffers.</p>
-<p>The client uses SetOutputBufferSettings() + AddOutputBuffer() * N to inform
-the stream processor about all the output buffers.</p>
-<p>When <code>single_buffer_mode</code> is true, there is only buffer_index 0 shared by all
-packet(s) of the relevant input or output.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>buffer_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>When using AddOutputBuffer()/AddInputBuffer(), this must match the
-buffer_lifetime_ordinal of the most recent
-SetOutputBufferSettings()/SetInputBufferSettings().</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Buffers must be added via AddOutputBuffer() / AddInputBuffer() in order
-by buffer_index. The buffer_index is always equal to 0 if
-<code>single_buffer_mode</code> is true.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferData'>StreamBufferData</a></code>
-            </td>
-            <td><p>For each new buffer_lifetime_ordinal, a client must use new low-level
-buffers.  This rule exists for multiple very good reasons, and is
-relevant to mid-stream changes, changes on stream boundaries, and both
-input and output buffers.  A new buffer_lifetime_ordinal needs new
-low-level buffers, not just new StreamBuffer(s).  If you find yourself
-copying compressed input data into new low-level input buffers solely
-due to this rule, consider asking the source of the data for the ability
-to directly fill new VMOs.  The rule exists for good reasons, even for
-input buffers.</p>
-<p>The previous paragraph does not prohibit carving up VMOs into sub-pieces
-and using different sub-pieces as different StreamBuffer(s), with some
-VMOs used for more than one StreamBuffer and possibly others used for
-only one StreamBuffer.  While this is permitted and enables some
-optimizations, it's not expected to be particularly common.</p>
-</td>
-        </tr></table>
-
-### StreamBufferDataVmo {#StreamBufferDataVmo}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#630)*
-
-<p>StreamBufferDataVmo</p>
-<p>Details for a buffer backed by a VMO.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>vmo_handle</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-            <td><p>The same VMO can be used by more than one StreamBuffer (only of the same
-buffer_lifetime_ordinal), but each vmo_handle must be a separate handle.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>vmo_usable_start</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Offset within the VMO of the first usable byte.  Must be &lt; the VMO's size
-in bytes.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>vmo_usable_size</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>VMO-relative offset that's one past the last usable byte.  This can point
-one byte beyond the end of the VMO if desired.  In other words, this can
-be equal to the VMO's size, to indicate that the last byte of the VMO is
-usable (and possibly many byte before that, depending on
-vmo_usable_start).</p>
-</td>
-        </tr></table>
-
-### PacketHeader {#PacketHeader}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#654)*
-
-<p>PacketHeader</p>
-<p>When referring to a free packet, we use PacketHeader alone instead of
-Packet, since while a packet is free it doesn't really have meaningful
-offset or length etc.</p>
-<p>A populated Packet also has a PacketHeader.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>buffer_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>This is which buffer configuration lifetime this header is referring to.</p>
-<p>A packet_index is only really meaningful with respect to a particular
-buffer_lifetime_ordinal.</p>
-<p>See StreamBufferSettings.buffer_lifetime_ordinal.</p>
-<p>For QueueInputPacket(), a server receiving a buffer_lifetime_ordinal that
-isn't the current input buffer_lifetime_ordinal will close the channel.</p>
-<p>For OnFreeInputPacket() and RecycleOutputPacket(), the receiver (client
-or server) must ignore a message with stale buffer_lifetime_ordinal.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>packet_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>The overall set of packet_index values is densely packed from 0..count-1
-for input and output separately.  They can be queued in any order.</p>
-<p>Both the client and server should validate the packet_index against the
-known bound and disconnect if it's out of bounds.</p>
-<p>When running in single-buffer mode, the buffer index is always 0.</p>
-<p>The packet_index values don't imply anything about order of use of
-packets. The client should not expect the ordering to remain the same
-over time - the stream processor is free to hold on to an input or
-output packet for a while during which other packet_index values may be
-used multiple times.</p>
-<p>For a given properly-functioning StreamProcessor instance, packet_index
-values will be unique among concurrently-outstanding packets.  Servers
-should validate that a client isn't double-using a packet and clients
-should validate as necessary to avoid undefined or unexpected client
-behavior.</p>
-</td>
-        </tr></table>
-
-### Packet {#Packet}
-
-
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#707)*
-
-<p>A Packet represents a chunk of input or output data to or from a stream
-processor.</p>
-<p>stream processor output:</p>
-<p>While the Packet is outstanding with the client via OnOutputPacket(), the
-stream processor will avoid modifying the referenced output data.  After the
-client calls RecycleOutputPacket(packet_index), the stream processor is
-notified that the client is again ok with the referenced data changing.</p>
-<p>stream processor input:</p>
-<p>The client initially has all packet_index(es) available to fill, and later
-gets packet_index(s) that are again ready to fill via OnFreeInputPacket().
-The client must not modify the referenced data in between QueueInputPacket()
-and OnFreeInputPacket().</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>header</code></td>
-            <td>
-                <code><a class='link' href='#PacketHeader'>PacketHeader</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>buffer_index</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Which buffer this packet refers to.  For single-buffer mode this will
-always be 0, but for multi-buffer mode, a given in-flight interval of a
-packet can refer to any buffer.  The packet has an associated buffer only
-while the packet is in-flight, not while the packet is free.</p>
-<p>The default value makes accidental inappropriate use of index 0 less
-likely (will tend to complain in an obvious way if not filled out
-instead of a non-obvious data corruption when decoding buffer 0
-repeatedly instead of the correct buffers).</p>
-<p>TODO(dustingreen): Try to make FIDL table defaults have meaning, and not
-complain about !has when accessing the field.  For now the default
-specified here does nothing.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>stream_lifetime_ordinal</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The value 1 is the lowest permitted value after stream processor
-creation.  Values sent by the client must be odd.  Values must only
-increase.</p>
-<p>A stream_lifetime_ordinal represents the lifetime of a stream.  All
-messages that are specific to a stream have the stream_lifetime_ordinal
-value and the value is the same for all messages relating to a given
-stream.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>start_offset</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Which part of the relevant buffer is this packet using.  These are valid
-for input data that's in-flight to the stream processor, and are valid
-for output data from the stream processor.</p>
-<p>For compressed formats and uncompressed audio, the data in
-[start_offset, start_offset + valid_length_bytes) is the contiguously
-valid data referred to by this packet.</p>
-<p>For uncompressed video frames, FormatDetails is the primary means of
-determining which bytes are relevant.  The offsets in FormatDetails
-are relative to the start_offset here.  The valid_length_bytes must be
-large enough to include the full last line of pixel data, including the
-full line stride of the last line (not just the width in pixels of the
-last line).</p>
-<p>Despite these being filled out, some uncompressed video buffers are of
-types that are not readable by the CPU.  These fields being here don't
-imply there's any way for the CPU to read an uncompressed frame.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>valid_length_bytes</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>This must be &gt; 0.</p>
-<p>The semantics for valid data per packet vary depending on data type as
-follows.</p>
-<p>uncompressed video - A video frame can't be split across packets.  Each
-packet is one video frame.</p>
-<p>uncompressed audio - Regardless of float or int, linear or uLaw, or
-number of channels, a packet must contain an non-negative number of
-complete audio frames, where a single audio frame consists of data for
-all the channels for the same single point in time.  Any
-stream-processor-specific internal details re. lower rate sampling for
-LFE channel or the like should be hidden by the StreamProcessor server
-implementation.</p>
-<p>compressed data input - A packet must contain at least one byte of data.
-See also stream_input_bytes_min.  Splitting AUs at arbitrary byte
-boundaries is permitted, including at boundaries that are in AU headers.</p>
-<p>compressed data output - The stream processor is not required to fully
-fill each output packet's buffer.</p>
-</td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>timestamp_ish</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>This value is not strictly speaking a timestamp.  It is an arbitrary
-unsigned 64-bit number that, under some circumstances, will be passed by
-a stream processor unmodified from an input packet to the
-exactly-corresponding output packet.</p>
-<p>For timestamp_ish values to be propagated from input to output the
-following conditions must be true:</p>
-<ul>
-<li>promise_separate_access_units_on_input must be true</li>
-<li>has_timestamp_ish must be true for a given input packet, to have that
-timestamp_ish value (potentially) propagate through to an output</li>
-<li>the StreamProcessor instance itself decides (async) that the input
-packet generates an output packet - if a given input never generates
-an output packet then the timestamp_ish value on the input will never
-show up on any output packet - depending on the characteristics of the
-input and output formats, and whether a decoder is willing to join
-mid-stream, etc this can be more or less likely to occur, but clients
-should be written to accommodate timestamp_ish values that are fed on
-input but never show up on output, at least to a reasonable degree
-(not crashing, not treating as an error).</li>
-</ul>
-</td>
-        </tr><tr>
-            <td>7</td>
-            <td><code>start_access_unit</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>start_access_unit</p>
-<p>If promise_separate_access_units_on_input (TODO(dustingreen): or any
-similar mode for output) is true, this bool must be set appropriately
-depending on whether byte 0 <em>is</em> or <em>is not</em> the start of an access
-unit. The client is required to know, and required to set this boolean
-properly. The server is allowed to infer that when this boolean is
-false, byte 0 is the first byte of a continuation of a
-previously-started AU.  (The byte at start_offset is &quot;byte 0&quot;.)</p>
-<p>If promise_separate_access_units_on_input is false, this boolean is
-ignored.</p>
-</td>
-        </tr><tr>
-            <td>8</td>
-            <td><code>known_end_access_unit</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>known_end_access_unit</p>
-<p>A client is never required to set this boolean to true.</p>
-<p>If promise_separate_access_units_on_input is true, for input data, this
-boolean must be false if the last byte of this packet is not the last
-byte of an AU, and this boolean <em>may</em> be true if the last byte of this
-packet is the last byte of an AU.  A client delivering one AU at a time
-that's interested in the lowest possible latency via the decoder should
-set this boolean to true when it can be set to true.</p>
-<p>If promise_separate_access_units_on_input is false, this boolean is
-ignored.</p>
-</td>
-        </tr></table>
-
-### UsageStateUnadjusted {#UsageStateUnadjusted}
-
-
-*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#10)*
-
-<p>A state of audio usages in which no policy actions are taken on any streams with the usage.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
-
 ### UsageStateDucked {#UsageStateDucked}
 
 
@@ -6268,9 +6257,65 @@ mute the volume of all streams with this usage.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     </table>
 
+### UsageStateUnadjusted {#UsageStateUnadjusted}
+
+
+*Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#10)*
+
+<p>A state of audio usages in which no policy actions are taken on any streams with the usage.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
 
 
 ## **UNIONS**
+
+### AacBitRate {#AacBitRate}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#547)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>constant</code></td>
+            <td>
+                <code><a class='link' href='#AacConstantBitRate'>AacConstantBitRate</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>variable</code></td>
+            <td>
+                <code><a class='link' href='#AacVariableBitRate'>AacVariableBitRate</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### AacTransport {#AacTransport}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#519)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>raw</code></td>
+            <td>
+                <code><a class='link' href='#AacTransportRaw'>AacTransportRaw</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>latm</code></td>
+            <td>
+                <code><a class='link' href='#AacTransportLatm'>AacTransportLatm</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>adts</code></td>
+            <td>
+                <code><a class='link' href='#AacTransportAdts'>AacTransportAdts</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### AudioCapturerConfiguration {#AudioCapturerConfiguration}
 *Defined in [fuchsia.media/audio_capturer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_capturer.fidl#22)*
@@ -6288,78 +6333,6 @@ mute the volume of all streams with this usage.</p>
             <td><code>input</code></td>
             <td>
                 <code><a class='link' href='#InputAudioCapturerConfiguration'>InputAudioCapturerConfiguration</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AudioConsumerError {#AudioConsumerError}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#135)*
-
-<p>Represents a <code>AudioConsumer</code> error condition.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>place_holder</code></td>
-            <td>
-                <code><a class='link' href='#Void'>Void</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Usage {#Usage}
-*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#76)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>render_usage</code></td>
-            <td>
-                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>capture_usage</code></td>
-            <td>
-                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Value {#Value}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#16)*
-
-<p>Value</p>
-<p>Generic &quot;value&quot; for use within generic &quot;Parameter&quot; struct.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>bool_value</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>uint64_value</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>int64_value</code></td>
-            <td>
-                <code>int64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>string_value</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>bytes_value</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
             </td>
             <td></td>
         </tr></table>
@@ -6383,16 +6356,16 @@ mute the volume of all streams with this usage.</p>
             <td></td>
         </tr></table>
 
-### AudioUncompressedFormat {#AudioUncompressedFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#201)*
+### AudioConsumerError {#AudioConsumerError}
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#135)*
 
-<p>AudioUncompressedFormat</p>
+<p>Represents a <code>AudioConsumer</code> error condition.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>pcm</code></td>
+            <td><code>place_holder</code></td>
             <td>
-                <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
+                <code><a class='link' href='#Void'>Void</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -6417,40 +6390,16 @@ mute the volume of all streams with this usage.</p>
             <td></td>
         </tr></table>
 
-### VideoCompressedFormat {#VideoCompressedFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#220)*
+### AudioUncompressedFormat {#AudioUncompressedFormat}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#201)*
 
-<p>VideoCompressedFormat</p>
-<p>Compressed video format details.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>temp_field_todo_remove</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### VideoFormat {#VideoFormat}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#339)*
-
-<p>VideoFormat</p>
-<p>Video (compress or uncompressed) format details.  In this context,
-&quot;uncompressed&quot; can include block-based image compression formats that still
-permit fairly fast random access to image data.</p>
+<p>AudioUncompressedFormat</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>compressed</code></td>
+            <td><code>pcm</code></td>
             <td>
-                <code><a class='link' href='#VideoCompressedFormat'>VideoCompressedFormat</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>uncompressed</code></td>
-            <td>
-                <code><a class='link' href='#VideoUncompressedFormat'>VideoUncompressedFormat</a></code>
+                <code><a class='link' href='#PcmFormat'>PcmFormat</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -6502,50 +6451,6 @@ permit fairly fast random access to image data.</p>
             <td></td>
         </tr></table>
 
-### AacTransport {#AacTransport}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#519)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>raw</code></td>
-            <td>
-                <code><a class='link' href='#AacTransportRaw'>AacTransportRaw</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>latm</code></td>
-            <td>
-                <code><a class='link' href='#AacTransportLatm'>AacTransportLatm</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>adts</code></td>
-            <td>
-                <code><a class='link' href='#AacTransportAdts'>AacTransportAdts</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### AacBitRate {#AacBitRate}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#547)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>constant</code></td>
-            <td>
-                <code><a class='link' href='#AacConstantBitRate'>AacConstantBitRate</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>variable</code></td>
-            <td>
-                <code><a class='link' href='#AacVariableBitRate'>AacVariableBitRate</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### EncoderSettings {#EncoderSettings}
 *Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#582)*
 
@@ -6569,24 +6474,6 @@ formats.</p>
             <td><code>h264</code></td>
             <td>
                 <code><a class='link' href='#H264EncoderSettings'>H264EncoderSettings</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StreamBufferData {#StreamBufferData}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#621)*
-
-<p>For the moment, a VMO per buffer is the only type of buffer.</p>
-<p>This is extremely likely to change significantly when adding gralloc stuff,
-but the idea with this union is to have a struct per logical way of storing
-the data.  Any multi-domain storage within a gralloc buffer will likely be
-only indirectly represented here.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code><a class='link' href='#StreamBufferDataVmo'>StreamBufferDataVmo</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -6623,6 +6510,43 @@ only indirectly represented here.</p>
             <td></td>
         </tr></table>
 
+### StreamBufferData {#StreamBufferData}
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#621)*
+
+<p>For the moment, a VMO per buffer is the only type of buffer.</p>
+<p>This is extremely likely to change significantly when adding gralloc stuff,
+but the idea with this union is to have a struct per logical way of storing
+the data.  Any multi-domain storage within a gralloc buffer will likely be
+only indirectly represented here.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code><a class='link' href='#StreamBufferDataVmo'>StreamBufferDataVmo</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Usage {#Usage}
+*Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#76)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>render_usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>capture_usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### UsageState {#UsageState}
 *Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#24)*
 
@@ -6645,6 +6569,83 @@ only indirectly represented here.</p>
             <td><code>muted</code></td>
             <td>
                 <code><a class='link' href='#UsageStateMuted'>UsageStateMuted</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Value {#Value}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#16)*
+
+<p>Value</p>
+<p>Generic &quot;value&quot; for use within generic &quot;Parameter&quot; struct.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>bool_value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>uint64_value</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>int64_value</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>string_value</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>bytes_value</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### VideoCompressedFormat {#VideoCompressedFormat}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#220)*
+
+<p>VideoCompressedFormat</p>
+<p>Compressed video format details.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>temp_field_todo_remove</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### VideoFormat {#VideoFormat}
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#339)*
+
+<p>VideoFormat</p>
+<p>Video (compress or uncompressed) format details.  In this context,
+&quot;uncompressed&quot; can include block-based image compression formats that still
+permit fairly fast random access to image data.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>compressed</code></td>
+            <td>
+                <code><a class='link' href='#VideoCompressedFormat'>VideoCompressedFormat</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>uncompressed</code></td>
+            <td>
+                <code><a class='link' href='#VideoUncompressedFormat'>VideoUncompressedFormat</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -6716,301 +6717,7 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MIN_PCM_CHANNEL_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#34">MIN_PCM_CHANNEL_COUNT</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Permitted ranges for AudioRenderer and AudioCapturer</p>
-</td>
-        </tr>
-    <tr id="MAX_PCM_CHANNEL_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#35">MAX_PCM_CHANNEL_COUNT</a></td>
-            <td>
-                    <code>8</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MIN_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#36">MIN_PCM_FRAMES_PER_SECOND</a></td>
-            <td>
-                    <code>1000</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_PCM_FRAMES_PER_SECOND">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#37">MAX_PCM_FRAMES_PER_SECOND</a></td>
-            <td>
-                    <code>192000</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="RENDER_USAGE_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#35">RENDER_USAGE_COUNT</a></td>
-            <td>
-                    <code>5</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-    <tr id="CAPTURE_USAGE_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#62">CAPTURE_USAGE_COUNT</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_TITLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#17">METADATA_LABEL_TITLE</a></td>
-            <td><code>fuchsia.media.title</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_ARTIST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#18">METADATA_LABEL_ARTIST</a></td>
-            <td><code>fuchsia.media.artist</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_ALBUM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#19">METADATA_LABEL_ALBUM</a></td>
-            <td><code>fuchsia.media.album</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_TRACK_NUMBER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#20">METADATA_LABEL_TRACK_NUMBER</a></td>
-            <td><code>fuchsia.media.track_number</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_PUBLISHER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#21">METADATA_LABEL_PUBLISHER</a></td>
-            <td><code>fuchsia.media.publisher</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_GENRE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#22">METADATA_LABEL_GENRE</a></td>
-            <td><code>fuchsia.media.genre</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_COMPOSER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#23">METADATA_LABEL_COMPOSER</a></td>
-            <td><code>fuchsia.media.composer</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_SUBTITLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#24">METADATA_LABEL_SUBTITLE</a></td>
-            <td><code>fuchsia.media.subtitle</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_RELEASE_DATE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#25">METADATA_LABEL_RELEASE_DATE</a></td>
-            <td><code>fuchsia.media.release_date</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_EPISODE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#26">METADATA_LABEL_EPISODE</a></td>
-            <td><code>fuchsia.media.episode</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_SEASON">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#27">METADATA_LABEL_SEASON</a></td>
-            <td><code>fuchsia.media.season</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_LABEL_STUDIO">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#28">METADATA_LABEL_STUDIO</a></td>
-            <td><code>fuchsia.media.studio</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="METADATA_SOURCE_TITLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#32">METADATA_SOURCE_TITLE</a></td>
-            <td><code>fuchsia.media.source_title</code></td>
-                    <td><code>String</code></td>
-            <td><p>The title of the source of the media, e.g. a player, streaming service, or
-website.</p>
-</td>
-        </tr>
-    <tr id="NO_TIMESTAMP">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#151">NO_TIMESTAMP</a></td>
-            <td>
-                    <code>9223372036854775807</code>
-                </td>
-                <td><code>int64</code></td>
-            <td><p>When used as a <code>StreamPacket.pts</code> value, indicates that the packet has no
-specific presentation timestamp. The effective presentation time of such a
-packet depends on the context in which the <code>StreamPacket</code> is used.</p>
-</td>
-        </tr>
-    <tr id="STREAM_PACKET_FLAG_KEY_FRAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#158">STREAM_PACKET_FLAG_KEY_FRAME</a></td>
-            <td>
-                    <code>1</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates that the packet can be understood without reference to other
-packets in the stream. This is typically used in compressed streams to
-identify packets that contain key frames.</p>
-</td>
-        </tr>
-    <tr id="STREAM_PACKET_FLAG_DROPPABLE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#164">STREAM_PACKET_FLAG_DROPPABLE</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates that all other packets in the stream can be understood without
-reference to this packet. This is typically used in compressed streams to
-identify packets containing frames that may be discarded without affecting
-other frames.</p>
-</td>
-        </tr>
-    <tr id="STREAM_PACKET_FLAG_DISCONTINUITY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#169">STREAM_PACKET_FLAG_DISCONTINUITY</a></td>
-            <td>
-                    <code>4</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Indicates a discontinuity in an otherwise continuous-in-time sequence of
-packets. The precise semantics of this flag depend on the context in which
-the <code>StreamPacket</code> is used.</p>
-</td>
-        </tr>
-    <tr id="MAX_KEY_ID_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#9">MAX_KEY_ID_SIZE</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_INIT_VECTOR_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#10">MAX_INIT_VECTOR_SIZE</a></td>
-            <td>
-                    <code>16</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_ENCRYPTION_SCHEME_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#11">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
-            <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="ENCRYPTION_SCHEME_UNENCRYPTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#349">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
-            <td><code>unencrypted</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="ENCRYPTION_SCHEME_CENC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#350">ENCRYPTION_SCHEME_CENC</a></td>
-            <td><code>cenc</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="ENCRYPTION_SCHEME_CBC1">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#351">ENCRYPTION_SCHEME_CBC1</a></td>
-            <td><code>cbc1</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="ENCRYPTION_SCHEME_CENS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#352">ENCRYPTION_SCHEME_CENS</a></td>
-            <td><code>cens</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="ENCRYPTION_SCHEME_CBCS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#353">ENCRYPTION_SCHEME_CBCS</a></td>
-            <td><code>cbcs</code></td>
-                    <td><code>String</code></td>
-            <td></td>
-        </tr>
-    <tr id="kMaxOobBytesSize">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#463">kMaxOobBytesSize</a></td>
-            <td>
-                    <code>8192</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
-    <tr id="kDefaultInputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#366">kDefaultInputPacketCountForClient</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Default values for input and output
-StreamBufferConstraints.default_settings.packet_count_for_server.</p>
-<p>These are defined as &quot;const&quot; in FIDL to avoid all server implementations
-needing to separately define their own values, and these should be
-reasonable as default values, but strictly speaking this is not intended to
-promise that this value won't change from build to build.  If a client cares
-about a specific number, the client should separately define what that
-number is and ensure that StreamBufferSettings.packet_count_for_client is
-at least large enough.</p>
-<p>In contrast to packet_count_for_client, the packet_count_for_server is much
-more stream-processor-specific, so this file has no numbers for that - each
-stream processor will set those as appropriate for the specific stream
-processor.</p>
-<p>These are not &quot;recommended&quot; values, only &quot;default&quot; values, in the sense that
-the stream processor doesn't really know what the correct setting for these
-values is for a given client, and if the default is not appropriate for a
-client, large problems could result such as deadlock.  See the comments on
-packet_count_for_client.</p>
-<p>Despite these defaults, every client should ideally care about the
-packet_count_for_client setting and should ensure that the setting is at
-least large enough to cover the number of packets the client might ever need
-to camp on for any non-transient duration concurrently.  The defaults are
-only intended to be plausible for some clients, not all clients.</p>
-<p>One for the client to be filling and one in transit.</p>
-</td>
-        </tr>
-    <tr id="kDefaultOutputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#368">kDefaultOutputPacketCountForClient</a></td>
-            <td>
-                    <code>2</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>One for the client to be rendering, and one in transit.</p>
-</td>
-        </tr>
-    <tr id="kDefaultInputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#375">kDefaultInputIsSingleBufferMode</a></td>
-            <td>
-                    <code>false</code>
-                </td>
-                <td><code>bool</code></td>
-            <td><p>For input, this is the default on a fairly arbitrary basis.</p>
-</td>
-        </tr>
-    <tr id="kDefaultOutputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#376">kDefaultOutputIsSingleBufferMode</a></td>
-            <td>
-                    <code>false</code>
-                </td>
-                <td><code>bool</code></td>
-            <td></td>
-        </tr>
-    <tr id="AUDIO_ENCODING_AAC">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="AUDIO_ENCODING_AAC">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#39">AUDIO_ENCODING_AAC</a></td>
             <td><code>fuchsia.media.aac</code></td>
                     <td><code>String</code></td>
@@ -7065,6 +6772,12 @@ only intended to be plausible for some clients, not all clients.</p>
                     <td><code>String</code></td>
             <td></td>
         </tr>
+    <tr id="AUDIO_ENCODING_OPUS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#52">AUDIO_ENCODING_OPUS</a></td>
+            <td><code>fuchsia.media.opus</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
     <tr id="AUDIO_ENCODING_PCMALAW">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#48">AUDIO_ENCODING_PCMALAW</a></td>
             <td><code>fuchsia.media.pcmalaw</code></td>
@@ -7089,11 +6802,233 @@ only intended to be plausible for some clients, not all clients.</p>
                     <td><code>String</code></td>
             <td></td>
         </tr>
-    <tr id="AUDIO_ENCODING_OPUS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#52">AUDIO_ENCODING_OPUS</a></td>
-            <td><code>fuchsia.media.opus</code></td>
+    <tr id="CAPTURE_USAGE_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#62">CAPTURE_USAGE_COUNT</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="ENCRYPTION_SCHEME_CBC1">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#351">ENCRYPTION_SCHEME_CBC1</a></td>
+            <td><code>cbc1</code></td>
                     <td><code>String</code></td>
             <td></td>
+        </tr>
+    <tr id="ENCRYPTION_SCHEME_CBCS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#353">ENCRYPTION_SCHEME_CBCS</a></td>
+            <td><code>cbcs</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="ENCRYPTION_SCHEME_CENC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#350">ENCRYPTION_SCHEME_CENC</a></td>
+            <td><code>cenc</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="ENCRYPTION_SCHEME_CENS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#352">ENCRYPTION_SCHEME_CENS</a></td>
+            <td><code>cens</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="ENCRYPTION_SCHEME_UNENCRYPTED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#349">ENCRYPTION_SCHEME_UNENCRYPTED</a></td>
+            <td><code>unencrypted</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_ENCRYPTION_SCHEME_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#11">MAX_ENCRYPTION_SCHEME_SIZE</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_INIT_VECTOR_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#10">MAX_INIT_VECTOR_SIZE</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_KEY_ID_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#9">MAX_KEY_ID_SIZE</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_PCM_CHANNEL_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#35">MAX_PCM_CHANNEL_COUNT</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_PCM_FRAMES_PER_SECOND">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#37">MAX_PCM_FRAMES_PER_SECOND</a></td>
+            <td>
+                    <code>192000</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_ALBUM">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#19">METADATA_LABEL_ALBUM</a></td>
+            <td><code>fuchsia.media.album</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_ARTIST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#18">METADATA_LABEL_ARTIST</a></td>
+            <td><code>fuchsia.media.artist</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_COMPOSER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#23">METADATA_LABEL_COMPOSER</a></td>
+            <td><code>fuchsia.media.composer</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_EPISODE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#26">METADATA_LABEL_EPISODE</a></td>
+            <td><code>fuchsia.media.episode</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_GENRE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#22">METADATA_LABEL_GENRE</a></td>
+            <td><code>fuchsia.media.genre</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_PUBLISHER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#21">METADATA_LABEL_PUBLISHER</a></td>
+            <td><code>fuchsia.media.publisher</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_RELEASE_DATE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#25">METADATA_LABEL_RELEASE_DATE</a></td>
+            <td><code>fuchsia.media.release_date</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_SEASON">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#27">METADATA_LABEL_SEASON</a></td>
+            <td><code>fuchsia.media.season</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_STUDIO">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#28">METADATA_LABEL_STUDIO</a></td>
+            <td><code>fuchsia.media.studio</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_SUBTITLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#24">METADATA_LABEL_SUBTITLE</a></td>
+            <td><code>fuchsia.media.subtitle</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_TITLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#17">METADATA_LABEL_TITLE</a></td>
+            <td><code>fuchsia.media.title</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_LABEL_TRACK_NUMBER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#20">METADATA_LABEL_TRACK_NUMBER</a></td>
+            <td><code>fuchsia.media.track_number</code></td>
+                    <td><code>String</code></td>
+            <td></td>
+        </tr>
+    <tr id="METADATA_SOURCE_TITLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/metadata.fidl#32">METADATA_SOURCE_TITLE</a></td>
+            <td><code>fuchsia.media.source_title</code></td>
+                    <td><code>String</code></td>
+            <td><p>The title of the source of the media, e.g. a player, streaming service, or
+website.</p>
+</td>
+        </tr>
+    <tr id="MIN_PCM_CHANNEL_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#34">MIN_PCM_CHANNEL_COUNT</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Permitted ranges for AudioRenderer and AudioCapturer</p>
+</td>
+        </tr>
+    <tr id="MIN_PCM_FRAMES_PER_SECOND">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#36">MIN_PCM_FRAMES_PER_SECOND</a></td>
+            <td>
+                    <code>1000</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="NO_TIMESTAMP">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#151">NO_TIMESTAMP</a></td>
+            <td>
+                    <code>9223372036854775807</code>
+                </td>
+                <td><code>int64</code></td>
+            <td><p>When used as a <code>StreamPacket.pts</code> value, indicates that the packet has no
+specific presentation timestamp. The effective presentation time of such a
+packet depends on the context in which the <code>StreamPacket</code> is used.</p>
+</td>
+        </tr>
+    <tr id="RENDER_USAGE_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#35">RENDER_USAGE_COUNT</a></td>
+            <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="STREAM_PACKET_FLAG_DISCONTINUITY">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#169">STREAM_PACKET_FLAG_DISCONTINUITY</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Indicates a discontinuity in an otherwise continuous-in-time sequence of
+packets. The precise semantics of this flag depend on the context in which
+the <code>StreamPacket</code> is used.</p>
+</td>
+        </tr>
+    <tr id="STREAM_PACKET_FLAG_DROPPABLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#164">STREAM_PACKET_FLAG_DROPPABLE</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Indicates that all other packets in the stream can be understood without
+reference to this packet. This is typically used in compressed streams to
+identify packets containing frames that may be discarded without affecting
+other frames.</p>
+</td>
+        </tr>
+    <tr id="STREAM_PACKET_FLAG_KEY_FRAME">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream.fidl#158">STREAM_PACKET_FLAG_KEY_FRAME</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Indicates that the packet can be understood without reference to other
+packets in the stream. This is typically used in compressed streams to
+identify packets that contain key frames.</p>
+</td>
         </tr>
     <tr id="VIDEO_ENCODING_H263">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#55">VIDEO_ENCODING_H263</a></td>
@@ -7144,6 +7079,72 @@ only intended to be plausible for some clients, not all clients.</p>
                     <td><code>String</code></td>
             <td></td>
         </tr>
+    <tr id="kDefaultInputIsSingleBufferMode">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#375">kDefaultInputIsSingleBufferMode</a></td>
+            <td>
+                    <code>false</code>
+                </td>
+                <td><code>bool</code></td>
+            <td><p>For input, this is the default on a fairly arbitrary basis.</p>
+</td>
+        </tr>
+    <tr id="kDefaultInputPacketCountForClient">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#366">kDefaultInputPacketCountForClient</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Default values for input and output
+StreamBufferConstraints.default_settings.packet_count_for_server.</p>
+<p>These are defined as &quot;const&quot; in FIDL to avoid all server implementations
+needing to separately define their own values, and these should be
+reasonable as default values, but strictly speaking this is not intended to
+promise that this value won't change from build to build.  If a client cares
+about a specific number, the client should separately define what that
+number is and ensure that StreamBufferSettings.packet_count_for_client is
+at least large enough.</p>
+<p>In contrast to packet_count_for_client, the packet_count_for_server is much
+more stream-processor-specific, so this file has no numbers for that - each
+stream processor will set those as appropriate for the specific stream
+processor.</p>
+<p>These are not &quot;recommended&quot; values, only &quot;default&quot; values, in the sense that
+the stream processor doesn't really know what the correct setting for these
+values is for a given client, and if the default is not appropriate for a
+client, large problems could result such as deadlock.  See the comments on
+packet_count_for_client.</p>
+<p>Despite these defaults, every client should ideally care about the
+packet_count_for_client setting and should ensure that the setting is at
+least large enough to cover the number of packets the client might ever need
+to camp on for any non-transient duration concurrently.  The defaults are
+only intended to be plausible for some clients, not all clients.</p>
+<p>One for the client to be filling and one in transit.</p>
+</td>
+        </tr>
+    <tr id="kDefaultOutputIsSingleBufferMode">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#376">kDefaultOutputIsSingleBufferMode</a></td>
+            <td>
+                    <code>false</code>
+                </td>
+                <td><code>bool</code></td>
+            <td></td>
+        </tr>
+    <tr id="kDefaultOutputPacketCountForClient">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#368">kDefaultOutputPacketCountForClient</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>One for the client to be rendering, and one in transit.</p>
+</td>
+        </tr>
+    <tr id="kMaxOobBytesSize">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#463">kMaxOobBytesSize</a></td>
+            <td>
+                    <code>8192</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
     
 </table>
 
@@ -7152,26 +7153,26 @@ only intended to be plausible for some clients, not all clients.</p>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EncryptionScheme">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CompressionType">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#77">CompressionType</a></td>
+            <td>
+                <code>string</code></td>
+            <td><p>An identifier for compression types.</p>
+</td>
+        </tr><tr id="EncryptionScheme">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#348">EncryptionScheme</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#MAX_ENCRYPTION_SCHEME_SIZE'>MAX_ENCRYPTION_SCHEME_SIZE</a></code>]</td>
-            <td></td>
-        </tr><tr id="KeyId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#355">KeyId</a></td>
-            <td>
-                <code>vector</code>[<code><a class='link' href='#MAX_KEY_ID_SIZE'>MAX_KEY_ID_SIZE</a></code>]</td>
             <td></td>
         </tr><tr id="InitVector">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#356">InitVector</a></td>
             <td>
                 <code>vector</code>[<code><a class='link' href='#MAX_INIT_VECTOR_SIZE'>MAX_INIT_VECTOR_SIZE</a></code>]</td>
             <td></td>
-        </tr><tr id="CompressionType">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#77">CompressionType</a></td>
+        </tr><tr id="KeyId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#355">KeyId</a></td>
             <td>
-                <code>string</code></td>
-            <td><p>An identifier for compression types.</p>
-</td>
+                <code>vector</code>[<code><a class='link' href='#MAX_KEY_ID_SIZE'>MAX_KEY_ID_SIZE</a></code>]</td>
+            <td></td>
         </tr></table>
 

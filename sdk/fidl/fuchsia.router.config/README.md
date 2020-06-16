@@ -10,26 +10,16 @@
 
 <p>RouterAdmin provides APIs for administering the router.</p>
 
-### CreateWan {#CreateWan}
+### AddDnsEntry {#AddDnsEntry}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>name</code></td>
+            <td><code>entry</code></td>
             <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>vlan</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>ports</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
+                <code><a class='link' href='#DnsForwarderEntry'>DnsForwarderEntry</a></code>
             </td>
         </tr></table>
 
@@ -38,7 +28,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>entry_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a>?</code>
             </td>
@@ -88,14 +78,274 @@
             </td>
         </tr></table>
 
-### RemoveWan {#RemoveWan}
+### CreateWan {#CreateWan}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>wan_id</code></td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>vlan</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr><tr>
+            <td><code>ports</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### CreateWlanNetwork {#CreateWlanNetwork}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>network</code></td>
+            <td>
+                <code><a class='link' href='#WlanNetwork'>WlanNetwork</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>iface</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteDhcpReservation {#DeleteDhcpReservation}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reservation_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteDmzHost {#DeleteDmzHost}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteDnsEntry {#DeleteDnsEntry}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>entry_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteFilter {#DeleteFilter}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteIpv6PinHole {#DeleteIpv6PinHole}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeletePortForward {#DeletePortForward}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeletePortTrigger {#DeletePortTrigger}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteRoute {#DeleteRoute}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>route_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### DeleteWlanNetwork {#DeleteWlanNetwork}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>network_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
@@ -136,7 +386,7 @@
             </td>
         </tr></table>
 
-### SetWanProperties {#SetWanProperties}
+### RemoveWan {#RemoveWan}
 
 
 #### Request
@@ -146,40 +396,6 @@
             <td><code>wan_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#WanProperties'>WanProperties</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetLanProperties {#SetLanProperties}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr><tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#LanProperties'>LanProperties</a></code>
             </td>
         </tr></table>
 
@@ -209,35 +425,6 @@
             <td><code>pool</code></td>
             <td>
                 <code><a class='link' href='#AddressPool'>AddressPool</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetDhcpServerOptions {#SetDhcpServerOptions}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr><tr>
-            <td><code>options</code></td>
-            <td>
-                <code><a class='link' href='#DhcpServerOptions'>DhcpServerOptions</a></code>
             </td>
         </tr></table>
 
@@ -286,469 +473,21 @@
             </td>
         </tr></table>
 
-### DeleteDhcpReservation {#DeleteDhcpReservation}
+### SetDhcpServerOptions {#SetDhcpServerOptions}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>reservation_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetSystemConfig {#SetSystemConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#SystemConfig'>SystemConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetDnsResolver {#SetDnsResolver}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#DnsResolverConfig'>DnsResolverConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetDnsForwarder {#SetDnsForwarder}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#DnsForwarderConfig'>DnsForwarderConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### AddDnsEntry {#AddDnsEntry}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entry</code></td>
-            <td>
-                <code><a class='link' href='#DnsForwarderEntry'>DnsForwarderEntry</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entry_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### DeleteDnsEntry {#DeleteDnsEntry}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>entry_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetRoute {#SetRoute}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>route</code></td>
-            <td>
-                <code><a class='link' href='#Route'>Route</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### DeleteRoute {#DeleteRoute}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>route_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### UpdateRouteMetric {#UpdateRouteMetric}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>route_id</code></td>
+            <td><code>lan_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
         </tr><tr>
-            <td><code>metric</code></td>
+            <td><code>options</code></td>
             <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetSecurityFeatures {#SetSecurityFeatures}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>features</code></td>
-            <td>
-                <code><a class='link' href='#SecurityFeatures'>SecurityFeatures</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetPortForward {#SetPortForward}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#PortForwardingRule'>PortForwardingRule</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### DeletePortForward {#DeletePortForward}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetPortTrigger {#SetPortTrigger}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#PortTriggerRule'>PortTriggerRule</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### DeletePortTrigger {#DeletePortTrigger}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetFilter {#SetFilter}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#FilterRule'>FilterRule</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### DeleteFilter {#DeleteFilter}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### SetIpv6PinHole {#SetIpv6PinHole}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### DeleteIpv6PinHole {#DeleteIpv6PinHole}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
+                <code><a class='link' href='#DhcpServerOptions'>DhcpServerOptions</a></code>
             </td>
         </tr></table>
 
@@ -792,7 +531,398 @@
             </td>
         </tr></table>
 
-### DeleteDmzHost {#DeleteDmzHost}
+### SetDnsForwarder {#SetDnsForwarder}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#DnsForwarderConfig'>DnsForwarderConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetDnsResolver {#SetDnsResolver}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#DnsResolverConfig'>DnsResolverConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetFilter {#SetFilter}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#FilterRule'>FilterRule</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetIpv6PinHole {#SetIpv6PinHole}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetLanProperties {#SetLanProperties}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#LanProperties'>LanProperties</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetPortForward {#SetPortForward}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#PortForwardingRule'>PortForwardingRule</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetPortTrigger {#SetPortTrigger}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#PortTriggerRule'>PortTriggerRule</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetRoute {#SetRoute}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>route</code></td>
+            <td>
+                <code><a class='link' href='#Route'>Route</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetSecurityFeatures {#SetSecurityFeatures}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>features</code></td>
+            <td>
+                <code><a class='link' href='#SecurityFeatures'>SecurityFeatures</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetSystemConfig {#SetSystemConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#SystemConfig'>SystemConfig</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### SetWanProperties {#SetWanProperties}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>wan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#WanProperties'>WanProperties</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### UpdateRouteMetric {#UpdateRouteMetric}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>route_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr><tr>
+            <td><code>metric</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+## RouterState {#RouterState}
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#91)*
+
+<p>RouterState provide APIs for querying the router state.</p>
+
+### GetDevice {#GetDevice}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='#Device'>Device</a></code>
+            </td>
+        </tr></table>
+
+### GetDhcpConfig {#GetDhcpConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dhcp_config</code></td>
+            <td>
+                <code><a class='link' href='#DhcpServerConfig'>DhcpServerConfig</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetDmzHost {#GetDmzHost}
 
 
 #### Request
@@ -810,33 +940,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>error</code></td>
+            <td><code>rule</code></td>
             <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### CreateWlanNetwork {#CreateWlanNetwork}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>network</code></td>
-            <td>
-                <code><a class='link' href='#WlanNetwork'>WlanNetwork</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>iface</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
+                <code><a class='link' href='#DmzHost'>DmzHost</a>?</code>
             </td>
         </tr><tr>
             <td><code>error</code></td>
@@ -845,14 +951,52 @@
             </td>
         </tr></table>
 
-### DeleteWlanNetwork {#DeleteWlanNetwork}
+### GetDnsForwarder {#GetDnsForwarder}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dns_forwarder</code></td>
+            <td>
+                <code><a class='link' href='#DnsForwarder'>DnsForwarder</a></code>
+            </td>
+        </tr></table>
+
+### GetDnsResolver {#GetDnsResolver}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dns_resolver</code></td>
+            <td>
+                <code><a class='link' href='#DnsResolverConfig'>DnsResolverConfig</a></code>
+            </td>
+        </tr></table>
+
+### GetFilter {#GetFilter}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>network_id</code></td>
+            <td><code>rule_id</code></td>
             <td>
                 <code><a class='link' href='#Id'>Id</a></code>
             </td>
@@ -863,28 +1007,46 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#FilterRule'>FilterRule</a>?</code>
+            </td>
+        </tr><tr>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a>?</code>
             </td>
         </tr></table>
 
-## RouterSystem {#RouterSystem}
-*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#82)*
+### GetFilters {#GetFilters}
 
-<p>RouterSystem provides APIs for managing features that are considered crytical for the system.
-For example, setting filter rules that come into effect on startup.</p>
 
-### SetAcl {#SetAcl}
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_filter_rules</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#FilterRule'>FilterRule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetIpv6PinHole {#GetIpv6PinHole}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>rule</code></td>
+            <td><code>rule_id</code></td>
             <td>
-                <code><a class='link' href='#SystemAcl'>SystemAcl</a></code>
+                <code><a class='link' href='#Id'>Id</a></code>
             </td>
         </tr></table>
 
@@ -893,9 +1055,9 @@ For example, setting filter rules that come into effect on startup.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>acl_id</code></td>
+            <td><code>rule</code></td>
             <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
+                <code><a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a>?</code>
             </td>
         </tr><tr>
             <td><code>error</code></td>
@@ -903,6 +1065,526 @@ For example, setting filter rules that come into effect on startup.</p>
                 <code><a class='link' href='#Error'>Error</a>?</code>
             </td>
         </tr></table>
+
+### GetIpv6PinHoles {#GetIpv6PinHoles}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pinhole_rules</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetLan {#GetLan}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lan_lif</code></td>
+            <td>
+                <code><a class='link' href='#Lif'>Lif</a></code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetLanPorts {#GetLanPorts}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetLanProperties {#GetLanProperties}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#LanProperties'>LanProperties</a></code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetLans {#GetLans}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>lans</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Lif'>Lif</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetPort {#GetPort}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port</code></td>
+            <td>
+                <code><a class='link' href='#Port'>Port</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetPortForward {#GetPortForward}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#PortForwardingRule'>PortForwardingRule</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetPortForwards {#GetPortForwards}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_forward_rules</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PortForwardingRule'>PortForwardingRule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetPortTrigger {#GetPortTrigger}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>rule</code></td>
+            <td>
+                <code><a class='link' href='#PortTriggerRule'>PortTriggerRule</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetPortTriggers {#GetPortTriggers}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_trigger_rules</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PortTriggerRule'>PortTriggerRule</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetPorts {#GetPorts}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetRadios {#GetRadios}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>radios</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Radio'>Radio</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetRoute {#GetRoute}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>route_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>route</code></td>
+            <td>
+                <code><a class='link' href='#Route'>Route</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetRoutes {#GetRoutes}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>routes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Route'>Route</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetSecurityFeatures {#GetSecurityFeatures}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>features</code></td>
+            <td>
+                <code><a class='link' href='#SecurityFeatures'>SecurityFeatures</a></code>
+            </td>
+        </tr></table>
+
+### GetSystemConfig {#GetSystemConfig}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#SystemConfig'>SystemConfig</a></code>
+            </td>
+        </tr></table>
+
+### GetWan {#GetWan}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>wan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>wan_lif</code></td>
+            <td>
+                <code><a class='link' href='#Lif'>Lif</a></code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetWanPorts {#GetWanPorts}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>wan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>port_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetWanProperties {#GetWanProperties}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>wan_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#WanProperties'>WanProperties</a></code>
+            </td>
+        </tr><tr>
+            <td><code>error</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a>?</code>
+            </td>
+        </tr></table>
+
+### GetWans {#GetWans}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>wans</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Lif'>Lif</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### GetWlanNetworks {#GetWlanNetworks}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>networks</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#WlanNetwork'>WlanNetwork</a>&gt;</code>
+            </td>
+        </tr></table>
+
+### OnChange {#OnChange}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>events</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;</code>
+            </td>
+        </tr></table>
+
+## RouterSystem {#RouterSystem}
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#82)*
+
+<p>RouterSystem provides APIs for managing features that are considered crytical for the system.
+For example, setting filter rules that come into effect on startup.</p>
 
 ### DeleteAcl {#DeleteAcl}
 
@@ -976,899 +1658,38 @@ For example, setting filter rules that come into effect on startup.</p>
             </td>
         </tr></table>
 
-## RouterState {#RouterState}
-*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#91)*
-
-<p>RouterState provide APIs for querying the router state.</p>
-
-### GetWan {#GetWan}
+### SetAcl {#SetAcl}
 
 
 #### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>wan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>wan_lif</code></td>
-            <td>
-                <code><a class='link' href='#Lif'>Lif</a></code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetWans {#GetWans}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>wans</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Lif'>Lif</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetWanPorts {#GetWanPorts}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>wan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port_ids</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetLan {#GetLan}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_lif</code></td>
-            <td>
-                <code><a class='link' href='#Lif'>Lif</a></code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetLans {#GetLans}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lans</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Lif'>Lif</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetLanPorts {#GetLanPorts}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port_ids</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetPort {#GetPort}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port</code></td>
-            <td>
-                <code><a class='link' href='#Port'>Port</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetPorts {#GetPorts}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>ports</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Port'>Port</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetWlanNetworks {#GetWlanNetworks}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>networks</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#WlanNetwork'>WlanNetwork</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetWanProperties {#GetWanProperties}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>wan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#WanProperties'>WanProperties</a></code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetLanProperties {#GetLanProperties}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#LanProperties'>LanProperties</a></code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetDhcpConfig {#GetDhcpConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>lan_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dhcp_config</code></td>
-            <td>
-                <code><a class='link' href='#DhcpServerConfig'>DhcpServerConfig</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetDnsResolver {#GetDnsResolver}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dns_resolver</code></td>
-            <td>
-                <code><a class='link' href='#DnsResolverConfig'>DnsResolverConfig</a></code>
-            </td>
-        </tr></table>
-
-### GetDnsForwarder {#GetDnsForwarder}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>dns_forwarder</code></td>
-            <td>
-                <code><a class='link' href='#DnsForwarder'>DnsForwarder</a></code>
-            </td>
-        </tr></table>
-
-### GetRoutes {#GetRoutes}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>routes</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Route'>Route</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetRoute {#GetRoute}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>route_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>route</code></td>
-            <td>
-                <code><a class='link' href='#Route'>Route</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetSecurityFeatures {#GetSecurityFeatures}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>features</code></td>
-            <td>
-                <code><a class='link' href='#SecurityFeatures'>SecurityFeatures</a></code>
-            </td>
-        </tr></table>
-
-### GetPortForward {#GetPortForward}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>rule</code></td>
             <td>
-                <code><a class='link' href='#PortForwardingRule'>PortForwardingRule</a>?</code>
+                <code><a class='link' href='#SystemAcl'>SystemAcl</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>acl_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
             </td>
         </tr><tr>
             <td><code>error</code></td>
             <td>
                 <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetPortTrigger {#GetPortTrigger}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#PortTriggerRule'>PortTriggerRule</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetFilter {#GetFilter}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#FilterRule'>FilterRule</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetIpv6PinHole {#GetIpv6PinHole}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetDmzHost {#GetDmzHost}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>rule</code></td>
-            <td>
-                <code><a class='link' href='#DmzHost'>DmzHost</a>?</code>
-            </td>
-        </tr><tr>
-            <td><code>error</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a>?</code>
-            </td>
-        </tr></table>
-
-### GetPortForwards {#GetPortForwards}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port_forward_rules</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#PortForwardingRule'>PortForwardingRule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetPortTriggers {#GetPortTriggers}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port_trigger_rules</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#PortTriggerRule'>PortTriggerRule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetFilters {#GetFilters}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>port_filter_rules</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#FilterRule'>FilterRule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetIpv6PinHoles {#GetIpv6PinHoles}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>pinhole_rules</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetDevice {#GetDevice}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device</code></td>
-            <td>
-                <code><a class='link' href='#Device'>Device</a></code>
-            </td>
-        </tr></table>
-
-### GetSystemConfig {#GetSystemConfig}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#SystemConfig'>SystemConfig</a></code>
-            </td>
-        </tr></table>
-
-### GetRadios {#GetRadios}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>radios</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Radio'>Radio</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### OnChange {#OnChange}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>events</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Event'>Event</a>&gt;</code>
             </td>
         </tr></table>
 
 
 
 ## **STRUCTS**
-
-### Id {#Id}
-*Defined in [fuchsia.router.config/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/common.fidl#9)*
-
-<p>Represents a unique identifier for each element at specific version.
-eg. LIF, rules, reservations, clients, etc.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>uuid</code></td>
-            <td>
-                <code>uint8[16]</code>
-            </td>
-            <td><p>Time-independent unique identifier of the element.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>version</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>Represents a specific config at a point in time in the global config
-database. Incremented monotonically at each change.
-For any new change requested by the client, this must match the latest
-value in the database, otherwise the change will be rejected.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DnsSearch {#DnsSearch}
-*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#9)*
-
-<p>DnsSearch is the device DNS search configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>servers</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;</code>
-            </td>
-            <td><p>List of DNS servers to consult.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>domain_name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>Domain to add to non fully qualified domain names.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DnsResolverConfig {#DnsResolverConfig}
-*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#28)*
-
-<p>DnsResolverConfig is the device DNS Resolver configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>search</code></td>
-            <td>
-                <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
-            </td>
-            <td><p>DNS search configuration.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>policy</code></td>
-            <td>
-                <code><a class='link' href='#DnsPolicy'>DnsPolicy</a></code>
-            </td>
-            <td><p>DNS configuration merge policy.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DnsForwarderConfig {#DnsForwarderConfig}
-*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#37)*
-
-<p>DNSForwarderConfig is the device DNS Forwarder configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>search</code></td>
-            <td>
-                <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
-            </td>
-            <td><p>Upstream DNS server.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DnsForwarderEntry {#DnsForwarderEntry}
-*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#44)*
-
-<p>DNSForwarder entry is a name - address mapping.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>names</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DnsForwarder {#DnsForwarder}
-*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#51)*
-
-<p>DNSForwarder the device DNS Forwarder configuration.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>config</code></td>
-            <td>
-                <code><a class='link' href='#DnsForwarderConfig'>DnsForwarderConfig</a></code>
-            </td>
-            <td><p>Forwarder configuration.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>resolver</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#DnsForwarderEntry'>DnsForwarderEntry</a>&gt;</code>
-            </td>
-            <td><p>Local Names.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>interfaces</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;</code>
-            </td>
-            <td><p>Interfaces where the DNS forwarder is enabled.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### AddressPool {#AddressPool}
 *Defined in [fuchsia.router.config/lan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/lan.fidl#20)*
@@ -1895,6 +1716,30 @@ value in the database, otherwise the change will be rejected.</p>
             <td><code>to</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Channel {#Channel}
+*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ch</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ChannelNumber'>ChannelNumber</a>&gt;[2]</code>
+            </td>
+            <td><p>[0] is primary channel, [1] (if provided) is secondary for HT/VHT.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>width</code></td>
+            <td>
+                <code><a class='link' href='#ChannelWidth'>ChannelWidth</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1969,61 +1814,10 @@ value in the database, otherwise the change will be rejected.</p>
         </tr>
 </table>
 
-### Route {#Route}
-*Defined in [fuchsia.router.config/route.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/route.fidl#15)*
+### DmzHost {#DmzHost}
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#110)*
 
-<p>Route hold a routeing table entry.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>subnet</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>metric</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>gateway</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>if_id</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Port {#Port}
-*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#69)*
-
+<p>DmzHost is a LAN host that receives all incoming tcp/udp packets that do not match any other rule.</p>
 
 
 <table>
@@ -2035,39 +1829,195 @@ value in the database, otherwise the change will be rejected.</p>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>id</code></td>
+            <td><code>enabled</code></td>
             <td>
-                <code>uint32</code>
+                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>path</code></td>
+            <td><code>wan_addr</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>lan_addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr>
 </table>
 
-### PortRange {#PortRange}
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#28)*
+### DnsForwarder {#DnsForwarder}
+*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#51)*
+
+<p>DNSForwarder the device DNS Forwarder configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#DnsForwarderConfig'>DnsForwarderConfig</a></code>
+            </td>
+            <td><p>Forwarder configuration.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>resolver</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DnsForwarderEntry'>DnsForwarderEntry</a>&gt;</code>
+            </td>
+            <td><p>Local Names.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>interfaces</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Id'>Id</a>&gt;</code>
+            </td>
+            <td><p>Interfaces where the DNS forwarder is enabled.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DnsForwarderConfig {#DnsForwarderConfig}
+*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#37)*
+
+<p>DNSForwarderConfig is the device DNS Forwarder configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>search</code></td>
+            <td>
+                <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
+            </td>
+            <td><p>Upstream DNS server.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DnsForwarderEntry {#DnsForwarderEntry}
+*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#44)*
+
+<p>DNSForwarder entry is a name - address mapping.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>names</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DnsResolverConfig {#DnsResolverConfig}
+*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#28)*
+
+<p>DnsResolverConfig is the device DNS Resolver configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>search</code></td>
+            <td>
+                <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
+            </td>
+            <td><p>DNS search configuration.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>policy</code></td>
+            <td>
+                <code><a class='link' href='#DnsPolicy'>DnsPolicy</a></code>
+            </td>
+            <td><p>DNS configuration merge policy.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DnsSearch {#DnsSearch}
+*Defined in [fuchsia.router.config/dns.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/dns.fidl#9)*
+
+<p>DnsSearch is the device DNS search configuration.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>servers</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>&gt;</code>
+            </td>
+            <td><p>List of DNS servers to consult.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>domain_name</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>Domain to add to non fully qualified domain names.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Error {#Error}
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#15)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>from</code></td>
+            <td><code>code</code></td>
             <td>
-                <code><a class='link' href='#port_number'>port_number</a></code>
+                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
-            <td><code>to</code></td>
+            <td><code>description</code></td>
             <td>
-                <code><a class='link' href='#port_number'>port_number</a></code>
+                <code>string?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2101,6 +2051,120 @@ selectively block traffic from LAN devices to services on the WAN side.</p>
             <td><code>selector</code></td>
             <td>
                 <code><a class='link' href='#FlowSelector'>FlowSelector</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Id {#Id}
+*Defined in [fuchsia.router.config/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/common.fidl#9)*
+
+<p>Represents a unique identifier for each element at specific version.
+eg. LIF, rules, reservations, clients, etc.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>uuid</code></td>
+            <td>
+                <code>uint8[16]</code>
+            </td>
+            <td><p>Time-independent unique identifier of the element.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>version</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Represents a specific config at a point in time in the global config
+database. Incremented monotonically at each change.
+For any new change requested by the client, this must match the latest
+value in the database, otherwise the change will be rejected.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Ipv6PinHoleRule {#Ipv6PinHoleRule}
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#100)*
+
+<p>IPv6 firewall pinholes create a hole in the IPv6 firewall.
+It will allow traffic from source_address, destined to the indicated ports to pass
+from WAN to LAN.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>nickname</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>source_address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>ports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#Protocol'>Protocol</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Port {#Port}
+*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#69)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2175,6 +2239,29 @@ the incoming ports, to the target address and port. Target address must be on on
         </tr>
 </table>
 
+### PortRange {#PortRange}
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>from</code></td>
+            <td>
+                <code><a class='link' href='#port_number'>port_number</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>to</code></td>
+            <td>
+                <code><a class='link' href='#port_number'>port_number</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### PortTriggerRule {#PortTriggerRule}
 *Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#88)*
 
@@ -2232,145 +2319,6 @@ port on the target device.</p>
         </tr>
 </table>
 
-### Ipv6PinHoleRule {#Ipv6PinHoleRule}
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#100)*
-
-<p>IPv6 firewall pinholes create a hole in the IPv6 firewall.
-It will allow traffic from source_address, destined to the indicated ports to pass
-from WAN to LAN.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>nickname</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>source_address</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv6Address'>Ipv6Address</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>ports</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#Protocol'>Protocol</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DmzHost {#DmzHost}
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#110)*
-
-<p>DmzHost is a LAN host that receives all incoming tcp/udp packets that do not match any other rule.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>wan_addr</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>lan_addr</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Error {#Error}
-*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#15)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>code</code></td>
-            <td>
-                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>description</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Channel {#Channel}
-*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#25)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ch</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ChannelNumber'>ChannelNumber</a>&gt;[2]</code>
-            </td>
-            <td><p>[0] is primary channel, [1] (if provided) is secondary for HT/VHT.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>width</code></td>
-            <td>
-                <code><a class='link' href='#ChannelWidth'>ChannelWidth</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Radio {#Radio}
 *Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#31)*
 
@@ -2395,6 +2343,81 @@ from WAN to LAN.</p>
             <td><code>channel</code></td>
             <td>
                 <code><a class='link' href='#Channel'>Channel</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Regulatory {#Regulatory}
+*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#47)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>county_code</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Route {#Route}
+*Defined in [fuchsia.router.config/route.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/route.fidl#15)*
+
+<p>Route hold a routeing table entry.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>subnet</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>metric</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>gateway</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>if_id</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2445,32 +2468,84 @@ from WAN to LAN.</p>
         </tr>
 </table>
 
-### Regulatory {#Regulatory}
-*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#47)*
+
+
+## **ENUMS**
+
+### AclAction {#AclAction}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#117)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>PERMIT</code></td>
+            <td><code>1</code></td>
+            <td><p>Allows traffic to pass.</p>
+</td>
         </tr><tr>
-            <td><code>county_code</code></td>
-            <td>
-                <code>string</code>
-            </td>
+            <td><code>DENY</code></td>
+            <td><code>2</code></td>
+            <td><p>Blocks traffic, dropping the packets.</p>
+</td>
+        </tr><tr>
+            <td><code>REDIRECT</code></td>
+            <td><code>3</code></td>
+            <td><p>Redirects packets to the destination port.</p>
+</td>
+        </tr></table>
+
+### AclType {#AclType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#126)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INGRESS</code></td>
+            <td><code>1</code></td>
+            <td><p>Ingress ACL is applied on the ingress port, before packet enters the forwarding path.</p>
+</td>
+        </tr><tr>
+            <td><code>EGRESS</code></td>
+            <td><code>2</code></td>
+            <td><p>Egress ACL is applied on the egress port, after packet has passed the forwarding path.</p>
+</td>
+        </tr></table>
+
+### ChannelWidth {#ChannelWidth}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>AUTO</code></td>
+            <td><code>0</code></td>
             <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-
-
-## **ENUMS**
+        </tr><tr>
+            <td><code>WIDTH_20_MHZ</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WIDTH_40_MHZ</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WIDTH_80_MHZ</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>WIDTH_160_MHZ</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
 
 ### DnsPolicy {#DnsPolicy}
 Type: <code>uint32</code>
@@ -2500,6 +2575,54 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td><p>Will merge with existing configuration.</p>
 </td>
+        </tr></table>
+
+### ErrorCode {#ErrorCode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INTERNAL</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NOT_FOUND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NOT_SUPPORTED</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INVALID_ARGS</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ALREADY_EXISTS</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr></table>
+
+### FilterAction {#FilterAction}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DROP</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ALLOW</code></td>
+            <td><code>1</code></td>
+            <td></td>
         </tr></table>
 
 ### LifType {#LifType}
@@ -2555,96 +2678,21 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### FilterAction {#FilterAction}
+### WanAddressMethod {#WanAddressMethod}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#39)*
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#16)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>DROP</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ALLOW</code></td>
+            <td><code>AUTOMATIC</code></td>
             <td><code>1</code></td>
             <td></td>
-        </tr></table>
-
-### AclAction {#AclAction}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#117)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>PERMIT</code></td>
-            <td><code>1</code></td>
-            <td><p>Allows traffic to pass.</p>
-</td>
         </tr><tr>
-            <td><code>DENY</code></td>
+            <td><code>MANUAL</code></td>
             <td><code>2</code></td>
-            <td><p>Blocks traffic, dropping the packets.</p>
-</td>
-        </tr><tr>
-            <td><code>REDIRECT</code></td>
-            <td><code>3</code></td>
-            <td><p>Redirects packets to the destination port.</p>
-</td>
-        </tr></table>
-
-### AclType {#AclType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#126)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INGRESS</code></td>
-            <td><code>1</code></td>
-            <td><p>Ingress ACL is applied on the ingress port, before packet enters the forwarding path.</p>
-</td>
-        </tr><tr>
-            <td><code>EGRESS</code></td>
-            <td><code>2</code></td>
-            <td><p>Egress ACL is applied on the egress port, after packet has passed the forwarding path.</p>
-</td>
-        </tr></table>
-
-### ErrorCode {#ErrorCode}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.router.config/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/services.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>INTERNAL</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NOT_FOUND</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NOT_SUPPORTED</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INVALID_ARGS</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ALREADY_EXISTS</code></td>
-            <td><code>5</code></td>
             <td></td>
         </tr></table>
 
@@ -2674,24 +2722,6 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### WanAddressMethod {#WanAddressMethod}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#16)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>AUTOMATIC</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>MANUAL</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
-
 ### WanIpV6ConnectionMode {#WanIpV6ConnectionMode}
 Type: <code>uint32</code>
 
@@ -2714,144 +2744,39 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### ChannelWidth {#ChannelWidth}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#7)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>AUTO</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>WIDTH_20_MHZ</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>WIDTH_40_MHZ</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>WIDTH_80_MHZ</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>WIDTH_160_MHZ</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr></table>
-
 
 
 ## **TABLES**
 
-### LanProperties {#LanProperties}
+### CidrAddress {#CidrAddress}
 
 
-*Defined in [fuchsia.router.config/lan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/lan.fidl#10)*
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#31)*
 
-<p>LanProperties holds the configuration associated with a LAN interface.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>address_v4</code></td>
+            <td><code>address</code></td>
             <td>
-                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>enable_dhcp_server</code></td>
+            <td><code>prefix_length</code></td>
             <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>dhcp_config</code></td>
-            <td>
-                <code><a class='link' href='#DhcpServerConfig'>DhcpServerConfig</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>address_v6</code></td>
-            <td>
-                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>enable_dns_forwarder</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
+                <code>uint8</code>
             </td>
             <td></td>
         </tr></table>
 
-### DhcpServerOptions {#DhcpServerOptions}
+### Credentials {#Credentials}
 
 
-*Defined in [fuchsia.router.config/lan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/lan.fidl#26)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>lease_time_sec</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>default_gateway</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>dns_server</code></td>
-            <td>
-                <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>enable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### RoutingFeatures {#RoutingFeatures}
-
-
-*Defined in [fuchsia.router.config/route.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/route.fidl#9)*
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#36)*
 
 
 
@@ -2859,16 +2784,16 @@ Type: <code>uint32</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>rip</code></td>
+            <td><code>user</code></td>
             <td>
-                <code>bool</code>
+                <code>string</code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>ospf</code></td>
+            <td><code>password</code></td>
             <td>
-                <code>bool</code>
+                <code>string</code>
             </td>
             <td></td>
         </tr></table>
@@ -2906,147 +2831,6 @@ configured.</p>
             <td><code>config</code></td>
             <td>
                 <code><a class='link' href='#DeviceConfig'>DeviceConfig</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Topology {#Topology}
-
-
-*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#26)*
-
-<p>Topology allows indicating which ports are part of a LAN interface and which ports are part of a WAN interface.
-All ports part of a given LAN or WAN are bridged among themselves and an Switch Virtual Interface (SVI)
-is created for cpu to get packets (our current bridge).
-Typical consumer routers have two LIFs, a WAN and a LAN. These are L3 LIFs, with one port
-associated to the WAN side and 1 or more ports (including the WIFI one) associated to the LAN.
-The LAN ports are bridged together.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>lifs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Lif'>Lif</a>&gt;</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Lif {#Lif}
-
-
-*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#40)*
-
-<p>A logical interface (LIF) is an abstraction that represents an L3 interface
-(hence, you can assign an IP address to it, for example).
-The relationship between logical interfaces and ports are as follows:</p>
-<ul>
-<li>A LIF can be associated with either a single physical port,
-multiple ports (bridge (SVI) or Link aggregation),
-or with no port at all (GRE interface, e.g.).</li>
-<li>A single port can be associated with multiple LIFs (802.1q tagged port).</li>
-<li>A LIF can change associations from one port to another
-(in the case of a port failure, e.g.)</li>
-</ul>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#LifType'>LifType</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>port_ids</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>vlan</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>6</td>
-            <td><code>properties</code></td>
-            <td>
-                <code><a class='link' href='#LifProperties'>LifProperties</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### SystemConfig {#SystemConfig}
-
-
-*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#75)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>element</code></td>
-            <td>
-                <code><a class='link' href='#Id'>Id</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>timezone</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>daylight_savings_time_enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>leds_enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>hostname</code></td>
-            <td>
-                <code>string</code>
             </td>
             <td></td>
         </tr></table>
@@ -3135,6 +2919,311 @@ or with no port at all (GRE interface, e.g.).</li>
             <td><code>pin_hole_rules</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#Ipv6PinHoleRule'>Ipv6PinHoleRule</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DhcpServerOptions {#DhcpServerOptions}
+
+
+*Defined in [fuchsia.router.config/lan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/lan.fidl#26)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>lease_time_sec</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>default_gateway</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>dns_server</code></td>
+            <td>
+                <code><a class='link' href='#DnsSearch'>DnsSearch</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FlowSelector {#FlowSelector}
+
+
+*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#46)*
+
+<p>FlowSelector is the set of packet selectors defining a traffic flow.
+a not specified selector represents a match all.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>src_address</code></td>
+            <td>
+                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>src_ports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>dst_address</code></td>
+            <td>
+                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>dst_ports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>protocol</code></td>
+            <td>
+                <code><a class='link' href='#Protocol'>Protocol</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### L2tp {#L2tp}
+
+
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#50)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>credentials</code></td>
+            <td>
+                <code><a class='link' href='#Credentials'>Credentials</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>server</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LanProperties {#LanProperties}
+
+
+*Defined in [fuchsia.router.config/lan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/lan.fidl#10)*
+
+<p>LanProperties holds the configuration associated with a LAN interface.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>address_v4</code></td>
+            <td>
+                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>enable_dhcp_server</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>dhcp_config</code></td>
+            <td>
+                <code><a class='link' href='#DhcpServerConfig'>DhcpServerConfig</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>address_v6</code></td>
+            <td>
+                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>enable_dns_forwarder</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>enable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Lif {#Lif}
+
+
+*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#40)*
+
+<p>A logical interface (LIF) is an abstraction that represents an L3 interface
+(hence, you can assign an IP address to it, for example).
+The relationship between logical interfaces and ports are as follows:</p>
+<ul>
+<li>A LIF can be associated with either a single physical port,
+multiple ports (bridge (SVI) or Link aggregation),
+or with no port at all (GRE interface, e.g.).</li>
+<li>A single port can be associated with multiple LIFs (802.1q tagged port).</li>
+<li>A LIF can change associations from one port to another
+(in the case of a port failure, e.g.)</li>
+</ul>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>element</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#LifType'>LifType</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>port_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>vlan</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#LifProperties'>LifProperties</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Pppoe {#Pppoe}
+
+
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#41)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>credentials</code></td>
+            <td>
+                <code><a class='link' href='#Credentials'>Credentials</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Pptp {#Pptp}
+
+
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#45)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>credentials</code></td>
+            <td>
+                <code><a class='link' href='#Credentials'>Credentials</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>server</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RoutingFeatures {#RoutingFeatures}
+
+
+*Defined in [fuchsia.router.config/route.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/route.fidl#9)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>rip</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>ospf</code></td>
+            <td>
+                <code>bool</code>
             </td>
             <td></td>
         </tr></table>
@@ -3236,54 +3325,6 @@ For example, NAT, firewall, passthough for common protocols that need it.</p>
             <td></td>
         </tr></table>
 
-### FlowSelector {#FlowSelector}
-
-
-*Defined in [fuchsia.router.config/security.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/security.fidl#46)*
-
-<p>FlowSelector is the set of packet selectors defining a traffic flow.
-a not specified selector represents a match all.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>src_address</code></td>
-            <td>
-                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>src_ports</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>dst_address</code></td>
-            <td>
-                <code><a class='link' href='#CidrAddress'>CidrAddress</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>dst_ports</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#PortRange'>PortRange</a>&gt;</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>protocol</code></td>
-            <td>
-                <code><a class='link' href='#Protocol'>Protocol</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### SystemAcl {#SystemAcl}
 
 
@@ -3338,10 +3379,10 @@ a not specified selector represents a match all.</p>
             <td></td>
         </tr></table>
 
-### CidrAddress {#CidrAddress}
+### SystemConfig {#SystemConfig}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#31)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#75)*
 
 
 
@@ -3349,109 +3390,68 @@ a not specified selector represents a match all.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>address</code></td>
+            <td><code>element</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+                <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>prefix_length</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Credentials {#Credentials}
-
-
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#36)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>user</code></td>
+            <td><code>timezone</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
         </tr><tr>
-            <td>2</td>
-            <td><code>password</code></td>
+            <td>3</td>
+            <td><code>daylight_savings_time_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>leds_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>hostname</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
         </tr></table>
 
-### Pppoe {#Pppoe}
+### Topology {#Topology}
 
 
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#41)*
+*Defined in [fuchsia.router.config/routercfg.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/routercfg.fidl#26)*
 
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>credentials</code></td>
-            <td>
-                <code><a class='link' href='#Credentials'>Credentials</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Pptp {#Pptp}
-
-
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#45)*
-
+<p>Topology allows indicating which ports are part of a LAN interface and which ports are part of a WAN interface.
+All ports part of a given LAN or WAN are bridged among themselves and an Switch Virtual Interface (SVI)
+is created for cpu to get packets (our current bridge).
+Typical consumer routers have two LIFs, a WAN and a LAN. These are L3 LIFs, with one port
+associated to the WAN side and 1 or more ports (including the WIFI one) associated to the LAN.
+The LAN ports are bridged together.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>credentials</code></td>
+            <td><code>element</code></td>
             <td>
-                <code><a class='link' href='#Credentials'>Credentials</a></code>
+                <code><a class='link' href='#Id'>Id</a></code>
             </td>
             <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>server</code></td>
+            <td><code>lifs</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### L2tp {#L2tp}
-
-
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#50)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>credentials</code></td>
-            <td>
-                <code><a class='link' href='#Credentials'>Credentials</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>server</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+                <code>vector&lt;<a class='link' href='#Lif'>Lif</a>&gt;</code>
             </td>
             <td></td>
         </tr></table>
@@ -3564,6 +3564,50 @@ the mechanism to use to obtain an IP address and control of the interface state.
 
 
 ## **UNIONS**
+
+### ChannelNumber {#ChannelNumber}
+*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#20)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>number</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>auto_band</code></td>
+            <td>
+                <code><a class='link' href='#Band'>Band</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ConnectionParameters {#ConnectionParameters}
+*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#55)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>pppoe</code></td>
+            <td>
+                <code><a class='link' href='#Pppoe'>Pppoe</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>pptp</code></td>
+            <td>
+                <code><a class='link' href='#Pptp'>Pptp</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>l2tp</code></td>
+            <td>
+                <code><a class='link' href='#L2tp'>L2tp</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Event {#Event}
 *Defined in [fuchsia.router.config/event.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/event.fidl#10)*
@@ -3680,50 +3724,6 @@ is added the event only contains that route, not the full routing table.</p>
             <td><code>lan</code></td>
             <td>
                 <code><a class='link' href='#LanProperties'>LanProperties</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ConnectionParameters {#ConnectionParameters}
-*Defined in [fuchsia.router.config/wan.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wan.fidl#55)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>pppoe</code></td>
-            <td>
-                <code><a class='link' href='#Pppoe'>Pppoe</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>pptp</code></td>
-            <td>
-                <code><a class='link' href='#Pptp'>Pptp</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>l2tp</code></td>
-            <td>
-                <code><a class='link' href='#L2tp'>L2tp</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### ChannelNumber {#ChannelNumber}
-*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#20)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>number</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>auto_band</code></td>
-            <td>
-                <code><a class='link' href='#Band'>Band</a></code>
             </td>
             <td></td>
         </tr></table>

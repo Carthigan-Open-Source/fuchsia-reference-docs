@@ -27,219 +27,6 @@ are returned along with the fifo handles from GetFifos().</p>
 <p>See //zircon/system/public/zircon/device/ethernet.h for fifo entry layout
 and request / response message bits.</p>
 
-### GetInfo {#GetInfo}
-
-<p>Obtain information about device</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#Info'>Info</a></code>
-            </td>
-        </tr></table>
-
-### GetFifos {#GetFifos}
-
-<p>Obtain a pair of fifos for queueing tx and rx operations</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#Fifos'>Fifos</a>?</code>
-            </td>
-        </tr></table>
-
-### SetIOBuffer {#SetIOBuffer}
-
-<p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>h</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### Start {#Start}
-
-<p>Start transferring packets
-Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
-obtained and an io buffer vmo has been registered.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### Stop {#Stop}
-
-<p>Stop transferring packets</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### ListenStart {#ListenStart}
-
-<p>Start listening to the packets that we're transmitting
-as well as the packets we're receiving.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### ListenStop {#ListenStop}
-
-<p>Stop listening to the packets that we're transmitting.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### SetClientName {#SetClientName}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[16]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
-### GetStatus {#GetStatus}
-
-<p>Obtain the device status bits
-When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
-When these are read, the signal is deasserted.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>device_status</code></td>
-            <td>
-                <code><a class='link' href='#DeviceStatus'>DeviceStatus</a></code>
-            </td>
-        </tr></table>
-
-### SetPromiscuousMode {#SetPromiscuousMode}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### ConfigMulticastAddMac {#ConfigMulticastAddMac}
 
 
@@ -350,55 +137,222 @@ When these are read, the signal is deasserted.</p>
             </td>
         </tr></table>
 
+### GetFifos {#GetFifos}
+
+<p>Obtain a pair of fifos for queueing tx and rx operations</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#Fifos'>Fifos</a>?</code>
+            </td>
+        </tr></table>
+
+### GetInfo {#GetInfo}
+
+<p>Obtain information about device</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#Info'>Info</a></code>
+            </td>
+        </tr></table>
+
+### GetStatus {#GetStatus}
+
+<p>Obtain the device status bits
+When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
+When these are read, the signal is deasserted.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>device_status</code></td>
+            <td>
+                <code><a class='link' href='#DeviceStatus'>DeviceStatus</a></code>
+            </td>
+        </tr></table>
+
+### ListenStart {#ListenStart}
+
+<p>Start listening to the packets that we're transmitting
+as well as the packets we're receiving.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### ListenStop {#ListenStop}
+
+<p>Stop listening to the packets that we're transmitting.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetClientName {#SetClientName}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[16]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetIOBuffer {#SetIOBuffer}
+
+<p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### SetPromiscuousMode {#SetPromiscuousMode}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Start {#Start}
+
+<p>Start transferring packets
+Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
+obtained and an io buffer vmo has been registered.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Stop {#Stop}
+
+<p>Stop transferring packets</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 
 
 ## **STRUCTS**
-
-### MacAddress {#MacAddress}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#9)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>octets</code></td>
-            <td>
-                <code>uint8[6]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Info {#Info}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#18)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>features</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mtu</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mac</code></td>
-            <td>
-                <code><a class='link' href='#MacAddress'>MacAddress</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### Fifos {#Fifos}
 *Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#24)*
@@ -437,6 +391,52 @@ When these are read, the signal is deasserted.</p>
         </tr>
 </table>
 
+### Info {#Info}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#18)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>features</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>mtu</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>mac</code></td>
+            <td>
+                <code><a class='link' href='#MacAddress'>MacAddress</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MacAddress {#MacAddress}
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>octets</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -463,10 +463,10 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INFO_FEATURE_WLAN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#14">INFO_FEATURE_WLAN</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INFO_FEATURE_LOOPBACK">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#16">INFO_FEATURE_LOOPBACK</a></td>
             <td>
-                    <code>1</code>
+                    <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
@@ -479,23 +479,13 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="INFO_FEATURE_LOOPBACK">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#16">INFO_FEATURE_LOOPBACK</a></td>
+    <tr id="INFO_FEATURE_WLAN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#14">INFO_FEATURE_WLAN</a></td>
             <td>
-                    <code>4</code>
+                    <code>1</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
-        </tr>
-    <tr id="SIGNAL_STATUS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#37">SIGNAL_STATUS</a></td>
-            <td>
-                    <code>16777216</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Signal that is asserted on the RX fifo whenever the Device has a status
-change.  This is ZX_USER_SIGNAL_0.</p>
-</td>
         </tr>
     <tr id="MAX_CLIENT_NAME_LEN">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#44">MAX_CLIENT_NAME_LEN</a></td>
@@ -514,6 +504,16 @@ change.  This is ZX_USER_SIGNAL_0.</p>
                 <td><code>uint32</code></td>
             <td><p>For compatibility with a past revision, allow one extra byte for an optional
 null-terminator.</p>
+</td>
+        </tr>
+    <tr id="SIGNAL_STATUS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#37">SIGNAL_STATUS</a></td>
+            <td>
+                    <code>16777216</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Signal that is asserted on the RX fifo whenever the Device has a status
+change.  This is ZX_USER_SIGNAL_0.</p>
 </td>
         </tr>
     

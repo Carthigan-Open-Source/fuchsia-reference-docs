@@ -5,22 +5,6 @@
 
 ## **PROTOCOLS**
 
-## SuiteController {#SuiteController}
-*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#31)*
-
-<p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
-
-### Kill {#Kill}
-
-<p>Destroys running suite.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ## Harness {#Harness}
 *Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#45)*
 
@@ -69,6 +53,22 @@ call will suceed but call on suite protocol will fail with <code>PEER_CLOSED</co
                 <code><a class='link' href='#Harness_LaunchSuite_Result'>Harness_LaunchSuite_Result</a></code>
             </td>
         </tr></table>
+
+## SuiteController {#SuiteController}
+*Defined in [fuchsia.test.manager/test_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test.manager/test_manager.fidl#31)*
+
+<p>Controller for running suite. Suite would be destroyed when client end of this protocol is closed.</p>
+
+### Kill {#Kill}
+
+<p>Destroys running suite.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
 
 
 

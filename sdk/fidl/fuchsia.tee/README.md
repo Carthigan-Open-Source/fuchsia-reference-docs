@@ -5,13 +5,33 @@
 
 ## **PROTOCOLS**
 
-## Device {#Device}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#109)*
+## Application {#Application}
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#134)*
 
+<p>Represents a connection to an application running in the TEE.</p>
+
+### CloseSession {#CloseSession}
+
+<p>Closes an established session.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ### GetOsInfo {#GetOsInfo}
 
-<p>Obtains information about the TEE OS</p>
 
 #### Request
 <table>
@@ -26,41 +46,6 @@
             <td><code>info</code></td>
             <td>
                 <code><a class='link' href='#OsInfo'>OsInfo</a></code>
-            </td>
-        </tr></table>
-
-### OpenSession {#OpenSession}
-
-<p>Initiates a communication session with the specified trusted application.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>trusted_app</code></td>
-            <td>
-                <code><a class='link' href='#Uuid'>Uuid</a></code>
-            </td>
-        </tr><tr>
-            <td><code>parameter_set</code></td>
-            <td>
-                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>op_result</code></td>
-            <td>
-                <code><a class='link' href='#OpResult'>OpResult</a></code>
             </td>
         </tr></table>
 
@@ -97,75 +82,6 @@ trusted application.</p>
             <td><code>op_result</code></td>
             <td>
                 <code><a class='link' href='#OpResult'>OpResult</a></code>
-            </td>
-        </tr></table>
-
-### CloseSession {#CloseSession}
-
-<p>Closes an established session.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-## DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#128)*
-
-<p>Provides information about the TEE device.</p>
-
-### GetOsInfo {#GetOsInfo}
-
-<p>Obtains information about the TEE OS.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
-            </td>
-        </tr></table>
-
-## Application {#Application}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#134)*
-
-<p>Represents a connection to an application running in the TEE.</p>
-
-### GetOsInfo {#GetOsInfo}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>info</code></td>
-            <td>
-                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
             </td>
         </tr></table>
 
@@ -233,6 +149,50 @@ trusted application.</p>
             </td>
         </tr></table>
 
+## Device {#Device}
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#109)*
+
+
+### CloseSession {#CloseSession}
+
+<p>Closes an established session.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### GetOsInfo {#GetOsInfo}
+
+<p>Obtains information about the TEE OS</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
+            </td>
+        </tr></table>
+
 ### InvokeCommand {#InvokeCommand}
 
 <p>Requests the trusted application perform the provided command. The command is unique to the
@@ -269,17 +229,22 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### CloseSession {#CloseSession}
+### OpenSession {#OpenSession}
 
-<p>Closes an established session.</p>
+<p>Initiates a communication session with the specified trusted application.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>session_id</code></td>
+            <td><code>trusted_app</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#Uuid'>Uuid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>parameter_set</code></td>
+            <td>
+                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
             </td>
         </tr></table>
 
@@ -287,11 +252,57 @@ trusted application.</p>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>session_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>op_result</code></td>
+            <td>
+                <code><a class='link' href='#OpResult'>OpResult</a></code>
+            </td>
+        </tr></table>
+
+## DeviceInfo {#DeviceInfo}
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#128)*
+
+<p>Provides information about the TEE device.</p>
+
+### GetOsInfo {#GetOsInfo}
+
+<p>Obtains information about the TEE OS.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#OsInfo'>OsInfo</a></code>
+            </td>
+        </tr></table>
 
 
 
 ## **STRUCTS**
+
+### None {#None}
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#43)*
+
+<p>An empty parameter type is used as a placeholder for elements in the parameter set that are not
+used.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
 
 ### Uuid {#Uuid}
 *Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#13)*
@@ -330,17 +341,6 @@ Applications. This structure matches the UUID type as defined by RFC4122.</p>
             <td></td>
             <td>No default</td>
         </tr>
-</table>
-
-### None {#None}
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#43)*
-
-<p>An empty parameter type is used as a placeholder for elements in the parameter set that are not
-used.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 
@@ -401,63 +401,6 @@ return code.</p>
 
 ## **TABLES**
 
-### OsRevision {#OsRevision}
-
-
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#20)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>major</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>minor</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### OsInfo {#OsInfo}
-
-
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#25)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>uuid</code></td>
-            <td>
-                <code><a class='link' href='#Uuid'>Uuid</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>revision</code></td>
-            <td>
-                <code><a class='link' href='#OsRevision'>OsRevision</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>is_global_platform_compliant</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### Buffer {#Buffer}
 
 
@@ -500,6 +443,99 @@ be performed again with an appropriately sized buffer.</p>
             <td><code>size</code></td>
             <td>
                 <code>uint64</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### OpResult {#OpResult}
+
+
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#101)*
+
+<p>The result of an operation will include a return code, the origin of the result, and the return
+of the parameter set. The returned parameter set will be a copy of the input parameter set, but
+with the INOUT and OUTPUT parameters updated. If the parameter is a Buffer, it will update the
+Buffer.size to the number of bytes written.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>return_code</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>return_origin</code></td>
+            <td>
+                <code><a class='link' href='#ReturnOrigin'>ReturnOrigin</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>parameter_set</code></td>
+            <td>
+                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### OsInfo {#OsInfo}
+
+
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#25)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>uuid</code></td>
+            <td>
+                <code><a class='link' href='#Uuid'>Uuid</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>revision</code></td>
+            <td>
+                <code><a class='link' href='#OsRevision'>OsRevision</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>is_global_platform_compliant</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### OsRevision {#OsRevision}
+
+
+*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#20)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>major</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>minor</code></td>
+            <td>
+                <code>uint32</code>
             </td>
             <td></td>
         </tr></table>
@@ -548,42 +584,6 @@ the calling convention.</p>
             <td><p>This value is optional. If not set, a zero value is sent in its place if it is required by
 the calling convention.</p>
 </td>
-        </tr></table>
-
-### OpResult {#OpResult}
-
-
-*Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#101)*
-
-<p>The result of an operation will include a return code, the origin of the result, and the return
-of the parameter set. The returned parameter set will be a copy of the input parameter set, but
-with the INOUT and OUTPUT parameters updated. If the parameter is a Buffer, it will update the
-Buffer.size to the number of bytes written.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>return_code</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>return_origin</code></td>
-            <td>
-                <code><a class='link' href='#ReturnOrigin'>ReturnOrigin</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>parameter_set</code></td>
-            <td>
-                <code><a class='link' href='#ParameterSet'>ParameterSet</a></code>
-            </td>
-            <td></td>
         </tr></table>
 
 

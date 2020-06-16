@@ -5,9 +5,90 @@
 
 ## **PROTOCOLS**
 
+## OwnedChannelDevice {#OwnedChannelDevice}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#45)*
+
+
+### ScheduleWork {#ScheduleWork}
+
+<p>Schedules work and blocks until it completes. |batch_size| refers to how
+many work_items to keep outstanding at any given time, while
+|num_work_items| refers to total number of work items.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>batch_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>num_work_items</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#OwnedChannelDevice_ScheduleWork_Result'>OwnedChannelDevice_ScheduleWork_Result</a></code>
+            </td>
+        </tr></table>
+
 ## TestDevice {#TestDevice}
 *Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#24)*
 
+
+### GetChannel {#GetChannel}
+
+<p>Spawns an thread with a dedicated async loop.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>test</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#OwnedChannelDevice'>OwnedChannelDevice</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_GetChannel_Result'>TestDevice_GetChannel_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetDoneEvent {#GetDoneEvent}
+
+<p>Triggers once all outstanding work is complete.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_GetDoneEvent_Result'>TestDevice_GetDoneEvent_Result</a></code>
+            </td>
+        </tr></table>
 
 ### ScheduleWork {#ScheduleWork}
 
@@ -61,26 +142,6 @@ number of work items.</p>
             </td>
         </tr></table>
 
-### GetDoneEvent {#GetDoneEvent}
-
-<p>Triggers once all outstanding work is complete.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_GetDoneEvent_Result'>TestDevice_GetDoneEvent_Result</a></code>
-            </td>
-        </tr></table>
-
 ### ScheduledWorkRan {#ScheduledWorkRan}
 
 <p>Returns whether how many work items ran since last time it was invoked.</p>
@@ -106,129 +167,9 @@ number of work items.</p>
             </td>
         </tr></table>
 
-### GetChannel {#GetChannel}
-
-<p>Spawns an thread with a dedicated async loop.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>test</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#OwnedChannelDevice'>OwnedChannelDevice</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_GetChannel_Result'>TestDevice_GetChannel_Result</a></code>
-            </td>
-        </tr></table>
-
-## OwnedChannelDevice {#OwnedChannelDevice}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#45)*
-
-
-### ScheduleWork {#ScheduleWork}
-
-<p>Schedules work and blocks until it completes. |batch_size| refers to how
-many work_items to keep outstanding at any given time, while
-|num_work_items| refers to total number of work items.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>batch_size</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>num_work_items</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#OwnedChannelDevice_ScheduleWork_Result'>OwnedChannelDevice_ScheduleWork_Result</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### TestDevice_ScheduleWork_Response {#TestDevice_ScheduleWork_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#28)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TestDevice_ScheduleWorkDifferentThread_Response {#TestDevice_ScheduleWorkDifferentThread_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#31)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### TestDevice_GetDoneEvent_Response {#TestDevice_GetDoneEvent_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#34)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>event</code></td>
-            <td>
-                <code>handle&lt;event&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TestDevice_GetChannel_Response {#TestDevice_GetChannel_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#40)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### OwnedChannelDevice_ScheduleWork_Response {#OwnedChannelDevice_ScheduleWork_Response}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#50)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>histogram</code></td>
-            <td>
-                <code><a class='link' href='#LatencyHistogram'>LatencyHistogram</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### LatencyHistogram {#LatencyHistogram}
 *Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#20)*
@@ -257,6 +198,65 @@ many work_items to keep outstanding at any given time, while
         </tr>
 </table>
 
+### OwnedChannelDevice_ScheduleWork_Response {#OwnedChannelDevice_ScheduleWork_Response}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#50)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>histogram</code></td>
+            <td>
+                <code><a class='link' href='#LatencyHistogram'>LatencyHistogram</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestDevice_GetChannel_Response {#TestDevice_GetChannel_Response}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_GetDoneEvent_Response {#TestDevice_GetDoneEvent_Response}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestDevice_ScheduleWorkDifferentThread_Response {#TestDevice_ScheduleWorkDifferentThread_Response}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#31)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TestDevice_ScheduleWork_Response {#TestDevice_ScheduleWork_Response}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 
@@ -265,53 +265,15 @@ many work_items to keep outstanding at any given time, while
 
 ## **UNIONS**
 
-### TestDevice_ScheduleWork_Result {#TestDevice_ScheduleWork_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#28)*
+### OwnedChannelDevice_ScheduleWork_Result {#OwnedChannelDevice_ScheduleWork_Result}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#50)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#TestDevice_ScheduleWork_Response'>TestDevice_ScheduleWork_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TestDevice_ScheduleWorkDifferentThread_Result {#TestDevice_ScheduleWorkDifferentThread_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#31)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_ScheduleWorkDifferentThread_Response'>TestDevice_ScheduleWorkDifferentThread_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### TestDevice_GetDoneEvent_Result {#TestDevice_GetDoneEvent_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#34)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#TestDevice_GetDoneEvent_Response'>TestDevice_GetDoneEvent_Response</a></code>
+                <code><a class='link' href='#OwnedChannelDevice_ScheduleWork_Response'>OwnedChannelDevice_ScheduleWork_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -341,15 +303,53 @@ many work_items to keep outstanding at any given time, while
             <td></td>
         </tr></table>
 
-### OwnedChannelDevice_ScheduleWork_Result {#OwnedChannelDevice_ScheduleWork_Result}
-*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#50)*
+### TestDevice_GetDoneEvent_Result {#TestDevice_GetDoneEvent_Result}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#34)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#OwnedChannelDevice_ScheduleWork_Response'>OwnedChannelDevice_ScheduleWork_Response</a></code>
+                <code><a class='link' href='#TestDevice_GetDoneEvent_Response'>TestDevice_GetDoneEvent_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestDevice_ScheduleWorkDifferentThread_Result {#TestDevice_ScheduleWorkDifferentThread_Result}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#31)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_ScheduleWorkDifferentThread_Response'>TestDevice_ScheduleWorkDifferentThread_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestDevice_ScheduleWork_Result {#TestDevice_ScheduleWork_Result}
+*Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#28)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_ScheduleWork_Response'>TestDevice_ScheduleWork_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

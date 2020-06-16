@@ -76,22 +76,6 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
             </td>
         </tr></table>
 
-### RemoveTile {#RemoveTile}
-
-<p>Removes the tile with the given key.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>key</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
 ### ListTiles {#ListTiles}
 
 <p>Returns a list of tiles.</p>
@@ -135,6 +119,22 @@ Returns a key for the tile that can be used for resizing or removing the tile, o
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+
+### RemoveTile {#RemoveTile}
+
+<p>Removes the tile with the given key.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>key</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
 
 
 

@@ -11,6 +11,35 @@
 <p>DebugData defines the interface for instrumentation configuration and data
 publishing.</p>
 
+### LoadConfig {#LoadConfig}
+
+<p>The program runtime names a <code>config_name</code> referring to a debug
+configuration of some kind and gets back a VMO to read configuration
+data from.  The sanitizer runtimes use this to allow large options
+text to be stored in a file rather than passed directly in environment
+strings.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config_name</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+        </tr></table>
+
 ### Publish {#Publish}
 
 <p>The program runtime sends a string naming a <code>data_sink</code> and transfers
@@ -42,35 +71,6 @@ runtimes use this to deliver large binary trace results.</p>
         </tr></table>
 
 
-
-### LoadConfig {#LoadConfig}
-
-<p>The program runtime names a <code>config_name</code> referring to a debug
-configuration of some kind and gets back a VMO to read configuration
-data from.  The sanitizer runtimes use this to allow large options
-text to be stored in a file rather than passed directly in environment
-strings.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config_name</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>config</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;?</code>
-            </td>
-        </tr></table>
 
 
 

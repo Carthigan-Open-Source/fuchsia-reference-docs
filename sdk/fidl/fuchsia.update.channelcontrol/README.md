@@ -33,33 +33,6 @@
             </td>
         </tr></table>
 
-### SetTarget {#SetTarget}
-
-<p>Set a new desired target channel.  This tells the updater to attempt to
-check for updates using a new channel.  This is tentative, and won't be
-persisted unless an update check on that channel is successful.</p>
-<p>A response is generated when the new target channel has been verified as
-valid.</p>
-<ul>
-<li>request <code>channel</code> the new target channel name (name used by the updater)</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>channel</code></td>
-            <td>
-                <code>string[128]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ### GetTarget {#GetTarget}
 
 <p>Get the current tentative target channel for updates.
@@ -108,6 +81,33 @@ There may be other, unlisted channels.</p>
                 <code>vector&lt;string&gt;[100]</code>
             </td>
         </tr></table>
+
+### SetTarget {#SetTarget}
+
+<p>Set a new desired target channel.  This tells the updater to attempt to
+check for updates using a new channel.  This is tentative, and won't be
+persisted unless an update check on that channel is successful.</p>
+<p>A response is generated when the new target channel has been verified as
+valid.</p>
+<ul>
+<li>request <code>channel</code> the new target channel name (name used by the updater)</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>string[128]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 

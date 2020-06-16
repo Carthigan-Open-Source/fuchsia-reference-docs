@@ -9,25 +9,6 @@
 *Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#49)*
 
 
-### ReadData {#ReadData}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>object</code></td>
-            <td>
-                <code><a class='link' href='#Object'>Object</a></code>
-            </td>
-        </tr></table>
-
 ### ListChildren {#ListChildren}
 
 
@@ -76,32 +57,28 @@
             </td>
         </tr></table>
 
+### ReadData {#ReadData}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>object</code></td>
+            <td>
+                <code><a class='link' href='#Object'>Object</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
-
-### Property {#Property}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#21)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#PropertyValue'>PropertyValue</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### Metric {#Metric}
 *Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#34)*
@@ -156,6 +133,29 @@
         </tr>
 </table>
 
+### Property {#Property}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#PropertyValue'>PropertyValue</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 
@@ -163,25 +163,6 @@
 
 
 ## **UNIONS**
-
-### PropertyValue {#PropertyValue}
-*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#15)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>str</code></td>
-            <td>
-                <code>string[16384]</code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>bytes</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;[16384]</code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### MetricValue {#MetricValue}
 *Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#27)*
@@ -208,6 +189,25 @@
             <td></td>
         </tr></table>
 
+### PropertyValue {#PropertyValue}
+*Defined in [fuchsia.inspect.deprecated/inspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#15)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>str</code></td>
+            <td>
+                <code>string[16384]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;[16384]</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -215,18 +215,18 @@
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_KEY_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#10">MAX_KEY_LENGTH</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_CHILDREN_COUNT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#13">MAX_CHILDREN_COUNT</a></td>
             <td>
-                    <code>1024</code>
+                    <code>256</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#11">MAX_VALUE_LENGTH</a></td>
+    <tr id="MAX_KEY_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#10">MAX_KEY_LENGTH</a></td>
             <td>
-                    <code>16384</code>
+                    <code>1024</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
@@ -239,10 +239,10 @@
                 <td><code>uint16</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_CHILDREN_COUNT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#13">MAX_CHILDREN_COUNT</a></td>
+    <tr id="MAX_VALUE_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.inspect.deprecated/inspect.fidl#11">MAX_VALUE_LENGTH</a></td>
             <td>
-                    <code>256</code>
+                    <code>16384</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>

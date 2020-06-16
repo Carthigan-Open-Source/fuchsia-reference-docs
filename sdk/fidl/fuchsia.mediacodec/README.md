@@ -9,21 +9,6 @@
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#258)*
 
 
-### OnCodecList {#OnCodecList}
-
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>codecs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ### CreateDecoder {#CreateDecoder}
 
 
@@ -63,6 +48,21 @@
         </tr></table>
 
 
+
+### OnCodecList {#OnCodecList}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>codecs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#CodecDescription'>CodecDescription</a>&gt;</code>
+            </td>
+        </tr></table>
 
 
 
@@ -137,6 +137,24 @@
 
 ## **ENUMS**
 
+### CodecType {#CodecType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#218)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DECODER</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ENCODER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr></table>
+
 ### SecureMemoryMode {#SecureMemoryMode}
 Type: <code>uint32</code>
 
@@ -156,24 +174,6 @@ warnings/errors when a new value is added.</p>
             <td></td>
         </tr><tr>
             <td><code>ON</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr></table>
-
-### CodecType {#CodecType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#218)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>DECODER</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>ENCODER</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr></table>

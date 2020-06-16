@@ -166,18 +166,18 @@ Type: <code>uint32</code>
                 <td><code>uint64</code></td>
             <td></td>
         </tr>
-    <tr id="MAX_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#57">MAX_NAME_LEN</a></td>
-            <td>
-                    <code>32</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td></td>
-        </tr>
     <tr id="MAX_CPUS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#58">MAX_CPUS</a></td>
             <td>
                     <code>512</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#57">MAX_NAME_LEN</a></td>
+            <td>
+                    <code>32</code>
                 </td>
                 <td><code>uint64</code></td>
             <td></td>
@@ -190,33 +190,23 @@ Type: <code>uint32</code>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="status">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#16">status</a></td>
-            <td>
-                <code>int32</code></td>
-            <td></td>
-        </tr><tr id="time">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#20">time</a></td>
-            <td>
-                <code>int64</code></td>
-            <td></td>
-        </tr><tr id="duration">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="duration">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#23">duration</a></td>
             <td>
                 <code>int64</code></td>
             <td></td>
-        </tr><tr id="ticks">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#26">ticks</a></td>
+        </tr><tr id="gpaddr">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#41">gpaddr</a></td>
             <td>
-                <code>int64</code></td>
+                <code>uint64</code></td>
             <td></td>
         </tr><tr id="koid">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#29">koid</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
-        </tr><tr id="vaddr">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#32">vaddr</a></td>
+        </tr><tr id="off">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#44">off</a></td>
             <td>
                 <code>uint64</code></td>
             <td></td>
@@ -230,16 +220,6 @@ Type: <code>uint32</code>
             <td>
                 <code>uint32</code></td>
             <td></td>
-        </tr><tr id="gpaddr">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#41">gpaddr</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td></td>
-        </tr><tr id="off">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#44">off</a></td>
-            <td>
-                <code>uint64</code></td>
-            <td></td>
         </tr><tr id="procarg">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#47">procarg</a></td>
             <td>
@@ -249,6 +229,26 @@ Type: <code>uint32</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#50">signals</a></td>
             <td>
                 <code>uint32</code></td>
+            <td></td>
+        </tr><tr id="status">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#16">status</a></td>
+            <td>
+                <code>int32</code></td>
+            <td></td>
+        </tr><tr id="ticks">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#26">ticks</a></td>
+            <td>
+                <code>int64</code></td>
+            <td></td>
+        </tr><tr id="time">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#20">time</a></td>
+            <td>
+                <code>int64</code></td>
+            <td></td>
+        </tr><tr id="vaddr">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/zircon/vdso/zx_common.fidl#32">vaddr</a></td>
+            <td>
+                <code>uint64</code></td>
             <td></td>
         </tr></table>
 

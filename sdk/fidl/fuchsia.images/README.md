@@ -125,33 +125,6 @@ exceeds the memory object's bounds</li>
 
 
 
-### RemoveImage {#RemoveImage}
-
-<p>Removes an image resource from the pipe.</p>
-<p>The <code>image_id</code> is detached from the image resource and is free to be
-reused to add a new image resource.</p>
-<p>Removing an image from the image pipe does not affect the presentation
-queue or the currently presented image.</p>
-<p>The producer must wait for all release fences associated with the image to
-be signaled before freeing or modifying the underlying memory object since
-the image may still be in use in the presentation queue.</p>
-<p>The following errors will cause the connection to be closed:</p>
-<ul>
-<li><code>image_id</code> does not reference a currently registered image resource</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
 ### PresentImage {#PresentImage}
 
 <p>Enqueues the specified image for presentation by the consumer.</p>
@@ -206,6 +179,33 @@ and future frames (see presentation_info.fidl).</p>
                 <code><a class='link' href='#PresentationInfo'>PresentationInfo</a></code>
             </td>
         </tr></table>
+
+### RemoveImage {#RemoveImage}
+
+<p>Removes an image resource from the pipe.</p>
+<p>The <code>image_id</code> is detached from the image resource and is free to be
+reused to add a new image resource.</p>
+<p>Removing an image from the image pipe does not affect the presentation
+queue or the currently presented image.</p>
+<p>The producer must wait for all release fences associated with the image to
+be signaled before freeing or modifying the underlying memory object since
+the image may still be in use in the presentation queue.</p>
+<p>The following errors will cause the connection to be closed:</p>
+<ul>
+<li><code>image_id</code> does not reference a currently registered image resource</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
 
 ## ImagePipe2 {#ImagePipe2}
 *Defined in [fuchsia.images/image_pipe2.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_pipe2.fidl#72)*
@@ -350,59 +350,6 @@ BufferCollection bounds</li>
 
 
 
-### RemoveBufferCollection {#RemoveBufferCollection}
-
-<p>Removes a BufferCollection resource from the pipe.</p>
-<p>The <code>buffer_collection_id</code> resource is detached as well as all Images that are
-associated with that BufferCollection. Leads to the same results as calling
-<code>RemoveImage()</code> on all Images for <code>buffer_collection_id</code>.</p>
-<p>The producer must wait for all release fences associated with the Images to
-be signaled before freeing or modifying the underlying memory object since
-the image may still be in use in the presentation queue.</p>
-<p>The following errors will cause the connection to be closed:</p>
-<ul>
-<li><code>buffer_collection_id</code> does not reference a currently registered BufferCollection</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>buffer_collection_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
-### RemoveImage {#RemoveImage}
-
-<p>Removes an image resource from the pipe.</p>
-<p>The <code>image_id</code> is detached from the image resource and is free to be
-reused to add a new image resource.</p>
-<p>Removing an image from the image pipe does not affect the presentation
-queue or the currently presented image.</p>
-<p>The producer must wait for all release fences associated with the image to
-be signaled before freeing or modifying the underlying memory object since
-the image may still be in use in the presentation queue.</p>
-<p>The following errors will cause the connection to be closed:</p>
-<ul>
-<li><code>image_id</code> does not reference a currently registered image resource</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>image_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
 ### PresentImage {#PresentImage}
 
 <p>Enqueues the specified image for presentation by the consumer.</p>
@@ -463,6 +410,59 @@ This sequence works as a cancellation mechanism.</p>
                 <code><a class='link' href='#PresentationInfo'>PresentationInfo</a></code>
             </td>
         </tr></table>
+
+### RemoveBufferCollection {#RemoveBufferCollection}
+
+<p>Removes a BufferCollection resource from the pipe.</p>
+<p>The <code>buffer_collection_id</code> resource is detached as well as all Images that are
+associated with that BufferCollection. Leads to the same results as calling
+<code>RemoveImage()</code> on all Images for <code>buffer_collection_id</code>.</p>
+<p>The producer must wait for all release fences associated with the Images to
+be signaled before freeing or modifying the underlying memory object since
+the image may still be in use in the presentation queue.</p>
+<p>The following errors will cause the connection to be closed:</p>
+<ul>
+<li><code>buffer_collection_id</code> does not reference a currently registered BufferCollection</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_collection_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
+### RemoveImage {#RemoveImage}
+
+<p>Removes an image resource from the pipe.</p>
+<p>The <code>image_id</code> is detached from the image resource and is free to be
+reused to add a new image resource.</p>
+<p>Removing an image from the image pipe does not affect the presentation
+queue or the currently presented image.</p>
+<p>The producer must wait for all release fences associated with the image to
+be signaled before freeing or modifying the underlying memory object since
+the image may still be in use in the presentation queue.</p>
+<p>The following errors will cause the connection to be closed:</p>
+<ul>
+<li><code>image_id</code> does not reference a currently registered image resource</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>image_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
 
 
 
@@ -607,6 +607,72 @@ changing display modes.</p>
 
 ## **ENUMS**
 
+### AlphaFormat {#AlphaFormat}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#100)*
+
+<p>Specifies how alpha information should be interpreted.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>OPAQUE</code></td>
+            <td><code>0</code></td>
+            <td><p>Image is considered to be opaque.  Alpha channel is ignored.
+Blend function is: src.RGB</p>
+</td>
+        </tr><tr>
+            <td><code>PREMULTIPLIED</code></td>
+            <td><code>1</code></td>
+            <td><p>Color channels have been premultiplied by alpha.
+Blend function is: src.RGB + (dest.RGB * (1 - src.A))</p>
+</td>
+        </tr><tr>
+            <td><code>NON_PREMULTIPLIED</code></td>
+            <td><code>2</code></td>
+            <td><p>Color channels have not been premultiplied by alpha.
+Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
+</td>
+        </tr></table>
+
+### ColorSpace {#ColorSpace}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#84)*
+
+<p>Specifies how pixel color information should be interpreted.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>SRGB</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr></table>
+
+### MemoryType {#MemoryType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.images/memory_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/memory_type.fidl#8)*
+
+<p>Specifies the type of VMO's memory.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>HOST_MEMORY</code></td>
+            <td><code>0</code></td>
+            <td><p>VMO is regular host CPU memory.</p>
+</td>
+        </tr><tr>
+            <td><code>VK_DEVICE_MEMORY</code></td>
+            <td><code>1</code></td>
+            <td><p>VMO can be imported as a VkDeviceMemory by calling VkAllocateMemory with a
+VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
+</td>
+        </tr></table>
+
 ### PixelFormat {#PixelFormat}
 Type: <code>uint32</code>
 
@@ -685,21 +751,6 @@ Equivalent to Zircon <code>ABGR_8888</code> pixel format on little-endian arch.<
 </td>
         </tr></table>
 
-### ColorSpace {#ColorSpace}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#84)*
-
-<p>Specifies how pixel color information should be interpreted.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SRGB</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr></table>
-
 ### Tiling {#Tiling}
 Type: <code>uint32</code>
 
@@ -720,35 +771,6 @@ Equivalent to <code>VK_IMAGE_TILING_LINEAR</code>.</p>
             <td><code>1</code></td>
             <td><p>Pixels are packed in a GPU-dependent optimal format.
 Equivalent to <code>VK_IMAGE_TILING_OPTIMAL</code>.</p>
-</td>
-        </tr></table>
-
-### AlphaFormat {#AlphaFormat}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.images/image_info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/image_info.fidl#100)*
-
-<p>Specifies how alpha information should be interpreted.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>OPAQUE</code></td>
-            <td><code>0</code></td>
-            <td><p>Image is considered to be opaque.  Alpha channel is ignored.
-Blend function is: src.RGB</p>
-</td>
-        </tr><tr>
-            <td><code>PREMULTIPLIED</code></td>
-            <td><code>1</code></td>
-            <td><p>Color channels have been premultiplied by alpha.
-Blend function is: src.RGB + (dest.RGB * (1 - src.A))</p>
-</td>
-        </tr><tr>
-            <td><code>NON_PREMULTIPLIED</code></td>
-            <td><code>2</code></td>
-            <td><p>Color channels have not been premultiplied by alpha.
-Blend function is: (src.RGB * src.A) + (dest.RGB * (1 - src.A))</p>
 </td>
         </tr></table>
 
@@ -779,28 +801,6 @@ Type: <code>uint32</code>
             <td><code>FLIP_VERTICAL_AND_HORIZONTAL</code></td>
             <td><code>3</code></td>
             <td><p>Pixels are flipped vertically and mirrored left-right.</p>
-</td>
-        </tr></table>
-
-### MemoryType {#MemoryType}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.images/memory_type.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.images/memory_type.fidl#8)*
-
-<p>Specifies the type of VMO's memory.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>HOST_MEMORY</code></td>
-            <td><code>0</code></td>
-            <td><p>VMO is regular host CPU memory.</p>
-</td>
-        </tr><tr>
-            <td><code>VK_DEVICE_MEMORY</code></td>
-            <td><code>1</code></td>
-            <td><p>VMO can be imported as a VkDeviceMemory by calling VkAllocateMemory with a
-VkImportMemoryFuchsiaHandleInfoKHR wrapped in a VkMemoryAllocateInfo.</p>
 </td>
         </tr></table>
 

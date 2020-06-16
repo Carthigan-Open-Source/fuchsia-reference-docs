@@ -150,25 +150,6 @@ the ZX_INFO_KMEM_STATS and ZX_INFO_CPU_STATS topics, which today require the ver
 just want stats should use this service instead. If for some reason the protocol fails to
 retrieve stats, which will be an un-recoverable error, it will close the channel.</p>
 
-### GetMemoryStats {#GetMemoryStats}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>stats</code></td>
-            <td>
-                <code><a class='link' href='#MemoryStats'>MemoryStats</a></code>
-            </td>
-        </tr></table>
-
 ### GetCpuStats {#GetCpuStats}
 
 
@@ -185,6 +166,25 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
             <td><code>stats</code></td>
             <td>
                 <code><a class='link' href='#CpuStats'>CpuStats</a></code>
+            </td>
+        </tr></table>
+
+### GetMemoryStats {#GetMemoryStats}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stats</code></td>
+            <td>
+                <code><a class='link' href='#MemoryStats'>MemoryStats</a></code>
             </td>
         </tr></table>
 

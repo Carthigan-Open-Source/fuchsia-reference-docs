@@ -12,6 +12,28 @@
 Packets are received by the client as datagrams through the fidl channel as <code>OnPacket</code>
 events.</p>
 
+### OnPacket {#OnPacket}
+
+<p>An event containing a packet that the client has registered interest in receiving and the
+<code>host_device</code> which generated the packet.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>host_device</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>packet</code></td>
+            <td>
+                <code><a class='link' href='#SnoopPacket'>SnoopPacket</a></code>
+            </td>
+        </tr></table>
+
 ### Start {#Start}
 
 <p>Subscribe to receive packets from the server. Packets that have been recorded are sent
@@ -52,60 +74,9 @@ always return an error.
             </td>
         </tr></table>
 
-### OnPacket {#OnPacket}
-
-<p>An event containing a packet that the client has registered interest in receiving and the
-<code>host_device</code> which generated the packet.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>host_device</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>packet</code></td>
-            <td>
-                <code><a class='link' href='#SnoopPacket'>SnoopPacket</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### Timestamp {#Timestamp}
-*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#10)*
-
-<p>Timestamp represents the number of seconds and nanoseconds since the Unix epoch.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>subsec_nanos</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>Valid values for <code>subsec_nanos</code> can be greater than 10^9-1. Therefore the total
-seconds elapsed since the epoch is defined by the value of <code>seconds</code> plus
-<code>subsec_nanos</code> / 10^9 - the value of <code>seconds</code> alone may not be sufficient.</p>
-<p>It is invalid for the carry from <code>subsec_nanos</code> to overflow the <code>seconds</code> field.
-A client or server should reject such data as malformed.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>seconds</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### SnoopPacket {#SnoopPacket}
 *Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#31)*
@@ -152,6 +123,35 @@ by the host system.</p>
             </td>
             <td><p>Payload sent over the HCI.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Timestamp {#Timestamp}
+*Defined in [fuchsia.bluetooth.snoop/snooper.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.snoop/snooper.fidl#10)*
+
+<p>Timestamp represents the number of seconds and nanoseconds since the Unix epoch.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>subsec_nanos</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Valid values for <code>subsec_nanos</code> can be greater than 10^9-1. Therefore the total
+seconds elapsed since the epoch is defined by the value of <code>seconds</code> plus
+<code>subsec_nanos</code> / 10^9 - the value of <code>seconds</code> alone may not be sufficient.</p>
+<p>It is invalid for the carry from <code>subsec_nanos</code> to overflow the <code>seconds</code> field.
+A client or server should reject such data as malformed.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>seconds</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>

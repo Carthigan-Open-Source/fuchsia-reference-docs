@@ -5,6 +5,158 @@
 
 ## **PROTOCOLS**
 
+## SemanticListener {#SemanticListener}
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#83)*
+
+<p>A semantic provider is the client-side interface that the manager can use to enable or disable
+semantic updates, and to ask clients to perform accessibility actions.</p>
+
+### HitTest {#HitTest}
+
+<p>Asks the semantics provider to perform hit testing and return the result.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>local_point</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#PointF'>PointF</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Hit'>Hit</a></code>
+            </td>
+        </tr></table>
+
+### OnAccessibilityActionRequested {#OnAccessibilityActionRequested}
+
+<p>Asks the semantics provider to perform an accessibility action on the
+node with node id in the front-end.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>node_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>action</code></td>
+            <td>
+                <code><a class='link' href='#Action'>Action</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>handled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### OnSemanticsModeChanged {#OnSemanticsModeChanged}
+
+<p>Callback telling the client whether or not to send updates to the semantic tree.
+The semantics manager will clear all state when this is called with updates_enabled = false.
+When called with updates_enabled = true, the client should sent the full state of the
+current semantic tree.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>updates_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## SemanticTree {#SemanticTree}
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#54)*
+
+<p>Interface to update the semantic tree for a particular view. Nodes can be added, updated or
+deleted. Because the size of an update may exceed FIDL transfer limits, clients are responsible
+for breaking up changes into multiple update and delete calls that conform to these limits. The
+commit function must always be called at the end of a full update push to signal the end of an
+update.</p>
+<p>The client may make several calls to UpdateSemanticNodes(...) or DeleteSemanticNodes(...)
+before calling CommitUpdates(), and must wait for the semantics manager to reply to the
+CommitUpdates() method to know whether an update has been processed. This allows the client to
+break up a set of changes (e.g. a re-computed semantic tree) to the semantic tree into
+FIDL-compatible chunks, but commit them all at once.</p>
+<p>If the semantics manager ever receives inconsistent state from the client, such as an
+invalid tree or unrecognized parent node id, the server will close the channel. The client is
+responsible for reconnecting and re-sending its state from scratch.</p>
+
+### CommitUpdates {#CommitUpdates}
+
+<p>Commits pending changes to node tree associated with the view using UpdateSemanticNodes and
+DeleteSemanticNodes. Updates are processed in the order in which they are received. If the
+committed updates result in an ill-formed tree (for example a missing root node or a cycle)
+the semantic manager will close the channel.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### DeleteSemanticNodes {#DeleteSemanticNodes}
+
+<p>Tells the root to remove nodes with node_ids from the semantic tree on the next commit.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>node_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[2048]</code>
+            </td>
+        </tr></table>
+
+
+
+### UpdateSemanticNodes {#UpdateSemanticNodes}
+
+<p>Sends new/updated nodes to the root to add to the cache on the next commit.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>nodes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;[2048]</code>
+            </td>
+        </tr></table>
+
+
+
 ## SemanticsManager {#SemanticsManager}
 *Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#33)*
 
@@ -39,158 +191,6 @@ channel, delete any associated data and rely on the client to re-register.</p>
         </tr></table>
 
 
-
-## SemanticTree {#SemanticTree}
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#54)*
-
-<p>Interface to update the semantic tree for a particular view. Nodes can be added, updated or
-deleted. Because the size of an update may exceed FIDL transfer limits, clients are responsible
-for breaking up changes into multiple update and delete calls that conform to these limits. The
-commit function must always be called at the end of a full update push to signal the end of an
-update.</p>
-<p>The client may make several calls to UpdateSemanticNodes(...) or DeleteSemanticNodes(...)
-before calling CommitUpdates(), and must wait for the semantics manager to reply to the
-CommitUpdates() method to know whether an update has been processed. This allows the client to
-break up a set of changes (e.g. a re-computed semantic tree) to the semantic tree into
-FIDL-compatible chunks, but commit them all at once.</p>
-<p>If the semantics manager ever receives inconsistent state from the client, such as an
-invalid tree or unrecognized parent node id, the server will close the channel. The client is
-responsible for reconnecting and re-sending its state from scratch.</p>
-
-### UpdateSemanticNodes {#UpdateSemanticNodes}
-
-<p>Sends new/updated nodes to the root to add to the cache on the next commit.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>nodes</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;[2048]</code>
-            </td>
-        </tr></table>
-
-
-
-### DeleteSemanticNodes {#DeleteSemanticNodes}
-
-<p>Tells the root to remove nodes with node_ids from the semantic tree on the next commit.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>node_ids</code></td>
-            <td>
-                <code>vector&lt;uint32&gt;[2048]</code>
-            </td>
-        </tr></table>
-
-
-
-### CommitUpdates {#CommitUpdates}
-
-<p>Commits pending changes to node tree associated with the view using UpdateSemanticNodes and
-DeleteSemanticNodes. Updates are processed in the order in which they are received. If the
-committed updates result in an ill-formed tree (for example a missing root node or a cycle)
-the semantic manager will close the channel.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-## SemanticListener {#SemanticListener}
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#83)*
-
-<p>A semantic provider is the client-side interface that the manager can use to enable or disable
-semantic updates, and to ask clients to perform accessibility actions.</p>
-
-### OnAccessibilityActionRequested {#OnAccessibilityActionRequested}
-
-<p>Asks the semantics provider to perform an accessibility action on the
-node with node id in the front-end.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>node_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code><a class='link' href='#Action'>Action</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>handled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-### HitTest {#HitTest}
-
-<p>Asks the semantics provider to perform hit testing and return the result.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>local_point</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#PointF'>PointF</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Hit'>Hit</a></code>
-            </td>
-        </tr></table>
-
-### OnSemanticsModeChanged {#OnSemanticsModeChanged}
-
-<p>Callback telling the client whether or not to send updates to the semantic tree.
-The semantics manager will clear all state when this is called with updates_enabled = false.
-When called with updates_enabled = true, the client should sent the full state of the
-current semantic tree.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>updates_enabled</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 
@@ -237,6 +237,37 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### CheckedState {#CheckedState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#56)*
+
+<p>Represents the state of a UI checkbox.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>1</code></td>
+            <td><p>Used when no data is entered or the element is not a check box.</p>
+</td>
+        </tr><tr>
+            <td><code>CHECKED</code></td>
+            <td><code>2</code></td>
+            <td><p>Checked</p>
+</td>
+        </tr><tr>
+            <td><code>UNCHECKED</code></td>
+            <td><code>3</code></td>
+            <td><p>Unchecked</p>
+</td>
+        </tr><tr>
+            <td><code>MIXED</code></td>
+            <td><code>4</code></td>
+            <td><p>Indeterminate state</p>
+</td>
+        </tr></table>
+
 ### Role {#Role}
 Type: <code>uint32</code>
 
@@ -270,37 +301,6 @@ Type: <code>uint32</code>
             <td><code>TEXT_FIELD</code></td>
             <td><code>5</code></td>
             <td><p>A field containing text that is not a header.</p>
-</td>
-        </tr></table>
-
-### CheckedState {#CheckedState}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#56)*
-
-<p>Represents the state of a UI checkbox.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NONE</code></td>
-            <td><code>1</code></td>
-            <td><p>Used when no data is entered or the element is not a check box.</p>
-</td>
-        </tr><tr>
-            <td><code>CHECKED</code></td>
-            <td><code>2</code></td>
-            <td><p>Checked</p>
-</td>
-        </tr><tr>
-            <td><code>UNCHECKED</code></td>
-            <td><code>3</code></td>
-            <td><p>Unchecked</p>
-</td>
-        </tr><tr>
-            <td><code>MIXED</code></td>
-            <td><code>4</code></td>
-            <td><p>Indeterminate state</p>
 </td>
         </tr></table>
 
@@ -349,58 +349,34 @@ for truncating the label.</p>
 </td>
         </tr></table>
 
-### States {#States}
+### Hit {#Hit}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#70)*
+*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#71)*
 
-<p>A state is a dynamic property of an element that may change in response to
-user action or automated processes. Thus, they are different from attributes
-in an important point, which is frequency of change.</p>
+<p>Results of hit testing on a view's semantic tree which is implemented by
+Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>checked</code></td>
+            <td><code>node_id</code></td>
             <td>
-                <code>bool</code>
+                <code>uint32</code>
             </td>
-            <td><p>DEPRECATED</p>
+            <td><p>Unique ID that represents a node in a particular UI.
+Zero is assumed to be the root node and the only entry point to the tree.
+node_id will not be filled when there is no hit.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>checked_state</code></td>
+            <td><code>path_from_root</code></td>
             <td>
-                <code><a class='link' href='#CheckedState'>CheckedState</a></code>
+                <code>vector&lt;uint32&gt;[256]</code>
             </td>
-            <td><p>State of a checkbox.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>selected</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the element is currently selected.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>hidden</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Whether the element is currently hidden or marked invisible by the framework.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>value</code></td>
-            <td>
-                <code>string[16384]</code>
-            </td>
-            <td><p>The user-entered value of the element, if applicable. If longer than MAX_VALUE_SIZE the
-client is responsible for truncating.</p>
+            <td><p>The ordered list of node ids which represent path from root node to the hit node.</p>
 </td>
         </tr></table>
 
@@ -486,34 +462,58 @@ have only one parent.</p>
 </td>
         </tr></table>
 
-### Hit {#Hit}
+### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/semantics_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#71)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#70)*
 
-<p>Results of hit testing on a view's semantic tree which is implemented by
-Runtimes(like Flutter/Chrome) and sent to Accessibility.</p>
+<p>A state is a dynamic property of an element that may change in response to
+user action or automated processes. Thus, they are different from attributes
+in an important point, which is frequency of change.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>node_id</code></td>
+            <td><code>checked</code></td>
             <td>
-                <code>uint32</code>
+                <code>bool</code>
             </td>
-            <td><p>Unique ID that represents a node in a particular UI.
-Zero is assumed to be the root node and the only entry point to the tree.
-node_id will not be filled when there is no hit.</p>
+            <td><p>DEPRECATED</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>path_from_root</code></td>
+            <td><code>checked_state</code></td>
             <td>
-                <code>vector&lt;uint32&gt;[256]</code>
+                <code><a class='link' href='#CheckedState'>CheckedState</a></code>
             </td>
-            <td><p>The ordered list of node ids which represent path from root node to the hit node.</p>
+            <td><p>State of a checkbox.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>selected</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the element is currently selected.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>hidden</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the element is currently hidden or marked invisible by the framework.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>value</code></td>
+            <td>
+                <code>string[16384]</code>
+            </td>
+            <td><p>The user-entered value of the element, if applicable. If longer than MAX_VALUE_SIZE the
+client is responsible for truncating.</p>
 </td>
         </tr></table>
 
@@ -526,22 +526,22 @@ node_id will not be filled when there is no hit.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_TREE_DEPTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#11">MAX_TREE_DEPTH</a></td>
-            <td>
-                    <code>256</code>
-                </td>
-                <td><code>uint64</code></td>
-            <td><p>Maximum depth of the semantic tree.</p>
-</td>
-        </tr>
-    <tr id="MAX_FAN_OUT">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_FAN_OUT">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#14">MAX_FAN_OUT</a></td>
             <td>
                     <code>20000</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum number of children for a node in the semantic tree.</p>
+</td>
+        </tr>
+    <tr id="MAX_LABEL_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#20">MAX_LABEL_SIZE</a></td>
+            <td>
+                    <code>16384</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>Maximum size of a label string, in bytes.</p>
 </td>
         </tr>
     <tr id="MAX_NODES_PER_UPDATE">
@@ -553,13 +553,13 @@ node_id will not be filled when there is no hit.</p>
             <td><p>Maximum number of semantic nodes that may be sent in a single update.</p>
 </td>
         </tr>
-    <tr id="MAX_LABEL_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#20">MAX_LABEL_SIZE</a></td>
+    <tr id="MAX_TREE_DEPTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/semantics_manager.fidl#11">MAX_TREE_DEPTH</a></td>
             <td>
-                    <code>16384</code>
+                    <code>256</code>
                 </td>
                 <td><code>uint64</code></td>
-            <td><p>Maximum size of a label string, in bytes.</p>
+            <td><p>Maximum depth of the semantic tree.</p>
 </td>
         </tr>
     <tr id="MAX_VALUE_SIZE">

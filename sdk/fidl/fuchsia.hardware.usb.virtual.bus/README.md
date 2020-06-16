@@ -9,9 +9,9 @@
 *Defined in [fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.virtual.bus/usb-virtual-bus.fidl#10)*
 
 
-### Enable {#Enable}
+### Connect {#Connect}
 
-<p>Enables the virtual bus.</p>
+<p>Simulates a USB connected event.</p>
 
 #### Request
 <table>
@@ -49,7 +49,7 @@
             </td>
         </tr></table>
 
-### Connect {#Connect}
+### Disconnect {#Disconnect}
 
 <p>Simulates a USB connected event.</p>
 
@@ -69,9 +69,9 @@
             </td>
         </tr></table>
 
-### Disconnect {#Disconnect}
+### Enable {#Enable}
 
-<p>Simulates a USB connected event.</p>
+<p>Enables the virtual bus.</p>
 
 #### Request
 <table>

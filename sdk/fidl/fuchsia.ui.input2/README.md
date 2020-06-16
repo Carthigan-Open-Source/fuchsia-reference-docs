@@ -5,37 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Keyboard {#Keyboard}
-*Defined in [fuchsia.ui.input2/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/keyboard.fidl#12)*
-
-<p>Components may request this service from their namespace to
-be notified of physical key events.</p>
-
-### SetListener {#SetListener}
-
-<p>Set key event listener for the specified View.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>view_ref</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
-            </td>
-        </tr><tr>
-            <td><code>listener</code></td>
-            <td>
-                <code><a class='link' href='#KeyListener'>KeyListener</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 ## KeyListener {#KeyListener}
 *Defined in [fuchsia.ui.input2/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/keyboard.fidl#23)*
 
@@ -71,6 +40,37 @@ This notification is triggered on the following conditions:</p>
                 <code><a class='link' href='#Status'>Status</a></code>
             </td>
         </tr></table>
+
+## Keyboard {#Keyboard}
+*Defined in [fuchsia.ui.input2/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/keyboard.fidl#12)*
+
+<p>Components may request this service from their namespace to
+be notified of physical key events.</p>
+
+### SetListener {#SetListener}
+
+<p>Set key event listener for the specified View.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+        </tr><tr>
+            <td><code>listener</code></td>
+            <td>
+                <code><a class='link' href='#KeyListener'>KeyListener</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 ## KeyboardLayoutState {#KeyboardLayoutState}
 *Defined in [fuchsia.ui.input2/layout.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/layout.fidl#13)*
@@ -158,46 +158,6 @@ subsequent calls return when the value changes.</p>
 
 
 ## **ENUMS**
-
-### KeyEventPhase {#KeyEventPhase}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.input2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/events.fidl#8)*
-
-<p>Phase of the keyboard key input.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>PRESSED</code></td>
-            <td><code>0</code></td>
-            <td><p>Key is pressed down.</p>
-</td>
-        </tr><tr>
-            <td><code>RELEASED</code></td>
-            <td><code>1</code></td>
-            <td><p>Key is released.</p>
-</td>
-        </tr></table>
-
-### Status {#Status}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.ui.input2/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/keyboard.fidl#28)*
-
-<p>Return type for clients key events listener.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>HANDLED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NOT_HANDLED</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr></table>
 
 ### Key {#Key}
 Type: <code>uint32</code>
@@ -872,6 +832,27 @@ Corresponds to USB HID page 0x0007 usage 0x0063</p>
             <td></td>
         </tr></table>
 
+### KeyEventPhase {#KeyEventPhase}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/events.fidl#8)*
+
+<p>Phase of the keyboard key input.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>PRESSED</code></td>
+            <td><code>0</code></td>
+            <td><p>Key is pressed down.</p>
+</td>
+        </tr><tr>
+            <td><code>RELEASED</code></td>
+            <td><code>1</code></td>
+            <td><p>Key is released.</p>
+</td>
+        </tr></table>
+
 ### SemanticKeyAction {#SemanticKeyAction}
 Type: <code>uint32</code>
 
@@ -1079,6 +1060,25 @@ such as closing a dialog or exiting full screen mode.</p>
             <td><code>178</code></td>
             <td><p>The Home key, which goes to the phone’s main screen.</p>
 </td>
+        </tr></table>
+
+### Status {#Status}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.ui.input2/keyboard.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/keyboard.fidl#28)*
+
+<p>Return type for clients key events listener.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>HANDLED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NOT_HANDLED</code></td>
+            <td><code>2</code></td>
+            <td></td>
         </tr></table>
 
 

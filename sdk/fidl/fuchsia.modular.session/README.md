@@ -11,6 +11,93 @@
 
 ## **TABLES**
 
+### AgentServiceIndexEntry {#AgentServiceIndexEntry}
+
+
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#134)*
+
+<p>A service and the URL of the agent known to provide that service.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>service_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The service name.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>agent_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
+            </td>
+            <td><p>The fuchsia component url for agent.</p>
+</td>
+        </tr></table>
+
+### AppConfig {#AppConfig}
+
+
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#125)*
+
+<p>Used to pass around configuration references to apps such as base shell,
+session shell, story shell, and agents.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>url</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>The fuchsia package url for app.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>args</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The arguments for the app.</p>
+</td>
+        </tr></table>
+
+### BaseShellConfig {#BaseShellConfig}
+
+
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#40)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>app_config</code></td>
+            <td>
+                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
+            </td>
+            <td><p>Contains the fuchsia package url and arguments to pass to the shell.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>keep_alive_after_login</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>When set to true, the base shell is kept alive after a log in. This is
+used for testing because current integration tests expect base shell
+to always be running.
+Default: false</p>
+</td>
+        </tr></table>
+
 ### BasemgrConfig {#BasemgrConfig}
 
 
@@ -84,61 +171,30 @@ removed with the completion of MF-10.</p>
 </td>
         </tr></table>
 
-### BaseShellConfig {#BaseShellConfig}
+### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#40)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#143)*
 
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>app_config</code></td>
-            <td>
-                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
-            </td>
-            <td><p>Contains the fuchsia package url and arguments to pass to the shell.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>keep_alive_after_login</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>When set to true, the base shell is kept alive after a log in. This is
-used for testing because current integration tests expect base shell
-to always be running.
-Default: false</p>
-</td>
-        </tr></table>
-
-### SessionShellMapEntry {#SessionShellMapEntry}
-
-
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#51)*
-
+<p>Contains the configurations for the modular framework components.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>name</code></td>
+            <td><code>basemgr_config</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='#BasemgrConfig'>BasemgrConfig</a></code>
             </td>
-            <td><p>The name of the session shell represented by its url.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>config</code></td>
+            <td><code>sessionmgr_config</code></td>
             <td>
-                <code><a class='link' href='#SessionShellConfig'>SessionShellConfig</a></code>
+                <code><a class='link' href='#SessionmgrConfig'>SessionmgrConfig</a></code>
             </td>
-            <td><p>The launch configurations for the session shell.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### SessionShellConfig {#SessionShellConfig}
@@ -187,10 +243,10 @@ Default: false</p>
 </td>
         </tr></table>
 
-### StoryShellConfig {#StoryShellConfig}
+### SessionShellMapEntry {#SessionShellMapEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#79)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#51)*
 
 
 
@@ -198,11 +254,19 @@ Default: false</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>app_config</code></td>
+            <td><code>name</code></td>
             <td>
-                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
+                <code>string[4096]</code>
             </td>
-            <td><p>Contains the fuchsia package url and arguments to pass to the shell.</p>
+            <td><p>The name of the session shell represented by its url.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='#SessionShellConfig'>SessionShellConfig</a></code>
+            </td>
+            <td><p>The launch configurations for the session shell.</p>
 </td>
         </tr></table>
 
@@ -309,87 +373,23 @@ restart it individually, preserving the session.</p>
 </td>
         </tr></table>
 
-### AppConfig {#AppConfig}
+### StoryShellConfig {#StoryShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#125)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#79)*
 
-<p>Used to pass around configuration references to apps such as base shell,
-session shell, story shell, and agents.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>url</code></td>
+            <td><code>app_config</code></td>
             <td>
-                <code>string[4096]</code>
+                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
             </td>
-            <td><p>The fuchsia package url for app.</p>
+            <td><p>Contains the fuchsia package url and arguments to pass to the shell.</p>
 </td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>args</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The arguments for the app.</p>
-</td>
-        </tr></table>
-
-### AgentServiceIndexEntry {#AgentServiceIndexEntry}
-
-
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#134)*
-
-<p>A service and the URL of the agent known to provide that service.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>service_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The service name.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>agent_url</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#component_url'>component_url</a></code>
-            </td>
-            <td><p>The fuchsia component url for agent.</p>
-</td>
-        </tr></table>
-
-### ModularConfig {#ModularConfig}
-
-
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#143)*
-
-<p>Contains the configurations for the modular framework components.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>basemgr_config</code></td>
-            <td>
-                <code><a class='link' href='#BasemgrConfig'>BasemgrConfig</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>sessionmgr_config</code></td>
-            <td>
-                <code><a class='link' href='#SessionmgrConfig'>SessionmgrConfig</a></code>
-            </td>
-            <td></td>
         </tr></table>
 
 

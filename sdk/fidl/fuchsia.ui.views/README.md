@@ -268,6 +268,28 @@ the ViewRef is valid.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### ViewHolderToken {#ViewHolderToken}
+*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#16)*
+
+<p>Token that uniquely identifies an attachment point for a <code>View</code> in the
+global scene graph.  Each <code>ViewHolderToken</code> has exactly one corresponding
+<code>ViewToken</code>.</p>
+<p>A Scenic client can reference contents from another client by creating a
+<code>ViewHolder</code> resource using this token.  The other client must also create
+a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>handle&lt;eventpair&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ViewRef {#ViewRef}
 *Defined in [fuchsia.ui.views/view_ref.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_ref.fidl#30)*
 
@@ -335,28 +357,6 @@ is not created.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ViewHolderToken {#ViewHolderToken}
-*Defined in [fuchsia.ui.views/view_token.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.views/view_token.fidl#16)*
-
-<p>Token that uniquely identifies an attachment point for a <code>View</code> in the
-global scene graph.  Each <code>ViewHolderToken</code> has exactly one corresponding
-<code>ViewToken</code>.</p>
-<p>A Scenic client can reference contents from another client by creating a
-<code>ViewHolder</code> resource using this token.  The other client must also create
-a <code>View</code> resource using the corresponding <code>ViewToken</code>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>handle&lt;eventpair&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### ViewToken {#ViewToken}

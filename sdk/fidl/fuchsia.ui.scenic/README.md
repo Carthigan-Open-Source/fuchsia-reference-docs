@@ -148,6 +148,23 @@ that create or modify resources.</p>
 
 
 
+### OnFramePresented {#OnFramePresented}
+
+<p>This event is fired whenever a set of one or more Present2s are
+presented simultaenously, and are therefore no longer in flight.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>frame_presented_info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FramePresentedInfo'>FramePresentedInfo</a></code>
+            </td>
+        </tr></table>
+
 ### Present {#Present}
 
 <p>Present all previously enqueued operations.  In order to pipeline the
@@ -301,23 +318,6 @@ what arguments are passed in and their role.</p>
             <td><code>request_presentation_times_info</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FuturePresentationTimes'>FuturePresentationTimes</a></code>
-            </td>
-        </tr></table>
-
-### OnFramePresented {#OnFramePresented}
-
-<p>This event is fired whenever a set of one or more Present2s are
-presented simultaenously, and are therefore no longer in flight.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>frame_presented_info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.scenic.scheduling/'>fuchsia.scenic.scheduling</a>/<a class='link' href='../fuchsia.scenic.scheduling/#FramePresentedInfo'>FramePresentedInfo</a></code>
             </td>
         </tr></table>
 
@@ -582,18 +582,18 @@ least one future time.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayOwnedSignal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#51">displayOwnedSignal</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="displayNotOwnedSignal">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#52">displayNotOwnedSignal</a></td>
             <td>
-                    <code>33554432</code>
+                    <code>16777216</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
-    <tr id="displayNotOwnedSignal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#52">displayNotOwnedSignal</a></td>
+    <tr id="displayOwnedSignal">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#51">displayOwnedSignal</a></td>
             <td>
-                    <code>16777216</code>
+                    <code>33554432</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>

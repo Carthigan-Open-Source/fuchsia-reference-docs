@@ -5,105 +5,15 @@
 
 ## **PROTOCOLS**
 
+## AdvertisingHandle {#AdvertisingHandle}
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#83)*
+
+<p>Capability that is valid for the duration of advertising. The caller can close the handle to
+stop advertising. If the system internally stops advertising for any reason, the handle will be
+closed to communicate this to the client.</p>
+
 ## Central {#Central}
 *Defined in [fuchsia.bluetooth.le/central.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/central.fidl#11)*
-
-
-### GetPeripherals {#GetPeripherals}
-
-<p>Returns the list of peripherals that are known to the system from previous scan, connection,
-and/or bonding procedures. The results can be filtered based on service UUIDs that are known to
-be present on the peripheral.</p>
-<p>This method only returns peripherals (i.e. connectable devices).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>service_uuids</code></td>
-            <td>
-                <code>vector&lt;string&gt;?</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>peripherals</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RemoteDevice'>RemoteDevice</a>&gt;</code>
-            </td>
-        </tr></table>
-
-### GetPeripheral {#GetPeripheral}
-
-<p>Returns information about a single peripheral that is known to the system from previous scan,
-connection, and/or bonding procedures based on its unique identifier. Returns null if
-<code>identifier</code> is not recognized.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>identifier</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>peripheral</code></td>
-            <td>
-                <code><a class='link' href='#RemoteDevice'>RemoteDevice</a>?</code>
-            </td>
-        </tr></table>
-
-### StartScan {#StartScan}
-
-<p>Initiates a scan session for nearby peripherals and broadcasters. Discovered devices will be
-reported via CentralDelegate.OnDeviceDiscovered(). If a scan session is already in progress,
-<code>filter</code> will replace the existing session's filter.</p>
-<p>If <code>filter</code> is null or empty (i.e. none of its fields has been populated) then the delegate
-will be notified for all discoverable devices that are found. This is not recommended; clients
-should generally filter results by at least one of <code>filter.service_uuids</code>,
-<code>filter.service_data</code>, and/or <code>filter.manufacturer_identifier</code>.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>filter</code></td>
-            <td>
-                <code><a class='link' href='#ScanFilter'>ScanFilter</a>?</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
-### StopScan {#StopScan}
-
-<p>Terminate a previously started scan session.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
 
 
 ### ConnectPeripheral {#ConnectPeripheral}
@@ -170,20 +80,58 @@ indicate an error.</p>
             </td>
         </tr></table>
 
-### OnScanStateChanged {#OnScanStateChanged}
+### GetPeripheral {#GetPeripheral}
 
-<p>Called when the scan state changes, e.g. when a scan session terminates due to a call to
-Central.StopScan() or another unexpected condition.</p>
+<p>Returns information about a single peripheral that is known to the system from previous scan,
+connection, and/or bonding procedures based on its unique identifier. Returns null if
+<code>identifier</code> is not recognized.</p>
 
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>identifier</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>scanning</code></td>
+            <td><code>peripheral</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#RemoteDevice'>RemoteDevice</a>?</code>
+            </td>
+        </tr></table>
+
+### GetPeripherals {#GetPeripherals}
+
+<p>Returns the list of peripherals that are known to the system from previous scan, connection,
+and/or bonding procedures. The results can be filtered based on service UUIDs that are known to
+be present on the peripheral.</p>
+<p>This method only returns peripherals (i.e. connectable devices).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>service_uuids</code></td>
+            <td>
+                <code>vector&lt;string&gt;?</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peripherals</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RemoteDevice'>RemoteDevice</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -221,22 +169,105 @@ available.</p>
             </td>
         </tr></table>
 
+### OnScanStateChanged {#OnScanStateChanged}
+
+<p>Called when the scan state changes, e.g. when a scan session terminates due to a call to
+Central.StopScan() or another unexpected condition.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>scanning</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+### StartScan {#StartScan}
+
+<p>Initiates a scan session for nearby peripherals and broadcasters. Discovered devices will be
+reported via CentralDelegate.OnDeviceDiscovered(). If a scan session is already in progress,
+<code>filter</code> will replace the existing session's filter.</p>
+<p>If <code>filter</code> is null or empty (i.e. none of its fields has been populated) then the delegate
+will be notified for all discoverable devices that are found. This is not recommended; clients
+should generally filter results by at least one of <code>filter.service_uuids</code>,
+<code>filter.service_data</code>, and/or <code>filter.manufacturer_identifier</code>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filter</code></td>
+            <td>
+                <code><a class='link' href='#ScanFilter'>ScanFilter</a>?</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
+            </td>
+        </tr></table>
+
+### StopScan {#StopScan}
+
+<p>Terminate a previously started scan session.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
 ## Connection {#Connection}
 *Defined in [fuchsia.bluetooth.le/peer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peer.fidl#33)*
 
 <p>Protocol that represents the connection to a peer. This can be used to interact with GATT
 services and establish L2CAP channels.</p>
 
-## AdvertisingHandle {#AdvertisingHandle}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#83)*
-
-<p>Capability that is valid for the duration of advertising. The caller can close the handle to
-stop advertising. If the system internally stops advertising for any reason, the handle will be
-closed to communicate this to the client.</p>
-
 ## Peripheral {#Peripheral}
 *Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#87)*
 
+
+### OnPeerConnected {#OnPeerConnected}
+
+<p>Event delivered when a remote LE central initiates a connection to this Peripheral when
+connectable advertising is enabled via
+<a class='link' href='#Peripheral.StartAdvertising'>Peripheral.StartAdvertising</a>.</p>
+<p>The returned <a class='link' href='#Connection'>Connection</a> handle can be used to interact with the
+peer. It also represents a peripheral's ownership over the connection: the client can drop
+the handle to request a disconnection. Similarly, the handle is closed by the system to
+indicate that the connection to the peer has been lost.</p>
+<ul>
+<li>request <code>peer</code> Information about the central that initiated the connection.</li>
+<li>request <code>handle</code> Represents the connection.</li>
+</ul>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>peer</code></td>
+            <td>
+                <code><a class='link' href='#Peer'>Peer</a></code>
+            </td>
+        </tr><tr>
+            <td><code>connection</code></td>
+            <td>
+                <code><a class='link' href='#Connection'>Connection</a></code>
+            </td>
+        </tr></table>
 
 ### StartAdvertising {#StartAdvertising}
 
@@ -287,145 +318,9 @@ initiated. In this case the <code>handle</code> will be closed.</li>
             </td>
         </tr></table>
 
-### OnPeerConnected {#OnPeerConnected}
-
-<p>Event delivered when a remote LE central initiates a connection to this Peripheral when
-connectable advertising is enabled via
-<a class='link' href='#Peripheral.StartAdvertising'>Peripheral.StartAdvertising</a>.</p>
-<p>The returned <a class='link' href='#Connection'>Connection</a> handle can be used to interact with the
-peer. It also represents a peripheral's ownership over the connection: the client can drop
-the handle to request a disconnection. Similarly, the handle is closed by the system to
-indicate that the connection to the peer has been lost.</p>
-<ul>
-<li>request <code>peer</code> Information about the central that initiated the connection.</li>
-<li>request <code>handle</code> Represents the connection.</li>
-</ul>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>peer</code></td>
-            <td>
-                <code><a class='link' href='#Peer'>Peer</a></code>
-            </td>
-        </tr><tr>
-            <td><code>connection</code></td>
-            <td>
-                <code><a class='link' href='#Connection'>Connection</a></code>
-            </td>
-        </tr></table>
-
 
 
 ## **STRUCTS**
-
-### ServiceData {#ServiceData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#10)*
-
-<p>Entry in the <code>service_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>uuid</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ManufacturerData {#ManufacturerData}
-*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#16)*
-
-<p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>company_id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Peripheral_StartAdvertising_Response {#Peripheral_StartAdvertising_Response}
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#108)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ServiceDataEntry {#ServiceDataEntry}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#10)*
-
-<p>[[DEPRECATED]]</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>uuid</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ManufacturerSpecificDataEntry {#ManufacturerSpecificDataEntry}
-*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#16)*
-
-<p>[[DEPRECATED]]</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>company_id</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
 
 ### AdvertisingDataDeprecated {#AdvertisingDataDeprecated}
 *Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#23)*
@@ -502,6 +397,63 @@ These are full URIs (they are encoded/decoded automatically)</p>
 </td>
             <td>No default</td>
         </tr>
+</table>
+
+### ManufacturerData {#ManufacturerData}
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#16)*
+
+<p>Entry in the <code>manufacturer_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>company_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ManufacturerSpecificDataEntry {#ManufacturerSpecificDataEntry}
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#16)*
+
+<p>[[DEPRECATED]]</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>company_id</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Peripheral_StartAdvertising_Response {#Peripheral_StartAdvertising_Response}
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#108)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### RemoteDevice {#RemoteDevice}
@@ -621,9 +573,92 @@ loss calculation;</li>
         </tr>
 </table>
 
+### ServiceData {#ServiceData}
+*Defined in [fuchsia.bluetooth.le/advertising_data.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/advertising_data.fidl#10)*
+
+<p>Entry in the <code>service_data</code> field of a <a class='link' href='#AdvertisingData'>AdvertisingData</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>uuid</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ServiceDataEntry {#ServiceDataEntry}
+*Defined in [fuchsia.bluetooth.le/types_deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/types_deprecated.fidl#10)*
+
+<p>[[DEPRECATED]]</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>uuid</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
+
+### AdvertisingModeHint {#AdvertisingModeHint}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#35)*
+
+<p>A client can indicate the transmission rate of advertising packets by specifying a mode. The
+mode provides a hint to the system when configuring the controller with advertising interval and
+window parameters.</p>
+<p>The mode affects how quickly a scanner or central is able to discover the peripheral; however it
+can have an adverse effect on power consumption. While the system will try to honor a client's
+request, it is not guaranteed to do so.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>VERY_FAST</code></td>
+            <td><code>1</code></td>
+            <td><p>Advertise with a very short interval and window for fast discovery at the cost of higher
+power consumption. This corresponds to a 30-60ms interval on the 1M PHYs and 90-180ms on the
+coded PHY.</p>
+</td>
+        </tr><tr>
+            <td><code>FAST</code></td>
+            <td><code>2</code></td>
+            <td><p>Advertise with a short interval and window that uses less power than <code>VERY_FAST</code>.
+This corresponds to a 100-150ms interval on the 1M PHYs and 300-450ms on the coded PHY.</p>
+</td>
+        </tr><tr>
+            <td><code>SLOW</code></td>
+            <td><code>3</code></td>
+            <td><p>Advertise with a moderate interval and window. This corresponds to 1-1.2s on the 1M PHYs and 3s
+on the coded PHY.</p>
+</td>
+        </tr></table>
 
 ### PeripheralError {#PeripheralError}
 Type: <code>uint32</code>
@@ -663,41 +698,6 @@ parameters.</p>
             <td><code>FAILED</code></td>
             <td><code>6</code></td>
             <td><p>Advertising could not be initiated due to a hardware or system error.</p>
-</td>
-        </tr></table>
-
-### AdvertisingModeHint {#AdvertisingModeHint}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#35)*
-
-<p>A client can indicate the transmission rate of advertising packets by specifying a mode. The
-mode provides a hint to the system when configuring the controller with advertising interval and
-window parameters.</p>
-<p>The mode affects how quickly a scanner or central is able to discover the peripheral; however it
-can have an adverse effect on power consumption. While the system will try to honor a client's
-request, it is not guaranteed to do so.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>VERY_FAST</code></td>
-            <td><code>1</code></td>
-            <td><p>Advertise with a very short interval and window for fast discovery at the cost of higher
-power consumption. This corresponds to a 30-60ms interval on the 1M PHYs and 90-180ms on the
-coded PHY.</p>
-</td>
-        </tr><tr>
-            <td><code>FAST</code></td>
-            <td><code>2</code></td>
-            <td><p>Advertise with a short interval and window that uses less power than <code>VERY_FAST</code>.
-This corresponds to a 100-150ms interval on the 1M PHYs and 300-450ms on the coded PHY.</p>
-</td>
-        </tr><tr>
-            <td><code>SLOW</code></td>
-            <td><code>3</code></td>
-            <td><p>Advertise with a moderate interval and window. This corresponds to 1-1.2s on the 1M PHYs and 3s
-on the coded PHY.</p>
 </td>
         </tr></table>
 
@@ -781,6 +781,68 @@ for code-points used by the system to compress the scheme to save space in the p
 </td>
         </tr></table>
 
+### AdvertisingParameters {#AdvertisingParameters}
+
+
+*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#51)*
+
+<p>Represents the parameters for configuring advertisements.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
+            </td>
+            <td><p>The fields that will be encoded in the data section of advertising packets.</p>
+<p>This field is required.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>scan_response</code></td>
+            <td>
+                <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
+            </td>
+            <td><p>The fields that are to be sent in a scan response packet. Clients may use this to send
+additional data that does not fit inside an advertising packet on platforms that do not
+support the advertising data length extensions.</p>
+<p>If present advertisements will be configured to be scannable.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>mode_hint</code></td>
+            <td>
+                <code><a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a></code>
+            </td>
+            <td><p>The desired advertising frequency. See <a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a>.
+Defaults to <a class='link' href='#AdvertisingModeHint.SLOW'>AdvertisingModeHint.SLOW</a> if not present.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>connectable</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>[[DEPRECATED]]: Prefer to use the ConnectionOptions field for new code.
+If present and true then the controller will broadcast connectable advertisements which
+allows remote LE centrals to initiate a connection to the Peripheral. If false or otherwise
+not present then the advertisements will be non-connectable.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>connection_options</code></td>
+            <td>
+                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
+            </td>
+            <td><p>If present, the controller will broadcast connectable advertisements which allow remote LE
+centrals to initiate connections to the Peripheral. The fields of ConnectionOptions will
+configure any connections set up from advertising.</p>
+</td>
+        </tr></table>
+
 ### ConnectionOptions {#ConnectionOptions}
 
 
@@ -851,68 +913,6 @@ broadcaster role.</p>
             </td>
             <td><p>Advertising and scan response data broadcast by this peer. Present in broadcasters and
 peripherals.</p>
-</td>
-        </tr></table>
-
-### AdvertisingParameters {#AdvertisingParameters}
-
-
-*Defined in [fuchsia.bluetooth.le/peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/peripheral.fidl#51)*
-
-<p>Represents the parameters for configuring advertisements.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
-            </td>
-            <td><p>The fields that will be encoded in the data section of advertising packets.</p>
-<p>This field is required.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>scan_response</code></td>
-            <td>
-                <code><a class='link' href='#AdvertisingData'>AdvertisingData</a></code>
-            </td>
-            <td><p>The fields that are to be sent in a scan response packet. Clients may use this to send
-additional data that does not fit inside an advertising packet on platforms that do not
-support the advertising data length extensions.</p>
-<p>If present advertisements will be configured to be scannable.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>mode_hint</code></td>
-            <td>
-                <code><a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a></code>
-            </td>
-            <td><p>The desired advertising frequency. See <a class='link' href='#AdvertisingModeHint'>AdvertisingModeHint</a>.
-Defaults to <a class='link' href='#AdvertisingModeHint.SLOW'>AdvertisingModeHint.SLOW</a> if not present.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>connectable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>[[DEPRECATED]]: Prefer to use the ConnectionOptions field for new code.
-If present and true then the controller will broadcast connectable advertisements which
-allows remote LE centrals to initiate a connection to the Peripheral. If false or otherwise
-not present then the advertisements will be non-connectable.</p>
-</td>
-        </tr><tr>
-            <td>5</td>
-            <td><code>connection_options</code></td>
-            <td>
-                <code><a class='link' href='#ConnectionOptions'>ConnectionOptions</a></code>
-            </td>
-            <td><p>If present, the controller will broadcast connectable advertisements which allow remote LE
-centrals to initiate connections to the Peripheral. The fields of ConnectionOptions will
-configure any connections set up from advertising.</p>
 </td>
         </tr></table>
 

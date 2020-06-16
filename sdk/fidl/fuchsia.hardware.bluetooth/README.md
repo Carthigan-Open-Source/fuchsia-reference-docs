@@ -34,10 +34,10 @@ device.</p>
 *Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl#10)*
 
 
-### OpenCommandChannel {#OpenCommandChannel}
+### OpenAclDataChannel {#OpenAclDataChannel}
 
-<p>Opens a command/event channel on the provided handle. The zircon channel
-is closed in the event of an error opening the hci channel or if the hci
+<p>Opens a acl data channel on the provided handle. The zircon channel is
+closed in the event of an error opening the hci channel or if the hci
 channel is already associated with a handle to another zircon channel.</p>
 
 #### Request
@@ -52,10 +52,10 @@ channel is already associated with a handle to another zircon channel.</p>
 
 
 
-### OpenAclDataChannel {#OpenAclDataChannel}
+### OpenCommandChannel {#OpenCommandChannel}
 
-<p>Opens a acl data channel on the provided handle. The zircon channel is
-closed in the event of an error opening the hci channel or if the hci
+<p>Opens a command/event channel on the provided handle. The zircon channel
+is closed in the event of an error opening the hci channel or if the hci
 channel is already associated with a handle to another zircon channel.</p>
 
 #### Request

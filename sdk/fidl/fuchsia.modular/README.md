@@ -72,7 +72,7 @@ StoryCommand.AddMod/surface_relation_parent.</p>
 
 
 ## AgentContext {#AgentContext}
-*Defined in [fuchsia.modular/agent_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent_context.fidl#11)*
+*Defined in [fuchsia.modular/agent_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent/agent_context.fidl#9)*
 
 <p>An instance of this service is exposed to agents in their namespace.</p>
 
@@ -88,22 +88,6 @@ namespace/environment for Modules.</p>
             <td><code>request</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ComponentContext'>ComponentContext</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### GetTokenManager {#GetTokenManager}
-
-<p>The auth token manager this Agent may use for accessing external services.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.auth/'>fuchsia.auth</a>/<a class='link' href='../fuchsia.auth/#TokenManager'>TokenManager</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -160,9 +144,7 @@ connect to it.</p>
 to connect to services provided by agents. See
 /docs/concepts/modular/guide/how_to_write_an_agent_cc.md for an example.</p>
 <p>Connects to an agent that provides the given <code>request.service_name</code>, and
-then connects the given <code>request.channel</code> to that service.
-<code>request.agent_controller</code> must be kept alive until the service is no
-longer required.</p>
+then connects the given <code>request.channel</code> to that service.</p>
 <p>If an error is encountered, the <code>request.channel</code> will be closed with
 a status code, such as:</p>
 <ul>
@@ -183,117 +165,6 @@ the agent (either specified or discovered)</li>
         </tr></table>
 
 
-
-## Lifecycle {#Lifecycle}
-*Defined in [fuchsia.modular/lifecycle.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/lifecycle/lifecycle.fidl#9)*
-
-<p>An interface implemented by applications that wish to terminate gracefully.</p>
-
-### Terminate {#Terminate}
-
-<p>The client of this application has requested that this application
-terminate gracefully.</p>
-<p>If the application does not terminate itself in a timely manner, the client
-may forcibly terminate the application.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## ModuleContext {#ModuleContext}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#10)*
-
-<p>This interface is exposed to all Module instances in a story. It allows to
-create Link instances and run more Module instances.</p>
-
-### RemoveSelfFromStory {#RemoveSelfFromStory}
-
-<p>When a module calls [RemoveSelfFromStory()] the framework will stop the
-module and remove it from the story. If there are no more running modules
-in the story the story will be deleted.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-## OngoingActivity {#OngoingActivity}
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#20)*
-
-<p>This interface defines the protocol over which a Module can communicate about
-an ongoing activity to the framework. It is provided to Modules via
-ModuleContext.StartOngoingActivity().</p>
-
-## ModuleController {#ModuleController}
-*Defined in [fuchsia.modular/module_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_controller.fidl#12)*
-
-<p>This interface is used by the caller of ModuleContext.StartModule() to
-control the started Module instance.</p>
-<p>Closing this connection doesn't affect its Module instance; it just
-relinquishes the ability of the caller to control the Module instance.</p>
-
-### Focus {#Focus}
-
-<p>Requests that this module become the focused module in the story.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Defocus {#Defocus}
-
-<p>Requests that this module be hidden in the story.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### Stop {#Stop}
-
-<p>Requests the Module instance to stop. The running Module component's
-Lifecycle::Terminate() method is called, the instance is shut down and
-state within the framework is cleaned up.</p>
-<p>The result callback is called once the Module's runtime has been torn down.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### OnStateChange {#OnStateChange}
-
-<p>Called with the current state when it changes.
-DEPRECATED: Do not use this. ModuleState is a framework-internal concept
-and should not be exposed outside.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>new_state</code></td>
-            <td>
-                <code><a class='link' href='#ModuleState'>ModuleState</a></code>
-            </td>
-        </tr></table>
 
 ## FocusController {#FocusController}
 *Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#21)*
@@ -338,28 +209,6 @@ and visible stories on this device.</p>
 
 
 
-## FocusRequestWatcher {#FocusRequestWatcher}
-*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#30)*
-
-<p>Implemented by session shell. OnFocusRequest() gets called whenever there
-is a new request to change focus on this device. Requests can be
-made via FocusProvider.Request().</p>
-
-### OnFocusRequest {#OnFocusRequest}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
 ## FocusProvider {#FocusProvider}
 *Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#37)*
 
@@ -386,6 +235,26 @@ their namespace. Focus is persisted on the ledger.</p>
             </td>
         </tr></table>
 
+### Request {#Request}
+
+<p>Requests session shell to change focus on this device. If session shell
+responds to this request, focus shall be taken away from
+previously focused story and an update will be sent on
+FocusWatcher.OnFocusChange(). If <code>story_id</code> is NULL, the timeline
+is brought back into focus.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_id</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+        </tr></table>
+
+
+
 ### Watch {#Watch}
 
 <p>Watches for change in focus on any of the user's devices.</p>
@@ -402,13 +271,15 @@ their namespace. Focus is persisted on the ledger.</p>
 
 
 
-### Request {#Request}
+## FocusRequestWatcher {#FocusRequestWatcher}
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#30)*
 
-<p>Requests session shell to change focus on this device. If session shell
-responds to this request, focus shall be taken away from
-previously focused story and an update will be sent on
-FocusWatcher.OnFocusChange(). If <code>story_id</code> is NULL, the timeline
-is brought back into focus.</p>
+<p>Implemented by session shell. OnFocusRequest() gets called whenever there
+is a new request to change focus on this device. Requests can be
+made via FocusProvider.Request().</p>
+
+### OnFocusRequest {#OnFocusRequest}
+
 
 #### Request
 <table>
@@ -416,7 +287,7 @@ is brought back into focus.</p>
     <tr>
             <td><code>story_id</code></td>
             <td>
-                <code>string?</code>
+                <code>string</code>
             </td>
         </tr></table>
 
@@ -442,6 +313,179 @@ changes.</p>
         </tr></table>
 
 
+
+## Lifecycle {#Lifecycle}
+*Defined in [fuchsia.modular/lifecycle.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/lifecycle/lifecycle.fidl#9)*
+
+<p>An interface implemented by applications that wish to terminate gracefully.</p>
+
+### Terminate {#Terminate}
+
+<p>The client of this application has requested that this application
+terminate gracefully.</p>
+<p>If the application does not terminate itself in a timely manner, the client
+may forcibly terminate the application.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## ModuleContext {#ModuleContext}
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#10)*
+
+<p>This interface is exposed to all Module instances in a story. It allows to
+create Link instances and run more Module instances.</p>
+
+### RemoveSelfFromStory {#RemoveSelfFromStory}
+
+<p>When a module calls [RemoveSelfFromStory()] the framework will stop the
+module and remove it from the story. If there are no more running modules
+in the story the story will be deleted.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+## ModuleController {#ModuleController}
+*Defined in [fuchsia.modular/module_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_controller.fidl#12)*
+
+<p>This interface is used by the caller of ModuleContext.StartModule() to
+control the started Module instance.</p>
+<p>Closing this connection doesn't affect its Module instance; it just
+relinquishes the ability of the caller to control the Module instance.</p>
+
+### Defocus {#Defocus}
+
+<p>Requests that this module be hidden in the story.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### Focus {#Focus}
+
+<p>Requests that this module become the focused module in the story.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### OnStateChange {#OnStateChange}
+
+<p>Called with the current state when it changes.
+DEPRECATED: Do not use this. ModuleState is a framework-internal concept
+and should not be exposed outside.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>new_state</code></td>
+            <td>
+                <code><a class='link' href='#ModuleState'>ModuleState</a></code>
+            </td>
+        </tr></table>
+
+### Stop {#Stop}
+
+<p>Requests the Module instance to stop. The running Module component's
+Lifecycle::Terminate() method is called, the instance is shut down and
+state within the framework is cleaned up.</p>
+<p>The result callback is called once the Module's runtime has been torn down.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## OngoingActivity {#OngoingActivity}
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#20)*
+
+<p>This interface defines the protocol over which a Module can communicate about
+an ongoing activity to the framework. It is provided to Modules via
+ModuleContext.StartOngoingActivity().</p>
+
+## PuppetMaster {#PuppetMaster}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#52)*
+
+
+### ControlStory {#ControlStory}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#StoryPuppetMaster'>StoryPuppetMaster</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### DeleteStory {#DeleteStory}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### GetStories {#GetStories}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_names</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
 
 ## SessionRestartController {#SessionRestartController}
 *Defined in [fuchsia.modular/session_restart_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_restart_controller.fidl#10)*
@@ -701,136 +745,18 @@ arrives here.</p>
 
 
 
-## PuppetMaster {#PuppetMaster}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#52)*
+## StoryController {#StoryController}
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#12)*
 
-
-### ControlStory {#ControlStory}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#StoryPuppetMaster'>StoryPuppetMaster</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### DeleteStory {#DeleteStory}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### GetStories {#GetStories}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_names</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-## StoryPuppetMaster {#StoryPuppetMaster}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#75)*
-
-
-### Enqueue {#Enqueue}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>commands</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StoryCommand'>StoryCommand</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### Execute {#Execute}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#ExecuteResult'>ExecuteResult</a></code>
-            </td>
-        </tr></table>
-
-### SetStoryInfoExtra {#SetStoryInfoExtra}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_info_extra</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StoryInfoExtraEntry'>StoryInfoExtraEntry</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Result'>StoryPuppetMaster_SetStoryInfoExtra_Result</a></code>
-            </td>
-        </tr></table>
+<p>Used by the clients of StoryProvider (SessionShell) to interact with a single
+story. Created by StoryProvider.</p>
+<p>If <code>StoryController</code> is closed, the <code>StoryState</code> associated with this story
+does not change.</p>
 
 ### Annotate {#Annotate}
 
-<p>Attach the <code>annotations</code> to the story. If the story does not yet exist,
-it will be created.</p>
-<p>Existing annotations with the same key will be overwritten, or
-deleted if new value is null.</p>
+<p>Attach the <code>annotations</code> to the story.</p>
+<p>Existing annotations with the same key will be overwritten.</p>
 
 #### Request
 <table>
@@ -849,17 +775,9 @@ deleted if new value is null.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#StoryPuppetMaster_Annotate_Result'>StoryPuppetMaster_Annotate_Result</a></code>
+                <code><a class='link' href='#StoryController_Annotate_Result'>StoryController_Annotate_Result</a></code>
             </td>
         </tr></table>
-
-## StoryController {#StoryController}
-*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#12)*
-
-<p>Used by the clients of StoryProvider (SessionShell) to interact with a single
-story. Created by StoryProvider.</p>
-<p>If <code>StoryController</code> is closed, the <code>StoryState</code> associated with this story
-does not change.</p>
 
 ### GetInfo {#GetInfo}
 
@@ -960,86 +878,6 @@ for the holder of a StoryController to provide a watcher.</p>
 
 
 
-### Annotate {#Annotate}
-
-<p>Attach the <code>annotations</code> to the story.</p>
-<p>Existing annotations with the same key will be overwritten.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[50]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#StoryController_Annotate_Result'>StoryController_Annotate_Result</a></code>
-            </td>
-        </tr></table>
-
-## StoryWatcher {#StoryWatcher}
-*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#45)*
-
-<p>Implemented by the client calling StoryController.Watch().</p>
-
-### OnStateChange {#OnStateChange}
-
-<p>Called with the current state right after registration, and subsequently
-when the state changes.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>new_state</code></td>
-            <td>
-                <code><a class='link' href='#StoryState'>StoryState</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnModuleAdded {#OnModuleAdded}
-
-<p>DEPRECATED</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>module_data</code></td>
-            <td>
-                <code><a class='link' href='#ModuleData'>ModuleData</a></code>
-            </td>
-        </tr></table>
-
-
-
-### OnModuleFocused {#OnModuleFocused}
-
-<p>DEPRECATED</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>module_path</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## StoryProvider {#StoryProvider}
 *Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_provider.fidl#13)*
 
@@ -1047,6 +885,29 @@ when the state changes.</p>
 operate on stories for the user.</p>
 <p>Closing a <code>StoryProvider</code> connection has no effect on the state of the
 framework.</p>
+
+### GetController {#GetController}
+
+<p>Obtains a controller for a previously created story identified by its story
+ID. Obtaining the controller doesn't run it yet. If the story doesn't
+exist, the interface request is closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr><tr>
+            <td><code>request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#StoryController'>StoryController</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### GetStories {#GetStories}
 
@@ -1150,29 +1011,6 @@ exist, returns null.</p>
                 <code><a class='link' href='#StoryInfo2'>StoryInfo2</a></code>
             </td>
         </tr></table>
-
-### GetController {#GetController}
-
-<p>Obtains a controller for a previously created story identified by its story
-ID. Obtaining the controller doesn't run it yet. If the story doesn't
-exist, the interface request is closed.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#StoryController'>StoryController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
 
 ### Watch {#Watch}
 
@@ -1297,6 +1135,96 @@ OnChange() will not be called first.</p>
 
 
 
+## StoryPuppetMaster {#StoryPuppetMaster}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#75)*
+
+
+### Annotate {#Annotate}
+
+<p>Attach the <code>annotations</code> to the story. If the story does not yet exist,
+it will be created.</p>
+<p>Existing annotations with the same key will be overwritten, or
+deleted if new value is null.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[50]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StoryPuppetMaster_Annotate_Result'>StoryPuppetMaster_Annotate_Result</a></code>
+            </td>
+        </tr></table>
+
+### Enqueue {#Enqueue}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>commands</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StoryCommand'>StoryCommand</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### Execute {#Execute}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ExecuteResult'>ExecuteResult</a></code>
+            </td>
+        </tr></table>
+
+### SetStoryInfoExtra {#SetStoryInfoExtra}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_info_extra</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StoryInfoExtraEntry'>StoryInfoExtraEntry</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Result'>StoryPuppetMaster_SetStoryInfoExtra_Result</a></code>
+            </td>
+        </tr></table>
+
 ## StoryShell {#StoryShell}
 *Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#21)*
 
@@ -1308,21 +1236,6 @@ The view token is sent to the separate View service. This way, the story
 shell may be implemented as a flutter component.</p>
 <p>Teardown may occur via the session shell calling StoryController.Stop(), the
 sessionmgr being terminated, or by the system shutting down.</p>
-
-### Initialize {#Initialize}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_shell_context</code></td>
-            <td>
-                <code><a class='link' href='#StoryShellContext'>StoryShellContext</a></code>
-            </td>
-        </tr></table>
-
-
 
 ### AddSurface {#AddSurface}
 
@@ -1392,22 +1305,6 @@ focus is obviously missing.
 
 
 
-### FocusSurface {#FocusSurface}
-
-<p>Focuses the surface with surface_id, bringing it to the foreground.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>surface_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
 ### DefocusSurface {#DefocusSurface}
 
 <p>Defocuses the surface with surface_id, dismissing it to the background.</p>
@@ -1427,6 +1324,37 @@ focus is obviously missing.
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### FocusSurface {#FocusSurface}
+
+<p>Focuses the surface with surface_id, bringing it to the foreground.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>surface_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### Initialize {#Initialize}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>story_shell_context</code></td>
+            <td>
+                <code><a class='link' href='#StoryShellContext'>StoryShellContext</a></code>
+            </td>
+        </tr></table>
+
+
 
 ### OnSurfaceFocused {#OnSurfaceFocused}
 
@@ -1559,22 +1487,6 @@ SessionShellPresenationProvider in session_shell.fidl.</p>
 
 
 
-### WatchVisualState {#WatchVisualState}
-
-<p>Starts watching Story shell's visual state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#StoryVisualStateWatcher'>StoryVisualStateWatcher</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### RequestView {#RequestView}
 
 <p>Requests a view for a Surface.
@@ -1593,21 +1505,17 @@ StoryShell.ReconnectView().</p>
 
 
 
-## StoryVisualStateWatcher {#StoryVisualStateWatcher}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#153)*
+### WatchVisualState {#WatchVisualState}
 
-<p>Implemented by StoryShell to get notified about visual state changes.</p>
-
-### OnVisualStateChange {#OnVisualStateChange}
-
+<p>Starts watching Story shell's visual state.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>visual_state</code></td>
+            <td><code>watcher</code></td>
             <td>
-                <code><a class='link' href='#StoryVisualState'>StoryVisualState</a></code>
+                <code><a class='link' href='#StoryVisualStateWatcher'>StoryVisualStateWatcher</a></code>
             </td>
         </tr></table>
 
@@ -1662,9 +1570,141 @@ This will be called before the story is stopped.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## StoryVisualStateWatcher {#StoryVisualStateWatcher}
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#153)*
+
+<p>Implemented by StoryShell to get notified about visual state changes.</p>
+
+### OnVisualStateChange {#OnVisualStateChange}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>visual_state</code></td>
+            <td>
+                <code><a class='link' href='#StoryVisualState'>StoryVisualState</a></code>
+            </td>
+        </tr></table>
+
+
+
+## StoryWatcher {#StoryWatcher}
+*Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_controller.fidl#45)*
+
+<p>Implemented by the client calling StoryController.Watch().</p>
+
+### OnModuleAdded {#OnModuleAdded}
+
+<p>DEPRECATED</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>module_data</code></td>
+            <td>
+                <code><a class='link' href='#ModuleData'>ModuleData</a></code>
+            </td>
+        </tr></table>
+
+
+
+### OnModuleFocused {#OnModuleFocused}
+
+<p>DEPRECATED</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>module_path</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### OnStateChange {#OnStateChange}
+
+<p>Called with the current state right after registration, and subsequently
+when the state changes.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>new_state</code></td>
+            <td>
+                <code><a class='link' href='#StoryState'>StoryState</a></code>
+            </td>
+        </tr></table>
+
+
+
 
 
 ## **STRUCTS**
+
+### AddMod {#AddMod}
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#45)*
+
+<p>Adds a mod described by <code>intent</code> to the story with name <code>mod_name</code>. If
+<code>mod_name</code> already exists in the story, the mod is updated.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>mod_name</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The name of the mod within the story. The mod's name acts as the unique
+ID of the mod, scoped to the story in which it is contained. Since
+AddMod is reused for observation and mod names are vector<string>
+inside the framework, they are vector<string> here as well.</p>
+<p>Clients should treat the full vector as a single opaque value.</p>
+<p>Clients should provide <code>mod_name_transitional</code> instead.
+If both are provided, <code>mod_name</code> is ignored.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>mod_name_transitional</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>The name of the mod within the story. This should be used instead of
+<code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
+a single item. If both are provided, <code>mod_name</code> is ignored.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>intent</code></td>
+            <td>
+                <code><a class='link' href='#Intent'>Intent</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>surface_relation</code></td>
+            <td>
+                <code><a class='link' href='#SurfaceRelation'>SurfaceRelation</a></code>
+            </td>
+            <td><p><code>surface_relation</code> defines the visual relationship between this mod and the
+mod at <code>surface_parent_mod_name</code>.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>surface_parent_mod_name</code></td>
+            <td>
+                <code>vector&lt;string&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Annotation {#Annotation}
 *Defined in [fuchsia.modular/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#10)*
@@ -1717,6 +1757,163 @@ shell, base shell, story shell.</p>
         </tr>
 </table>
 
+### CreateLinkInfo {#CreateLinkInfo}
+*Defined in [fuchsia.modular/create_link.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_link.fidl#10)*
+
+<p>Defines the attributes for a Link when the Link is created.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>initial_data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td><p>Passed as root_json argument to StoryProvider.CreateStoryWithInfo()
+Link.Set() to set the value in the root link of the new Story's primary
+module.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>allowed_types</code></td>
+            <td>
+                <code><a class='link' href='#LinkAllowedTypes'>LinkAllowedTypes</a>?</code>
+            </td>
+            <td><p>If <code>allowed_types</code> is null, the Link contains JSON. No schema validation
+is performed.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateModuleParameterMapEntry {#CreateModuleParameterMapEntry}
+*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>key</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#CreateModuleParameterInfo'>CreateModuleParameterInfo</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### CreateModuleParameterMapInfo {#CreateModuleParameterMapInfo}
+*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#8)*
+
+<p>Module parameters are named pointers to link instances.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>property_info</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#CreateModuleParameterMapEntry'>CreateModuleParameterMapEntry</a>&gt;?</code>
+            </td>
+            <td><p>Contains instructions to create each name in the parameter map.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ExecuteResult {#ExecuteResult}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='#ExecuteStatus'>ExecuteStatus</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>story_id</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>error_message</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FocusInfo {#FocusInfo}
+*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#62)*
+
+<p>Specifies the focused story of a device.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>focused_story_id</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>The id of the focused story.  If null, no stories are focused.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>last_focus_change_timestamp</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The time the focused story on the device <code>device_id</code> was last
+changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FocusMod {#FocusMod}
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#99)*
+
+<p>Instructs the session shell to focus the mod under <code>mod_name</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>mod_name</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The name of the mod within the story.</p>
+<p>Clients should provide <code>mod_name_transitional</code> instead.
+If both are provided, <code>mod_name</code> is ignored.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>mod_name_transitional</code></td>
+            <td>
+                <code>string?</code>
+            </td>
+            <td><p>The name of the mod within the story. This should be used instead of
+<code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
+a single item. If both are provided, <code>mod_name</code> is ignored.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Intent {#Intent}
 *Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#11)*
 
@@ -1754,6 +1951,41 @@ module.</p>
         </tr>
 </table>
 
+### IntentFilter {#IntentFilter}
+*Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#30)*
+
+<p>This struct is used to describe an intent that a module is able to handle.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>action</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The action this module is able to handle.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>parameter_constraints</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ParameterConstraint'>ParameterConstraint</a>&gt;</code>
+            </td>
+            <td><p>Includes the name and types of entities for the parameters required to
+execute specified [action].</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>action_display</code></td>
+            <td>
+                <code><a class='link' href='#ActionDisplay'>ActionDisplay</a></code>
+            </td>
+            <td><p>Defines presentation properties for suggestions of this action.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### IntentParameter {#IntentParameter}
 *Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#29)*
 
@@ -1778,6 +2010,25 @@ with the data for this parameter under a link called <code>name</code>.</p>
                 <code><a class='link' href='#IntentParameterData'>IntentParameterData</a></code>
             </td>
             <td><p>The data that will be passed to the intent handler.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### LinkAllowedTypes {#LinkAllowedTypes}
+*Defined in [fuchsia.modular/create_link.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_link.fidl#21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>allowed_entity_types</code></td>
+            <td>
+                <code>vector&lt;string&gt;</code>
+            </td>
+            <td><p>The Link must contain an Entity (see Link.SetEntity()) that has at least
+one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> return value.</p>
+<p>If empty, allows any Entity type.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1865,41 +2116,6 @@ DEPRECATED.</p>
         </tr>
 </table>
 
-### IntentFilter {#IntentFilter}
-*Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#30)*
-
-<p>This struct is used to describe an intent that a module is able to handle.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>action</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The action this module is able to handle.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>parameter_constraints</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ParameterConstraint'>ParameterConstraint</a>&gt;</code>
-            </td>
-            <td><p>Includes the name and types of entities for the parameters required to
-execute specified [action].</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>action_display</code></td>
-            <td>
-                <code><a class='link' href='#ActionDisplay'>ActionDisplay</a></code>
-            </td>
-            <td><p>Defines presentation properties for suggestions of this action.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ParameterConstraint {#ParameterConstraint}
 *Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#42)*
 
@@ -1920,265 +2136,6 @@ execute specified [action].</p>
             </td>
             <td><p>The entity type that is valid for this parameter.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FocusInfo {#FocusInfo}
-*Defined in [fuchsia.modular/focus.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/focus.fidl#62)*
-
-<p>Specifies the focused story of a device.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>focused_story_id</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>The id of the focused story.  If null, no stories are focused.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>last_focus_change_timestamp</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The time the focused story on the device <code>device_id</code> was last
-changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### ViewIdentifier {#ViewIdentifier}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#48)*
-
-<p>Identifies a view provided to a session shell. The values of the <code>story_id</code>
-field match those used in the <code>StoryProvider</code> interface, allowing
-identification of the same story across interfaces.</p>
-<p>This is a struct rather than a naked string to allow for future evolution of
-the identifier without changing the <code>SessionShell</code> API itself.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>story_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateLinkInfo {#CreateLinkInfo}
-*Defined in [fuchsia.modular/create_link.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_link.fidl#10)*
-
-<p>Defines the attributes for a Link when the Link is created.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>initial_data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td><p>Passed as root_json argument to StoryProvider.CreateStoryWithInfo()
-Link.Set() to set the value in the root link of the new Story's primary
-module.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>allowed_types</code></td>
-            <td>
-                <code><a class='link' href='#LinkAllowedTypes'>LinkAllowedTypes</a>?</code>
-            </td>
-            <td><p>If <code>allowed_types</code> is null, the Link contains JSON. No schema validation
-is performed.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LinkAllowedTypes {#LinkAllowedTypes}
-*Defined in [fuchsia.modular/create_link.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_link.fidl#21)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>allowed_entity_types</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The Link must contain an Entity (see Link.SetEntity()) that has at least
-one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> return value.</p>
-<p>If empty, allows any Entity type.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateModuleParameterMapInfo {#CreateModuleParameterMapInfo}
-*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#8)*
-
-<p>Module parameters are named pointers to link instances.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>property_info</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#CreateModuleParameterMapEntry'>CreateModuleParameterMapEntry</a>&gt;?</code>
-            </td>
-            <td><p>Contains instructions to create each name in the parameter map.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateModuleParameterMapEntry {#CreateModuleParameterMapEntry}
-*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#13)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#CreateModuleParameterInfo'>CreateModuleParameterInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### StoryPuppetMaster_SetStoryInfoExtra_Response {#StoryPuppetMaster_SetStoryInfoExtra_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### StoryPuppetMaster_Annotate_Response {#StoryPuppetMaster_Annotate_Response}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### ExecuteResult {#ExecuteResult}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#37)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#ExecuteStatus'>ExecuteStatus</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>story_id</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>error_message</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetFocusState {#SetFocusState}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#39)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>focused</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AddMod {#AddMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#45)*
-
-<p>Adds a mod described by <code>intent</code> to the story with name <code>mod_name</code>. If
-<code>mod_name</code> already exists in the story, the mod is updated.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mod_name</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The name of the mod within the story. The mod's name acts as the unique
-ID of the mod, scoped to the story in which it is contained. Since
-AddMod is reused for observation and mod names are vector<string>
-inside the framework, they are vector<string> here as well.</p>
-<p>Clients should treat the full vector as a single opaque value.</p>
-<p>Clients should provide <code>mod_name_transitional</code> instead.
-If both are provided, <code>mod_name</code> is ignored.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mod_name_transitional</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>The name of the mod within the story. This should be used instead of
-<code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
-a single item. If both are provided, <code>mod_name</code> is ignored.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>intent</code></td>
-            <td>
-                <code><a class='link' href='#Intent'>Intent</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>surface_relation</code></td>
-            <td>
-                <code><a class='link' href='#SurfaceRelation'>SurfaceRelation</a></code>
-            </td>
-            <td><p><code>surface_relation</code> defines the visual relationship between this mod and the
-mod at <code>surface_parent_mod_name</code>.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>surface_parent_mod_name</code></td>
-            <td>
-                <code>vector&lt;string&gt;?</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -2213,6 +2170,39 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
         </tr>
 </table>
 
+### SetFocusState {#SetFocusState}
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#39)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>focused</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SetKindOfProtoStoryOption {#SetKindOfProtoStoryOption}
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#117)*
+
+<p>Updates the kind_of_proto_story option in a story.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SetLinkValue {#SetLinkValue}
 *Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#93)*
 
@@ -2231,53 +2221,6 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
             <td><code>value</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FocusMod {#FocusMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#99)*
-
-<p>Instructs the session shell to focus the mod under <code>mod_name</code>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mod_name</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The name of the mod within the story.</p>
-<p>Clients should provide <code>mod_name_transitional</code> instead.
-If both are provided, <code>mod_name</code> is ignored.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mod_name_transitional</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>The name of the mod within the story. This should be used instead of
-<code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
-a single item. If both are provided, <code>mod_name</code> is ignored.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetKindOfProtoStoryOption {#SetKindOfProtoStoryOption}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#117)*
-
-<p>Updates the kind_of_proto_story option in a story.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>bool</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2380,56 +2323,22 @@ StoryProvider#GetStories.</p>
         </tr>
 </table>
 
-### ViewConnection {#ViewConnection}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#76)*
+### StoryPuppetMaster_Annotate_Response {#StoryPuppetMaster_Annotate_Response}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
 
-<p>A pair mapping a surface ID to a view (via <code>view_holder_token</code>).</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>surface_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The ID for the surface</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>view_holder_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
-            </td>
-            <td><p>Token for embedding the new view corresponding to the surface.</p>
-</td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### ViewConnection2 {#ViewConnection2}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#85)*
+### StoryPuppetMaster_SetStoryInfoExtra_Response {#StoryPuppetMaster_SetStoryInfoExtra_Response}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
 
-<p>DEPRECATED, for transition purposes only.</p>
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>surface_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The ID for the surface</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>view_holder_token</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
-            </td>
-            <td><p>Token for embedding the new view corresponding to the surface.</p>
-</td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### SurfaceInfo {#SurfaceInfo}
@@ -2512,6 +2421,79 @@ Influences relative areas of surfaces on screen.</p>
         </tr>
 </table>
 
+### ViewConnection {#ViewConnection}
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#76)*
+
+<p>A pair mapping a surface ID to a view (via <code>view_holder_token</code>).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>surface_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The ID for the surface</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>view_holder_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
+            </td>
+            <td><p>Token for embedding the new view corresponding to the surface.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ViewConnection2 {#ViewConnection2}
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#85)*
+
+<p>DEPRECATED, for transition purposes only.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>surface_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The ID for the surface</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>view_holder_token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
+            </td>
+            <td><p>Token for embedding the new view corresponding to the surface.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ViewIdentifier {#ViewIdentifier}
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session/session_shell.fidl#48)*
+
+<p>Identifies a view provided to a session shell. The values of the <code>story_id</code>
+field match those used in the <code>StoryProvider</code> interface, allowing
+identification of the same story across interfaces.</p>
+<p>This is a struct rather than a naked string to allow for future evolution of
+the identifier without changing the <code>SessionShell</code> API itself.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>story_id</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -2547,25 +2529,56 @@ can wait for a missing Module, but requires the Module's Story exist.</p>
 </td>
         </tr></table>
 
-### OngoingActivityType {#OngoingActivityType}
-Type: <code>uint32</code>
+### ConfigureStoryError {#ConfigureStoryError}
+Type: <code>int32</code>
 
-*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#23)*
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#32)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>UNSPECIFIED</code></td>
+            <td><code>ERR_STORY_ALREADY_CREATED</code></td>
+            <td><code>1</code></td>
+            <td><p>The story cannot be (re)configured because it was already created.</p>
+</td>
+        </tr></table>
+
+### ExecuteStatus {#ExecuteStatus}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>OK</code></td>
             <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>VIDEO</code></td>
+            <td><code>INVALID_COMMAND</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>AUDIO</code></td>
+            <td><code>INVALID_STORY_ID</code></td>
             <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>STORY_MUST_HAVE_MODS</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INVALID_MOD</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NO_MODULES_FOUND</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>INTERNAL_ERROR</code></td>
+            <td><code>6</code></td>
             <td></td>
         </tr></table>
 
@@ -2632,78 +2645,24 @@ further transitions are to be expected.</p>
 </td>
         </tr></table>
 
-### ExecuteStatus {#ExecuteStatus}
+### OngoingActivityType {#OngoingActivityType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#7)*
+*Defined in [fuchsia.modular/module_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_context.fidl#23)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>OK</code></td>
+            <td><code>UNSPECIFIED</code></td>
             <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>INVALID_COMMAND</code></td>
+            <td><code>VIDEO</code></td>
             <td><code>1</code></td>
             <td></td>
         </tr><tr>
-            <td><code>INVALID_STORY_ID</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>STORY_MUST_HAVE_MODS</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INVALID_MOD</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>NO_MODULES_FOUND</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>INTERNAL_ERROR</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr></table>
-
-### ConfigureStoryError {#ConfigureStoryError}
-Type: <code>int32</code>
-
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#32)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>ERR_STORY_ALREADY_CREATED</code></td>
-            <td><code>1</code></td>
-            <td><p>The story cannot be (re)configured because it was already created.</p>
-</td>
-        </tr></table>
-
-### StoryVisualState {#StoryVisualState}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#158)*
-
-<p>Defines the visual state of the Story shell.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MINIMIZED</code></td>
-            <td><code>0</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>MAXIMIZED</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>MAXIMIZED_OVERLAYED</code></td>
+            <td><code>AUDIO</code></td>
             <td><code>2</code></td>
             <td></td>
         </tr></table>
@@ -2771,6 +2730,29 @@ re-enter.</p>
 </td>
         </tr></table>
 
+### StoryVisualState {#StoryVisualState}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#158)*
+
+<p>Defines the visual state of the Story shell.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MINIMIZED</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MAXIMIZED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MAXIMIZED_OVERLAYED</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### SurfaceArrangement {#SurfaceArrangement}
 Type: <code>uint32</code>
 
@@ -2831,10 +2813,43 @@ If parent is dismissed, child is dismissed as well.</p>
 
 ## **TABLES**
 
+### ActionDisplay {#ActionDisplay}
+
+
+*Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#49)*
+
+<p>Defines how a suggestion of an action will be presented.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>display_info</code></td>
+            <td>
+                <code><a class='link' href='#DisplayInfo'>DisplayInfo</a></code>
+            </td>
+            <td><p>Defines presentation fields for a suggestion. The string fields might be
+templated and will be filled from data in <code>parameter_mapping</code>.
+For example: &quot;Listen to $artistName&quot;</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>parameter_mapping</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#ParameterMapping'>ParameterMapping</a>&gt;</code>
+            </td>
+            <td><p>Fields to be replaced in the given <code>display_info</code> templated strings.
+In the example above, we would map name=artistName to the intent field
+artist.name where artist is the intent parameter name and name a field
+of it.</p>
+</td>
+        </tr></table>
+
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#46)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component/component_context.fidl#44)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 
@@ -2873,7 +2888,44 @@ find an appropriate handler.</p>
             <td>
                 <code>request&lt;<a class='link' href='#AgentController'>AgentController</a>&gt;</code>
             </td>
-            <td><p>The AgentController that keeps the agent alive.</p>
+            <td><p>The AgentController handle is optional. If provided, the channel
+will be kept open until the agent providing <code>service_name</code> is terminated.</p>
+</td>
+        </tr></table>
+
+### DisplayInfo {#DisplayInfo}
+
+
+*Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#63)*
+
+<p>Presentation information about the suggestion.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>title</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>The title of the suggestion.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>subtitle</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>A subtitle for the suggestion.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>icon</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>A url from which to fetch the icon of the suggestion.</p>
 </td>
         </tr></table>
 
@@ -2973,75 +3025,6 @@ StoryShell.</p>
             </td>
             <td><p>Collection of user-defined key-value attributes that describe this surface (module).</p>
 <p>The <code>Annotation.value</code> field of each <code>Annotation</code> is always set.</p>
-</td>
-        </tr></table>
-
-### ActionDisplay {#ActionDisplay}
-
-
-*Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#49)*
-
-<p>Defines how a suggestion of an action will be presented.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>display_info</code></td>
-            <td>
-                <code><a class='link' href='#DisplayInfo'>DisplayInfo</a></code>
-            </td>
-            <td><p>Defines presentation fields for a suggestion. The string fields might be
-templated and will be filled from data in <code>parameter_mapping</code>.
-For example: &quot;Listen to $artistName&quot;</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>parameter_mapping</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#ParameterMapping'>ParameterMapping</a>&gt;</code>
-            </td>
-            <td><p>Fields to be replaced in the given <code>display_info</code> templated strings.
-In the example above, we would map name=artistName to the intent field
-artist.name where artist is the intent parameter name and name a field
-of it.</p>
-</td>
-        </tr></table>
-
-### DisplayInfo {#DisplayInfo}
-
-
-*Defined in [fuchsia.modular/module_manifest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/module_manifest.fidl#63)*
-
-<p>Presentation information about the suggestion.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>title</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>The title of the suggestion.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>subtitle</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>A subtitle for the suggestion.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>icon</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>A url from which to fetch the icon of the suggestion.</p>
 </td>
         </tr></table>
 
@@ -3214,6 +3197,27 @@ user-defined, and not enforced by the framework.</p>
             <td></td>
         </tr></table>
 
+### CreateModuleParameterInfo {#CreateModuleParameterInfo}
+*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#18)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>link_path</code></td>
+            <td>
+                <code><a class='link' href='#LinkPath'>LinkPath</a></code>
+            </td>
+            <td><p>Instructs parameter map initialization to either use an existing Link
+(<code>link_path</code> is set) or create a new Link (<code>create_link</code> is set).</p>
+</td>
+        </tr><tr>
+            <td><code>create_link</code></td>
+            <td>
+                <code><a class='link' href='#CreateLinkInfo'>CreateLinkInfo</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### IntentParameterData {#IntentParameterData}
 *Defined in [fuchsia.modular/intent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/intent/intent.fidl#40)*
 
@@ -3254,65 +3258,6 @@ is also useful in the cases where the noun has a 'direction' of type
 <p>Only one entry in <code>entity_type</code> must match the constraint specified by
 the Module for the constraint to be considered satisfied.</p>
 </td>
-        </tr></table>
-
-### CreateModuleParameterInfo {#CreateModuleParameterInfo}
-*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#18)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>link_path</code></td>
-            <td>
-                <code><a class='link' href='#LinkPath'>LinkPath</a></code>
-            </td>
-            <td><p>Instructs parameter map initialization to either use an existing Link
-(<code>link_path</code> is set) or create a new Link (<code>create_link</code> is set).</p>
-</td>
-        </tr><tr>
-            <td><code>create_link</code></td>
-            <td>
-                <code><a class='link' href='#CreateLinkInfo'>CreateLinkInfo</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StoryPuppetMaster_SetStoryInfoExtra_Result {#StoryPuppetMaster_SetStoryInfoExtra_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Response'>StoryPuppetMaster_SetStoryInfoExtra_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ConfigureStoryError'>ConfigureStoryError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### StoryPuppetMaster_Annotate_Result {#StoryPuppetMaster_Annotate_Result}
-*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#StoryPuppetMaster_Annotate_Response'>StoryPuppetMaster_Annotate_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
-            </td>
-            <td></td>
         </tr></table>
 
 ### StoryCommand {#StoryCommand}
@@ -3392,6 +3337,44 @@ DEPRECATED. This command is a no-op.</p>
             <td></td>
         </tr></table>
 
+### StoryPuppetMaster_Annotate_Result {#StoryPuppetMaster_Annotate_Result}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#107)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StoryPuppetMaster_Annotate_Response'>StoryPuppetMaster_Annotate_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### StoryPuppetMaster_SetStoryInfoExtra_Result {#StoryPuppetMaster_SetStoryInfoExtra_Result}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#99)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StoryPuppetMaster_SetStoryInfoExtra_Response'>StoryPuppetMaster_SetStoryInfoExtra_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ConfigureStoryError'>ConfigureStoryError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 
@@ -3399,22 +3382,22 @@ DEPRECATED. This command is a no-op.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ANNOTATIONS_PER_STORY">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#19">MAX_ANNOTATIONS_PER_STORY</a></td>
-            <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum number of annotations on a single story.</p>
-</td>
-        </tr>
-    <tr id="MAX_ANNOTATIONS_PER_MODULE">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ANNOTATIONS_PER_MODULE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#22">MAX_ANNOTATIONS_PER_MODULE</a></td>
             <td>
                     <code>100</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of annotations on a single module.</p>
+</td>
+        </tr>
+    <tr id="MAX_ANNOTATIONS_PER_STORY">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#19">MAX_ANNOTATIONS_PER_STORY</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum number of annotations on a single story.</p>
 </td>
         </tr>
     <tr id="MAX_ANNOTATIONS_PER_UPDATE">
@@ -3437,16 +3420,6 @@ annotations.</p>
             <td><p>Maximum length of <a class='link' href='#AnnotationKey'>AnnotationKey</a>.</p>
 </td>
         </tr>
-    <tr id="MAX_ANNOTATION_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#34">MAX_ANNOTATION_VALUE_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td><p>Maximum length of <a class='link' href='#AnnotationValue'>AnnotationValue</a> fields:
-<code>text</code> and <code>bytes</code>.</p>
-</td>
-        </tr>
     <tr id="MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#40">MAX_ANNOTATION_VALUE_BUFFER_LENGTH_BYTES</a></td>
             <td>
@@ -3456,6 +3429,16 @@ annotations.</p>
             <td><p>Maximum length of the <a class='link' href='#AnnotationValue.buffer'>AnnotationValue.buffer</a> field, in
 bytes.</p>
 <p>Does not apply to other fields; see <a class='link' href='#MAX_ANNOTATION_VALUE_LENGTH'>MAX_ANNOTATION_VALUE_LENGTH</a>.</p>
+</td>
+        </tr>
+    <tr id="MAX_ANNOTATION_VALUE_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/annotation/annotation.fidl#34">MAX_ANNOTATION_VALUE_LENGTH</a></td>
+            <td>
+                    <code>1024</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Maximum length of <a class='link' href='#AnnotationValue'>AnnotationValue</a> fields:
+<code>text</code> and <code>bytes</code>.</p>
 </td>
         </tr>
     

@@ -9,6 +9,35 @@
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#25)*
 
 
+### Connect {#Connect}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>selector</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Selector'>Selector</a></code>
+            </td>
+        </tr><tr>
+            <td><code>service_chan</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_Connect_Result'>RemoteControl_Connect_Result</a></code>
+            </td>
+        </tr></table>
+
 ### IdentifyHost {#IdentifyHost}
 
 
@@ -62,35 +91,6 @@
             </td>
         </tr></table>
 
-### Connect {#Connect}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>selector</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Selector'>Selector</a></code>
-            </td>
-        </tr><tr>
-            <td><code>service_chan</code></td>
-            <td>
-                <code>handle&lt;channel&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#RemoteControl_Connect_Result'>RemoteControl_Connect_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Select {#Select}
 
 
@@ -118,6 +118,31 @@
 
 
 ## **STRUCTS**
+
+### InterfaceAddress {#InterfaceAddress}
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>ip_address</code></td>
+            <td>
+                <code><a class='link' href='#IpAddress'>IpAddress</a></code>
+            </td>
+            <td><p>The IP address of the interface.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>prefix_len</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>The length of the network portion of the interface IP address.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### Ipv4Address {#Ipv4Address}
 *Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#14)*
@@ -155,29 +180,13 @@
         </tr>
 </table>
 
-### InterfaceAddress {#InterfaceAddress}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#30)*
+### RemoteControl_Connect_Response {#RemoteControl_Connect_Response}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
 
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ip_address</code></td>
-            <td>
-                <code><a class='link' href='#IpAddress'>IpAddress</a></code>
-            </td>
-            <td><p>The IP address of the interface.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>prefix_len</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td><p>The length of the network portion of the interface IP address.</p>
-</td>
-            <td>No default</td>
-        </tr>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### RemoteControl_IdentifyHost_Response {#RemoteControl_IdentifyHost_Response}
@@ -198,15 +207,6 @@
 
 ### RemoteControl_LaunchSuite_Response {#RemoteControl_LaunchSuite_Response}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#32)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### RemoteControl_Connect_Response {#RemoteControl_Connect_Response}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
 
 
 
@@ -264,6 +264,32 @@
 
 ## **ENUMS**
 
+### ConnectError {#ConnectError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NO_MATCHING_SERVICES</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MULTIPLE_MATCHING_SERVICES</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SERVICE_DISCOVERY_FAILED</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SERVICE_CONNECT_FAILED</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr></table>
+
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
@@ -301,32 +327,6 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>BOOTLOADER</code></td>
             <td><code>3</code></td>
-            <td></td>
-        </tr></table>
-
-### ConnectError {#ConnectError}
-Type: <code>uint32</code>
-
-*Defined in [fuchsia.developer.remotecontrol/service-discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#13)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NO_MATCHING_SERVICES</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>MULTIPLE_MATCHING_SERVICES</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SERVICE_DISCOVERY_FAILED</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SERVICE_CONNECT_FAILED</code></td>
-            <td><code>4</code></td>
             <td></td>
         </tr></table>
 
@@ -397,6 +397,25 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### RemoteControl_Connect_Result {#RemoteControl_Connect_Result}
+*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RemoteControl_Connect_Response'>RemoteControl_Connect_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ConnectError'>ConnectError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### RemoteControl_IdentifyHost_Result {#RemoteControl_IdentifyHost_Result}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#26)*
 
@@ -435,25 +454,6 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### RemoteControl_Connect_Result {#RemoteControl_Connect_Result}
-*Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#RemoteControl_Connect_Response'>RemoteControl_Connect_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#ConnectError'>ConnectError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### RemoteControl_Select_Result {#RemoteControl_Select_Result}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#41)*
 
@@ -480,26 +480,10 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_NUM_MATCHES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#13">MAX_NUM_MATCHES</a></td>
-            <td>
-                    <code>250</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_COMPONENT_SUBDIR_LEN">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_COMPONENT_SUBDIR_LEN">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#9">MAX_COMPONENT_SUBDIR_LEN</a></td>
             <td>
                     <code>10</code>
-                </td>
-                <td><code>uint16</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_SERVICE_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#10">MAX_SERVICE_NAME_LEN</a></td>
-            <td>
-                    <code>150</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>
@@ -508,6 +492,22 @@ Type: <code>uint32</code>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#11">MAX_MONIKER_SEGMENT_LENGTH</a></td>
             <td>
                     <code>100</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_NUM_MATCHES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#13">MAX_NUM_MATCHES</a></td>
+            <td>
+                    <code>250</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_SERVICE_NAME_LEN">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/service-discovery.fidl#10">MAX_SERVICE_NAME_LEN</a></td>
+            <td>
+                    <code>150</code>
                 </td>
                 <td><code>uint16</code></td>
             <td></td>

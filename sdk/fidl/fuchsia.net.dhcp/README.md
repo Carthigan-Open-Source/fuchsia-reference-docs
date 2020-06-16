@@ -65,13 +65,15 @@ value in case new errors are returned in the future.</p>
 
 <p>Provides methods for DHCP Server configuration.</p>
 
-### StartServing {#StartServing}
+### ClearLeases {#ClearLeases}
 
-<p>Starts serving DHCP leases.</p>
-<p>Starts the DHCP server with the current set of parameters.</p>
-<p>On error the server remains in the stopped state. If the server is
-already serving, <code>StartServing</code> is a no-op.</p>
-<p>*error a zx.status indicating why the server could not be started.</p>
+<p>Clears all leases maintained by the Server. On success, ClearLeases will
+take effect immediately. Server administrators should take care when
+calling this method as the DHCP protocol does not provide a mechanism by
+which a Server can notify a client that its lease has been cleared.</p>
+<ul>
+<li>error a zx.status indicating the cause of failure.</li>
+</ul>
 
 #### Request
 <table>
@@ -85,46 +87,7 @@ already serving, <code>StartServing</code> is a no-op.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Server_StartServing_Result'>Server_StartServing_Result</a></code>
-            </td>
-        </tr></table>
-
-### StopServing {#StopServing}
-
-<p>Stops serving DHCP leases.</p>
-<p>Stopping causes all the listening ports to be closed.</p>
-<p>Configuring parameters on the DHCP server is only allowed when the
-server is stopped.</p>
-<p>If the server is not currently serving, <code>StopServing</code> is a no-op.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-### IsServing {#IsServing}
-
-<p>Returns whether or not the server is serving DHCP leases.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>enabled</code></td>
-            <td>
-                <code>bool</code>
+                <code><a class='link' href='#Server_ClearLeases_Result'>Server_ClearLeases_Result</a></code>
             </td>
         </tr></table>
 
@@ -196,73 +159,23 @@ server is stopped.</p>
             </td>
         </tr></table>
 
-### SetOption {#SetOption}
+### IsServing {#IsServing}
 
-<p>Sets the Option to the argument. On success, a SetOption will take
-effect immediately.</p>
-<ul>
-<li>request <code>value</code> an Option whose value will be set to the value of this
-argument.</li>
-</ul>
-<ul>
-<li>error a zx.status indicating the cause of failure.</li>
-</ul>
+<p>Returns whether or not the server is serving DHCP leases.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Option'>Option</a></code>
-            </td>
-        </tr></table>
+    </table>
 
 
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>enabled</code></td>
             <td>
-                <code><a class='link' href='#Server_SetOption_Result'>Server_SetOption_Result</a></code>
-            </td>
-        </tr></table>
-
-### SetParameter {#SetParameter}
-
-<p>Sets the Parameter to the argument. On success, the new parameter value
-can be queried by GetParameter or ListParameter immediately. However,
-the server may require a restart in order for the new Parameter value to
-take effect.</p>
-<p>Setting parameters is only allowed if the server is stopped.
-<code>ZX_ERR_BAD_STATE</code> is returned otherwise.</p>
-<ul>
-<li>request <code>value</code> a Parameter whose value will be set to the value of
-this argument.</li>
-</ul>
-<ul>
-<li>error a zx.status indicating the cause of failure.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#Parameter'>Parameter</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Server_SetParameter_Result'>Server_SetParameter_Result</a></code>
+                <code>bool</code>
             </td>
         </tr></table>
 
@@ -380,15 +293,83 @@ parameter values take effect.</p>
             </td>
         </tr></table>
 
-### ClearLeases {#ClearLeases}
+### SetOption {#SetOption}
 
-<p>Clears all leases maintained by the Server. On success, ClearLeases will
-take effect immediately. Server administrators should take care when
-calling this method as the DHCP protocol does not provide a mechanism by
-which a Server can notify a client that its lease has been cleared.</p>
+<p>Sets the Option to the argument. On success, a SetOption will take
+effect immediately.</p>
+<ul>
+<li>request <code>value</code> an Option whose value will be set to the value of this
+argument.</li>
+</ul>
 <ul>
 <li>error a zx.status indicating the cause of failure.</li>
 </ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Option'>Option</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_SetOption_Result'>Server_SetOption_Result</a></code>
+            </td>
+        </tr></table>
+
+### SetParameter {#SetParameter}
+
+<p>Sets the Parameter to the argument. On success, the new parameter value
+can be queried by GetParameter or ListParameter immediately. However,
+the server may require a restart in order for the new Parameter value to
+take effect.</p>
+<p>Setting parameters is only allowed if the server is stopped.
+<code>ZX_ERR_BAD_STATE</code> is returned otherwise.</p>
+<ul>
+<li>request <code>value</code> a Parameter whose value will be set to the value of
+this argument.</li>
+</ul>
+<ul>
+<li>error a zx.status indicating the cause of failure.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>value</code></td>
+            <td>
+                <code><a class='link' href='#Parameter'>Parameter</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Server_SetParameter_Result'>Server_SetParameter_Result</a></code>
+            </td>
+        </tr></table>
+
+### StartServing {#StartServing}
+
+<p>Starts serving DHCP leases.</p>
+<p>Starts the DHCP server with the current set of parameters.</p>
+<p>On error the server remains in the stopped state. If the server is
+already serving, <code>StartServing</code> is a no-op.</p>
+<p>*error a zx.status indicating why the server could not be started.</p>
 
 #### Request
 <table>
@@ -402,9 +383,28 @@ which a Server can notify a client that its lease has been cleared.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#Server_ClearLeases_Result'>Server_ClearLeases_Result</a></code>
+                <code><a class='link' href='#Server_StartServing_Result'>Server_StartServing_Result</a></code>
             </td>
         </tr></table>
+
+### StopServing {#StopServing}
+
+<p>Stops serving DHCP leases.</p>
+<p>Stopping causes all the listening ports to be closed.</p>
+<p>Configuring parameters on the DHCP server is only allowed when the
+server is stopped.</p>
+<p>If the server is not currently serving, <code>StopServing</code> is a no-op.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
@@ -428,8 +428,8 @@ which a Server can notify a client that its lease has been cleared.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_StartServing_Response {#Server_StartServing_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#103)*
+### Server_ClearLeases_Response {#Server_ClearLeases_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#198)*
 
 
 
@@ -467,24 +467,6 @@ which a Server can notify a client that its lease has been cleared.</p>
             <td></td>
             <td>No default</td>
         </tr>
-</table>
-
-### Server_SetOption_Response {#Server_SetOption_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Server_SetParameter_Response {#Server_SetParameter_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#151)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### Server_ListOptions_Response {#Server_ListOptions_Response}
@@ -537,8 +519,26 @@ which a Server can notify a client that its lease has been cleared.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### Server_ClearLeases_Response {#Server_ClearLeases_Response}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#198)*
+### Server_SetOption_Response {#Server_SetOption_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Server_SetParameter_Response {#Server_SetParameter_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#151)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Server_StartServing_Response {#Server_StartServing_Response}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#103)*
 
 
 
@@ -549,32 +549,6 @@ which a Server can notify a client that its lease has been cleared.</p>
 
 
 ## **ENUMS**
-
-### OptionOverloadValue {#OptionOverloadValue}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#27)*
-
-<p>A indication of which DHCP message field should be used to store additional options.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>FILE</code></td>
-            <td><code>1</code></td>
-            <td><p>The file DHCP field.</p>
-</td>
-        </tr><tr>
-            <td><code>SNAME</code></td>
-            <td><code>2</code></td>
-            <td><p>The sname DHCP field.</p>
-</td>
-        </tr><tr>
-            <td><code>BOTH</code></td>
-            <td><code>3</code></td>
-            <td><p>Both file and sname DHCP fields.</p>
-</td>
-        </tr></table>
 
 ### MessageType {#MessageType}
 Type: <code>uint8</code>
@@ -904,6 +878,32 @@ have been listed in the order they are presented in the RFC.</p>
             <td><code>REBINDING_TIME_VALUE</code></td>
             <td><code>59</code></td>
             <td></td>
+        </tr></table>
+
+### OptionOverloadValue {#OptionOverloadValue}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#27)*
+
+<p>A indication of which DHCP message field should be used to store additional options.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FILE</code></td>
+            <td><code>1</code></td>
+            <td><p>The file DHCP field.</p>
+</td>
+        </tr><tr>
+            <td><code>SNAME</code></td>
+            <td><code>2</code></td>
+            <td><p>The sname DHCP field.</p>
+</td>
+        </tr><tr>
+            <td><code>BOTH</code></td>
+            <td><code>3</code></td>
+            <td><p>Both file and sname DHCP fields.</p>
+</td>
         </tr></table>
 
 ### ParameterName {#ParameterName}
@@ -1636,15 +1636,90 @@ to the Rebinding state.</p>
 </td>
         </tr></table>
 
-### Server_StartServing_Result {#Server_StartServing_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#103)*
+### Parameter {#Parameter}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#46)*
+
+<p>The configurable server parameters.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>ip_addrs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a>&gt;[256]</code>
+            </td>
+            <td><p>The IP addresses to which the server is bound. The vector bound has been
+arbitrarily selected as a generous upper limit.</p>
+</td>
+        </tr><tr>
+            <td><code>address_pool</code></td>
+            <td>
+                <code><a class='link' href='#AddressPool'>AddressPool</a></code>
+            </td>
+            <td><p>The server's pool of managed addresses. Changing the address pool will not cancel existing
+leases because the DHCP protocol does not provide a mechanism for doing so. Administrators
+should take care when changing the address pool for a server with active leases.</p>
+</td>
+        </tr><tr>
+            <td><code>lease</code></td>
+            <td>
+                <code><a class='link' href='#LeaseLength'>LeaseLength</a></code>
+            </td>
+            <td><p>The duration of leases issued by dhcpd.</p>
+</td>
+        </tr><tr>
+            <td><code>permitted_macs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[256]</code>
+            </td>
+            <td><p>The client MAC addresses which the server will issue leases to. By default,
+the server will not have a permitted MAC list, in which case it will attempt to
+issue a lease to every client which requests one. If permitted_macs has a non-zero length
+then the server will only respond to lease requests from clients with a MAC in the list. The
+vector bound has been arbitrarily selected as a generous upper limit.</p>
+</td>
+        </tr><tr>
+            <td><code>statically_assigned_addrs</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StaticAssignment'>StaticAssignment</a>&gt;[256]</code>
+            </td>
+            <td><p>Addresses statically assigned to specific hosts or devices. Typically, a network
+administrator will statically assign addresses to always-on network
+devices which should always have the same IP address, such as network printers. The vector
+bound has been arbitrarily selected as a generous upper limit.</p>
+</td>
+        </tr><tr>
+            <td><code>arp_probe</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Enables server behavior where the server ARPs an IP address prior to issuing
+it in a lease. If the server receives a response, the server will mark the
+address as in-use and try again with a different address.</p>
+</td>
+        </tr><tr>
+            <td><code>bound_device_names</code></td>
+            <td>
+                <code>vector&lt;string&gt;[256]</code>
+            </td>
+            <td><p>The names of the interface to which the server will listen. If this
+vector is empty, the server will listen on all interfaces and will
+process incoming DHCP messages regardless of the interface on which
+they arrive. If this vector is not empty, then the server will only
+listen for incoming DHCP messages on the named interfaces contained by
+this vector. The string and vectors bounds have been arbitrarily
+selected as generous upper limits.</p>
+</td>
+        </tr></table>
+
+### Server_ClearLeases_Result {#Server_ClearLeases_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#198)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Server_StartServing_Response'>Server_StartServing_Response</a></code>
+                <code><a class='link' href='#Server_ClearLeases_Response'>Server_ClearLeases_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1683,44 +1758,6 @@ to the Rebinding state.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Server_GetParameter_Response'>Server_GetParameter_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Server_SetOption_Result {#Server_SetOption_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Server_SetOption_Response'>Server_SetOption_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Server_SetParameter_Result {#Server_SetParameter_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#151)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Server_SetParameter_Response'>Server_SetParameter_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1807,15 +1844,15 @@ to the Rebinding state.</p>
             <td></td>
         </tr></table>
 
-### Server_ClearLeases_Result {#Server_ClearLeases_Result}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#198)*
+### Server_SetOption_Result {#Server_SetOption_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#138)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#Server_ClearLeases_Response'>Server_ClearLeases_Response</a></code>
+                <code><a class='link' href='#Server_SetOption_Response'>Server_SetOption_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
@@ -1826,79 +1863,42 @@ to the Rebinding state.</p>
             <td></td>
         </tr></table>
 
-### Parameter {#Parameter}
-*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#46)*
+### Server_SetParameter_Result {#Server_SetParameter_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#151)*
 
-<p>The configurable server parameters.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>ip_addrs</code></td>
+            <td><code>response</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Ipv4Address'>Ipv4Address</a>&gt;[256]</code>
+                <code><a class='link' href='#Server_SetParameter_Response'>Server_SetParameter_Response</a></code>
             </td>
-            <td><p>The IP addresses to which the server is bound. The vector bound has been
-arbitrarily selected as a generous upper limit.</p>
-</td>
+            <td></td>
         </tr><tr>
-            <td><code>address_pool</code></td>
+            <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#AddressPool'>AddressPool</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td><p>The server's pool of managed addresses. Changing the address pool will not cancel existing
-leases because the DHCP protocol does not provide a mechanism for doing so. Administrators
-should take care when changing the address pool for a server with active leases.</p>
-</td>
+            <td></td>
+        </tr></table>
+
+### Server_StartServing_Result {#Server_StartServing_Result}
+*Defined in [fuchsia.net.dhcp/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/server.fidl#103)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Server_StartServing_Response'>Server_StartServing_Response</a></code>
+            </td>
+            <td></td>
         </tr><tr>
-            <td><code>lease</code></td>
+            <td><code>err</code></td>
             <td>
-                <code><a class='link' href='#LeaseLength'>LeaseLength</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
-            <td><p>The duration of leases issued by dhcpd.</p>
-</td>
-        </tr><tr>
-            <td><code>permitted_macs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a>&gt;[256]</code>
-            </td>
-            <td><p>The client MAC addresses which the server will issue leases to. By default,
-the server will not have a permitted MAC list, in which case it will attempt to
-issue a lease to every client which requests one. If permitted_macs has a non-zero length
-then the server will only respond to lease requests from clients with a MAC in the list. The
-vector bound has been arbitrarily selected as a generous upper limit.</p>
-</td>
-        </tr><tr>
-            <td><code>statically_assigned_addrs</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StaticAssignment'>StaticAssignment</a>&gt;[256]</code>
-            </td>
-            <td><p>Addresses statically assigned to specific hosts or devices. Typically, a network
-administrator will statically assign addresses to always-on network
-devices which should always have the same IP address, such as network printers. The vector
-bound has been arbitrarily selected as a generous upper limit.</p>
-</td>
-        </tr><tr>
-            <td><code>arp_probe</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td><p>Enables server behavior where the server ARPs an IP address prior to issuing
-it in a lease. If the server receives a response, the server will mark the
-address as in-use and try again with a different address.</p>
-</td>
-        </tr><tr>
-            <td><code>bound_device_names</code></td>
-            <td>
-                <code>vector&lt;string&gt;[256]</code>
-            </td>
-            <td><p>The names of the interface to which the server will listen. If this
-vector is empty, the server will listen on all interfaces and will
-process incoming DHCP messages regardless of the interface on which
-they arrive. If this vector is not empty, then the server will only
-listen for incoming DHCP messages on the named interfaces contained by
-this vector. The string and vectors bounds have been arbitrarily
-selected as generous upper limits.</p>
-</td>
+            <td></td>
         </tr></table>
 
 
@@ -1939,15 +1939,7 @@ Type: <code>uint8</code>
 ## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Duration">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#11">Duration</a></td>
-            <td>
-                <code>uint32</code></td>
-            <td><p>A DHCP duration value, in seconds. As specified in
-https://tools.ietf.org/html/rfc2131#section-3.3, DHCP duration values are
-relative times.</p>
-</td>
-        </tr><tr id="Addresses">
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Addresses">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#16">Addresses</a></td>
             <td>
                 <code>vector</code></td>
@@ -1966,6 +1958,14 @@ from https://tools.ietf.org/html/rfc2132#section-2. Similarly all DHCP Option
 string values must be limited to the ASCII character set. Should non-ASCII
 characters be sent in a <code>AsciiString</code> to Server, Server will close the channel to
 the client.</p>
+</td>
+        </tr><tr id="Duration">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#11">Duration</a></td>
+            <td>
+                <code>uint32</code></td>
+            <td><p>A DHCP duration value, in seconds. As specified in
+https://tools.ietf.org/html/rfc2131#section-3.3, DHCP duration values are
+relative times.</p>
 </td>
         </tr></table>
 

@@ -9,31 +9,6 @@
 *Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#24)*
 
 
-### GetHypervisorResource {#GetHypervisorResource}
-
-<p>Return the hypervisor resource (with only ZX_RIGHT_TRANSFER).</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>resource</code></td>
-            <td>
-                <code>handle&lt;resource&gt;?</code>
-            </td>
-        </tr></table>
-
 ### GetBoardName {#GetBoardName}
 
 <p>Return the board name for the platform we are running on.</p>
@@ -106,6 +81,31 @@
             <td><code>vendor</code></td>
             <td>
                 <code>string[32]?</code>
+            </td>
+        </tr></table>
+
+### GetHypervisorResource {#GetHypervisorResource}
+
+<p>Return the hypervisor resource (with only ZX_RIGHT_TRANSFER).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>resource</code></td>
+            <td>
+                <code>handle&lt;resource&gt;?</code>
             </td>
         </tr></table>
 

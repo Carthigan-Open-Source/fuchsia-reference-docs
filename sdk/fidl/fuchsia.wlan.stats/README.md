@@ -7,130 +7,16 @@
 
 ## **STRUCTS**
 
-### Counter {#Counter}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#7)*
+### ApMlmeStats {#ApMlmeStats}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#49)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>count</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### PacketCounter {#PacketCounter}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#12)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>in</code></td>
-            <td>
-                <code><a class='link' href='#Counter'>Counter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>out</code></td>
-            <td>
-                <code><a class='link' href='#Counter'>Counter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>drop</code></td>
-            <td>
-                <code><a class='link' href='#Counter'>Counter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>in_bytes</code></td>
-            <td>
-                <code><a class='link' href='#Counter'>Counter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>out_bytes</code></td>
-            <td>
-                <code><a class='link' href='#Counter'>Counter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>drop_bytes</code></td>
-            <td>
-                <code><a class='link' href='#Counter'>Counter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### DispatcherStats {#DispatcherStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#22)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>any_packet</code></td>
+            <td><code>not_used</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mgmt_frame</code></td>
-            <td>
-                <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>ctrl_frame</code></td>
-            <td>
-                <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>data_frame</code></td>
-            <td>
-                <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### RssiStats {#RssiStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#34)*
-
-<p>RssiStats count the occurrence of the RSSIs.
-RSSI value r's occurrence is counted in the bin[-r],
-where r is defined in [-128, 0] in dBm.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>hist</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;[129]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -195,14 +81,58 @@ where r is defined in [-128, 0] in dBm.</p>
         </tr>
 </table>
 
-### ApMlmeStats {#ApMlmeStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#49)*
+### Counter {#Counter}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#7)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>not_used</code></td>
+            <td><code>count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### DispatcherStats {#DispatcherStats}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>any_packet</code></td>
+            <td>
+                <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>mgmt_frame</code></td>
+            <td>
+                <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>ctrl_frame</code></td>
+            <td>
+                <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>data_frame</code></td>
             <td>
                 <code><a class='link' href='#PacketCounter'>PacketCounter</a></code>
             </td>
@@ -228,6 +158,76 @@ where r is defined in [-128, 0] in dBm.</p>
             <td><code>mlme_stats</code></td>
             <td>
                 <code><a class='link' href='#MlmeStats'>MlmeStats</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PacketCounter {#PacketCounter}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>in</code></td>
+            <td>
+                <code><a class='link' href='#Counter'>Counter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>out</code></td>
+            <td>
+                <code><a class='link' href='#Counter'>Counter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>drop</code></td>
+            <td>
+                <code><a class='link' href='#Counter'>Counter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_bytes</code></td>
+            <td>
+                <code><a class='link' href='#Counter'>Counter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>out_bytes</code></td>
+            <td>
+                <code><a class='link' href='#Counter'>Counter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>drop_bytes</code></td>
+            <td>
+                <code><a class='link' href='#Counter'>Counter</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### RssiStats {#RssiStats}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#34)*
+
+<p>RssiStats count the occurrence of the RSSIs.
+RSSI value r's occurrence is counted in the bin[-r],
+where r is defined in [-128, 0] in dBm.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hist</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;[129]</code>
             </td>
             <td></td>
             <td>No default</td>

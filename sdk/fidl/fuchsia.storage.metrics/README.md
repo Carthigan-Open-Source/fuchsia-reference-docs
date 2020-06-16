@@ -7,6 +7,34 @@
 
 ## **STRUCTS**
 
+### CallStat {#CallStat}
+*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>success</code></td>
+            <td>
+                <code><a class='link' href='#CallStatRaw'>CallStatRaw</a></code>
+            </td>
+            <td><p>CallStat keeps track of the successful commands and failed commands
+seperately as successful commands may generate completely different stats
+than failed commands - a write() to read-only file handle may fail
+in nanoseconds and if the stats tracked together, it will skew the
+numbers.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>failure</code></td>
+            <td>
+                <code><a class='link' href='#CallStatRaw'>CallStatRaw</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### CallStatRaw {#CallStatRaw}
 *Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl#10)*
 
@@ -68,34 +96,6 @@ On failure:
 On failure, bytes_transferred is the number of bytes requested by the
 caller.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CallStat {#CallStat}
-*Defined in [fuchsia.storage.metrics/storage-metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.storage.metrics/storage-metrics.fidl#40)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>success</code></td>
-            <td>
-                <code><a class='link' href='#CallStatRaw'>CallStatRaw</a></code>
-            </td>
-            <td><p>CallStat keeps track of the successful commands and failed commands
-seperately as successful commands may generate completely different stats
-than failed commands - a write() to read-only file handle may fail
-in nanoseconds and if the stats tracked together, it will skew the
-numbers.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>failure</code></td>
-            <td>
-                <code><a class='link' href='#CallStatRaw'>CallStatRaw</a></code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>

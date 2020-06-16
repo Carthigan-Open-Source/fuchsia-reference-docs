@@ -5,6 +5,29 @@
 
 ## **PROTOCOLS**
 
+## ColorAdjustmentHandler {#ColorAdjustmentHandler}
+*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl#11)*
+
+<p>Handler implemented by the owner of the presentation.
+The UI component that controls brightness and screen tint uses this protocol to request changes
+to the screen's color adjustment matrix.</p>
+
+### SetColorAdjustment {#SetColorAdjustment}
+
+<p>Called when the color adjustment  has changed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>color_adjustment</code></td>
+            <td>
+                <code><a class='link' href='#ColorAdjustmentTable'>ColorAdjustmentTable</a></code>
+            </td>
+        </tr></table>
+
+
+
 ## Control {#Control}
 *Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#15)*
 
@@ -22,26 +45,42 @@ SetManualBrightness will turn it off.</p>
 
 
 
-### WatchAutoBrightness {#WatchAutoBrightness}
+### SetAutoBrightnessAdjustment {#SetAutoBrightnessAdjustment}
 
-<p>Requests the current auto-brightness mode.
-This call implements the Hanging Get protocol.</p>
+<p>Sets the brightness adjustment.
+This will change the brightness curve by the factor of the adjustment.
+The adjustment is in the range of -1.0 to 1.0.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>adjustment</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
 
 
-#### Response
+
+### SetBrightnessTable {#SetBrightnessTable}
+
+<p>Sets the brightness curve as a set of points.
+This will override the built-in brightness curve.
+The default brightness curve will be used if the table is empty.
+The connection will be closed if table errors are detected.</p>
+
+#### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>enabled</code></td>
+            <td><code>table</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#BrightnessTable'>BrightnessTable</a></code>
             </td>
         </tr></table>
+
+
 
 ### SetManualBrightness {#SetManualBrightness}
 
@@ -84,11 +123,9 @@ target brightness will be set.</p>
 
 
 
-### WatchCurrentBrightness {#WatchCurrentBrightness}
+### WatchAutoBrightness {#WatchAutoBrightness}
 
-<p>Gets the current brightness in the range 0.0 to 1.0.
-This result is valid for both manual and auto-brightness modes
-and is typically used to show the current brightness on a slider.
+<p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
 
 #### Request
@@ -101,29 +138,11 @@ This call implements the Hanging Get protocol.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>value</code></td>
+            <td><code>enabled</code></td>
             <td>
-                <code><a class='link' href='#brightness'>brightness</a></code>
+                <code>bool</code>
             </td>
         </tr></table>
-
-### SetAutoBrightnessAdjustment {#SetAutoBrightnessAdjustment}
-
-<p>Sets the brightness adjustment.
-This will change the brightness curve by the factor of the adjustment.
-The adjustment is in the range of -1.0 to 1.0.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>adjustment</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
 
 ### WatchAutoBrightnessAdjustment {#WatchAutoBrightnessAdjustment}
 
@@ -146,47 +165,28 @@ This call implements the Hanging Get protocol.</p>
             </td>
         </tr></table>
 
-### SetBrightnessTable {#SetBrightnessTable}
+### WatchCurrentBrightness {#WatchCurrentBrightness}
 
-<p>Sets the brightness curve as a set of points.
-This will override the built-in brightness curve.
-The default brightness curve will be used if the table is empty.
-The connection will be closed if table errors are detected.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>table</code></td>
-            <td>
-                <code><a class='link' href='#BrightnessTable'>BrightnessTable</a></code>
-            </td>
-        </tr></table>
-
-
-
-## ColorAdjustmentHandler {#ColorAdjustmentHandler}
-*Defined in [fuchsia.ui.brightness/color_adjustment.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/color_adjustment.fidl#11)*
-
-<p>Handler implemented by the owner of the presentation.
-The UI component that controls brightness and screen tint uses this protocol to request changes
-to the screen's color adjustment matrix.</p>
-
-### SetColorAdjustment {#SetColorAdjustment}
-
-<p>Called when the color adjustment  has changed.</p>
+<p>Gets the current brightness in the range 0.0 to 1.0.
+This result is valid for both manual and auto-brightness modes
+and is typically used to show the current brightness on a slider.
+This call implements the Hanging Get protocol.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>color_adjustment</code></td>
+            <td><code>value</code></td>
             <td>
-                <code><a class='link' href='#ColorAdjustmentTable'>ColorAdjustmentTable</a></code>
+                <code><a class='link' href='#brightness'>brightness</a></code>
             </td>
         </tr></table>
-
-
 
 
 

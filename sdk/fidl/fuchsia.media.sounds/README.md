@@ -10,6 +10,36 @@
 
 <p>Allows clients to play fire-and-forget sounds.</p>
 
+### AddSoundBuffer {#AddSoundBuffer}
+
+<p>Adds a sound, in the form of a buffer containing raw PCM samples, to the collection
+maintained for the client. The service will retain a handle to the buffer's VMO until the
+sound is removed and is no longer playing or until the connection is closed.</p>
+<p>If <code>id</code> identifies an existing sound in the collection, the service will close the
+connection.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr><tr>
+            <td><code>stream_type</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioStreamType'>AudioStreamType</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### AddSoundFromFile {#AddSoundFromFile}
 
 <p>Adds a sound to the collection maintained for the client, reading the sound from a file.
@@ -43,58 +73,6 @@ operation.</p>
                 <code><a class='link' href='#Player_AddSoundFromFile_Result'>Player_AddSoundFromFile_Result</a></code>
             </td>
         </tr></table>
-
-### AddSoundBuffer {#AddSoundBuffer}
-
-<p>Adds a sound, in the form of a buffer containing raw PCM samples, to the collection
-maintained for the client. The service will retain a handle to the buffer's VMO until the
-sound is removed and is no longer playing or until the connection is closed.</p>
-<p>If <code>id</code> identifies an existing sound in the collection, the service will close the
-connection.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>buffer</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr><tr>
-            <td><code>stream_type</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioStreamType'>AudioStreamType</a></code>
-            </td>
-        </tr></table>
-
-
-
-### RemoveSound {#RemoveSound}
-
-<p>Removes a sound from the collection maintained for the client. A sound can be removed even
-if a <code>PlaySound</code> method is pending for that sound.</p>
-<p>If <code>id</code> doesn't identify an existing sound in the collection, the service will do nothing.
-This is tolerated so that clients don't have to wait for the response from
-<code>AddSoundFromFile</code> before playing and removing the sound.</p>
-<p>Removing an unneeded sound frees the resources associated with that sound, principally
-the VMO required to store the uncompressed sound.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
 
 ### PlaySound {#PlaySound}
 
@@ -130,6 +108,28 @@ be stopped using <code>StopPlayingSound</code>, in which case, this method retur
                 <code><a class='link' href='#Player_PlaySound_Result'>Player_PlaySound_Result</a></code>
             </td>
         </tr></table>
+
+### RemoveSound {#RemoveSound}
+
+<p>Removes a sound from the collection maintained for the client. A sound can be removed even
+if a <code>PlaySound</code> method is pending for that sound.</p>
+<p>If <code>id</code> doesn't identify an existing sound in the collection, the service will do nothing.
+This is tolerated so that clients don't have to wait for the response from
+<code>AddSoundFromFile</code> before playing and removing the sound.</p>
+<p>Removing an unneeded sound frees the resources associated with that sound, principally
+the VMO required to store the uncompressed sound.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
 
 ### StopPlayingSound {#StopPlayingSound}
 
