@@ -5,6 +5,34 @@
 
 ## **PROTOCOLS**
 
+## Maintenance {#Maintenance}
+*Defined in [fuchsia.time/maintenance.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/maintenance.fidl#13)*
+
+<p>Provides access to a UTC clock for the purposes of
+keeping it up-to-date with external time sources.</p>
+<p>The client does not own the UTC clock, but is given
+a lease in order to keep the time synchronized.</p>
+
+### GetWritableUtcClock {#GetWritableUtcClock}
+
+<p>Retrieve a UTC clock handle with write rights.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>utc_clock</code></td>
+            <td>
+                <code>handle&lt;clock&gt;</code>
+            </td>
+        </tr></table>
+
 ## Utc {#Utc}
 *Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/timekeeper/utc.fidl#10)*
 
