@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Daemon {#Daemon}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#15)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#16)*
 
 
 ### EchoString {#EchoString}
@@ -36,11 +36,19 @@
 
 ### GetRemoteControl {#GetRemoteControl}
 
+<p>Gets a remote control proxy for the given target.
+The target param expects an exact match with a target's
+nodename.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
             <td><code>remote</code></td>
             <td>
                 <code>request&lt;<a class='link' href='../fuchsia.developer.remotecontrol/'>fuchsia.developer.remotecontrol</a>/<a class='link' href='../fuchsia.developer.remotecontrol/#RemoteControl'>RemoteControl</a>&gt;</code>
@@ -109,7 +117,7 @@ TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
 ## **STRUCTS**
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#26)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#32)*
 
 
 
@@ -147,7 +155,7 @@ TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
 ### DaemonError {#DaemonError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#8)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#9)*
 
 
 
@@ -279,7 +287,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#26)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#32)*
 
 
 <table>

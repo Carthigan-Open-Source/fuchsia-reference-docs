@@ -16,6 +16,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="componentmanager.test/index">componentmanager.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="conformance/index">conformance</a></td>
     <td></td>
 </tr>
