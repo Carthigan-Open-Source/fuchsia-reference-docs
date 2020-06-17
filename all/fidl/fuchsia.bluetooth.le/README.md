@@ -846,7 +846,7 @@ configure any connections set up from advertising.</p>
 ### ConnectionOptions {#ConnectionOptions}
 
 
-*Defined in [fuchsia.bluetooth.le/connection_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/connection_options.fidl#9)*
+*Defined in [fuchsia.bluetooth.le/connection_options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.le/connection_options.fidl#11)*
 
 <p>Represents parameters that are set on a per-connection basis by FIDL protocols that create
 Low Energy connections.</p>
@@ -864,6 +864,15 @@ Low Energy connections.</p>
 or persist across disconnections, if the peer is also in bondable mode. When not present,
 the connection defaults to bondable mode. When false, the connection operates in non-
 bondable mode, which means the local device only allows pairing that does not form a bond.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>service_filter</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a></code>
+            </td>
+            <td><p>When present, service discovery performed following the connection is restricted to primary
+services that match this field. Otherwise, by default all available services are discovered.</p>
 </td>
         </tr></table>
 
