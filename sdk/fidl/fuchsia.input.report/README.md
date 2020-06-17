@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## InputDevice {#InputDevice}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#16)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#29)*
 
 <p>An <code>InputDevice</code> driver represents a single physical input device.
 The InputDevice maintains an internal FIFO of <code>MAX_DEVICE_REPORT_COUNT</code>
@@ -54,6 +54,25 @@ the device's features.</p>
                 <code><a class='link' href='#InputDevice_GetFeatureReport_Result'>InputDevice_GetFeatureReport_Result</a></code>
             </td>
         </tr></table>
+
+### GetInputReportsReader {#GetInputReportsReader}
+
+<p>Open a new InputReportsReader on this device. At the moment, only one
+GetInputReportsReader can be created per connection to InputDevice
+TODO(44923) Remove GetReports API and then allow multiple
+InputReportsReaders.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>reader</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#InputReportsReader'>InputReportsReader</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### GetReports {#GetReports}
 
@@ -156,6 +175,38 @@ the device's features.</p>
             </td>
         </tr></table>
 
+## InputReportsReader {#InputReportsReader}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#15)*
+
+<p>At the moment calling <code>ReadReports</code> drains the same report FIFO used
+by fuchsia.input.report.InputDevice:GetReports.
+TODO(44923) Remove GetReports API and then give InputReportsReader its own
+FIFO.</p>
+
+### ReadInputReports {#ReadInputReports}
+
+<p>This is a Hanging-Get function to read the reports in the
+Report FIFO. This will not reply until there is at least one
+report available.
+If there is already one outstanding Hanging-Get, calling this
+again will return ZX_ERR_ALREADY_BOUND.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#InputReportsReader_ReadInputReports_Result'>InputReportsReader_ReadInputReports_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -228,7 +279,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_GetFeatureReport_Response {#InputDevice_GetFeatureReport_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#36)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#55)*
 
 
 
@@ -244,7 +295,7 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_SendOutputReport_Response {#InputDevice_SendOutputReport_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#51)*
 
 
 
@@ -253,12 +304,28 @@ assign sensible ids.</p>
 </table>
 
 ### InputDevice_SetFeatureReport_Response {#InputDevice_SetFeatureReport_Response}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#40)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#59)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### InputReportsReader_ReadInputReports_Response {#InputReportsReader_ReadInputReports_Response}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#21)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>reports</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InputReport'>InputReport</a>&gt;[50]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### Range {#Range}
@@ -1622,7 +1689,7 @@ to the device.</p>
 ## **UNIONS**
 
 ### InputDevice_GetFeatureReport_Result {#InputDevice_GetFeatureReport_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#36)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#55)*
 
 
 <table>
@@ -1641,7 +1708,7 @@ to the device.</p>
         </tr></table>
 
 ### InputDevice_SendOutputReport_Result {#InputDevice_SendOutputReport_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#32)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#51)*
 
 
 <table>
@@ -1660,7 +1727,7 @@ to the device.</p>
         </tr></table>
 
 ### InputDevice_SetFeatureReport_Result {#InputDevice_SetFeatureReport_Result}
-*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#40)*
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#59)*
 
 
 <table>
@@ -1668,6 +1735,25 @@ to the device.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#InputDevice_SetFeatureReport_Response'>InputDevice_SetFeatureReport_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InputReportsReader_ReadInputReports_Result {#InputReportsReader_ReadInputReports_Result}
+*Defined in [fuchsia.input.report/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/device.fidl#21)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#InputReportsReader_ReadInputReports_Response'>InputReportsReader_ReadInputReports_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
