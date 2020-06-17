@@ -639,7 +639,7 @@ about higher level network reachability.</p>
 ### ConnectivityMode {#ConnectivityMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#83)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#86)*
 
 <p>Connectivity operating mode for the access point.</p>
 
@@ -741,7 +741,7 @@ Type: <code>uint32</code>
 ### OperatingState {#OperatingState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#94)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#97)*
 
 <p>Current detailed operating state for an access point.</p>
 
@@ -895,6 +895,14 @@ information about any connected clients.</p>
             </td>
             <td><p>Information about connected clients</p>
 </td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#NetworkIdentifier'>NetworkIdentifier</a></code>
+            </td>
+            <td><p>Identifying information of the access point whose state has changed.</p>
+</td>
         </tr></table>
 
 ### Bss {#Bss}
@@ -974,7 +982,7 @@ connections and active connection attempts and their outcomes.</p>
 ### ConnectedClientInformation {#ConnectedClientInformation}
 
 
-*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#109)*
+*Defined in [fuchsia.wlan.policy/access_point_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.policy/access_point_provider.fidl#112)*
 
 <p>Connected client information.  This is initially limited to the number of
 connected clients.</p>
