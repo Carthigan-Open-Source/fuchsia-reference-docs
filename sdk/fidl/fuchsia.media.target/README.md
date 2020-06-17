@@ -153,7 +153,7 @@ since connection will be returned as deltas on the initial set.</p>
         </tr></table>
 
 ## Group {#Group}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#92)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#94)*
 
 <p>A protocol for watching the members of a group.</p>
 
@@ -182,7 +182,7 @@ since connection will be returned as deltas on the initial set.</p>
         </tr></table>
 
 ## GroupEditor {#GroupEditor}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#76)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#78)*
 
 <p>A protocol for adding and removing members of a group target.</p>
 
@@ -242,7 +242,7 @@ if a new group was created to fulfill this request.</p>
         </tr></table>
 
 ## Selector {#Selector}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#156)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#167)*
 
 <p>A protocol for selecting a media target. Commands on this protocol can
 change the target on which a media session is rendered.</p>
@@ -314,7 +314,7 @@ specified by <code>target_id</code>.</p>
         </tr></table>
 
 ## Target {#Target}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#65)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#67)*
 
 <p>A target is a device or group of devices on which media can be rendered,
 such as a speaker which renders audio.</p>
@@ -443,7 +443,7 @@ if a new group was created to fulfill this request.</p>
         </tr></table>
 
 ## VolumeControl {#VolumeControl}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#111)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#122)*
 
 <p>A protocol to control the volume of target.</p>
 
@@ -496,7 +496,7 @@ for the lifetime of the target.</p>
 ## **STRUCTS**
 
 ### GroupEditor_AddTarget_Response {#GroupEditor_AddTarget_Response}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#84)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#86)*
 
 
 
@@ -512,7 +512,7 @@ for the lifetime of the target.</p>
 </table>
 
 ### GroupEditor_RemoveTarget_Response {#GroupEditor_RemoveTarget_Response}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#88)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#90)*
 
 
 
@@ -528,7 +528,7 @@ for the lifetime of the target.</p>
 </table>
 
 ### Selector_BindGroupTarget_Response {#Selector_BindGroupTarget_Response}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#173)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#184)*
 
 
 
@@ -544,7 +544,7 @@ for the lifetime of the target.</p>
 </table>
 
 ### Selector_BindTarget_Response {#Selector_BindTarget_Response}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#161)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#172)*
 
 
 
@@ -578,7 +578,7 @@ is rendered on the target.</p>
 </table>
 
 ### TargetChange {#TargetChange}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#71)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#73)*
 
 
 
@@ -593,6 +593,15 @@ is rendered on the target.</p>
         </tr>
 </table>
 
+### Void {#Void}
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#104)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -600,7 +609,7 @@ is rendered on the target.</p>
 ### Error {#Error}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#176)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#187)*
 
 
 
@@ -642,7 +651,7 @@ Type: <code>uint32</code>
 ### Description {#Description}
 
 
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#130)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#141)*
 
 <p>A description of a target.</p>
 
@@ -681,68 +690,12 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
-### SessionBindingWatchEvent {#SessionBindingWatchEvent}
-
-
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#53)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>updated</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SessionBinding'>SessionBinding</a>&gt;</code>
-            </td>
-            <td><p>A list of active session bindings added or updated in the network
-at any point in time.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>removed</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#SessionBinding'>SessionBinding</a>&gt;</code>
-            </td>
-            <td><p>A list of session bindings that are removed in the network since
-notified.</p>
-</td>
-        </tr></table>
-
-### TargetWatchEvent {#TargetWatchEvent}
-
-
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#102)*
-
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>updated</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Description'>Description</a>&gt;</code>
-            </td>
-            <td><p>Targets added or updated on the network at any point in time.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>removed</code></td>
-            <td>
-                <code>vector&lt;uint64&gt;</code>
-            </td>
-            <td><p>Targets that are removed since last notified.</p>
-</td>
-        </tr></table>
-
 
 
 ## **UNIONS**
 
 ### GroupEditor_AddTarget_Result {#GroupEditor_AddTarget_Result}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#84)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#86)*
 
 
 <table>
@@ -761,7 +714,7 @@ notified.</p>
         </tr></table>
 
 ### GroupEditor_RemoveTarget_Result {#GroupEditor_RemoveTarget_Result}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#88)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#90)*
 
 
 <table>
@@ -780,7 +733,7 @@ notified.</p>
         </tr></table>
 
 ### Selector_BindGroupTarget_Result {#Selector_BindGroupTarget_Result}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#173)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#184)*
 
 
 <table>
@@ -799,7 +752,7 @@ notified.</p>
         </tr></table>
 
 ### Selector_BindTarget_Result {#Selector_BindTarget_Result}
-*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#161)*
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#172)*
 
 
 <table>
@@ -815,6 +768,85 @@ notified.</p>
                 <code><a class='link' href='#Error'>Error</a></code>
             </td>
             <td></td>
+        </tr></table>
+
+### SessionBindingWatchEvent {#SessionBindingWatchEvent}
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#53)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>existing</code></td>
+            <td>
+                <code><a class='link' href='#SessionBinding'>SessionBinding</a></code>
+            </td>
+            <td><p>An already existing binding at the time of connection.</p>
+</td>
+        </tr><tr>
+            <td><code>idle</code></td>
+            <td>
+                <code><a class='link' href='#Void'>Void</a></code>
+            </td>
+            <td><p>Indicates the full set of bindings from the time of connection have
+been enumerated. No more <code>existing</code> events will be received.</p>
+</td>
+        </tr><tr>
+            <td><code>added</code></td>
+            <td>
+                <code><a class='link' href='#SessionBinding'>SessionBinding</a></code>
+            </td>
+            <td><p>A new binding added since connection.</p>
+</td>
+        </tr><tr>
+            <td><code>removed</code></td>
+            <td>
+                <code><a class='link' href='#SessionBinding'>SessionBinding</a></code>
+            </td>
+            <td><p>A binding removed.</p>
+</td>
+        </tr></table>
+
+### TargetWatchEvent {#TargetWatchEvent}
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#107)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>existing</code></td>
+            <td>
+                <code><a class='link' href='#Description'>Description</a></code>
+            </td>
+            <td><p>An already existing target at the time of connection.</p>
+</td>
+        </tr><tr>
+            <td><code>idle</code></td>
+            <td>
+                <code><a class='link' href='#Void'>Void</a></code>
+            </td>
+            <td><p>Indicates the full set of targets from the time of connection have
+been enumerated. No more <code>existing</code> events will be received.</p>
+</td>
+        </tr><tr>
+            <td><code>added</code></td>
+            <td>
+                <code><a class='link' href='#Description'>Description</a></code>
+            </td>
+            <td><p>A new target added since connection.</p>
+</td>
+        </tr><tr>
+            <td><code>updated</code></td>
+            <td>
+                <code><a class='link' href='#Description'>Description</a></code>
+            </td>
+            <td><p>A target’s description was updated.</p>
+</td>
+        </tr><tr>
+            <td><code>removed</code></td>
+            <td>
+                <code><a class='link' href='#Id'>Id</a></code>
+            </td>
+            <td><p>A target removed.</p>
+</td>
         </tr></table>
 
 
