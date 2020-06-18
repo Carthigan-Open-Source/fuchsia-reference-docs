@@ -5077,7 +5077,7 @@ a decryptor.</li>
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#613)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#646)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -5154,8 +5154,9 @@ needed or known to be acceptable to the client.</p>
 ### H264EncoderSettings {#H264EncoderSettings}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#564)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#588)*
 
+<p>Settings for H264 Encoders.</p>
 
 
 <table>
@@ -5183,7 +5184,9 @@ omitted.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted.</p>
+            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted. Setting to 0
+will disable key frame encoding, except for if force_key_frame is set to
+true.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -5202,6 +5205,92 @@ False if omitted.</p>
             </td>
             <td><p>Lowest frame rate allowed if <code>variable_frame_rate</code> is enabled. Defaults
 to 10 if omitted.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>force_key_frame</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, next frame encoded will be a key frame. If omitted, defaults to
+false.</p>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>qp_params</code></td>
+            <td>
+                <code><a class='link' href='#H264QuantizationParameters'>H264QuantizationParameters</a></code>
+            </td>
+            <td><p>Allow customization of quantization parameters for encoding. Each frame
+submitted after setting this will use the new values. If omitted, no
+change from encoder defaults is made.</p>
+</td>
+        </tr></table>
+
+### H264QuantizationParameters {#H264QuantizationParameters}
+
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#572)*
+
+<p>Customization of h264 encoder parameters for macroblock quantization. The values
+can range from 0 to 51, with lower numbers indicating higher
+quality/bitrate. While encoders should support these fields if feasible,
+some encoders may ignore these fields. It's ok to not set this table, or
+not set some of the fields in this table, as encoders can determine their
+own defaults. If the targeted bitrate can't be achieved with the specified values,
+then the user should expect the resulting encoded stream bitrate to differ from
+the requested bitrate.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>qp_i_base</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Starting value for quantization of key frames.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>qp_i_min</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Smallest allowed value for quantization of key frames.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>qp_i_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Largest allowed value for quantization of key frames.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>qp_p_base</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Starting value for quantization of predicted frames.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>qp_p_min</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Smallest allowed value for quantization of predicted frames.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>qp_p_max</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Largest allowed value for quantization of predicted frames.</p>
 </td>
         </tr></table>
 
@@ -6452,7 +6541,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#582)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#615)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
