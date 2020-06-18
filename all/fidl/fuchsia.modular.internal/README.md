@@ -54,7 +54,7 @@ effect if a session is already running.</p>
 
 
 ## SessionContext {#SessionContext}
-*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#35)*
+*Defined in [fuchsia.modular.internal/sessionmgr.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.internal/sessionmgr.fidl#33)*
 
 <p>This interface is provided by basemgr to <code>Sessionmgr</code>.</p>
 
@@ -160,25 +160,6 @@ tries to access won't be available.</p>
         </tr></table>
 
 
-
-### SwapSessionShell {#SwapSessionShell}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>session_shell</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AppConfig'>AppConfig</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
 
 
 
