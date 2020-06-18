@@ -2152,33 +2152,6 @@ in development. Do not use this yet.</p>
 the System Data in Cobalt. This includes the SystemProfile and experiment
 state. The changes are global and affect all loggers running on the device.</p>
 
-### SetChannel {#SetChannel}
-
-<p>Sets Cobalt's view of the system-wide channel replacing the existing values.</p>
-<p><code>current_channel</code> The channel that the device last used as an update source. This value may
-be empty to indicate that the device is not currently associated with any channel.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>current_channel</code></td>
-            <td>
-                <code>string[256]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
 ### SetExperimentState {#SetExperimentState}
 
 <p>Resets Cobalt's view of the system-wide experiment state and replaces it
