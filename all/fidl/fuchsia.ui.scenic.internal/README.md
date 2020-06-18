@@ -188,6 +188,29 @@ in use (see ReleaseTransform() for more details).</p>
 
 
 
+### DeregisterBufferCollection {#DeregisterBufferCollection}
+
+<p>Deregistered buffer collections will be garbage collected by the system when they are no
+longer referenced by any Images, and thus no longer necessary for rendering. This includes
+references from released Images that have not yet been fully garbage collected, such as
+Images still referenced by a Transform or Images involved in a current or pending render.</p>
+<p>Once released, the id immediately goes out of scope for future function calls and can be
+reused when creating new BufferCollections.</p>
+<p>It is an error to call functions with a released id (unless that id has been reused to
+construct a new buffer collection).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='#BufferCollectionId'>BufferCollectionId</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### LinkToParent {#LinkToParent}
 
 <p>A Link is a connection between the objects authored in this Graph, and the objects in
@@ -297,7 +320,7 @@ construct a new Image).</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>image_id</code></td>
             <td>
                 <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
@@ -320,7 +343,7 @@ presented operations have been executed.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>id</code></td>
+            <td><code>link_id</code></td>
             <td>
                 <code><a class='link' href='#ContentId'>ContentId</a></code>
             </td>
