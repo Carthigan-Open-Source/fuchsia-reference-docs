@@ -73,21 +73,9 @@ effect if a session is already running.</p>
 
 
 
-### Logout {#Logout}
-
-<p>See detailed comments in SessionShellContext.Logout(). Logs out all the
-users in this session, then shut down the sessionmgr process.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
 ### Restart {#Restart}
 
-<p>Restarts the session without logging out the users of the session.</p>
+<p>Restarts the session.</p>
 
 #### Request
 <table>
@@ -96,11 +84,10 @@ users in this session, then shut down the sessionmgr process.</p>
 
 
 
-### Shutdown {#Shutdown}
+### RestartDueToCriticalFailure {#RestartDueToCriticalFailure}
 
-<p>Shut down the sessionmgr process. This method should be called if the
-users of the session should remain logged in. Call Logout() if the intent
-is to also log out the users from the session.</p>
+<p>Restarts the session due to an unrecoverable error. This may reboot the
+device.</p>
 
 #### Request
 <table>

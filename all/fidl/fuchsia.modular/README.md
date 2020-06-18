@@ -670,8 +670,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 ### Logout {#Logout}
 
-<p>Requests logout of the user. This causes the basemgr to tear down the
-<code>Sessionmgr</code> instance of the user.</p>
+<p>Deprecated: Equivalent to Restart().</p>
 
 #### Request
 <table>
@@ -682,7 +681,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 ### Restart {#Restart}
 
-<p>Restarts the session without logging out the user.</p>
+<p>Restarts the session.</p>
 
 #### Request
 <table>
