@@ -635,8 +635,6 @@ toc:
     path: /reference/fidl/fuchsia.session.examples
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
-  - title: fuchsia.setui
-    path: /reference/fidl/fuchsia.setui
   - title: fuchsia.shell
     path: /reference/fidl/fuchsia.shell
   - title: fuchsia.space

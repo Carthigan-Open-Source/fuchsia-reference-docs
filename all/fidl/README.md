@@ -1293,10 +1293,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.setui/index">fuchsia.setui</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.shell/index">fuchsia.shell</a></td>
     <td></td>
 </tr>
