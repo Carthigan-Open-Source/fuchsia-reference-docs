@@ -355,8 +355,6 @@ toc:
     path: /reference/fidl/fuchsia.security.resource
   - title: fuchsia.settings
     path: /reference/fidl/fuchsia.settings
-  - title: fuchsia.setui
-    path: /reference/fidl/fuchsia.setui
   - title: fuchsia.space
     path: /reference/fidl/fuchsia.space
   - title: fuchsia.stash

@@ -727,10 +727,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.setui/index">fuchsia.setui</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.space/index">fuchsia.space</a></td>
     <td></td>
 </tr>
