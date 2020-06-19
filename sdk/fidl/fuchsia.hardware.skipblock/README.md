@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SkipBlock {#SkipBlock}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#52)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#76)*
 
 <p>SkipBlock is a layer on top of a raw NAND device that skips bad blocks, but provides no
 higher-level processing like wear leveling.</p>
@@ -256,7 +256,7 @@ range using either WriteBytes or Write method.</p>
 </table>
 
 ### WriteBytesOperation {#WriteBytesOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#32)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#54)*
 
 
 
@@ -295,10 +295,56 @@ Must be flash page aligned.</p>
 Must be flash page aligned.</p>
 </td>
             <td>No default</td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#WriteBytesMode'>WriteBytesMode</a></code>
+            </td>
+            <td><p>The write mode. This option does not affect WriteBytesWithoutErase().</p>
+</td>
+            <td>No default</td>
         </tr>
 </table>
 
 
+
+## **ENUMS**
+
+### WriteBytesMode {#WriteBytesMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>READ_MODIFY_ERASE_WRITE</code></td>
+            <td><code>1</code></td>
+            <td><p>In this mode, WriteBytes() performs the following steps:</p>
+<ol>
+<li>Reads data from the minimum block range that covers the specified write range into a
+buffer. (i.e. if 1 block contains 4 pages, then the minimum block range that covers page
+range [3, 6] is block range [0, 1])</li>
+<li>Updates the buffer with input write data,</li>
+<li>Erase the storage in the minimum block range.</li>
+<li>Write the updated buffer into the minimum block range.</li>
+</ol>
+<p>This mode only changes data in the specified write range on the storage, data out of the</p>
+</td>
+        </tr><tr>
+            <td><code>ERASE_WRITE</code></td>
+            <td><code>2</code></td>
+            <td><p>In this mode, WriteBytes() performs the following steps:</p>
+<ol>
+<li>Erase the minimum block range that covers the specified write range.</li>
+<li>Write new input data on the specified write range.</li>
+</ol>
+<p>This mode changes data in the minmum block range w.r.t the specified write range on the
+storage. Storage out of the specified write range will be in an erased state and available
+for write in the future.</p>
+</td>
+        </tr></table>
 
 
 
