@@ -34,7 +34,7 @@ a lease in order to keep the time synchronized.</p>
         </tr></table>
 
 ## Utc {#Utc}
-*Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/timekeeper/utc.fidl#10)*
+*Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/utc.fidl#10)*
 
 <p>Metadata about a device's approximation of UTC time, commonly referred to as &quot;system time.&quot;</p>
 
@@ -71,7 +71,7 @@ has changed.</p>
 ### UtcSource {#UtcSource}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/timekeeper/utc.fidl#26)*
+*Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/utc.fidl#26)*
 
 <p>Describes the source from which the current UTC approximation was retrieved.</p>
 
@@ -97,7 +97,7 @@ devices the most common external time source is a network time server.</p>
 ### UtcState {#UtcState}
 
 
-*Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/timekeeper/utc.fidl#18)*
+*Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/utc.fidl#18)*
 
 <p>Describes the state of the clock.</p>
 
