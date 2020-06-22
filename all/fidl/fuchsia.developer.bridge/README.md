@@ -77,7 +77,7 @@ TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
     <tr>
             <td><code>value</code></td>
             <td>
-                <code>string[256]</code>
+                <code>string[255]</code>
             </td>
         </tr></table>
 
