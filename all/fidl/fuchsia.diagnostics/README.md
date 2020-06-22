@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#110)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#112)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
@@ -59,7 +59,7 @@ specifies how to configure the stream.</p>
 
 
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#133)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#135)*
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
@@ -111,7 +111,7 @@ FormattedDataHierarchies.</li>
 ## **STRUCTS**
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#158)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#160)*
 
 
 
@@ -211,6 +211,11 @@ Type: <code>uint8</code>
             <td><code>INSPECT</code></td>
             <td><code>1</code></td>
             <td><p>Complete inspect hierarchies on the system.</p>
+</td>
+        </tr><tr>
+            <td><code>LIFECYCLE</code></td>
+            <td><code>2</code></td>
+            <td><p>Start|Stop|Running|DiagnosticsReady events on the system.</p>
 </td>
         </tr></table>
 
@@ -363,7 +368,7 @@ within the data hierarchies owned by components matched by
 ### StreamParameters {#StreamParameters}
 
 
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#85)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#87)*
 
 <p>Parameters needed to configure a stream of diagnostics information.</p>
 
@@ -418,7 +423,7 @@ NOTE: REQUIRED</p>
 ## **UNIONS**
 
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#158)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#160)*
 
 
 <table>
@@ -437,7 +442,7 @@ NOTE: REQUIRED</p>
         </tr></table>
 
 ### ClientSelectorConfiguration {#ClientSelectorConfiguration}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#73)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#75)*
 
 
 <table>
