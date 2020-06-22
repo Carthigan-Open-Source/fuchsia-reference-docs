@@ -258,6 +258,47 @@ to the client over the result iterator.</p>
             <td></td>
         </tr></table>
 
+### Severity {#Severity}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.diagnostics/severity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/severity.fidl#10)*
+
+<p>The severity of a given record.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>TRACE</code></td>
+            <td><code>16</code></td>
+            <td><p>Trace records include detailed information about program execution.</p>
+</td>
+        </tr><tr>
+            <td><code>DEBUG</code></td>
+            <td><code>32</code></td>
+            <td><p>Debug records include development-facing information about program execution.</p>
+</td>
+        </tr><tr>
+            <td><code>INFO</code></td>
+            <td><code>48</code></td>
+            <td><p>Info records include general information about program execution. (default)</p>
+</td>
+        </tr><tr>
+            <td><code>WARN</code></td>
+            <td><code>64</code></td>
+            <td><p>Warning records include information about potentially problematic operations.</p>
+</td>
+        </tr><tr>
+            <td><code>ERROR</code></td>
+            <td><code>80</code></td>
+            <td><p>Error records include information about failed operations.</p>
+</td>
+        </tr><tr>
+            <td><code>FATAL</code></td>
+            <td><code>96</code></td>
+            <td><p>Fatal records convey information about operations which cause a program's termination.</p>
+</td>
+        </tr></table>
+
 ### StreamMode {#StreamMode}
 Type: <code>uint8</code>
 
@@ -320,6 +361,29 @@ is aware of.</p>
 <p>There must be at least one StringSelector provided, which
 specifies the component names that are matched by
 the current selector.</p>
+</td>
+        </tr></table>
+
+### Interest {#Interest}
+
+
+*Defined in [fuchsia.diagnostics/interest.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/interest.fidl#9)*
+
+<p>Interest expresses the scope of clients' desired diagnostics data,
+e.g. for filtering messages or controlling their generation.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>min_severity</code></td>
+            <td>
+                <code><a class='link' href='#Severity'>Severity</a></code>
+            </td>
+            <td><p>Minimum desired severity. Components should include records at or
+above this severity.</p>
+<p>The default is <code>INFO</code>.</p>
 </td>
         </tr></table>
 
