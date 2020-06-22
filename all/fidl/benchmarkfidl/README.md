@@ -544,7 +544,7 @@
 </table>
 
 ### OptionalStructTree {#OptionalStructTree}
-*Defined in [benchmarkfidl/optional_struct_tree.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/optional_struct_tree.test.fidl#7)*
+*Defined in [benchmarkfidl/optional_struct_tree.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/optional_struct_tree.test.fidl#9)*
 
 
 
