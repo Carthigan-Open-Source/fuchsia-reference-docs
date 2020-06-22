@@ -143,6 +143,26 @@ TODO(41640): Remove this flag once FullMAC drivers no longer use SME.</p>
 </td>
         </tr></table>
 
+### GuardInterval {#GuardInterval}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.common/wlan_common.fidl#77)*
+
+<p>HT and VHT guard interval.
+See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>LONG_GI</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SHORT_GI</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### PHY {#PHY}
 Type: <code>uint32</code>
 
