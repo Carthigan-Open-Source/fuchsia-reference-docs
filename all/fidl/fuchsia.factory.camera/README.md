@@ -12,7 +12,7 @@
 procedures. The devices are exposed as servers; this is meant to receive calls from
 and send data back to a SL4F Facade.</p>
 
-### CaptureImage {#CaptureImage}
+### CaptureImage {#fuchsia.factory.camera/CameraFactory.CaptureImage}
 
 <p>Instructs the device to save a frame from the stream, and send it back to the
 host.</p>
@@ -42,7 +42,7 @@ is no camera or it is not streaming.</li>
             </td>
         </tr></table>
 
-### DetectCamera {#DetectCamera}
+### DetectCamera {#fuchsia.factory.camera/CameraFactory.DetectCamera}
 
 <p>Checks whether the device under test has a camera and provides information about
 it. If the device has multiple cameras, the first one listed is chosen.</p>
@@ -72,7 +72,7 @@ camera.</li>
             </td>
         </tr></table>
 
-### SetConfig {#SetConfig}
+### SetConfig {#fuchsia.factory.camera/CameraFactory.SetConfig}
 
 <p>Sets the parameters for the camera's sensor config.</p>
 <ul>
@@ -125,7 +125,7 @@ is no camera or it is not streaming.</li>
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.factory.camera/CameraFactory.Start}
 
 <p>Initializes the camera sensor (and associated MIPI) and connects to a stream.</p>
 
@@ -136,7 +136,7 @@ is no camera or it is not streaming.</li>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.factory.camera/CameraFactory.Stop}
 
 <p>Stops the camera sensor (and associated MIPI) stream.</p>
 
@@ -147,7 +147,7 @@ is no camera or it is not streaming.</li>
 
 
 
-### WriteCalibrationData {#WriteCalibrationData}
+### WriteCalibrationData {#fuchsia.factory.camera/CameraFactory.WriteCalibrationData}
 
 <p>Instructs the device to save tuning data to a persistent factory partition.</p>
 <ul>

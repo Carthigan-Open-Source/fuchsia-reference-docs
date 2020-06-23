@@ -13,7 +13,7 @@ In the implementation, each method is hardcoded to return either the
 success or the error case. This should follow the naming of the method,
 e.g. ReturnPrimitiveError will always return the error case.</p>
 
-### ManyArgsCustomError {#ManyArgsCustomError}
+### ManyArgsCustomError {#llcpptest.protocol.test/ErrorMethods.ManyArgsCustomError}
 
 
 #### Request
@@ -37,7 +37,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### NoArgsPrimitiveError {#NoArgsPrimitiveError}
+### NoArgsPrimitiveError {#llcpptest.protocol.test/ErrorMethods.NoArgsPrimitiveError}
 
 
 #### Request
@@ -65,7 +65,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#39)*
 
 
-### Frob {#Frob}
+### Frob {#llcpptest.protocol.test/Frobinator.Frob}
 
 
 #### Request
@@ -80,7 +80,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 
 
 
-### Grob {#Grob}
+### Grob {#llcpptest.protocol.test/Frobinator.Grob}
 
 
 #### Request
@@ -104,7 +104,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### Hrob {#Hrob}
+### Hrob {#llcpptest.protocol.test/Frobinator.Hrob}
 
 
 
@@ -123,7 +123,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#45)*
 
 
-### GetHandle {#GetHandle}
+### GetHandle {#llcpptest.protocol.test/HandleProvider.GetHandle}
 
 
 #### Request
@@ -142,7 +142,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### GetHandleUnion {#GetHandleUnion}
+### GetHandleUnion {#llcpptest.protocol.test/HandleProvider.GetHandleUnion}
 
 
 #### Request
@@ -161,7 +161,7 @@ e.g. ReturnPrimitiveError will always return the error case.</p>
             </td>
         </tr></table>
 
-### GetHandleVector {#GetHandleVector}
+### GetHandleVector {#llcpptest.protocol.test/HandleProvider.GetHandleVector}
 
 
 #### Request

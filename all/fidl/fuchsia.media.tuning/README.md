@@ -9,7 +9,7 @@
 *Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#67)*
 
 
-### DeleteAudioDeviceProfile {#DeleteAudioDeviceProfile}
+### DeleteAudioDeviceProfile {#fuchsia.media.tuning/AudioTuner.DeleteAudioDeviceProfile}
 
 <p>Deletes the current, tunable audio effects configuration and volume settings
 for the given device.</p>
@@ -35,7 +35,7 @@ for the given device.</p>
             </td>
         </tr></table>
 
-### GetAudioDeviceProfile {#GetAudioDeviceProfile}
+### GetAudioDeviceProfile {#fuchsia.media.tuning/AudioTuner.GetAudioDeviceProfile}
 
 <p>Provides the current, tunable audio effects configuration and
 volume settings for the given device.</p>
@@ -61,7 +61,7 @@ volume settings for the given device.</p>
             </td>
         </tr></table>
 
-### GetAvailableAudioEffects {#GetAvailableAudioEffects}
+### GetAvailableAudioEffects {#fuchsia.media.tuning/AudioTuner.GetAvailableAudioEffects}
 
 <p>Provides names of audio effects classes available for tuning.</p>
 
@@ -81,7 +81,7 @@ volume settings for the given device.</p>
             </td>
         </tr></table>
 
-### GetDefaultAudioDeviceProfile {#GetDefaultAudioDeviceProfile}
+### GetDefaultAudioDeviceProfile {#fuchsia.media.tuning/AudioTuner.GetDefaultAudioDeviceProfile}
 
 <p>Provides the device's current default audio effects configuration and
 volume settings, which are read-only and unaffected by the audio tuner.</p>
@@ -107,7 +107,7 @@ volume settings, which are read-only and unaffected by the audio tuner.</p>
             </td>
         </tr></table>
 
-### SetAudioDeviceProfile {#SetAudioDeviceProfile}
+### SetAudioDeviceProfile {#fuchsia.media.tuning/AudioTuner.SetAudioDeviceProfile}
 
 <p>Updates the audio effects configuration and volume settings of the given
 device with the provided profile.</p>
@@ -138,7 +138,7 @@ device with the provided profile.</p>
             </td>
         </tr></table>
 
-### SetAudioEffectConfig {#SetAudioEffectConfig}
+### SetAudioEffectConfig {#fuchsia.media.tuning/AudioTuner.SetAudioEffectConfig}
 
 <p>Applies the provided <code>AudioEffectConfig</code> to the specified device's tuning profile in the media
 pipeline.</p>

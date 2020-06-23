@@ -10,7 +10,7 @@
 
 <p>The protocol to receive thermal state updates from the fuchsia.thermal/Controller.</p>
 
-### SetThermalState {#SetThermalState}
+### SetThermalState {#fuchsia.thermal/Actor.SetThermalState}
 
 <p>Sets the Actor's thermal state.</p>
 <p>The Actor is expected to ACK each call before subsequent calls will be made. <code>state</code> is
@@ -59,7 +59,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
 
-### Subscribe {#Subscribe}
+### Subscribe {#fuchsia.thermal/Controller.Subscribe}
 
 <p>Subscribes with the Controller to receive thermal state changes on the specified
 [fuchsia.thermal/Actor] proxy handle.</p>

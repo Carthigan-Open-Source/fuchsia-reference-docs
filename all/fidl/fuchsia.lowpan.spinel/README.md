@@ -9,7 +9,7 @@
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl#81)*
 
 
-### Close {#Close}
+### Close {#fuchsia.lowpan.spinel/Device.Close}
 
 <p>Close the Spinel connection.</p>
 <p>This method will block until the Device has successfully
@@ -44,7 +44,7 @@ See logs for more details.</li>
             </td>
         </tr></table>
 
-### GetMaxFrameSize {#GetMaxFrameSize}
+### GetMaxFrameSize {#fuchsia.lowpan.spinel/Device.GetMaxFrameSize}
 
 <p>Fetch the max frame size.</p>
 <p>This method may be called at any time. The returned
@@ -68,7 +68,7 @@ supports being passed into <code>SendFrame()</code>.</p>
             </td>
         </tr></table>
 
-### OnError {#OnError}
+### OnError {#fuchsia.lowpan.spinel/Device.OnError}
 
 <p>The callback used to indicate that an error has occurred.</p>
 <p>If the resulting error caused the device to automatically close,
@@ -91,7 +91,7 @@ this is indicated via the <code>did_close</code> argument.</p>
             </td>
         </tr></table>
 
-### OnReadyForSendFrames {#OnReadyForSendFrames}
+### OnReadyForSendFrames {#fuchsia.lowpan.spinel/Device.OnReadyForSendFrames}
 
 <p>Increases the number of additional frames that the Device is currently
 ready to receive, as a method of outbound flow-control.</p>
@@ -122,7 +122,7 @@ a value of 2 after every second received outbound frame.</p>
             </td>
         </tr></table>
 
-### OnReceiveFrame {#OnReceiveFrame}
+### OnReceiveFrame {#fuchsia.lowpan.spinel/Device.OnReceiveFrame}
 
 <p>The callback used to pass incoming Spinel frames to the LoWPAN
 host stack.</p>
@@ -140,7 +140,7 @@ host stack.</p>
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.lowpan.spinel/Device.Open}
 
 <p>Opens the Spinel connection and performs initialization.</p>
 <p>This method will block until the Device is ready to use or
@@ -173,7 +173,7 @@ See logs for more details.</li>
             </td>
         </tr></table>
 
-### ReadyToReceiveFrames {#ReadyToReceiveFrames}
+### ReadyToReceiveFrames {#fuchsia.lowpan.spinel/Device.ReadyToReceiveFrames}
 
 <p>Increases the number of additional frames that the caller is
 currently ready to receive, as a method of inbound flow-control.</p>
@@ -207,7 +207,7 @@ every second received inbound frame.</p>
 
 
 
-### SendFrame {#SendFrame}
+### SendFrame {#fuchsia.lowpan.spinel/Device.SendFrame}
 
 <p>Sends a Spinel-formatted frame to the device.</p>
 <p>Calling this method while the device is closed will cause
@@ -230,7 +230,7 @@ the frame to be dropped and <code>-&gt;OnError()</code> to emit <code>Error::CLO
 *Defined in [fuchsia.lowpan.spinel/spinel.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.spinel/spinel.fidl#76)*
 
 
-### SetChannel {#SetChannel}
+### SetChannel {#fuchsia.lowpan.spinel/DeviceSetup.SetChannel}
 
 
 #### Request

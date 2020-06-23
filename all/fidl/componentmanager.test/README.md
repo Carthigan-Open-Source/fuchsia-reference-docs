@@ -9,7 +9,7 @@
 *Defined in [componentmanager.test/componentmanager.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/utc-time/componentmanager.test.fidl#21)*
 
 
-### Report {#Report}
+### Report {#componentmanager.test/TestOutcomeReport.Report}
 
 
 #### Request

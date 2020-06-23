@@ -9,7 +9,7 @@
 *Defined in [fuchsia.ultrasound/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ultrasound/factory.fidl#11)*
 
 
-### CreateCapturer {#CreateCapturer}
+### CreateCapturer {#fuchsia.ultrasound/Factory.CreateCapturer}
 
 <p>Creates a new <code>fuchsia.media.AudioCapturer</code> that is capable of capturing audio in
 the ultrasonic frequency range.</p>
@@ -62,7 +62,7 @@ configurable, but instead returned from <code>CreateCapturer</code>.</p>
             </td>
         </tr></table>
 
-### CreateRenderer {#CreateRenderer}
+### CreateRenderer {#fuchsia.ultrasound/Factory.CreateRenderer}
 
 <p>Creates a new <code>fuchsia.media.AudioRenderer</code> that is capable of producing audio in
 the ultrasonic frequency range.</p>

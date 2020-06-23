@@ -9,7 +9,7 @@
 *Defined in [fuchsia.test.shutdownshim/shutdown.shim.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/power/shutdown-shim/tests/fidl/shutdown.shim.test.fidl#9)*
 
 
-### PowerManagerMissing {#PowerManagerMissing}
+### PowerManagerMissing {#fuchsia.test.shutdownshim/Tests.PowerManagerMissing}
 
 
 #### Request
@@ -23,7 +23,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PowerManagerNotPresent {#PowerManagerNotPresent}
+### PowerManagerNotPresent {#fuchsia.test.shutdownshim/Tests.PowerManagerNotPresent}
 
 
 #### Request
@@ -37,7 +37,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PowerManagerPresent {#PowerManagerPresent}
+### PowerManagerPresent {#fuchsia.test.shutdownshim/Tests.PowerManagerPresent}
 
 
 #### Request

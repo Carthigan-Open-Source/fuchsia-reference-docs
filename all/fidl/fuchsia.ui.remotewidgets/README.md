@@ -11,7 +11,7 @@
 <p>Defines a protocol for a component to provide specs for building UI for
 quick settings or notifications, independent of any platform.</p>
 
-### GetSpec {#GetSpec}
+### GetSpec {#fuchsia.ui.remotewidgets/QuickUi.GetSpec}
 
 <p>Request [Spec] from the provider. The provider should return Spec
 whenever it is ready to. Until then this request remains outstanding,

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.examples.hello/hello.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/runtime/dart_runner/examples/hello_app_dart/interfaces/hello.fidl#8)*
 
 
-### Say {#Say}
+### Say {#fuchsia.examples.hello/Hello.Say}
 
 
 #### Request

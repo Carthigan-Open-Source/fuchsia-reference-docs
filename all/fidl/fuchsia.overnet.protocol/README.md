@@ -11,7 +11,7 @@
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
 
-### Probe {#Probe}
+### Probe {#fuchsia.overnet.protocol/Diagnostic.Probe}
 
 <p>Probe some basic statistics from this node</p>
 

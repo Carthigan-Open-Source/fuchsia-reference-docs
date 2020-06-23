@@ -9,7 +9,7 @@
 *Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#132)*
 
 
-### EchoString {#EchoString}
+### EchoString {#fidl.test.misc/Echo.EchoString}
 
 
 #### Request
@@ -41,7 +41,7 @@
 *Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#139)*
 
 
-### NameCollision {#NameCollision}
+### NameCollision {#fidl.test.misc/ReturnsCollision.NameCollision}
 
 
 #### Request

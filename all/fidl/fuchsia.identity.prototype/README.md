@@ -15,7 +15,7 @@ AccountManager interface.  This interface is intended only for use by
 development tools to manually initiate an account transfer, and should
 generally not be used.</p>
 
-### TransferAccount {#TransferAccount}
+### TransferAccount {#fuchsia.identity.prototype/PrototypeAccountTransferControl.TransferAccount}
 
 <p>Provisions an account on the current device onto another device.</p>
 <p><code>account_id</code> The local id of the account to transfer.

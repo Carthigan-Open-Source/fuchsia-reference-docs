@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#22)*
 
 
-### Copy {#Copy}
+### Copy {#fidl.examples.types/this_is_a_protocol.Copy}
 
 
 #### Request

@@ -14,7 +14,7 @@ reports for each client that connects. Reports are removed from the FIFO
 once they are read by the client. If the FIFO is full, it will drop the
 oldest report to make room for an incoming report.</p>
 
-### GetDescriptor {#GetDescriptor}
+### GetDescriptor {#fuchsia.input.report/InputDevice.GetDescriptor}
 
 <p>Gets the device descriptor for this device.</p>
 
@@ -34,7 +34,7 @@ oldest report to make room for an incoming report.</p>
             </td>
         </tr></table>
 
-### GetFeatureReport {#GetFeatureReport}
+### GetFeatureReport {#fuchsia.input.report/InputDevice.GetFeatureReport}
 
 <p>Get the feature report for a given device. This requests the state of
 the device's features.</p>
@@ -55,7 +55,7 @@ the device's features.</p>
             </td>
         </tr></table>
 
-### GetInputReportsReader {#GetInputReportsReader}
+### GetInputReportsReader {#fuchsia.input.report/InputDevice.GetInputReportsReader}
 
 <p>Open a new InputReportsReader on this device. At the moment, only one
 GetInputReportsReader can be created per connection to InputDevice
@@ -74,7 +74,7 @@ InputReportsReaders.</p>
 
 
 
-### GetReports {#GetReports}
+### GetReports {#fuchsia.input.report/InputDevice.GetReports}
 
 <p>Get all of the reports that have been seen since the last time this method was called.
 If this returns 0 reports, please wait on the report event.</p>
@@ -95,7 +95,7 @@ If this returns 0 reports, please wait on the report event.</p>
             </td>
         </tr></table>
 
-### GetReportsEvent {#GetReportsEvent}
+### GetReportsEvent {#fuchsia.input.report/InputDevice.GetReportsEvent}
 
 <p>Receive an event that will be signalled when there are reports in the
 Device's report FIFO. When there are events in the FIFO, <code>event</code> will have
@@ -123,7 +123,7 @@ Device's report FIFO. When there are events in the FIFO, <code>event</code> will
             </td>
         </tr></table>
 
-### SendOutputReport {#SendOutputReport}
+### SendOutputReport {#fuchsia.input.report/InputDevice.SendOutputReport}
 
 <p>Send a single output report to the device. This will throw an error
 if the output report does not follow the OutputDescriptor.</p>
@@ -149,7 +149,7 @@ if the output report does not follow the OutputDescriptor.</p>
             </td>
         </tr></table>
 
-### SetFeatureReport {#SetFeatureReport}
+### SetFeatureReport {#fuchsia.input.report/InputDevice.SetFeatureReport}
 
 <p>Set the feature report for a given device. This sets the state of
 the device's features.</p>
@@ -183,7 +183,7 @@ by fuchsia.input.report.InputDevice:GetReports.
 TODO(44923) Remove GetReports API and then give InputReportsReader its own
 FIFO.</p>
 
-### ReadInputReports {#ReadInputReports}
+### ReadInputReports {#fuchsia.input.report/InputReportsReader.ReadInputReports}
 
 <p>This is a Hanging-Get function to read the reports in the
 Report FIFO. This will not reply until there is at least one

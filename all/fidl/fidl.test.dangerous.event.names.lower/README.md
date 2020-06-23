@@ -9,7 +9,7 @@
 *Defined in [fidl.test.dangerous.event.names.lower/fidl.test.dangerous.event.names.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.event.names.lower.test.fidl#7)*
 
 
-### abstract {#abstract}
+### abstract {#fidl.test.dangerous.event.names.lower/DangerousEvents.abstract}
 
 
 
@@ -19,7 +19,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### alignas {#alignas}
+### alignas {#fidl.test.dangerous.event.names.lower/DangerousEvents.alignas}
 
 
 
@@ -29,7 +29,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### alignof {#alignof}
+### alignof {#fidl.test.dangerous.event.names.lower/DangerousEvents.alignof}
 
 
 
@@ -39,7 +39,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### and {#and}
+### and {#fidl.test.dangerous.event.names.lower/DangerousEvents.and}
 
 
 
@@ -49,7 +49,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### and_eq {#and_eq}
+### and_eq {#fidl.test.dangerous.event.names.lower/DangerousEvents.and_eq}
 
 
 
@@ -59,7 +59,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### as {#as}
+### as {#fidl.test.dangerous.event.names.lower/DangerousEvents.as}
 
 
 
@@ -69,7 +69,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### asm {#asm}
+### asm {#fidl.test.dangerous.event.names.lower/DangerousEvents.asm}
 
 
 
@@ -79,7 +79,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### assert {#assert}
+### assert {#fidl.test.dangerous.event.names.lower/DangerousEvents.assert}
 
 
 
@@ -89,7 +89,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### async {#async}
+### async {#fidl.test.dangerous.event.names.lower/DangerousEvents.async}
 
 
 
@@ -99,7 +99,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### atomic_cancel {#atomic_cancel}
+### atomic_cancel {#fidl.test.dangerous.event.names.lower/DangerousEvents.atomic_cancel}
 
 
 
@@ -109,7 +109,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### atomic_commit {#atomic_commit}
+### atomic_commit {#fidl.test.dangerous.event.names.lower/DangerousEvents.atomic_commit}
 
 
 
@@ -119,7 +119,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### atomic_noexcept {#atomic_noexcept}
+### atomic_noexcept {#fidl.test.dangerous.event.names.lower/DangerousEvents.atomic_noexcept}
 
 
 
@@ -129,7 +129,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### auto {#auto}
+### auto {#fidl.test.dangerous.event.names.lower/DangerousEvents.auto}
 
 
 
@@ -139,7 +139,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### await {#await}
+### await {#fidl.test.dangerous.event.names.lower/DangerousEvents.await}
 
 
 
@@ -149,7 +149,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### become {#become}
+### become {#fidl.test.dangerous.event.names.lower/DangerousEvents.become}
 
 
 
@@ -159,7 +159,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### bitand {#bitand}
+### bitand {#fidl.test.dangerous.event.names.lower/DangerousEvents.bitand}
 
 
 
@@ -169,7 +169,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### bitor {#bitor}
+### bitor {#fidl.test.dangerous.event.names.lower/DangerousEvents.bitor}
 
 
 
@@ -179,7 +179,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### bool {#bool}
+### bool {#fidl.test.dangerous.event.names.lower/DangerousEvents.bool}
 
 
 
@@ -189,7 +189,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### box {#box}
+### box {#fidl.test.dangerous.event.names.lower/DangerousEvents.box}
 
 
 
@@ -199,7 +199,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### break {#break}
+### break {#fidl.test.dangerous.event.names.lower/DangerousEvents.break}
 
 
 
@@ -209,7 +209,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### byte {#byte}
+### byte {#fidl.test.dangerous.event.names.lower/DangerousEvents.byte}
 
 
 
@@ -219,7 +219,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### case {#case}
+### case {#fidl.test.dangerous.event.names.lower/DangerousEvents.case}
 
 
 
@@ -229,7 +229,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### catch {#catch}
+### catch {#fidl.test.dangerous.event.names.lower/DangerousEvents.catch}
 
 
 
@@ -239,7 +239,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### chan {#chan}
+### chan {#fidl.test.dangerous.event.names.lower/DangerousEvents.chan}
 
 
 
@@ -249,7 +249,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### char {#char}
+### char {#fidl.test.dangerous.event.names.lower/DangerousEvents.char}
 
 
 
@@ -259,7 +259,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### char16_t {#char16_t}
+### char16_t {#fidl.test.dangerous.event.names.lower/DangerousEvents.char16_t}
 
 
 
@@ -269,7 +269,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### char32_t {#char32_t}
+### char32_t {#fidl.test.dangerous.event.names.lower/DangerousEvents.char32_t}
 
 
 
@@ -279,7 +279,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### class {#class}
+### class {#fidl.test.dangerous.event.names.lower/DangerousEvents.class}
 
 
 
@@ -289,7 +289,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### co_await {#co_await}
+### co_await {#fidl.test.dangerous.event.names.lower/DangerousEvents.co_await}
 
 
 
@@ -299,7 +299,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### co_return {#co_return}
+### co_return {#fidl.test.dangerous.event.names.lower/DangerousEvents.co_return}
 
 
 
@@ -309,7 +309,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### co_yield {#co_yield}
+### co_yield {#fidl.test.dangerous.event.names.lower/DangerousEvents.co_yield}
 
 
 
@@ -319,7 +319,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### coding_traits {#coding_traits}
+### coding_traits {#fidl.test.dangerous.event.names.lower/DangerousEvents.coding_traits}
 
 
 
@@ -329,7 +329,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### compl {#compl}
+### compl {#fidl.test.dangerous.event.names.lower/DangerousEvents.compl}
 
 
 
@@ -339,7 +339,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### concept {#concept}
+### concept {#fidl.test.dangerous.event.names.lower/DangerousEvents.concept}
 
 
 
@@ -349,7 +349,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### const {#const}
+### const {#fidl.test.dangerous.event.names.lower/DangerousEvents.const}
 
 
 
@@ -359,7 +359,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### const_cast {#const_cast}
+### const_cast {#fidl.test.dangerous.event.names.lower/DangerousEvents.const_cast}
 
 
 
@@ -369,7 +369,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### constexpr {#constexpr}
+### constexpr {#fidl.test.dangerous.event.names.lower/DangerousEvents.constexpr}
 
 
 
@@ -379,7 +379,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### continue {#continue}
+### continue {#fidl.test.dangerous.event.names.lower/DangerousEvents.continue}
 
 
 
@@ -389,7 +389,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### controller {#controller}
+### controller {#fidl.test.dangerous.event.names.lower/DangerousEvents.controller}
 
 
 
@@ -399,7 +399,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### covariant {#covariant}
+### covariant {#fidl.test.dangerous.event.names.lower/DangerousEvents.covariant}
 
 
 
@@ -409,7 +409,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### crate {#crate}
+### crate {#fidl.test.dangerous.event.names.lower/DangerousEvents.crate}
 
 
 
@@ -419,7 +419,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### decltype {#decltype}
+### decltype {#fidl.test.dangerous.event.names.lower/DangerousEvents.decltype}
 
 
 
@@ -429,7 +429,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### decoder {#decoder}
+### decoder {#fidl.test.dangerous.event.names.lower/DangerousEvents.decoder}
 
 
 
@@ -439,7 +439,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### default {#default}
+### default {#fidl.test.dangerous.event.names.lower/DangerousEvents.default}
 
 
 
@@ -449,7 +449,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### defer {#defer}
+### defer {#fidl.test.dangerous.event.names.lower/DangerousEvents.defer}
 
 
 
@@ -459,7 +459,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### deferred {#deferred}
+### deferred {#fidl.test.dangerous.event.names.lower/DangerousEvents.deferred}
 
 
 
@@ -469,7 +469,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### delete {#delete}
+### delete {#fidl.test.dangerous.event.names.lower/DangerousEvents.delete}
 
 
 
@@ -479,7 +479,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### do {#do}
+### do {#fidl.test.dangerous.event.names.lower/DangerousEvents.do}
 
 
 
@@ -489,7 +489,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### double {#double}
+### double {#fidl.test.dangerous.event.names.lower/DangerousEvents.double}
 
 
 
@@ -499,7 +499,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### dynamic {#dynamic}
+### dynamic {#fidl.test.dangerous.event.names.lower/DangerousEvents.dynamic}
 
 
 
@@ -509,7 +509,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### dynamic_cast {#dynamic_cast}
+### dynamic_cast {#fidl.test.dangerous.event.names.lower/DangerousEvents.dynamic_cast}
 
 
 
@@ -519,7 +519,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### else {#else}
+### else {#fidl.test.dangerous.event.names.lower/DangerousEvents.else}
 
 
 
@@ -529,7 +529,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### empty {#empty}
+### empty {#fidl.test.dangerous.event.names.lower/DangerousEvents.empty}
 
 
 
@@ -539,7 +539,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### encoder {#encoder}
+### encoder {#fidl.test.dangerous.event.names.lower/DangerousEvents.encoder}
 
 
 
@@ -549,7 +549,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ensure_values_instantiated {#ensure_values_instantiated}
+### ensure_values_instantiated {#fidl.test.dangerous.event.names.lower/DangerousEvents.ensure_values_instantiated}
 
 
 
@@ -559,7 +559,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### enum {#enum}
+### enum {#fidl.test.dangerous.event.names.lower/DangerousEvents.enum}
 
 
 
@@ -569,7 +569,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### err {#err}
+### err {#fidl.test.dangerous.event.names.lower/DangerousEvents.err}
 
 
 
@@ -579,7 +579,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### explicit {#explicit}
+### explicit {#fidl.test.dangerous.event.names.lower/DangerousEvents.explicit}
 
 
 
@@ -589,7 +589,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### export {#export}
+### export {#fidl.test.dangerous.event.names.lower/DangerousEvents.export}
 
 
 
@@ -599,7 +599,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### extends {#extends}
+### extends {#fidl.test.dangerous.event.names.lower/DangerousEvents.extends}
 
 
 
@@ -609,7 +609,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### extern {#extern}
+### extern {#fidl.test.dangerous.event.names.lower/DangerousEvents.extern}
 
 
 
@@ -619,7 +619,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### external {#external}
+### external {#fidl.test.dangerous.event.names.lower/DangerousEvents.external}
 
 
 
@@ -629,7 +629,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### factory {#factory}
+### factory {#fidl.test.dangerous.event.names.lower/DangerousEvents.factory}
 
 
 
@@ -639,7 +639,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### fallthrough {#fallthrough}
+### fallthrough {#fidl.test.dangerous.event.names.lower/DangerousEvents.fallthrough}
 
 
 
@@ -649,7 +649,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### false {#false}
+### false {#fidl.test.dangerous.event.names.lower/DangerousEvents.false}
 
 
 
@@ -659,7 +659,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### fidl {#fidl}
+### fidl {#fidl.test.dangerous.event.names.lower/DangerousEvents.fidl}
 
 
 
@@ -669,7 +669,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### fidl_type {#fidl_type}
+### fidl_type {#fidl.test.dangerous.event.names.lower/DangerousEvents.fidl_type}
 
 
 
@@ -679,7 +679,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### final {#final}
+### final {#fidl.test.dangerous.event.names.lower/DangerousEvents.final}
 
 
 
@@ -689,7 +689,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### finally {#finally}
+### finally {#fidl.test.dangerous.event.names.lower/DangerousEvents.finally}
 
 
 
@@ -699,7 +699,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### float {#float}
+### float {#fidl.test.dangerous.event.names.lower/DangerousEvents.float}
 
 
 
@@ -709,7 +709,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### fn {#fn}
+### fn {#fidl.test.dangerous.event.names.lower/DangerousEvents.fn}
 
 
 
@@ -719,7 +719,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### for {#for}
+### for {#fidl.test.dangerous.event.names.lower/DangerousEvents.for}
 
 
 
@@ -729,7 +729,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### friend {#friend}
+### friend {#fidl.test.dangerous.event.names.lower/DangerousEvents.friend}
 
 
 
@@ -739,7 +739,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### func {#func}
+### func {#fidl.test.dangerous.event.names.lower/DangerousEvents.func}
 
 
 
@@ -749,7 +749,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### future {#future}
+### future {#fidl.test.dangerous.event.names.lower/DangerousEvents.future}
 
 
 
@@ -759,7 +759,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### futures {#futures}
+### futures {#fidl.test.dangerous.event.names.lower/DangerousEvents.futures}
 
 
 
@@ -769,7 +769,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### get {#get}
+### get {#fidl.test.dangerous.event.names.lower/DangerousEvents.get}
 
 
 
@@ -779,7 +779,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### go {#go}
+### go {#fidl.test.dangerous.event.names.lower/DangerousEvents.go}
 
 
 
@@ -789,7 +789,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### goto {#goto}
+### goto {#fidl.test.dangerous.event.names.lower/DangerousEvents.goto}
 
 
 
@@ -799,7 +799,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### has_invalid_tag {#has_invalid_tag}
+### has_invalid_tag {#fidl.test.dangerous.event.names.lower/DangerousEvents.has_invalid_tag}
 
 
 
@@ -809,7 +809,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### hash_code {#hash_code}
+### hash_code {#fidl.test.dangerous.event.names.lower/DangerousEvents.hash_code}
 
 
 
@@ -819,7 +819,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### if {#if}
+### if {#fidl.test.dangerous.event.names.lower/DangerousEvents.if}
 
 
 
@@ -829,7 +829,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### impl {#impl}
+### impl {#fidl.test.dangerous.event.names.lower/DangerousEvents.impl}
 
 
 
@@ -839,7 +839,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### implements {#implements}
+### implements {#fidl.test.dangerous.event.names.lower/DangerousEvents.implements}
 
 
 
@@ -849,7 +849,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### import {#import}
+### import {#fidl.test.dangerous.event.names.lower/DangerousEvents.import}
 
 
 
@@ -859,7 +859,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### in {#in}
+### in {#fidl.test.dangerous.event.names.lower/DangerousEvents.in}
 
 
 
@@ -869,7 +869,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### index {#index}
+### index {#fidl.test.dangerous.event.names.lower/DangerousEvents.index}
 
 
 
@@ -879,7 +879,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### inline {#inline}
+### inline {#fidl.test.dangerous.event.names.lower/DangerousEvents.inline}
 
 
 
@@ -889,7 +889,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### int {#int}
+### int {#fidl.test.dangerous.event.names.lower/DangerousEvents.int}
 
 
 
@@ -899,7 +899,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### int16 {#int16}
+### int16 {#fidl.test.dangerous.event.names.lower/DangerousEvents.int16}
 
 
 
@@ -909,7 +909,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### int32 {#int32}
+### int32 {#fidl.test.dangerous.event.names.lower/DangerousEvents.int32}
 
 
 
@@ -919,7 +919,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### int64 {#int64}
+### int64 {#fidl.test.dangerous.event.names.lower/DangerousEvents.int64}
 
 
 
@@ -929,7 +929,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### int8 {#int8}
+### int8 {#fidl.test.dangerous.event.names.lower/DangerousEvents.int8}
 
 
 
@@ -939,7 +939,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### interface {#interface}
+### interface {#fidl.test.dangerous.event.names.lower/DangerousEvents.interface}
 
 
 
@@ -949,7 +949,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### internal_tag {#internal_tag}
+### internal_tag {#fidl.test.dangerous.event.names.lower/DangerousEvents.internal_tag}
 
 
 
@@ -959,7 +959,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### is {#is}
+### is {#fidl.test.dangerous.event.names.lower/DangerousEvents.is}
 
 
 
@@ -969,7 +969,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### let {#let}
+### let {#fidl.test.dangerous.event.names.lower/DangerousEvents.let}
 
 
 
@@ -979,7 +979,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### lhs {#lhs}
+### lhs {#fidl.test.dangerous.event.names.lower/DangerousEvents.lhs}
 
 
 
@@ -989,7 +989,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### library {#library}
+### library {#fidl.test.dangerous.event.names.lower/DangerousEvents.library}
 
 
 
@@ -999,7 +999,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### list {#list}
+### list {#fidl.test.dangerous.event.names.lower/DangerousEvents.list}
 
 
 
@@ -1009,7 +1009,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### long {#long}
+### long {#fidl.test.dangerous.event.names.lower/DangerousEvents.long}
 
 
 
@@ -1019,7 +1019,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### loop {#loop}
+### loop {#fidl.test.dangerous.event.names.lower/DangerousEvents.loop}
 
 
 
@@ -1029,7 +1029,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### macro {#macro}
+### macro {#fidl.test.dangerous.event.names.lower/DangerousEvents.macro}
 
 
 
@@ -1039,7 +1039,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### map {#map}
+### map {#fidl.test.dangerous.event.names.lower/DangerousEvents.map}
 
 
 
@@ -1049,7 +1049,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### match {#match}
+### match {#fidl.test.dangerous.event.names.lower/DangerousEvents.match}
 
 
 
@@ -1059,7 +1059,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### mixin {#mixin}
+### mixin {#fidl.test.dangerous.event.names.lower/DangerousEvents.mixin}
 
 
 
@@ -1069,7 +1069,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### mod {#mod}
+### mod {#fidl.test.dangerous.event.names.lower/DangerousEvents.mod}
 
 
 
@@ -1079,7 +1079,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### module {#module}
+### module {#fidl.test.dangerous.event.names.lower/DangerousEvents.module}
 
 
 
@@ -1089,7 +1089,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### move {#move}
+### move {#fidl.test.dangerous.event.names.lower/DangerousEvents.move}
 
 
 
@@ -1099,7 +1099,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### mut {#mut}
+### mut {#fidl.test.dangerous.event.names.lower/DangerousEvents.mut}
 
 
 
@@ -1109,7 +1109,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### mutable {#mutable}
+### mutable {#fidl.test.dangerous.event.names.lower/DangerousEvents.mutable}
 
 
 
@@ -1119,7 +1119,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### namespace {#namespace}
+### namespace {#fidl.test.dangerous.event.names.lower/DangerousEvents.namespace}
 
 
 
@@ -1129,7 +1129,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### never {#never}
+### never {#fidl.test.dangerous.event.names.lower/DangerousEvents.never}
 
 
 
@@ -1139,7 +1139,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### new {#new}
+### new {#fidl.test.dangerous.event.names.lower/DangerousEvents.new}
 
 
 
@@ -1149,7 +1149,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### no_such_method {#no_such_method}
+### no_such_method {#fidl.test.dangerous.event.names.lower/DangerousEvents.no_such_method}
 
 
 
@@ -1159,7 +1159,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### noexcept {#noexcept}
+### noexcept {#fidl.test.dangerous.event.names.lower/DangerousEvents.noexcept}
 
 
 
@@ -1169,7 +1169,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### none {#none}
+### none {#fidl.test.dangerous.event.names.lower/DangerousEvents.none}
 
 
 
@@ -1179,7 +1179,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### not {#not}
+### not {#fidl.test.dangerous.event.names.lower/DangerousEvents.not}
 
 
 
@@ -1189,7 +1189,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### not_eq {#not_eq}
+### not_eq {#fidl.test.dangerous.event.names.lower/DangerousEvents.not_eq}
 
 
 
@@ -1199,7 +1199,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### null {#null}
+### null {#fidl.test.dangerous.event.names.lower/DangerousEvents.null}
 
 
 
@@ -1209,7 +1209,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### nullptr {#nullptr}
+### nullptr {#fidl.test.dangerous.event.names.lower/DangerousEvents.nullptr}
 
 
 
@@ -1219,7 +1219,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### num {#num}
+### num {#fidl.test.dangerous.event.names.lower/DangerousEvents.num}
 
 
 
@@ -1229,7 +1229,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### object {#object}
+### object {#fidl.test.dangerous.event.names.lower/DangerousEvents.object}
 
 
 
@@ -1239,7 +1239,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### offset {#offset}
+### offset {#fidl.test.dangerous.event.names.lower/DangerousEvents.offset}
 
 
 
@@ -1249,7 +1249,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### offsetof {#offsetof}
+### offsetof {#fidl.test.dangerous.event.names.lower/DangerousEvents.offsetof}
 
 
 
@@ -1259,7 +1259,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ok {#ok}
+### ok {#fidl.test.dangerous.event.names.lower/DangerousEvents.ok}
 
 
 
@@ -1269,7 +1269,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### on_open {#on_open}
+### on_open {#fidl.test.dangerous.event.names.lower/DangerousEvents.on_open}
 
 
 
@@ -1279,7 +1279,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### operator {#operator}
+### operator {#fidl.test.dangerous.event.names.lower/DangerousEvents.operator}
 
 
 
@@ -1289,7 +1289,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### option {#option}
+### option {#fidl.test.dangerous.event.names.lower/DangerousEvents.option}
 
 
 
@@ -1299,7 +1299,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### or {#or}
+### or {#fidl.test.dangerous.event.names.lower/DangerousEvents.or}
 
 
 
@@ -1309,7 +1309,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### or_eq {#or_eq}
+### or_eq {#fidl.test.dangerous.event.names.lower/DangerousEvents.or_eq}
 
 
 
@@ -1319,7 +1319,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### override {#override}
+### override {#fidl.test.dangerous.event.names.lower/DangerousEvents.override}
 
 
 
@@ -1329,7 +1329,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### package {#package}
+### package {#fidl.test.dangerous.event.names.lower/DangerousEvents.package}
 
 
 
@@ -1339,7 +1339,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### part {#part}
+### part {#fidl.test.dangerous.event.names.lower/DangerousEvents.part}
 
 
 
@@ -1349,7 +1349,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### priv {#priv}
+### priv {#fidl.test.dangerous.event.names.lower/DangerousEvents.priv}
 
 
 
@@ -1359,7 +1359,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### private {#private}
+### private {#fidl.test.dangerous.event.names.lower/DangerousEvents.private}
 
 
 
@@ -1369,7 +1369,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### proc {#proc}
+### proc {#fidl.test.dangerous.event.names.lower/DangerousEvents.proc}
 
 
 
@@ -1379,7 +1379,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### protected {#protected}
+### protected {#fidl.test.dangerous.event.names.lower/DangerousEvents.protected}
 
 
 
@@ -1389,7 +1389,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### proxy {#proxy}
+### proxy {#fidl.test.dangerous.event.names.lower/DangerousEvents.proxy}
 
 
 
@@ -1399,7 +1399,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### pub {#pub}
+### pub {#fidl.test.dangerous.event.names.lower/DangerousEvents.pub}
 
 
 
@@ -1409,7 +1409,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### public {#public}
+### public {#fidl.test.dangerous.event.names.lower/DangerousEvents.public}
 
 
 
@@ -1419,7 +1419,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### pure {#pure}
+### pure {#fidl.test.dangerous.event.names.lower/DangerousEvents.pure}
 
 
 
@@ -1429,7 +1429,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### range {#range}
+### range {#fidl.test.dangerous.event.names.lower/DangerousEvents.range}
 
 
 
@@ -1439,7 +1439,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ref {#ref}
+### ref {#fidl.test.dangerous.event.names.lower/DangerousEvents.ref}
 
 
 
@@ -1449,7 +1449,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### register {#register}
+### register {#fidl.test.dangerous.event.names.lower/DangerousEvents.register}
 
 
 
@@ -1459,7 +1459,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### reinterpret_cast {#reinterpret_cast}
+### reinterpret_cast {#fidl.test.dangerous.event.names.lower/DangerousEvents.reinterpret_cast}
 
 
 
@@ -1469,7 +1469,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### requires {#requires}
+### requires {#fidl.test.dangerous.event.names.lower/DangerousEvents.requires}
 
 
 
@@ -1479,7 +1479,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### result {#result}
+### result {#fidl.test.dangerous.event.names.lower/DangerousEvents.result}
 
 
 
@@ -1489,7 +1489,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### rethrow {#rethrow}
+### rethrow {#fidl.test.dangerous.event.names.lower/DangerousEvents.rethrow}
 
 
 
@@ -1499,7 +1499,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### return {#return}
+### return {#fidl.test.dangerous.event.names.lower/DangerousEvents.return}
 
 
 
@@ -1509,7 +1509,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### rhs {#rhs}
+### rhs {#fidl.test.dangerous.event.names.lower/DangerousEvents.rhs}
 
 
 
@@ -1519,7 +1519,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### rune {#rune}
+### rune {#fidl.test.dangerous.event.names.lower/DangerousEvents.rune}
 
 
 
@@ -1529,7 +1529,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### runtime_type {#runtime_type}
+### runtime_type {#fidl.test.dangerous.event.names.lower/DangerousEvents.runtime_type}
 
 
 
@@ -1539,7 +1539,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### select {#select}
+### select {#fidl.test.dangerous.event.names.lower/DangerousEvents.select}
 
 
 
@@ -1549,7 +1549,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### self {#self}
+### self {#fidl.test.dangerous.event.names.lower/DangerousEvents.self}
 
 
 
@@ -1559,7 +1559,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### send {#send}
+### send {#fidl.test.dangerous.event.names.lower/DangerousEvents.send}
 
 
 
@@ -1569,7 +1569,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### set {#set}
+### set {#fidl.test.dangerous.event.names.lower/DangerousEvents.set}
 
 
 
@@ -1579,7 +1579,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### set_controller {#set_controller}
+### set_controller {#fidl.test.dangerous.event.names.lower/DangerousEvents.set_controller}
 
 
 
@@ -1589,7 +1589,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### short {#short}
+### short {#fidl.test.dangerous.event.names.lower/DangerousEvents.short}
 
 
 
@@ -1599,7 +1599,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### signed {#signed}
+### signed {#fidl.test.dangerous.event.names.lower/DangerousEvents.signed}
 
 
 
@@ -1609,7 +1609,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### sizeof {#sizeof}
+### sizeof {#fidl.test.dangerous.event.names.lower/DangerousEvents.sizeof}
 
 
 
@@ -1619,7 +1619,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### some {#some}
+### some {#fidl.test.dangerous.event.names.lower/DangerousEvents.some}
 
 
 
@@ -1629,7 +1629,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### static {#static}
+### static {#fidl.test.dangerous.event.names.lower/DangerousEvents.static}
 
 
 
@@ -1639,7 +1639,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### static_assert {#static_assert}
+### static_assert {#fidl.test.dangerous.event.names.lower/DangerousEvents.static_assert}
 
 
 
@@ -1649,7 +1649,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### static_cast {#static_cast}
+### static_cast {#fidl.test.dangerous.event.names.lower/DangerousEvents.static_cast}
 
 
 
@@ -1659,7 +1659,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### stream {#stream}
+### stream {#fidl.test.dangerous.event.names.lower/DangerousEvents.stream}
 
 
 
@@ -1669,7 +1669,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### string {#string}
+### string {#fidl.test.dangerous.event.names.lower/DangerousEvents.string}
 
 
 
@@ -1679,7 +1679,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### struct {#struct}
+### struct {#fidl.test.dangerous.event.names.lower/DangerousEvents.struct}
 
 
 
@@ -1689,7 +1689,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### stub {#stub}
+### stub {#fidl.test.dangerous.event.names.lower/DangerousEvents.stub}
 
 
 
@@ -1699,7 +1699,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### super {#super}
+### super {#fidl.test.dangerous.event.names.lower/DangerousEvents.super}
 
 
 
@@ -1709,7 +1709,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### switch {#switch}
+### switch {#fidl.test.dangerous.event.names.lower/DangerousEvents.switch}
 
 
 
@@ -1719,7 +1719,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### synchronized {#synchronized}
+### synchronized {#fidl.test.dangerous.event.names.lower/DangerousEvents.synchronized}
 
 
 
@@ -1729,7 +1729,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### template {#template}
+### template {#fidl.test.dangerous.event.names.lower/DangerousEvents.template}
 
 
 
@@ -1739,7 +1739,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### this {#this}
+### this {#fidl.test.dangerous.event.names.lower/DangerousEvents.this}
 
 
 
@@ -1749,7 +1749,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### thread_local {#thread_local}
+### thread_local {#fidl.test.dangerous.event.names.lower/DangerousEvents.thread_local}
 
 
 
@@ -1759,7 +1759,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### throw {#throw}
+### throw {#fidl.test.dangerous.event.names.lower/DangerousEvents.throw}
 
 
 
@@ -1769,7 +1769,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### to_string {#to_string}
+### to_string {#fidl.test.dangerous.event.names.lower/DangerousEvents.to_string}
 
 
 
@@ -1779,7 +1779,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### trait {#trait}
+### trait {#fidl.test.dangerous.event.names.lower/DangerousEvents.trait}
 
 
 
@@ -1789,7 +1789,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### true {#true}
+### true {#fidl.test.dangerous.event.names.lower/DangerousEvents.true}
 
 
 
@@ -1799,7 +1799,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### try {#try}
+### try {#fidl.test.dangerous.event.names.lower/DangerousEvents.try}
 
 
 
@@ -1809,7 +1809,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### type {#type}
+### type {#fidl.test.dangerous.event.names.lower/DangerousEvents.type}
 
 
 
@@ -1819,7 +1819,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### typedef {#typedef}
+### typedef {#fidl.test.dangerous.event.names.lower/DangerousEvents.typedef}
 
 
 
@@ -1829,7 +1829,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### typeid {#typeid}
+### typeid {#fidl.test.dangerous.event.names.lower/DangerousEvents.typeid}
 
 
 
@@ -1839,7 +1839,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### typename {#typename}
+### typename {#fidl.test.dangerous.event.names.lower/DangerousEvents.typename}
 
 
 
@@ -1849,7 +1849,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### typeof {#typeof}
+### typeof {#fidl.test.dangerous.event.names.lower/DangerousEvents.typeof}
 
 
 
@@ -1859,7 +1859,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### uint16 {#uint16}
+### uint16 {#fidl.test.dangerous.event.names.lower/DangerousEvents.uint16}
 
 
 
@@ -1869,7 +1869,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### uint32 {#uint32}
+### uint32 {#fidl.test.dangerous.event.names.lower/DangerousEvents.uint32}
 
 
 
@@ -1879,7 +1879,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### uint64 {#uint64}
+### uint64 {#fidl.test.dangerous.event.names.lower/DangerousEvents.uint64}
 
 
 
@@ -1889,7 +1889,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### uint8 {#uint8}
+### uint8 {#fidl.test.dangerous.event.names.lower/DangerousEvents.uint8}
 
 
 
@@ -1899,7 +1899,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### union {#union}
+### union {#fidl.test.dangerous.event.names.lower/DangerousEvents.union}
 
 
 
@@ -1909,7 +1909,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### unsafe {#unsafe}
+### unsafe {#fidl.test.dangerous.event.names.lower/DangerousEvents.unsafe}
 
 
 
@@ -1919,7 +1919,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### unsigned {#unsigned}
+### unsigned {#fidl.test.dangerous.event.names.lower/DangerousEvents.unsigned}
 
 
 
@@ -1929,7 +1929,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### unsized {#unsized}
+### unsized {#fidl.test.dangerous.event.names.lower/DangerousEvents.unsized}
 
 
 
@@ -1939,7 +1939,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### use {#use}
+### use {#fidl.test.dangerous.event.names.lower/DangerousEvents.use}
 
 
 
@@ -1949,7 +1949,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### using {#using}
+### using {#fidl.test.dangerous.event.names.lower/DangerousEvents.using}
 
 
 
@@ -1959,7 +1959,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### value {#value}
+### value {#fidl.test.dangerous.event.names.lower/DangerousEvents.value}
 
 
 
@@ -1969,7 +1969,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### value_of {#value_of}
+### value_of {#fidl.test.dangerous.event.names.lower/DangerousEvents.value_of}
 
 
 
@@ -1979,7 +1979,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### value_union {#value_union}
+### value_union {#fidl.test.dangerous.event.names.lower/DangerousEvents.value_union}
 
 
 
@@ -1989,7 +1989,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### values_map {#values_map}
+### values_map {#fidl.test.dangerous.event.names.lower/DangerousEvents.values_map}
 
 
 
@@ -1999,7 +1999,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### var {#var}
+### var {#fidl.test.dangerous.event.names.lower/DangerousEvents.var}
 
 
 
@@ -2009,7 +2009,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### vec {#vec}
+### vec {#fidl.test.dangerous.event.names.lower/DangerousEvents.vec}
 
 
 
@@ -2019,7 +2019,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### virtual {#virtual}
+### virtual {#fidl.test.dangerous.event.names.lower/DangerousEvents.virtual}
 
 
 
@@ -2029,7 +2029,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### void {#void}
+### void {#fidl.test.dangerous.event.names.lower/DangerousEvents.void}
 
 
 
@@ -2039,7 +2039,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### volatile {#volatile}
+### volatile {#fidl.test.dangerous.event.names.lower/DangerousEvents.volatile}
 
 
 
@@ -2049,7 +2049,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### wchar_t {#wchar_t}
+### wchar_t {#fidl.test.dangerous.event.names.lower/DangerousEvents.wchar_t}
 
 
 
@@ -2059,7 +2059,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### where {#where}
+### where {#fidl.test.dangerous.event.names.lower/DangerousEvents.where}
 
 
 
@@ -2069,7 +2069,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### which {#which}
+### which {#fidl.test.dangerous.event.names.lower/DangerousEvents.which}
 
 
 
@@ -2079,7 +2079,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### while {#while}
+### while {#fidl.test.dangerous.event.names.lower/DangerousEvents.while}
 
 
 
@@ -2089,7 +2089,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### with {#with}
+### with {#fidl.test.dangerous.event.names.lower/DangerousEvents.with}
 
 
 
@@ -2099,7 +2099,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### xor {#xor}
+### xor {#fidl.test.dangerous.event.names.lower/DangerousEvents.xor}
 
 
 
@@ -2109,7 +2109,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### xor_eq {#xor_eq}
+### xor_eq {#fidl.test.dangerous.event.names.lower/DangerousEvents.xor_eq}
 
 
 
@@ -2119,7 +2119,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### xunion {#xunion}
+### xunion {#fidl.test.dangerous.event.names.lower/DangerousEvents.xunion}
 
 
 
@@ -2129,7 +2129,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### yield {#yield}
+### yield {#fidl.test.dangerous.event.names.lower/DangerousEvents.yield}
 
 
 
@@ -2139,7 +2139,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### zx {#zx}
+### zx {#fidl.test.dangerous.event.names.lower/DangerousEvents.zx}
 
 
 

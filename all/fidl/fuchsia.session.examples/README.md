@@ -11,7 +11,7 @@
 <p>A protocol which is used by an example element to ping the session it was
 added to.</p>
 
-### Ping {#Ping}
+### Ping {#fuchsia.session.examples/ElementPing.Ping}
 
 <p>Sends a ping to the example session.</p>
 

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.examples.inspect/fizzbuzz.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/examples/inspect/fidl/fizzbuzz.test.fidl#9)*
 
 
-### Execute {#Execute}
+### Execute {#fuchsia.examples.inspect/FizzBuzz.Execute}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [fuchsia.examples.inspect/reverser.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/examples/inspect/fidl/reverser.test.fidl#10)*
 
 
-### Reverse {#Reverse}
+### Reverse {#fuchsia.examples.inspect/Reverser.Reverse}
 
 
 #### Request

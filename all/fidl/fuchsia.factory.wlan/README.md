@@ -11,7 +11,7 @@
 <p>Allows the factory testing tool to communicate to the firmware via the driver using
 a pre-formatted command buffer to observe and/or control the WLAN hardware's behavior.</p>
 
-### Get {#Get}
+### Get {#fuchsia.factory.wlan/Iovar.Get}
 
 <ul>
 <li>request <code>iface_idx</code> interface index in the firmware</li>
@@ -56,7 +56,7 @@ a pre-formatted command buffer to observe and/or control the WLAN hardware's beh
             </td>
         </tr></table>
 
-### Set {#Set}
+### Set {#fuchsia.factory.wlan/Iovar.Set}
 
 <ul>
 <li>request <code>iface_idx</code> interface index in the firmware</li>

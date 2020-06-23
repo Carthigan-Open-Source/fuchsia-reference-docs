@@ -11,7 +11,7 @@
 <p>Defines access to raw system ACPI data.</p>
 <p>This interface is intended only for low-level debugging tools.</p>
 
-### ListTableEntries {#ListTableEntries}
+### ListTableEntries {#fuchsia.hardware.acpi/Acpi.ListTableEntries}
 
 <p>Return the list of ACPI tables present in the system.</p>
 
@@ -31,7 +31,7 @@
             </td>
         </tr></table>
 
-### ReadNamedTable {#ReadNamedTable}
+### ReadNamedTable {#fuchsia.hardware.acpi/Acpi.ReadNamedTable}
 
 <p>Write the raw content of the named ACPI table into the given VMO.</p>
 <p>Some systems may have multiple ACPI tables with the same name (&quot;SSDT&quot; is

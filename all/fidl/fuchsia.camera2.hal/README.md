@@ -12,7 +12,7 @@
 which allows setting up a given configuration
 and setting up a stream.</p>
 
-### CreateStream {#CreateStream}
+### CreateStream {#fuchsia.camera2.hal/Controller.CreateStream}
 
 <p>Set a particular configuration and create the requested stream.
 <code>config_index</code> : Configuration index from the vector which needs to be applied.
@@ -58,7 +58,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 
-### DisableStreaming {#DisableStreaming}
+### DisableStreaming {#fuchsia.camera2.hal/Controller.DisableStreaming}
 
 
 #### Request
@@ -68,7 +68,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 
-### EnableStreaming {#EnableStreaming}
+### EnableStreaming {#fuchsia.camera2.hal/Controller.EnableStreaming}
 
 <p>Enable/Disable Streaming</p>
 
@@ -79,7 +79,7 @@ the HAL will just be creating this new stream while the other stream still exist
 
 
 
-### GetDeviceInfo {#GetDeviceInfo}
+### GetDeviceInfo {#fuchsia.camera2.hal/Controller.GetDeviceInfo}
 
 
 #### Request
@@ -98,7 +98,7 @@ the HAL will just be creating this new stream while the other stream still exist
             </td>
         </tr></table>
 
-### GetNextConfig {#GetNextConfig}
+### GetNextConfig {#fuchsia.camera2.hal/Controller.GetNextConfig}
 
 <p>Returns the next available configuration which the camera driver supports.
 Returns ZX_ERR_STOP if no new configurations are available.</p>

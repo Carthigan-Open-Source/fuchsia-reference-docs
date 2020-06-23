@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.cpu.ctrl/ctrl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.ctrl/ctrl.fidl#24)*
 
 
-### GetLogicalCoreId {#GetLogicalCoreId}
+### GetLogicalCoreId {#fuchsia.hardware.cpu.ctrl/Device.GetLogicalCoreId}
 
 <p>Returns a global system-wide core ID for the nth core in this
 performance domain. <code>index</code> must be a value in the range [0, n) where
@@ -36,7 +36,7 @@ n is the value returned by GetNumLogicalCores().</p>
             </td>
         </tr></table>
 
-### GetNumLogicalCores {#GetNumLogicalCores}
+### GetNumLogicalCores {#fuchsia.hardware.cpu.ctrl/Device.GetNumLogicalCores}
 
 <p>Returns the number of logical cores contained within this performance
 domain.</p>
@@ -57,7 +57,7 @@ domain.</p>
             </td>
         </tr></table>
 
-### GetPerformanceStateInfo {#GetPerformanceStateInfo}
+### GetPerformanceStateInfo {#fuchsia.hardware.cpu.ctrl/Device.GetPerformanceStateInfo}
 
 <p>Returns information about a given performance state for this performance
 domain.</p>

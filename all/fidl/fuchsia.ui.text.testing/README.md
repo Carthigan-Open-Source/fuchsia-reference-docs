@@ -13,7 +13,7 @@ If you maintain a TextField implementation, you should ensure to spin up the
 text_test_suite package and call RunTest in your integration tests. Each call to
 RunTest should contain a fresh TextField handle that points to an empty text field.</p>
 
-### ListTests {#ListTests}
+### ListTests {#fuchsia.ui.text.testing/TextFieldTestSuite.ListTests}
 
 
 #### Request
@@ -32,7 +32,7 @@ RunTest should contain a fresh TextField handle that points to an empty text fie
             </td>
         </tr></table>
 
-### RunTest {#RunTest}
+### RunTest {#fuchsia.ui.text.testing/TextFieldTestSuite.RunTest}
 
 
 #### Request

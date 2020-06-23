@@ -9,7 +9,7 @@
 *Defined in [test.fuchsia.service.foo/foo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/public/dart/fuchsia_services/test_support/fidl/foo.fidl#8)*
 
 
-### echo {#echo}
+### echo {#test.fuchsia.service.foo/Foo.echo}
 
 
 #### Request

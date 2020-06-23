@@ -9,7 +9,7 @@
 *Defined in [fuchsia.overnet.triangletests/triangle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/overnet/lib/core/src/integration_tests/triangle.test.fidl#10)*
 
 
-### Issue {#Issue}
+### Issue {#fuchsia.overnet.triangletests/Conscript.Issue}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### Serve {#Serve}
+### Serve {#fuchsia.overnet.triangletests/Conscript.Serve}
 
 
 #### Request

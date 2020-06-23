@@ -12,7 +12,7 @@
 state. Clients which care about the activity state of the system are
 expected to implement this protocol and subscribe via Provider.WatchState.</p>
 
-### OnStateChanged {#OnStateChanged}
+### OnStateChanged {#fuchsia.ui.activity/Listener.OnStateChanged}
 
 <p>Callback that is invoked whenever the system state changes.
 The Listener is expected to acknowledge each call explicitly and will
@@ -45,7 +45,7 @@ not receive new state until this acknowledgement is done.</p>
 <p>The Provider protocol offers a subscription interface through
 which clients can watch for changes in the system's activity state.</p>
 
-### WatchState {#WatchState}
+### WatchState {#fuchsia.ui.activity/Provider.WatchState}
 
 <p>Subscribe to changes in the system's state.
 The server will always invoke listener.OnStateChanged at least once with
@@ -70,7 +70,7 @@ whenever the system's state changes.</p>
 <p>The Tracker protocol collects evidence of user activity and uses this
 evidence to set the system's activity state.</p>
 
-### EndOngoingActivity {#EndOngoingActivity}
+### EndOngoingActivity {#fuchsia.ui.activity/Tracker.EndOngoingActivity}
 
 <p>Reports the end of an ongoing activity such as media playback.
 <code>activity_id</code> is the nonce which was passed into StartOngoingActivity.
@@ -97,7 +97,7 @@ evidence to set the system's activity state.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ReportDiscreteActivity {#ReportDiscreteActivity}
+### ReportDiscreteActivity {#fuchsia.ui.activity/Tracker.ReportDiscreteActivity}
 
 <p>Reports a discrete activity such as a keystroke.
 <code>event_time</code> is in nanoseconds in the <code>CLOCK_MONOTONIC</code> time base.</p>
@@ -123,7 +123,7 @@ evidence to set the system's activity state.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StartOngoingActivity {#StartOngoingActivity}
+### StartOngoingActivity {#fuchsia.ui.activity/Tracker.StartOngoingActivity}
 
 <p>Reports the start of an ongoing activity such as media playback.
 <code>activity_id</code> is a unique identifier which is expected to be later

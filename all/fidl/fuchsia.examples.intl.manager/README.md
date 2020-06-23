@@ -15,7 +15,7 @@ and hence passed on to additional recipients.</p>
 user's internationalization preferences from a preferences service and generating a <code>Profile</code>,
 rather than allowing a <code>Profile</code> to be set directly.</p>
 
-### SetProfile {#SetProfile}
+### SetProfile {#fuchsia.examples.intl.manager/PropertyManager.SetProfile}
 
 <p>Set the internationalization profile that is served by this provider.</p>
 

@@ -10,7 +10,7 @@
 
 <p>Provides additional methods not in <code>Controller</code> that are strictly for testing and debug.</p>
 
-### Connect {#Connect}
+### Connect {#fuchsia.bluetooth.avrcp.test/ControllerExt.Connect}
 
 <p>Explicitly attempt to connect to the remote peer.</p>
 
@@ -21,7 +21,7 @@
 
 
 
-### Disconnect {#Disconnect}
+### Disconnect {#fuchsia.bluetooth.avrcp.test/ControllerExt.Disconnect}
 
 <p>Explicitly disconnect any L2CAP channels, if any, to the remote peer.</p>
 
@@ -32,7 +32,7 @@
 
 
 
-### GetEventsSupported {#GetEventsSupported}
+### GetEventsSupported {#fuchsia.bluetooth.avrcp.test/ControllerExt.GetEventsSupported}
 
 <p>Queries the target and returns what events are supported for notification.
 Sends GetCapabilties(0x03 (<code>EVENTS_SUPPORTED</code>)) command for all events supported by
@@ -54,7 +54,7 @@ the negoitated version of AVRCP.</p>
             </td>
         </tr></table>
 
-### IsConnected {#IsConnected}
+### IsConnected {#fuchsia.bluetooth.avrcp.test/ControllerExt.IsConnected}
 
 <p>Returns whether there is an underlying connection open with the remote device currently.</p>
 
@@ -74,7 +74,7 @@ the negoitated version of AVRCP.</p>
             </td>
         </tr></table>
 
-### SendRawVendorDependentCommand {#SendRawVendorDependentCommand}
+### SendRawVendorDependentCommand {#fuchsia.bluetooth.avrcp.test/ControllerExt.SendRawVendorDependentCommand}
 
 <p>Send raw vendor depedent &quot;Control&quot; command packet to a specific PDU on the remote peer.
 Returns the entire response packet including the headers or error if the remote endpoint
@@ -110,7 +110,7 @@ disconnects or does not return a response in set amount of time.</p>
 *Defined in [fuchsia.bluetooth.avrcp.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp.test/test.fidl#11)*
 
 
-### GetControllerForTarget {#GetControllerForTarget}
+### GetControllerForTarget {#fuchsia.bluetooth.avrcp.test/PeerManagerExt.GetControllerForTarget}
 
 <p>Returns a test controller client to a remote target service at the peer specified by
 <code>peer_id</code>. This client is to be used alongside the primary controller client.

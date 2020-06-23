@@ -9,7 +9,7 @@
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#67)*
 
 
-### Foo {#Foo}
+### Foo {#fidl.llcpp.types.test/Baz.Foo}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#54)*
 
 
-### TestMethod {#TestMethod}
+### TestMethod {#fidl.llcpp.types.test/TestInterface.TestMethod}
 
 
 #### Request

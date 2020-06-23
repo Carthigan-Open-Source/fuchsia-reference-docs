@@ -9,7 +9,7 @@
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#25)*
 
 
-### Connect {#Connect}
+### Connect {#fuchsia.developer.remotecontrol/RemoteControl.Connect}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### IdentifyHost {#IdentifyHost}
+### IdentifyHost {#fuchsia.developer.remotecontrol/RemoteControl.IdentifyHost}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### LaunchSuite {#LaunchSuite}
+### LaunchSuite {#fuchsia.developer.remotecontrol/RemoteControl.LaunchSuite}
 
 
 #### Request
@@ -91,7 +91,7 @@
             </td>
         </tr></table>
 
-### Select {#Select}
+### Select {#fuchsia.developer.remotecontrol/RemoteControl.Select}
 
 
 #### Request

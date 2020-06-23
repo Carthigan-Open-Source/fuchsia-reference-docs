@@ -14,7 +14,7 @@ exclusively by fuchsia.fonts.Provider.</p>
 <p>DEPRECATED. This is an interim solution, and will be revisited when Component Framework v2
 becomes available and allows non-component packages and easier directory routing.</p>
 
-### Resolve {#Resolve}
+### Resolve {#fuchsia.pkg/FontResolver.Resolve}
 
 <p>Populates or updates the cache of a font package, fetching it if it is not present on the
 local system.</p>
@@ -78,7 +78,7 @@ not known to be a font package.</li>
 <p>This is used to fetch blobs that are not present on the local system for a
 given package. This is provided by a <a class='link' href='#PackageCache'>PackageCache</a> to the <a class='link' href='#PackageResolver'>PackageResolver</a>.</p>
 
-### GetMissingBlobs {#GetMissingBlobs}
+### GetMissingBlobs {#fuchsia.pkg/NeededBlobs.GetMissingBlobs}
 
 <p>Returns a vector of blobs that are not present on the system that must be downloaded and
 written to blobfs with the <code>Open</code> method before a package can be resolved. This method
@@ -104,7 +104,7 @@ missing blobs have been successfully downloaded.</p>
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.pkg/NeededBlobs.Open}
 
 <p>Opens a blob for writing.</p>
 <ul>
@@ -155,7 +155,7 @@ by the caller.</li>
 <p>This is intended to be implemented by the package manager component and used by
 package resolver components.</p>
 
-### BasePackageIndex {#BasePackageIndex}
+### BasePackageIndex {#fuchsia.pkg/PackageCache.BasePackageIndex}
 
 <p>Retrieves a chunk iterator to the base package index.</p>
 <ul>
@@ -175,7 +175,7 @@ package resolver components.</p>
 
 
 
-### Get {#Get}
+### Get {#fuchsia.pkg/PackageCache.Get}
 
 <p>Gets the package directory if it is present on the local system. If it is not, the
 <code>missing_blobs</code> iterator will provide all the blobs in the package that are missing from
@@ -238,7 +238,7 @@ all the missing blobs were downloaded to the system.</li>
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.pkg/PackageCache.Open}
 
 <p>Opens the package, or errors out if it is not present on the local system.</p>
 <ul>
@@ -286,7 +286,7 @@ successfully cached.</li>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.pkg/PackageCache.Sync}
 
 <p>Synchronizes updates to the cached packages to the underlying persistent storage.</p>
 <ul>
@@ -319,7 +319,7 @@ successfully cached.</li>
 <p>A chunk iterator for the package index. This is required because it is possible for the
 package index to be too large to send over in a single request (over 64KiB).</p>
 
-### Next {#Next}
+### Next {#fuchsia.pkg/PackageIndexIterator.Next}
 
 <p>Returns the next chunk of package index entries. When the iterator is exhausted,
 this returns an empty vector.</p>
@@ -350,7 +350,7 @@ this returns an empty vector.</p>
 <p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
-### GetHash {#GetHash}
+### GetHash {#fuchsia.pkg/PackageResolver.GetHash}
 
 <p>Determines the hash of a package.</p>
 <ul>
@@ -391,7 +391,7 @@ while handling the request</li>
             </td>
         </tr></table>
 
-### Resolve {#Resolve}
+### Resolve {#fuchsia.pkg/PackageResolver.Resolve}
 
 <p>Populates or updates the cache of a package with the given selectors as specified by the
 update policy.</p>
@@ -460,7 +460,7 @@ handling the request</li>
 
 <p>This configures a package resolver.</p>
 
-### SetExperimentState {#SetExperimentState}
+### SetExperimentState {#fuchsia.pkg/PackageResolverAdmin.SetExperimentState}
 
 <p>Sets an experiment toggle to a specific state (on or off).</p>
 <p>Experiment states are not persisted and apply only while the resolver
@@ -496,7 +496,7 @@ is running.</p>
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
-### Next {#Next}
+### Next {#fuchsia.pkg/RepositoryIterator.Next}
 
 <p>Advances the iterator and returns the next batch of repositories.</p>
 <ul>
@@ -527,7 +527,7 @@ Will return an empty vector when there are no more repositories.</li>
 <p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
-### Add {#Add}
+### Add {#fuchsia.pkg/RepositoryManager.Add}
 
 <p>Adds a repository. This will overwrite the repository if it already exists.</p>
 <ul>
@@ -564,7 +564,7 @@ repository administration tools.</p>
             </td>
         </tr></table>
 
-### AddMirror {#AddMirror}
+### AddMirror {#fuchsia.pkg/RepositoryManager.AddMirror}
 
 <p>Adds a mirror to a repository. This will overwrite the mirror if it already exists.</p>
 <ul>
@@ -607,7 +607,7 @@ repository administration tools.</p>
             </td>
         </tr></table>
 
-### List {#List}
+### List {#fuchsia.pkg/RepositoryManager.List}
 
 <p>Returns an iterator over all repositories.</p>
 <ul>
@@ -626,7 +626,7 @@ repository administration tools.</p>
 
 
 
-### Remove {#Remove}
+### Remove {#fuchsia.pkg/RepositoryManager.Remove}
 
 <p>Removes a repository.</p>
 <p>Removing a repository will prevent future packages from being cached from this repository,
@@ -666,7 +666,7 @@ but in-flight downloads may not be interrupted.</p>
             </td>
         </tr></table>
 
-### RemoveMirror {#RemoveMirror}
+### RemoveMirror {#fuchsia.pkg/RepositoryManager.RemoveMirror}
 
 <p>Removes a mirror from a repository.</p>
 <p>Removing a mirror will prevent future packages from being cached from that mirror, but

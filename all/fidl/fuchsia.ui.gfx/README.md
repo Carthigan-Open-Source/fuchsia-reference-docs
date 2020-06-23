@@ -10,7 +10,7 @@
 
 <p>A minimal fidl interface to allow sourcing the contents of a PoseBuffer from another service.</p>
 
-### SetPoseBuffer {#SetPoseBuffer}
+### SetPoseBuffer {#fuchsia.ui.gfx/PoseBufferProvider.SetPoseBuffer}
 
 <p>Sets the PoseBuffer and the parameters PoseBufferProvider will use to fill that PoseBuffer.
 Setting this when it is already set will replace the previously set parameters with the new
@@ -47,7 +47,7 @@ parameters, which will release the provider's reference to the buffer.</p>
 *Defined in [fuchsia.ui.gfx/commands.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/commands.fidl#387)*
 
 
-### OnData {#OnData}
+### OnData {#fuchsia.ui.gfx/SnapshotCallbackDEPRECATED.OnData}
 
 
 #### Request

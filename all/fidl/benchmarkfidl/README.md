@@ -9,7 +9,7 @@
 *Defined in [benchmarkfidl/byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_vector.test.fidl#11)*
 
 
-### Send {#Send}
+### Send {#benchmarkfidl/ByteVectorEventProtocol.Send}
 
 
 

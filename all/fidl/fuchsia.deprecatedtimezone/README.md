@@ -10,7 +10,7 @@
 
 <p>Interface to allow manual updates of the system time.</p>
 
-### Update {#Update}
+### Update {#fuchsia.deprecatedtimezone/TimeService.Update}
 
 <p>Requests an immediate update of the time from network,
 returing the updated time if successful.</p>
@@ -40,7 +40,7 @@ returing the updated time if successful.</p>
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#18)*
 
 
-### GetTimezoneId {#GetTimezoneId}
+### GetTimezoneId {#fuchsia.deprecatedtimezone/Timezone.GetTimezoneId}
 
 <p>Gets the timezone ID string.</p>
 
@@ -60,7 +60,7 @@ returing the updated time if successful.</p>
             </td>
         </tr></table>
 
-### GetTimezoneOffsetMinutes {#GetTimezoneOffsetMinutes}
+### GetTimezoneOffsetMinutes {#fuchsia.deprecatedtimezone/Timezone.GetTimezoneOffsetMinutes}
 
 <p>Returns local timezone offset (in minutes from UTC. Can be negative) for
 the supplied number of milliseconds since the Unix epoch. Returns a
@@ -92,7 +92,7 @@ non-zero DST offset when appropriate.</p>
             </td>
         </tr></table>
 
-### SetTimezone {#SetTimezone}
+### SetTimezone {#fuchsia.deprecatedtimezone/Timezone.SetTimezone}
 
 <p>Sets the timezone for the machine based on an ICU ID.</p>
 
@@ -117,7 +117,7 @@ non-zero DST offset when appropriate.</p>
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.deprecatedtimezone/Timezone.Watch}
 
 <p>Watches for updates to the timezone ID.</p>
 
@@ -137,7 +137,7 @@ non-zero DST offset when appropriate.</p>
 *Defined in [fuchsia.deprecatedtimezone/deprecated_time_zone.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.deprecatedtimezone/deprecated_time_zone.fidl#35)*
 
 
-### OnTimezoneOffsetChange {#OnTimezoneOffsetChange}
+### OnTimezoneOffsetChange {#fuchsia.deprecatedtimezone/TimezoneWatcher.OnTimezoneOffsetChange}
 
 <p>When the timezone changes, returns the new timezone ID.</p>
 

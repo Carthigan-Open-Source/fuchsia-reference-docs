@@ -10,7 +10,7 @@
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
-### Respond {#Respond}
+### Respond {#fuchsia.test.ui/ResponseListener.Respond}
 
 <p>Notify the test that client-under-test has received expected input.</p>
 

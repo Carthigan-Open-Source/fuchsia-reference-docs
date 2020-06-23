@@ -37,7 +37,7 @@ where they are used to generate Reports.</p>
 <p>The Controller is primarily useful for testing the Cobalt service.
 Cobalt clients should use the Logger.</p>
 
-### BlockUntilEmpty {#BlockUntilEmpty}
+### BlockUntilEmpty {#fuchsia.cobalt/Controller.BlockUntilEmpty}
 
 <p>The Cobalt FIDL service will block, not processing any further FIDL
 requests or responses, on either this interface or the Logger interface,
@@ -65,7 +65,7 @@ that time.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GenerateAggregatedObservations {#GenerateAggregatedObservations}
+### GenerateAggregatedObservations {#fuchsia.cobalt/Controller.GenerateAggregatedObservations}
 
 <p>Triggers Cobalt to generate Observations based on locally aggregated
 event data and write them to the local ObservationStore. In a non-test
@@ -106,7 +106,7 @@ is the empty vector, then an empty vector is returned.</p>
             </td>
         </tr></table>
 
-### GetFailedSendAttempts {#GetFailedSendAttempts}
+### GetFailedSendAttempts {#fuchsia.cobalt/Controller.GetFailedSendAttempts}
 
 
 #### Request
@@ -125,7 +125,7 @@ is the empty vector, then an empty vector is returned.</p>
             </td>
         </tr></table>
 
-### GetNumEventAggregatorRuns {#GetNumEventAggregatorRuns}
+### GetNumEventAggregatorRuns {#fuchsia.cobalt/Controller.GetNumEventAggregatorRuns}
 
 
 #### Request
@@ -144,7 +144,7 @@ is the empty vector, then an empty vector is returned.</p>
             </td>
         </tr></table>
 
-### GetNumObservationsAdded {#GetNumObservationsAdded}
+### GetNumObservationsAdded {#fuchsia.cobalt/Controller.GetNumObservationsAdded}
 
 
 #### Request
@@ -163,7 +163,7 @@ is the empty vector, then an empty vector is returned.</p>
             </td>
         </tr></table>
 
-### GetNumSendAttempts {#GetNumSendAttempts}
+### GetNumSendAttempts {#fuchsia.cobalt/Controller.GetNumSendAttempts}
 
 <p>These diagnostic stats are mostly useful in a testing environment but
 may possibly prove useful in production also.</p>
@@ -184,7 +184,7 @@ may possibly prove useful in production also.</p>
             </td>
         </tr></table>
 
-### ListenForInitialized {#ListenForInitialized}
+### ListenForInitialized {#fuchsia.cobalt/Controller.ListenForInitialized}
 
 <p>Requests that the caller be notified after the Cobalt FIDL service
 is in the fully-initialized state.</p>
@@ -212,7 +212,7 @@ fetched from a trusted network resource.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### RequestSendSoon {#RequestSendSoon}
+### RequestSendSoon {#fuchsia.cobalt/Controller.RequestSendSoon}
 
 <p>Requests that the collection of Observations that are currently cached
 locally be sent to the Cobalt server soon. Cobalt will send the
@@ -246,7 +246,7 @@ a natural easy-to-understand interface at the cost of not being &quot;Simple&quo
 See the interface LoggerSimple below for versions of some of these methods
 that do conform to the Simple layout.</p>
 
-### EndTimer {#EndTimer}
+### EndTimer {#fuchsia.cobalt/Logger.EndTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
 delta between two events that occur in different processes. This ends
@@ -325,7 +325,7 @@ method.</p>
             </td>
         </tr></table>
 
-### LogCobaltEvent {#LogCobaltEvent}
+### LogCobaltEvent {#fuchsia.cobalt/Logger.LogCobaltEvent}
 
 <p>Logs a CobaltEvent. This method offers an alternative API to Cobalt that
 uses a single method with a variadic parameter instead of the multiple
@@ -354,7 +354,7 @@ methods above allow only a single event code.</p>
             </td>
         </tr></table>
 
-### LogCobaltEvents {#LogCobaltEvents}
+### LogCobaltEvents {#fuchsia.cobalt/Logger.LogCobaltEvents}
 
 <p>Logs a list of CobaltEvents. This method is equivalent to invoking
 LogCobaltEvent() multiple times but is more efficient as it requires only
@@ -381,7 +381,7 @@ a single FIDL call.</p>
             </td>
         </tr></table>
 
-### LogCustomEvent {#LogCustomEvent}
+### LogCustomEvent {#fuchsia.cobalt/Logger.LogCustomEvent}
 
 <p>Logs a custom Event. The semantics of the Metric are specified in the
 Metric definition.</p>
@@ -418,7 +418,7 @@ be consistent with the dimensions declared in the Metric definition.</p>
             </td>
         </tr></table>
 
-### LogElapsedTime {#LogElapsedTime}
+### LogElapsedTime {#fuchsia.cobalt/Logger.LogElapsedTime}
 
 <p>Logs that an event lasted a given amount of time.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -468,7 +468,7 @@ microseconds.</p>
             </td>
         </tr></table>
 
-### LogEvent {#LogEvent}
+### LogEvent {#fuchsia.cobalt/Logger.LogEvent}
 
 <p>Logs the fact that an event has occurred.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -503,7 +503,7 @@ event codes and their labels is specified in the metric definition.</p>
             </td>
         </tr></table>
 
-### LogEventCount {#LogEventCount}
+### LogEventCount {#fuchsia.cobalt/Logger.LogEventCount}
 
 <p>Logs that an event has occurred a given number of times.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -564,7 +564,7 @@ the LogEventOccurred() method, but with a <code>component</code>.</p>
             </td>
         </tr></table>
 
-### LogFrameRate {#LogFrameRate}
+### LogFrameRate {#fuchsia.cobalt/Logger.LogFrameRate}
 
 <p>Logs a measured average frame rate.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -615,7 +615,7 @@ component.</p>
             </td>
         </tr></table>
 
-### LogIntHistogram {#LogIntHistogram}
+### LogIntHistogram {#fuchsia.cobalt/Logger.LogIntHistogram}
 
 <p>Logs a histogram over a set of integer buckets. The meaning of the
 Metric and the buckets is specified in the Metric definition.</p>
@@ -675,7 +675,7 @@ in the Metric definition.</p>
             </td>
         </tr></table>
 
-### LogMemoryUsage {#LogMemoryUsage}
+### LogMemoryUsage {#fuchsia.cobalt/Logger.LogMemoryUsage}
 
 <p>Logs a measured memory usage.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -725,7 +725,7 @@ use the empty string if there is no natural notion of component.</p>
             </td>
         </tr></table>
 
-### StartTimer {#StartTimer}
+### StartTimer {#fuchsia.cobalt/Logger.StartTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
 delta between two events that occur in different processes. This starts
@@ -841,7 +841,7 @@ project.</p>
 may be generated for it. For the full interfaces, see Logger and LoggerSimple
 below.</p>
 
-### EndTimer {#EndTimer}
+### EndTimer {#fuchsia.cobalt/LoggerBase.EndTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
 delta between two events that occur in different processes. This ends
@@ -920,7 +920,7 @@ method.</p>
             </td>
         </tr></table>
 
-### LogElapsedTime {#LogElapsedTime}
+### LogElapsedTime {#fuchsia.cobalt/LoggerBase.LogElapsedTime}
 
 <p>Logs that an event lasted a given amount of time.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -970,7 +970,7 @@ microseconds.</p>
             </td>
         </tr></table>
 
-### LogEvent {#LogEvent}
+### LogEvent {#fuchsia.cobalt/LoggerBase.LogEvent}
 
 <p>Logs the fact that an event has occurred.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1005,7 +1005,7 @@ event codes and their labels is specified in the metric definition.</p>
             </td>
         </tr></table>
 
-### LogEventCount {#LogEventCount}
+### LogEventCount {#fuchsia.cobalt/LoggerBase.LogEventCount}
 
 <p>Logs that an event has occurred a given number of times.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1066,7 +1066,7 @@ the LogEventOccurred() method, but with a <code>component</code>.</p>
             </td>
         </tr></table>
 
-### LogFrameRate {#LogFrameRate}
+### LogFrameRate {#fuchsia.cobalt/LoggerBase.LogFrameRate}
 
 <p>Logs a measured average frame rate.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1117,7 +1117,7 @@ component.</p>
             </td>
         </tr></table>
 
-### LogMemoryUsage {#LogMemoryUsage}
+### LogMemoryUsage {#fuchsia.cobalt/LoggerBase.LogMemoryUsage}
 
 <p>Logs a measured memory usage.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1167,7 +1167,7 @@ use the empty string if there is no natural notion of component.</p>
             </td>
         </tr></table>
 
-### StartTimer {#StartTimer}
+### StartTimer {#fuchsia.cobalt/LoggerBase.StartTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
 delta between two events that occur in different processes. This starts
@@ -1273,7 +1273,7 @@ method.</p>
 
 <p>LoggerFactory creates Loggers.</p>
 
-### CreateLoggerFromProjectId {#CreateLoggerFromProjectId}
+### CreateLoggerFromProjectId {#fuchsia.cobalt/LoggerFactory.CreateLoggerFromProjectId}
 
 <p>Creates a Logger for the project with the given ID, using the state of
 the metrics registry that is bundled with Cobalt. The project must be in
@@ -1309,7 +1309,7 @@ is bundled with Cobalt.</p>
             </td>
         </tr></table>
 
-### CreateLoggerFromProjectSpec {#CreateLoggerFromProjectSpec}
+### CreateLoggerFromProjectSpec {#fuchsia.cobalt/LoggerFactory.CreateLoggerFromProjectSpec}
 
 <p>Creates a Logger for the project specified, using the state of the
 metrics registry that is bundled with Cobalt.</p>
@@ -1350,7 +1350,7 @@ is bundled with Cobalt.</p>
             </td>
         </tr></table>
 
-### CreateLoggerSimpleFromProjectId {#CreateLoggerSimpleFromProjectId}
+### CreateLoggerSimpleFromProjectId {#fuchsia.cobalt/LoggerFactory.CreateLoggerSimpleFromProjectId}
 
 <p>Creates a LoggerSimple for the project with the given ID, using the
 state of the metrics registry that is bundled with Cobalt. The project
@@ -1394,7 +1394,7 @@ additional methods intended to be used by lower-levels of the Fuchsia system.</p
 <p>This interface conforms to the Simple layout so that Simple bindings
 may be generated for it.</p>
 
-### EndTimer {#EndTimer}
+### EndTimer {#fuchsia.cobalt/LoggerSimple.EndTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
 delta between two events that occur in different processes. This ends
@@ -1473,7 +1473,7 @@ method.</p>
             </td>
         </tr></table>
 
-### LogElapsedTime {#LogElapsedTime}
+### LogElapsedTime {#fuchsia.cobalt/LoggerSimple.LogElapsedTime}
 
 <p>Logs that an event lasted a given amount of time.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1523,7 +1523,7 @@ microseconds.</p>
             </td>
         </tr></table>
 
-### LogEvent {#LogEvent}
+### LogEvent {#fuchsia.cobalt/LoggerSimple.LogEvent}
 
 <p>Logs the fact that an event has occurred.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1558,7 +1558,7 @@ event codes and their labels is specified in the metric definition.</p>
             </td>
         </tr></table>
 
-### LogEventCount {#LogEventCount}
+### LogEventCount {#fuchsia.cobalt/LoggerSimple.LogEventCount}
 
 <p>Logs that an event has occurred a given number of times.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1619,7 +1619,7 @@ the LogEventOccurred() method, but with a <code>component</code>.</p>
             </td>
         </tr></table>
 
-### LogFrameRate {#LogFrameRate}
+### LogFrameRate {#fuchsia.cobalt/LoggerSimple.LogFrameRate}
 
 <p>Logs a measured average frame rate.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1670,7 +1670,7 @@ component.</p>
             </td>
         </tr></table>
 
-### LogIntHistogram {#LogIntHistogram}
+### LogIntHistogram {#fuchsia.cobalt/LoggerSimple.LogIntHistogram}
 
 <p>Logs a histogram over a set of integer buckets. The meaning of the
 Metric and the buckets is specified in the Metric definition.</p>
@@ -1721,7 +1721,7 @@ corresponding bucket counts.</p>
             </td>
         </tr></table>
 
-### LogMemoryUsage {#LogMemoryUsage}
+### LogMemoryUsage {#fuchsia.cobalt/LoggerSimple.LogMemoryUsage}
 
 <p>Logs a measured memory usage.</p>
 <p><code>metric_id</code> ID of the metric to use. It must be one of the Metrics
@@ -1771,7 +1771,7 @@ use the empty string if there is no natural notion of component.</p>
             </td>
         </tr></table>
 
-### StartTimer {#StartTimer}
+### StartTimer {#fuchsia.cobalt/LoggerSimple.StartTimer}
 
 <p>This method is part of Cobalt's helper service for measuring the time
 delta between two events that occur in different processes. This starts
@@ -1878,7 +1878,7 @@ method.</p>
 <p>Note: This protocol is part of the Cobalt 1.1 interface which is still
 in development. Do not use this yet.</p>
 
-### LogCustomEvent {#LogCustomEvent}
+### LogCustomEvent {#fuchsia.cobalt/MetricEventLogger.LogCustomEvent}
 
 <p>Logs a custom Event.</p>
 <p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
@@ -1914,7 +1914,7 @@ be consistent with the dimensions declared in the Metric definition.</p>
             </td>
         </tr></table>
 
-### LogInteger {#LogInteger}
+### LogInteger {#fuchsia.cobalt/MetricEventLogger.LogInteger}
 
 <p>Logs an integer measurement.</p>
 <p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
@@ -1956,7 +1956,7 @@ the same event_codes.</p>
             </td>
         </tr></table>
 
-### LogIntegerHistogram {#LogIntegerHistogram}
+### LogIntegerHistogram {#fuchsia.cobalt/MetricEventLogger.LogIntegerHistogram}
 
 <p>Logs a histogram giving many approximate integer measurements.</p>
 <p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
@@ -1998,7 +1998,7 @@ event_codes.</p>
             </td>
         </tr></table>
 
-### LogMetricEvents {#LogMetricEvents}
+### LogMetricEvents {#fuchsia.cobalt/MetricEventLogger.LogMetricEvents}
 
 <p>Bulk logging method, equivalent to making many of the above Log*() calls
 at once.</p>
@@ -2024,7 +2024,7 @@ at once.</p>
             </td>
         </tr></table>
 
-### LogOccurrence {#LogOccurrence}
+### LogOccurrence {#fuchsia.cobalt/MetricEventLogger.LogOccurrence}
 
 <p>Logs the fact that an event has occurred a number of times.</p>
 <p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
@@ -2067,7 +2067,7 @@ parameter.</p>
             </td>
         </tr></table>
 
-### LogString {#LogString}
+### LogString {#fuchsia.cobalt/MetricEventLogger.LogString}
 
 <p>Logs a string value that was observed.</p>
 <p><code>metric_id</code> ID of the metric being logged. It must be one of the metrics
@@ -2115,7 +2115,7 @@ for each event_codes.</p>
 <p>Note: This protocol is part of the Cobalt 1.1 interface which is still
 in development. Do not use this yet.</p>
 
-### CreateMetricEventLogger {#CreateMetricEventLogger}
+### CreateMetricEventLogger {#fuchsia.cobalt/MetricEventLoggerFactory.CreateMetricEventLogger}
 
 <p>Create a MetricEventLogger for the project specified by <code>project_spec</code>.</p>
 
@@ -2152,7 +2152,7 @@ in development. Do not use this yet.</p>
 the System Data in Cobalt. This includes the SystemProfile and experiment
 state. The changes are global and affect all loggers running on the device.</p>
 
-### SetExperimentState {#SetExperimentState}
+### SetExperimentState {#fuchsia.cobalt/SystemDataUpdater.SetExperimentState}
 
 <p>Resets Cobalt's view of the system-wide experiment state and replaces it
 with the given values.</p>
@@ -2181,7 +2181,7 @@ the device can collect data for.</p>
             </td>
         </tr></table>
 
-### SetSoftwareDistributionInfo {#SetSoftwareDistributionInfo}
+### SetSoftwareDistributionInfo {#fuchsia.cobalt/SystemDataUpdater.SetSoftwareDistributionInfo}
 
 <p>Sets Cobalt's view of the system-wide distribution information replacing the
 existing values.</p>

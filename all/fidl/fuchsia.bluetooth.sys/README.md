@@ -15,7 +15,7 @@ plays an active role in these procedures can be managed using the HostWatcher pr
 <p>The procedures initiated by an Access protocol instance are terminated when the underlying
 channel is closed.</p>
 
-### Connect {#Connect}
+### Connect {#fuchsia.bluetooth.sys/Access.Connect}
 
 <p>Initiate a connection to the peer with the given <code>id</code>. This method connects both BR/EDR and
 LE transports depending on the technologies that the peer is known to support.</p>
@@ -48,7 +48,7 @@ LE transports depending on the technologies that the peer is known to support.</
             </td>
         </tr></table>
 
-### Disconnect {#Disconnect}
+### Disconnect {#fuchsia.bluetooth.sys/Access.Disconnect}
 
 <p>Disconnect all logical links to the peer with the given <code>id</code>. This includes LE and
 BR/EDR links that have been initiated using all Access and fuchsia.bluetooth.le protocol
@@ -81,7 +81,7 @@ instances.</p>
             </td>
         </tr></table>
 
-### Forget {#Forget}
+### Forget {#fuchsia.bluetooth.sys/Access.Forget}
 
 <p>Removes all bonding information and disconnects any existing links with the peer with the
 given <code>id</code>.</p>
@@ -113,7 +113,7 @@ given <code>id</code>.</p>
             </td>
         </tr></table>
 
-### MakeDiscoverable {#MakeDiscoverable}
+### MakeDiscoverable {#fuchsia.bluetooth.sys/Access.MakeDiscoverable}
 
 <p>Put the system into the &quot;General Discoverable&quot; mode on the BR/EDR transport. The active
 host will respond to general inquiry (by regularly entering the inquiry scan mode).</p>
@@ -147,7 +147,7 @@ discoverable mode session is active. NOTE: The system may remain discoverable un
             </td>
         </tr></table>
 
-### Pair {#Pair}
+### Pair {#fuchsia.bluetooth.sys/Access.Pair}
 
 <p>Initiate a pairing to the remote <code>id</code> with the given <code>options</code>.
 This call completes only once the pairing procedure has completed or aborted.
@@ -196,7 +196,7 @@ connected on the requested transport.</li>
             </td>
         </tr></table>
 
-### SetDeviceClass {#SetDeviceClass}
+### SetDeviceClass {#fuchsia.bluetooth.sys/Access.SetDeviceClass}
 
 <p>Set the local device class that will be visible to nearby peers when the system is in
 discoverable mode.</p>
@@ -216,7 +216,7 @@ discoverable mode.</p>
 
 
 
-### SetLocalName {#SetLocalName}
+### SetLocalName {#fuchsia.bluetooth.sys/Access.SetLocalName}
 
 <p>Assign a local name for the Bluetooth system. This name will be visible to nearby peers
 when the system is in discoverable mode and during name discovery procedures.</p>
@@ -236,7 +236,7 @@ when the system is in discoverable mode and during name discovery procedures.</p
 
 
 
-### SetPairingDelegate {#SetPairingDelegate}
+### SetPairingDelegate {#fuchsia.bluetooth.sys/Access.SetPairingDelegate}
 
 <p>Assign a PairingDelegate to respond to drive pairing procedures. The delegate will be
 configured to use the provided I/O capabilities to determine the pairing method.</p>
@@ -271,7 +271,7 @@ previously assigned for this Access instance.</p>
 
 
 
-### StartDiscovery {#StartDiscovery}
+### StartDiscovery {#fuchsia.bluetooth.sys/Access.StartDiscovery}
 
 <p>Start a general discovery procedure. All general discoverable BR/EDR, LE,
 and BR/EDR/LE devices will appear in the peer list, which can be observed by calling
@@ -306,7 +306,7 @@ discovery is in progress. NOTE: The radio will continue performing discovery unt
             </td>
         </tr></table>
 
-### WatchPeers {#WatchPeers}
+### WatchPeers {#fuchsia.bluetooth.sys/Access.WatchPeers}
 
 <p>Returns a list of all peers (connectable Bluetooth devices) known to the system. The first
 call results in a snapshot of all known peers to be sent immediately in the <code>updated</code> return
@@ -350,7 +350,7 @@ unavailable even if new Bluetooth adapters are attached.</p>
 assume the Bluetooth identity of another device, this protocol should only be exposed to
 privileged components that can vouchsafe the origin of the data.</p>
 
-### AddIdentities {#AddIdentities}
+### AddIdentities {#fuchsia.bluetooth.sys/Bootstrap.AddIdentities}
 
 <p>Adds identities to be added to the unpopulated Bluetooth stack.</p>
 <p>Repeated calls will append identities.</p>
@@ -367,7 +367,7 @@ privileged components that can vouchsafe the origin of the data.</p>
 
 
 
-### Commit {#Commit}
+### Commit {#fuchsia.bluetooth.sys/Bootstrap.Commit}
 
 <p>Writes all added bootstrapping data to the Bluetooth core stack. The server will close the
 channel regardless of success. Returns without error if successful and the stack will be
@@ -396,7 +396,7 @@ no effect (the client may retry by obtaining another protocol handle).</p>
 
 <p>Protocol used to observe and manage the Bluetooth controllers on the system.</p>
 
-### SetActive {#SetActive}
+### SetActive {#fuchsia.bluetooth.sys/HostWatcher.SetActive}
 
 <p>Designates the host with the given <code>id</code> as active. All Bluetooth procedures will be routed
 over this host. Any previously assigned active host will be disabled and all of its pending
@@ -426,7 +426,7 @@ procedures will be terminated.</p>
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.bluetooth.sys/HostWatcher.Watch}
 
 <p>Obtain a list of all available Bluetooth controllers and their state. A response is sent
 only if this list has changed since the last time the client has sent this message.</p>
@@ -451,7 +451,7 @@ only if this list has changed since the last time the client has sent this messa
 *Defined in [fuchsia.bluetooth.sys/pairing_delegate.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/pairing_delegate.fidl#55)*
 
 
-### OnLocalKeypress {#OnLocalKeypress}
+### OnLocalKeypress {#fuchsia.bluetooth.sys/PairingDelegate.OnLocalKeypress}
 
 <p>The delegate can send this event to notify the peer of local keypresses
 during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
@@ -473,7 +473,7 @@ during pairing using <code>PairingMethod.PASSKEY_ENTRY</code>.</p>
             </td>
         </tr></table>
 
-### OnPairingComplete {#OnPairingComplete}
+### OnPairingComplete {#fuchsia.bluetooth.sys/PairingDelegate.OnPairingComplete}
 
 <p>Called if the pairing procedure for the device with the given ID is completed.
 This can be due to successful completion or an error (e.g. due to cancellation
@@ -496,7 +496,7 @@ by the peer, a timeout, or disconnection) which is indicated by <code>success</c
 
 
 
-### OnPairingRequest {#OnPairingRequest}
+### OnPairingRequest {#fuchsia.bluetooth.sys/PairingDelegate.OnPairingRequest}
 
 <p>Called to initiate a pairing request. The delegate must respond with “true” or “false” to
 either accept or reject the pairing request. If the pairing method requires a passkey
@@ -545,7 +545,7 @@ has no meaning and should be ignored.</p>
             </td>
         </tr></table>
 
-### OnRemoteKeypress {#OnRemoteKeypress}
+### OnRemoteKeypress {#fuchsia.bluetooth.sys/PairingDelegate.OnRemoteKeypress}
 
 <p>Called to notify keypresses from the peer device during pairing using
 <code>PairingMethod.PASSKEY_DISPLAY</code>.</p>

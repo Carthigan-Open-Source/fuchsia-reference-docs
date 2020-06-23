@@ -9,7 +9,7 @@
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#20)*
 
 
-### Connect {#Connect}
+### Connect {#fuchsia.gpu.magma/Device.Connect}
 
 <p>Get the magma ipc channels.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### DumpState {#DumpState}
+### DumpState {#fuchsia.gpu.magma/Device.DumpState}
 
 <p>Dumps driver and hardware state.</p>
 
@@ -55,7 +55,7 @@
 
 
 
-### GetUnitTestStatus {#GetUnitTestStatus}
+### GetUnitTestStatus {#fuchsia.gpu.magma/Device.GetUnitTestStatus}
 
 <p>For testing only - on non-test drivers this will close the channel.</p>
 
@@ -75,7 +75,7 @@
             </td>
         </tr></table>
 
-### Query {#Query}
+### Query {#fuchsia.gpu.magma/Device.Query}
 
 <p>Get a parameter.</p>
 
@@ -100,7 +100,7 @@
             </td>
         </tr></table>
 
-### QueryReturnsBuffer {#QueryReturnsBuffer}
+### QueryReturnsBuffer {#fuchsia.gpu.magma/Device.QueryReturnsBuffer}
 
 <p>Get a parameter and store it in a new vmo.</p>
 
@@ -125,7 +125,7 @@
             </td>
         </tr></table>
 
-### TestRestart {#TestRestart}
+### TestRestart {#fuchsia.gpu.magma/Device.TestRestart}
 
 <p>For testing only.</p>
 
@@ -141,7 +141,7 @@
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
-### GetPerformanceCountToken {#GetPerformanceCountToken}
+### GetPerformanceCountToken {#fuchsia.gpu.magma/PerformanceCounterAccess.GetPerformanceCountToken}
 
 <p>This access token is not used as an event, but is instead passed to
 Primary.EnablePerformanceCounterAccess.</p>
@@ -166,7 +166,7 @@ Primary.EnablePerformanceCounterAccess.</p>
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#54)*
 
 
-### AccessPerformanceCounters {#AccessPerformanceCounters}
+### AccessPerformanceCounters {#fuchsia.gpu.magma/Primary.AccessPerformanceCounters}
 
 <p>Tries to enable performance counter FIDL messages. To be successful, |access_token| must
 have been returned by PerformanceCounterAccess.GetPerformanceCountToken() from the matching
@@ -184,7 +184,7 @@ device.</p>
 
 
 
-### CommitBuffer {#CommitBuffer}
+### CommitBuffer {#fuchsia.gpu.magma/Primary.CommitBuffer}
 
 <p>Ensures that <code>page_count</code> pages starting at <code>page_offset</code> from the beginning of the
 buffer are backed by physical memory.</p>
@@ -211,7 +211,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### CreateContext {#CreateContext}
+### CreateContext {#fuchsia.gpu.magma/Primary.CreateContext}
 
 <p>Creates context <code>context_id</code>.</p>
 
@@ -227,7 +227,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### DestroyContext {#DestroyContext}
+### DestroyContext {#fuchsia.gpu.magma/Primary.DestroyContext}
 
 <p>Destroys context <code>context_id</code>.</p>
 
@@ -243,7 +243,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### EnableFlowControl {#EnableFlowControl}
+### EnableFlowControl {#fuchsia.gpu.magma/Primary.EnableFlowControl}
 
 <p>Enables the events OnNotifyMessagesConsumed and OnNotifyMemoryImported.</p>
 
@@ -254,7 +254,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### ExecuteCommandBufferWithResources {#ExecuteCommandBufferWithResources}
+### ExecuteCommandBufferWithResources {#fuchsia.gpu.magma/Primary.ExecuteCommandBufferWithResources}
 
 <p>Submits a command buffer for execution on the GPU, with associated resources.</p>
 
@@ -290,7 +290,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### ExecuteImmediateCommands {#ExecuteImmediateCommands}
+### ExecuteImmediateCommands {#fuchsia.gpu.magma/Primary.ExecuteImmediateCommands}
 
 <p>Submits a series of commands for execution on the GPU without using a command buffer.</p>
 
@@ -316,7 +316,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### GetError {#GetError}
+### GetError {#fuchsia.gpu.magma/Primary.GetError}
 
 <p>Retrieve the current magma error status.</p>
 
@@ -336,7 +336,7 @@ buffer are backed by physical memory.</p>
             </td>
         </tr></table>
 
-### ImportBuffer {#ImportBuffer}
+### ImportBuffer {#fuchsia.gpu.magma/Primary.ImportBuffer}
 
 <p>Imports a buffer for use in the system driver.</p>
 
@@ -352,7 +352,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### ImportObject {#ImportObject}
+### ImportObject {#fuchsia.gpu.magma/Primary.ImportObject}
 
 <p>Imports an object for use in the system driver.</p>
 
@@ -373,7 +373,7 @@ buffer are backed by physical memory.</p>
 
 
 
-### IsPerformanceCounterAccessEnabled {#IsPerformanceCounterAccessEnabled}
+### IsPerformanceCounterAccessEnabled {#fuchsia.gpu.magma/Primary.IsPerformanceCounterAccessEnabled}
 
 <p>Returns true if any AccessPerformanceCounters message has succeeded.</p>
 
@@ -393,7 +393,7 @@ buffer are backed by physical memory.</p>
             </td>
         </tr></table>
 
-### MapBufferGpu {#MapBufferGpu}
+### MapBufferGpu {#fuchsia.gpu.magma/Primary.MapBufferGpu}
 
 <p>Maps <code>page_count</code> pages of <code>buffer</code> from <code>page_offset</code> onto the GPU in the connection's
 address space at <code>gpu_va</code>.  <code>flags</code> is a set of flags from <code>MAGMA_GPU_MAP_FLAGS</code> that
@@ -431,7 +431,7 @@ specify how the GPU can access the buffer.</p>
 
 
 
-### OnNotifyMemoryImported {#OnNotifyMemoryImported}
+### OnNotifyMemoryImported {#fuchsia.gpu.magma/Primary.OnNotifyMemoryImported}
 
 <p>Indicates the given number of buffer memory bytes were imported by the server.
 The caller should limit the amount of memory from inflight ImportBuffer messages:
@@ -455,7 +455,7 @@ ImportBuffer message regardless of its size.</p>
             </td>
         </tr></table>
 
-### OnNotifyMessagesConsumed {#OnNotifyMessagesConsumed}
+### OnNotifyMessagesConsumed {#fuchsia.gpu.magma/Primary.OnNotifyMessagesConsumed}
 
 <p>Indicates the given number of messages were consumed by the server.
 The caller should limit the number of inflight messages:
@@ -475,7 +475,7 @@ is sent by the server only when the consumed count reaches half the maximum.</p>
             </td>
         </tr></table>
 
-### ReleaseBuffer {#ReleaseBuffer}
+### ReleaseBuffer {#fuchsia.gpu.magma/Primary.ReleaseBuffer}
 
 <p>Destroys the buffer with <code>buffer_id</code> within this connection.</p>
 
@@ -491,7 +491,7 @@ is sent by the server only when the consumed count reaches half the maximum.</p>
 
 
 
-### ReleaseObject {#ReleaseObject}
+### ReleaseObject {#fuchsia.gpu.magma/Primary.ReleaseObject}
 
 <p>Destroys the object with <code>object_id</code> within this connection.</p>
 
@@ -512,7 +512,7 @@ is sent by the server only when the consumed count reaches half the maximum.</p>
 
 
 
-### UnmapBufferGpu {#UnmapBufferGpu}
+### UnmapBufferGpu {#fuchsia.gpu.magma/Primary.UnmapBufferGpu}
 
 <p>Releases the mapping at <code>gpu_va</code> from the GPU.
 Buffers will also be implicitly unmapped when released.</p>

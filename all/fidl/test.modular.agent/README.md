@@ -9,7 +9,7 @@
 *Defined in [test.modular.agent/agent.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/modular/cpp/agent.test.fidl#8)*
 
 
-### Ping {#Ping}
+### Ping {#test.modular.agent/Pinger.Ping}
 
 
 #### Request

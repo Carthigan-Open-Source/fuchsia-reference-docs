@@ -9,7 +9,7 @@
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#16)*
 
 
-### EchoString {#EchoString}
+### EchoString {#fuchsia.developer.bridge/Daemon.EchoString}
 
 <p>Returns the input.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### GetRemoteControl {#GetRemoteControl}
+### GetRemoteControl {#fuchsia.developer.bridge/Daemon.GetRemoteControl}
 
 <p>Gets a remote control proxy for the given target.
 The target param expects an exact match with a target's
@@ -66,7 +66,7 @@ nodename.</p>
             </td>
         </tr></table>
 
-### ListTargets {#ListTargets}
+### ListTargets {#fuchsia.developer.bridge/Daemon.ListTargets}
 
 <p>Lists targets by nodename.
 TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
@@ -92,7 +92,7 @@ TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
-### Quit {#Quit}
+### Quit {#fuchsia.developer.bridge/Daemon.Quit}
 
 <p>Make the daemon exit.</p>
 

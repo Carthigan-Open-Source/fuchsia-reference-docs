@@ -9,7 +9,7 @@
 *Defined in [fuchsia.fonts.experimental/provider.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts.experimental/provider.test.fidl#57)*
 
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.fonts.experimental/ListTypefacesIterator.GetNext}
 
 <p>Returns the next chunk of <code>TypefaceInfo</code> for all typefaces that match
 the bound <code>ListTypefacesRequest</code>. If <code>response.results</code> is empty, no
@@ -36,7 +36,7 @@ results remain.</p>
 
 <p>Experimental additions to <code>Provider</code>.</p>
 
-### GetTypefaceById {#GetTypefaceById}
+### GetTypefaceById {#fuchsia.fonts.experimental/Provider.GetTypefaceById}
 
 <p>Get an exact font by asset ID. This would typically be called
 after <code>ListTypefaces</code>, e.g. as part of a font selection interface.
@@ -68,7 +68,7 @@ to properly parse the file.</p>
             </td>
         </tr></table>
 
-### GetTypefacesByFamily {#GetTypefacesByFamily}
+### GetTypefacesByFamily {#fuchsia.fonts.experimental/Provider.GetTypefacesByFamily}
 
 <p>Returns a <code>TypefaceInfo</code> for each font in the requested <code>family</code>. The
 results' <code>family</code> fields will hold the canonical family name, even if
@@ -100,7 +100,7 @@ for fonts by family name (or alias), use <code>ListTypefaces</code> instead.</p>
             </td>
         </tr></table>
 
-### ListTypefaces {#ListTypefaces}
+### ListTypefaces {#fuchsia.fonts.experimental/Provider.ListTypefaces}
 
 <p>Creates a <code>ListTypefacesIterator</code> instance that will return a paginated
 list of fonts matching <code>request</code>.</p>

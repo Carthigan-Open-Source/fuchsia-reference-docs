@@ -12,7 +12,7 @@
 <p>Closing the client end of an instance of this protocol will effectively
 cancel the scan operation.</p>
 
-### Next {#Next}
+### Next {#fuchsia.lowpan.device/BeaconInfoStream.Next}
 
 <p>Called to fetch the next set of received beacons.</p>
 <p>The last set will have zero items. Once all received
@@ -43,7 +43,7 @@ monitor the device.</p>
 <p>Note that aspects of the device that deal with PII must
 be monitored and controlled via the <code>DeviceExtra</code> protocol.</p>
 
-### GetSupportedChannels {#GetSupportedChannels}
+### GetSupportedChannels {#fuchsia.lowpan.device/Device.GetSupportedChannels}
 
 <p>Returns a vector of information about the
 channels supported by this interface.</p>
@@ -64,7 +64,7 @@ channels supported by this interface.</p>
             </td>
         </tr></table>
 
-### GetSupportedNetworkTypes {#GetSupportedNetworkTypes}
+### GetSupportedNetworkTypes {#fuchsia.lowpan.device/Device.GetSupportedNetworkTypes}
 
 <p>Returns the types of networks supported by this interface.</p>
 <p>LoWPAN devices typically only support a single network type,
@@ -87,7 +87,7 @@ network types may be returned.</p>
             </td>
         </tr></table>
 
-### LeaveNetwork {#LeaveNetwork}
+### LeaveNetwork {#fuchsia.lowpan.device/Device.LeaveNetwork}
 
 <p>Bring down the network interface and forget
 all non-volatile details about the current network.</p>
@@ -116,7 +116,7 @@ calling this method does nothing.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ProvisionNetwork {#ProvisionNetwork}
+### ProvisionNetwork {#fuchsia.lowpan.device/Device.ProvisionNetwork}
 
 <p>Provision the interface for the network described by identity
 and credential. This is similar to <code>JoinNetwork</code>, except that
@@ -158,7 +158,7 @@ will result in the protocol being closed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetActive {#SetActive}
+### SetActive {#fuchsia.lowpan.device/Device.SetActive}
 
 <p>Activate (&quot;bring-up&quot;) or deactivate (&quot;shut-down&quot;) the
 network interface.</p>
@@ -187,7 +187,7 @@ will result in the protocol being closed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchDeviceState {#WatchDeviceState}
+### WatchDeviceState {#fuchsia.lowpan.device/Device.WatchDeviceState}
 
 <p>Observes changes to the <code>DeviceState</code>.</p>
 <p>First call always returns a snapshot of the current state.
@@ -221,7 +221,7 @@ had happened in-between calls.</p>
 monitor aspects of the LoWPAN device that can, either
 directly or indirectly, leak PII or cryptographic keys.</p>
 
-### FormNetwork {#FormNetwork}
+### FormNetwork {#fuchsia.lowpan.device/DeviceExtra.FormNetwork}
 
 <p>Forms a new network with the given provisioning parameters.</p>
 <p>Any unspecified fields that are required by the underlying
@@ -255,7 +255,7 @@ may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
 
 
 
-### GetCredential {#GetCredential}
+### GetCredential {#fuchsia.lowpan.device/DeviceExtra.GetCredential}
 
 <p>Fetches the current credential.</p>
 <p>The returned credential will have originated from a previous call
@@ -279,7 +279,7 @@ then this method returns nothing.</p>
             </td>
         </tr></table>
 
-### JoinNetwork {#JoinNetwork}
+### JoinNetwork {#fuchsia.lowpan.device/DeviceExtra.JoinNetwork}
 
 <p>Attempts to join a pre-existing nearby network
 with the given provisioning parameters.</p>
@@ -306,7 +306,7 @@ may be cancelled by closing the <code>ProvisioningMonitor</code>.</p>
 
 
 
-### StartEnergyScan {#StartEnergyScan}
+### StartEnergyScan {#fuchsia.lowpan.device/DeviceExtra.StartEnergyScan}
 
 <p>Starts an energy scan operation.</p>
 <p>This can be used for surveying the spectrum to identify channels
@@ -341,7 +341,7 @@ location information.</p>
 
 
 
-### StartNetworkScan {#StartNetworkScan}
+### StartNetworkScan {#fuchsia.lowpan.device/DeviceExtra.StartNetworkScan}
 
 <p>Starts an active network scan operation.</p>
 <p>This scan is used to identify other nearby networks in order
@@ -375,7 +375,7 @@ location information.</p>
 
 
 
-### WatchIdentity {#WatchIdentity}
+### WatchIdentity {#fuchsia.lowpan.device/DeviceExtra.WatchIdentity}
 
 <p>Observes changes to the current network identity.</p>
 <p>First call always returns a snapshot of the current identity.
@@ -418,7 +418,7 @@ following calls:</p>
 
 <p>Protocol representing a LoWPAN driver instance.</p>
 
-### GetProtocols {#GetProtocols}
+### GetProtocols {#fuchsia.lowpan.device/Driver.GetProtocols}
 
 <p>Request protocols to control this device.
 Unsupported protocols are closed.</p>
@@ -441,7 +441,7 @@ Unsupported protocols are closed.</p>
 <p>Protocol for returning the results of an energy scan operation.</p>
 <p>Closing the protocol will cancel the associated scan operation.</p>
 
-### Next {#Next}
+### Next {#fuchsia.lowpan.device/EnergyScanResultStream.Next}
 
 <p>Called to fetch the next set of energy scan results.</p>
 <p>The last set will have zero items and the protocol will be closed.</p>
@@ -468,7 +468,7 @@ Unsupported protocols are closed.</p>
 <p>Protocol for discovering and resolving LoWPAN interfaces and their
 associated control protocol instances.</p>
 
-### GetDevices {#GetDevices}
+### GetDevices {#fuchsia.lowpan.device/Lookup.GetDevices}
 
 <p>Returns the list of all registered LoWPAN device interface names.</p>
 
@@ -488,7 +488,7 @@ associated control protocol instances.</p>
             </td>
         </tr></table>
 
-### LookupDevice {#LookupDevice}
+### LookupDevice {#fuchsia.lowpan.device/Lookup.LookupDevice}
 
 <p>Looks up the LoWPAN <code>Device</code> for the given interface name.</p>
 <p>The name of the interface can be learned by calling <code>GetDevices()</code>.</p>
@@ -519,7 +519,7 @@ associated control protocol instances.</p>
             </td>
         </tr></table>
 
-### WatchDevices {#WatchDevices}
+### WatchDevices {#fuchsia.lowpan.device/Lookup.WatchDevices}
 
 <p>Observes when devices are added or removed.</p>
 <p>The first call to this method returns immediately with a
@@ -563,7 +563,7 @@ on the server will always have this behavior.</p>
 <p>If there was a problem with the arguments passed to the originating
 function (Join/Form) then the channel will be closed with <code>ZX_ERR_INVALID_ARGS</code>.</p>
 
-### WatchProgress {#WatchProgress}
+### WatchProgress {#fuchsia.lowpan.device/ProvisioningMonitor.WatchProgress}
 
 <p>Call this method to receive an update on the provisioning progress.</p>
 <p>When first called, this method will return immediately with the
@@ -596,7 +596,7 @@ the ProvisioningMonitor will close with <code>ZX_OK</code>.</p>
 <p>Protocol for registering LoWPAN interfaces and their
 associated control protocols with the LoWPAN service.</p>
 
-### RegisterDevice {#RegisterDevice}
+### RegisterDevice {#fuchsia.lowpan.device/Register.RegisterDevice}
 
 <p>Registers the given LoWPAN device with the LoWPAN Service
 using the given interface name.</p>

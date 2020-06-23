@@ -19,7 +19,7 @@ number passed to BeginEdit is still valid. TextField implementations can
 assume that there will only be one client at a time; they don't need to
 keep track of a separate transaction list for each client.</p>
 
-### AbortEdit {#AbortEdit}
+### AbortEdit {#fuchsia.ui.text/TextField.AbortEdit}
 
 <p>Discards the current transaction.</p>
 
@@ -30,7 +30,7 @@ keep track of a separate transaction list for each client.</p>
 
 
 
-### BeginEdit {#BeginEdit}
+### BeginEdit {#fuchsia.ui.text/TextField.BeginEdit}
 
 <p>Starts a transaction. If it's called a second time with no CommitEdit()
 call, the changes from the first uncommitted transaction are discarded as
@@ -48,7 +48,7 @@ though AbortEdit() was called.</p>
 
 
 
-### ClearComposition {#ClearComposition}
+### ClearComposition {#fuchsia.ui.text/TextField.ClearComposition}
 
 <p>Clears both the composition range, and the composition highlight range.</p>
 
@@ -59,7 +59,7 @@ though AbortEdit() was called.</p>
 
 
 
-### ClearDeadKeyHighlight {#ClearDeadKeyHighlight}
+### ClearDeadKeyHighlight {#fuchsia.ui.text/TextField.ClearDeadKeyHighlight}
 
 <p>Clears the dead key highlight range.</p>
 
@@ -70,7 +70,7 @@ though AbortEdit() was called.</p>
 
 
 
-### CommitEdit {#CommitEdit}
+### CommitEdit {#fuchsia.ui.text/TextField.CommitEdit}
 
 <p>If the transaction's revision number (from BeginEdit) is still current,
 runs all edit commands queued in this transaction. If not, returns
@@ -92,7 +92,7 @@ runs all edit commands queued in this transaction. If not, returns
             </td>
         </tr></table>
 
-### Contents {#Contents}
+### Contents {#fuchsia.ui.text/TextField.Contents}
 
 <p>Returns string of unicode code points between two positions</p>
 
@@ -132,7 +132,7 @@ runs all edit commands queued in this transaction. If not, returns
             </td>
         </tr></table>
 
-### Distance {#Distance}
+### Distance {#fuchsia.ui.text/TextField.Distance}
 
 <p>Returns number of unicode code points between two positions. If the position range.start is after
 range.end, then the range is considered <code>inverted</code> and distance will be negative.
@@ -169,7 +169,7 @@ For all positions A and B, PositionOffset(A, Distance(A, B)) == B</p>
             </td>
         </tr></table>
 
-### OnUpdate {#OnUpdate}
+### OnUpdate {#fuchsia.ui.text/TextField.OnUpdate}
 
 <p>Any time the revision number increments, this event fires, with the latest version of
 the state. It also fires when a new client connects to the service, so it can get an
@@ -187,7 +187,7 @@ initial state without waiting for an edit.</p>
             </td>
         </tr></table>
 
-### PositionOffset {#PositionOffset}
+### PositionOffset {#fuchsia.ui.text/TextField.PositionOffset}
 
 <p>Returns a new position that is <code>offset</code> unicode code points away from <code>old_position</code></p>
 
@@ -227,7 +227,7 @@ initial state without waiting for an edit.</p>
             </td>
         </tr></table>
 
-### Replace {#Replace}
+### Replace {#fuchsia.ui.text/TextField.Replace}
 
 <p>Replaces text in the range with new_text. It's the client's
 responsibility to make sure new_text isn't too long for a FIDL message;
@@ -251,7 +251,7 @@ calls.</p>
 
 
 
-### SetComposition {#SetComposition}
+### SetComposition {#fuchsia.ui.text/TextField.SetComposition}
 
 <p>Sets the composition range and the composition highlight range. For more info,
 see TextState's comments.</p>
@@ -273,7 +273,7 @@ see TextState's comments.</p>
 
 
 
-### SetDeadKeyHighlight {#SetDeadKeyHighlight}
+### SetDeadKeyHighlight {#fuchsia.ui.text/TextField.SetDeadKeyHighlight}
 
 <p>Sets the dead key highlight range. For more info, see TextState's comments.</p>
 
@@ -289,7 +289,7 @@ see TextState's comments.</p>
 
 
 
-### SetSelection {#SetSelection}
+### SetSelection {#fuchsia.ui.text/TextField.SetSelection}
 
 <p>Sets the selection range.</p>
 
@@ -313,7 +313,7 @@ interface for the currently focused text field. Requests to this TextField
 interface are proxied through the TextManager to batch edits together,
 and to ensure requests aren't sent to unfocused TextFields.</p>
 
-### HideKeyboard {#HideKeyboard}
+### HideKeyboard {#fuchsia.ui.text/TextInputContext.HideKeyboard}
 
 <p>Tells anyone listening to ImeVisibilityService (usually a shell) to hide
 the onscreen keyboard.</p>
@@ -325,7 +325,7 @@ the onscreen keyboard.</p>
 
 
 
-### OnFocus {#OnFocus}
+### OnFocus {#fuchsia.ui.text/TextInputContext.OnFocus}
 
 <p>This event fires any time a new text field is focused. It also is sent to
 newly connected keyboards when they connect, if there is a focused text
@@ -343,7 +343,7 @@ field. If focus is lost, the TextField handle will be closed.</p>
             </td>
         </tr></table>
 
-### OnInputEvent {#OnInputEvent}
+### OnInputEvent {#fuchsia.ui.text/TextInputContext.OnInputEvent}
 
 <p>This event fires any time a physical keyboard event is sent to the
 TextManager. The keyboard may translate it into an edit on the focused

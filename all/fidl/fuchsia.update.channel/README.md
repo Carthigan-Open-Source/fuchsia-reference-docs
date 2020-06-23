@@ -10,7 +10,7 @@
 
 <p>Information about the state of the update system.</p>
 
-### GetCurrent {#GetCurrent}
+### GetCurrent {#fuchsia.update.channel/Provider.GetCurrent}
 
 <p>Retrieve the currently active update channel.</p>
 <ul>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#74)*
 
 
-### Unlink {#Unlink}
+### Unlink {#fuchsia.hardware.nand/RamNand.Unlink}
 
 <p>Removes the device.</p>
 
@@ -33,7 +33,7 @@
 *Defined in [fuchsia.hardware.nand/ram-nand.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.nand/ram-nand.fidl#67)*
 
 
-### CreateDevice {#CreateDevice}
+### CreateDevice {#fuchsia.hardware.nand/RamNandCtl.CreateDevice}
 
 <p>Creates a new ram-nand device. On success, returns the device's name (not the full
 topological name, just the last component).</p>

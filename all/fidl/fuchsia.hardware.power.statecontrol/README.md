@@ -10,7 +10,7 @@
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
-### Mexec {#Mexec}
+### Mexec {#fuchsia.hardware.power.statecontrol/Admin.Mexec}
 
 <p>Perfroms a kernel mexec.</p>
 
@@ -30,7 +30,7 @@
             </td>
         </tr></table>
 
-### PowerFullyOn {#PowerFullyOn}
+### PowerFullyOn {#fuchsia.hardware.power.statecontrol/Admin.PowerFullyOn}
 
 <p>Asks the device to enter a fully on state.</p>
 
@@ -50,7 +50,7 @@
             </td>
         </tr></table>
 
-### Poweroff {#Poweroff}
+### Poweroff {#fuchsia.hardware.power.statecontrol/Admin.Poweroff}
 
 <p>Asks all devices to enter a powered off state.</p>
 
@@ -70,7 +70,7 @@
             </td>
         </tr></table>
 
-### Reboot {#Reboot}
+### Reboot {#fuchsia.hardware.power.statecontrol/Admin.Reboot}
 
 <p>Asks the device to reboot.</p>
 
@@ -95,7 +95,7 @@
             </td>
         </tr></table>
 
-### RebootToBootloader {#RebootToBootloader}
+### RebootToBootloader {#fuchsia.hardware.power.statecontrol/Admin.RebootToBootloader}
 
 <p>Asks the device to reboot into the bootloader.</p>
 
@@ -115,7 +115,7 @@
             </td>
         </tr></table>
 
-### RebootToRecovery {#RebootToRecovery}
+### RebootToRecovery {#fuchsia.hardware.power.statecontrol/Admin.RebootToRecovery}
 
 <p>Asks the device to reboot into the recovery partition.</p>
 
@@ -135,7 +135,7 @@
             </td>
         </tr></table>
 
-### Suspend {#Suspend}
+### Suspend {#fuchsia.hardware.power.statecontrol/Admin.Suspend}
 
 <p>Ask all devices to enter into the system power state indicated by 'state'. The devices will
 get into a low power state, that corresponds to the system power state 'state'.</p>
@@ -161,7 +161,7 @@ get into a low power state, that corresponds to the system power state 'state'.<
             </td>
         </tr></table>
 
-### SuspendToRam {#SuspendToRam}
+### SuspendToRam {#fuchsia.hardware.power.statecontrol/Admin.SuspendToRam}
 
 
 #### Request
@@ -186,7 +186,7 @@ get into a low power state, that corresponds to the system power state 'state'.<
 <p>Allows components to be notified when Reboot related methods are called. Watchers will be given
 'MAX_REBOOT_WATCHER_RESPONSE_TIME_SECONDS' to return before the system power state is changed.</p>
 
-### OnReboot {#OnReboot}
+### OnReboot {#fuchsia.hardware.power.statecontrol/RebootMethodsWatcher.OnReboot}
 
 
 #### Request
@@ -212,7 +212,7 @@ get into a low power state, that corresponds to the system power state 'state'.<
 The main purpose of this protocol is to be able to track reboot reasons. Consider relying on
 Component Framework's orderly shutdown if you're looking at using this protocol.</p>
 
-### Register {#Register}
+### Register {#fuchsia.hardware.power.statecontrol/RebootMethodsWatcherRegister.Register}
 
 <p>Register a watcher to be notified when a Reboot method is called. The Register channel
 will be used at most once to notify the watcher of an impending reboot and allow it

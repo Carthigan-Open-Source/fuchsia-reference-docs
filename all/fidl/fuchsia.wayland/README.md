@@ -9,7 +9,7 @@
 *Defined in [fuchsia.wayland/view_producer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wayland/view_producer.fidl#10)*
 
 
-### OnNewView {#OnNewView}
+### OnNewView {#fuchsia.wayland/ViewProducer.OnNewView}
 
 
 

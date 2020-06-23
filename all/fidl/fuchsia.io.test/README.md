@@ -9,7 +9,7 @@
 *Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#76)*
 
 
-### GetConfig {#GetConfig}
+### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
 
 <p>Returns the list of properties of the filesystem.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetDirectoryWithDirectory {#GetDirectoryWithDirectory}
+### GetDirectoryWithDirectory {#fuchsia.io.test/Io1Harness.GetDirectoryWithDirectory}
 
 <p>Serves a directory with a single directory inside.</p>
 <ul>
@@ -60,7 +60,7 @@
 
 
 
-### GetDirectoryWithEmptyFile {#GetDirectoryWithEmptyFile}
+### GetDirectoryWithEmptyFile {#fuchsia.io.test/Io1Harness.GetDirectoryWithEmptyFile}
 
 <p>Serves a directory with a single file inside.</p>
 <ul>
@@ -91,7 +91,7 @@
 
 
 
-### GetDirectoryWithNestedDirectory {#GetDirectoryWithNestedDirectory}
+### GetDirectoryWithNestedDirectory {#fuchsia.io.test/Io1Harness.GetDirectoryWithNestedDirectory}
 
 <p>Serves a directory with the following structure:</p>
 <p>/                                           &lt;--root directory
@@ -132,7 +132,7 @@ directory.</li>
 
 
 
-### GetDirectoryWithRemoteDirectory {#GetDirectoryWithRemoteDirectory}
+### GetDirectoryWithRemoteDirectory {#fuchsia.io.test/Io1Harness.GetDirectoryWithRemoteDirectory}
 
 <p>Serves a directory that holds a child <code>remote_directory</code> with name
 <code>dir_name</code>. The <code>directory_request</code> connection to the root directory
@@ -174,7 +174,7 @@ request to the remote.</p>
 
 
 
-### GetDirectoryWithVmoFile {#GetDirectoryWithVmoFile}
+### GetDirectoryWithVmoFile {#fuchsia.io.test/Io1Harness.GetDirectoryWithVmoFile}
 
 <p>Serves a directory with a single vmofile inside.</p>
 <ul>
@@ -210,7 +210,7 @@ request to the remote.</p>
 
 
 
-### GetEmptyDirectory {#GetEmptyDirectory}
+### GetEmptyDirectory {#fuchsia.io.test/Io1Harness.GetEmptyDirectory}
 
 <p>Serves an empty directory.</p>
 <ul>
@@ -258,7 +258,7 @@ the child component expose their protocol.
 TODO(fxb/45684): Change this to use ComponentManager events for connections
 once available.</p>
 
-### SendIo1Harness {#SendIo1Harness}
+### SendIo1Harness {#fuchsia.io.test/Io1HarnessReceiver.SendIo1Harness}
 
 <p>Send Io1Harness to for the test suite to connect to.</p>
 
@@ -282,7 +282,7 @@ TODO(fxb/46082): Add separate io2 test harness api once we come up with a
 good enough set of functions that we have enough flexibility to create
 variable directory structures to with explicit permission settings for tests.</p>
 
-### GetEmptyDirectory {#GetEmptyDirectory}
+### GetEmptyDirectory {#fuchsia.io.test/Io2Harness.GetEmptyDirectory}
 
 <p>Prepares a test case with an empty directory. The directory metadata
 and directory entires should be read-only.</p>
@@ -320,7 +320,7 @@ the child component expose their protocol.
 TODO(fxb/45684): Change this to use ComponentManager events for connections
 once available.</p>
 
-### SendIo2Harness {#SendIo2Harness}
+### SendIo2Harness {#fuchsia.io.test/Io2HarnessReceiver.SendIo2Harness}
 
 <p>Send Io2Harness to the test suite to connect to.</p>
 

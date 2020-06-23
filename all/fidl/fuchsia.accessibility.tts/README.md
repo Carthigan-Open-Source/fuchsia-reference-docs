@@ -13,7 +13,7 @@ Assistive technology use an Engine to start producing speech output and
 set configuration parameters that control the speech.
 TODO(MI4-2452): Implement pause, stop and resume.</p>
 
-### Cancel {#Cancel}
+### Cancel {#fuchsia.accessibility.tts/Engine.Cancel}
 
 <p>Cancels current speech and also empties the queue.</p>
 
@@ -28,7 +28,7 @@ TODO(MI4-2452): Implement pause, stop and resume.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Enqueue {#Enqueue}
+### Enqueue {#fuchsia.accessibility.tts/Engine.Enqueue}
 
 <p>Enqueues  an utterance to be spoken. Speech is not started until Speak
 is called.</p>
@@ -54,7 +54,7 @@ is called.</p>
             </td>
         </tr></table>
 
-### Speak {#Speak}
+### Speak {#fuchsia.accessibility.tts/Engine.Speak}
 
 <p>Speaks all enqueued utterances. The method returns the value when they
 are all finished playing.</p>
@@ -80,7 +80,7 @@ are all finished playing.</p>
 
 <p>An interface for TTS Engines provide speech output.</p>
 
-### RegisterEngine {#RegisterEngine}
+### RegisterEngine {#fuchsia.accessibility.tts/EngineRegistry.RegisterEngine}
 
 <p>A TTS engine registers itself to start listening for incoming speech
 output requests through <code>engine</code>.
@@ -118,7 +118,7 @@ already registered.</p>
 <p>The TTS Manager offers assistive technology a way to open a TTS engine to
 start producing speech output.</p>
 
-### OpenEngine {#OpenEngine}
+### OpenEngine {#fuchsia.accessibility.tts/TtsManager.OpenEngine}
 
 <p>A speaker is an assistive technology that wants to produce speech
 output. Only one speaker is allowed to have an open connection to the

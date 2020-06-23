@@ -10,7 +10,7 @@
 
 <p>Sample interface that keeps a stateful integer counter starting at zero</p>
 
-### Increment {#Increment}
+### Increment {#fuchsia.netemul.example/Counter.Increment}
 
 <p>Increments internal counter by one and returns new counter value</p>
 

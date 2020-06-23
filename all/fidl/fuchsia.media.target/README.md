@@ -16,7 +16,7 @@ are available on the network, and select them to render media sessions.</p>
 
 <p>A protocol for discovering media targets.</p>
 
-### BindGroupTarget {#BindGroupTarget}
+### BindGroupTarget {#fuchsia.media.target/Discovery.BindGroupTarget}
 
 <p>Renders the media session specified by <code>session_id</code> on the set of
 targets specified by <code>target_ids</code>.</p>
@@ -51,7 +51,7 @@ discoverable through <code>Discovery</code>.</p>
             </td>
         </tr></table>
 
-### BindTarget {#BindTarget}
+### BindTarget {#fuchsia.media.target/Discovery.BindTarget}
 
 <p>Renders the media session specified by <code>session_id</code> on the target
 specified by <code>target_id</code>.</p>
@@ -82,7 +82,7 @@ specified by <code>target_id</code>.</p>
             </td>
         </tr></table>
 
-### ConnectToTarget {#ConnectToTarget}
+### ConnectToTarget {#fuchsia.media.target/Discovery.ConnectToTarget}
 
 <p>Connects to a target by id. Drops the given channel if no such
 target exists.</p>
@@ -104,7 +104,7 @@ target exists.</p>
 
 
 
-### GetNextSessionBinding {#GetNextSessionBinding}
+### GetNextSessionBinding {#fuchsia.media.target/Discovery.GetNextSessionBinding}
 
 
 #### Request
@@ -123,7 +123,7 @@ target exists.</p>
             </td>
         </tr></table>
 
-### GetNextTarget {#GetNextTarget}
+### GetNextTarget {#fuchsia.media.target/Discovery.GetNextTarget}
 
 
 #### Request
@@ -142,7 +142,7 @@ target exists.</p>
             </td>
         </tr></table>
 
-### WatchSessionBindings {#WatchSessionBindings}
+### WatchSessionBindings {#fuchsia.media.target/Discovery.WatchSessionBindings}
 
 <p>Watches for bindings of media sessions to targets.</p>
 <p>A media session is rendered on the target to which it is bound.</p>
@@ -165,7 +165,7 @@ request hanging to get the latest updates.</p>
             </td>
         </tr></table>
 
-### WatchTargets {#WatchTargets}
+### WatchTargets {#fuchsia.media.target/Discovery.WatchTargets}
 
 <p>Watches for changes to the set of registered targets. Leave a request
 hanging to get replies when changes occur. New clients will be caught
@@ -193,7 +193,7 @@ up with the state of the world.</p>
 
 <p>A protocol for watching the members of a group.</p>
 
-### GetNextTarget {#GetNextTarget}
+### GetNextTarget {#fuchsia.media.target/Group.GetNextTarget}
 
 
 #### Request
@@ -212,7 +212,7 @@ up with the state of the world.</p>
             </td>
         </tr></table>
 
-### WatchTargets {#WatchTargets}
+### WatchTargets {#fuchsia.media.target/Group.WatchTargets}
 
 <p>Watches for changes to the set of registered targets. Leave a request
 hanging to get replies when changes occur. New clients will be caught
@@ -240,7 +240,7 @@ up with the state of the world.</p>
 
 <p>A protocol for adding and removing members of a group target.</p>
 
-### AddTarget {#AddTarget}
+### AddTarget {#fuchsia.media.target/GroupEditor.AddTarget}
 
 <p>Adds a target to this group target.</p>
 <p>If the added target is a group of devices, all the devices in that group
@@ -269,7 +269,7 @@ request.</p>
             </td>
         </tr></table>
 
-### RemoveTarget {#RemoveTarget}
+### RemoveTarget {#fuchsia.media.target/GroupEditor.RemoveTarget}
 
 <p>Removes a target from this group. Returns the id of the new target
 if a new group was created to fulfill this request.</p>
@@ -301,7 +301,7 @@ if a new group was created to fulfill this request.</p>
 <p>A protocol for selecting a media target. Commands on this protocol can
 change the target on which a media session is rendered.</p>
 
-### BindGroupTarget {#BindGroupTarget}
+### BindGroupTarget {#fuchsia.media.target/Selector.BindGroupTarget}
 
 <p>Renders the media session specified by <code>session_id</code> on the set of
 targets specified by <code>target_ids</code>.</p>
@@ -336,7 +336,7 @@ discoverable through <code>Discovery</code>.</p>
             </td>
         </tr></table>
 
-### BindTarget {#BindTarget}
+### BindTarget {#fuchsia.media.target/Selector.BindTarget}
 
 <p>Renders the media session specified by <code>session_id</code> on the target
 specified by <code>target_id</code>.</p>
@@ -373,7 +373,7 @@ specified by <code>target_id</code>.</p>
 <p>A target is a device or group of devices on which media can be rendered,
 such as a speaker which renders audio.</p>
 
-### AddTarget {#AddTarget}
+### AddTarget {#fuchsia.media.target/Target.AddTarget}
 
 <p>Adds a target to this group target.</p>
 <p>If the added target is a group of devices, all the devices in that group
@@ -402,7 +402,7 @@ request.</p>
             </td>
         </tr></table>
 
-### BindMemberVolumeControl {#BindMemberVolumeControl}
+### BindMemberVolumeControl {#fuchsia.media.target/Target.BindMemberVolumeControl}
 
 <p>Binds to the target's volume control as a member of the given group.
 The request channel is dropped if the target is not a member of the group.</p>
@@ -428,7 +428,7 @@ of the target</p>
 
 
 
-### BindVolumeControl {#BindVolumeControl}
+### BindVolumeControl {#fuchsia.media.target/Target.BindVolumeControl}
 
 <p>Binds to the target's volume control. If this target is a group,
 all member volumes are influenced. These settings persist
@@ -446,7 +446,7 @@ for the lifetime of the target.</p>
 
 
 
-### GetNextTarget {#GetNextTarget}
+### GetNextTarget {#fuchsia.media.target/Target.GetNextTarget}
 
 
 #### Request
@@ -465,7 +465,7 @@ for the lifetime of the target.</p>
             </td>
         </tr></table>
 
-### RemoveTarget {#RemoveTarget}
+### RemoveTarget {#fuchsia.media.target/Target.RemoveTarget}
 
 <p>Removes a target from this group. Returns the id of the new target
 if a new group was created to fulfill this request.</p>
@@ -491,7 +491,7 @@ if a new group was created to fulfill this request.</p>
             </td>
         </tr></table>
 
-### WatchTargets {#WatchTargets}
+### WatchTargets {#fuchsia.media.target/Target.WatchTargets}
 
 <p>Watches for changes to the set of registered targets. Leave a request
 hanging to get replies when changes occur. New clients will be caught
@@ -519,7 +519,7 @@ up with the state of the world.</p>
 
 <p>A protocol to control the volume of target.</p>
 
-### BindMemberVolumeControl {#BindMemberVolumeControl}
+### BindMemberVolumeControl {#fuchsia.media.target/VolumeControl.BindMemberVolumeControl}
 
 <p>Binds to the target's volume control as a member of the given group.
 The request channel is dropped if the target is not a member of the group.</p>
@@ -545,7 +545,7 @@ of the target</p>
 
 
 
-### BindVolumeControl {#BindVolumeControl}
+### BindVolumeControl {#fuchsia.media.target/VolumeControl.BindVolumeControl}
 
 <p>Binds to the target's volume control. If this target is a group,
 all member volumes are influenced. These settings persist

@@ -12,7 +12,7 @@
 or not.
 TODO(fxb/36429): Investigate flow control mechanisms for a11y input events.</p>
 
-### OnEvent {#OnEvent}
+### OnEvent {#fuchsia.ui.input.accessibility/PointerEventListener.OnEvent}
 
 <p>Sends a PointerEvent to an accessibility service. An event is returned
 at any time to indicate whether the pointer event stream was consumed /
@@ -35,7 +35,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 
 
 
-### OnStreamHandled {#OnStreamHandled}
+### OnStreamHandled {#fuchsia.ui.input.accessibility/PointerEventListener.OnStreamHandled}
 
 
 
@@ -67,7 +67,7 @@ behavior depends on how it was handled, please see EventHandling above.</p>
 pointer event listener, so that it can intercept pointer events before they
 reach clients.</p>
 
-### Register {#Register}
+### Register {#fuchsia.ui.input.accessibility/PointerEventRegistry.Register}
 
 <p>Registers a listener to start receiving incoming pointer events. For
 now, only one listener is allowed and the first to register is honored.</p>

@@ -11,7 +11,7 @@
 <p>LoggerQuerier provides a way to query mock cobalt services to check that
 clients of cobalt are logging events as expected.</p>
 
-### ResetLogger {#ResetLogger}
+### ResetLogger {#fuchsia.cobalt.test/LoggerQuerier.ResetLogger}
 
 <p>Clear all logged events by logging <code>method</code> for the logger with the
 given <code>project_id</code>.</p>
@@ -36,7 +36,7 @@ does not already exist.</p>
 
 
 
-### WatchLogs {#WatchLogs}
+### WatchLogs {#fuchsia.cobalt.test/LoggerQuerier.WatchLogs}
 
 <p>Returns the <em>first</em> N events that were logged for the logger with the
 given <code>project_id</code> and a <code>more</code> flag indicating whether there were

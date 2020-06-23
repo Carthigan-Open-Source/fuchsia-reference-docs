@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/fuchsia-hardware-test/test.fidl#9)*
 
 
-### GetChannel {#GetChannel}
+### GetChannel {#fuchsia.hardware.test/Device.GetChannel}
 
 
 #### Request

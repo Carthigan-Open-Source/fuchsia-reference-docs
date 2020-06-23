@@ -9,7 +9,7 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#16)*
 
 
-### ConnectToService {#ConnectToService}
+### ConnectToService {#test.component.mockrunner/MockComponent.ConnectToService}
 
 
 #### Request
@@ -29,7 +29,7 @@
 
 
 
-### GetProgramMetadata {#GetProgramMetadata}
+### GetProgramMetadata {#test.component.mockrunner/MockComponent.GetProgramMetadata}
 
 
 #### Request
@@ -48,7 +48,7 @@
             </td>
         </tr></table>
 
-### Kill {#Kill}
+### Kill {#test.component.mockrunner/MockComponent.Kill}
 
 
 #### Request
@@ -63,7 +63,7 @@
 
 
 
-### PublishService {#PublishService}
+### PublishService {#test.component.mockrunner/MockComponent.PublishService}
 
 
 #### Request
@@ -82,7 +82,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetServiceDirectory {#SetServiceDirectory}
+### SetServiceDirectory {#test.component.mockrunner/MockComponent.SetServiceDirectory}
 
 
 #### Request
@@ -101,7 +101,7 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#32)*
 
 
-### ConnectToComponent {#ConnectToComponent}
+### ConnectToComponent {#test.component.mockrunner/MockRunner.ConnectToComponent}
 
 
 #### Request
@@ -121,7 +121,7 @@
 
 
 
-### Crash {#Crash}
+### Crash {#test.component.mockrunner/MockRunner.Crash}
 
 
 #### Request
@@ -131,7 +131,7 @@
 
 
 
-### OnComponentCreated {#OnComponentCreated}
+### OnComponentCreated {#test.component.mockrunner/MockRunner.OnComponentCreated}
 
 
 
@@ -146,7 +146,7 @@
             </td>
         </tr></table>
 
-### OnComponentKilled {#OnComponentKilled}
+### OnComponentKilled {#test.component.mockrunner/MockRunner.OnComponentKilled}
 
 
 
@@ -165,7 +165,7 @@
 *Defined in [test.component.mockrunner/runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/runner.fidl#45)*
 
 
-### Register {#Register}
+### Register {#test.component.mockrunner/MockRunnerRegistry.Register}
 
 
 #### Request

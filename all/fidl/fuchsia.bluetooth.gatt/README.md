@@ -9,7 +9,7 @@
 *Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#156)*
 
 
-### ConnectToService {#ConnectToService}
+### ConnectToService {#fuchsia.bluetooth.gatt/Client.ConnectToService}
 
 <p>Connects the RemoteService with the given identifier.</p>
 
@@ -30,7 +30,7 @@
 
 
 
-### ListServices {#ListServices}
+### ListServices {#fuchsia.bluetooth.gatt/Client.ListServices}
 
 <p>Enumerates services found on the peer that this Client represents. Results
 can be restricted by specifying a list of UUIDs in <code>uuids</code>. The returned
@@ -70,7 +70,7 @@ handle by calling ConnectToService().</p>
 
 <p>Interface for communicating with a published service.</p>
 
-### NotifyValue {#NotifyValue}
+### NotifyValue {#fuchsia.bluetooth.gatt/LocalService.NotifyValue}
 
 <p>Sends a notification carrying the <code>value</code> of the characteristic with the
 given <code>characteristic_id</code> to the device with <code>peer_id</code>.</p>
@@ -107,7 +107,7 @@ indications on the requested characteristic.</p>
 
 
 
-### RemoveService {#RemoveService}
+### RemoveService {#fuchsia.bluetooth.gatt/LocalService.RemoveService}
 
 <p>Removes the service that this interface instance corresponds to. Does
 nothing if the service is already removed.</p>
@@ -124,7 +124,7 @@ nothing if the service is already removed.</p>
 
 <p>Interface for responding to requests on a local service.</p>
 
-### OnCharacteristicConfiguration {#OnCharacteristicConfiguration}
+### OnCharacteristicConfiguration {#fuchsia.bluetooth.gatt/LocalServiceDelegate.OnCharacteristicConfiguration}
 
 <p>Notifies the delegate when a remote device with <code>peer_id</code> enables or
 disables notifications or indications on the characteristic with the given
@@ -157,7 +157,7 @@ disables notifications or indications on the characteristic with the given
 
 
 
-### OnReadValue {#OnReadValue}
+### OnReadValue {#fuchsia.bluetooth.gatt/LocalServiceDelegate.OnReadValue}
 
 <p>Called when a remote device issues a request to read the value of the
 of the characteristic or descriptor with given identifier. The delegate
@@ -197,7 +197,7 @@ provided.</p>
             </td>
         </tr></table>
 
-### OnWriteValue {#OnWriteValue}
+### OnWriteValue {#fuchsia.bluetooth.gatt/LocalServiceDelegate.OnWriteValue}
 
 <p>Called when a remote device issues a request to write the value of the
 characteristic or descriptor with the given identifier.</p>
@@ -233,7 +233,7 @@ characteristic or descriptor with the given identifier.</p>
             </td>
         </tr></table>
 
-### OnWriteWithoutResponse {#OnWriteWithoutResponse}
+### OnWriteWithoutResponse {#fuchsia.bluetooth.gatt/LocalServiceDelegate.OnWriteWithoutResponse}
 
 <p>Called when a remote device issues a request to write the value of the
 characteristic with the given identifier. This can be called on a
@@ -265,7 +265,7 @@ characteristic with the WRITE_WITHOUT_RESPONSE property.</p>
 *Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#18)*
 
 
-### DiscoverCharacteristics {#DiscoverCharacteristics}
+### DiscoverCharacteristics {#fuchsia.bluetooth.gatt/RemoteService.DiscoverCharacteristics}
 
 <p>Returns the characteristics and characteristic descriptors that belong to
 this service.</p>
@@ -291,7 +291,7 @@ this service.</p>
             </td>
         </tr></table>
 
-### NotifyCharacteristic {#NotifyCharacteristic}
+### NotifyCharacteristic {#fuchsia.bluetooth.gatt/RemoteService.NotifyCharacteristic}
 
 <p>Subscribe or unsubscribe to notifications/indications from the characteristic with
 the given <code>id</code>. Notifications or indications will be enabled if <code>enable</code> is
@@ -333,7 +333,7 @@ automically confirm indications.</p>
             </td>
         </tr></table>
 
-### OnCharacteristicValueUpdated {#OnCharacteristicValueUpdated}
+### OnCharacteristicValueUpdated {#fuchsia.bluetooth.gatt/RemoteService.OnCharacteristicValueUpdated}
 
 <p>Events:
 Called when a characteristic value notification or indication is received.</p>
@@ -355,7 +355,7 @@ Called when a characteristic value notification or indication is received.</p>
             </td>
         </tr></table>
 
-### ReadByType {#ReadByType}
+### ReadByType {#fuchsia.bluetooth.gatt/RemoteService.ReadByType}
 
 <p>Reads characteristics and descriptors with the given <code>uuid</code>. If no values are
 read, <code>results</code> will be empty. If reading a value results in a permission error,
@@ -387,7 +387,7 @@ reducing latency.</p>
             </td>
         </tr></table>
 
-### ReadCharacteristic {#ReadCharacteristic}
+### ReadCharacteristic {#fuchsia.bluetooth.gatt/RemoteService.ReadCharacteristic}
 
 <p>Reads the value of the characteristic with <code>id</code> and returns it in the
 reply. If <code>status</code> indicates an error <code>value</code> will be empty.</p>
@@ -422,7 +422,7 @@ offset.</p>
             </td>
         </tr></table>
 
-### ReadDescriptor {#ReadDescriptor}
+### ReadDescriptor {#fuchsia.bluetooth.gatt/RemoteService.ReadDescriptor}
 
 <p>Reads the value of the characteristic descriptor with <code>id</code> and returns it
 in the reply. If <code>status</code> indicates an error, <code>value</code> can be ignored.</p>
@@ -457,7 +457,7 @@ offset.</p>
             </td>
         </tr></table>
 
-### ReadLongCharacteristic {#ReadLongCharacteristic}
+### ReadLongCharacteristic {#fuchsia.bluetooth.gatt/RemoteService.ReadLongCharacteristic}
 
 <p>Reads the complete value of a characteristic with the given <code>id</code>. This
 procedure should be used if the characteristic is known to have a value
@@ -506,7 +506,7 @@ d. The server does not support the long read procedure.</p>
             </td>
         </tr></table>
 
-### ReadLongDescriptor {#ReadLongDescriptor}
+### ReadLongDescriptor {#fuchsia.bluetooth.gatt/RemoteService.ReadLongDescriptor}
 
 <p>Reads the complete value of a characteristic descriptor with the given <code>id</code>.
 This procedure should be used if the descriptor is known to have a value
@@ -554,7 +554,7 @@ c. The server does not support the long read procedure.</p>
             </td>
         </tr></table>
 
-### WriteCharacteristic {#WriteCharacteristic}
+### WriteCharacteristic {#fuchsia.bluetooth.gatt/RemoteService.WriteCharacteristic}
 
 <p>Writes <code>value</code> to the characteristic with <code>id</code>. This operation may return
 an error if:
@@ -588,7 +588,7 @@ property.</p>
             </td>
         </tr></table>
 
-### WriteCharacteristicWithoutResponse {#WriteCharacteristicWithoutResponse}
+### WriteCharacteristicWithoutResponse {#fuchsia.bluetooth.gatt/RemoteService.WriteCharacteristicWithoutResponse}
 
 <p>Writes <code>value</code> to the characteristic with <code>id</code> without soliciting an
 acknowledgement from the peer. This method has no response and its delivery
@@ -611,7 +611,7 @@ cannot be confirmed.</p>
 
 
 
-### WriteDescriptor {#WriteDescriptor}
+### WriteDescriptor {#fuchsia.bluetooth.gatt/RemoteService.WriteDescriptor}
 
 <p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>. This operation
 may return an error if:
@@ -645,7 +645,7 @@ Characteristic Configuration descriptor).</p>
             </td>
         </tr></table>
 
-### WriteLongCharacteristic {#WriteLongCharacteristic}
+### WriteLongCharacteristic {#fuchsia.bluetooth.gatt/RemoteService.WriteLongCharacteristic}
 
 <p>Writes <code>value</code> to the characteristic with <code>id</code>, beginning at <code>offset</code> using
 the provided <code>write_options</code>.</p>
@@ -696,7 +696,7 @@ service received them, not necessarily the order in which it is called.</p>
             </td>
         </tr></table>
 
-### WriteLongDescriptor {#WriteLongDescriptor}
+### WriteLongDescriptor {#fuchsia.bluetooth.gatt/RemoteService.WriteLongDescriptor}
 
 <p>Writes <code>value</code> to the characteristic descriptor with <code>id</code>, beginning at
 <code>offset</code>. This procedure should be used if the value to be written is too
@@ -747,7 +747,7 @@ service received them, not necessarily the order in which it is called.</p>
 *Defined in [fuchsia.bluetooth.gatt/server.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/server.fidl#54)*
 
 
-### PublishService {#PublishService}
+### PublishService {#fuchsia.bluetooth.gatt/Server.PublishService}
 
 <p>Publishes the given service so that it is available to all remote peers.
 A LocalServiceDelegate must be provided over which to receive service requests.</p>

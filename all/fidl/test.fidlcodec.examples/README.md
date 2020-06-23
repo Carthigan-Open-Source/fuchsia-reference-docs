@@ -9,7 +9,7 @@
 *Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#9)*
 
 
-### EchoString {#EchoString}
+### EchoString {#test.fidlcodec.examples/Echo.EchoString}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#13)*
 
 
-### Array1 {#Array1}
+### Array1 {#test.fidlcodec.examples/FidlCodecTestInterface.Array1}
 
 
 #### Request
@@ -52,7 +52,7 @@
 
 
 
-### Array2 {#Array2}
+### Array2 {#test.fidlcodec.examples/FidlCodecTestInterface.Array2}
 
 
 #### Request
@@ -67,7 +67,7 @@
 
 
 
-### ArrayNullableStruct {#ArrayNullableStruct}
+### ArrayNullableStruct {#test.fidlcodec.examples/FidlCodecTestInterface.ArrayNullableStruct}
 
 
 #### Request
@@ -82,7 +82,7 @@
 
 
 
-### ArrayNullableUnion {#ArrayNullableUnion}
+### ArrayNullableUnion {#test.fidlcodec.examples/FidlCodecTestInterface.ArrayNullableUnion}
 
 
 #### Request
@@ -97,7 +97,7 @@
 
 
 
-### ArrayStruct {#ArrayStruct}
+### ArrayStruct {#test.fidlcodec.examples/FidlCodecTestInterface.ArrayStruct}
 
 
 #### Request
@@ -112,7 +112,7 @@
 
 
 
-### ArrayStruct2 {#ArrayStruct2}
+### ArrayStruct2 {#test.fidlcodec.examples/FidlCodecTestInterface.ArrayStruct2}
 
 
 #### Request
@@ -127,7 +127,7 @@
 
 
 
-### Bool {#Bool}
+### Bool {#test.fidlcodec.examples/FidlCodecTestInterface.Bool}
 
 
 #### Request
@@ -142,7 +142,7 @@
 
 
 
-### BoolStruct {#BoolStruct}
+### BoolStruct {#test.fidlcodec.examples/FidlCodecTestInterface.BoolStruct}
 
 
 #### Request
@@ -157,7 +157,7 @@
 
 
 
-### Complex {#Complex}
+### Complex {#test.fidlcodec.examples/FidlCodecTestInterface.Complex}
 
 
 #### Request
@@ -177,7 +177,7 @@
 
 
 
-### DefaultBitsMessage {#DefaultBitsMessage}
+### DefaultBitsMessage {#test.fidlcodec.examples/FidlCodecTestInterface.DefaultBitsMessage}
 
 
 #### Request
@@ -192,7 +192,7 @@
 
 
 
-### DefaultEnumMessage {#DefaultEnumMessage}
+### DefaultEnumMessage {#test.fidlcodec.examples/FidlCodecTestInterface.DefaultEnumMessage}
 
 
 #### Request
@@ -207,7 +207,7 @@
 
 
 
-### Empty {#Empty}
+### Empty {#test.fidlcodec.examples/FidlCodecTestInterface.Empty}
 
 
 #### Request
@@ -217,7 +217,7 @@
 
 
 
-### Float32 {#Float32}
+### Float32 {#test.fidlcodec.examples/FidlCodecTestInterface.Float32}
 
 
 #### Request
@@ -232,7 +232,7 @@
 
 
 
-### Float64 {#Float64}
+### Float64 {#test.fidlcodec.examples/FidlCodecTestInterface.Float64}
 
 
 #### Request
@@ -247,7 +247,7 @@
 
 
 
-### Handle {#Handle}
+### Handle {#test.fidlcodec.examples/FidlCodecTestInterface.Handle}
 
 
 #### Request
@@ -262,7 +262,7 @@
 
 
 
-### HandleStructMessage {#HandleStructMessage}
+### HandleStructMessage {#test.fidlcodec.examples/FidlCodecTestInterface.HandleStructMessage}
 
 
 #### Request
@@ -277,7 +277,7 @@
 
 
 
-### HandleTableMessage {#HandleTableMessage}
+### HandleTableMessage {#test.fidlcodec.examples/FidlCodecTestInterface.HandleTableMessage}
 
 
 #### Request
@@ -292,7 +292,7 @@
 
 
 
-### I16BitsMessage {#I16BitsMessage}
+### I16BitsMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I16BitsMessage}
 
 
 #### Request
@@ -307,7 +307,7 @@
 
 
 
-### I16EnumMessage {#I16EnumMessage}
+### I16EnumMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I16EnumMessage}
 
 
 #### Request
@@ -322,7 +322,7 @@
 
 
 
-### I32BitsMessage {#I32BitsMessage}
+### I32BitsMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I32BitsMessage}
 
 
 #### Request
@@ -337,7 +337,7 @@
 
 
 
-### I32EnumMessage {#I32EnumMessage}
+### I32EnumMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I32EnumMessage}
 
 
 #### Request
@@ -352,7 +352,7 @@
 
 
 
-### I64BitsMessage {#I64BitsMessage}
+### I64BitsMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I64BitsMessage}
 
 
 #### Request
@@ -367,7 +367,7 @@
 
 
 
-### I64EnumMessage {#I64EnumMessage}
+### I64EnumMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I64EnumMessage}
 
 
 #### Request
@@ -382,7 +382,7 @@
 
 
 
-### I8BitsMessage {#I8BitsMessage}
+### I8BitsMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I8BitsMessage}
 
 
 #### Request
@@ -397,7 +397,7 @@
 
 
 
-### I8EnumMessage {#I8EnumMessage}
+### I8EnumMessage {#test.fidlcodec.examples/FidlCodecTestInterface.I8EnumMessage}
 
 
 #### Request
@@ -412,7 +412,7 @@
 
 
 
-### Int16 {#Int16}
+### Int16 {#test.fidlcodec.examples/FidlCodecTestInterface.Int16}
 
 
 #### Request
@@ -427,7 +427,7 @@
 
 
 
-### Int32 {#Int32}
+### Int32 {#test.fidlcodec.examples/FidlCodecTestInterface.Int32}
 
 
 #### Request
@@ -442,7 +442,7 @@
 
 
 
-### Int64 {#Int64}
+### Int64 {#test.fidlcodec.examples/FidlCodecTestInterface.Int64}
 
 
 #### Request
@@ -457,7 +457,7 @@
 
 
 
-### Int8 {#Int8}
+### Int8 {#test.fidlcodec.examples/FidlCodecTestInterface.Int8}
 
 
 #### Request
@@ -472,7 +472,7 @@
 
 
 
-### NullableHandle {#NullableHandle}
+### NullableHandle {#test.fidlcodec.examples/FidlCodecTestInterface.NullableHandle}
 
 
 #### Request
@@ -487,7 +487,7 @@
 
 
 
-### NullableStruct {#NullableStruct}
+### NullableStruct {#test.fidlcodec.examples/FidlCodecTestInterface.NullableStruct}
 
 
 #### Request
@@ -502,7 +502,7 @@
 
 
 
-### NullableStructAndInt {#NullableStructAndInt}
+### NullableStructAndInt {#test.fidlcodec.examples/FidlCodecTestInterface.NullableStructAndInt}
 
 
 #### Request
@@ -522,7 +522,7 @@
 
 
 
-### NullableUnion {#NullableUnion}
+### NullableUnion {#test.fidlcodec.examples/FidlCodecTestInterface.NullableUnion}
 
 
 #### Request
@@ -542,7 +542,7 @@
 
 
 
-### NullableUnionIntFirst {#NullableUnionIntFirst}
+### NullableUnionIntFirst {#test.fidlcodec.examples/FidlCodecTestInterface.NullableUnionIntFirst}
 
 
 #### Request
@@ -562,7 +562,7 @@
 
 
 
-### NullableXUnion {#NullableXUnion}
+### NullableXUnion {#test.fidlcodec.examples/FidlCodecTestInterface.NullableXUnion}
 
 
 #### Request
@@ -582,7 +582,7 @@
 
 
 
-### NullableXUnionIntFirst {#NullableXUnionIntFirst}
+### NullableXUnionIntFirst {#test.fidlcodec.examples/FidlCodecTestInterface.NullableXUnionIntFirst}
 
 
 #### Request
@@ -602,7 +602,7 @@
 
 
 
-### Protocol {#Protocol}
+### Protocol {#test.fidlcodec.examples/FidlCodecTestInterface.Protocol}
 
 
 #### Request
@@ -617,7 +617,7 @@
 
 
 
-### RecursiveUnion {#RecursiveUnion}
+### RecursiveUnion {#test.fidlcodec.examples/FidlCodecTestInterface.RecursiveUnion}
 
 
 #### Request
@@ -632,7 +632,7 @@
 
 
 
-### ShortUnion {#ShortUnion}
+### ShortUnion {#test.fidlcodec.examples/FidlCodecTestInterface.ShortUnion}
 
 
 #### Request
@@ -652,7 +652,7 @@
 
 
 
-### ShortUnionReserved {#ShortUnionReserved}
+### ShortUnionReserved {#test.fidlcodec.examples/FidlCodecTestInterface.ShortUnionReserved}
 
 
 #### Request
@@ -672,7 +672,7 @@
 
 
 
-### ShortXUnion {#ShortXUnion}
+### ShortXUnion {#test.fidlcodec.examples/FidlCodecTestInterface.ShortXUnion}
 
 
 #### Request
@@ -692,7 +692,7 @@
 
 
 
-### SmallStructAfterByte {#SmallStructAfterByte}
+### SmallStructAfterByte {#test.fidlcodec.examples/FidlCodecTestInterface.SmallStructAfterByte}
 
 
 #### Request
@@ -717,7 +717,7 @@
 
 
 
-### String {#String}
+### String {#test.fidlcodec.examples/FidlCodecTestInterface.String}
 
 
 #### Request
@@ -732,7 +732,7 @@
 
 
 
-### StringInt {#StringInt}
+### StringInt {#test.fidlcodec.examples/FidlCodecTestInterface.StringInt}
 
 
 #### Request
@@ -752,7 +752,7 @@
 
 
 
-### Struct {#Struct}
+### Struct {#test.fidlcodec.examples/FidlCodecTestInterface.Struct}
 
 
 #### Request
@@ -767,7 +767,7 @@
 
 
 
-### Table {#Table}
+### Table {#test.fidlcodec.examples/FidlCodecTestInterface.Table}
 
 
 #### Request
@@ -787,7 +787,7 @@
 
 
 
-### TraversalMainMessage {#TraversalMainMessage}
+### TraversalMainMessage {#test.fidlcodec.examples/FidlCodecTestInterface.TraversalMainMessage}
 
 
 #### Request
@@ -807,7 +807,7 @@
 
 
 
-### TraversalOrderMessage {#TraversalOrderMessage}
+### TraversalOrderMessage {#test.fidlcodec.examples/FidlCodecTestInterface.TraversalOrderMessage}
 
 
 #### Request
@@ -822,7 +822,7 @@
 
 
 
-### TwoStringArrayInt {#TwoStringArrayInt}
+### TwoStringArrayInt {#test.fidlcodec.examples/FidlCodecTestInterface.TwoStringArrayInt}
 
 
 #### Request
@@ -842,7 +842,7 @@
 
 
 
-### TwoStringNullableStructInt {#TwoStringNullableStructInt}
+### TwoStringNullableStructInt {#test.fidlcodec.examples/FidlCodecTestInterface.TwoStringNullableStructInt}
 
 
 #### Request
@@ -862,7 +862,7 @@
 
 
 
-### TwoStringStructInt {#TwoStringStructInt}
+### TwoStringStructInt {#test.fidlcodec.examples/FidlCodecTestInterface.TwoStringStructInt}
 
 
 #### Request
@@ -882,7 +882,7 @@
 
 
 
-### TwoStringVectorInt {#TwoStringVectorInt}
+### TwoStringVectorInt {#test.fidlcodec.examples/FidlCodecTestInterface.TwoStringVectorInt}
 
 
 #### Request
@@ -902,7 +902,7 @@
 
 
 
-### TwoStringVectors {#TwoStringVectors}
+### TwoStringVectors {#test.fidlcodec.examples/FidlCodecTestInterface.TwoStringVectors}
 
 
 #### Request
@@ -922,7 +922,7 @@
 
 
 
-### U8U16UnionStruct {#U8U16UnionStruct}
+### U8U16UnionStruct {#test.fidlcodec.examples/FidlCodecTestInterface.U8U16UnionStruct}
 
 
 #### Request
@@ -937,7 +937,7 @@
 
 
 
-### Uint16 {#Uint16}
+### Uint16 {#test.fidlcodec.examples/FidlCodecTestInterface.Uint16}
 
 
 #### Request
@@ -952,7 +952,7 @@
 
 
 
-### Uint32 {#Uint32}
+### Uint32 {#test.fidlcodec.examples/FidlCodecTestInterface.Uint32}
 
 
 #### Request
@@ -967,7 +967,7 @@
 
 
 
-### Uint64 {#Uint64}
+### Uint64 {#test.fidlcodec.examples/FidlCodecTestInterface.Uint64}
 
 
 #### Request
@@ -982,7 +982,7 @@
 
 
 
-### Uint8 {#Uint8}
+### Uint8 {#test.fidlcodec.examples/FidlCodecTestInterface.Uint8}
 
 
 #### Request
@@ -997,7 +997,7 @@
 
 
 
-### Union {#Union}
+### Union {#test.fidlcodec.examples/FidlCodecTestInterface.Union}
 
 
 #### Request
@@ -1017,7 +1017,7 @@
 
 
 
-### Vector {#Vector}
+### Vector {#test.fidlcodec.examples/FidlCodecTestInterface.Vector}
 
 
 #### Request
@@ -1032,7 +1032,7 @@
 
 
 
-### VectorStruct {#VectorStruct}
+### VectorStruct {#test.fidlcodec.examples/FidlCodecTestInterface.VectorStruct}
 
 
 #### Request
@@ -1047,7 +1047,7 @@
 
 
 
-### VectorStruct2 {#VectorStruct2}
+### VectorStruct2 {#test.fidlcodec.examples/FidlCodecTestInterface.VectorStruct2}
 
 
 #### Request
@@ -1062,7 +1062,7 @@
 
 
 
-### VectorUint32 {#VectorUint32}
+### VectorUint32 {#test.fidlcodec.examples/FidlCodecTestInterface.VectorUint32}
 
 
 #### Request
@@ -1077,7 +1077,7 @@
 
 
 
-### VectorUint8 {#VectorUint8}
+### VectorUint8 {#test.fidlcodec.examples/FidlCodecTestInterface.VectorUint8}
 
 
 #### Request
@@ -1092,7 +1092,7 @@
 
 
 
-### XUnion {#XUnion}
+### XUnion {#test.fidlcodec.examples/FidlCodecTestInterface.XUnion}
 
 
 #### Request
@@ -1116,7 +1116,7 @@
 *Defined in [test.fidlcodec.examples/xunionmigration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/xunionmigration.fidl#7)*
 
 
-### SendAfterMigration {#SendAfterMigration}
+### SendAfterMigration {#test.fidlcodec.examples/FidlCodecXUnion.SendAfterMigration}
 
 
 #### Request
@@ -1140,7 +1140,7 @@
 *Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#275)*
 
 
-### Method {#Method}
+### Method {#test.fidlcodec.examples/ParamProtocol.Method}
 
 
 #### Request

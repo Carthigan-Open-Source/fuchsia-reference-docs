@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/test.test.fidl#39)*
 
 
-### Draw {#Draw}
+### Draw {#fidl.examples.test/Drawing.Draw}
 
 
 #### Request
@@ -29,7 +29,7 @@
 
 
 
-### DrawLots {#DrawLots}
+### DrawLots {#fidl.examples.test/Drawing.DrawLots}
 
 
 #### Request
@@ -44,7 +44,7 @@
 
 
 
-### DrawSucceeded {#DrawSucceeded}
+### DrawSucceeded {#fidl.examples.test/Drawing.DrawSucceeded}
 
 
 

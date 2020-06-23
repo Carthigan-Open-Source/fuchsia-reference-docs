@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#59)*
 
 
-### GetBatteryInfo {#GetBatteryInfo}
+### GetBatteryInfo {#fuchsia.hardware.power/Source.GetBatteryInfo}
 
 <p>Get battery info. Only supported if type == PowerType::BATTERY.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### GetPowerInfo {#GetPowerInfo}
+### GetPowerInfo {#fuchsia.hardware.power/Source.GetPowerInfo}
 
 <p>Get device info.</p>
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### GetStateChangeEvent {#GetStateChangeEvent}
+### GetStateChangeEvent {#fuchsia.hardware.power/Source.GetStateChangeEvent}
 
 <p>Get an event to receive state change notifications on. ZX_USER_SIGNAL_0 is
 asserted when power_info_t.state is changed. It is deasserted when the

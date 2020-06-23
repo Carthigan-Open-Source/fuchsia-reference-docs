@@ -9,7 +9,7 @@
 *Defined in [fuchsia.virtualization.vmm/vmm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.virtualization.vmm/vmm.fidl#10)*
 
 
-### GetLaunchInfo {#GetLaunchInfo}
+### GetLaunchInfo {#fuchsia.virtualization.vmm/LaunchInfoProvider.GetLaunchInfo}
 
 
 #### Request

@@ -11,7 +11,7 @@
 <p>Implemented by a backend component hosting one or more facades. Used to acquire the list of
 facades hosted by a <code>FacadeProvider</code> instance.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.testing.sl4f/FacadeIterator.GetNext}
 
 
 #### Request
@@ -38,7 +38,7 @@ a signel <code>FacadeProvider</code> instance.
 NOTE: The current implementation uses ComponentsV1 and only supports a single <code>FacadeProvider</code>
 instance. This is intended to change and may result in changes to the protocol.</p>
 
-### Execute {#Execute}
+### Execute {#fuchsia.testing.sl4f/FacadeProvider.Execute}
 
 <p>Executes ‘command’ on ‘facade’. Returns an optional result JSON blob and error string.</p>
 
@@ -78,7 +78,7 @@ instance. This is intended to change and may result in changes to the protocol.<
             </td>
         </tr></table>
 
-### GetFacades {#GetFacades}
+### GetFacades {#fuchsia.testing.sl4f/FacadeProvider.GetFacades}
 
 <p>Connect to a <code>FacadeIterator</code> to obtain the list of facades hosted by this <code>FacadeProvider</code>.</p>
 

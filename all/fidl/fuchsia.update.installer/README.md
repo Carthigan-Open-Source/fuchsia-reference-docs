@@ -10,7 +10,7 @@
 
 <p>Monitors update attempts as they start.</p>
 
-### OnStart {#OnStart}
+### OnStart {#fuchsia.update.installer/AttemptsMonitor.OnStart}
 
 <p>Emitted when a new update attempt has started.</p>
 <ul>
@@ -42,7 +42,7 @@
 <p>This protocol is intended to be consumed by a component capable of
 discovering when to update and what version of the system to install.</p>
 
-### GetLastUpdateResult {#GetLastUpdateResult}
+### GetLastUpdateResult {#fuchsia.update.installer/Installer.GetLastUpdateResult}
 
 <p>Get the status of the last update attempt. If this device hasn't
 attempted an update since the last factory reset, every field in the
@@ -67,7 +67,7 @@ result will be absent.</p>
             </td>
         </tr></table>
 
-### GetUpdateResult {#GetUpdateResult}
+### GetUpdateResult {#fuchsia.update.installer/Installer.GetUpdateResult}
 
 <p>Get the status of the given update attempt, if it exists. If this device
 hasn't attempted an update with the given <code>attempt_id</code> or forgotten about
@@ -100,7 +100,7 @@ that attempt, every field in the result will be absent.</p>
             </td>
         </tr></table>
 
-### MonitorAllUpdates {#MonitorAllUpdates}
+### MonitorAllUpdates {#fuchsia.update.installer/Installer.MonitorAllUpdates}
 
 <p>Monitor all update attempts as they start, as well as an in-progress
 attempt, if there is one.</p>
@@ -128,7 +128,7 @@ given <a class='link' href='#Monitor'>Monitor</a>.</li>
 
 
 
-### MonitorUpdate {#MonitorUpdate}
+### MonitorUpdate {#fuchsia.update.installer/Installer.MonitorUpdate}
 
 <p>Attempt to monitor a specific update attempt, if it exists. This API
 will not start an update if one is not already running.</p>
@@ -176,7 +176,7 @@ by the server.</li>
             </td>
         </tr></table>
 
-### StartUpdate {#StartUpdate}
+### StartUpdate {#fuchsia.update.installer/Installer.StartUpdate}
 
 <p>Start an update if one is not running, or attach to a pending update
 attempt. Attach the provided monitor to the update attempt.</p>
@@ -241,7 +241,7 @@ the protocol that the client must consume. Clients that attach to an attempt
 will be sent any events they may have missed (by attaching to an update
 attempt after it has started, for example).</p>
 
-### GetNextProgress {#GetNextProgress}
+### GetNextProgress {#fuchsia.update.installer/Monitor.GetNextProgress}
 
 <p>Retrieve the latest progress of this update attempt, blocking until
 newer progress is available if this client has already seen the
@@ -267,7 +267,7 @@ failed), this API immediately returns the final progress.</p>
             </td>
         </tr></table>
 
-### OnStateEnter {#OnStateEnter}
+### OnStateEnter {#fuchsia.update.installer/Monitor.OnStateEnter}
 
 <p>Emitted when transitioning from one state to another.</p>
 <ul>

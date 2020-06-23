@@ -9,7 +9,7 @@
 *Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#39)*
 
 
-### GetAnnotations {#GetAnnotations}
+### GetAnnotations {#fuchsia.session/ElementController.GetAnnotations}
 
 <p>Returns the current <code>Annotations</code> for the controlled element.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### SetAnnotations {#SetAnnotations}
+### SetAnnotations {#fuchsia.session/ElementController.SetAnnotations}
 
 <p>The server is expected to adhere to the following conventions:</p>
 <ul>
@@ -71,7 +71,7 @@ the network for instructions to display an element to the user. When such
 a network command is received, the element proposer proposes to add an
 element to the session via the <code>ElementManager</code> protocol.</p>
 
-### ProposeElement {#ProposeElement}
+### ProposeElement {#fuchsia.session/ElementManager.ProposeElement}
 
 <p>Proposes to add an Element to the session.</p>
 <p>If <code>ProposeElement()</code> returns without error, the caller can assume
@@ -123,7 +123,7 @@ Flutter.</p>
 presentation of element views to a different child component that implements
 <code>GraphicalPresenter</code>.</p>
 
-### PresentView {#PresentView}
+### PresentView {#fuchsia.session/GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
 <p><code>view_controller_request</code> allows clients to control aspects of the presented view.
@@ -156,7 +156,7 @@ client.</p>
 
 <p>A protocol used to launch sessions.</p>
 
-### LaunchSession {#LaunchSession}
+### LaunchSession {#fuchsia.session/Launcher.LaunchSession}
 
 <p>Launches the session detailed in <code>configuration</code>.</p>
 <p>If a session is currently running, the component associated with the running session will
@@ -183,7 +183,7 @@ be destroyed.</p>
             </td>
         </tr></table>
 
-### RestartSession {#RestartSession}
+### RestartSession {#fuchsia.session/Launcher.RestartSession}
 
 <p>Restarts the current session.</p>
 <p>An error is returned if there is no current session or the session failed to restart.</p>
@@ -217,7 +217,7 @@ they present.</p>
 <li>view was dismissed: <code>ZX_OK</code></li>
 </ul>
 
-### Annotate {#Annotate}
+### Annotate {#fuchsia.session/ViewController.Annotate}
 
 <p>Annotates the view with <code>annotations</code>.
 The presenter must observe incoming annotation requests and update
@@ -248,7 +248,7 @@ been updated and incorporated into the presentation.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Dismiss {#Dismiss}
+### Dismiss {#fuchsia.session/ViewController.Dismiss}
 
 <p>Instructs the presenter to dismiss the associated view.</p>
 <p>This call results in the <code>ViewController</code> being closed with a
@@ -263,7 +263,7 @@ instance serving the view can be terminated.</p>
 
 
 
-### OnPresented {#OnPresented}
+### OnPresented {#fuchsia.session/ViewController.OnPresented}
 
 <p>Informs the view controller that the view was presented successfully.</p>
 

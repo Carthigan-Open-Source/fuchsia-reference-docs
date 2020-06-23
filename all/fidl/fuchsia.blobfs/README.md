@@ -9,7 +9,7 @@
 *Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#16)*
 
 
-### GetAllocatedRegions {#GetAllocatedRegions}
+### GetAllocatedRegions {#fuchsia.blobfs/Blobfs.GetAllocatedRegions}
 
 <p>Retrieve information about allocated regions on the filesystem.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### SetCorruptBlobHandler {#SetCorruptBlobHandler}
+### SetCorruptBlobHandler {#fuchsia.blobfs/Blobfs.SetCorruptBlobHandler}
 
 <p>Assign the handler for blob corruption callbacks. Only one handler will receive callbacks at
 any given time.</p>
@@ -69,7 +69,7 @@ any given time.</p>
 *Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#40)*
 
 
-### CorruptBlob {#CorruptBlob}
+### CorruptBlob {#fuchsia.blobfs/CorruptBlobHandler.CorruptBlob}
 
 <p>A corruption handler may determine that a blob is sufficiently critical that returning errors
 to clients may lead to undesirable system configuration or behavior. In this case the handler

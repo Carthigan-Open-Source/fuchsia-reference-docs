@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.example9/example-9.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-9.test.fidl#19)*
 
 
-### Echo32 {#Echo32}
+### Echo32 {#fidl.examples.example9/Echo.Echo32}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### Echo64 {#Echo64}
+### Echo64 {#fidl.examples.example9/Echo.Echo64}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### EchoChannel {#EchoChannel}
+### EchoChannel {#fidl.examples.example9/Echo.EchoChannel}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### EchoEnum {#EchoEnum}
+### EchoEnum {#fidl.examples.example9/Echo.EchoEnum}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### EchoHandle {#EchoHandle}
+### EchoHandle {#fidl.examples.example9/Echo.EchoHandle}
 
 
 #### Request
@@ -129,7 +129,7 @@
             </td>
         </tr></table>
 
-### EchoStruct {#EchoStruct}
+### EchoStruct {#fidl.examples.example9/Echo.EchoStruct}
 
 
 #### Request

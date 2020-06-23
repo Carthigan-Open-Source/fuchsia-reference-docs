@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.libraryb/view.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/library-b/view.test.fidl#9)*
 
 
-### MoveTo {#MoveTo}
+### MoveTo {#fidl.examples.libraryb/View.MoveTo}
 
 
 #### Request

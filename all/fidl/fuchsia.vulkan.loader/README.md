@@ -10,7 +10,7 @@
 
 <p>Service to provide Vulkan libraries to the loader.</p>
 
-### Get {#Get}
+### Get {#fuchsia.vulkan.loader/Loader.Get}
 
 <p>Requests a client driver library with the given name from the Vulkan loader
 service. Returns a VMO suitable for loading as a dynamic library on

@@ -10,7 +10,7 @@
 
 <p>Interface used to register for memory notifications.</p>
 
-### Watch {#Watch}
+### Watch {#fuchsia.memory/Monitor.Watch}
 
 
 #### Request
@@ -30,7 +30,7 @@
 
 <p>A watcher for memory changes</p>
 
-### OnChange {#OnChange}
+### OnChange {#fuchsia.memory/Watcher.OnChange}
 
 
 #### Request

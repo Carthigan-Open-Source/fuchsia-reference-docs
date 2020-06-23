@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.hcitest/usb-hci.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.hcitest/usb-hci.test.fidl#17)*
 
 
-### Run {#Run}
+### Run {#fuchsia.hardware.usb.hcitest/Device.Run}
 
 <p>Runs the tests</p>
 

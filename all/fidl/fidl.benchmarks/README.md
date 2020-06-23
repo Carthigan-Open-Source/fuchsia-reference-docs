@@ -9,7 +9,7 @@
 *Defined in [fidl.benchmarks/benchmarks.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/roundtrip/fidl/benchmarks.test.fidl#8)*
 
 
-### EchoBytes {#EchoBytes}
+### EchoBytes {#fidl.benchmarks/BindingsUnderTest.EchoBytes}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### EchoHandles {#EchoHandles}
+### EchoHandles {#fidl.benchmarks/BindingsUnderTest.EchoHandles}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### EchoString {#EchoString}
+### EchoString {#fidl.benchmarks/BindingsUnderTest.EchoString}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### EchoStrings {#EchoStrings}
+### EchoStrings {#fidl.benchmarks/BindingsUnderTest.EchoStrings}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>Interface presented by a listener to accept or reject connections</p>
 
-### Accept {#Accept}
+### Accept {#fuchsia.vsock/Acceptor.Accept}
 
 <p>The response is either a <code>ConnectionTransport</code> to indicate that the connection
 is accepted, or none to indicate that it should be rejected.</p>
@@ -41,7 +41,7 @@ is accepted, or none to indicate that it should be rejected.</p>
 
 <p>Interface for manipulating the state of an active connection.</p>
 
-### SendVmo {#SendVmo}
+### SendVmo {#fuchsia.vsock/Connection.SendVmo}
 
 <p>Send a VMO. The reply indicates that the VMO send has finished and that
 data may be queued on the socket again without causing races.</p>
@@ -77,7 +77,7 @@ data may be queued on the socket again without causing races.</p>
             </td>
         </tr></table>
 
-### Shutdown {#Shutdown}
+### Shutdown {#fuchsia.vsock/Connection.Shutdown}
 
 <p>Trigger asynchronous shutdown. The underlying channel will be closed
 once shutdown is complete. Shutdown has an implicit barrier as any already
@@ -97,7 +97,7 @@ queued sends will complete, but any additional sends will generate errors</p>
 provides the ability for listeners to be multiplexed by port and manages dynamic
 port allocation for outbound connections.</p>
 
-### Connect {#Connect}
+### Connect {#fuchsia.vsock/Connector.Connect}
 
 <p>Attempt to establish a connection to the specified remote cid/port pair.
 No local port is specified as an ephemeral one will automatically be allocated.</p>
@@ -138,7 +138,7 @@ No local port is specified as an ephemeral one will automatically be allocated.<
             </td>
         </tr></table>
 
-### Listen {#Listen}
+### Listen {#fuchsia.vsock/Connector.Listen}
 
 <p>Registers a listener for a local port. There can only be one listener for
 a single port at a time.</p>

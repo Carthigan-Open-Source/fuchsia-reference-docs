@@ -9,7 +9,7 @@
 *Defined in [fuchsia.testing.appmgr/test_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/fuchsia.testing.appmgr/test_service.fidl#9)*
 
 
-### GetMessage {#GetMessage}
+### GetMessage {#fuchsia.testing.appmgr/TestService.GetMessage}
 
 
 #### Request
@@ -32,7 +32,7 @@
 *Defined in [fuchsia.testing.appmgr/test_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/fidl/fuchsia.testing.appmgr/test_service.fidl#16)*
 
 
-### GetMessage {#GetMessage}
+### GetMessage {#fuchsia.testing.appmgr/TestService2.GetMessage}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/main_process_critical/policy.test.fidl#8)*
 
 
-### Exit {#Exit}
+### Exit {#test.policy/ExitController.Exit}
 
 
 #### Request
@@ -28,7 +28,7 @@
 *Defined in [test.policy/policy.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/component_manager/tests/security_policy/ambient_mark_vmo_exec/policy.test.fidl#10)*
 
 
-### AmbientReplaceAsExecutable {#AmbientReplaceAsExecutable}
+### AmbientReplaceAsExecutable {#test.policy/ProtectedOperations.AmbientReplaceAsExecutable}
 
 
 #### Request

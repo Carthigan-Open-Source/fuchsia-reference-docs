@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#49)*
 
 
-### ClearFunctions {#ClearFunctions}
+### ClearFunctions {#fuchsia.hardware.usb.peripheral/Device.ClearFunctions}
 
 <p>Tells the device to remove the child devices for the configuration's interfaces
 and reset the list of functions to empty.
@@ -26,7 +26,7 @@ The caller should wait for the <code>FunctionsCleared</code> event.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetConfiguration {#SetConfiguration}
+### SetConfiguration {#fuchsia.hardware.usb.peripheral/Device.SetConfiguration}
 
 <p>Sets the device's descriptors, adds the functions and creates the child devices for the
 configuration's interfaces.
@@ -58,7 +58,7 @@ At least one function descriptor must be provided.</p>
             </td>
         </tr></table>
 
-### SetStateChangeListener {#SetStateChangeListener}
+### SetStateChangeListener {#fuchsia.hardware.usb.peripheral/Device.SetStateChangeListener}
 
 <p>Adds a state change listener that is invoked when a state change completes.</p>
 
@@ -82,7 +82,7 @@ of the completion of various server-side events.
 This callback interface can be registered using the SetStateChangeListener
 method on the Device protocol.</p>
 
-### FunctionRegistered {#FunctionRegistered}
+### FunctionRegistered {#fuchsia.hardware.usb.peripheral/Events.FunctionRegistered}
 
 <p>Invoked when a function registers</p>
 
@@ -97,7 +97,7 @@ method on the Device protocol.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### FunctionsCleared {#FunctionsCleared}
+### FunctionsCleared {#fuchsia.hardware.usb.peripheral/Events.FunctionsCleared}
 
 <p>Invoked when all functions have been cleared.</p>
 

@@ -9,7 +9,7 @@
 *Defined in [fidl.test.after/after.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/after.fidl#16)*
 
 
-### ExistingMethod {#ExistingMethod}
+### ExistingMethod {#fidl.test.after/AddEvent.ExistingMethod}
 
 
 #### Request
@@ -19,7 +19,7 @@
 
 
 
-### NewEvent {#NewEvent}
+### NewEvent {#fidl.test.after/AddEvent.NewEvent}
 
 
 
@@ -33,7 +33,7 @@
 *Defined in [fidl.test.after/after.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/after.fidl#7)*
 
 
-### ExistingMethod {#ExistingMethod}
+### ExistingMethod {#fidl.test.after/AddMethod.ExistingMethod}
 
 
 #### Request
@@ -43,7 +43,7 @@
 
 
 
-### NewMethod {#NewMethod}
+### NewMethod {#fidl.test.after/AddMethod.NewMethod}
 
 
 #### Request
@@ -57,7 +57,7 @@
 *Defined in [fidl.test.after/after.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/after.fidl#21)*
 
 
-### ExistingMethod {#ExistingMethod}
+### ExistingMethod {#fidl.test.after/RemoveEvent.ExistingMethod}
 
 
 #### Request
@@ -71,7 +71,7 @@
 *Defined in [fidl.test.after/after.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-changes/fidl/after.fidl#12)*
 
 
-### ExistingMethod {#ExistingMethod}
+### ExistingMethod {#fidl.test.after/RemoveMethod.ExistingMethod}
 
 
 #### Request

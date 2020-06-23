@@ -14,7 +14,7 @@ the <code>Detach</code> method has been called.</p>
 <p>If the component exits, this interface will be closed.</p>
 <p>Typically obtained via <code>Launcher.CreateComponent</code>.</p>
 
-### Detach {#Detach}
+### Detach {#fuchsia.sys/ComponentController.Detach}
 
 <p>Decouples the lifetime of the component from this controller.</p>
 <p>After calling <code>Detach</code>, the component will not be implicitly killed when
@@ -27,7 +27,7 @@ this interface is closed.</p>
 
 
 
-### Kill {#Kill}
+### Kill {#fuchsia.sys/ComponentController.Kill}
 
 <p>Terminates the component.</p>
 <p>This ComponentController connection is closed when the component has
@@ -40,7 +40,7 @@ terminated.</p>
 
 
 
-### OnDirectoryReady {#OnDirectoryReady}
+### OnDirectoryReady {#fuchsia.sys/ComponentController.OnDirectoryReady}
 
 <p>Event that is triggered when the component's output directory is mounted.</p>
 <p>This event will not be triggered for every component, only those that
@@ -53,7 +53,7 @@ serve a directory over their <code>PA_DIRECTORY_REQUEST</code> handle.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnTerminated {#OnTerminated}
+### OnTerminated {#fuchsia.sys/ComponentController.OnTerminated}
 
 <p>Event that is triggered when the component is terminated.</p>
 <p>This event provides the return code of the process and reason for
@@ -85,7 +85,7 @@ return code is guaranteed not to be 0.</p>
 <p>Applications run inside environments, which provide ambient services and
 support for their lifecycle.</p>
 
-### CreateNestedEnvironment {#CreateNestedEnvironment}
+### CreateNestedEnvironment {#fuchsia.sys/Environment.CreateNestedEnvironment}
 
 <p>Creates a new environment nested inside this environment.</p>
 <p>When applications are created inside the nested environment using the
@@ -140,7 +140,7 @@ details.</p>
 
 
 
-### GetDirectory {#GetDirectory}
+### GetDirectory {#fuchsia.sys/Environment.GetDirectory}
 
 <p>Gets a superset of services provided by this environment's
 <code>host_directory</code>.</p>
@@ -157,7 +157,7 @@ details.</p>
 
 
 
-### GetLauncher {#GetLauncher}
+### GetLauncher {#fuchsia.sys/Environment.GetLauncher}
 
 <p>Gets the Launcher associated with this environment.</p>
 <p>Applications created using this application launcher will be given the
@@ -175,7 +175,7 @@ environment services provided by this environment's <code>host_directory</code>.
 
 
 
-### GetServices {#GetServices}
+### GetServices {#fuchsia.sys/Environment.GetServices}
 
 <p>Gets a superset of services provided by this environment's
 <code>host_directory</code>.</p>
@@ -201,7 +201,7 @@ the <code>Detach</code> method has been called.</p>
 <p>If the environment is destroyed, this interface will be closed.</p>
 <p>Typically obtained via <code>Environment.CreateNestedEnvironment</code>.</p>
 
-### Detach {#Detach}
+### Detach {#fuchsia.sys/EnvironmentController.Detach}
 
 <p>Decouples the lifetime of the environment from this controller.</p>
 <p>After calling <code>Detach</code>, the environment will not be implicitly killed when
@@ -214,7 +214,7 @@ this interface is closed.</p>
 
 
 
-### Kill {#Kill}
+### Kill {#fuchsia.sys/EnvironmentController.Kill}
 
 <p>Terminates the environment.</p>
 <p>When an <code>Environment</code> is terminated, all applications launched
@@ -232,7 +232,7 @@ killed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnCreated {#OnCreated}
+### OnCreated {#fuchsia.sys/EnvironmentController.OnCreated}
 
 <p>Event that is triggered when the environment is created.</p>
 
@@ -250,7 +250,7 @@ killed.</p>
 created in the context of an already-identified realm, so there is no need
 to explicitly identify the realm below.</p>
 
-### GetJob {#GetJob}
+### GetJob {#fuchsia.sys/JobProvider.GetJob}
 
 <p>Gets the root job associated with the realm.</p>
 
@@ -276,7 +276,7 @@ to explicitly identify the realm below.</p>
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
 
-### CreateComponent {#CreateComponent}
+### CreateComponent {#fuchsia.sys/Launcher.CreateComponent}
 
 <p>Creates a new instance of the component described by <code>launch_info</code>.</p>
 <p>The component instance is created in the <code>Environment</code>
@@ -309,7 +309,7 @@ requested, the component instance is killed when the interface is closed.</p>
 
 <p>An interface for loading from packages.</p>
 
-### LoadUrl {#LoadUrl}
+### LoadUrl {#fuchsia.sys/Loader.LoadUrl}
 
 <p>Load a package by url.  The returned <code>package</code>'s <code>data</code> VMO handle will
 not have <code>ZX_RIGHT_EXECUTE</code>, but the <code>directory</code> field, if present, will
@@ -344,7 +344,7 @@ have both the <code>READABLE</code> and <code>EXECUTABLE</code> rights.</p>
 particular classes of programs. For example, the Dart virtual machine
 exposes this interface to run Dart programs.</p>
 
-### StartComponent {#StartComponent}
+### StartComponent {#fuchsia.sys/Runner.StartComponent}
 
 <p>Execute the given component.</p>
 <p>Upon startup, the component is to be given the information in
@@ -386,7 +386,7 @@ identify the client or host in the methods below.</p>
 <p>This interface is deprecated.  Services should be published as directory
 entries instead, just like files.</p>
 
-### ConnectToService {#ConnectToService}
+### ConnectToService {#fuchsia.sys/ServiceProvider.ConnectToService}
 
 <p>Asks the host to provide the service identified by <code>service_name</code> through
 the <code>channel</code> endpoint supplied by the caller. If the host is not willing

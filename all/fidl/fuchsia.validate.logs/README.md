@@ -9,7 +9,7 @@
 *Defined in [fuchsia.validate.logs/validate_logs.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/log-validator/fidl/validate_logs.test.fidl#15)*
 
 
-### Log {#Log}
+### Log {#fuchsia.validate.logs/Validate.Log}
 
 <p>Log takes a record and converts it into a buffer.
 Returns an error if record contains unsupported type</p>

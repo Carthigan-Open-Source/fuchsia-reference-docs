@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.sdio/sdio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.sdio/sdio.fidl#68)*
 
 
-### DisableFn {#DisableFn}
+### DisableFn {#fuchsia.hardware.sdio/Device.DisableFn}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### DisableFnIntr {#DisableFnIntr}
+### DisableFnIntr {#fuchsia.hardware.sdio/Device.DisableFnIntr}
 
 
 #### Request
@@ -47,7 +47,7 @@
             </td>
         </tr></table>
 
-### DoRwByte {#DoRwByte}
+### DoRwByte {#fuchsia.hardware.sdio/Device.DoRwByte}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### DoRwTxn {#DoRwTxn}
+### DoRwTxn {#fuchsia.hardware.sdio/Device.DoRwTxn}
 
 
 #### Request
@@ -105,7 +105,7 @@
             </td>
         </tr></table>
 
-### DoVendorControlRwByte {#DoVendorControlRwByte}
+### DoVendorControlRwByte {#fuchsia.hardware.sdio/Device.DoVendorControlRwByte}
 
 <p>Reads or writes to a vendor CCCR register. addr must be in [0xF0, 0xFF].</p>
 
@@ -140,7 +140,7 @@
             </td>
         </tr></table>
 
-### EnableFn {#EnableFn}
+### EnableFn {#fuchsia.hardware.sdio/Device.EnableFn}
 
 
 #### Request
@@ -159,7 +159,7 @@
             </td>
         </tr></table>
 
-### EnableFnIntr {#EnableFnIntr}
+### EnableFnIntr {#fuchsia.hardware.sdio/Device.EnableFnIntr}
 
 
 #### Request
@@ -178,7 +178,7 @@
             </td>
         </tr></table>
 
-### GetBlockSize {#GetBlockSize}
+### GetBlockSize {#fuchsia.hardware.sdio/Device.GetBlockSize}
 
 
 #### Request
@@ -197,7 +197,7 @@
             </td>
         </tr></table>
 
-### GetDevHwInfo {#GetDevHwInfo}
+### GetDevHwInfo {#fuchsia.hardware.sdio/Device.GetDevHwInfo}
 
 
 #### Request
@@ -216,7 +216,7 @@
             </td>
         </tr></table>
 
-### GetInBandIntr {#GetInBandIntr}
+### GetInBandIntr {#fuchsia.hardware.sdio/Device.GetInBandIntr}
 
 
 #### Request
@@ -235,7 +235,7 @@
             </td>
         </tr></table>
 
-### IntrPending {#IntrPending}
+### IntrPending {#fuchsia.hardware.sdio/Device.IntrPending}
 
 <p>Returns true if an interrupt is pending for function fn_idx, false otherwise.</p>
 
@@ -255,7 +255,7 @@
             </td>
         </tr></table>
 
-### IoAbort {#IoAbort}
+### IoAbort {#fuchsia.hardware.sdio/Device.IoAbort}
 
 <p>The following functions access the card common control registers (CCCR) on function 0.
 Aborts an I/O operation occurring on the specified function.</p>
@@ -276,7 +276,7 @@ Aborts an I/O operation occurring on the specified function.</p>
             </td>
         </tr></table>
 
-### UpdateBlockSize {#UpdateBlockSize}
+### UpdateBlockSize {#fuchsia.hardware.sdio/Device.UpdateBlockSize}
 
 
 #### Request

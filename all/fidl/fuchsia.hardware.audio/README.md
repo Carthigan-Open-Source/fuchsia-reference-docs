@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.audio/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/audio.fidl#9)*
 
 
-### GetChannel {#GetChannel}
+### GetChannel {#fuchsia.hardware.audio/Device.GetChannel}
 
 <p>This method obtains a channel in order to serve FIDL over it outside the devhost's control.</p>
 
@@ -33,7 +33,7 @@
 *Defined in [fuchsia.hardware.audio/ring_buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/ring_buffer.fidl#72)*
 
 
-### GetProperties {#GetProperties}
+### GetProperties {#fuchsia.hardware.audio/RingBuffer.GetProperties}
 
 <p>Accessor for top level static properties.</p>
 
@@ -53,7 +53,7 @@
             </td>
         </tr></table>
 
-### GetVmo {#GetVmo}
+### GetVmo {#fuchsia.hardware.audio/RingBuffer.GetVmo}
 
 <p>Requests a shared buffer to be used for moving bulk audio data. Requests the buffer size to
 fit at least <code>min_frames</code>, and returns the actual <code>num_frames</code> allocated in
@@ -89,7 +89,7 @@ for clock recovery.</p>
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.hardware.audio/RingBuffer.Start}
 
 <p>Start the ring buffer.</p>
 
@@ -109,7 +109,7 @@ for clock recovery.</p>
             </td>
         </tr></table>
 
-### Stop {#Stop}
+### Stop {#fuchsia.hardware.audio/RingBuffer.Stop}
 
 <p>Stop the ring buffer. Once this call's response is received, no further position
 notifications will be sent until Start() is called again. TODO(39494): Add timestamp
@@ -126,7 +126,7 @@ parameter.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchClockRecoveryPositionInfo {#WatchClockRecoveryPositionInfo}
+### WatchClockRecoveryPositionInfo {#fuchsia.hardware.audio/RingBuffer.WatchClockRecoveryPositionInfo}
 
 <p>Gets the ring buffer current position via a hanging get. The driver must immediately
 respond to a client's first <code>WatchClockRecoveryPositionInfo</code> call, but will not respond to
@@ -156,7 +156,7 @@ Must be delivered with timestamps that are monotonically increasing.</p>
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#177)*
 
 
-### CreateRingBuffer {#CreateRingBuffer}
+### CreateRingBuffer {#fuchsia.hardware.audio/StreamConfig.CreateRingBuffer}
 
 <p><code>CreateRingBuffer</code> is sent by clients to select a stream format based on information that
 the driver provides in <code>GetSupportedFormats</code> what is supported by the client, and any other
@@ -182,7 +182,7 @@ operations in the process.</p>
 
 
 
-### GetProperties {#GetProperties}
+### GetProperties {#fuchsia.hardware.audio/StreamConfig.GetProperties}
 
 <p>Retrieves top level static properties.</p>
 
@@ -202,7 +202,7 @@ operations in the process.</p>
             </td>
         </tr></table>
 
-### GetSupportedFormats {#GetSupportedFormats}
+### GetSupportedFormats {#fuchsia.hardware.audio/StreamConfig.GetSupportedFormats}
 
 <p>Gets formats supported by a given driver. When not all combinations supported by the
 driver can be described with one <code>SupportedFormats</code>, the driver returns more than one
@@ -230,7 +230,7 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
             </td>
         </tr></table>
 
-### SetGain {#SetGain}
+### SetGain {#fuchsia.hardware.audio/StreamConfig.SetGain}
 
 <p>Client update of the gain state.</p>
 
@@ -246,7 +246,7 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 
 
 
-### WatchGainState {#WatchGainState}
+### WatchGainState {#fuchsia.hardware.audio/StreamConfig.WatchGainState}
 
 <p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
 sent by the client. The driver will not respond to subsequent client <code>WatchGainState</code> calls
@@ -268,7 +268,7 @@ until the gain state changes from what was most recently reported.</p>
             </td>
         </tr></table>
 
-### WatchPlugState {#WatchPlugState}
+### WatchPlugState {#fuchsia.hardware.audio/StreamConfig.WatchPlugState}
 
 <p>Get the plug detect state via a hanging get. The driver will reply to the first
 <code>WatchPlugState</code> sent by the client. The driver will not respond to subsequent client

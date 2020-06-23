@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.example5/example-5.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-5.test.fidl#34)*
 
 
-### four_function {#four_function}
+### four_function {#fidl.examples.example5/Thing.four_function}
 
 
 #### Request
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### one_function {#one_function}
+### one_function {#fidl.examples.example5/Thing.one_function}
 
 
 #### Request
@@ -62,7 +62,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### three_function {#three_function}
+### three_function {#fidl.examples.example5/Thing.three_function}
 
 
 #### Request
@@ -82,7 +82,7 @@
 
 
 
-### two_function {#two_function}
+### two_function {#fidl.examples.example5/Thing.two_function}
 
 
 #### Request

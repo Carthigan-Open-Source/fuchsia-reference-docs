@@ -10,7 +10,7 @@
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
-### StreamDiagnostics {#StreamDiagnostics}
+### StreamDiagnostics {#fuchsia.diagnostics/ArchiveAccessor.StreamDiagnostics}
 
 <p>Creates an iterator over diagnostics data on the system.</p>
 <ul>
@@ -64,7 +64,7 @@ specifies how to configure the stream.</p>
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.diagnostics/BatchIterator.GetNext}
 
 <p>Returns a vector of [fuchsia.diagnostics/FormattedContent] structs
 with a format dictated by the format_settings argument provided to the Reader protocol

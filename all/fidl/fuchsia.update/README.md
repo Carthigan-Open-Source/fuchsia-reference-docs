@@ -13,7 +13,7 @@ update, or follow the status of ongoing updates.</p>
 <p>The Manager provides a mechanism for checking for updates via the
 [fuchsia.update2/Manager.CheckNow] message.</p>
 
-### CheckNow {#CheckNow}
+### CheckNow {#fuchsia.update/Manager.CheckNow}
 
 <p>Immediately check for an update, and optionally track the state and
 progress of that update check.</p>
@@ -71,7 +71,7 @@ The Monitor, if provided, will not receive any notifications.</li>
 individual update check should implement.  This will not receive the events
 for more than one update check attempt.</p>
 
-### OnState {#OnState}
+### OnState {#fuchsia.update/Monitor.OnState}
 
 <p>This method is used to receive the current state as it changes.  This
 receive all state changes, skipping none.  However, message delivery is

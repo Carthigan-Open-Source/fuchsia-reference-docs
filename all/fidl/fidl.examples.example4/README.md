@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.example4/example-4.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-4.test.fidl#15)*
 
 
-### func {#func}
+### func {#fidl.examples.example4/Protocol.func}
 
 
 #### Request

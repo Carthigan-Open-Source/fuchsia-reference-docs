@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.events/events.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/events.test.fidl#7)*
 
 
-### Bird {#Bird}
+### Bird {#fidl.examples.events/AnimalPlanet.Bird}
 
 
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### Cat {#Cat}
+### Cat {#fidl.examples.events/AnimalPlanet.Cat}
 
 
 #### Request
@@ -53,7 +53,7 @@
             </td>
         </tr></table>
 
-### Dog {#Dog}
+### Dog {#fidl.examples.events/AnimalPlanet.Dog}
 
 
 #### Request

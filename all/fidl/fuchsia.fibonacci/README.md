@@ -9,7 +9,7 @@
 *Defined in [fuchsia.fibonacci/fibonacci_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/public/dart/fuchsia_modular/examples/fidl/fibonacci_service.fidl#8)*
 
 
-### CalcFibonacci {#CalcFibonacci}
+### CalcFibonacci {#fuchsia.fibonacci/FibonacciService.CalcFibonacci}
 
 
 #### Request

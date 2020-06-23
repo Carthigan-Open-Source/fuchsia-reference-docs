@@ -14,7 +14,7 @@ this service to log failures, signal crashes, and signal completion.
 The empty return acknowledges that the connection to TestRunner was
 successful.</p>
 
-### Done {#Done}
+### Done {#fuchsia.testing.runner/TestRunner.Done}
 
 <p>Either this method, <code>Teardown()</code> or <code>WillTerminate()</code> must be invoked
 before closing the connection to this interface; otherwise the TestRunner
@@ -33,7 +33,7 @@ processing this method.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Fail {#Fail}
+### Fail {#fuchsia.testing.runner/TestRunner.Fail}
 
 <p>Tells the test runner that a particular test case failed, with the supplied
 message. May be called multiple times. When <code>Teardown()</code> is called, the
@@ -52,7 +52,7 @@ test program ends as a failure.</p>
 
 
 
-### Identify {#Identify}
+### Identify {#fuchsia.testing.runner/TestRunner.Identify}
 
 <p>Tells the test runner how to identify this test program.</p>
 
@@ -72,7 +72,7 @@ test program ends as a failure.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PassTestPoint {#PassTestPoint}
+### PassTestPoint {#fuchsia.testing.runner/TestRunner.PassTestPoint}
 
 <p>Signals that a test point has been passed.</p>
 
@@ -83,7 +83,7 @@ test program ends as a failure.</p>
 
 
 
-### ReportResult {#ReportResult}
+### ReportResult {#fuchsia.testing.runner/TestRunner.ReportResult}
 
 <p>Tells the test runner that a paritcular test case finished. May be called
 multiple times.</p>
@@ -100,7 +100,7 @@ multiple times.</p>
 
 
 
-### SetTestPointCount {#SetTestPointCount}
+### SetTestPointCount {#fuchsia.testing.runner/TestRunner.SetTestPointCount}
 
 <p>Declare how many test points this test is expected to pass to complete.</p>
 
@@ -116,7 +116,7 @@ multiple times.</p>
 
 
 
-### Teardown {#Teardown}
+### Teardown {#fuchsia.testing.runner/TestRunner.Teardown}
 
 <p>Signals that the test program is complete and the entire test harness
 should be torn down. The test will be declared a failure if <code>Fail()</code> was
@@ -135,7 +135,7 @@ reply back as an acknowledgement when it starts processing this method.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WillTerminate {#WillTerminate}
+### WillTerminate {#fuchsia.testing.runner/TestRunner.WillTerminate}
 
 <p>Signals that this process expects to be terminated within the time
 specified. If it is not killed that is a failure. A test that calls this
@@ -171,7 +171,7 @@ saved in previous runs.</p>
 a test module that requested the agent can Get() that &quot;connected&quot; key to
 assert that it was able to connect to the right agent.</p>
 
-### Get {#Get}
+### Get {#fuchsia.testing.runner/TestRunnerStore.Get}
 
 <p>Get() will return the next queued value associated with the <code>key</code>. If there
 are no values queued for key, this method will not return until one has
@@ -198,7 +198,7 @@ been Put().</p>
             </td>
         </tr></table>
 
-### Put {#Put}
+### Put {#fuchsia.testing.runner/TestRunnerStore.Put}
 
 <p>This will store <code>key</code> with value <code>value</code> and respond back. Subsequent
 Put()s to <code>key</code> are queued up until they are read by a <code>Get()</code>.</p>

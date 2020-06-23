@@ -20,7 +20,7 @@ tokens). This provides a &quot;single sign-on&quot; experience for these service
 Fuchsia, where multiple components can use a service without requiring that
 the user signs in multiple times.</p>
 
-### AddAccount {#AddAccount}
+### AddAccount {#fuchsia.identity.tokens/TokenManager.AddAccount}
 
 <p>Acquires credentials for a new account from a service provider.</p>
 <p>This process typically requires the user to interactively authenticate
@@ -71,7 +71,7 @@ the requested token.</li>
             </td>
         </tr></table>
 
-### DeleteAccount {#DeleteAccount}
+### DeleteAccount {#fuchsia.identity.tokens/TokenManager.DeleteAccount}
 
 <p>Deletes and revokes all long lived and short lived tokens generated for
 an account.</p>
@@ -126,7 +126,7 @@ revocation cannot be completed.</li>
             </td>
         </tr></table>
 
-### GetOauthAccessToken {#GetOauthAccessToken}
+### GetOauthAccessToken {#fuchsia.identity.tokens/TokenManager.GetOauthAccessToken}
 
 <p>Returns an OAuth 2.0 access token for the specified account.</p>
 <p>The access token may optionally be sidescoped (i.e. issued to a
@@ -199,7 +199,7 @@ before retrying the request.</li>
             </td>
         </tr></table>
 
-### GetOpenIdToken {#GetOpenIdToken}
+### GetOpenIdToken {#fuchsia.identity.tokens/TokenManager.GetOpenIdToken}
 
 <p>Returns an OpenID Connect ID token for the specified account.</p>
 <p>The identity token is returned from cache if possible, otherwise the
@@ -258,7 +258,7 @@ OpenID Connect.</li>
             </td>
         </tr></table>
 
-### GetOpenIdUserInfo {#GetOpenIdUserInfo}
+### GetOpenIdUserInfo {#fuchsia.identity.tokens/TokenManager.GetOpenIdUserInfo}
 
 <p>Returns user information for the specified account as defined by
 OpenID Connect.</p>
@@ -305,7 +305,7 @@ OpenID Connect.</li>
             </td>
         </tr></table>
 
-### ListAccounts {#ListAccounts}
+### ListAccounts {#fuchsia.identity.tokens/TokenManager.ListAccounts}
 
 <p>Returns the list of currently authorized accounts for a particular
 service provider.</p>
@@ -337,7 +337,7 @@ service provider.</p>
             </td>
         </tr></table>
 
-### ListServiceProviders {#ListServiceProviders}
+### ListServiceProviders {#fuchsia.identity.tokens/TokenManager.ListServiceProviders}
 
 <p>Returns the list of service providers that are available through this
 <code>TokenManager</code>.</p>
@@ -361,7 +361,7 @@ service provider.</p>
             </td>
         </tr></table>
 
-### ReauthorizeAccount {#ReauthorizeAccount}
+### ReauthorizeAccount {#fuchsia.identity.tokens/TokenManager.ReauthorizeAccount}
 
 <p>Refreshes credentials or changes credential scopes for an account that
 was previously authorized.</p>
@@ -422,7 +422,7 @@ that do not include an <code>AccountManager</code>.</p>
 <p>On systems that do include <code>AccountManager</code>, that API should be used to
 acquire a separate <code>TokenManager</code> instance for each system account.</p>
 
-### GetTokenManager {#GetTokenManager}
+### GetTokenManager {#fuchsia.identity.tokens/TokenManagerFactory.GetTokenManager}
 
 <p>Connects a new <code>TokenManager</code> channel.</p>
 <ul>

@@ -68,7 +68,7 @@ an indeterminate state.  This will typically happen when the other party
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
 
-### AddImage {#AddImage}
+### AddImage {#fuchsia.images/ImagePipe.AddImage}
 
 <p>Adds an image resource to image pipe.</p>
 <p>The <code>memory</code> is the handle of a memory object which contains the image
@@ -125,7 +125,7 @@ exceeds the memory object's bounds</li>
 
 
 
-### PresentImage {#PresentImage}
+### PresentImage {#fuchsia.images/ImagePipe.PresentImage}
 
 <p>Enqueues the specified image for presentation by the consumer.</p>
 <p>The <code>acquire_fences</code> are a set of fences which must all be signaled by the
@@ -180,7 +180,7 @@ and future frames (see presentation_info.fidl).</p>
             </td>
         </tr></table>
 
-### RemoveImage {#RemoveImage}
+### RemoveImage {#fuchsia.images/ImagePipe.RemoveImage}
 
 <p>Removes an image resource from the pipe.</p>
 <p>The <code>image_id</code> is detached from the image resource and is free to be
@@ -272,7 +272,7 @@ an indeterminate state.  This will typically happen when the other party
 close the image pipe, release all resources which were shared with the
 other party, and re-establish the connection to recover.</p>
 
-### AddBufferCollection {#AddBufferCollection}
+### AddBufferCollection {#fuchsia.images/ImagePipe2.AddBufferCollection}
 
 <p>Adds a BufferCollection resource to the image pipe.</p>
 <p>The producer is expected to set constraints on this resource for images added
@@ -303,7 +303,7 @@ details.</p>
 
 
 
-### AddImage {#AddImage}
+### AddImage {#fuchsia.images/ImagePipe2.AddImage}
 
 <p>Adds an image resource to image pipe.</p>
 <p><code>buffer_collection_id</code> refers to the BufferCollectionToken instance that is
@@ -350,7 +350,7 @@ BufferCollection bounds</li>
 
 
 
-### PresentImage {#PresentImage}
+### PresentImage {#fuchsia.images/ImagePipe2.PresentImage}
 
 <p>Enqueues the specified image for presentation by the consumer.</p>
 <p>The <code>acquire_fences</code> are a set of fences which must all be signaled by the
@@ -411,7 +411,7 @@ This sequence works as a cancellation mechanism.</p>
             </td>
         </tr></table>
 
-### RemoveBufferCollection {#RemoveBufferCollection}
+### RemoveBufferCollection {#fuchsia.images/ImagePipe2.RemoveBufferCollection}
 
 <p>Removes a BufferCollection resource from the pipe.</p>
 <p>The <code>buffer_collection_id</code> resource is detached as well as all Images that are
@@ -437,7 +437,7 @@ the image may still be in use in the presentation queue.</p>
 
 
 
-### RemoveImage {#RemoveImage}
+### RemoveImage {#fuchsia.images/ImagePipe2.RemoveImage}
 
 <p>Removes an image resource from the pipe.</p>
 <p>The <code>image_id</code> is detached from the image resource and is free to be

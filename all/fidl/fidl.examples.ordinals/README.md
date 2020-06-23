@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#15)*
 
 
-### DoIt {#DoIt}
+### DoIt {#fidl.examples.ordinals/Bar.DoIt}
 
 
 #### Request
@@ -23,7 +23,7 @@
 *Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#9)*
 
 
-### SomeEvent {#SomeEvent}
+### SomeEvent {#fidl.examples.ordinals/Foo.SomeEvent}
 
 
 
@@ -38,7 +38,7 @@
             </td>
         </tr></table>
 
-### SomeMethod {#SomeMethod}
+### SomeMethod {#fidl.examples.ordinals/Foo.SomeMethod}
 
 
 #### Request
@@ -48,7 +48,7 @@
 
 
 
-### SomeMethodWithAResponse {#SomeMethodWithAResponse}
+### SomeMethodWithAResponse {#fidl.examples.ordinals/Foo.SomeMethodWithAResponse}
 
 
 #### Request
@@ -66,7 +66,7 @@
 *Defined in [fidl.examples.ordinals/protocol-ordinals.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/protocol-ordinals.test.fidl#19)*
 
 
-### DoIt {#DoIt}
+### DoIt {#fidl.examples.ordinals/FooAndBarWaitTheresMore.DoIt}
 
 
 #### Request
@@ -76,7 +76,7 @@
 
 
 
-### MoreMoreMore {#MoreMoreMore}
+### MoreMoreMore {#fidl.examples.ordinals/FooAndBarWaitTheresMore.MoreMoreMore}
 
 
 #### Request
@@ -86,7 +86,7 @@
 
 
 
-### SomeEvent {#SomeEvent}
+### SomeEvent {#fidl.examples.ordinals/FooAndBarWaitTheresMore.SomeEvent}
 
 
 
@@ -101,7 +101,7 @@
             </td>
         </tr></table>
 
-### SomeMethod {#SomeMethod}
+### SomeMethod {#fidl.examples.ordinals/FooAndBarWaitTheresMore.SomeMethod}
 
 
 #### Request
@@ -111,7 +111,7 @@
 
 
 
-### SomeMethodWithAResponse {#SomeMethodWithAResponse}
+### SomeMethodWithAResponse {#fidl.examples.ordinals/FooAndBarWaitTheresMore.SomeMethodWithAResponse}
 
 
 #### Request

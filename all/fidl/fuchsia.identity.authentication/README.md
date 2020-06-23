@@ -20,7 +20,7 @@ data created during registration must be provided back during
 authentication.</p>
 <p>NOTE: This protocol may not be discoverable in the future.</p>
 
-### Authenticate {#Authenticate}
+### Authenticate {#fuchsia.identity.authentication/StorageUnlockMechanism.Authenticate}
 
 <p>Interactively requests the user to authenticate against any of the
 provided enrollments.</p>
@@ -52,7 +52,7 @@ attempt is successful.</p>
             </td>
         </tr></table>
 
-### Enroll {#Enroll}
+### Enroll {#fuchsia.identity.authentication/StorageUnlockMechanism.Enroll}
 
 <p>Interactively run the enrollment flow for a single enrollment.</p>
 <p>Returns: <code>enrollment_data</code> Data associated with this enrollment,

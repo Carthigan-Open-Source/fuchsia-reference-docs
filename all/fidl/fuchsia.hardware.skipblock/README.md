@@ -14,7 +14,7 @@ higher-level processing like wear leveling.</p>
 bootloader doesn't understand the more advanced FTL partitions and this data isn't written
 frequently enough for performance or wear-leveling to be an issue.</p>
 
-### GetPartitionInfo {#GetPartitionInfo}
+### GetPartitionInfo {#fuchsia.hardware.skipblock/SkipBlock.GetPartitionInfo}
 
 <p>Returns information about the skip-block partition.</p>
 <p>The block count can shrink in the event that a bad block is grown. It is
@@ -41,7 +41,7 @@ recommended to call this again after a bad block is grown.</p>
             </td>
         </tr></table>
 
-### Read {#Read}
+### Read {#fuchsia.hardware.skipblock/SkipBlock.Read}
 
 <p>Reads the specified blocks into the provided vmo.</p>
 
@@ -66,7 +66,7 @@ recommended to call this again after a bad block is grown.</p>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Write {#fuchsia.hardware.skipblock/SkipBlock.Write}
 
 <p>Erases and writes the specified blocks from the provided vmo.</p>
 <p>In the event that bad block is grown, the partition will shrink and
@@ -101,7 +101,7 @@ and rewritten if applicable.</p>
             </td>
         </tr></table>
 
-### WriteBytes {#WriteBytes}
+### WriteBytes {#fuchsia.hardware.skipblock/SkipBlock.WriteBytes}
 
 <p>Erases and writes the specified bytes from the provided vmo. If offset
 and size in <code>op</code> are not aligned to <code>block_size_bytes</code> then the driver will
@@ -139,7 +139,7 @@ and rewritten if applicable.</p>
             </td>
         </tr></table>
 
-### WriteBytesWithoutErase {#WriteBytesWithoutErase}
+### WriteBytesWithoutErase {#fuchsia.hardware.skipblock/SkipBlock.WriteBytesWithoutErase}
 
 <p>Similar to WriteBytes except that it does not erase before writing
 to a block, and it will simply abort when any error, including bad block

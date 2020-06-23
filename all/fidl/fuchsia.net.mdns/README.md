@@ -10,7 +10,7 @@
 
 <p>Client-supplied publication responder interface.</p>
 
-### OnPublication {#OnPublication}
+### OnPublication {#fuchsia.net.mdns/PublicationResponder.OnPublication}
 
 <p>Provides instance information for initial announcements and query
 responses relating to the service instance specified in
@@ -52,7 +52,7 @@ are transmitted in the TXT record.</p>
             </td>
         </tr></table>
 
-### Reannounce {#Reannounce}
+### Reannounce {#fuchsia.net.mdns/PublicationResponder.Reannounce}
 
 <p>Initiates reannouncement of the service instance due to a change in the
 instance's port number or text strings. All announcements are filtered
@@ -66,7 +66,7 @@ values.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetSubtypes {#SetSubtypes}
+### SetSubtypes {#fuchsia.net.mdns/PublicationResponder.SetSubtypes}
 
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
@@ -89,7 +89,7 @@ subtype collection is empty.</p>
 
 <p>Client-supplied publication responder interface.</p>
 
-### OnPublication {#OnPublication}
+### OnPublication {#fuchsia.net.mdns/PublicationResponder2.OnPublication}
 
 <p>Provides instance information for initial announcements and query
 responses relating to the service instance specified in
@@ -131,7 +131,7 @@ are transmitted in the TXT record.</p>
             </td>
         </tr></table>
 
-### Reannounce {#Reannounce}
+### Reannounce {#fuchsia.net.mdns/PublicationResponder2.Reannounce}
 
 <p>Initiates reannouncement of the service instance due to a change in the
 instance's port number or text strings. All announcements are filtered
@@ -145,7 +145,7 @@ values.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetSubtypes {#SetSubtypes}
+### SetSubtypes {#fuchsia.net.mdns/PublicationResponder2.SetSubtypes}
 
 <p>Sets the subtypes for the service instance. The specified subtypes will
 be announced subject to filtering through the responder. The initial
@@ -168,7 +168,7 @@ subtype collection is empty.</p>
 
 <p>Discoverable protocol for publishing service instances.</p>
 
-### PublishServiceInstance {#PublishServiceInstance}
+### PublishServiceInstance {#fuchsia.net.mdns/Publisher.PublishServiceInstance}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
 <code>OnPublication</code> method for initial announcements and to answer queries.
@@ -215,7 +215,7 @@ be <code>true</code> unless the instance name is known to be unique.</p>
             </td>
         </tr></table>
 
-### PublishServiceInstance2 {#PublishServiceInstance2}
+### PublishServiceInstance2 {#fuchsia.net.mdns/Publisher.PublishServiceInstance2}
 
 <p>Publishes a service instance. <code>publication_responder</code> is consulted via its
 <code>OnPublication</code> method for initial announcements and to answer queries.
@@ -267,7 +267,7 @@ be <code>true</code> unless the instance name is known to be unique.</p>
 
 <p>Discoverable protocol for resolving host names to IP addresses.</p>
 
-### ResolveHostName {#ResolveHostName}
+### ResolveHostName {#fuchsia.net.mdns/Resolver.ResolveHostName}
 
 <p>Gets the addresses for the specified host. <code>timeout</code> specifies how long
 the service should wait before giving up when waiting for a response to
@@ -314,7 +314,7 @@ unsuccessful resolution is indicated when both addresses are null.</p>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 
-### OnInstanceChanged {#OnInstanceChanged}
+### OnInstanceChanged {#fuchsia.net.mdns/ServiceSubscriber.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
@@ -335,7 +335,7 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnInstanceDiscovered {#OnInstanceDiscovered}
+### OnInstanceDiscovered {#fuchsia.net.mdns/ServiceSubscriber.OnInstanceDiscovered}
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
@@ -355,7 +355,7 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnInstanceLost {#OnInstanceLost}
+### OnInstanceLost {#fuchsia.net.mdns/ServiceSubscriber.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
 
@@ -380,7 +380,7 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnQuery {#OnQuery}
+### OnQuery {#fuchsia.net.mdns/ServiceSubscriber.OnQuery}
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
@@ -407,7 +407,7 @@ instance have changed.</p>
 throttle traffic. The service won't necessarily wait for a reply before
 calling another method.</p>
 
-### OnInstanceChanged {#OnInstanceChanged}
+### OnInstanceChanged {#fuchsia.net.mdns/ServiceSubscriber2.OnInstanceChanged}
 
 <p>Notifies the subscriber that addresses or text for a known service
 instance have changed.</p>
@@ -428,7 +428,7 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnInstanceDiscovered {#OnInstanceDiscovered}
+### OnInstanceDiscovered {#fuchsia.net.mdns/ServiceSubscriber2.OnInstanceDiscovered}
 
 <p>Notifies the subscriber that a service instance has been discovered.</p>
 
@@ -448,7 +448,7 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnInstanceLost {#OnInstanceLost}
+### OnInstanceLost {#fuchsia.net.mdns/ServiceSubscriber2.OnInstanceLost}
 
 <p>Notifies the subscriber that a known service instance has been lost.</p>
 
@@ -473,7 +473,7 @@ instance have changed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnQuery {#OnQuery}
+### OnQuery {#fuchsia.net.mdns/ServiceSubscriber2.OnQuery}
 
 <p>Notifies the subscriber that a PTR query has been sent.</p>
 
@@ -498,7 +498,7 @@ instance have changed.</p>
 
 <p>Discoverable protocol for finding service instances.</p>
 
-### SubscribeToService {#SubscribeToService}
+### SubscribeToService {#fuchsia.net.mdns/Subscriber.SubscribeToService}
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
 unbound.</p>
@@ -520,7 +520,7 @@ unbound.</p>
 
 
 
-### SubscribeToService2 {#SubscribeToService2}
+### SubscribeToService2 {#fuchsia.net.mdns/Subscriber.SubscribeToService2}
 
 <p>Subscribes to a service. The subscription lasts until <code>subscriber</code> is
 unbound.</p>

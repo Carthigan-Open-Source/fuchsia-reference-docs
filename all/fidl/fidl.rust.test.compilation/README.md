@@ -9,7 +9,7 @@
 *Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#20)*
 
 
-### TestErrorMethod {#TestErrorMethod}
+### TestErrorMethod {#fidl.rust.test.compilation/TestInterface.TestErrorMethod}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### TestMethod {#TestMethod}
+### TestMethod {#fidl.rust.test.compilation/TestInterface.TestMethod}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### TestNullableXUnion {#TestNullableXUnion}
+### TestNullableXUnion {#fidl.rust.test.compilation/TestInterface.TestNullableXUnion}
 
 
 #### Request

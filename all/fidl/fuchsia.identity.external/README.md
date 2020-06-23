@@ -19,7 +19,7 @@ directly.</p>
 <p>A protocol to request the creation, exchange, and revokation of Oauth 2.0
 tokens.</p>
 
-### CreateRefreshToken {#CreateRefreshToken}
+### CreateRefreshToken {#fuchsia.identity.external/Oauth.CreateRefreshToken}
 
 <p>Creates a new refresh token. If this request is successful
 the refresh token will be returned. Optionally an access token with
@@ -47,7 +47,7 @@ available the fields in access_token will be unpopulated).</p>
             </td>
         </tr></table>
 
-### GetAccessTokenFromRefreshToken {#GetAccessTokenFromRefreshToken}
+### GetAccessTokenFromRefreshToken {#fuchsia.identity.external/Oauth.GetAccessTokenFromRefreshToken}
 
 <p>Exchanges a refresh token for an access token.</p>
 
@@ -72,7 +72,7 @@ available the fields in access_token will be unpopulated).</p>
             </td>
         </tr></table>
 
-### RevokeAccessToken {#RevokeAccessToken}
+### RevokeAccessToken {#fuchsia.identity.external/Oauth.RevokeAccessToken}
 
 <p>Attempts to revoke the supplied access token.</p>
 
@@ -97,7 +97,7 @@ available the fields in access_token will be unpopulated).</p>
             </td>
         </tr></table>
 
-### RevokeRefreshToken {#RevokeRefreshToken}
+### RevokeRefreshToken {#fuchsia.identity.external/Oauth.RevokeRefreshToken}
 
 <p>Attempts to revoke the supplied refresh token.</p>
 
@@ -127,7 +127,7 @@ available the fields in access_token will be unpopulated).</p>
 
 <p>A protocol to perform exchanges between Oauth 2.0 and OpenID Connect tokens.</p>
 
-### GetIdTokenFromRefreshToken {#GetIdTokenFromRefreshToken}
+### GetIdTokenFromRefreshToken {#fuchsia.identity.external/OauthOpenIdConnect.GetIdTokenFromRefreshToken}
 
 <p>Exchanges an OAuth refresh token for an OpenID Connect ID token.</p>
 
@@ -152,7 +152,7 @@ available the fields in access_token will be unpopulated).</p>
             </td>
         </tr></table>
 
-### GetUserInfoFromAccessToken {#GetUserInfoFromAccessToken}
+### GetUserInfoFromAccessToken {#fuchsia.identity.external/OauthOpenIdConnect.GetUserInfoFromAccessToken}
 
 <p>Exchanges an OAuth access token for an OpenID Connect UserInfo.</p>
 
@@ -183,7 +183,7 @@ available the fields in access_token will be unpopulated).</p>
 <p>A protocol to request the creation, exchange, and revokation of OpenID
 Connect tokens.</p>
 
-### RevokeIdToken {#RevokeIdToken}
+### RevokeIdToken {#fuchsia.identity.external/OpenIdConnect.RevokeIdToken}
 
 <p>Attempts to revoke the supplied ID token.</p>
 

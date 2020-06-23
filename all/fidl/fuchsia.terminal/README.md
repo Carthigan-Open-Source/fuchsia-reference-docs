@@ -10,7 +10,7 @@
 
 <p>A service which provides profile information for the terminal.</p>
 
-### CreateNew {#CreateNew}
+### CreateNew {#fuchsia.terminal/Profiles.CreateNew}
 
 <p>Creates a new profile.</p>
 <p>After the profile is created it can be updated with a call to [Update].</p>
@@ -36,7 +36,7 @@
             </td>
         </tr></table>
 
-### Delete {#Delete}
+### Delete {#fuchsia.terminal/Profiles.Delete}
 
 <p>Deletes the profile with the given id.</p>
 <p>If no profile with [id] exists this method does nothing. If the
@@ -58,7 +58,7 @@ event.</p>
 
 
 
-### GetProfile {#GetProfile}
+### GetProfile {#fuchsia.terminal/Profiles.GetProfile}
 
 <p>Returns the profile with the given [id].</p>
 <p>If there is no profile with the given [name] an error will be returned.</p>
@@ -84,7 +84,7 @@ event.</p>
             </td>
         </tr></table>
 
-### GetProfileList {#GetProfileList}
+### GetProfileList {#fuchsia.terminal/Profiles.GetProfileList}
 
 <p>Returns the list of [ProfileEntry] objects.</p>
 
@@ -104,7 +104,7 @@ event.</p>
             </td>
         </tr></table>
 
-### OnProfileListUpdated {#OnProfileListUpdated}
+### OnProfileListUpdated {#fuchsia.terminal/Profiles.OnProfileListUpdated}
 
 <p>Event which is triggered when the list of profiles have been updated.</p>
 <p>Note: this method will not be called if properties of an individual
@@ -122,7 +122,7 @@ profile are updated.</p>
             </td>
         </tr></table>
 
-### OnProfileUpdated {#OnProfileUpdated}
+### OnProfileUpdated {#fuchsia.terminal/Profiles.OnProfileUpdated}
 
 <p>Triggered when a given profile is updated.</p>
 
@@ -143,7 +143,7 @@ profile are updated.</p>
             </td>
         </tr></table>
 
-### SetDefault {#SetDefault}
+### SetDefault {#fuchsia.terminal/Profiles.SetDefault}
 
 <p>Sets the profile with the given id as the default.</p>
 <p>This method can fail if a profile with the given id does not exist.</p>
@@ -169,7 +169,7 @@ profile are updated.</p>
             </td>
         </tr></table>
 
-### UpdateProfile {#UpdateProfile}
+### UpdateProfile {#fuchsia.terminal/Profiles.UpdateProfile}
 
 <p>Updates the profile with the given id.</p>
 <p>This method will fail if a profile with the given id does not already

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.vsock/vsock.fidl#21)*
 
 
-### Request {#Request}
+### Request {#fuchsia.hardware.vsock/Callbacks.Request}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### Response {#Response}
+### Response {#fuchsia.hardware.vsock/Callbacks.Response}
 
 
 #### Request
@@ -39,7 +39,7 @@
 
 
 
-### Rst {#Rst}
+### Rst {#fuchsia.hardware.vsock/Callbacks.Rst}
 
 
 #### Request
@@ -54,7 +54,7 @@
 
 
 
-### SendVmoComplete {#SendVmoComplete}
+### SendVmoComplete {#fuchsia.hardware.vsock/Callbacks.SendVmoComplete}
 
 
 #### Request
@@ -69,7 +69,7 @@
 
 
 
-### Shutdown {#Shutdown}
+### Shutdown {#fuchsia.hardware.vsock/Callbacks.Shutdown}
 
 
 #### Request
@@ -84,7 +84,7 @@
 
 
 
-### TransportReset {#TransportReset}
+### TransportReset {#fuchsia.hardware.vsock/Callbacks.TransportReset}
 
 
 #### Request
@@ -107,7 +107,7 @@
 *Defined in [fuchsia.hardware.vsock/vsock.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.vsock/vsock.fidl#46)*
 
 
-### GetCid {#GetCid}
+### GetCid {#fuchsia.hardware.vsock/Device.GetCid}
 
 
 #### Request
@@ -126,7 +126,7 @@
             </td>
         </tr></table>
 
-### SendRequest {#SendRequest}
+### SendRequest {#fuchsia.hardware.vsock/Device.SendRequest}
 
 
 #### Request
@@ -155,7 +155,7 @@
             </td>
         </tr></table>
 
-### SendResponse {#SendResponse}
+### SendResponse {#fuchsia.hardware.vsock/Device.SendResponse}
 
 
 #### Request
@@ -184,7 +184,7 @@
             </td>
         </tr></table>
 
-### SendRst {#SendRst}
+### SendRst {#fuchsia.hardware.vsock/Device.SendRst}
 
 
 #### Request
@@ -208,7 +208,7 @@
             </td>
         </tr></table>
 
-### SendShutdown {#SendShutdown}
+### SendShutdown {#fuchsia.hardware.vsock/Device.SendShutdown}
 
 
 #### Request
@@ -232,7 +232,7 @@
             </td>
         </tr></table>
 
-### SendVmo {#SendVmo}
+### SendVmo {#fuchsia.hardware.vsock/Device.SendVmo}
 
 
 #### Request
@@ -271,7 +271,7 @@
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.hardware.vsock/Device.Start}
 
 
 #### Request

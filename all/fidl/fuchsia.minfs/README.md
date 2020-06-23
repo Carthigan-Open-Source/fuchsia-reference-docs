@@ -9,7 +9,7 @@
 *Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#55)*
 
 
-### GetAllocatedRegions {#GetAllocatedRegions}
+### GetAllocatedRegions {#fuchsia.minfs/Minfs.GetAllocatedRegions}
 
 <p>Retrieve information about allocated regions on the filesystem.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GetMetrics {#GetMetrics}
+### GetMetrics {#fuchsia.minfs/Minfs.GetMetrics}
 
 <p>Acquires metrics about the currently running filesystem.</p>
 
@@ -64,7 +64,7 @@
             </td>
         </tr></table>
 
-### GetMountState {#GetMountState}
+### GetMountState {#fuchsia.minfs/Minfs.GetMountState}
 
 <p>Get mount state.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### ToggleMetrics {#ToggleMetrics}
+### ToggleMetrics {#fuchsia.minfs/Minfs.ToggleMetrics}
 
 <p>Toggle the metrics collection system on or off.</p>
 

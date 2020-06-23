@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.mediacodec/mediacodec.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.mediacodec/mediacodec.fidl#10)*
 
 
-### GetCodecFactory {#GetCodecFactory}
+### GetCodecFactory {#fuchsia.hardware.mediacodec/Device.GetCodecFactory}
 
 <p>This method connects the caller with a fuchsia.mediacodec.CodecFactory.
 Ideally, we wouldn't have the intermediary, but it is necessary with the current
@@ -32,7 +32,7 @@ DDK APIs.</p>
 
 <p>This protocol is used by a client to run the amlogic video decoder tests.</p>
 
-### RunTests {#RunTests}
+### RunTests {#fuchsia.hardware.mediacodec/Tester.RunTests}
 
 <p>Runs the full suite of tests. Test output will go to klog.</p>
 
@@ -52,7 +52,7 @@ DDK APIs.</p>
             </td>
         </tr></table>
 
-### SetOutputDirectoryHandle {#SetOutputDirectoryHandle}
+### SetOutputDirectoryHandle {#fuchsia.hardware.mediacodec/Tester.SetOutputDirectoryHandle}
 
 <p>Takes a directory handle from the client and installs that as /tmp in the driver so that debugging files can be written there.</p>
 

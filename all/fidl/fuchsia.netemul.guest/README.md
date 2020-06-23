@@ -9,7 +9,7 @@
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#30)*
 
 
-### OnStarted {#OnStarted}
+### OnStarted {#fuchsia.netemul.guest/CommandListener.OnStarted}
 
 <p>Signal to a client that is attempting to exec inside of a guest whether
 or not the subprocess was successfully started.</p>
@@ -26,7 +26,7 @@ or not the subprocess was successfully started.</p>
             </td>
         </tr></table>
 
-### OnTerminated {#OnTerminated}
+### OnTerminated {#fuchsia.netemul.guest/CommandListener.OnTerminated}
 
 <p>Signal to a client that the Exec request has completed.</p>
 
@@ -52,7 +52,7 @@ or not the subprocess was successfully started.</p>
 
 <p>Enables discovery of guest VM's for control in tests.</p>
 
-### GetGuest {#GetGuest}
+### GetGuest {#fuchsia.netemul.guest/GuestDiscovery.GetGuest}
 
 <p>Finds the guest VM specified by realm name/guest name pair and connects to it to enable
 file transfers and execution of commands.  If <code>realm_name</code> is null, <code>DEFAULT_REALM</code> is
@@ -84,7 +84,7 @@ used instead.</p>
 *Defined in [fuchsia.netemul.guest/fuchsia.netemul.guest_interaction.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/virtualization/lib/guest_interaction/fidl/fuchsia.netemul.guest_interaction.fidl#39)*
 
 
-### ExecuteCommand {#ExecuteCommand}
+### ExecuteCommand {#fuchsia.netemul.guest/GuestInteraction.ExecuteCommand}
 
 <p>Execute command on the guest under test and return the resulting output,
 error, and return code.</p>
@@ -126,7 +126,7 @@ error, and return code.</p>
 
 
 
-### GetFile {#GetFile}
+### GetFile {#fuchsia.netemul.guest/GuestInteraction.GetFile}
 
 <p>Pull a file from the guest under test and copy it to the specified
 location on the Fuchsia host.</p>
@@ -157,7 +157,7 @@ location on the Fuchsia host.</p>
             </td>
         </tr></table>
 
-### PutFile {#PutFile}
+### PutFile {#fuchsia.netemul.guest/GuestInteraction.PutFile}
 
 <p>Take a local file from the Fuchsia host and transfer it to a destination
 location on the guest under test.</p>

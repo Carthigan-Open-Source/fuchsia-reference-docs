@@ -16,7 +16,7 @@ calling <code>Add()</code> (i.e., after Configuration has been converted into ac
 Device), this only changes how future Devices will be created; it has no
 effect on already-created Devices.</p>
 
-### AddFormatRange {#AddFormatRange}
+### AddFormatRange {#fuchsia.virtualaudio/Configuration.AddFormatRange}
 
 <p>Add a supported format range for this audio device. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -62,7 +62,7 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
 
 
 
-### ClearFormatRanges {#ClearFormatRanges}
+### ClearFormatRanges {#fuchsia.virtualaudio/Configuration.ClearFormatRanges}
 
 <p>Remove the minimal format range that is added by default to all
 configurations. As with <code>AddFormatRange()</code>, this method must be called
@@ -75,7 +75,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### ResetConfiguration {#ResetConfiguration}
+### ResetConfiguration {#fuchsia.virtualaudio/Configuration.ResetConfiguration}
 
 <p>Return a configuration to its default settings. This call has no effect
 on active devices. In other words, it must be called before calling
@@ -88,7 +88,7 @@ on active devices. In other words, it must be called before calling
 
 
 
-### SetClockDomain {#SetClockDomain}
+### SetClockDomain {#fuchsia.virtualaudio/Configuration.SetClockDomain}
 
 <p>Set the virtual audio device's clock domain, an int32 provided by the
 clock tree, with special values 0 for the MONOTONIC clock domain and
@@ -111,7 +111,7 @@ this device (or more accurately, for this domain).</p>
 
 
 
-### SetDeviceName {#SetDeviceName}
+### SetDeviceName {#fuchsia.virtualaudio/Configuration.SetDeviceName}
 
 <p>Set the virtual audio device's name. This corresponds to the value
 associated with the device node for this virtual device. This must be
@@ -129,7 +129,7 @@ called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### SetExternalDelay {#SetExternalDelay}
+### SetExternalDelay {#fuchsia.virtualaudio/Configuration.SetExternalDelay}
 
 <p>Set the virtual audio device's external delay, in nanoseconds. This must
 be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device
@@ -148,7 +148,7 @@ is activated, this value is returned by the driver in response to an
 
 
 
-### SetFifoDepth {#SetFifoDepth}
+### SetFifoDepth {#fuchsia.virtualaudio/Configuration.SetFifoDepth}
 
 <p>Set the virtual audio device's fifo depth, in bytes. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -167,7 +167,7 @@ to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channe
 
 
 
-### SetGainProperties {#SetGainProperties}
+### SetGainProperties {#fuchsia.virtualaudio/Configuration.SetGainProperties}
 
 <p>Set gain properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, gain
@@ -225,7 +225,7 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 
 
-### SetManufacturer {#SetManufacturer}
+### SetManufacturer {#fuchsia.virtualaudio/Configuration.SetManufacturer}
 
 <p>Set the virtual audio device's manufacturer name. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
@@ -248,7 +248,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
 
 
 
-### SetPlugProperties {#SetPlugProperties}
+### SetPlugProperties {#fuchsia.virtualaudio/Configuration.SetPlugProperties}
 
 <p>Set plug properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, plug
@@ -286,7 +286,7 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
 
 
-### SetProduct {#SetProduct}
+### SetProduct {#fuchsia.virtualaudio/Configuration.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
@@ -309,7 +309,7 @@ event.</p>
 
 
 
-### SetRingBufferRestrictions {#SetRingBufferRestrictions}
+### SetRingBufferRestrictions {#fuchsia.virtualaudio/Configuration.SetRingBufferRestrictions}
 
 <p>Set restrictions for the device ring buffer. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, the
@@ -339,7 +339,7 @@ Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
 
 
-### SetUniqueId {#SetUniqueId}
+### SetUniqueId {#fuchsia.virtualaudio/Configuration.SetUniqueId}
 
 <p>Set the virtual audio device's unique ID, a 16-character string. This
 must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
@@ -370,7 +370,7 @@ disabled, device configurations can be created and changed, but no devices
 can be added. When virtualaudio is enabled, device configurations can again
 be converted into devices by calling <code>Add()</code>.</p>
 
-### Disable {#Disable}
+### Disable {#fuchsia.virtualaudio/Control.Disable}
 
 <p>Deactivate all active inputs/outputs; disallow subsequent activations.
 This method's callback can be used as a mechanism to synchronize with
@@ -387,7 +387,7 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Enable {#Enable}
+### Enable {#fuchsia.virtualaudio/Control.Enable}
 
 <p>Allow inputs and outputs to be activated, but do not automatically
 reactivate those previously deactivated by <code>Disable()</code>. Does not affect
@@ -406,7 +406,7 @@ other asynchronous in-flight virtualaudio FIDL operations.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetNumDevices {#GetNumDevices}
+### GetNumDevices {#fuchsia.virtualaudio/Control.GetNumDevices}
 
 <p>Return the number of active input and output virtual devices.
 This method's callback can be used as a mechanism to synchronize with
@@ -442,7 +442,7 @@ as well as the contents of Output and Input, represent actions that can be
 taken by an active device -- actions that should be immediately detected and
 reacted upon by the audio subsystem.</p>
 
-### Add {#Add}
+### Add {#fuchsia.virtualaudio/Device.Add}
 
 <p>Activate (<code>DdkAdd</code>) the virtual audio device as currently configured. A
 device node will be published and detected by the AudioDeviceManager,
@@ -458,7 +458,7 @@ the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 
 
-### AddFormatRange {#AddFormatRange}
+### AddFormatRange {#fuchsia.virtualaudio/Device.AddFormatRange}
 
 <p>Add a supported format range for this audio device. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -504,7 +504,7 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
 
 
 
-### ChangePlugState {#ChangePlugState}
+### ChangePlugState {#fuchsia.virtualaudio/Device.ChangePlugState}
 
 <p>Hot-plug or hot-unplug an active virtual device, at the specified time.
 For devices marked as capable of asynchronously notifying the system of
@@ -534,7 +534,7 @@ default. This, in turn, is exposed to clients by the
 
 
 
-### ClearFormatRanges {#ClearFormatRanges}
+### ClearFormatRanges {#fuchsia.virtualaudio/Device.ClearFormatRanges}
 
 <p>Remove the minimal format range that is added by default to all
 configurations. As with <code>AddFormatRange()</code>, this method must be called
@@ -547,7 +547,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### GetBuffer {#GetBuffer}
+### GetBuffer {#fuchsia.virtualaudio/Device.GetBuffer}
 
 <p>Return details about the ring buffer that was established in response
 to a client <code>AUDIO_RB_CMD_GET_BUFFER</code> command. This will only occur
@@ -579,7 +579,7 @@ after the client sets the format and retrieves other driver information.</p>
             </td>
         </tr></table>
 
-### GetFormat {#GetFormat}
+### GetFormat {#fuchsia.virtualaudio/Device.GetFormat}
 
 <p>Return the format selected by the client, when that client issued an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command. This can only occur after a
@@ -618,7 +618,7 @@ ring buffer has been returned (i.e., before an
             </td>
         </tr></table>
 
-### GetGain {#GetGain}
+### GetGain {#fuchsia.virtualaudio/Device.GetGain}
 
 <p>Return the current gain state for this device. After a device has been
 added, a client can call this at any time -- even before the ring buffer
@@ -650,7 +650,7 @@ has been established, or before the format has been set.</p>
             </td>
         </tr></table>
 
-### GetPosition {#GetPosition}
+### GetPosition {#fuchsia.virtualaudio/Device.GetPosition}
 
 <p>Return the current position (in bytes) within the ring buffer, along
 with the time (per MONOTONIC clock) that corresponds with that position.
@@ -678,7 +678,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
             </td>
         </tr></table>
 
-### OnBufferCreated {#OnBufferCreated}
+### OnBufferCreated {#fuchsia.virtualaudio/Device.OnBufferCreated}
 
 <p>Notify all subscribed listeners when the above buffer has been created.</p>
 
@@ -704,7 +704,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
             </td>
         </tr></table>
 
-### OnPositionNotify {#OnPositionNotify}
+### OnPositionNotify {#fuchsia.virtualaudio/Device.OnPositionNotify}
 
 <p>Notify all subscribed listeners, when any <code>AUDIO_RB_POSITION_NOTIFY</code>
 position notification is issued by the driver. The frequency of these
@@ -733,7 +733,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnSetFormat {#OnSetFormat}
+### OnSetFormat {#fuchsia.virtualaudio/Device.OnSetFormat}
 
 <p>Notify all subscribed listeners when the above format is set or changed.</p>
 
@@ -764,7 +764,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnSetGain {#OnSetGain}
+### OnSetGain {#fuchsia.virtualaudio/Device.OnSetGain}
 
 <p>Notify all subscribed listeners when the above gain is set or changed.</p>
 
@@ -790,7 +790,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnStart {#OnStart}
+### OnStart {#fuchsia.virtualaudio/Device.OnStart}
 
 <p>Notify all subscribed listeners when the device is commanded to Start
 streaming. This can only occur after a device is fully configured
@@ -808,7 +808,7 @@ streaming. This can only occur after a device is fully configured
             </td>
         </tr></table>
 
-### OnStop {#OnStop}
+### OnStop {#fuchsia.virtualaudio/Device.OnStop}
 
 <p>Notify all subscribed listeners when the device is commanded to Stop
 streaming. This can only occur when the device is already Started. Stop
@@ -833,7 +833,7 @@ position will re-begin at 0, if the device is again Started.</p>
             </td>
         </tr></table>
 
-### Remove {#Remove}
+### Remove {#fuchsia.virtualaudio/Device.Remove}
 
 <p>Deactivate (<code>DdkRemove</code>) the active virtual audio device, but retain its
 configuration for future activation. The driver for the virtual device
@@ -848,7 +848,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 
 
 
-### ResetConfiguration {#ResetConfiguration}
+### ResetConfiguration {#fuchsia.virtualaudio/Device.ResetConfiguration}
 
 <p>Return a configuration to its default settings. This call has no effect
 on active devices. In other words, it must be called before calling
@@ -861,7 +861,7 @@ on active devices. In other words, it must be called before calling
 
 
 
-### SetClockDomain {#SetClockDomain}
+### SetClockDomain {#fuchsia.virtualaudio/Device.SetClockDomain}
 
 <p>Set the virtual audio device's clock domain, an int32 provided by the
 clock tree, with special values 0 for the MONOTONIC clock domain and
@@ -884,7 +884,7 @@ this device (or more accurately, for this domain).</p>
 
 
 
-### SetDeviceName {#SetDeviceName}
+### SetDeviceName {#fuchsia.virtualaudio/Device.SetDeviceName}
 
 <p>Set the virtual audio device's name. This corresponds to the value
 associated with the device node for this virtual device. This must be
@@ -902,7 +902,7 @@ called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### SetExternalDelay {#SetExternalDelay}
+### SetExternalDelay {#fuchsia.virtualaudio/Device.SetExternalDelay}
 
 <p>Set the virtual audio device's external delay, in nanoseconds. This must
 be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device
@@ -921,7 +921,7 @@ is activated, this value is returned by the driver in response to an
 
 
 
-### SetFifoDepth {#SetFifoDepth}
+### SetFifoDepth {#fuchsia.virtualaudio/Device.SetFifoDepth}
 
 <p>Set the virtual audio device's fifo depth, in bytes. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -940,7 +940,7 @@ to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channe
 
 
 
-### SetGainProperties {#SetGainProperties}
+### SetGainProperties {#fuchsia.virtualaudio/Device.SetGainProperties}
 
 <p>Set gain properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, gain
@@ -998,7 +998,7 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 
 
-### SetManufacturer {#SetManufacturer}
+### SetManufacturer {#fuchsia.virtualaudio/Device.SetManufacturer}
 
 <p>Set the virtual audio device's manufacturer name. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
@@ -1021,7 +1021,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
 
 
 
-### SetNotificationFrequency {#SetNotificationFrequency}
+### SetNotificationFrequency {#fuchsia.virtualaudio/Device.SetNotificationFrequency}
 
 <p>Override the position notification frequency set by AudioCore for this
 stream, with the given value. Although this method can be called at any
@@ -1042,7 +1042,7 @@ the <code>-&gt;OnBufferCreated</code> event.</p>
 
 
 
-### SetPlugProperties {#SetPlugProperties}
+### SetPlugProperties {#fuchsia.virtualaudio/Device.SetPlugProperties}
 
 <p>Set plug properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, plug
@@ -1080,7 +1080,7 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
 
 
-### SetProduct {#SetProduct}
+### SetProduct {#fuchsia.virtualaudio/Device.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
@@ -1103,7 +1103,7 @@ event.</p>
 
 
 
-### SetRingBufferRestrictions {#SetRingBufferRestrictions}
+### SetRingBufferRestrictions {#fuchsia.virtualaudio/Device.SetRingBufferRestrictions}
 
 <p>Set restrictions for the device ring buffer. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, the
@@ -1133,7 +1133,7 @@ Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
 
 
-### SetUniqueId {#SetUniqueId}
+### SetUniqueId {#fuchsia.virtualaudio/Device.SetUniqueId}
 
 <p>Set the virtual audio device's unique ID, a 16-character string. This
 must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
@@ -1163,7 +1163,7 @@ virtual audio service) forwards FIDL protocol requests to the virtual audio
 driver, which enables clients to use more full-featured (C++ based) bindings
 with this driver -- specifically the Control, Input and Output protocols.</p>
 
-### SendControl {#SendControl}
+### SendControl {#fuchsia.virtualaudio/Forwarder.SendControl}
 
 
 #### Request
@@ -1178,7 +1178,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 
 
 
-### SendInput {#SendInput}
+### SendInput {#fuchsia.virtualaudio/Forwarder.SendInput}
 
 
 #### Request
@@ -1193,7 +1193,7 @@ with this driver -- specifically the Control, Input and Output protocols.</p>
 
 
 
-### SendOutput {#SendOutput}
+### SendOutput {#fuchsia.virtualaudio/Forwarder.SendOutput}
 
 
 #### Request
@@ -1217,7 +1217,7 @@ contents of Device, represent actions that can be taken by an active input
 device -- actions that should be immediately detected and reacted upon by
 the audio subsystem.</p>
 
-### Add {#Add}
+### Add {#fuchsia.virtualaudio/Input.Add}
 
 <p>Activate (<code>DdkAdd</code>) the virtual audio device as currently configured. A
 device node will be published and detected by the AudioDeviceManager,
@@ -1233,7 +1233,7 @@ the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 
 
-### AddFormatRange {#AddFormatRange}
+### AddFormatRange {#fuchsia.virtualaudio/Input.AddFormatRange}
 
 <p>Add a supported format range for this audio device. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -1279,7 +1279,7 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
 
 
 
-### ChangePlugState {#ChangePlugState}
+### ChangePlugState {#fuchsia.virtualaudio/Input.ChangePlugState}
 
 <p>Hot-plug or hot-unplug an active virtual device, at the specified time.
 For devices marked as capable of asynchronously notifying the system of
@@ -1309,7 +1309,7 @@ default. This, in turn, is exposed to clients by the
 
 
 
-### ClearFormatRanges {#ClearFormatRanges}
+### ClearFormatRanges {#fuchsia.virtualaudio/Input.ClearFormatRanges}
 
 <p>Remove the minimal format range that is added by default to all
 configurations. As with <code>AddFormatRange()</code>, this method must be called
@@ -1322,7 +1322,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### GetBuffer {#GetBuffer}
+### GetBuffer {#fuchsia.virtualaudio/Input.GetBuffer}
 
 <p>Return details about the ring buffer that was established in response
 to a client <code>AUDIO_RB_CMD_GET_BUFFER</code> command. This will only occur
@@ -1354,7 +1354,7 @@ after the client sets the format and retrieves other driver information.</p>
             </td>
         </tr></table>
 
-### GetFormat {#GetFormat}
+### GetFormat {#fuchsia.virtualaudio/Input.GetFormat}
 
 <p>Return the format selected by the client, when that client issued an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command. This can only occur after a
@@ -1393,7 +1393,7 @@ ring buffer has been returned (i.e., before an
             </td>
         </tr></table>
 
-### GetGain {#GetGain}
+### GetGain {#fuchsia.virtualaudio/Input.GetGain}
 
 <p>Return the current gain state for this device. After a device has been
 added, a client can call this at any time -- even before the ring buffer
@@ -1425,7 +1425,7 @@ has been established, or before the format has been set.</p>
             </td>
         </tr></table>
 
-### GetPosition {#GetPosition}
+### GetPosition {#fuchsia.virtualaudio/Input.GetPosition}
 
 <p>Return the current position (in bytes) within the ring buffer, along
 with the time (per MONOTONIC clock) that corresponds with that position.
@@ -1453,7 +1453,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
             </td>
         </tr></table>
 
-### OnBufferCreated {#OnBufferCreated}
+### OnBufferCreated {#fuchsia.virtualaudio/Input.OnBufferCreated}
 
 <p>Notify all subscribed listeners when the above buffer has been created.</p>
 
@@ -1479,7 +1479,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
             </td>
         </tr></table>
 
-### OnPositionNotify {#OnPositionNotify}
+### OnPositionNotify {#fuchsia.virtualaudio/Input.OnPositionNotify}
 
 <p>Notify all subscribed listeners, when any <code>AUDIO_RB_POSITION_NOTIFY</code>
 position notification is issued by the driver. The frequency of these
@@ -1508,7 +1508,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnSetFormat {#OnSetFormat}
+### OnSetFormat {#fuchsia.virtualaudio/Input.OnSetFormat}
 
 <p>Notify all subscribed listeners when the above format is set or changed.</p>
 
@@ -1539,7 +1539,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnSetGain {#OnSetGain}
+### OnSetGain {#fuchsia.virtualaudio/Input.OnSetGain}
 
 <p>Notify all subscribed listeners when the above gain is set or changed.</p>
 
@@ -1565,7 +1565,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnStart {#OnStart}
+### OnStart {#fuchsia.virtualaudio/Input.OnStart}
 
 <p>Notify all subscribed listeners when the device is commanded to Start
 streaming. This can only occur after a device is fully configured
@@ -1583,7 +1583,7 @@ streaming. This can only occur after a device is fully configured
             </td>
         </tr></table>
 
-### OnStop {#OnStop}
+### OnStop {#fuchsia.virtualaudio/Input.OnStop}
 
 <p>Notify all subscribed listeners when the device is commanded to Stop
 streaming. This can only occur when the device is already Started. Stop
@@ -1608,7 +1608,7 @@ position will re-begin at 0, if the device is again Started.</p>
             </td>
         </tr></table>
 
-### Remove {#Remove}
+### Remove {#fuchsia.virtualaudio/Input.Remove}
 
 <p>Deactivate (<code>DdkRemove</code>) the active virtual audio device, but retain its
 configuration for future activation. The driver for the virtual device
@@ -1623,7 +1623,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 
 
 
-### ResetConfiguration {#ResetConfiguration}
+### ResetConfiguration {#fuchsia.virtualaudio/Input.ResetConfiguration}
 
 <p>Return a configuration to its default settings. This call has no effect
 on active devices. In other words, it must be called before calling
@@ -1636,7 +1636,7 @@ on active devices. In other words, it must be called before calling
 
 
 
-### SetClockDomain {#SetClockDomain}
+### SetClockDomain {#fuchsia.virtualaudio/Input.SetClockDomain}
 
 <p>Set the virtual audio device's clock domain, an int32 provided by the
 clock tree, with special values 0 for the MONOTONIC clock domain and
@@ -1659,7 +1659,7 @@ this device (or more accurately, for this domain).</p>
 
 
 
-### SetDeviceName {#SetDeviceName}
+### SetDeviceName {#fuchsia.virtualaudio/Input.SetDeviceName}
 
 <p>Set the virtual audio device's name. This corresponds to the value
 associated with the device node for this virtual device. This must be
@@ -1677,7 +1677,7 @@ called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### SetExternalDelay {#SetExternalDelay}
+### SetExternalDelay {#fuchsia.virtualaudio/Input.SetExternalDelay}
 
 <p>Set the virtual audio device's external delay, in nanoseconds. This must
 be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device
@@ -1696,7 +1696,7 @@ is activated, this value is returned by the driver in response to an
 
 
 
-### SetFifoDepth {#SetFifoDepth}
+### SetFifoDepth {#fuchsia.virtualaudio/Input.SetFifoDepth}
 
 <p>Set the virtual audio device's fifo depth, in bytes. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -1715,7 +1715,7 @@ to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channe
 
 
 
-### SetGainProperties {#SetGainProperties}
+### SetGainProperties {#fuchsia.virtualaudio/Input.SetGainProperties}
 
 <p>Set gain properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, gain
@@ -1773,7 +1773,7 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 
 
-### SetManufacturer {#SetManufacturer}
+### SetManufacturer {#fuchsia.virtualaudio/Input.SetManufacturer}
 
 <p>Set the virtual audio device's manufacturer name. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
@@ -1796,7 +1796,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
 
 
 
-### SetNotificationFrequency {#SetNotificationFrequency}
+### SetNotificationFrequency {#fuchsia.virtualaudio/Input.SetNotificationFrequency}
 
 <p>Override the position notification frequency set by AudioCore for this
 stream, with the given value. Although this method can be called at any
@@ -1817,7 +1817,7 @@ the <code>-&gt;OnBufferCreated</code> event.</p>
 
 
 
-### SetPlugProperties {#SetPlugProperties}
+### SetPlugProperties {#fuchsia.virtualaudio/Input.SetPlugProperties}
 
 <p>Set plug properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, plug
@@ -1855,7 +1855,7 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
 
 
-### SetProduct {#SetProduct}
+### SetProduct {#fuchsia.virtualaudio/Input.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
@@ -1878,7 +1878,7 @@ event.</p>
 
 
 
-### SetRingBufferRestrictions {#SetRingBufferRestrictions}
+### SetRingBufferRestrictions {#fuchsia.virtualaudio/Input.SetRingBufferRestrictions}
 
 <p>Set restrictions for the device ring buffer. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, the
@@ -1908,7 +1908,7 @@ Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
 
 
-### SetUniqueId {#SetUniqueId}
+### SetUniqueId {#fuchsia.virtualaudio/Input.SetUniqueId}
 
 <p>Set the virtual audio device's unique ID, a 16-character string. This
 must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the
@@ -1939,7 +1939,7 @@ contents of Device, represent actions that can be taken by an active output
 device -- actions that should be immediately detected and reacted upon by
 the audio subsystem.</p>
 
-### Add {#Add}
+### Add {#fuchsia.virtualaudio/Output.Add}
 
 <p>Activate (<code>DdkAdd</code>) the virtual audio device as currently configured. A
 device node will be published and detected by the AudioDeviceManager,
@@ -1955,7 +1955,7 @@ the <code>-&gt;OnDeviceAdded()</code> event.</p>
 
 
 
-### AddFormatRange {#AddFormatRange}
+### AddFormatRange {#fuchsia.virtualaudio/Output.AddFormatRange}
 
 <p>Add a supported format range for this audio device. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -2001,7 +2001,7 @@ constants beginning with <code>ASF_RANGE_FLAG_FPS_</code>. See audio.h for detai
 
 
 
-### ChangePlugState {#ChangePlugState}
+### ChangePlugState {#fuchsia.virtualaudio/Output.ChangePlugState}
 
 <p>Hot-plug or hot-unplug an active virtual device, at the specified time.
 For devices marked as capable of asynchronously notifying the system of
@@ -2031,7 +2031,7 @@ default. This, in turn, is exposed to clients by the
 
 
 
-### ClearFormatRanges {#ClearFormatRanges}
+### ClearFormatRanges {#fuchsia.virtualaudio/Output.ClearFormatRanges}
 
 <p>Remove the minimal format range that is added by default to all
 configurations. As with <code>AddFormatRange()</code>, this method must be called
@@ -2044,7 +2044,7 @@ before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### GetBuffer {#GetBuffer}
+### GetBuffer {#fuchsia.virtualaudio/Output.GetBuffer}
 
 <p>Return details about the ring buffer that was established in response
 to a client <code>AUDIO_RB_CMD_GET_BUFFER</code> command. This will only occur
@@ -2076,7 +2076,7 @@ after the client sets the format and retrieves other driver information.</p>
             </td>
         </tr></table>
 
-### GetFormat {#GetFormat}
+### GetFormat {#fuchsia.virtualaudio/Output.GetFormat}
 
 <p>Return the format selected by the client, when that client issued an
 <code>AUDIO_STREAM_CMD_SET_FORMAT</code> command. This can only occur after a
@@ -2115,7 +2115,7 @@ ring buffer has been returned (i.e., before an
             </td>
         </tr></table>
 
-### GetGain {#GetGain}
+### GetGain {#fuchsia.virtualaudio/Output.GetGain}
 
 <p>Return the current gain state for this device. After a device has been
 added, a client can call this at any time -- even before the ring buffer
@@ -2147,7 +2147,7 @@ has been established, or before the format has been set.</p>
             </td>
         </tr></table>
 
-### GetPosition {#GetPosition}
+### GetPosition {#fuchsia.virtualaudio/Output.GetPosition}
 
 <p>Return the current position (in bytes) within the ring buffer, along
 with the time (per MONOTONIC clock) that corresponds with that position.
@@ -2175,7 +2175,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
             </td>
         </tr></table>
 
-### OnBufferCreated {#OnBufferCreated}
+### OnBufferCreated {#fuchsia.virtualaudio/Output.OnBufferCreated}
 
 <p>Notify all subscribed listeners when the above buffer has been created.</p>
 
@@ -2201,7 +2201,7 @@ device has not yet Started streaming, then zero will always be returned.</p>
             </td>
         </tr></table>
 
-### OnPositionNotify {#OnPositionNotify}
+### OnPositionNotify {#fuchsia.virtualaudio/Output.OnPositionNotify}
 
 <p>Notify all subscribed listeners, when any <code>AUDIO_RB_POSITION_NOTIFY</code>
 position notification is issued by the driver. The frequency of these
@@ -2230,7 +2230,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnSetFormat {#OnSetFormat}
+### OnSetFormat {#fuchsia.virtualaudio/Output.OnSetFormat}
 
 <p>Notify all subscribed listeners when the above format is set or changed.</p>
 
@@ -2261,7 +2261,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnSetGain {#OnSetGain}
+### OnSetGain {#fuchsia.virtualaudio/Output.OnSetGain}
 
 <p>Notify all subscribed listeners when the above gain is set or changed.</p>
 
@@ -2287,7 +2287,7 @@ that corresponds with that ring buffer position.</p>
             </td>
         </tr></table>
 
-### OnStart {#OnStart}
+### OnStart {#fuchsia.virtualaudio/Output.OnStart}
 
 <p>Notify all subscribed listeners when the device is commanded to Start
 streaming. This can only occur after a device is fully configured
@@ -2305,7 +2305,7 @@ streaming. This can only occur after a device is fully configured
             </td>
         </tr></table>
 
-### OnStop {#OnStop}
+### OnStop {#fuchsia.virtualaudio/Output.OnStop}
 
 <p>Notify all subscribed listeners when the device is commanded to Stop
 streaming. This can only occur when the device is already Started. Stop
@@ -2330,7 +2330,7 @@ position will re-begin at 0, if the device is again Started.</p>
             </td>
         </tr></table>
 
-### Remove {#Remove}
+### Remove {#fuchsia.virtualaudio/Output.Remove}
 
 <p>Deactivate (<code>DdkRemove</code>) the active virtual audio device, but retain its
 configuration for future activation. The driver for the virtual device
@@ -2345,7 +2345,7 @@ exposed to clients by <code>fuchsia.media.AudioDeviceEnumerator</code>, in
 
 
 
-### ResetConfiguration {#ResetConfiguration}
+### ResetConfiguration {#fuchsia.virtualaudio/Output.ResetConfiguration}
 
 <p>Return a configuration to its default settings. This call has no effect
 on active devices. In other words, it must be called before calling
@@ -2358,7 +2358,7 @@ on active devices. In other words, it must be called before calling
 
 
 
-### SetClockDomain {#SetClockDomain}
+### SetClockDomain {#fuchsia.virtualaudio/Output.SetClockDomain}
 
 <p>Set the virtual audio device's clock domain, an int32 provided by the
 clock tree, with special values 0 for the MONOTONIC clock domain and
@@ -2381,7 +2381,7 @@ this device (or more accurately, for this domain).</p>
 
 
 
-### SetDeviceName {#SetDeviceName}
+### SetDeviceName {#fuchsia.virtualaudio/Output.SetDeviceName}
 
 <p>Set the virtual audio device's name. This corresponds to the value
 associated with the device node for this virtual device. This must be
@@ -2399,7 +2399,7 @@ called before calling <code>Add()</code>, or after <code>Remove()</code>.</p>
 
 
 
-### SetExternalDelay {#SetExternalDelay}
+### SetExternalDelay {#fuchsia.virtualaudio/Output.SetExternalDelay}
 
 <p>Set the virtual audio device's external delay, in nanoseconds. This must
 be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device
@@ -2418,7 +2418,7 @@ is activated, this value is returned by the driver in response to an
 
 
 
-### SetFifoDepth {#SetFifoDepth}
+### SetFifoDepth {#fuchsia.virtualaudio/Output.SetFifoDepth}
 
 <p>Set the virtual audio device's fifo depth, in bytes. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is
@@ -2437,7 +2437,7 @@ to an <code>AUDIO_RB_CMD_GET_FIFO_DEPTH</code> command on the ring buffer channe
 
 
 
-### SetGainProperties {#SetGainProperties}
+### SetGainProperties {#fuchsia.virtualaudio/Output.SetGainProperties}
 
 <p>Set gain properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, gain
@@ -2495,7 +2495,7 @@ in an <code>AudioGainInfo</code> struct by <code>GetDeviceGain()</code> and the
 
 
 
-### SetManufacturer {#SetManufacturer}
+### SetManufacturer {#fuchsia.virtualaudio/Output.SetManufacturer}
 
 <p>Set the virtual audio device's manufacturer name. This must be called
 before calling <code>Add()</code>, or after <code>Remove()</code>. Once a device is activated,
@@ -2518,7 +2518,7 @@ in an <code>AudioDeviceInfo</code> struct by <code>GetDevices()</code> and the
 
 
 
-### SetNotificationFrequency {#SetNotificationFrequency}
+### SetNotificationFrequency {#fuchsia.virtualaudio/Output.SetNotificationFrequency}
 
 <p>Override the position notification frequency set by AudioCore for this
 stream, with the given value. Although this method can be called at any
@@ -2539,7 +2539,7 @@ the <code>-&gt;OnBufferCreated</code> event.</p>
 
 
 
-### SetPlugProperties {#SetPlugProperties}
+### SetPlugProperties {#fuchsia.virtualaudio/Output.SetPlugProperties}
 
 <p>Set plug properties for this virtual device. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, plug
@@ -2577,7 +2577,7 @@ the <code>-&gt;OnDefaultDeviceChanged()</code> event.</p>
 
 
 
-### SetProduct {#SetProduct}
+### SetProduct {#fuchsia.virtualaudio/Output.SetProduct}
 
 <p>Set the virtual audio device's product name. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, this
@@ -2600,7 +2600,7 @@ event.</p>
 
 
 
-### SetRingBufferRestrictions {#SetRingBufferRestrictions}
+### SetRingBufferRestrictions {#fuchsia.virtualaudio/Output.SetRingBufferRestrictions}
 
 <p>Set restrictions for the device ring buffer. This must be called before
 calling <code>Add()</code>, or after <code>Remove()</code>. Once the device is activated, the
@@ -2630,7 +2630,7 @@ Note: both min_frames and max_frames must be multiples of modulo_frames.</p>
 
 
 
-### SetUniqueId {#SetUniqueId}
+### SetUniqueId {#fuchsia.virtualaudio/Output.SetUniqueId}
 
 <p>Set the virtual audio device's unique ID, a 16-character string. This
 must be called before calling <code>Add()</code>, or after <code>Remove()</code>. Once the

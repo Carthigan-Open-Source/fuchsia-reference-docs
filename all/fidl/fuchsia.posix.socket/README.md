@@ -17,7 +17,7 @@ support Linux-specific arguments to {Get,Set}SockOpt.</p>
 use the BSD sockets API to interact with sockets. We plan to change this protocol substantially
 and clients that couple directly to this protocol will make those changes more difficult.</p>
 
-### Bind {#Bind}
+### Bind {#fuchsia.posix.socket/BaseSocket.Bind}
 
 <p>Sets the local address used for the socket.</p>
 
@@ -42,7 +42,7 @@ and clients that couple directly to this protocol will make those changes more d
             </td>
         </tr></table>
 
-### Clone {#Clone}
+### Clone {#fuchsia.posix.socket/BaseSocket.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -78,7 +78,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.posix.socket/BaseSocket.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -99,7 +99,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Connect {#Connect}
+### Connect {#fuchsia.posix.socket/BaseSocket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
 
@@ -124,7 +124,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.posix.socket/BaseSocket.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -146,7 +146,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.posix.socket/BaseSocket.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -172,7 +172,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetPeerName {#GetPeerName}
+### GetPeerName {#fuchsia.posix.socket/BaseSocket.GetPeerName}
 
 <p>Retrieves the remote socket address.</p>
 
@@ -192,7 +192,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetSockName {#GetSockName}
+### GetSockName {#fuchsia.posix.socket/BaseSocket.GetSockName}
 
 <p>Retrieves the local socket address.</p>
 
@@ -212,7 +212,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#GetSockOpt}
+### GetSockOpt {#fuchsia.posix.socket/BaseSocket.GetSockOpt}
 
 <p>Retrieves the value of a socket option.</p>
 
@@ -242,7 +242,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.posix.socket/BaseSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -270,7 +270,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.posix.socket/BaseSocket.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -302,7 +302,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.posix.socket/BaseSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -326,7 +326,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.posix.socket/BaseSocket.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -358,7 +358,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSockOpt {#SetSockOpt}
+### SetSockOpt {#fuchsia.posix.socket/BaseSocket.SetSockOpt}
 
 <p>Sets the value of a socket option.</p>
 
@@ -393,7 +393,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.posix.socket/BaseSocket.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -422,7 +422,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 additional information about the state of the socket such as readiness or shutdown-ness.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
 
-### Bind {#Bind}
+### Bind {#fuchsia.posix.socket/DatagramSocket.Bind}
 
 <p>Sets the local address used for the socket.</p>
 
@@ -447,7 +447,7 @@ additional information about the state of the socket such as readiness or shutdo
             </td>
         </tr></table>
 
-### Clone {#Clone}
+### Clone {#fuchsia.posix.socket/DatagramSocket.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -483,7 +483,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.posix.socket/DatagramSocket.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -504,7 +504,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Connect {#Connect}
+### Connect {#fuchsia.posix.socket/DatagramSocket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
 
@@ -529,7 +529,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.posix.socket/DatagramSocket.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -551,7 +551,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.posix.socket/DatagramSocket.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -577,7 +577,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetPeerName {#GetPeerName}
+### GetPeerName {#fuchsia.posix.socket/DatagramSocket.GetPeerName}
 
 <p>Retrieves the remote socket address.</p>
 
@@ -597,7 +597,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetSockName {#GetSockName}
+### GetSockName {#fuchsia.posix.socket/DatagramSocket.GetSockName}
 
 <p>Retrieves the local socket address.</p>
 
@@ -617,7 +617,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#GetSockOpt}
+### GetSockOpt {#fuchsia.posix.socket/DatagramSocket.GetSockOpt}
 
 <p>Retrieves the value of a socket option.</p>
 
@@ -647,7 +647,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.posix.socket/DatagramSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -675,7 +675,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.posix.socket/DatagramSocket.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -707,7 +707,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.posix.socket/DatagramSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -731,7 +731,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### RecvMsg {#RecvMsg}
+### RecvMsg {#fuchsia.posix.socket/DatagramSocket.RecvMsg}
 
 <p>Receives a message from the socket.</p>
 
@@ -771,7 +771,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SendMsg {#SendMsg}
+### SendMsg {#fuchsia.posix.socket/DatagramSocket.SendMsg}
 
 <p>Sends a message on the socket.</p>
 
@@ -811,7 +811,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SendMsg2 {#SendMsg2}
+### SendMsg2 {#fuchsia.posix.socket/DatagramSocket.SendMsg2}
 
 <p>Sends a message on the socket.</p>
 
@@ -851,7 +851,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.posix.socket/DatagramSocket.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -883,7 +883,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSockOpt {#SetSockOpt}
+### SetSockOpt {#fuchsia.posix.socket/DatagramSocket.SetSockOpt}
 
 <p>Sets the value of a socket option.</p>
 
@@ -918,7 +918,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Shutdown {#Shutdown}
+### Shutdown {#fuchsia.posix.socket/DatagramSocket.Shutdown}
 
 <p>Shuts down part of the socket.</p>
 
@@ -943,7 +943,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.posix.socket/DatagramSocket.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -969,7 +969,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Provider implements the POSIX sockets API.</p>
 
-### InterfaceIndexToName {#InterfaceIndexToName}
+### InterfaceIndexToName {#fuchsia.posix.socket/Provider.InterfaceIndexToName}
 
 <p>Looks up an interface by its index and returns its name. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified index doesn't exist.</p>
@@ -995,7 +995,7 @@ specified index doesn't exist.</p>
             </td>
         </tr></table>
 
-### InterfaceNameToIndex {#InterfaceNameToIndex}
+### InterfaceNameToIndex {#fuchsia.posix.socket/Provider.InterfaceNameToIndex}
 
 <p>Looks up an interface by its name and returns its index. Returns <code>ZX_ERR_NOT_FOUND</code> if the
 specified name doesn't exist.</p>
@@ -1021,7 +1021,7 @@ specified name doesn't exist.</p>
             </td>
         </tr></table>
 
-### Socket2 {#Socket2}
+### Socket2 {#fuchsia.posix.socket/Provider.Socket2}
 
 <p>Requests a socket with the specified parameters. Error values are defined in errno.h.</p>
 
@@ -1066,7 +1066,7 @@ of the socket such as connectedness and the presence of incoming connections in 
 listening socket.</p>
 <p>All methods on this type are nonblocking; their exact behaviors match their Linux counterparts.</p>
 
-### Accept {#Accept}
+### Accept {#fuchsia.posix.socket/StreamSocket.Accept}
 
 <p>Accepts a buffered incoming connection.</p>
 
@@ -1091,7 +1091,7 @@ listening socket.</p>
             </td>
         </tr></table>
 
-### Bind {#Bind}
+### Bind {#fuchsia.posix.socket/StreamSocket.Bind}
 
 <p>Sets the local address used for the socket.</p>
 
@@ -1116,7 +1116,7 @@ listening socket.</p>
             </td>
         </tr></table>
 
-### Clone {#Clone}
+### Clone {#fuchsia.posix.socket/StreamSocket.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -1152,7 +1152,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.posix.socket/StreamSocket.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -1173,7 +1173,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Connect {#Connect}
+### Connect {#fuchsia.posix.socket/StreamSocket.Connect}
 
 <p>Initiates a connection to a remote address.</p>
 
@@ -1198,7 +1198,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.posix.socket/StreamSocket.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -1220,7 +1220,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.posix.socket/StreamSocket.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -1246,7 +1246,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetPeerName {#GetPeerName}
+### GetPeerName {#fuchsia.posix.socket/StreamSocket.GetPeerName}
 
 <p>Retrieves the remote socket address.</p>
 
@@ -1266,7 +1266,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetSockName {#GetSockName}
+### GetSockName {#fuchsia.posix.socket/StreamSocket.GetSockName}
 
 <p>Retrieves the local socket address.</p>
 
@@ -1286,7 +1286,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetSockOpt {#GetSockOpt}
+### GetSockOpt {#fuchsia.posix.socket/StreamSocket.GetSockOpt}
 
 <p>Retrieves the value of a socket option.</p>
 
@@ -1316,7 +1316,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### Listen {#Listen}
+### Listen {#fuchsia.posix.socket/StreamSocket.Listen}
 
 <p>Begins listening for new incoming connections. At most <code>backlog</code> connections will be
 buffered.</p>
@@ -1342,7 +1342,7 @@ buffered.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.posix.socket/StreamSocket.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -1370,7 +1370,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.posix.socket/StreamSocket.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -1402,7 +1402,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.posix.socket/StreamSocket.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -1426,7 +1426,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.posix.socket/StreamSocket.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -1458,7 +1458,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetSockOpt {#SetSockOpt}
+### SetSockOpt {#fuchsia.posix.socket/StreamSocket.SetSockOpt}
 
 <p>Sets the value of a socket option.</p>
 
@@ -1493,7 +1493,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.posix.socket/StreamSocket.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>

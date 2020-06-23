@@ -14,7 +14,7 @@ unable to upload events, it will try persisting them for later re-upload.
 For similar behavior, see Chromium's MetricsService:
 https://chromium.googlesource.com/chromium/src.git/+/refs/heads/master/components/metrics/metrics_service.cc</p>
 
-### OnCloseSoon {#OnCloseSoon}
+### OnCloseSoon {#fuchsia.legacymetrics/MetricsRecorder.OnCloseSoon}
 
 <p>Indicates that this service will close all connections soon. Upon
 receiving this event, each client should call Record() once for any
@@ -29,7 +29,7 @@ timeout starting from the moment it broadcasts this event.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Record {#Record}
+### Record {#fuchsia.legacymetrics/MetricsRecorder.Record}
 
 <p>Processes and enqueues a batch of events for upload. Returns after the
 provided metrics are successfully processed by the service. Clients

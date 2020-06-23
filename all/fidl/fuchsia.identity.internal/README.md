@@ -13,7 +13,7 @@ an AccountHandler needs to perform its role in the system.</p>
 <p>This service is supplied into the namespace of AccountHandler by the
 component that launches it (i.e. the AccountManager).</p>
 
-### GetOauth {#GetOauth}
+### GetOauth {#fuchsia.identity.internal/AccountHandlerContext.GetOauth}
 
 <p>Connects to the <code>Oauth</code> implementation for a particular service provider,
 launching it if necessary.</p>
@@ -47,7 +47,7 @@ set in an AuthProviderConfig.auth_provider_type
             </td>
         </tr></table>
 
-### GetOauthOpenIdConnect {#GetOauthOpenIdConnect}
+### GetOauthOpenIdConnect {#fuchsia.identity.internal/AccountHandlerContext.GetOauthOpenIdConnect}
 
 <p>Connects to the <code>OauthOpenIdConnect</code> implementation for a particular
 service provider, launching it if necessary.</p>
@@ -82,7 +82,7 @@ AuthProviderConfig.auth_provider_type
             </td>
         </tr></table>
 
-### GetOpenIdConnect {#GetOpenIdConnect}
+### GetOpenIdConnect {#fuchsia.identity.internal/AccountHandlerContext.GetOpenIdConnect}
 
 <p>Connects to the <code>OpenIdConnect</code> implementation for a particular service
 provider, launching it if necessary.</p>
@@ -117,7 +117,7 @@ AuthProviderConfig.auth_provider_type
             </td>
         </tr></table>
 
-### GetStorageUnlockAuthMechanism {#GetStorageUnlockAuthMechanism}
+### GetStorageUnlockAuthMechanism {#fuchsia.identity.internal/AccountHandlerContext.GetStorageUnlockAuthMechanism}
 
 <p>Connects to a <code>StorageUnlockMechanism</code> implementation identified by its
 auth mechanism ID, launching the associated Authenticator if necessary.</p>
@@ -218,7 +218,7 @@ persistent on this device, then it is saved to disk.</li>
 terminate.</li>
 </ul>
 
-### CreateAccount {#CreateAccount}
+### CreateAccount {#fuchsia.identity.internal/AccountHandlerControl.CreateAccount}
 
 <p>Creates a completely new Fuchsia account, optionally protecting the
 account with a single enrollment of an authentication mechanism.</p>
@@ -251,7 +251,7 @@ state.</p>
             </td>
         </tr></table>
 
-### EncryptAccountData {#EncryptAccountData}
+### EncryptAccountData {#fuchsia.identity.internal/AccountHandlerControl.EncryptAccountData}
 
 <p>Serializes and encrypts the account contained in the AccountHandler for
 transfer.  The account will be serialized as <code>AccountData</code> and
@@ -284,7 +284,7 @@ state.</p>
             </td>
         </tr></table>
 
-### FinalizeAccountTransfer {#FinalizeAccountTransfer}
+### FinalizeAccountTransfer {#fuchsia.identity.internal/AccountHandlerControl.FinalizeAccountTransfer}
 
 <p>Completes the account transfer started through
 <code>PrepareForAccountTransfer</code> and <code>PerformAccountTransfer</code>.  This saves
@@ -311,7 +311,7 @@ state.</p>
             </td>
         </tr></table>
 
-### GetAccount {#GetAccount}
+### GetAccount {#fuchsia.identity.internal/AccountHandlerControl.GetAccount}
 
 <p>Connects an interface to read properties of and perform operations on
 the account handled by this handler. The AccountHandler must be in the
@@ -349,7 +349,7 @@ state.</p>
             </td>
         </tr></table>
 
-### GetGlobalIdHash {#GetGlobalIdHash}
+### GetGlobalIdHash {#fuchsia.identity.internal/AccountHandlerControl.GetGlobalIdHash}
 
 <p>Generates a hash of the global account ID using the provided salt.
 Returning a hash of the global ID lets the account system determine
@@ -384,7 +384,7 @@ states.</p>
             </td>
         </tr></table>
 
-### GetPublicKey {#GetPublicKey}
+### GetPublicKey {#fuchsia.identity.internal/AccountHandlerControl.GetPublicKey}
 
 <p>Retrieves the public key associated with this account on this device.
 The public key is exposed so that the target AccountHandler's key can
@@ -412,7 +412,7 @@ with this account on this device.</p>
             </td>
         </tr></table>
 
-### LockAccount {#LockAccount}
+### LockAccount {#fuchsia.identity.internal/AccountHandlerControl.LockAccount}
 
 <p>Reach the <code>Locked</code> state, closing any open <code>Account</code> and <code>Persona</code> channels for the account.</p>
 <p>Fails with FAILED_PRECONDITION if the AccountHandler is not in the <code>Initialized</code> or
@@ -434,7 +434,7 @@ with this account on this device.</p>
             </td>
         </tr></table>
 
-### PerformAccountTransfer {#PerformAccountTransfer}
+### PerformAccountTransfer {#fuchsia.identity.internal/AccountHandlerControl.PerformAccountTransfer}
 
 <p>Loads the encrypted account into memory, but does not make it available
 for use yet.  The account data passed in is expected to be serialized as
@@ -469,7 +469,7 @@ using <code>EncryptAccountData</code>.</p>
             </td>
         </tr></table>
 
-### Preload {#Preload}
+### Preload {#fuchsia.identity.internal/AccountHandlerControl.Preload}
 
 <p>Loads pre-auth data, which allows the account to be unlocked later.</p>
 <p>This moves the AccountHandler from the <code>Uninitialized</code> state to the <code>Locked</code> state.</p>
@@ -492,7 +492,7 @@ state.</p>
             </td>
         </tr></table>
 
-### PrepareForAccountTransfer {#PrepareForAccountTransfer}
+### PrepareForAccountTransfer {#fuchsia.identity.internal/AccountHandlerControl.PrepareForAccountTransfer}
 
 <p>Prepares the AccountHandler to receive an account from another device through
 direct transfer.  This moves the AccountHandler from the <code>Uninitialized</code>
@@ -533,7 +533,7 @@ state.</p>
             </td>
         </tr></table>
 
-### RemoveAccount {#RemoveAccount}
+### RemoveAccount {#fuchsia.identity.internal/AccountHandlerControl.RemoveAccount}
 
 <p>Deletes all persistent information about the Fuchsia account handled by
 this handler, including all credentials and global identifiers.
@@ -567,7 +567,7 @@ of the credentials may have been deleted.</p>
             </td>
         </tr></table>
 
-### Terminate {#Terminate}
+### Terminate {#fuchsia.identity.internal/AccountHandlerControl.Terminate}
 
 <p>Signals that the AccountHandler should tear itself down. After the
 receiver responds by closing its handle, the caller may terminate the
@@ -580,7 +580,7 @@ component if it hasn't already exited.</p>
 
 
 
-### UnlockAccount {#UnlockAccount}
+### UnlockAccount {#fuchsia.identity.internal/AccountHandlerControl.UnlockAccount}
 
 <p>Reach the <code>Initialized</code> state, attempting authentication and unlocking the account where
 necessary.</p>

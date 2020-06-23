@@ -19,7 +19,7 @@ state often use this interface directly. These clients use the
 <code>CreateWithoutStarting</code> method to create the process without actually
 starting it.</p>
 
-### AddArgs {#AddArgs}
+### AddArgs {#fuchsia.process/Launcher.AddArgs}
 
 <p>Adds the given arguments to the command-line for the process.</p>
 <p>Calling this method multiple times concatenates the arguments.</p>
@@ -36,7 +36,7 @@ starting it.</p>
 
 
 
-### AddEnvirons {#AddEnvirons}
+### AddEnvirons {#fuchsia.process/Launcher.AddEnvirons}
 
 <p>Adds the given variables to the environment variables for the process.</p>
 <p>Calling this method multiple times concatenates the variables.</p>
@@ -53,7 +53,7 @@ starting it.</p>
 
 
 
-### AddHandles {#AddHandles}
+### AddHandles {#fuchsia.process/Launcher.AddHandles}
 
 <p>Adds the given handles to the startup handles for the process.</p>
 <p>Calling this method multiple times concatenates the handles.</p>
@@ -70,7 +70,7 @@ starting it.</p>
 
 
 
-### AddNames {#AddNames}
+### AddNames {#fuchsia.process/Launcher.AddNames}
 
 <p>Adds the given names to the namespace for the process.</p>
 <p>The paths in the namespace must be non-overlapping. See
@@ -89,7 +89,7 @@ starting it.</p>
 
 
 
-### CreateWithoutStarting {#CreateWithoutStarting}
+### CreateWithoutStarting {#fuchsia.process/Launcher.CreateWithoutStarting}
 
 <p>Creates the process described by <code>info</code> but does not start it.</p>
 <p>After processing this message, the <code>Launcher</code> is reset to its initial
@@ -124,7 +124,7 @@ in <code>ProcessStartData</code> to actually start the process.</p>
             </td>
         </tr></table>
 
-### Launch {#Launch}
+### Launch {#fuchsia.process/Launcher.Launch}
 
 <p>Creates and starts the process described by <code>info</code>.</p>
 <p>After processing this message, the <code>Launcher</code> is reset to its initial
@@ -173,7 +173,7 @@ associated shared libraries.</p>
 <code>fdio_spawn_etc</code> use this interface internally when they try to run a file
 with a <code>#!resolve</code> directive.</p>
 
-### Resolve {#Resolve}
+### Resolve {#fuchsia.process/Resolver.Resolve}
 
 <p>Resolves the given <code>name</code> to an <code>executable</code> and an shared library
 loader.</p>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.rpmb/rpmb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.rpmb/rpmb.fidl#48)*
 
 
-### GetDeviceInfo {#GetDeviceInfo}
+### GetDeviceInfo {#fuchsia.hardware.rpmb/Rpmb.GetDeviceInfo}
 
 
 #### Request
@@ -28,7 +28,7 @@
             </td>
         </tr></table>
 
-### Request {#Request}
+### Request {#fuchsia.hardware.rpmb/Rpmb.Request}
 
 
 #### Request

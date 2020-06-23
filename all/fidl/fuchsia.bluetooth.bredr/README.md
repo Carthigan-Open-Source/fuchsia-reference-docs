@@ -11,7 +11,7 @@
 <p>Represents a service which is registered by this profile.  Closing this protocol will remove the
 service registration.</p>
 
-### Connected {#Connected}
+### Connected {#fuchsia.bluetooth.bredr/ConnectionReceiver.Connected}
 
 <p>Called when a peer connects to this service.  The channel connected is delivered
 with parameters in <code>channel</code>.
@@ -50,7 +50,7 @@ Dropping <code>MockPeer</code> will unregister the peer from the Profile Test Se
 <li>Any actively connected <code>ProfileProxy</code> will be disconnected and dropped.</li>
 </ul>
 
-### ConnectProxy {#ConnectProxy}
+### ConnectProxy {#fuchsia.bluetooth.bredr/MockPeer.ConnectProxy}
 
 <p>Connect a channel to the <a class='link' href='#fuchsia.bluetooth.bredr.Profile'>fuchsia.bluetooth.bredr.Profile</a> protocol for
 manipulation of the mock peer.</p>
@@ -81,7 +81,7 @@ signaling the failure.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### LaunchProfile {#LaunchProfile}
+### LaunchProfile {#fuchsia.bluetooth.bredr/MockPeer.LaunchProfile}
 
 <p>Launch a profile specified by the component url.</p>
 <ul>
@@ -120,7 +120,7 @@ be a Bluetooth Profile component.</li>
 behavior of a peer in the piconet.
 Dropping <code>PeerObserver</code> will stop any subsequent updates for the peer.</p>
 
-### ComponentTerminated {#ComponentTerminated}
+### ComponentTerminated {#fuchsia.bluetooth.bredr/PeerObserver.ComponentTerminated}
 
 <p>Called when a component, launched by <code>MockPeer.LaunchProfile</code>, has terminated
 for any reason. <code>ComponentTerminated</code> does not provide information regarding
@@ -145,7 +145,7 @@ why a component has terminated and should not be used for debugging.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### PeerConnected {#PeerConnected}
+### PeerConnected {#fuchsia.bluetooth.bredr/PeerObserver.PeerConnected}
 
 <p>Called when a peer has connected to a service.</p>
 <ul>
@@ -174,7 +174,7 @@ why a component has terminated and should not be used for debugging.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ServiceFound {#ServiceFound}
+### ServiceFound {#fuchsia.bluetooth.bredr/PeerObserver.ServiceFound}
 
 <p>The peer discovered the services of another peer in the piconet.</p>
 <ul>
@@ -217,7 +217,7 @@ are present on the peer record.</li>
 profile discoverable by peers. Registered services can receive L2CAP connections made to the
 advertised records, and can open new connections on peers.</p>
 
-### Advertise {#Advertise}
+### Advertise {#fuchsia.bluetooth.bredr/Profile.Advertise}
 
 <p>Register a set of services.
 These services will be discoverable via Service Discovery Protocol server.
@@ -259,7 +259,7 @@ suitable epitaph.</p>
 
 
 
-### Connect {#Connect}
+### Connect {#fuchsia.bluetooth.bredr/Profile.Connect}
 
 <p>Connect an L2CAP channel to the connected peer identified by <code>peer_id</code> using the desired
 channel <code>parameters</code> listed.  Dynamic PSMs can be specified for the <code>psm</code> to connect to.
@@ -297,7 +297,7 @@ or an error code if the channel could not be connected.</p>
             </td>
         </tr></table>
 
-### Search {#Search}
+### Search {#fuchsia.bluetooth.bredr/Profile.Search}
 
 <p>Register a search for services on newly connected peers.  The SearchResults protocol will be
 used to report results for this search.  Any service result with a service matching
@@ -337,7 +337,7 @@ that use the <a class='link' href='#fuchsia.bluetooth.bredr.Profile'>fuchsia.blu
 A mock piconet is created in which registered peers can discover and interact with
 each other.</p>
 
-### RegisterPeer {#RegisterPeer}
+### RegisterPeer {#fuchsia.bluetooth.bredr/ProfileTest.RegisterPeer}
 
 <p>Creates a new fake peer in the Profile Test Server database. An empty response is
 sent to indicate when registration is complete.</p>
@@ -383,7 +383,7 @@ Dropping the <code>observer</code> will cease the updates from the server for th
 <p>Represents an active search which can produce results when peers are connected.  Closing this
 protocol will result in the associated search not being performed on new connected peers.</p>
 
-### ServiceFound {#ServiceFound}
+### ServiceFound {#fuchsia.bluetooth.bredr/SearchResults.ServiceFound}
 
 <p>Called when a search this client added finds a matching service on a peer.
 <code>peer_id</code> is the peer the service was found on.

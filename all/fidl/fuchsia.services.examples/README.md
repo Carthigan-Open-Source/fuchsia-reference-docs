@@ -9,7 +9,7 @@
 *Defined in [fuchsia.services.examples/mind_reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/public/dart/fuchsia_services/examples/mind_reader/fidl/mind_reader.fidl#8)*
 
 
-### ReadMind {#ReadMind}
+### ReadMind {#fuchsia.services.examples/MindReader.ReadMind}
 
 <p>When this method is called the service will attempt to guess
 what the calling process is thinking.</p>
@@ -34,7 +34,7 @@ what the calling process is thinking.</p>
 *Defined in [fuchsia.services.examples/mind_reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/public/dart/fuchsia_services/examples/mind_reader/fidl/mind_reader.fidl#15)*
 
 
-### CurrentThought {#CurrentThought}
+### CurrentThought {#fuchsia.services.examples/ThoughtLeaker.CurrentThought}
 
 <p>This service is used to leak the current thought of the process.
 If this service is exposed to the [MindReader] it will connect

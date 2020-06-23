@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.example6/example-6.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/example-6.test.fidl#9)*
 
 
-### Say {#Say}
+### Say {#fidl.examples.example6/Hello.Say}
 
 
 #### Request

@@ -13,7 +13,7 @@
 It may be manipulated via the debuglog object returned from
 the <code>DebuglogInfo</code> member in <a class='link' href='#Representation'>Representation</a>.</p>
 
-### Close {#Close}
+### Close {#fuchsia.io2/Debuglog.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -30,7 +30,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.io2/Debuglog.Describe}
 
 <p>Returns extra connection information and auxiliary handles.</p>
 <ul>
@@ -68,7 +68,7 @@ associated error.</p>
             </td>
         </tr></table>
 
-### GetAttributes {#GetAttributes}
+### GetAttributes {#fuchsia.io2/Debuglog.GetAttributes}
 
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
@@ -103,7 +103,7 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io2/Debuglog.GetToken}
 
 <p>Acquires a token which can be used to identify this connection at
 a later point in time.</p>
@@ -126,7 +126,7 @@ the connection, hence carries the rights information on this connection.</p>
             </td>
         </tr></table>
 
-### OnConnectionInfo {#OnConnectionInfo}
+### OnConnectionInfo {#fuchsia.io2/Debuglog.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
@@ -150,7 +150,7 @@ always manifested as an epitaph.</p>
             </td>
         </tr></table>
 
-### Reopen {#Reopen}
+### Reopen {#fuchsia.io2/Debuglog.Reopen}
 
 <p>Creates another connection to the same node.</p>
 <ul>
@@ -181,7 +181,7 @@ independent seek offsets.</p>
 
 
 
-### Sync {#Sync}
+### Sync {#fuchsia.io2/Debuglog.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -207,7 +207,7 @@ between operations.</p>
             </td>
         </tr></table>
 
-### UpdateAttributes {#UpdateAttributes}
+### UpdateAttributes {#fuchsia.io2/Debuglog.UpdateAttributes}
 
 <p>Updates information about the node.</p>
 <ul>
@@ -242,7 +242,7 @@ the intent to update the corresponding attribute.</li>
 
 <p>A <a class='link' href='#Node'>Node</a> that is capable of containing other nodes.</p>
 
-### Close {#Close}
+### Close {#fuchsia.io2/Directory.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -259,7 +259,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.io2/Directory.Describe}
 
 <p>Returns extra connection information and auxiliary handles.</p>
 <ul>
@@ -297,7 +297,7 @@ associated error.</p>
             </td>
         </tr></table>
 
-### Enumerate {#Enumerate}
+### Enumerate {#fuchsia.io2/Directory.Enumerate}
 
 <p>Initiates a directory listing operation over the input channel,
 starting at seek offset 0.</p>
@@ -321,7 +321,7 @@ absent, <code>iterator</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</
 
 
 
-### GetAttributes {#GetAttributes}
+### GetAttributes {#fuchsia.io2/Directory.GetAttributes}
 
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
@@ -356,7 +356,7 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io2/Directory.GetToken}
 
 <p>Acquires a token which can be used to identify this connection at
 a later point in time.</p>
@@ -379,7 +379,7 @@ the connection, hence carries the rights information on this connection.</p>
             </td>
         </tr></table>
 
-### Link {#Link}
+### Link {#fuchsia.io2/Directory.Link}
 
 <p>Creates a link to a node named <code>src</code> by the name <code>dst</code>,
 in a directory represented by <code>dst_parent_token</code>.</p>
@@ -434,7 +434,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
-### OnConnectionInfo {#OnConnectionInfo}
+### OnConnectionInfo {#fuchsia.io2/Directory.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
@@ -458,7 +458,7 @@ always manifested as an epitaph.</p>
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.io2/Directory.Open}
 
 <p>Opens or creates a new node relative to this directory node.</p>
 <ul>
@@ -516,7 +516,7 @@ what is allowed.</li>
 
 
 
-### Rename {#Rename}
+### Rename {#fuchsia.io2/Directory.Rename}
 
 <p>Renames a node named <code>src</code> to the name <code>dst</code>, in a directory represented
 by <code>dst_parent_token</code>.</p>
@@ -567,7 +567,7 @@ connection, and the connection identified by <code>dst_parent_token</code>:</p>
             </td>
         </tr></table>
 
-### Reopen {#Reopen}
+### Reopen {#fuchsia.io2/Directory.Reopen}
 
 <p>Creates another connection to the same node.</p>
 <ul>
@@ -598,7 +598,7 @@ independent seek offsets.</p>
 
 
 
-### Sync {#Sync}
+### Sync {#fuchsia.io2/Directory.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -624,7 +624,7 @@ between operations.</p>
             </td>
         </tr></table>
 
-### Unlink {#Unlink}
+### Unlink {#fuchsia.io2/Directory.Unlink}
 
 <p>Removes a child node from the this directory's list of entries.</p>
 <p>Note: this does not guarantee that the underlying object is destroyed.
@@ -675,7 +675,7 @@ containing a remote channel.</li>
             </td>
         </tr></table>
 
-### UpdateAttributes {#UpdateAttributes}
+### UpdateAttributes {#fuchsia.io2/Directory.UpdateAttributes}
 
 <p>Updates information about the node.</p>
 <ul>
@@ -705,7 +705,7 @@ the intent to update the corresponding attribute.</li>
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.io2/Directory.Watch}
 
 <p>Watches a directory, monitoring events for children being added or
 removed on the server end of the <code>watcher</code> channel.</p>
@@ -739,7 +739,7 @@ absent, <code>watcher</code> will be closed with a <code>ZX_ERR_ACCESS_DENIED</c
 *Defined in [fuchsia.io2/directory-iterator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory-iterator.fidl#9)*
 
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.io2/DirectoryIterator.GetNext}
 
 <p>Reads a collection of variably sized directory entries into a buffer.</p>
 <p>The number of entries in a directory may be very large: akin to
@@ -776,7 +776,7 @@ events happening in the filesystem. Clients can register new watchers
 using the <a class='link' href='#Directory.Watch'>Directory.Watch</a> method, where they can
 filter which events they want to receive notifications for.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.io2/DirectoryWatcher.GetNext}
 
 <p>A hanging get to obtain the next batch of events.</p>
 <p>The caller should always use a receiving buffer size as large as the
@@ -813,7 +813,7 @@ with a <code>ZX_ERR_PEER_CLOSED</code> epitaph.</p>
 <p>A <a class='link' href='#Node'>Node</a> which contains a sequence of bytes of definite
 length.</p>
 
-### Close {#Close}
+### Close {#fuchsia.io2/File.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -830,7 +830,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.io2/File.Describe}
 
 <p>Returns extra connection information and auxiliary handles.</p>
 <ul>
@@ -868,7 +868,7 @@ associated error.</p>
             </td>
         </tr></table>
 
-### GetAttributes {#GetAttributes}
+### GetAttributes {#fuchsia.io2/File.GetAttributes}
 
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
@@ -903,7 +903,7 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
-### GetMemRange {#GetMemRange}
+### GetMemRange {#fuchsia.io2/File.GetMemRange}
 
 <p>Acquires a <a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a> representing this file, if
 there is one, with the requested access rights.</p>
@@ -944,7 +944,7 @@ there is one, with the requested access rights.</p>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io2/File.GetToken}
 
 <p>Acquires a token which can be used to identify this connection at
 a later point in time.</p>
@@ -967,7 +967,7 @@ the connection, hence carries the rights information on this connection.</p>
             </td>
         </tr></table>
 
-### OnConnectionInfo {#OnConnectionInfo}
+### OnConnectionInfo {#fuchsia.io2/File.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
@@ -991,7 +991,7 @@ always manifested as an epitaph.</p>
             </td>
         </tr></table>
 
-### Read {#Read}
+### Read {#fuchsia.io2/File.Read}
 
 <p>Reads up to 'count' bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
@@ -1030,7 +1030,7 @@ read access without actually read anything, and return an empty
             </td>
         </tr></table>
 
-### ReadAt {#ReadAt}
+### ReadAt {#fuchsia.io2/File.ReadAt}
 
 <p>Reads up to 'count' bytes at the provided offset.
 Does not affect the seek offset.</p>
@@ -1073,7 +1073,7 @@ read access without actually reading anything, and return an empty
             </td>
         </tr></table>
 
-### Reopen {#Reopen}
+### Reopen {#fuchsia.io2/File.Reopen}
 
 <p>Creates another connection to the same node.</p>
 <ul>
@@ -1104,7 +1104,7 @@ independent seek offsets.</p>
 
 
 
-### Resize {#Resize}
+### Resize {#fuchsia.io2/File.Resize}
 
 <p>Shrinks or grows the file size to 'length' bytes.</p>
 <p>If file size is reduced by this operation, the extra trailing data'
@@ -1134,7 +1134,7 @@ as if it was zeroed.</p>
             </td>
         </tr></table>
 
-### Seek {#Seek}
+### Seek {#fuchsia.io2/File.Seek}
 
 <p>Moves the offset at which the next invocation of <a class='link' href='#Read'>Read</a> or <a class='link' href='#Write'>Write</a>
 will occur. The seek offset is specific to each file connection.</p>
@@ -1174,7 +1174,7 @@ of the file.</li>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.io2/File.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -1200,7 +1200,7 @@ between operations.</p>
             </td>
         </tr></table>
 
-### UpdateAttributes {#UpdateAttributes}
+### UpdateAttributes {#fuchsia.io2/File.UpdateAttributes}
 
 <p>Updates information about the node.</p>
 <ul>
@@ -1230,7 +1230,7 @@ the intent to update the corresponding attribute.</li>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Write {#fuchsia.io2/File.Write}
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.
@@ -1276,7 +1276,7 @@ is still updated if in append mode.</li>
             </td>
         </tr></table>
 
-### WriteAt {#WriteAt}
+### WriteAt {#fuchsia.io2/File.WriteAt}
 
 <p>Writes data at the provided offset.
 Does not affect the seek offset.</p>
@@ -1333,7 +1333,7 @@ No memory-specific methods are provided by this protocol.
 The client should access it via the the <a class='link' href='#MemoryInfo.buffer'>MemoryInfo.buffer</a> object in
 <a class='link' href='#Representation'>Representation</a>.</p>
 
-### Close {#Close}
+### Close {#fuchsia.io2/Memory.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -1350,7 +1350,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.io2/Memory.Describe}
 
 <p>Returns extra connection information and auxiliary handles.</p>
 <ul>
@@ -1388,7 +1388,7 @@ associated error.</p>
             </td>
         </tr></table>
 
-### GetAttributes {#GetAttributes}
+### GetAttributes {#fuchsia.io2/Memory.GetAttributes}
 
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
@@ -1423,7 +1423,7 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io2/Memory.GetToken}
 
 <p>Acquires a token which can be used to identify this connection at
 a later point in time.</p>
@@ -1446,7 +1446,7 @@ the connection, hence carries the rights information on this connection.</p>
             </td>
         </tr></table>
 
-### OnConnectionInfo {#OnConnectionInfo}
+### OnConnectionInfo {#fuchsia.io2/Memory.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
@@ -1470,7 +1470,7 @@ always manifested as an epitaph.</p>
             </td>
         </tr></table>
 
-### Reopen {#Reopen}
+### Reopen {#fuchsia.io2/Memory.Reopen}
 
 <p>Creates another connection to the same node.</p>
 <ul>
@@ -1501,7 +1501,7 @@ independent seek offsets.</p>
 
 
 
-### Sync {#Sync}
+### Sync {#fuchsia.io2/Memory.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -1527,7 +1527,7 @@ between operations.</p>
             </td>
         </tr></table>
 
-### UpdateAttributes {#UpdateAttributes}
+### UpdateAttributes {#fuchsia.io2/Memory.UpdateAttributes}
 
 <p>Updates information about the node.</p>
 <ul>
@@ -1563,7 +1563,7 @@ the intent to update the corresponding attribute.</li>
 <p>Node defines the minimal protocol for entities which can be accessed
 in a filesystem.</p>
 
-### Close {#Close}
+### Close {#fuchsia.io2/Node.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -1580,7 +1580,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.io2/Node.Describe}
 
 <p>Returns extra connection information and auxiliary handles.</p>
 <ul>
@@ -1618,7 +1618,7 @@ associated error.</p>
             </td>
         </tr></table>
 
-### GetAttributes {#GetAttributes}
+### GetAttributes {#fuchsia.io2/Node.GetAttributes}
 
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
@@ -1653,7 +1653,7 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io2/Node.GetToken}
 
 <p>Acquires a token which can be used to identify this connection at
 a later point in time.</p>
@@ -1676,7 +1676,7 @@ the connection, hence carries the rights information on this connection.</p>
             </td>
         </tr></table>
 
-### OnConnectionInfo {#OnConnectionInfo}
+### OnConnectionInfo {#fuchsia.io2/Node.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
@@ -1700,7 +1700,7 @@ always manifested as an epitaph.</p>
             </td>
         </tr></table>
 
-### Reopen {#Reopen}
+### Reopen {#fuchsia.io2/Node.Reopen}
 
 <p>Creates another connection to the same node.</p>
 <ul>
@@ -1731,7 +1731,7 @@ independent seek offsets.</p>
 
 
 
-### Sync {#Sync}
+### Sync {#fuchsia.io2/Node.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -1757,7 +1757,7 @@ between operations.</p>
             </td>
         </tr></table>
 
-### UpdateAttributes {#UpdateAttributes}
+### UpdateAttributes {#fuchsia.io2/Node.UpdateAttributes}
 
 <p>Updates information about the node.</p>
 <ul>
@@ -1795,7 +1795,7 @@ No pipe-specific methods are provided by this protocol. The client should
 access the pipe via the socket object returned from the <code>PipeInfo</code> member
 in <a class='link' href='#Representation'>Representation</a>.</p>
 
-### Close {#Close}
+### Close {#fuchsia.io2/Pipe.Close}
 
 <p>Terminates the connection to the node.</p>
 <p>After calling <code>Close</code>, the client must not send any other requests.
@@ -1812,7 +1812,7 @@ to calling <code>Close</code> without monitoring the status epitaph.</p>
 
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.io2/Pipe.Describe}
 
 <p>Returns extra connection information and auxiliary handles.</p>
 <ul>
@@ -1850,7 +1850,7 @@ associated error.</p>
             </td>
         </tr></table>
 
-### GetAttributes {#GetAttributes}
+### GetAttributes {#fuchsia.io2/Pipe.GetAttributes}
 
 <p>Acquires information about the node.</p>
 <p>The attributes of a node should be stable, independent of the
@@ -1885,7 +1885,7 @@ should not return more than necessary.</li>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io2/Pipe.GetToken}
 
 <p>Acquires a token which can be used to identify this connection at
 a later point in time.</p>
@@ -1908,7 +1908,7 @@ the connection, hence carries the rights information on this connection.</p>
             </td>
         </tr></table>
 
-### OnConnectionInfo {#OnConnectionInfo}
+### OnConnectionInfo {#fuchsia.io2/Pipe.OnConnectionInfo}
 
 <p>An event produced eagerly by the server if requested by
 <a class='link' href='#ConnectionFlags.GET_CONNECTION_INFO'>ConnectionFlags.GET_CONNECTION_INFO</a>. This event will be the
@@ -1932,7 +1932,7 @@ always manifested as an epitaph.</p>
             </td>
         </tr></table>
 
-### Reopen {#Reopen}
+### Reopen {#fuchsia.io2/Pipe.Reopen}
 
 <p>Creates another connection to the same node.</p>
 <ul>
@@ -1963,7 +1963,7 @@ independent seek offsets.</p>
 
 
 
-### Sync {#Sync}
+### Sync {#fuchsia.io2/Pipe.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method will return when the filesystem server has flushed the
@@ -1989,7 +1989,7 @@ between operations.</p>
             </td>
         </tr></table>
 
-### UpdateAttributes {#UpdateAttributes}
+### UpdateAttributes {#fuchsia.io2/Pipe.UpdateAttributes}
 
 <p>Updates information about the node.</p>
 <ul>

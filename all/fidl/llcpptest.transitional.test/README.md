@@ -11,7 +11,7 @@
 <p>Protocol with a non-transitional method and transitional method.
 Only the non-transitional method should need to be implemented.</p>
 
-### ImplementedMethod {#ImplementedMethod}
+### ImplementedMethod {#llcpptest.transitional.test/TransitionMethods.ImplementedMethod}
 
 
 #### Request
@@ -30,7 +30,7 @@ Only the non-transitional method should need to be implemented.</p>
             </td>
         </tr></table>
 
-### UnimplementedMethod {#UnimplementedMethod}
+### UnimplementedMethod {#llcpptest.transitional.test/TransitionMethods.UnimplementedMethod}
 
 
 #### Request

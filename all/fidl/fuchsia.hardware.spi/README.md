@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.spi/spi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.spi/spi.fidl#12)*
 
 
-### Exchange {#Exchange}
+### Exchange {#fuchsia.hardware.spi/Device.Exchange}
 
 <p>Full-duplex SPI transaction. Received data will exactly equal the length of the transmit
 buffer.</p>
@@ -40,7 +40,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### Receive {#Receive}
+### Receive {#fuchsia.hardware.spi/Device.Receive}
 
 <p>Half-duplex receive data from a SPI device; always reads the full size requested.</p>
 
@@ -70,7 +70,7 @@ buffer.</p>
             </td>
         </tr></table>
 
-### Transmit {#Transmit}
+### Transmit {#fuchsia.hardware.spi/Device.Transmit}
 
 <p>Half-duplex transmit data to a SPI device; always transmits the entire buffer on success.</p>
 

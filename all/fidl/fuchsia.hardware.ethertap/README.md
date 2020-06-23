@@ -10,7 +10,7 @@
 
 <p>Ethertap driver interface.</p>
 
-### OpenDevice {#OpenDevice}
+### OpenDevice {#fuchsia.hardware.ethertap/TapControl.OpenDevice}
 
 <p>Opens a named device with given <code>name</code> and <code>config</code>.
 <code>name</code> is only used for debugging purposes.
@@ -55,7 +55,7 @@ and no <code>device</code> is created.</p>
 channel over which this protocol is served, closing a <code>TapDevice</code> channel will trigger the
 destruction and deallocation of the underlying tap device.</p>
 
-### OnFrame {#OnFrame}
+### OnFrame {#fuchsia.hardware.ethertap/TapDevice.OnFrame}
 
 <p>Triggered when data is sent on this tap device.</p>
 
@@ -71,7 +71,7 @@ destruction and deallocation of the underlying tap device.</p>
             </td>
         </tr></table>
 
-### OnReportParams {#OnReportParams}
+### OnReportParams {#fuchsia.hardware.ethertap/TapDevice.OnReportParams}
 
 <p>If <code>OPT_REPORT_PARAM</code> is set on <code>options</code>, calls to EthernetImplcSetParam will be routed to
 this event, containing the set parameters request arguments.</p>
@@ -98,7 +98,7 @@ this event, containing the set parameters request arguments.</p>
             </td>
         </tr></table>
 
-### SetOnline {#SetOnline}
+### SetOnline {#fuchsia.hardware.ethertap/TapDevice.SetOnline}
 
 <p>Sets online status of ethertap device.</p>
 
@@ -114,7 +114,7 @@ this event, containing the set parameters request arguments.</p>
 
 
 
-### WriteFrame {#WriteFrame}
+### WriteFrame {#fuchsia.hardware.ethertap/TapDevice.WriteFrame}
 
 <p>Writes data to the tap device. If device is offline, data will just be discarded.</p>
 

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.auth/attestation_signer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.auth/attestation_signer.fidl#23)*
 
 
-### SignData {#SignData}
+### SignData {#fuchsia.auth/AttestationSigner.SignData}
 
 <p>Cryptographically signs the <code>plaintext</code> data sent in request using a
 crypto key configured at initialization.</p>
@@ -52,7 +52,7 @@ used for any subsequent authorize calls. The UI contexts created by this
 interface are used to display OAuth login and permission screens to the end
 user.</p>
 
-### GetAuthenticationUIContext {#GetAuthenticationUIContext}
+### GetAuthenticationUIContext {#fuchsia.auth/AuthenticationContextProvider.GetAuthenticationUIContext}
 
 
 #### Request
@@ -73,7 +73,7 @@ user.</p>
 <p>This interface is implemented by base shell. It is used to notify the
 base shell that a view for login needs to be started / stopped.</p>
 
-### StartOverlay {#StartOverlay}
+### StartOverlay {#fuchsia.auth/AuthenticationUIContext.StartOverlay}
 
 <p>Requests base shell to display <code>view_holder_token</code> for authentication.
 Another call to StartOverlay() will not be made until StopOverlay()
@@ -91,7 +91,7 @@ has been called.</p>
 
 
 
-### StopOverlay {#StopOverlay}
+### StopOverlay {#fuchsia.auth/AuthenticationUIContext.StopOverlay}
 
 <p>Requests base shell to stop displaying the auth view.</p>
 
@@ -114,7 +114,7 @@ Framework to components like Ledger and Agents. These components fetch
 OAuth tokens from any configured auth provider, and use the
 <code>auth_context_provider</code> initialized above for new authorizations.</p>
 
-### Authorize {#Authorize}
+### Authorize {#fuchsia.auth/TokenManager.Authorize}
 
 <p>The first step of OAuth is to get authorization from the user. For Fuchsia
 components, this is accomplished by displaying OAuth permissions in a view
@@ -183,7 +183,7 @@ provider backend system.</p>
             </td>
         </tr></table>
 
-### DeleteAllTokens {#DeleteAllTokens}
+### DeleteAllTokens {#fuchsia.auth/TokenManager.DeleteAllTokens}
 
 <p>Deletes and revokes all long lived and short lived tokens generated for
 an account and on behalf of a Fuchsia component. The component's OAuth
@@ -233,7 +233,7 @@ circumstances.</p>
             </td>
         </tr></table>
 
-### GetAccessToken {#GetAccessToken}
+### GetAccessToken {#fuchsia.auth/TokenManager.GetAccessToken}
 
 <p>Returns a downscoped access token from an auth provider for the given user
 <code>user_profile_id</code> and <code>scopes</code> to a Fuchsia component. The component's
@@ -283,7 +283,7 @@ token.</p>
             </td>
         </tr></table>
 
-### GetIdToken {#GetIdToken}
+### GetIdToken {#fuchsia.auth/TokenManager.GetIdToken}
 
 <p>Returns a JWT identity token from an auth provider to a Fuchsia component
 intended for the given <code>audience</code>. The component's OAuth configuration is
@@ -332,7 +332,7 @@ token.</p>
             </td>
         </tr></table>
 
-### ListProfileIds {#ListProfileIds}
+### ListProfileIds {#fuchsia.auth/TokenManager.ListProfileIds}
 
 <p>Returns a vector of all currently authorized user_profile_ids for a
 component's OAuth configuration provided in <code>app_config</code>.</p>
@@ -370,7 +370,7 @@ component's OAuth configuration provided in <code>app_config</code>.</p>
 instances for each user, and to supply auth provider configuration
 information using the structs defined in <code>auth_provider.fidl</code>.</p>
 
-### GetTokenManager {#GetTokenManager}
+### GetTokenManager {#fuchsia.auth/TokenManagerFactory.GetTokenManager}
 
 <p>Creates an OAuth TokenManager instance scoped for the component specified
 by <code>application_url</code>, the Fuchsia user specified by <code>user_id</code>, and the list

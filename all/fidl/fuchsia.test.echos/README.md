@@ -9,7 +9,7 @@
 *Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#13)*
 
 
-### Echo {#Echo}
+### Echo {#fuchsia.test.echos/EchoExposedByParent.Echo}
 
 
 #### Request
@@ -37,7 +37,7 @@
 *Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#8)*
 
 
-### Echo {#Echo}
+### Echo {#fuchsia.test.echos/EchoExposedBySibling.Echo}
 
 
 #### Request
@@ -65,7 +65,7 @@
 *Defined in [fuchsia.test.echos/echos.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fuchsia-component/isolated_component_test/echos.test.fidl#18)*
 
 
-### Echo {#Echo}
+### Echo {#fuchsia.test.echos/EchoHiddenByParent.Echo}
 
 
 #### Request

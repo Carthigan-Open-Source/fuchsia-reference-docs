@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.telephony.transport/qmi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.telephony.transport/qmi.fidl#10)*
 
 
-### SetChannel {#SetChannel}
+### SetChannel {#fuchsia.hardware.telephony.transport/Qmi.SetChannel}
 
 <p>Give a channel handle that transports bi-directional QMI messages</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### SetNetwork {#SetNetwork}
+### SetNetwork {#fuchsia.hardware.telephony.transport/Qmi.SetNetwork}
 
 <p>Configure the network used by the transport
 Currently only sets network up/down</p>
@@ -55,7 +55,7 @@ Currently only sets network up/down</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetSnoopChannel {#SetSnoopChannel}
+### SetSnoopChannel {#fuchsia.hardware.telephony.transport/Qmi.SetSnoopChannel}
 
 <p>Pass an interface for QMI message snooping</p>
 

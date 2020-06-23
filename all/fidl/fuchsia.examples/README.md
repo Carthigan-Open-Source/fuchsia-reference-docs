@@ -9,7 +9,7 @@
 *Defined in [fuchsia.examples/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.fidl#10)*
 
 
-### EchoString {#EchoString}
+### EchoString {#fuchsia.examples/Echo.EchoString}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### OnString {#OnString}
+### OnString {#fuchsia.examples/Echo.OnString}
 
 
 
@@ -48,7 +48,7 @@
             </td>
         </tr></table>
 
-### SendString {#SendString}
+### SendString {#fuchsia.examples/Echo.SendString}
 
 
 #### Request
@@ -67,7 +67,7 @@
 *Defined in [fuchsia.examples/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.fidl#18)*
 
 
-### GetEcho {#GetEcho}
+### GetEcho {#fuchsia.examples/EchoLauncher.GetEcho}
 
 
 #### Request
@@ -91,7 +91,7 @@
             </td>
         </tr></table>
 
-### GetEchoPipelined {#GetEchoPipelined}
+### GetEchoPipelined {#fuchsia.examples/EchoLauncher.GetEchoPipelined}
 
 
 #### Request
@@ -115,7 +115,7 @@
 *Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#59)*
 
 
-### MakeMove {#MakeMove}
+### MakeMove {#fuchsia.examples/TicTacToe.MakeMove}
 
 
 #### Request
@@ -149,7 +149,7 @@
             </td>
         </tr></table>
 
-### OnOpponentMove {#OnOpponentMove}
+### OnOpponentMove {#fuchsia.examples/TicTacToe.OnOpponentMove}
 
 
 
@@ -164,7 +164,7 @@
             </td>
         </tr></table>
 
-### StartGame {#StartGame}
+### StartGame {#fuchsia.examples/TicTacToe.StartGame}
 
 
 #### Request

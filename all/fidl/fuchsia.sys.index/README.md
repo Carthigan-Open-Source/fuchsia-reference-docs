@@ -10,7 +10,7 @@
 
 <p>ComponentIndex provides search and indexing interfaces for components.</p>
 
-### FuzzySearch {#FuzzySearch}
+### FuzzySearch {#fuchsia.sys.index/ComponentIndex.FuzzySearch}
 
 <p>Returns a list of fuchsia-pkg URL components that matches the input
 string based on fuzzy matching.</p>

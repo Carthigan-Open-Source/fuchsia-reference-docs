@@ -10,7 +10,7 @@
 
 <p>Provides administration services for the device manager service and the device tree it controls.</p>
 
-### Suspend {#Suspend}
+### Suspend {#fuchsia.device.manager/Administrator.Suspend}
 
 <p>Ask all devices to enter the suspend state indicated by <code>flags</code>. Flags should be some
 combination of <code>DEVICE_SUSPEND_FLAG_*</code> from the DDK.</p>
@@ -41,7 +41,7 @@ combination of <code>DEVICE_SUSPEND_FLAG_*</code> from the DDK.</p>
 
 <p>Protocol for getting the information needed to debug bind programs from the devcoordinator.</p>
 
-### GetBindProgram {#GetBindProgram}
+### GetBindProgram {#fuchsia.device.manager/BindDebugger.GetBindProgram}
 
 <p>Returns the bind program of the given driver.
 ZX_ERR_NOT_FOUND indicates that there is no driver matching the given path.
@@ -69,7 +69,7 @@ maximum number of instructions (BIND_PROGRAM_INSTRUCTIONS_MAX).</p>
             </td>
         </tr></table>
 
-### GetDeviceProperties {#GetDeviceProperties}
+### GetDeviceProperties {#fuchsia.device.manager/BindDebugger.GetDeviceProperties}
 
 <p>Returns the list of properties of the given device.
 ZX_ERR_NOT_FOUND indicates that there is no device matching the given path.
@@ -103,7 +103,7 @@ or that the device has more than the maximum number of properties (PROPERTIES_MA
 
 <p>Interface for the devices in devhosts to coordinate with the devcoordinator.</p>
 
-### AddCompositeDevice {#AddCompositeDevice}
+### AddCompositeDevice {#fuchsia.device.manager/Coordinator.AddCompositeDevice}
 
 <p>Adds the given composite device.  This causes the devcoordinator to try to match the
 fragments against the existing device tree, and to monitor all new device additions
@@ -135,7 +135,7 @@ in order to find the fragments as they are created.</p>
             </td>
         </tr></table>
 
-### AddDevice {#AddDevice}
+### AddDevice {#fuchsia.device.manager/Coordinator.AddDevice}
 
 <p>Record the addition of a new device that can be communicated with via <code>rpc</code>.
 For binding purposes, it is has properties <code>props</code>. <code>name</code> and <code>driver_path</code>
@@ -211,7 +211,7 @@ On success, the returned <code>local_device_id</code> is the identifier assigned
             </td>
         </tr></table>
 
-### AddDeviceInvisible {#AddDeviceInvisible}
+### AddDeviceInvisible {#fuchsia.device.manager/Coordinator.AddDeviceInvisible}
 
 <p>Behaves as AddDevice, but marks the device as initially invisible.  This means
 that it will not be visible to other devices or the devfs until it is later marked
@@ -278,7 +278,7 @@ visible (via MakeVisible).</p>
             </td>
         </tr></table>
 
-### AddMetadata {#AddMetadata}
+### AddMetadata {#fuchsia.device.manager/Coordinator.AddMetadata}
 
 <p>Add metadata blob associated with this device and the given key.</p>
 
@@ -308,7 +308,7 @@ visible (via MakeVisible).</p>
             </td>
         </tr></table>
 
-### BindDevice {#BindDevice}
+### BindDevice {#fuchsia.device.manager/Coordinator.BindDevice}
 
 <p>Attempt to bind a driver against this device.  If <code>driver_path</code> is null,
 this will initiate the driver matching algorithm.</p>
@@ -334,7 +334,7 @@ this will initiate the driver matching algorithm.</p>
             </td>
         </tr></table>
 
-### DirectoryWatch {#DirectoryWatch}
+### DirectoryWatch {#fuchsia.device.manager/Coordinator.DirectoryWatch}
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.
@@ -371,7 +371,7 @@ See fuchsia.io.Directory for more information.</p>
             </td>
         </tr></table>
 
-### GetMetadata {#GetMetadata}
+### GetMetadata {#fuchsia.device.manager/Coordinator.GetMetadata}
 
 <p>Retrieve the metadata blob associated with this device and the given key.</p>
 
@@ -396,7 +396,7 @@ See fuchsia.io.Directory for more information.</p>
             </td>
         </tr></table>
 
-### GetMetadataSize {#GetMetadataSize}
+### GetMetadataSize {#fuchsia.device.manager/Coordinator.GetMetadataSize}
 
 <p>Retrieve the metadata size associated with this device and the given key.</p>
 
@@ -421,7 +421,7 @@ See fuchsia.io.Directory for more information.</p>
             </td>
         </tr></table>
 
-### GetTopologicalPath {#GetTopologicalPath}
+### GetTopologicalPath {#fuchsia.device.manager/Coordinator.GetTopologicalPath}
 
 <p>Returns the topological path of this device.</p>
 
@@ -441,7 +441,7 @@ See fuchsia.io.Directory for more information.</p>
             </td>
         </tr></table>
 
-### LoadFirmware {#LoadFirmware}
+### LoadFirmware {#fuchsia.device.manager/Coordinator.LoadFirmware}
 
 <p>Requests that the firmware at the given path be loaded and returned.</p>
 
@@ -466,7 +466,7 @@ See fuchsia.io.Directory for more information.</p>
             </td>
         </tr></table>
 
-### MakeVisible {#MakeVisible}
+### MakeVisible {#fuchsia.device.manager/Coordinator.MakeVisible}
 
 <p>Mark this device as visible.</p>
 
@@ -486,7 +486,7 @@ See fuchsia.io.Directory for more information.</p>
             </td>
         </tr></table>
 
-### PublishMetadata {#PublishMetadata}
+### PublishMetadata {#fuchsia.device.manager/Coordinator.PublishMetadata}
 
 <p>Behaves like AddMetadata, but instead of associating it with the
 requesting device, associates it with the device at <code>device_path</code>.  If
@@ -525,7 +525,7 @@ fail.</p>
             </td>
         </tr></table>
 
-### RunCompatibilityTests {#RunCompatibilityTests}
+### RunCompatibilityTests {#fuchsia.device.manager/Coordinator.RunCompatibilityTests}
 
 <p>Run Compatibility tests for the driver that binds to this device.
 The hook_wait_time is the time that the driver expects to take for
@@ -554,7 +554,7 @@ anything about the status of the test.</p>
             </td>
         </tr></table>
 
-### ScheduleRemove {#ScheduleRemove}
+### ScheduleRemove {#fuchsia.device.manager/Coordinator.ScheduleRemove}
 
 <p>Requests the devcoordinator schedule the removal of this device,
 and the unbinding of its children.
@@ -572,7 +572,7 @@ If <code>unbind_self</code> is true, the unbind hook for this device will also b
 
 
 
-### ScheduleUnbindChildren {#ScheduleUnbindChildren}
+### ScheduleUnbindChildren {#fuchsia.device.manager/Coordinator.ScheduleUnbindChildren}
 
 <p>Requests the devcoordinator schedule the unbinding of this device's children.</p>
 
@@ -591,7 +591,7 @@ If <code>unbind_self</code> is true, the unbind hook for this device will also b
 how much data they want. Use the returned <code>written</code> value to read the data, no string
 termination is guaranteed.</p>
 
-### DumpBindingProperties {#DumpBindingProperties}
+### DumpBindingProperties {#fuchsia.device.manager/DebugDumper.DumpBindingProperties}
 
 <p>Print all devices and their binding properties into <code>output</code>, returns bytes <code>written</code>
 and bytes <code>available</code> to write.</p>
@@ -627,7 +627,7 @@ and bytes <code>available</code> to write.</p>
             </td>
         </tr></table>
 
-### DumpDrivers {#DumpDrivers}
+### DumpDrivers {#fuchsia.device.manager/DebugDumper.DumpDrivers}
 
 <p>Print information about all drivers into <code>output</code>, returns bytes <code>written</code> and bytes <code>available</code> to write.</p>
 
@@ -662,7 +662,7 @@ and bytes <code>available</code> to write.</p>
             </td>
         </tr></table>
 
-### DumpTree {#DumpTree}
+### DumpTree {#fuchsia.device.manager/DebugDumper.DumpTree}
 
 <p>Print device tree into <code>output</code>, returns bytes <code>written</code> and bytes <code>available</code> to write.</p>
 
@@ -702,7 +702,7 @@ and bytes <code>available</code> to write.</p>
 
 <p>Protocol for controlling a devhost process from the devcoordinator</p>
 
-### CreateCompositeDevice {#CreateCompositeDevice}
+### CreateCompositeDevice {#fuchsia.device.manager/DevhostController.CreateCompositeDevice}
 
 <p>Introduce a composite device that has the given name and properties.
 <code>fragments</code> will be a list of all of the composite's fragments,
@@ -753,7 +753,7 @@ the resulting composite device.</p>
             </td>
         </tr></table>
 
-### CreateDevice {#CreateDevice}
+### CreateDevice {#fuchsia.device.manager/DevhostController.CreateDevice}
 
 <p>Create a device in the devhost representing the shadowed half of device
 in another devhost.  This new device will communicate with the devcoordinator
@@ -809,7 +809,7 @@ fuchsia.boot.Items protocol.</p>
 
 
 
-### CreateDeviceStub {#CreateDeviceStub}
+### CreateDeviceStub {#fuchsia.device.manager/DevhostController.CreateDeviceStub}
 
 <p>Create a device in the devhost that only implements the device protocol
 and claims to support the given <code>protocol_id</code>.  This device will communicate
@@ -847,7 +847,7 @@ with the devcoordinator via <code>coordinator</code>. Implements DeviceControlle
 
 <p>Protocol for controlling devices in a devhost process from the devcoordinator</p>
 
-### BindDriver {#BindDriver}
+### BindDriver {#fuchsia.device.manager/DeviceController.BindDriver}
 
 <p>Bind the requested driver to this device.  <code>driver_path</code> is informational,
 but all calls to BindDriver/CreateDevice should use the same <code>driver_path</code>
@@ -887,7 +887,7 @@ which case the other end of the channel will have been passed to the driver.</p>
             </td>
         </tr></table>
 
-### CompleteCompatibilityTests {#CompleteCompatibilityTests}
+### CompleteCompatibilityTests {#fuchsia.device.manager/DeviceController.CompleteCompatibilityTests}
 
 <p>Inform devhost about the compatibility test status when compatibility tests
 fail or complete successfully.</p>
@@ -904,7 +904,7 @@ fail or complete successfully.</p>
 
 
 
-### CompleteRemoval {#CompleteRemoval}
+### CompleteRemoval {#fuchsia.device.manager/DeviceController.CompleteRemoval}
 
 <p>Ask the devhost to complete the removal of this device, which previously had
 invoked <code>ScheduleRemove</code>. This is a special case that can be removed
@@ -926,7 +926,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
             </td>
         </tr></table>
 
-### ConnectProxy {#ConnectProxy}
+### ConnectProxy {#fuchsia.device.manager/DeviceController.ConnectProxy}
 
 <p>Give this device a channel to its shadow in another process.</p>
 
@@ -942,7 +942,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
 
 
 
-### Init {#Init}
+### Init {#fuchsia.device.manager/DeviceController.Init}
 
 <p>Ask devhost to call the device init hook.</p>
 
@@ -962,7 +962,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
             </td>
         </tr></table>
 
-### Resume {#Resume}
+### Resume {#fuchsia.device.manager/DeviceController.Resume}
 
 <p>Ask devhost to resume this device, using the target system state indicated by
 'target_system_state'.</p>
@@ -988,7 +988,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
             </td>
         </tr></table>
 
-### Suspend {#Suspend}
+### Suspend {#fuchsia.device.manager/DeviceController.Suspend}
 
 <p>Ask devhost to suspend this device, using the target state indicated by <code>flags</code>.</p>
 
@@ -1013,7 +1013,7 @@ once <code>device_remove</code> invokes <code>unbind</code>.</p>
             </td>
         </tr></table>
 
-### Unbind {#Unbind}
+### Unbind {#fuchsia.device.manager/DeviceController.Unbind}
 
 <p>Ask devhost to unbind this device. On success, the remote end of this
 interface channel will close instead of returning a result.</p>
@@ -1040,7 +1040,7 @@ interface channel will close instead of returning a result.</p>
 <p>Provides protocol for managing driver manager and all the devices during a
 system state transition.</p>
 
-### SetTerminationSystemState {#SetTerminationSystemState}
+### SetTerminationSystemState {#fuchsia.device.manager/SystemStateTransition.SetTerminationSystemState}
 
 <p>Sets and updates the termination SystemPowerState of driver_manager.
 On Success, the system power state is cached. The next time

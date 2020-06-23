@@ -9,7 +9,7 @@
 *Defined in [fuchsia.tracing.kernel/ktrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tracing.kernel/ktrace.fidl#12)*
 
 
-### GetBytesWritten {#GetBytesWritten}
+### GetBytesWritten {#fuchsia.tracing.kernel/Controller.GetBytesWritten}
 
 <p>Get the number of bytes written to the trace buffer.
 <code>size</code> is valid if, and only if, <code>status</code> is <code>ZX_OK</code>.</p>
@@ -35,7 +35,7 @@
             </td>
         </tr></table>
 
-### Rewind {#Rewind}
+### Rewind {#fuchsia.tracing.kernel/Controller.Rewind}
 
 <p>Rewind the trace buffer.</p>
 
@@ -55,7 +55,7 @@
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.tracing.kernel/Controller.Start}
 
 <p>Start tracing.</p>
 
@@ -80,7 +80,7 @@
             </td>
         </tr></table>
 
-### Stop {#Stop}
+### Stop {#fuchsia.tracing.kernel/Controller.Stop}
 
 <p>Stop tracing.</p>
 

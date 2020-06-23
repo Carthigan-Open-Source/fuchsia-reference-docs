@@ -10,7 +10,7 @@
 
 <p>Directory defines a node which is capable of containing other Objects.</p>
 
-### Clone {#Clone}
+### Clone {#fuchsia.io/Directory.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -46,7 +46,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.io/Directory.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -67,7 +67,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.io/Directory.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -89,7 +89,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.io/Directory.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -115,7 +115,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io/Directory.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
@@ -142,7 +142,7 @@ access to it at a later point in time.</p>
             </td>
         </tr></table>
 
-### Link {#Link}
+### Link {#fuchsia.io/Directory.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
 token.</p>
@@ -183,7 +183,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.io/Directory.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -211,7 +211,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.io/Directory.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -243,7 +243,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.io/Directory.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -267,7 +267,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.io/Directory.Open}
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
@@ -313,7 +313,7 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
 
 
 
-### ReadDirents {#ReadDirents}
+### ReadDirents {#fuchsia.io/Directory.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
@@ -361,7 +361,7 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename {#Rename}
+### Rename {#fuchsia.io/Directory.Rename}
 
 <p>Renames an object named src to the name dst, in a directory represented by token.</p>
 <p><code>src/dst</code> must be resolved object names. Including &quot;/&quot; in any position
@@ -401,7 +401,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Rewind {#Rewind}
+### Rewind {#fuchsia.io/Directory.Rewind}
 
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
@@ -422,7 +422,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.io/Directory.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -454,7 +454,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.io/Directory.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -475,7 +475,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Unlink {#Unlink}
+### Unlink {#fuchsia.io/Directory.Unlink}
 
 <p>Detaches an object from this directory object.</p>
 <p>The underlying object may or may not be deleted after this method
@@ -520,7 +520,7 @@ allow writable access.
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.io/Directory.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>
@@ -574,7 +574,7 @@ Options must be zero; it is reserved.</p>
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
 
-### Clone {#Clone}
+### Clone {#fuchsia.io/DirectoryAdmin.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -610,7 +610,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.io/DirectoryAdmin.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -631,7 +631,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.io/DirectoryAdmin.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -653,7 +653,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.io/DirectoryAdmin.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -679,7 +679,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetDevicePath {#GetDevicePath}
+### GetDevicePath {#fuchsia.io/DirectoryAdmin.GetDevicePath}
 
 <p>Acquire the path to the device backing this filesystem, if there is one.</p>
 
@@ -704,7 +704,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.io/DirectoryAdmin.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
@@ -731,7 +731,7 @@ access to it at a later point in time.</p>
             </td>
         </tr></table>
 
-### Link {#Link}
+### Link {#fuchsia.io/DirectoryAdmin.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
 token.</p>
@@ -772,7 +772,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
             </td>
         </tr></table>
 
-### Mount {#Mount}
+### Mount {#fuchsia.io/DirectoryAdmin.Mount}
 
 <p>Mount a channel representing a remote filesystem onto this directory.
 All future requests to this node will be forwarded to the remote filesystem.
@@ -800,7 +800,7 @@ should be opened with <code>OPEN_FLAG_NO_REMOTE</code>.</p>
             </td>
         </tr></table>
 
-### MountAndCreate {#MountAndCreate}
+### MountAndCreate {#fuchsia.io/DirectoryAdmin.MountAndCreate}
 
 <p>Atomically create a directory with a provided path, and mount the
 remote handle to the newly created directory.</p>
@@ -836,7 +836,7 @@ remote handle to the newly created directory.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.io/DirectoryAdmin.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -864,7 +864,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.io/DirectoryAdmin.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -896,7 +896,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.io/DirectoryAdmin.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -920,7 +920,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.io/DirectoryAdmin.Open}
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
@@ -966,7 +966,7 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
 
 
 
-### QueryFilesystem {#QueryFilesystem}
+### QueryFilesystem {#fuchsia.io/DirectoryAdmin.QueryFilesystem}
 
 <p>Query the filesystem for filesystem-specific information.</p>
 
@@ -991,7 +991,7 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
             </td>
         </tr></table>
 
-### ReadDirents {#ReadDirents}
+### ReadDirents {#fuchsia.io/DirectoryAdmin.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
@@ -1039,7 +1039,7 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename {#Rename}
+### Rename {#fuchsia.io/DirectoryAdmin.Rename}
 
 <p>Renames an object named src to the name dst, in a directory represented by token.</p>
 <p><code>src/dst</code> must be resolved object names. Including &quot;/&quot; in any position
@@ -1079,7 +1079,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Rewind {#Rewind}
+### Rewind {#fuchsia.io/DirectoryAdmin.Rewind}
 
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
@@ -1100,7 +1100,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.io/DirectoryAdmin.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -1132,7 +1132,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.io/DirectoryAdmin.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -1153,7 +1153,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Unlink {#Unlink}
+### Unlink {#fuchsia.io/DirectoryAdmin.Unlink}
 
 <p>Detaches an object from this directory object.</p>
 <p>The underlying object may or may not be deleted after this method
@@ -1198,7 +1198,7 @@ allow writable access.
             </td>
         </tr></table>
 
-### Unmount {#Unmount}
+### Unmount {#fuchsia.io/DirectoryAdmin.Unmount}
 
 <p>Unmount this filesystem. After this function returns successfully,
 all connections to the filesystem will be terminated.</p>
@@ -1219,7 +1219,7 @@ all connections to the filesystem will be terminated.</p>
             </td>
         </tr></table>
 
-### UnmountNode {#UnmountNode}
+### UnmountNode {#fuchsia.io/DirectoryAdmin.UnmountNode}
 
 <p>Detach a node which was previously attached to this directory
 with Mount.</p>
@@ -1245,7 +1245,7 @@ with Mount.</p>
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.io/DirectoryAdmin.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>
@@ -1301,7 +1301,7 @@ about events happening in the filesystem. Clients can register
 new watchers using the <code>Directory.Watch</code> method, where they can
 filter which events they want to receive notifications for.</p>
 
-### OnEvent {#OnEvent}
+### OnEvent {#fuchsia.io/DirectoryWatcher.OnEvent}
 
 
 #### Request
@@ -1321,7 +1321,7 @@ filter which events they want to receive notifications for.</p>
 
 <p>File defines the interface of a node which contains a flat layout of data.</p>
 
-### Clone {#Clone}
+### Clone {#fuchsia.io/File.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -1357,7 +1357,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.io/File.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -1378,7 +1378,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.io/File.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -1400,7 +1400,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.io/File.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -1426,7 +1426,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetBuffer {#GetBuffer}
+### GetBuffer {#fuchsia.io/File.GetBuffer}
 
 <p>Acquires a buffer representing this file, if there is one, with the
 requested access rights.</p>
@@ -1463,7 +1463,7 @@ requested access rights.</p>
             </td>
         </tr></table>
 
-### GetFlags {#GetFlags}
+### GetFlags {#fuchsia.io/File.GetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.</p>
@@ -1489,7 +1489,7 @@ requested access rights.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.io/File.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -1517,7 +1517,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.io/File.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -1549,7 +1549,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.io/File.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -1573,7 +1573,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Read {#Read}
+### Read {#fuchsia.io/File.Read}
 
 <p>Reads <code>count</code> bytes at the seek offset.
 The seek offset is moved forward by the number of bytes read.</p>
@@ -1605,7 +1605,7 @@ The seek offset is moved forward by the number of bytes read.</p>
             </td>
         </tr></table>
 
-### ReadAt {#ReadAt}
+### ReadAt {#fuchsia.io/File.ReadAt}
 
 <p>Reads <code>count</code> bytes at the provided offset.
 Does not affect the seek offset.</p>
@@ -1642,7 +1642,7 @@ Does not affect the seek offset.</p>
             </td>
         </tr></table>
 
-### Seek {#Seek}
+### Seek {#fuchsia.io/File.Seek}
 
 <p>Moves the offset at which the next invocation of <code>Read()</code> or <code>Write()</code> will
 occur.</p>
@@ -1679,7 +1679,7 @@ occur.</p>
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.io/File.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -1711,7 +1711,7 @@ occur.</p>
             </td>
         </tr></table>
 
-### SetFlags {#SetFlags}
+### SetFlags {#fuchsia.io/File.SetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -1741,7 +1741,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.io/File.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -1762,7 +1762,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### Truncate {#Truncate}
+### Truncate {#fuchsia.io/File.Truncate}
 
 <p>Shrinks the file size to 'length' bytes.</p>
 <p>This method requires following rights: <code>OPEN_RIGHT_WRITABLE</code>.</p>
@@ -1788,7 +1788,7 @@ Supported flags which can be turned on / off:</p>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Write {#fuchsia.io/File.Write}
 
 <p>Writes data at the seek offset.
 The seek offset is moved forward by the number of bytes written.</p>
@@ -1820,7 +1820,7 @@ The seek offset is moved forward by the number of bytes written.</p>
             </td>
         </tr></table>
 
-### WriteAt {#WriteAt}
+### WriteAt {#fuchsia.io/File.WriteAt}
 
 <p>Writes data to the provided offset.
 Does not affect the seek offset.</p>
@@ -1862,7 +1862,7 @@ Does not affect the seek offset.</p>
 
 <p>Node defines the minimal interface for entities which can be accessed in a filesystem.</p>
 
-### Clone {#Clone}
+### Clone {#fuchsia.io/Node.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -1898,7 +1898,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.io/Node.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -1919,7 +1919,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.io/Node.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -1941,7 +1941,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.io/Node.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -1967,7 +1967,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.io/Node.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -1995,7 +1995,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.io/Node.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -2027,7 +2027,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.io/Node.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -2051,7 +2051,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.io/Node.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -2083,7 +2083,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.io/Node.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>

@@ -17,7 +17,7 @@ below for each request why they might be invalid.</p>
 <p>The epitaph ZX_ERR_NO_RESOURCES indicates that the server can no longer store additional
 component data and will not service new connections.</p>
 
-### Upsert {#Upsert}
+### Upsert {#fuchsia.feedback/ComponentDataRegister.Upsert}
 
 <p>Updates or inserts extra component data to be included in feedback reports.</p>
 <p>The namespace and each annotation key are used to decide whether to update or insert an
@@ -73,7 +73,7 @@ annotation keys per namespace, picking up the latest values.</p>
 
 <p>Provides the ability to file crash reports.</p>
 
-### File {#File}
+### File {#fuchsia.feedback/CrashReporter.File}
 
 <p>Files a crash <code>report</code>.</p>
 <p>This could mean generating a crash report in a local crash report database or uploading the
@@ -109,7 +109,7 @@ component under.</p>
 server. This API allows components to choose their own product while still benefiting from the
 platform's exception handling and crash reporting.</p>
 
-### Upsert {#Upsert}
+### Upsert {#fuchsia.feedback/CrashReportingProductRegister.Upsert}
 
 <p>Updates or inserts a crash reporting product for a given component URL.</p>
 <p>Upsert() may be called multiple times for the same |component_url|, e.g., once for each
@@ -138,7 +138,7 @@ will be used in crash reports.</p>
 
 <p>Provides data useful to attach in feedback reports (crash, user feedback or bug reports).</p>
 
-### GetBugreport {#GetBugreport}
+### GetBugreport {#fuchsia.feedback/DataProvider.GetBugreport}
 
 <p>Returns a bugreport containing all the feedback data except the screenshot, which is
 provided separately.</p>
@@ -165,7 +165,7 @@ provided separately.</p>
             </td>
         </tr></table>
 
-### GetData {#GetData}
+### GetData {#fuchsia.feedback/DataProvider.GetData}
 
 <p>Returns all the feedback data except the screenshot, which is provided separately.</p>
 
@@ -185,7 +185,7 @@ provided separately.</p>
             </td>
         </tr></table>
 
-### GetScreenshot {#GetScreenshot}
+### GetScreenshot {#fuchsia.feedback/DataProvider.GetScreenshot}
 
 <p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
 <p><code>screenshot</code> may be null if the encoding is not supported, the device does not have a
@@ -223,7 +223,7 @@ There are also a lot of clients that are not interested in the screenshot.</p>
 is not intended to be used for any reporting purposes other than feedback,
 e.g., not intended to be used for telemetry.</p>
 
-### GetId {#GetId}
+### GetId {#fuchsia.feedback/DeviceIdProvider.GetId}
 
 <p>Returns the device's feedback ID.</p>
 
@@ -250,7 +250,7 @@ e.g., not intended to be used for telemetry.</p>
 since many developers phrase their questions about shutdowns in terms of reboots and most
 components are interested in knowing why the system just rebooted.</p>
 
-### Get {#Get}
+### Get {#fuchsia.feedback/LastRebootInfoProvider.Get}
 
 
 #### Request

@@ -9,7 +9,7 @@
 *Defined in [fidl.test.frobinator/frobinator.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/test/frobinator.test.fidl#7)*
 
 
-### Fail {#Fail}
+### Fail {#fidl.test.frobinator/Frobinator.Fail}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### FailHard {#FailHard}
+### FailHard {#fidl.test.frobinator/Frobinator.FailHard}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### FailHardest {#FailHardest}
+### FailHardest {#fidl.test.frobinator/Frobinator.FailHardest}
 
 
 #### Request
@@ -81,7 +81,7 @@
             </td>
         </tr></table>
 
-### Frob {#Frob}
+### Frob {#fidl.test.frobinator/Frobinator.Frob}
 
 
 #### Request
@@ -96,7 +96,7 @@
 
 
 
-### Grob {#Grob}
+### Grob {#fidl.test.frobinator/Frobinator.Grob}
 
 
 #### Request
@@ -120,7 +120,7 @@
             </td>
         </tr></table>
 
-### Hrob {#Hrob}
+### Hrob {#fidl.test.frobinator/Frobinator.Hrob}
 
 
 

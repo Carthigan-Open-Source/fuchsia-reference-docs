@@ -9,7 +9,7 @@
 *Defined in [fuchsia.process.lifecycle/lifecycle.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.process.lifecycle/lifecycle.fidl#7)*
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.process.lifecycle/Lifecycle.Stop}
 
 <p>The process must clean up its state in preparation for termination, and
 must close the channel hosting the <code>Lifecycle</code> protocol when it is

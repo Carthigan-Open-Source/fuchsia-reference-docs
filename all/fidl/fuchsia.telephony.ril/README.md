@@ -9,7 +9,7 @@
 *Defined in [fuchsia.telephony.ril/ril.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.telephony.ril/ril.fidl#31)*
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.telephony.ril/NetworkConnection.Stop}
 
 
 #### Request
@@ -33,7 +33,7 @@
 
 <p>The Standard Fuchsia RIL (FRIL)</p>
 
-### GetDeviceIdentity {#GetDeviceIdentity}
+### GetDeviceIdentity {#fuchsia.telephony.ril/RadioInterfaceLayer.GetDeviceIdentity}
 
 <p>Retrieve the identity of the modem (currently <code>imei</code> only).</p>
 
@@ -53,7 +53,7 @@
             </td>
         </tr></table>
 
-### GetNetworkSettings {#GetNetworkSettings}
+### GetNetworkSettings {#fuchsia.telephony.ril/RadioInterfaceLayer.GetNetworkSettings}
 
 <p>Network settings known to the modem.</p>
 
@@ -73,7 +73,7 @@
             </td>
         </tr></table>
 
-### GetSignalStrength {#GetSignalStrength}
+### GetSignalStrength {#fuchsia.telephony.ril/RadioInterfaceLayer.GetSignalStrength}
 
 <p>Signal Strength (dBm) for LTE networks (total received wideband power).</p>
 
@@ -93,7 +93,7 @@
             </td>
         </tr></table>
 
-### RadioPowerStatus {#RadioPowerStatus}
+### RadioPowerStatus {#fuchsia.telephony.ril/RadioInterfaceLayer.RadioPowerStatus}
 
 <p>Power state of the radio. Currently on On or Off.</p>
 
@@ -113,7 +113,7 @@
             </td>
         </tr></table>
 
-### RawCommand {#RawCommand}
+### RawCommand {#fuchsia.telephony.ril/RadioInterfaceLayer.RawCommand}
 
 <p>Raw string to send to modem for development.</p>
 
@@ -138,7 +138,7 @@
             </td>
         </tr></table>
 
-### StartNetwork {#StartNetwork}
+### StartNetwork {#fuchsia.telephony.ril/RadioInterfaceLayer.StartNetwork}
 
 <p>Activate a network connection.</p>
 
@@ -168,7 +168,7 @@
 
 <p>The Standard Fuchsia RIL (FRIL)</p>
 
-### ConnectTransport {#ConnectTransport}
+### ConnectTransport {#fuchsia.telephony.ril/Setup.ConnectTransport}
 
 <p>Hand a transport <code>channel</code> to the RIL service connecting it to the modem. Most
 modems will require this to be the first method called, since they are dependent

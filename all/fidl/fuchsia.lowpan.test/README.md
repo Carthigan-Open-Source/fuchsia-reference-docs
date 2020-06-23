@@ -9,7 +9,7 @@
 *Defined in [fuchsia.lowpan.test/device_test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.test/device_test.fidl#9)*
 
 
-### GetCurrentChannel {#GetCurrentChannel}
+### GetCurrentChannel {#fuchsia.lowpan.test/DeviceTest.GetCurrentChannel}
 
 <p>Returns the current channel index for the radio.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetCurrentMacAddress {#GetCurrentMacAddress}
+### GetCurrentMacAddress {#fuchsia.lowpan.test/DeviceTest.GetCurrentMacAddress}
 
 <p>Returns the currently used MAC address, which can
 differ from the static factory-assigned MAC address.</p>
@@ -50,7 +50,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetCurrentRssi {#GetCurrentRssi}
+### GetCurrentRssi {#fuchsia.lowpan.test/DeviceTest.GetCurrentRssi}
 
 <p>Returns the current RSSI measured by the radio.</p>
 
@@ -70,7 +70,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetFactoryMacAddress {#GetFactoryMacAddress}
+### GetFactoryMacAddress {#fuchsia.lowpan.test/DeviceTest.GetFactoryMacAddress}
 
 <p>Returns the factory-assigned static MAC address.</p>
 
@@ -90,7 +90,7 @@ differ from the static factory-assigned MAC address.</p>
             </td>
         </tr></table>
 
-### GetNcpVersion {#GetNcpVersion}
+### GetNcpVersion {#fuchsia.lowpan.test/DeviceTest.GetNcpVersion}
 
 <p>Returns the version string describing the firmware/stack
 version that is in use.</p>
@@ -111,7 +111,7 @@ version that is in use.</p>
             </td>
         </tr></table>
 
-### GetPartitionId {#GetPartitionId}
+### GetPartitionId {#fuchsia.lowpan.test/DeviceTest.GetPartitionId}
 
 <p>Returns the partition ID of the currently associated
 network partition.</p>
@@ -132,7 +132,7 @@ network partition.</p>
             </td>
         </tr></table>
 
-### GetThreadRloc16 {#GetThreadRloc16}
+### GetThreadRloc16 {#fuchsia.lowpan.test/DeviceTest.GetThreadRloc16}
 
 
 #### Request
@@ -151,7 +151,7 @@ network partition.</p>
             </td>
         </tr></table>
 
-### GetThreadRouterId {#GetThreadRouterId}
+### GetThreadRouterId {#fuchsia.lowpan.test/DeviceTest.GetThreadRouterId}
 
 
 #### Request
@@ -170,7 +170,7 @@ network partition.</p>
             </td>
         </tr></table>
 
-### Reset {#Reset}
+### Reset {#fuchsia.lowpan.test/DeviceTest.Reset}
 
 <p>Resets this network interface, returning
 all volatile state to default values. Any

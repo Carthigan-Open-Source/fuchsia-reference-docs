@@ -11,7 +11,7 @@
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
 
-### AttachVmo {#AttachVmo}
+### AttachVmo {#fuchsia.hardware.block/Block.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
@@ -41,7 +41,7 @@ for reading and writing.</p>
             </td>
         </tr></table>
 
-### CloseFifo {#CloseFifo}
+### CloseFifo {#fuchsia.hardware.block/Block.CloseFifo}
 
 <p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
 <p>When this method returns, a client may safely invoke GetFifo to acquire
@@ -68,7 +68,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetFifo {#GetFifo}
+### GetFifo {#fuchsia.hardware.block/Block.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
@@ -93,7 +93,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hardware.block/Block.GetInfo}
 
 <p>Get information about the underlying block device.</p>
 
@@ -118,7 +118,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetStats {#GetStats}
+### GetStats {#fuchsia.hardware.block/Block.GetStats}
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
@@ -149,7 +149,7 @@ clears the counters.</p>
             </td>
         </tr></table>
 
-### RebindDevice {#RebindDevice}
+### RebindDevice {#fuchsia.hardware.block/Block.RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
 <p>WARNING: This is only added for parity with block device ioctls;
@@ -175,7 +175,7 @@ this is going to move into the device FIDL API.</p>
 *Defined in [fuchsia.hardware.block/ftl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/ftl.fidl#16)*
 
 
-### Format {#Format}
+### Format {#fuchsia.hardware.block/Ftl.Format}
 
 <p>Discards previous contents and reinitializes the device.</p>
 
@@ -195,7 +195,7 @@ this is going to move into the device FIDL API.</p>
             </td>
         </tr></table>
 
-### GetVmo {#GetVmo}
+### GetVmo {#fuchsia.hardware.block/Ftl.GetVmo}
 
 <p>Requests the inspect vmo from the entity.</p>
 <ul>
@@ -223,7 +223,7 @@ this is going to move into the device FIDL API.</p>
 
 <p>It is treated as a separate protocol for extension if necessary.</p>
 
-### GetVmo {#GetVmo}
+### GetVmo {#fuchsia.hardware.block/InspectVmoProvider.GetVmo}
 
 <p>Requests the inspect vmo from the entity.</p>
 <ul>

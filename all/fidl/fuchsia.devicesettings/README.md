@@ -10,7 +10,7 @@
 
 <p>Manager interface used to manage settings</p>
 
-### GetInteger {#GetInteger}
+### GetInteger {#fuchsia.devicesettings/DeviceSettingsManager.GetInteger}
 
 
 #### Request
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GetString {#GetString}
+### GetString {#fuchsia.devicesettings/DeviceSettingsManager.GetString}
 
 
 #### Request
@@ -68,7 +68,7 @@
             </td>
         </tr></table>
 
-### SetInteger {#SetInteger}
+### SetInteger {#fuchsia.devicesettings/DeviceSettingsManager.SetInteger}
 
 <p>Returns false on database error and true on success.</p>
 
@@ -98,7 +98,7 @@
             </td>
         </tr></table>
 
-### SetString {#SetString}
+### SetString {#fuchsia.devicesettings/DeviceSettingsManager.SetString}
 
 <p>Returns false on database error and true on success.</p>
 
@@ -128,7 +128,7 @@
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.devicesettings/DeviceSettingsManager.Watch}
 
 <p>Register a watcher to be called when a setting changes
 Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
@@ -164,7 +164,7 @@ Returns Status::ok, Status::errInvalidSetting or Status::errUnknown</p>
 
 <p>A watcher for device settings changes</p>
 
-### OnChangeSettings {#OnChangeSettings}
+### OnChangeSettings {#fuchsia.devicesettings/DeviceSettingsWatcher.OnChangeSettings}
 
 
 #### Request

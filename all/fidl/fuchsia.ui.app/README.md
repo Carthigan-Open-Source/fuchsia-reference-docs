@@ -43,7 +43,7 @@ and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
 <p>TODO(SCN-1198): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
-### Attach {#Attach}
+### Attach {#fuchsia.ui.app/View.Attach}
 
 <p>Attaches the View to Scenic's scene graph. Must only be called once per
 <code>View</code> lifetime.</p>
@@ -62,7 +62,7 @@ using a <code>fuchsia.ui.view.CreateViewCmd</code>.</p>
 
 
 
-### SetConfig {#SetConfig}
+### SetConfig {#fuchsia.ui.app/View.SetConfig}
 
 <p>Updates the View's configuration.</p>
 <p>To prevent triggering UI changes shortly after a client starts up, the
@@ -94,7 +94,7 @@ eventpair token, and use this to create the linked ViewHolder/View.
 ViewProvider is given for the convenience of clients that don't require
 a more complex implementation.</p>
 
-### CreateView {#CreateView}
+### CreateView {#fuchsia.ui.app/ViewProvider.CreateView}
 
 <p>Creates a new View under the control of the ViewProvider.</p>
 <p><code>token</code> is one half of the shared eventpair which will bind the new View
@@ -134,7 +134,7 @@ inter-process scene graph.</p>
 
 
 
-### CreateViewWithViewRef {#CreateViewWithViewRef}
+### CreateViewWithViewRef {#fuchsia.ui.app/ViewProvider.CreateViewWithViewRef}
 
 <p>Creates a new View under the control of the ViewProvider.</p>
 <p><code>token</code> is one half of the shared eventpair which will bind the new View

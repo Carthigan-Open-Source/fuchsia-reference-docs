@@ -10,7 +10,7 @@
 
 <p>Allows access to fake clocks managed by <code>FakeClockControl</code>.</p>
 
-### CancelEvent {#CancelEvent}
+### CancelEvent {#fuchsia.testing/FakeClock.CancelEvent}
 
 <p>Cancels a previously registered event.
 <code>event</code> is a duplicate of the client-side of the event pair, and it's used to retrieve the
@@ -32,7 +32,7 @@ originally registered event through its kernel object identifier.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Get {#Get}
+### Get {#fuchsia.testing/FakeClock.Get}
 
 <p>Gets the current time.</p>
 
@@ -52,7 +52,7 @@ originally registered event through its kernel object identifier.</p>
             </td>
         </tr></table>
 
-### RegisterEvent {#RegisterEvent}
+### RegisterEvent {#fuchsia.testing/FakeClock.RegisterEvent}
 
 <p>Registers the event handle <code>event</code> to be signaled with <code>ZX_EVENTPAIR_SIGNALED</code> when the
 provided <code>time</code> is reached by the fake clock.
@@ -76,7 +76,7 @@ client-side of the provided event pair <code>event</code> is open.</p>
 
 
 
-### RescheduleEvent {#RescheduleEvent}
+### RescheduleEvent {#fuchsia.testing/FakeClock.RescheduleEvent}
 
 <p>Reschedules an event to be signalled with <code>ZX_EVENTPAIR_SIGNALED</code> at the new deadline in
 <code>time</code>.
@@ -116,7 +116,7 @@ well).</p>
 <p>The initial time value for every fake clock is read from the corresponding real clock at start
 up.</p>
 
-### Advance {#Advance}
+### Advance {#fuchsia.testing/FakeClockControl.Advance}
 
 <p>Advances the fake clock <code>increment</code> once.
 Returns <code>ZX_ERR_INVALID_ARGS</code> if the provided <code>increment</code> is invalid (such as a badly formed
@@ -143,7 +143,7 @@ RandomRange). Returns <code>ZX_ERR_ACCESS_DENIED</code> if called while the Fake
             </td>
         </tr></table>
 
-### Pause {#Pause}
+### Pause {#fuchsia.testing/FakeClockControl.Pause}
 
 <p>Pauses free-running increments on the fake clock.</p>
 
@@ -158,7 +158,7 @@ RandomRange). Returns <code>ZX_ERR_ACCESS_DENIED</code> if called while the Fake
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### ResumeWithIncrements {#ResumeWithIncrements}
+### ResumeWithIncrements {#fuchsia.testing/FakeClockControl.ResumeWithIncrements}
 
 <p>Resumes free-running increments on the fake clock.
 <code>real</code> is the period based on the real monotonic clock over which <code>increment</code> is going to be

@@ -11,7 +11,7 @@
 <p>Test interface implemented by LLCPP, with a manually written server,
 since types with more than one level of indirections are not handled by the C binding.</p>
 
-### ConsumeDirectories {#ConsumeDirectories}
+### ConsumeDirectories {#fidl.test.llcpp.dirent/DirEntTestInterface.ConsumeDirectories}
 
 <p>Consume dirents. Empty response. Request may stack-allocate.</p>
 
@@ -31,7 +31,7 @@ since types with more than one level of indirections are not handled by the C bi
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### CountNumDirectories {#CountNumDirectories}
+### CountNumDirectories {#fidl.test.llcpp.dirent/DirEntTestInterface.CountNumDirectories}
 
 <p>Iterate over the dirents and return the number of directories within them.</p>
 
@@ -56,7 +56,7 @@ since types with more than one level of indirections are not handled by the C bi
             </td>
         </tr></table>
 
-### OnDirents {#OnDirents}
+### OnDirents {#fidl.test.llcpp.dirent/DirEntTestInterface.OnDirents}
 
 <p>Event</p>
 
@@ -72,7 +72,7 @@ since types with more than one level of indirections are not handled by the C bi
             </td>
         </tr></table>
 
-### OneWayDirents {#OneWayDirents}
+### OneWayDirents {#fidl.test.llcpp.dirent/DirEntTestInterface.OneWayDirents}
 
 <p>Binding will not wait for response.
 But here we send an eventpair which the server will signal upon receipt of message.</p>
@@ -94,7 +94,7 @@ But here we send an eventpair which the server will signal upon receipt of messa
 
 
 
-### ReadDir {#ReadDir}
+### ReadDir {#fidl.test.llcpp.dirent/DirEntTestInterface.ReadDir}
 
 <p>Return a vector of dirents. Empty request. Response may stack-allocate.</p>
 

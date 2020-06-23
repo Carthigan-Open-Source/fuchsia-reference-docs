@@ -9,7 +9,7 @@
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/messages.test.fidl#23)*
 
 
-### ArrayOfArrayOfNonnullableHandles {#ArrayOfArrayOfNonnullableHandles}
+### ArrayOfArrayOfNonnullableHandles {#fidl.test.coding/Arrays.ArrayOfArrayOfNonnullableHandles}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### ArrayOfNonnullableHandles {#ArrayOfNonnullableHandles}
+### ArrayOfNonnullableHandles {#fidl.test.coding/Arrays.ArrayOfNonnullableHandles}
 
 
 #### Request
@@ -39,7 +39,7 @@
 
 
 
-### ArrayOfNullableHandles {#ArrayOfNullableHandles}
+### ArrayOfNullableHandles {#fidl.test.coding/Arrays.ArrayOfNullableHandles}
 
 
 #### Request
@@ -54,7 +54,7 @@
 
 
 
-### OutOfLineArrayOfNonnullableHandles {#OutOfLineArrayOfNonnullableHandles}
+### OutOfLineArrayOfNonnullableHandles {#fidl.test.coding/Arrays.OutOfLineArrayOfNonnullableHandles}
 
 
 #### Request
@@ -73,7 +73,7 @@
 *Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#11)*
 
 
-### OnEvent {#OnEvent}
+### OnEvent {#fidl.test.coding/Example.OnEvent}
 
 
 
@@ -88,7 +88,7 @@
             </td>
         </tr></table>
 
-### OneWay {#OneWay}
+### OneWay {#fidl.test.coding/Example.OneWay}
 
 
 #### Request
@@ -103,7 +103,7 @@
 
 
 
-### TwoWay {#TwoWay}
+### TwoWay {#fidl.test.coding/Example.TwoWay}
 
 
 #### Request
@@ -131,7 +131,7 @@
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/messages.test.fidl#10)*
 
 
-### MultipleNonnullableHandles {#MultipleNonnullableHandles}
+### MultipleNonnullableHandles {#fidl.test.coding/Handles.MultipleNonnullableHandles}
 
 
 #### Request
@@ -171,7 +171,7 @@
 
 
 
-### MultipleNullableHandles {#MultipleNullableHandles}
+### MultipleNullableHandles {#fidl.test.coding/Handles.MultipleNullableHandles}
 
 
 #### Request
@@ -211,7 +211,7 @@
 
 
 
-### NonnullableHandle {#NonnullableHandle}
+### NonnullableHandle {#fidl.test.coding/Handles.NonnullableHandle}
 
 
 #### Request
@@ -230,7 +230,7 @@
 *Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/extra_messages.test.fidl#12)*
 
 
-### VectorOfString {#VectorOfString}
+### VectorOfString {#fidl.test.coding/LinearizerTest.VectorOfString}
 
 
 #### Request
@@ -245,7 +245,7 @@
 
 
 
-### VectorOfUint32 {#VectorOfUint32}
+### VectorOfUint32 {#fidl.test.coding/LinearizerTest.VectorOfUint32}
 
 
 #### Request
@@ -264,7 +264,7 @@
 *Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#7)*
 
 
-### Action {#Action}
+### Action {#fidl.test.coding/Llcpp.Action}
 
 
 #### Request
@@ -287,7 +287,7 @@
 *Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#17)*
 
 
-### Close {#Close}
+### Close {#fidl.test.coding/Simple.Close}
 
 <p>Never actually replies.  Just closes instead.</p>
 
@@ -307,7 +307,7 @@
             </td>
         </tr></table>
 
-### Echo {#Echo}
+### Echo {#fidl.test.coding/Simple.Echo}
 
 <p>Replies with the value requested.</p>
 
@@ -336,7 +336,7 @@
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/messages.test.fidl#30)*
 
 
-### Bounded32NonnullableString {#Bounded32NonnullableString}
+### Bounded32NonnullableString {#fidl.test.coding/Strings.Bounded32NonnullableString}
 
 
 #### Request
@@ -351,7 +351,7 @@
 
 
 
-### Bounded32NullableString {#Bounded32NullableString}
+### Bounded32NullableString {#fidl.test.coding/Strings.Bounded32NullableString}
 
 
 #### Request
@@ -366,7 +366,7 @@
 
 
 
-### MultipleNonnullableStrings {#MultipleNonnullableStrings}
+### MultipleNonnullableStrings {#fidl.test.coding/Strings.MultipleNonnullableStrings}
 
 
 #### Request
@@ -386,7 +386,7 @@
 
 
 
-### MultipleNullableStrings {#MultipleNullableStrings}
+### MultipleNullableStrings {#fidl.test.coding/Strings.MultipleNullableStrings}
 
 
 #### Request
@@ -406,7 +406,7 @@
 
 
 
-### UnboundedNonnullableString {#UnboundedNonnullableString}
+### UnboundedNonnullableString {#fidl.test.coding/Strings.UnboundedNonnullableString}
 
 
 #### Request
@@ -421,7 +421,7 @@
 
 
 
-### UnboundedNullableString {#UnboundedNullableString}
+### UnboundedNullableString {#fidl.test.coding/Strings.UnboundedNullableString}
 
 
 #### Request
@@ -440,7 +440,7 @@
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/messages.test.fidl#133)*
 
 
-### Inline {#Inline}
+### Inline {#fidl.test.coding/Structs.Inline}
 
 
 #### Request
@@ -455,7 +455,7 @@
 
 
 
-### OutOfLine {#OutOfLine}
+### OutOfLine {#fidl.test.coding/Structs.OutOfLine}
 
 
 #### Request
@@ -474,7 +474,7 @@
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/messages.test.fidl#74)*
 
 
-### MultipleHandlesUnion {#MultipleHandlesUnion}
+### MultipleHandlesUnion {#fidl.test.coding/Unions.MultipleHandlesUnion}
 
 
 #### Request
@@ -489,7 +489,7 @@
 
 
 
-### MultipleHandlesUnionPointer {#MultipleHandlesUnionPointer}
+### MultipleHandlesUnionPointer {#fidl.test.coding/Unions.MultipleHandlesUnionPointer}
 
 
 #### Request
@@ -504,7 +504,7 @@
 
 
 
-### Recursion {#Recursion}
+### Recursion {#fidl.test.coding/Unions.Recursion}
 
 
 #### Request
@@ -519,7 +519,7 @@
 
 
 
-### SingleHandleUnion {#SingleHandleUnion}
+### SingleHandleUnion {#fidl.test.coding/Unions.SingleHandleUnion}
 
 
 #### Request
@@ -534,7 +534,7 @@
 
 
 
-### SingleHandleUnionPointer {#SingleHandleUnionPointer}
+### SingleHandleUnionPointer {#fidl.test.coding/Unions.SingleHandleUnionPointer}
 
 
 #### Request
@@ -553,7 +553,7 @@
 *Defined in [fidl.test.coding/messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/messages.test.fidl#39)*
 
 
-### Bounded32NonnullableVectorOfHandles {#Bounded32NonnullableVectorOfHandles}
+### Bounded32NonnullableVectorOfHandles {#fidl.test.coding/Vectors.Bounded32NonnullableVectorOfHandles}
 
 
 #### Request
@@ -568,7 +568,7 @@
 
 
 
-### Bounded32NonnullableVectorOfUint32s {#Bounded32NonnullableVectorOfUint32s}
+### Bounded32NonnullableVectorOfUint32s {#fidl.test.coding/Vectors.Bounded32NonnullableVectorOfUint32s}
 
 
 #### Request
@@ -583,7 +583,7 @@
 
 
 
-### Bounded32NullableVectorOfHandles {#Bounded32NullableVectorOfHandles}
+### Bounded32NullableVectorOfHandles {#fidl.test.coding/Vectors.Bounded32NullableVectorOfHandles}
 
 
 #### Request
@@ -598,7 +598,7 @@
 
 
 
-### Bounded32NullableVectorOfUint32s {#Bounded32NullableVectorOfUint32s}
+### Bounded32NullableVectorOfUint32s {#fidl.test.coding/Vectors.Bounded32NullableVectorOfUint32s}
 
 
 #### Request
@@ -613,7 +613,7 @@
 
 
 
-### MultipleNonnullableVectorsOfHandles {#MultipleNonnullableVectorsOfHandles}
+### MultipleNonnullableVectorsOfHandles {#fidl.test.coding/Vectors.MultipleNonnullableVectorsOfHandles}
 
 
 #### Request
@@ -633,7 +633,7 @@
 
 
 
-### MultipleNonnullableVectorsOfUint32s {#MultipleNonnullableVectorsOfUint32s}
+### MultipleNonnullableVectorsOfUint32s {#fidl.test.coding/Vectors.MultipleNonnullableVectorsOfUint32s}
 
 
 #### Request
@@ -653,7 +653,7 @@
 
 
 
-### MultipleNullableVectorsOfHandles {#MultipleNullableVectorsOfHandles}
+### MultipleNullableVectorsOfHandles {#fidl.test.coding/Vectors.MultipleNullableVectorsOfHandles}
 
 
 #### Request
@@ -673,7 +673,7 @@
 
 
 
-### MultipleNullableVectorsOfUint32s {#MultipleNullableVectorsOfUint32s}
+### MultipleNullableVectorsOfUint32s {#fidl.test.coding/Vectors.MultipleNullableVectorsOfUint32s}
 
 
 #### Request
@@ -693,7 +693,7 @@
 
 
 
-### UnboundedNonnullableVectorOfHandles {#UnboundedNonnullableVectorOfHandles}
+### UnboundedNonnullableVectorOfHandles {#fidl.test.coding/Vectors.UnboundedNonnullableVectorOfHandles}
 
 
 #### Request
@@ -708,7 +708,7 @@
 
 
 
-### UnboundedNonnullableVectorOfUint32s {#UnboundedNonnullableVectorOfUint32s}
+### UnboundedNonnullableVectorOfUint32s {#fidl.test.coding/Vectors.UnboundedNonnullableVectorOfUint32s}
 
 
 #### Request
@@ -723,7 +723,7 @@
 
 
 
-### UnboundedNullableVectorOfHandles {#UnboundedNullableVectorOfHandles}
+### UnboundedNullableVectorOfHandles {#fidl.test.coding/Vectors.UnboundedNullableVectorOfHandles}
 
 
 #### Request
@@ -738,7 +738,7 @@
 
 
 
-### UnboundedNullableVectorOfUint32s {#UnboundedNullableVectorOfUint32s}
+### UnboundedNullableVectorOfUint32s {#fidl.test.coding/Vectors.UnboundedNullableVectorOfUint32s}
 
 
 #### Request

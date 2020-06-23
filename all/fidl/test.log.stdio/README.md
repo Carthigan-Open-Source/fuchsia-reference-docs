@@ -12,7 +12,7 @@
 a puppet to write logs to stdio. This allows the controller to verify stdio
 piping.</p>
 
-### WritelnStderr {#WritelnStderr}
+### WritelnStderr {#test.log.stdio/StdioPuppet.WritelnStderr}
 
 <p>Writes |line| to stderr, appending a newline character.</p>
 
@@ -28,7 +28,7 @@ piping.</p>
 
 
 
-### WritelnStdout {#WritelnStdout}
+### WritelnStdout {#test.log.stdio/StdioPuppet.WritelnStdout}
 
 <p>Writes |line| to stdout, appending a newline character.</p>
 

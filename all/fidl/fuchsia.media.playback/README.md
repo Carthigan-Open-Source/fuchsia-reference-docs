@@ -10,7 +10,7 @@
 
 <p><code>Source</code> variant for providing elementary streams directly to the player.</p>
 
-### AddBinding {#AddBinding}
+### AddBinding {#fuchsia.media.playback/ElementarySource.AddBinding}
 
 <p>Adds a new binding to this <code>ElementarySource</code>. By using this method,
 the client can obtain an additional channel through which to communicate
@@ -29,7 +29,7 @@ to this <code>ElementarySource</code> even after a channel is consumed by a call
 
 
 
-### AddStream {#AddStream}
+### AddStream {#fuchsia.media.playback/ElementarySource.AddStream}
 
 <p>Adds an elementary stream. The elementary stream can be removed by
 closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</code> and
@@ -67,7 +67,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 
 
-### OnStatusChanged {#OnStatusChanged}
+### OnStatusChanged {#fuchsia.media.playback/ElementarySource.OnStatusChanged}
 
 
 
@@ -87,7 +87,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 <p>Plays media.</p>
 
-### AddBinding {#AddBinding}
+### AddBinding {#fuchsia.media.playback/Player.AddBinding}
 
 <p>Adds a new binding to this player.</p>
 
@@ -103,7 +103,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 
 
-### BindGainControl {#BindGainControl}
+### BindGainControl {#fuchsia.media.playback/Player.BindGainControl}
 
 <p>Binds to the gain control for this player.</p>
 
@@ -119,7 +119,7 @@ closing the <code>SimpleStreamSink</code>. <code>ticks_per_second_numerator</cod
 
 
 
-### CancelSourceTransition {#CancelSourceTransition}
+### CancelSourceTransition {#fuchsia.media.playback/Player.CancelSourceTransition}
 
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
@@ -136,7 +136,7 @@ pending, the request channel is closed.</p>
 
 
 
-### CreateElementarySource {#CreateElementarySource}
+### CreateElementarySource {#fuchsia.media.playback/Player.CreateElementarySource}
 
 <p>Creates a source that allows the client to provide independent elementary
 streams to the player. duration_ns, can_pause, can_seek and metadata are
@@ -176,7 +176,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### CreateFileSource {#CreateFileSource}
+### CreateFileSource {#fuchsia.media.playback/Player.CreateFileSource}
 
 <p>Creates a source that reads from a file.</p>
 
@@ -197,7 +197,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### CreateReaderSource {#CreateReaderSource}
+### CreateReaderSource {#fuchsia.media.playback/Player.CreateReaderSource}
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
 
@@ -218,7 +218,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### CreateView {#CreateView}
+### CreateView {#fuchsia.media.playback/Player.CreateView}
 
 <p>Creates a video view.</p>
 
@@ -234,7 +234,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### OnStatusChanged {#OnStatusChanged}
+### OnStatusChanged {#fuchsia.media.playback/Player.OnStatusChanged}
 
 <p>Provides current status immediately after binding and whenever status
 changes thereafter.</p>
@@ -251,7 +251,7 @@ changes thereafter.</p>
             </td>
         </tr></table>
 
-### Pause {#Pause}
+### Pause {#fuchsia.media.playback/Player.Pause}
 
 <p>Pauses playback.</p>
 
@@ -262,7 +262,7 @@ changes thereafter.</p>
 
 
 
-### Play {#Play}
+### Play {#fuchsia.media.playback/Player.Play}
 
 <p>Starts playback.</p>
 
@@ -273,7 +273,7 @@ changes thereafter.</p>
 
 
 
-### Seek {#Seek}
+### Seek {#fuchsia.media.playback/Player.Seek}
 
 <p>Seeks to the specified position, specified in nanoseconds.</p>
 
@@ -289,7 +289,7 @@ changes thereafter.</p>
 
 
 
-### SetFileSource {#SetFileSource}
+### SetFileSource {#fuchsia.media.playback/Player.SetFileSource}
 
 <p>Sets a file channel to read from.</p>
 
@@ -305,7 +305,7 @@ changes thereafter.</p>
 
 
 
-### SetSource {#SetSource}
+### SetSource {#fuchsia.media.playback/Player.SetSource}
 
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
@@ -322,7 +322,7 @@ becomes idle.</p>
 
 
 
-### TransitionToSource {#TransitionToSource}
+### TransitionToSource {#fuchsia.media.playback/Player.TransitionToSource}
 
 <p>Transitions to the specified source when playback of the current source
 reaches transition_pts. The new source starts playback at start_pts. If
@@ -355,7 +355,7 @@ transition.</p>
 *Defined in [fuchsia.media.playback/seeking_reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/seeking_reader.fidl#11)*
 
 
-### Describe {#Describe}
+### Describe {#fuchsia.media.playback/SeekingReader.Describe}
 
 
 #### Request
@@ -384,7 +384,7 @@ transition.</p>
             </td>
         </tr></table>
 
-### ReadAt {#ReadAt}
+### ReadAt {#fuchsia.media.playback/SeekingReader.ReadAt}
 
 
 #### Request
@@ -418,7 +418,7 @@ transition.</p>
 
 <p>A source of content that may be used by a player.</p>
 
-### OnStatusChanged {#OnStatusChanged}
+### OnStatusChanged {#fuchsia.media.playback/Source.OnStatusChanged}
 
 
 
@@ -438,7 +438,7 @@ transition.</p>
 
 <p>Manages sources on behalf of a Player.</p>
 
-### CancelSourceTransition {#CancelSourceTransition}
+### CancelSourceTransition {#fuchsia.media.playback/SourceManager.CancelSourceTransition}
 
 <p>Cancels a pending transition, returning the source. If no transition is
 pending, the request channel is closed.</p>
@@ -455,7 +455,7 @@ pending, the request channel is closed.</p>
 
 
 
-### CreateElementarySource {#CreateElementarySource}
+### CreateElementarySource {#fuchsia.media.playback/SourceManager.CreateElementarySource}
 
 <p>Creates a source that allows the client to provide independent elementary
 streams to the player. duration_ns, can_pause, can_seek and metadata are
@@ -495,7 +495,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### CreateFileSource {#CreateFileSource}
+### CreateFileSource {#fuchsia.media.playback/SourceManager.CreateFileSource}
 
 <p>Creates a source that reads from a file.</p>
 
@@ -516,7 +516,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### CreateReaderSource {#CreateReaderSource}
+### CreateReaderSource {#fuchsia.media.playback/SourceManager.CreateReaderSource}
 
 <p>Creates a source that reads from a <code>SeekingReader</code>.</p>
 
@@ -537,7 +537,7 @@ false, constrain the capabilities of the player.</p>
 
 
 
-### SetSource {#SetSource}
+### SetSource {#fuchsia.media.playback/SourceManager.SetSource}
 
 <p>Sets the source for this player to use. If source is null, the player
 becomes idle.</p>
@@ -554,7 +554,7 @@ becomes idle.</p>
 
 
 
-### TransitionToSource {#TransitionToSource}
+### TransitionToSource {#fuchsia.media.playback/SourceManager.TransitionToSource}
 
 <p>Transitions to the specified source when playback of the current source
 reaches transition_pts. The new source starts playback at start_pts. If

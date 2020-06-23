@@ -27,7 +27,7 @@ are returned along with the fifo handles from GetFifos().</p>
 <p>See //zircon/system/public/zircon/device/ethernet.h for fifo entry layout
 and request / response message bits.</p>
 
-### ConfigMulticastAddMac {#ConfigMulticastAddMac}
+### ConfigMulticastAddMac {#fuchsia.hardware.ethernet/Device.ConfigMulticastAddMac}
 
 
 #### Request
@@ -51,7 +51,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### ConfigMulticastDeleteMac {#ConfigMulticastDeleteMac}
+### ConfigMulticastDeleteMac {#fuchsia.hardware.ethernet/Device.ConfigMulticastDeleteMac}
 
 
 #### Request
@@ -75,7 +75,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### ConfigMulticastSetPromiscuousMode {#ConfigMulticastSetPromiscuousMode}
+### ConfigMulticastSetPromiscuousMode {#fuchsia.hardware.ethernet/Device.ConfigMulticastSetPromiscuousMode}
 
 
 #### Request
@@ -99,7 +99,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### ConfigMulticastTestFilter {#ConfigMulticastTestFilter}
+### ConfigMulticastTestFilter {#fuchsia.hardware.ethernet/Device.ConfigMulticastTestFilter}
 
 
 #### Request
@@ -118,7 +118,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### DumpRegisters {#DumpRegisters}
+### DumpRegisters {#fuchsia.hardware.ethernet/Device.DumpRegisters}
 
 
 #### Request
@@ -137,7 +137,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### GetFifos {#GetFifos}
+### GetFifos {#fuchsia.hardware.ethernet/Device.GetFifos}
 
 <p>Obtain a pair of fifos for queueing tx and rx operations</p>
 
@@ -162,7 +162,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hardware.ethernet/Device.GetInfo}
 
 <p>Obtain information about device</p>
 
@@ -182,7 +182,7 @@ and request / response message bits.</p>
             </td>
         </tr></table>
 
-### GetStatus {#GetStatus}
+### GetStatus {#fuchsia.hardware.ethernet/Device.GetStatus}
 
 <p>Obtain the device status bits
 When these change, the signal SIGNAL_STATUS is asserted on the rx fifo.
@@ -204,7 +204,7 @@ When these are read, the signal is deasserted.</p>
             </td>
         </tr></table>
 
-### ListenStart {#ListenStart}
+### ListenStart {#fuchsia.hardware.ethernet/Device.ListenStart}
 
 <p>Start listening to the packets that we're transmitting
 as well as the packets we're receiving.</p>
@@ -225,7 +225,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### ListenStop {#ListenStop}
+### ListenStop {#fuchsia.hardware.ethernet/Device.ListenStop}
 
 <p>Stop listening to the packets that we're transmitting.</p>
 
@@ -240,7 +240,7 @@ as well as the packets we're receiving.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetClientName {#SetClientName}
+### SetClientName {#fuchsia.hardware.ethernet/Device.SetClientName}
 
 
 #### Request
@@ -264,7 +264,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### SetIOBuffer {#SetIOBuffer}
+### SetIOBuffer {#fuchsia.hardware.ethernet/Device.SetIOBuffer}
 
 <p>Set the IO Buffer that will provide the data buffers for tx and rx operations</p>
 
@@ -289,7 +289,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### SetPromiscuousMode {#SetPromiscuousMode}
+### SetPromiscuousMode {#fuchsia.hardware.ethernet/Device.SetPromiscuousMode}
 
 
 #### Request
@@ -313,7 +313,7 @@ as well as the packets we're receiving.</p>
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.hardware.ethernet/Device.Start}
 
 <p>Start transferring packets
 Start will not succeed (ZX_ERR_BAD_STATE) until the fifos have been
@@ -335,7 +335,7 @@ obtained and an io buffer vmo has been registered.</p>
             </td>
         </tr></table>
 
-### Stop {#Stop}
+### Stop {#fuchsia.hardware.ethernet/Device.Stop}
 
 <p>Stop transferring packets</p>
 

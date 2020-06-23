@@ -10,7 +10,7 @@
 
 <p>Protocol used to emulate a Bluetooth controller that supports the standard Bluetooth HCI.</p>
 
-### AddBredrPeer {#AddBredrPeer}
+### AddBredrPeer {#fuchsia.bluetooth.test/HciEmulator.AddBredrPeer}
 
 <p>Inserts a new BR/EDR peer device to be emulated by this controller. Once registered, the state
 of the fake peer can be driven and observed using the <code>peer</code> handle.</p>
@@ -49,7 +49,7 @@ requests.</p>
             </td>
         </tr></table>
 
-### AddLowEnergyPeer {#AddLowEnergyPeer}
+### AddLowEnergyPeer {#fuchsia.bluetooth.test/HciEmulator.AddLowEnergyPeer}
 
 <p>Inserts a new LE peer device to be emulated by this controller. Once registered, the state
 of the fake peer can be driven and observed using the <code>peer</code> handle.</p>
@@ -88,7 +88,7 @@ requests.</p>
             </td>
         </tr></table>
 
-### Publish {#Publish}
+### Publish {#fuchsia.bluetooth.test/HciEmulator.Publish}
 
 <p>Publish a bt-hci device using the provided <code>settings</code>. Each HciEmulator instance can only
 manage a single bt-hci device. Returns Emulator.<code>HCI_ALREADY_PUBLISHED</code> if the device has
@@ -115,7 +115,7 @@ already been published.</p>
             </td>
         </tr></table>
 
-### WatchControllerParameters {#WatchControllerParameters}
+### WatchControllerParameters {#fuchsia.bluetooth.test/HciEmulator.WatchControllerParameters}
 
 <p>Returns the current controller parameter state. If the parameters have not changed since the
 last time this message was received, then this method does not return until there is a
@@ -138,7 +138,7 @@ change.
             </td>
         </tr></table>
 
-### WatchLeScanStates {#WatchLeScanStates}
+### WatchLeScanStates {#fuchsia.bluetooth.test/HciEmulator.WatchLeScanStates}
 
 <p>Returns the most recent set of state transitions for the link layer LE scan procedure. This
 method returns when there has been a state change since the last invocation of this method
@@ -163,7 +163,7 @@ a response as soon as there is a change to the scan state.
             </td>
         </tr></table>
 
-### WatchLegacyAdvertisingStates {#WatchLegacyAdvertisingStates}
+### WatchLegacyAdvertisingStates {#fuchsia.bluetooth.test/HciEmulator.WatchLegacyAdvertisingStates}
 
 <p>Returns the most recent set of state transitions for the link layer LE legacy advertising
 procedure. This method returns when there has been a state change since the last invocation
@@ -194,7 +194,7 @@ already pending.
 
 <p>Protocol used to drive the state of a fake peer device.</p>
 
-### AssignConnectionStatus {#AssignConnectionStatus}
+### AssignConnectionStatus {#fuchsia.bluetooth.test/Peer.AssignConnectionStatus}
 
 <p>Assign a HCI <code>status</code> for the controller to generate in response to connection requests.
 Applies to all successive HCI_Create_Connection and HCI_LE_Create_Connection commands. The
@@ -216,7 +216,7 @@ procedure is acknowledged with an empty response.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### EmulateDisconnectionComplete {#EmulateDisconnectionComplete}
+### EmulateDisconnectionComplete {#fuchsia.bluetooth.test/Peer.EmulateDisconnectionComplete}
 
 <p>Emulate disconnection. Does nothing if the peer is not connected.</p>
 
@@ -227,7 +227,7 @@ procedure is acknowledged with an empty response.</p>
 
 
 
-### EmulateLeConnectionComplete {#EmulateLeConnectionComplete}
+### EmulateLeConnectionComplete {#fuchsia.bluetooth.test/Peer.EmulateLeConnectionComplete}
 
 <p>Emulates a LE connection event. Does nothing if the peer is already connected. The
 <code>role</code> parameter determines the link layer connection role.</p>
@@ -244,7 +244,7 @@ procedure is acknowledged with an empty response.</p>
 
 
 
-### WatchConnectionStates {#WatchConnectionStates}
+### WatchConnectionStates {#fuchsia.bluetooth.test/Peer.WatchConnectionStates}
 
 <p>Watch connection state changes using the
 <a href="/docs/development/api/fidl.md#delay-responses-using-hanging-gets">hanging get pattern</a>.

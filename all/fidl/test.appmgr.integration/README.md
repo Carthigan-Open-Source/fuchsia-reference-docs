@@ -9,7 +9,7 @@
 *Defined in [test.appmgr.integration/data_file_reader_writer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/appmgr/integration_tests/util/data_file_reader_writer.fidl#12)*
 
 
-### ReadFile {#ReadFile}
+### ReadFile {#test.appmgr.integration/DataFileReaderWriter.ReadFile}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### WriteFile {#WriteFile}
+### WriteFile {#test.appmgr.integration/DataFileReaderWriter.WriteFile}
 
 
 #### Request

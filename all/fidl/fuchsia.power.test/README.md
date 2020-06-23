@@ -10,7 +10,7 @@
 
 <p>Simulator interface for battery simulation</p>
 
-### DisconnectRealBattery {#DisconnectRealBattery}
+### DisconnectRealBattery {#fuchsia.power.test/BatterySimulator.DisconnectRealBattery}
 
 <p>Disconnect the real battery connection</p>
 
@@ -21,7 +21,7 @@
 
 
 
-### GetBatteryInfo {#GetBatteryInfo}
+### GetBatteryInfo {#fuchsia.power.test/BatterySimulator.GetBatteryInfo}
 
 <p>Gets battery info. This should be called after
 DisconnectRealBattery</p>
@@ -42,7 +42,7 @@ DisconnectRealBattery</p>
             </td>
         </tr></table>
 
-### IsSimulating {#IsSimulating}
+### IsSimulating {#fuchsia.power.test/BatterySimulator.IsSimulating}
 
 <p>Gets Simulation State</p>
 
@@ -62,7 +62,7 @@ DisconnectRealBattery</p>
             </td>
         </tr></table>
 
-### ReconnectRealBattery {#ReconnectRealBattery}
+### ReconnectRealBattery {#fuchsia.power.test/BatterySimulator.ReconnectRealBattery}
 
 <p>Reconnect to the real battery
 This should be called after DisconnectRealBattery</p>
@@ -74,7 +74,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 
-### SetBatteryPercentage {#SetBatteryPercentage}
+### SetBatteryPercentage {#fuchsia.power.test/BatterySimulator.SetBatteryPercentage}
 
 <p>Sets Battery Percentage. This should be called after
 DisconnectRealBattery</p>
@@ -91,7 +91,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetBatteryStatus {#SetBatteryStatus}
+### SetBatteryStatus {#fuchsia.power.test/BatterySimulator.SetBatteryStatus}
 
 <p>Sets Battery Status. This should be called after
 DisconnectRealBattery</p>
@@ -108,7 +108,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetChargeSource {#SetChargeSource}
+### SetChargeSource {#fuchsia.power.test/BatterySimulator.SetChargeSource}
 
 <p>Sets Charge Source. This should be called after
 DisconnectRealBattery</p>
@@ -125,7 +125,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetChargeStatus {#SetChargeStatus}
+### SetChargeStatus {#fuchsia.power.test/BatterySimulator.SetChargeStatus}
 
 <p>Sets Charge Status. This should be called after
 DisconnectRealBattery</p>
@@ -142,7 +142,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetLevelStatus {#SetLevelStatus}
+### SetLevelStatus {#fuchsia.power.test/BatterySimulator.SetLevelStatus}
 
 <p>Sets Level Status. This should be called after
 DisconnectRealBattery</p>
@@ -159,7 +159,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetTimeRemaining {#SetTimeRemaining}
+### SetTimeRemaining {#fuchsia.power.test/BatterySimulator.SetTimeRemaining}
 
 <p>Sets Time Remaining to full charge / depletion
 This should be called after DisconnectRealBattery</p>
@@ -181,7 +181,7 @@ This should be called after DisconnectRealBattery</p>
 
 <p>Controller interface to allow modification of battery state.</p>
 
-### DisconnectRealBattery {#DisconnectRealBattery}
+### DisconnectRealBattery {#fuchsia.power.test/BatterySimulatorController.DisconnectRealBattery}
 
 <p>Disconnect the real battery connection</p>
 
@@ -192,7 +192,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 
-### GetBatteryInfo {#GetBatteryInfo}
+### GetBatteryInfo {#fuchsia.power.test/BatterySimulatorController.GetBatteryInfo}
 
 <p>Gets battery info. This should be called after
 DisconnectRealBattery</p>
@@ -213,7 +213,7 @@ DisconnectRealBattery</p>
             </td>
         </tr></table>
 
-### IsSimulating {#IsSimulating}
+### IsSimulating {#fuchsia.power.test/BatterySimulatorController.IsSimulating}
 
 <p>Gets Simulation State</p>
 
@@ -233,7 +233,7 @@ DisconnectRealBattery</p>
             </td>
         </tr></table>
 
-### ReconnectRealBattery {#ReconnectRealBattery}
+### ReconnectRealBattery {#fuchsia.power.test/BatterySimulatorController.ReconnectRealBattery}
 
 <p>Reconnect to the real battery
 This should be called after DisconnectRealBattery</p>
@@ -245,7 +245,7 @@ This should be called after DisconnectRealBattery</p>
 
 
 
-### SetBatteryPercentage {#SetBatteryPercentage}
+### SetBatteryPercentage {#fuchsia.power.test/BatterySimulatorController.SetBatteryPercentage}
 
 <p>Sets Battery Percentage. This should be called after
 DisconnectRealBattery</p>
@@ -262,7 +262,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetBatteryStatus {#SetBatteryStatus}
+### SetBatteryStatus {#fuchsia.power.test/BatterySimulatorController.SetBatteryStatus}
 
 <p>Sets Battery Status. This should be called after
 DisconnectRealBattery</p>
@@ -279,7 +279,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetChargeSource {#SetChargeSource}
+### SetChargeSource {#fuchsia.power.test/BatterySimulatorController.SetChargeSource}
 
 <p>Sets Charge Source. This should be called after
 DisconnectRealBattery</p>
@@ -296,7 +296,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetChargeStatus {#SetChargeStatus}
+### SetChargeStatus {#fuchsia.power.test/BatterySimulatorController.SetChargeStatus}
 
 <p>Sets Charge Status. This should be called after
 DisconnectRealBattery</p>
@@ -313,7 +313,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetLevelStatus {#SetLevelStatus}
+### SetLevelStatus {#fuchsia.power.test/BatterySimulatorController.SetLevelStatus}
 
 <p>Sets Level Status. This should be called after
 DisconnectRealBattery</p>
@@ -330,7 +330,7 @@ DisconnectRealBattery</p>
 
 
 
-### SetTimeRemaining {#SetTimeRemaining}
+### SetTimeRemaining {#fuchsia.power.test/BatterySimulatorController.SetTimeRemaining}
 
 <p>Sets Time Remaining to full charge / depletion
 This should be called after DisconnectRealBattery</p>

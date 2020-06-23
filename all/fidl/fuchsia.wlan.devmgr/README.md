@@ -13,7 +13,7 @@
 an isolated devmgr component instance (//src/lib/isolated_devmgr). If injected into a test
 components, it represents the devfs (/dev) served by devmgr, in a real environment.</p>
 
-### Clone {#Clone}
+### Clone {#fuchsia.wlan.devmgr/IsolatedDevmgr.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -49,7 +49,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.wlan.devmgr/IsolatedDevmgr.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -70,7 +70,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.wlan.devmgr/IsolatedDevmgr.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -92,7 +92,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.wlan.devmgr/IsolatedDevmgr.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -118,7 +118,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.wlan.devmgr/IsolatedDevmgr.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
@@ -145,7 +145,7 @@ access to it at a later point in time.</p>
             </td>
         </tr></table>
 
-### Link {#Link}
+### Link {#fuchsia.wlan.devmgr/IsolatedDevmgr.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
 token.</p>
@@ -186,7 +186,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.wlan.devmgr/IsolatedDevmgr.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -214,7 +214,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.wlan.devmgr/IsolatedDevmgr.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -246,7 +246,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.wlan.devmgr/IsolatedDevmgr.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -270,7 +270,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.wlan.devmgr/IsolatedDevmgr.Open}
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
@@ -316,7 +316,7 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
 
 
 
-### ReadDirents {#ReadDirents}
+### ReadDirents {#fuchsia.wlan.devmgr/IsolatedDevmgr.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
@@ -364,7 +364,7 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename {#Rename}
+### Rename {#fuchsia.wlan.devmgr/IsolatedDevmgr.Rename}
 
 <p>Renames an object named src to the name dst, in a directory represented by token.</p>
 <p><code>src/dst</code> must be resolved object names. Including &quot;/&quot; in any position
@@ -404,7 +404,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Rewind {#Rewind}
+### Rewind {#fuchsia.wlan.devmgr/IsolatedDevmgr.Rewind}
 
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
@@ -425,7 +425,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.wlan.devmgr/IsolatedDevmgr.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -457,7 +457,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.wlan.devmgr/IsolatedDevmgr.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -478,7 +478,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Unlink {#Unlink}
+### Unlink {#fuchsia.wlan.devmgr/IsolatedDevmgr.Unlink}
 
 <p>Detaches an object from this directory object.</p>
 <p>The underlying object may or may not be deleted after this method
@@ -523,7 +523,7 @@ allow writable access.
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.wlan.devmgr/IsolatedDevmgr.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>

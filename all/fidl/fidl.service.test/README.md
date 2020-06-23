@@ -9,7 +9,7 @@
 *Defined in [fidl.service.test/test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/system/utest/service/test.test.fidl#7)*
 
 
-### EchoString {#EchoString}
+### EchoString {#fidl.service.test/Echo.EchoString}
 
 
 #### Request

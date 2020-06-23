@@ -11,7 +11,7 @@
 <p>Protocol for the Driver Manager to register the required protocol instances with the
 Power Manager.</p>
 
-### Register {#Register}
+### Register {#fuchsia.power.manager/DriverManagerRegistration.Register}
 
 <p>Registers a [fuchsia.device.manager/SystemStateTransition] and [fuchsia.io.Directory] with
 the Power Manager. The Power Manager expects to receive this call exactly once and it will

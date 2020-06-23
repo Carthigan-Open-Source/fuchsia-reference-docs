@@ -20,7 +20,7 @@ TODO(fxb/36563): Add arguments and responses for Get() and Set() methods to allo
 client to specify and receive the results of the procedures.</li>
 </ul>
 
-### AbortStream {#AbortStream}
+### AbortStream {#fuchsia.bluetooth.avdtp/PeerController.AbortStream}
 
 <p>Initiate an abort procedure on the current stream.
 If the streaming channel doesn't exist, no action will be taken.</p>
@@ -41,7 +41,7 @@ If the streaming channel doesn't exist, no action will be taken.</p>
             </td>
         </tr></table>
 
-### EstablishStream {#EstablishStream}
+### EstablishStream {#fuchsia.bluetooth.avdtp/PeerController.EstablishStream}
 
 <p>Initiate stream establishment with the peer.</p>
 
@@ -61,7 +61,7 @@ If the streaming channel doesn't exist, no action will be taken.</p>
             </td>
         </tr></table>
 
-### GetAllCapabilities {#GetAllCapabilities}
+### GetAllCapabilities {#fuchsia.bluetooth.avdtp/PeerController.GetAllCapabilities}
 
 <p>Initiate a procedure to get the capabilities of the peer.
 The result is discarded because PeerController only initiates the procedure.</p>
@@ -82,7 +82,7 @@ The result is discarded because PeerController only initiates the procedure.</p>
             </td>
         </tr></table>
 
-### GetCapabilities {#GetCapabilities}
+### GetCapabilities {#fuchsia.bluetooth.avdtp/PeerController.GetCapabilities}
 
 <p>Initiate a procedure to get the capabilities of the peer.
 The result is discarded because PeerController only initiates the procedure.</p>
@@ -103,7 +103,7 @@ The result is discarded because PeerController only initiates the procedure.</p>
             </td>
         </tr></table>
 
-### GetConfiguration {#GetConfiguration}
+### GetConfiguration {#fuchsia.bluetooth.avdtp/PeerController.GetConfiguration}
 
 <p>Initiate a procedure to get the configuration information of the peer stream.
 The result is discarded because PeerController only initiates the procedure.</p>
@@ -124,7 +124,7 @@ The result is discarded because PeerController only initiates the procedure.</p>
             </td>
         </tr></table>
 
-### ReconfigureStream {#ReconfigureStream}
+### ReconfigureStream {#fuchsia.bluetooth.avdtp/PeerController.ReconfigureStream}
 
 <p>Initiate a reconfiguration procedure for the current stream.
 No configuration information is specified because a generic set of config
@@ -146,7 +146,7 @@ information will be used to initiate the procedure.</p>
             </td>
         </tr></table>
 
-### ReleaseStream {#ReleaseStream}
+### ReleaseStream {#fuchsia.bluetooth.avdtp/PeerController.ReleaseStream}
 
 <p>Release the current stream that is owned by the peer.
 If the streaming channel doesn't exist, no action will be taken.</p>
@@ -167,7 +167,7 @@ If the streaming channel doesn't exist, no action will be taken.</p>
             </td>
         </tr></table>
 
-### SetConfiguration {#SetConfiguration}
+### SetConfiguration {#fuchsia.bluetooth.avdtp/PeerController.SetConfiguration}
 
 <p>Initiate a stream configuration procedure.
 No configuration information is specified because generic config information will
@@ -189,7 +189,7 @@ be used to initiate the procedure.</p>
             </td>
         </tr></table>
 
-### StartStream {#StartStream}
+### StartStream {#fuchsia.bluetooth.avdtp/PeerController.StartStream}
 
 <p>Start streaming media on the current stream that is owned by the peer.
 If the streaming channel doesn't exist, no action will be taken.</p>
@@ -210,7 +210,7 @@ If the streaming channel doesn't exist, no action will be taken.</p>
             </td>
         </tr></table>
 
-### SuspendAndReconfigure {#SuspendAndReconfigure}
+### SuspendAndReconfigure {#fuchsia.bluetooth.avdtp/PeerController.SuspendAndReconfigure}
 
 <p>A &quot;chained&quot; set of procedures on the current stream.
 SuspendStream() followed by ReconfigureStream().
@@ -232,7 +232,7 @@ Reconfigure() configures the stream that is currently open.</p>
             </td>
         </tr></table>
 
-### SuspendStream {#SuspendStream}
+### SuspendStream {#fuchsia.bluetooth.avdtp/PeerController.SuspendStream}
 
 <p>Initiate a suspend request to the stream.
 This command will not resume nor reconfigure the stream.</p>
@@ -258,7 +258,7 @@ This command will not resume nor reconfigure the stream.</p>
 
 <p>Control service for an AVDTP Peer.</p>
 
-### ConnectedPeers {#ConnectedPeers}
+### ConnectedPeers {#fuchsia.bluetooth.avdtp/PeerManager.ConnectedPeers}
 
 <p>Returns the <code>bt.PeerId</code> of each currently connected peer.</p>
 
@@ -278,7 +278,7 @@ This command will not resume nor reconfigure the stream.</p>
             </td>
         </tr></table>
 
-### GetPeer {#GetPeer}
+### GetPeer {#fuchsia.bluetooth.avdtp/PeerManager.GetPeer}
 
 <p>Connects to the server specified by a <code>peer_id</code>.
 On success, <code>handle</code> will be used for initiating PeerController procedures.
@@ -301,7 +301,7 @@ On peer disconnect, the handle will be dropped and closed on the server side.</p
 
 
 
-### OnPeerConnected {#OnPeerConnected}
+### OnPeerConnected {#fuchsia.bluetooth.avdtp/PeerManager.OnPeerConnected}
 
 <p>Incoming connection events from the AVDTP peer.
 Returns the <a class='link' href='#fuchsia.bluetooth..PeerId'>fuchsia.bluetooth..PeerId</a> of the newly connected peer.</p>

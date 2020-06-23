@@ -9,7 +9,7 @@
 *Defined in [fuchsia.testing.chrealm/test_service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/tools/chrealm/integration_tests/fidl/fuchsia.testing.chrealm/test_service.fidl#9)*
 
 
-### GetMessage {#GetMessage}
+### GetMessage {#fuchsia.testing.chrealm/TestService.GetMessage}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>Provides methods to watch for discovered network configurations.</p>
 
-### WatchServers {#WatchServers}
+### WatchServers {#fuchsia.net.dhcpv6/Client.WatchServers}
 
 <p>Returns a list of DNS servers.</p>
 <p>First call always returns a snapshot of the current list of servers or blocks if an empty
@@ -45,7 +45,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
 
 <p>Provides a method to create new clients.</p>
 
-### NewClient {#NewClient}
+### NewClient {#fuchsia.net.dhcpv6/ClientProvider.NewClient}
 
 <p>Provides a DHCPv6 client.</p>
 <ul>
