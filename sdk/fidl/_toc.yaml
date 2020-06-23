@@ -7,8 +7,6 @@ toc:
     path: /reference/fidl/fidl.examples.echo
   - title: fidl.service.test
     path: /reference/fidl/fidl.service.test
-  - title: fidl.test.coding
-    path: /reference/fidl/fidl.test.coding
   - title: fidl.test.simple
     path: /reference/fidl/fidl.test.simple
   - title: fuchsia.accessibility.gesture
