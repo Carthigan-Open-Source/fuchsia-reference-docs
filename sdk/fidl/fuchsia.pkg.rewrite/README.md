@@ -6,20 +6,24 @@
 ## **PROTOCOLS**
 
 ## EditTransaction {#EditTransaction}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#129)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#133)*
 
+<p>A unit of editing for rewrite rules.</p>
 
 ### Add {#Add}
 
-<p>Add a rewrite rule with highest priority. If <code>rule</code> already exists, this
+<p>Adds a rewrite rule with highest priority. If <code>rule</code> already exists, this
 API will prioritize it over other rules.</p>
 <ul>
 <li>request <code>rule</code> the rewrite rule to persist.</li>
 </ul>
 <ul>
-<li>status <code>ZX_OK</code> if the rule was staged to be added.</li>
-<li>status <code>ZX_ERR_INVALID_ARGS</code> If <code>url</code> is not a valid <code>fuchsia-pkg://</code>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if <code>url</code> is not a valid <code>fuchsia-pkg://</code>
 URL. See <a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>.</li>
+</ul>
+</li>
 </ul>
 <p><a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>:
 https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
@@ -39,20 +43,23 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#EditTransaction_Add_Result'>EditTransaction_Add_Result</a></code>
             </td>
         </tr></table>
 
 ### Commit {#Commit}
 
-<p>Commit this transaction, or detect another transaction that committed
+<p>Commits this transaction, or detect another transaction that committed
 before this one.</p>
 <ul>
-<li>status <code>ZX_OK</code> the staged edits were successfully committed.</li>
-<li>status <code>ZX_ERR_UNAVAILABLE</code> another transaction committed before this one.</li>
-<li>status <code>ZX_ERR_ACCESS_DENIED</code> editing dynamic rewrite rules is permanently disabled.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
+<li><code>ZX_ERR_UNAVAILABLE</code> if another transaction committed before this one.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> if editing dynamic rewrite rules is permanently disabled.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -65,19 +72,19 @@ before this one.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#EditTransaction_Commit_Result'>EditTransaction_Commit_Result</a></code>
             </td>
         </tr></table>
 
 ### ListDynamic {#ListDynamic}
 
-<p>Return an iterator over all dynamic (editable) rewrite rules. The
+<p>Returns an iterator over all dynamic (editable) rewrite rules. The
 iterator will reflect any changes made to the rewrite rules so far in
 this transaction.</p>
 <ul>
-<li>request <code>iterator</code> is a request for an iterator.</li>
+<li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
 
 #### Request
@@ -107,7 +114,7 @@ statically configured rules.</p>
 ## Engine {#Engine}
 *Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#95)*
 
-<p>Manages fuchsia-pkg:// rewrite rules.</p>
+<p>This manages fuchsia-pkg:// rewrite rules.</p>
 <p>When a package resolver is asked to resolve a fuchsia-pkg URL, it must first
 iterate through its sequence of rewrite rules (given by <a class='link' href='#List'>List</a>). The
 rewrite engine will rewrite the given URL with the first rule that:</p>
@@ -116,14 +123,14 @@ rewrite engine will rewrite the given URL with the first rule that:</p>
 <li>produces a valid URL when applied to the given URL
 If no rules match, the URL is resolved as-is.</li>
 </ul>
-<p>This interface is intended to be implemented by package resolver components,
+<p>This is intended to be implemented by package resolver components,
 and used by repository administration tools.</p>
 
 ### List {#List}
 
-<p>Return an iterator over all rewrite rules.</p>
+<p>Returns an iterator over all rewrite rules.</p>
 <ul>
-<li>request <code>iterator</code> is a request for an iterator.</li>
+<li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
 
 #### Request
@@ -140,11 +147,11 @@ and used by repository administration tools.</p>
 
 ### ListStatic {#ListStatic}
 
-<p>Return an iterator over all static (immutable) rewrite rules. These
+<p>Returns an iterator over all static (immutable) rewrite rules. These
 rules are handled as lower priority than dynamic rules and cannot be
 modified (although they can be overridden) by <a class='link' href='#EditTransaction'>EditTransaction</a>s.</p>
 <ul>
-<li>request <code>iterator</code> is a request for an iterator.</li>
+<li>request <code>iterator</code> a request for an iterator.</li>
 </ul>
 
 #### Request
@@ -162,6 +169,9 @@ modified (although they can be overridden) by <a class='link' href='#EditTransac
 ### StartEditTransaction {#StartEditTransaction}
 
 <p>Begins a rule edit transaction.</p>
+<ul>
+<li>request <code>transaction</code> a request for an <a class='link' href='#EditTransaction'>EditTransaction</a>.</li>
+</ul>
 
 #### Request
 <table>
@@ -177,7 +187,7 @@ modified (although they can be overridden) by <a class='link' href='#EditTransac
 
 ### TestApply {#TestApply}
 
-<p>Rewrite the given <code>url</code> with the current rewrite rule set, returning the
+<p>Rewrites the given <code>url</code> with the current rewrite rule set, returning the
 <code>rewritten</code> url.  If no rules match or a rule matches but performs an
 identity transformation, this API returns <code>url</code> unchanged.</p>
 <p>This API is intended only for reflecting on rule side effects. Using
@@ -190,8 +200,12 @@ this API to pre-apply the rules, then passing the result to
 <li>response <code>rewritten</code> the rewritten url.</li>
 </ul>
 <ul>
-<li>error <code>ZX_ERR_INVALID_ARGS</code> If <code>url</code> is not a valid <code>fuchsia-pkg://</code>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
+<li><code>ZX_ERR_INVALID_ARGS</code> if <code>url</code> is not a valid <code>fuchsia-pkg://</code>
 URL. See <a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>.</li>
+</ul>
+</li>
 </ul>
 <p><a class='link' href='#fuchsia-pkg URL'>fuchsia-pkg URL</a>:
 https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
@@ -218,13 +232,13 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
         </tr></table>
 
 ## RuleIterator {#RuleIterator}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#164)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#167)*
 
 <p>The iterator over all the rewrite rules defined in a <a class='link' href='#Engine'>Engine</a>.</p>
 
 ### Next {#Next}
 
-<p>Advance the iterator and return the next batch of rules.</p>
+<p>Advances the iterator and returns the next batch of rules.</p>
 <ul>
 <li>response <code>rules</code> a vector of <a class='link' href='#Rule'>Rule</a> rules. Will return an empty
 vector when there are no more rules.</li>
@@ -250,8 +264,26 @@ vector when there are no more rules.</li>
 
 ## **STRUCTS**
 
+### EditTransaction_Add_Response {#EditTransaction_Add_Response}
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#155)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### EditTransaction_Commit_Response {#EditTransaction_Commit_Response}
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#163)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Engine_TestApply_Response {#Engine_TestApply_Response}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#126)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#129)*
 
 
 
@@ -358,8 +390,46 @@ allowed.</p>
 
 ## **UNIONS**
 
+### EditTransaction_Add_Result {#EditTransaction_Add_Result}
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#155)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#EditTransaction_Add_Response'>EditTransaction_Add_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### EditTransaction_Commit_Result {#EditTransaction_Commit_Result}
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#163)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#EditTransaction_Commit_Response'>EditTransaction_Commit_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Engine_TestApply_Result {#Engine_TestApply_Result}
-*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#126)*
+*Defined in [fuchsia.pkg.rewrite/rewrite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg.rewrite/rewrite.fidl#129)*
 
 
 <table>
