@@ -2198,7 +2198,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 ## StreamProcessor {#StreamProcessor}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#916)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#913)*
 
 <p>Overview of operation:</p>
 <ol>
@@ -5330,7 +5330,7 @@ a system output.</p>
 ### Packet {#Packet}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#707)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#703)*
 
 <p>A Packet represents a chunk of input or output data to or from a stream
 processor.</p>
@@ -5466,8 +5466,7 @@ input but never show up on output, at least to a reasonable degree
             <td>
                 <code>bool</code>
             </td>
-            <td><p>start_access_unit</p>
-<p>If promise_separate_access_units_on_input (TODO(dustingreen): or any
+            <td><p>If promise_separate_access_units_on_input (TODO(dustingreen): or any
 similar mode for output) is true, this bool must be set appropriately
 depending on whether byte 0 <em>is</em> or <em>is not</em> the start of an access
 unit. The client is required to know, and required to set this boolean
@@ -5483,8 +5482,7 @@ ignored.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>known_end_access_unit</p>
-<p>A client is never required to set this boolean to true.</p>
+            <td><p>A client is never required to set this boolean to true.</p>
 <p>If promise_separate_access_units_on_input is true, for input data, this
 boolean must be false if the last byte of this packet is not the last
 byte of an AU, and this boolean <em>may</em> be true if the last byte of this
@@ -5494,12 +5492,22 @@ set this boolean to true when it can be set to true.</p>
 <p>If promise_separate_access_units_on_input is false, this boolean is
 ignored.</p>
 </td>
+        </tr><tr>
+            <td>9</td>
+            <td><code>key_frame</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Used for compressed video packets. If not present should be assumed to
+be unknown. If false, indicates the packet is not part of a key frame. If
+true, indicates the packet is part of a key frame.</p>
+</td>
         </tr></table>
 
 ### PacketHeader {#PacketHeader}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#654)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#650)*
 
 <p>PacketHeader</p>
 <p>When referring to a free packet, we use PacketHeader alone instead of
@@ -5552,7 +5560,7 @@ behavior.</p>
 ### StreamBuffer {#StreamBuffer}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#586)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#582)*
 
 <p>The StreamBuffer struct represents a pre-configured buffer.</p>
 <p>Both input and output uses StreamBuffer(s), but the two sets of buffers are
@@ -5613,9 +5621,8 @@ optimizations, it's not expected to be particularly common.</p>
 ### StreamBufferConstraints {#StreamBufferConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#38)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#36)*
 
-<p>StreamBufferConstraints</p>
 <p>This struct helps ensure that packet count and buffer space are sufficient
 to avoid major problems.  For example, a video decoder needs sufficient
 video frame buffers to hold all potential reference frames concurrently +
@@ -5663,8 +5670,7 @@ stale, so there would be no benefit to disallowing even values).</p>
             <td>
                 <code><a class='link' href='#StreamBufferSettings'>StreamBufferSettings</a></code>
             </td>
-            <td><p>default_settings</p>
-<p>These settings are &quot;default&quot; settings, not &quot;recommended&quot; settings.</p>
+            <td><p>These settings are &quot;default&quot; settings, not &quot;recommended&quot; settings.</p>
 <p>These &quot;default&quot; settings can be passed to SetInputBufferSettings() /
 SetOutputBufferSettings() as-is without modification, but a client doing
 that must still obey the semantics of packet_count_for_client, despite
@@ -5848,7 +5854,7 @@ allocated using zx_vmo_create_contiguous().</p>
 ### StreamBufferDataVmo {#StreamBufferDataVmo}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#630)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#626)*
 
 <p>StreamBufferDataVmo</p>
 <p>Details for a buffer backed by a VMO.</p>
@@ -5891,7 +5897,7 @@ vmo_usable_start).</p>
 ### StreamBufferPartialSettings {#StreamBufferPartialSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#494)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#490)*
 
 <p>This struct is used instead of StreamBufferSettings when sysmem is used to
 allocate buffers.  The settings in StreamBufferSettings that are missing from
@@ -5997,7 +6003,7 @@ BufferCollectionEvents.OnDuplicatedTokensKnownByServer()).</p>
 ### StreamBufferSettings {#StreamBufferSettings}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#392)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#388)*
 
 <p>See relevant corresponding constraints in StreamBufferConstraints.  The
 settings must satisfy the constraints.</p>
@@ -6126,7 +6132,7 @@ efficient for that case since only one mapping is created.</p>
 ### StreamOutputConfig {#StreamOutputConfig}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#330)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#326)*
 
 
 
@@ -6165,7 +6171,7 @@ efficient for that case since only one mapping is created.</p>
 ### StreamOutputConstraints {#StreamOutputConstraints}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#207)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#203)*
 
 <p>The stream-processor-controlled output configuration, including both
 StreamBufferConstraints for the output and FormatDetails for the output.</p>
@@ -6235,7 +6241,7 @@ deliver more output data until after output buffers have been configured
 ### StreamOutputFormat {#StreamOutputFormat}
 
 
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#255)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#251)*
 
 
 
@@ -6600,7 +6606,7 @@ formats.</p>
         </tr></table>
 
 ### StreamBufferData {#StreamBufferData}
-*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#621)*
+*Defined in [fuchsia.media/stream_processor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#617)*
 
 <p>For the moment, a VMO per buffer is the only type of buffer.</p>
 <p>This is extremely likely to change significantly when adding gralloc stuff,
@@ -7169,7 +7175,7 @@ identify packets that contain key frames.</p>
             <td></td>
         </tr>
     <tr id="kDefaultInputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#375">kDefaultInputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#371">kDefaultInputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -7178,7 +7184,7 @@ identify packets that contain key frames.</p>
 </td>
         </tr>
     <tr id="kDefaultInputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#366">kDefaultInputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#362">kDefaultInputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -7210,7 +7216,7 @@ only intended to be plausible for some clients, not all clients.</p>
 </td>
         </tr>
     <tr id="kDefaultOutputIsSingleBufferMode">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#376">kDefaultOutputIsSingleBufferMode</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#372">kDefaultOutputIsSingleBufferMode</a></td>
             <td>
                     <code>false</code>
                 </td>
@@ -7218,7 +7224,7 @@ only intended to be plausible for some clients, not all clients.</p>
             <td></td>
         </tr>
     <tr id="kDefaultOutputPacketCountForClient">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#368">kDefaultOutputPacketCountForClient</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_processor.fidl#364">kDefaultOutputPacketCountForClient</a></td>
             <td>
                     <code>2</code>
                 </td>
