@@ -8,8 +8,8 @@
 ## FontResolver {#FontResolver}
 *Defined in [fuchsia.pkg/font_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/font_resolver.fidl#19)*
 
-<p>Resolves font packages from a registry.</p>
-<p>This interface is intended to be implemented by package resolver components, and used
+<p>This resolves font packages from a registry.</p>
+<p>This is intended to be implemented by package resolver components, and used
 exclusively by fuchsia.fonts.Provider.</p>
 <p>DEPRECATED. This is an interim solution, and will be revisited when Component Framework v2
 becomes available and allows non-component packages and easier directory routing.</p>
@@ -19,22 +19,22 @@ becomes available and allows non-component packages and easier directory routing
 <p>Populates or updates the cache of a font package, fetching it if it is not present on the
 local system.</p>
 <ul>
-<li>request <code>package_url</code> The package URL of a font package.</li>
-<li>request <code>update_policy</code> Freshness and caching policies to be used when the
+<li>request <code>package_url</code> the package URL of a font package.</li>
+<li>request <code>update_policy</code> the freshness and caching policies to be used when the
 <code>FontResolver</code> is fetching packages.</li>
-<li>request <code>directory_request</code> Request for a directory that will be resolved when the package
-has been successfully cached. The directory should contain a single file, corresponding to
-the asset filename. The client should retain the directory handle for as long as needed to
-prevent the package from being evicted from cache.</li>
+<li>request <code>directory_request</code> a request for a directory that will be resolved when the
+package has been successfully cached. The directory should contain a single file,
+corresponding to the asset filename. The client should retain the directory handle
+for as long as needed to prevent the package from being evicted from cache.</li>
 </ul>
 <ul>
-<li>response <code>status</code> Outcome of the request.
+<li>error a zx_status value indicating failure. One of the following:
 <ul>
-<li><code>ZX_OK</code> if the package was successfully opened.</li>
-<li><code>ZX_ERR_ACCESS_DENIED</code> if the resolver does not have permission to fetch a package blob.</li>
+<li><code>ZX_ERR_ACCESS_DENIED</code> if the resolver does not have permission to fetch a
+package blob.</li>
 <li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
-<li><code>ZX_ERR_NOT_FOUND</code> if the font package or a package blob does not exist, or is not known
-to be a font package.</li>
+<li><code>ZX_ERR_NOT_FOUND</code> if the font package or a package blob does not exist, or is
+not known to be a font package.</li>
 <li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
 <li><code>ZX_ERR_UNAVAILABLE</code> if the resolver is currently unable to fetch a package blob.</li>
 </ul>
@@ -66,9 +66,9 @@ to be a font package.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#FontResolver_Resolve_Result'>FontResolver_Resolve_Result</a></code>
             </td>
         </tr></table>
 
@@ -458,7 +458,7 @@ handling the request</li>
 ## PackageResolverAdmin {#PackageResolverAdmin}
 *Defined in [fuchsia.pkg/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/admin.fidl#9)*
 
-<p>Configures a package resolver.</p>
+<p>This configures a package resolver.</p>
 
 ### SetExperimentState {#SetExperimentState}
 
@@ -467,12 +467,7 @@ handling the request</li>
 is running.</p>
 <ul>
 <li>request <code>experiment_id</code> the experiment to enable or disable.</li>
-<li>request <code>state</code> the state the experimnet should be set to.</li>
-</ul>
-<ul>
-<li>error a zx.status value indicating success or failure.
-Fails with `ZX_ERR_INVALID_ARGS if the experiment is unknown
-to the resolver.</li>
+<li>request <code>state</code> the state the experiment should be set to.</li>
 </ul>
 
 #### Request
@@ -497,17 +492,16 @@ to the resolver.</li>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#151)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#138)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
 ### Next {#Next}
 
-<p>Advance the iterator and return the next batch of repositories.</p>
-<p>Return Values:</p>
+<p>Advances the iterator and returns the next batch of repositories.</p>
 <ul>
-<li>a vector of <code>RepositoryConfig</code> repositories. Will return an empty vector when there are
-no more repositories.</li>
+<li>response <code>repos</code> a vector of <code>RepositoryConfig</code> repositories.
+Will return an empty vector when there are no more repositories.</li>
 </ul>
 
 #### Request
@@ -529,23 +523,24 @@ no more repositories.</li>
 ## RepositoryManager {#RepositoryManager}
 *Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#14)*
 
-<p>Manages package repositories.</p>
-<p>This interface is intended to be implemented by package resolver components, and used by
+<p>This manages package repositories.</p>
+<p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
 ### Add {#Add}
 
-<p>Add a repository. This will overwrite the repository if it already exists.</p>
-<p>Arguments:</p>
+<p>Adds a repository. This will overwrite the repository if it already exists.</p>
 <ul>
-<li><code>repo</code> is repository to add to the resolver.</li>
+<li>request <code>repo</code> a repository to add to the resolver.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the repository was added.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_ACCESS_DENIED</code> if editing repositories is permanently disabled.</li>
 <li><code>ZX_ERR_ALREADY_EXISTS</code> if the repository already exists.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code> if the repository is malformed.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -563,26 +558,27 @@ repository administration tools.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#RepositoryManager_Add_Result'>RepositoryManager_Add_Result</a></code>
             </td>
         </tr></table>
 
 ### AddMirror {#AddMirror}
 
-<p>Add a mirror to a repository. This will overwrite the mirror if it already exists.</p>
-<p>Arguments:</p>
+<p>Adds a mirror to a repository. This will overwrite the mirror if it already exists.</p>
 <ul>
-<li><code>repo_url</code> is repository that corresponds with this mirror.</li>
-<li><code>mirror_url</code> is mirror URL to add to the resolver.</li>
+<li>request <code>repo_url</code> the URL of the repository to add the mirror to.</li>
+<li>request <code>mirror</code> the mirror config used to add the mirror.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the mirror was removed.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_ALREADY_EXISTS</code> if the mirror for this repository already exists.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code> if the <code>repo_url</code> or the <code>mirror</code> is malformed.</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the repository does not exist.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -605,17 +601,18 @@ repository administration tools.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#RepositoryManager_AddMirror_Result'>RepositoryManager_AddMirror_Result</a></code>
             </td>
         </tr></table>
 
 ### List {#List}
 
-<p>Return an iterator over all repositories.</p>
-<p>Arguments:
-<code>iterator</code> is a request for an iterator.</p>
+<p>Returns an iterator over all repositories.</p>
+<ul>
+<li>request <code>iterator</code> a request for an iterator.</li>
+</ul>
 
 #### Request
 <table>
@@ -631,20 +628,21 @@ repository administration tools.</p>
 
 ### Remove {#Remove}
 
-<p>Remove a repository.</p>
+<p>Removes a repository.</p>
 <p>Removing a repository will prevent future packages from being cached from this repository,
 but in-flight downloads may not be interrupted.</p>
-<p>Arguments:</p>
 <ul>
-<li><code>repo_url</code> is the URL of the repository we want to remove.</li>
+<li>request <code>repo_url</code> the URL of the repository we want to remove.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the repository was removed.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_ACCESS_DENIED</code> if editing repositories is permanently disabled or the
 <code>repo_url</code> matches a static repository.</li>
 <li><code>ZX_ERR_INVALID_ARGS</code> if the <code>repo_url</code> is malformed.</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the repository does not exist.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -662,27 +660,28 @@ but in-flight downloads may not be interrupted.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#RepositoryManager_Remove_Result'>RepositoryManager_Remove_Result</a></code>
             </td>
         </tr></table>
 
 ### RemoveMirror {#RemoveMirror}
 
-<p>Remove a mirror from a repository.</p>
+<p>Removes a mirror from a repository.</p>
 <p>Removing a mirror will prevent future packages from being cached from that mirror, but
 in-flight downloads may not be interrupted.</p>
-<p>Arguments:</p>
 <ul>
-<li><code>repo_url</code> the URL of the mirror's repository.</li>
-<li><code>mirror_url</code> the URL of the mirror we want to remove.</li>
+<li>request <code>repo_url</code> the URL of the mirror's repository.</li>
+<li>request <code>mirror_url</code> the URL of the mirror we want to remove.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the mirror was removed.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_INVALID_ARGS</code> if the <code>repo_url</code> or the <code>mirror_url</code> is malformed.</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the repository or mirror does not exist.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -705,9 +704,9 @@ in-flight downloads may not be interrupted.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#RepositoryManager_RemoveMirror_Result'>RepositoryManager_RemoveMirror_Result</a></code>
             </td>
         </tr></table>
 
@@ -718,7 +717,7 @@ in-flight downloads may not be interrupted.</p>
 ### BlobId {#BlobId}
 *Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#9)*
 
-<p>BlobId is a content-addressed merkle root that describes an artifact that is tracked by the
+<p>A content-addressed merkle root that describes an artifact that is tracked by the
 packaging system.</p>
 
 
@@ -736,7 +735,7 @@ packaging system.</p>
 ### BlobInfo {#BlobInfo}
 *Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#15)*
 
-<p>BlobInfo is a tuple of the content-addressed merkle root for an artifact, along with that
+<p>A tuple of the content-addressed merkle root for an artifact, along with that
 artifact's length in bytes.</p>
 
 
@@ -756,6 +755,15 @@ artifact's length in bytes.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### FontResolver_Resolve_Response {#FontResolver_Resolve_Response}
+*Defined in [fuchsia.pkg/font_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/font_resolver.fidl#43)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### NeededBlobs_Open_Response {#NeededBlobs_Open_Response}
@@ -797,7 +805,7 @@ artifact's length in bytes.</p>
 ### PackageIndexEntry {#PackageIndexEntry}
 *Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#27)*
 
-<p>PackageIndexEntry represents a single entry in the package index.</p>
+<p>A single entry in the package index.</p>
 
 
 <table>
@@ -846,7 +854,7 @@ artifact's length in bytes.</p>
 ### PackageUrl {#PackageUrl}
 *Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#22)*
 
-<p>PackageUrl is the URL for a package.
+<p>The URL for a package.
 https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 
 
@@ -859,6 +867,42 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### RepositoryManager_AddMirror_Response {#RepositoryManager_AddMirror_Response}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### RepositoryManager_Add_Response {#RepositoryManager_Add_Response}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### RepositoryManager_RemoveMirror_Response {#RepositoryManager_RemoveMirror_Response}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### RepositoryManager_Remove_Response {#RepositoryManager_Remove_Response}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### UpdatePolicy {#UpdatePolicy}
@@ -894,16 +938,16 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 ### ExperimentToggle {#ExperimentToggle}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.pkg/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/admin.fidl#24)*
+*Defined in [fuchsia.pkg/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/admin.fidl#21)*
 
-<p>List of known experiment toggles</p>
+<p>List of known experiment toggles.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>LIGHTBULB</code></td>
             <td><code>0</code></td>
-            <td><p>Does nothing, but visible in inspect.</p>
+            <td><p>This does nothing, but is visible in inspect.</p>
 </td>
         </tr></table>
 
@@ -914,9 +958,9 @@ Type: <code>uint64</code>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#135)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#122)*
 
-<p>Describes the configuration necessary to connect to a mirror.</p>
+<p>The configuration necessary to connect to a mirror.</p>
 
 
 <table>
@@ -959,9 +1003,9 @@ Defaults to <code>mirror_url + &quot;/blobs&quot;</code>.</p>
 ### RepositoryConfig {#RepositoryConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#79)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#66)*
 
-<p>Describes the configuration necessary to connect to a repository and it's mirrors.</p>
+<p>The configuration necessary to connect to a repository and its mirrors.</p>
 
 
 <table>
@@ -1033,6 +1077,25 @@ Optional, defaulting to 1.</p>
 
 
 ## **UNIONS**
+
+### FontResolver_Resolve_Result {#FontResolver_Resolve_Result}
+*Defined in [fuchsia.pkg/font_resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/font_resolver.fidl#43)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FontResolver_Resolve_Response'>FontResolver_Resolve_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### NeededBlobs_Open_Result {#NeededBlobs_Open_Result}
 *Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#89)*
@@ -1149,9 +1212,9 @@ Optional, defaulting to 1.</p>
         </tr></table>
 
 ### RepositoryBlobKey {#RepositoryBlobKey}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#129)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#116)*
 
-<p>Describes a key used to decrypt blobs.</p>
+<p>A key used to decrypt blobs.</p>
 <p>The only supported algorithm at the moment is aes.</p>
 
 <table>
@@ -1165,9 +1228,9 @@ Optional, defaulting to 1.</p>
         </tr></table>
 
 ### RepositoryKeyConfig {#RepositoryKeyConfig}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#121)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#108)*
 
-<p>Describes the keys used by the repository to authenticate it's packages.</p>
+<p>The keys used by the repository to authenticate its packages.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>
 
 <table>
@@ -1178,6 +1241,82 @@ Optional, defaulting to 1.</p>
             </td>
             <td><p>The raw ed25519 public key as binary data.</p>
 </td>
+        </tr></table>
+
+### RepositoryManager_AddMirror_Result {#RepositoryManager_AddMirror_Result}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#45)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryManager_AddMirror_Response'>RepositoryManager_AddMirror_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RepositoryManager_Add_Result {#RepositoryManager_Add_Result}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#22)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryManager_Add_Response'>RepositoryManager_Add_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RepositoryManager_RemoveMirror_Result {#RepositoryManager_RemoveMirror_Result}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#57)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryManager_RemoveMirror_Response'>RepositoryManager_RemoveMirror_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### RepositoryManager_Remove_Result {#RepositoryManager_Remove_Result}
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#35)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryManager_Remove_Response'>RepositoryManager_Remove_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 
