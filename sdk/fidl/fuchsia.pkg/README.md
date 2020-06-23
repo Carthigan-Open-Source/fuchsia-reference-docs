@@ -346,24 +346,28 @@ this returns an empty vector.</p>
 ## PackageResolver {#PackageResolver}
 *Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#15)*
 
-<p>Resolves packages from a registry.</p>
-<p>This interface is intended to be implemented by package resolver components, and used by
+<p>This resolves packages from a repository.</p>
+<p>This is intended to be implemented by package resolver components, and used by
 repository administration tools.</p>
 
 ### GetHash {#GetHash}
 
 <p>Determines the hash of a package.</p>
-<p>Arguments:</p>
 <ul>
-<li><code>package_url</code> The package URL for a package.</li>
+<li>request <code>package_url</code> the package URL for a package.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the hash of the package was successfully obtained.</li>
-<li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error while
-handling the request</li>
+<li>response <code>meta_far_blob_id</code> the hash of the package.</li>
+</ul>
+<ul>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
+<li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error
+while handling the request</li>
 <li><code>ZX_ERR_NOT_FOUND</code> if the package does not exist.</li>
 <li><code>ZX_ERR_ADDRESS_UNREACHABLE</code> if the resolver does not know about the repo.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -392,17 +396,18 @@ handling the request</li>
 <p>Populates or updates the cache of a package with the given selectors as specified by the
 update policy.</p>
 <p>Ensures that a package is on the local filesystem.</p>
-<p>Arguments:</p>
 <ul>
-<li><code>package_url</code> The package URL for a package (TODO: link to docs).</li>
-<li><code>selectors</code> are the package selectors (TODO: link to docs).</li>
-<li><code>dir</code> is a request for a directory that will be resolved when the package has been
-successfully cached.</li>
+<li>request <code>package_url</code> the package URL for a package (TODO: link to docs).</li>
+<li>request <code>selectors</code> the package selectors (TODO: link to docs).</li>
+<li>request <code>update_policy</code> the policy to use when fetching packages.</li>
+<li>request <code>dir</code> a request for a directory that will be resolved when the package has
+been successfully cached.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the package was successfully opened.</li>
-<li><code>ZX_ERR_ACCESS_DENIED</code> if the resolver does not have permission to fetch a package blob.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
+<li><code>ZX_ERR_ACCESS_DENIED</code> if the resolver does not have permission to fetch a
+package blob.</li>
 <li><code>ZX_ERR_INTERNAL</code> if the resolver encountered an otherwise unspecified error while
 handling the request</li>
 <li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
@@ -410,6 +415,8 @@ handling the request</li>
 <li><code>ZX_ERR_ADDRESS_UNREACHABLE</code> if the resolver does not know about the repo.</li>
 <li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
 <li><code>ZX_ERR_UNAVAILABLE</code> if the resolver is currently unable to fetch a package blob.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -442,9 +449,9 @@ handling the request</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#PackageResolver_Resolve_Result'>PackageResolver_Resolve_Result</a></code>
             </td>
         </tr></table>
 
@@ -812,7 +819,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageResolver_GetHash_Response {#PackageResolver_GetHash_Response}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#58)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#55)*
 
 
 
@@ -825,6 +832,15 @@ artifact's length in bytes.</p>
             <td></td>
             <td>No default</td>
         </tr>
+</table>
+
+### PackageResolver_Resolve_Response {#PackageResolver_Resolve_Response}
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
 ### PackageUrl {#PackageUrl}
@@ -846,10 +862,9 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 </table>
 
 ### UpdatePolicy {#UpdatePolicy}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#63)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#59)*
 
-<p>The <code>UpdatePolicy</code> provides different policies to be used when the <code>PackageResolver</code> is
-fetching packages.</p>
+<p>The policy to use when resolving packages.</p>
 
 
 <table>
@@ -858,7 +873,7 @@ fetching packages.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Should the resolver fetch the package if it is not present on the local system.</p>
+            <td><p>Whether the resolver should fetch the package if it is not present on the local system.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -866,7 +881,7 @@ fetching packages.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Should the resolver allow old versions of the package to be used.</p>
+            <td><p>Whether the resolver should allow old versions of the package to be used.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1096,7 +1111,7 @@ Optional, defaulting to 1.</p>
         </tr></table>
 
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
-*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#58)*
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#55)*
 
 
 <table>
@@ -1104,6 +1119,25 @@ Optional, defaulting to 1.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#PackageResolver_GetHash_Response'>PackageResolver_GetHash_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PackageResolver_Resolve_Result {#PackageResolver_Resolve_Result}
+*Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#42)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PackageResolver_Resolve_Response'>PackageResolver_Resolve_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
