@@ -73,11 +73,10 @@ to be a font package.</li>
         </tr></table>
 
 ## NeededBlobs {#NeededBlobs}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#80)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#71)*
 
-<p>The <code>NeededBlobs</code> is an abstract interface that is provided by a <code>PackageCache</code> to the
-<code>PackageResolver</code> to fetch one or more blobs that are not present on the local system for a
-given package.</p>
+<p>This is used to fetch blobs that are not present on the local system for a
+given package. This is provided by a <a class='link' href='#PackageCache'>PackageCache</a> to the <a class='link' href='#PackageResolver'>PackageResolver</a>.</p>
 
 ### GetMissingBlobs {#GetMissingBlobs}
 
@@ -85,6 +84,9 @@ given package.</p>
 written to blobfs with the <code>Open</code> method before a package can be resolved. This method
 should continue to be called until it returns an empty vector. This signifies all the
 missing blobs have been successfully downloaded.</p>
+<ul>
+<li>response <code>blobs</code> the vector of missing blobs.</li>
+</ul>
 
 #### Request
 <table>
@@ -104,19 +106,20 @@ missing blobs have been successfully downloaded.</p>
 
 ### Open {#Open}
 
-<p>Open a blob for writing.</p>
-<p>Arguments:</p>
+<p>Opens a blob for writing.</p>
 <ul>
-<li><code>blob_id</code> is the blob id describing this blob.</li>
-<li><code>file</code> resolves to an opened writable file must be truncated to the correct size by the
-caller.</li>
+<li>request <code>blob_id</code> the blob id describing this blob.</li>
+<li>request <code>file</code> resolves to an opened writable file must be truncated to the correct size
+by the caller.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if successful.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_ACCESS_DENIED</code> if the package does not contain this blob.</li>
 <li><code>ZX_ERR_IO</code> if there is some other unspecified error during I/O.</li>
 <li><code>ZX_ERR_NO_SPACE</code> if there is no space available to store the package.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -139,25 +142,24 @@ caller.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#NeededBlobs_Open_Result'>NeededBlobs_Open_Result</a></code>
             </td>
         </tr></table>
 
 ## PackageCache {#PackageCache}
 *Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#15)*
 
-<p>Manages the system package cache.</p>
-<p>This interface is intended to be implemented by the package manager component and used by
+<p>This manages the system package cache.</p>
+<p>This is intended to be implemented by the package manager component and used by
 package resolver components.</p>
 
 ### BasePackageIndex {#BasePackageIndex}
 
 <p>Retrieves a chunk iterator to the base package index.</p>
-<p>Arguments:</p>
 <ul>
-<li><code>packages</code> is a request for the <code>PackageIndexIterator</code> that will return sets of
+<li>request <code>iterator</code> a request for the <code>PackageIndexIterator</code> that will return sets of
 <code>PackageIndexEntry</code> objects until all packages in the base index have been iterated.</li>
 </ul>
 
@@ -179,24 +181,25 @@ package resolver components.</p>
 <code>missing_blobs</code> iterator will provide all the blobs in the package that are missing from
 the system, and the ability to write those blobs to blobfs. If all the missing blobs are
 downloaded and written to by the client, the <code>dir</code> directory will be resolved. This method
-will return <code>ZX_OK</code> when the package has been fully resolved, or an error if the client
-closes <code>needed_blobs</code> or <code>dir</code> handle before the package has been resolved.</p>
+will return successfully when the package has been fully resolved, or return an error if
+the client closes <code>needed_blobs</code> or <code>dir</code> handle before the package has been resolved.</p>
 <p>This method does not guarantee the missing blobs have been persisted. In order to guarantee
 missing blobs are persisted, clients should call ['Sync'].</p>
-<p>Arguments:</p>
 <ul>
-<li><code>meta_far_blob</code> is the blob info for the package's meta.far.</li>
-<li><code>selectors</code> are the package selectors (TODO: link to docs).</li>
-<li><code>needed_blobs</code> is an iterator over all the blobs in the package that
+<li>request <code>meta_far_blob</code> the blob info for the package's meta.far.</li>
+<li>request <code>selectors</code> the package selectors (TODO: link to docs).</li>
+<li>request <code>needed_blobs</code> an iterator over all the blobs in the package that
 are not present on the system.</li>
-<li><code>dir</code> is an optional request for a directory that will be resolved when the package has
-been successfully cached.</li>
+<li>request <code>dir</code> an optional request for a directory that will be resolved when the package
+has been successfully cached.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the package was successfully cached.</li>
-<li><code>ZX_ERR_UNAVAILABLE</code> if the client closed <code>needed_blobs</code> or <code>dir</code> handles before the
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
+<li><code>ZX_ERR_UNAVAILABLE</code> if the client closed <code>needed_blobs</code> or <code>dir</code> handles before
 all the missing blobs were downloaded to the system.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -229,26 +232,27 @@ all the missing blobs were downloaded to the system.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#PackageCache_Get_Result'>PackageCache_Get_Result</a></code>
             </td>
         </tr></table>
 
 ### Open {#Open}
 
-<p>Opens the package, or error out if it is not present on the local system.</p>
-<p>Arguments:</p>
+<p>Opens the package, or errors out if it is not present on the local system.</p>
 <ul>
-<li><code>meta_far_blob_id</code> is the blob id for the package's meta.far.</li>
-<li><code>selectors</code> are the package selectors (TODO: link to docs).</li>
-<li><code>dir</code> is a request for a directory that will be resolved when the package has been
+<li>request <code>meta_far_blob_id</code> the blob id for the package's meta.far.</li>
+<li>request <code>selectors</code> the package selectors (TODO: link to docs).</li>
+<li>request <code>dir</code> a request for a directory that will be resolved when the package has been
 successfully cached.</li>
 </ul>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the package was successfully opened.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_NOT_FOUND</code> if the package does not exist.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -276,19 +280,21 @@ successfully cached.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#PackageCache_Open_Result'>PackageCache_Open_Result</a></code>
             </td>
         </tr></table>
 
 ### Sync {#Sync}
 
 <p>Synchronizes updates to the cached packages to the underlying persistent storage.</p>
-<p>Return Values:</p>
 <ul>
-<li><code>ZX_OK</code> if the sync succeeds.</li>
+<li>error a zx_status value indicating failure. One of the following:
+<ul>
 <li><code>ZX_ERR_INTERNAL</code> if the sync fails.</li>
+</ul>
+</li>
 </ul>
 
 #### Request
@@ -301,22 +307,25 @@ successfully cached.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>status</code></td>
+            <td><code>result</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+                <code><a class='link' href='#PackageCache_Sync_Result'>PackageCache_Sync_Result</a></code>
             </td>
         </tr></table>
 
 ## PackageIndexIterator {#PackageIndexIterator}
-*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#107)*
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#96)*
 
-<p>The <code>PackageIndexIterator</code> is a chunk iterator for the package index. This is required because
-it is possible for the package index to be too large to send over in a single request
-(over 64KiB).</p>
+<p>A chunk iterator for the package index. This is required because it is possible for the
+package index to be too large to send over in a single request (over 64KiB).</p>
 
 ### Next {#Next}
 
-<p>Returns an empty vector when the iterator is exhausted.</p>
+<p>Returns the next chunk of package index entries. When the iterator is exhausted,
+this returns an empty vector.</p>
+<ul>
+<li>response <code>entries</code> the next chunk of entries in the package index.</li>
+</ul>
 
 #### Request
 <table>
@@ -742,6 +751,42 @@ artifact's length in bytes.</p>
         </tr>
 </table>
 
+### NeededBlobs_Open_Response {#NeededBlobs_Open_Response}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#89)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### PackageCache_Get_Response {#PackageCache_Get_Response}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### PackageCache_Open_Response {#PackageCache_Open_Response}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#54)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### PackageCache_Sync_Response {#PackageCache_Sync_Response}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#66)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### PackageIndexEntry {#PackageIndexEntry}
 *Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#27)*
 
@@ -974,6 +1019,82 @@ Optional, defaulting to 1.</p>
 
 ## **UNIONS**
 
+### NeededBlobs_Open_Result {#NeededBlobs_Open_Result}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#89)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#NeededBlobs_Open_Response'>NeededBlobs_Open_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PackageCache_Get_Result {#PackageCache_Get_Result}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#40)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PackageCache_Get_Response'>PackageCache_Get_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PackageCache_Open_Result {#PackageCache_Open_Result}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#54)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PackageCache_Open_Response'>PackageCache_Open_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PackageCache_Sync_Result {#PackageCache_Sync_Result}
+*Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#66)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#PackageCache_Sync_Response'>PackageCache_Sync_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### PackageResolver_GetHash_Result {#PackageResolver_GetHash_Result}
 *Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#58)*
 
@@ -1033,7 +1154,7 @@ Optional, defaulting to 1.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PACKAGE_INDEX_CHUNK_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#102">PACKAGE_INDEX_CHUNK_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#92">PACKAGE_INDEX_CHUNK_SIZE</a></td>
             <td>
                     <code>32</code>
                 </td>
