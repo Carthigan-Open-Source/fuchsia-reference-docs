@@ -11,7 +11,7 @@
 <p>These are the original interfaces, which are being used for compatibility.
 The names are preserved from the ones in camera.h for porting ease.</p>
 
-### CreateStream {#CreateStream}
+### CreateStream {#fuchsia.camera/Control.CreateStream}
 
 <p>Sent by the client to indicate desired stream characteristics.
 If setting the format is successful, the stream request will be honored.
@@ -48,7 +48,7 @@ the stream.
 
 
 
-### GetDeviceInfo {#GetDeviceInfo}
+### GetDeviceInfo {#fuchsia.camera/Control.GetDeviceInfo}
 
 
 #### Request
@@ -67,7 +67,7 @@ the stream.
             </td>
         </tr></table>
 
-### GetFormats {#GetFormats}
+### GetFormats {#fuchsia.camera/Control.GetFormats}
 
 <p>Get the available format types for this device
 NOTE: The formats are paginated to <code>MAX_FORMATS_PER_RESPONSE</code>, multiple
@@ -115,7 +115,7 @@ wish to connect.</li>
 <li>You request a Stream interface using CreateStream.</li>
 </ol>
 
-### CreateStream {#CreateStream}
+### CreateStream {#fuchsia.camera/Manager.CreateStream}
 
 <p>Create a Stream with the specified access rights.  This may not succeed.
 If it does succeed, the Stream will have the rights indicated.
@@ -149,7 +149,7 @@ This is being deprecated - please use CreateStreamV2.</p>
 
 
 
-### CreateStreamV2 {#CreateStreamV2}
+### CreateStreamV2 {#fuchsia.camera/Manager.CreateStreamV2}
 
 <p>Create a Stream with the specified access rights.  This may not succeed.
 If it does succeed, the Stream will have the rights indicated.
@@ -182,7 +182,7 @@ If it does succeed, the Stream will have the rights indicated.
 
 
 
-### GetDevices {#GetDevices}
+### GetDevices {#fuchsia.camera/Manager.GetDevices}
 
 <p>Returns a list of all the video devices that are currently plugged in
 and enumerated.  The camera_id field of the DeviceInfo is used to specify
@@ -204,7 +204,7 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
             </td>
         </tr></table>
 
-### GetFormats {#GetFormats}
+### GetFormats {#fuchsia.camera/Manager.GetFormats}
 
 <p>Get all the available formats for a camera.
 <code>camera_id</code> is obtained from a DeviceInfo returned by GetDevices.</p>
@@ -244,7 +244,7 @@ a device in GetFormats, GetStream and GetStreamAndBufferCollection.</p>
 *Defined in [fuchsia.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera/camera.fidl#103)*
 
 
-### OnFrameAvailable {#OnFrameAvailable}
+### OnFrameAvailable {#fuchsia.camera/Stream.OnFrameAvailable}
 
 <p>Sent by the driver to the client when a frame is available for processing,
 or an error occurred.</p>
@@ -261,7 +261,7 @@ or an error occurred.</p>
             </td>
         </tr></table>
 
-### ReleaseFrame {#ReleaseFrame}
+### ReleaseFrame {#fuchsia.camera/Stream.ReleaseFrame}
 
 <p>Unlocks the specified frame, allowing the driver to reuse the memory.</p>
 
@@ -277,7 +277,7 @@ or an error occurred.</p>
 
 
 
-### Start {#Start}
+### Start {#fuchsia.camera/Stream.Start}
 
 <p>Starts the streaming of frames.</p>
 
@@ -288,7 +288,7 @@ or an error occurred.</p>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.camera/Stream.Stop}
 
 <p>Stops the streaming of frames.</p>
 

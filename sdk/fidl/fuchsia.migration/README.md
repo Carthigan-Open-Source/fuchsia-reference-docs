@@ -9,7 +9,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#27)*
 
 
-### Get {#Get}
+### Get {#fuchsia.migration/CastProvider.Get}
 
 
 #### Request
@@ -24,7 +24,7 @@
 
 
 
-### Processed {#Processed}
+### Processed {#fuchsia.migration/CastProvider.Processed}
 
 
 #### Request
@@ -38,7 +38,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#37)*
 
 
-### Get {#Get}
+### Get {#fuchsia.migration/DisplayProvider.Get}
 
 
 #### Request
@@ -53,7 +53,7 @@
 
 
 
-### Processed {#Processed}
+### Processed {#fuchsia.migration/DisplayProvider.Processed}
 
 
 #### Request
@@ -67,7 +67,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#32)*
 
 
-### Get {#Get}
+### Get {#fuchsia.migration/KronkProvider.Get}
 
 
 #### Request
@@ -82,7 +82,7 @@
 
 
 
-### Processed {#Processed}
+### Processed {#fuchsia.migration/KronkProvider.Processed}
 
 
 #### Request
@@ -96,7 +96,7 @@
 *Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#21)*
 
 
-### Get {#Get}
+### Get {#fuchsia.migration/Provider.Get}
 
 
 #### Request
@@ -111,7 +111,7 @@
 
 
 
-### Processed {#Processed}
+### Processed {#fuchsia.migration/Provider.Processed}
 
 
 #### Request
@@ -126,7 +126,7 @@
 
 <p>Protocol to watch for changes when a migration of system data is started.</p>
 
-### Watch {#Watch}
+### Watch {#fuchsia.migration/State.Watch}
 
 <p>Hanging get. Will return immediatedly on first call per connection
 and then on change after that.</p>
@@ -151,7 +151,7 @@ and then on change after that.</p>
 *Defined in [fuchsia.migration/migration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.migration/migration.fidl#42)*
 
 
-### Get {#Get}
+### Get {#fuchsia.migration/UltrasoundProvider.Get}
 
 
 #### Request
@@ -166,7 +166,7 @@ and then on change after that.</p>
 
 
 
-### Processed {#Processed}
+### Processed {#fuchsia.migration/UltrasoundProvider.Processed}
 
 
 #### Request

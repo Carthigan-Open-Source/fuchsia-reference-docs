@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#45)*
 
 
-### ScheduleWork {#ScheduleWork}
+### ScheduleWork {#fuchsia.device.schedule.work.test/OwnedChannelDevice.ScheduleWork}
 
 <p>Schedules work and blocks until it completes. |batch_size| refers to how
 many work_items to keep outstanding at any given time, while
@@ -45,7 +45,7 @@ many work_items to keep outstanding at any given time, while
 *Defined in [fuchsia.device.schedule.work.test/schedule-work.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-schedule-work/schedule-work.test.fidl#24)*
 
 
-### GetChannel {#GetChannel}
+### GetChannel {#fuchsia.device.schedule.work.test/TestDevice.GetChannel}
 
 <p>Spawns an thread with a dedicated async loop.</p>
 
@@ -70,7 +70,7 @@ many work_items to keep outstanding at any given time, while
             </td>
         </tr></table>
 
-### GetDoneEvent {#GetDoneEvent}
+### GetDoneEvent {#fuchsia.device.schedule.work.test/TestDevice.GetDoneEvent}
 
 <p>Triggers once all outstanding work is complete.</p>
 
@@ -90,7 +90,7 @@ many work_items to keep outstanding at any given time, while
             </td>
         </tr></table>
 
-### ScheduleWork {#ScheduleWork}
+### ScheduleWork {#fuchsia.device.schedule.work.test/TestDevice.ScheduleWork}
 
 <p>Schedules work. |batch_size| refers to how many work_items to keep
 outstanding at any given time, while |num_work_items| refers to total
@@ -122,7 +122,7 @@ number of work items.</p>
             </td>
         </tr></table>
 
-### ScheduleWorkDifferentThread {#ScheduleWorkDifferentThread}
+### ScheduleWorkDifferentThread {#fuchsia.device.schedule.work.test/TestDevice.ScheduleWorkDifferentThread}
 
 <p>Spawns a thread which schedules work.</p>
 
@@ -142,7 +142,7 @@ number of work items.</p>
             </td>
         </tr></table>
 
-### ScheduledWorkRan {#ScheduledWorkRan}
+### ScheduledWorkRan {#fuchsia.device.schedule.work.test/TestDevice.ScheduledWorkRan}
 
 <p>Returns whether how many work items ran since last time it was invoked.</p>
 

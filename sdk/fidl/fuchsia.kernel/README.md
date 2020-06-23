@@ -10,7 +10,7 @@
 
 <p>Protocol for retrieving kcounter information.</p>
 
-### GetInspectVmo {#GetInspectVmo}
+### GetInspectVmo {#fuchsia.kernel/Counter.GetInspectVmo}
 
 <p>Retrives a VMO containining summarized kcounter data. The vmo returned
 in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewhere.</p>
@@ -36,7 +36,7 @@ in <code>buffer</code> is in &quot;inspect-vmo&quot; format, documented elsewher
             </td>
         </tr></table>
 
-### UpdateInspectVmo {#UpdateInspectVmo}
+### UpdateInspectVmo {#fuchsia.kernel/Counter.UpdateInspectVmo}
 
 <p>Request that the previously-returned VMO buffer's data be updated. The
 data may not be updated if it was already recently updated (updates are
@@ -63,7 +63,7 @@ limited to an unspecified rate, but approximately every few seconds).</p>
 
 <p>Acts on behalf of the caller to interact with privileged debug system calls.</p>
 
-### SendDebugCommand {#SendDebugCommand}
+### SendDebugCommand {#fuchsia.kernel/DebugBroker.SendDebugCommand}
 
 <p>Pass debug command through to the kernel shell.
 Look at zx_debug_send_command syscall handling to find valid values.</p>
@@ -89,7 +89,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
             </td>
         </tr></table>
 
-### SetTracingEnabled {#SetTracingEnabled}
+### SetTracingEnabled {#fuchsia.kernel/DebugBroker.SetTracingEnabled}
 
 <p>Sets whether kernel tracing (ktrace) is enabled or disabled.</p>
 
@@ -119,7 +119,7 @@ Look at zx_debug_send_command syscall handling to find valid values.</p>
 
 <p>Acts on behalf of the caller to interact with privileged mexec system call.</p>
 
-### PerformMexec {#PerformMexec}
+### PerformMexec {#fuchsia.kernel/MexecBroker.PerformMexec}
 
 <p>Perform an mexec with the given kernel and bootdata.
 See ZX-2069 for the thoughts on deprecating mexec.</p>
@@ -150,7 +150,7 @@ the ZX_INFO_KMEM_STATS and ZX_INFO_CPU_STATS topics, which today require the ver
 just want stats should use this service instead. If for some reason the protocol fails to
 retrieve stats, which will be an un-recoverable error, it will close the channel.</p>
 
-### GetCpuStats {#GetCpuStats}
+### GetCpuStats {#fuchsia.kernel/Stats.GetCpuStats}
 
 
 #### Request
@@ -169,7 +169,7 @@ retrieve stats, which will be an un-recoverable error, it will close the channel
             </td>
         </tr></table>
 
-### GetMemoryStats {#GetMemoryStats}
+### GetMemoryStats {#fuchsia.kernel/Stats.GetMemoryStats}
 
 
 #### Request

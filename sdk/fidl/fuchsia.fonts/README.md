@@ -11,7 +11,7 @@
 <p>Protocol for listening to possible events that may occur in the <code>Provider</code>'s set of fonts.</p>
 <p>Register a listener using <a class='link' href='#Provider.RegisterFontSetEventListener'>Provider.RegisterFontSetEventListener</a>.</p>
 
-### OnFontSetUpdated {#OnFontSetUpdated}
+### OnFontSetUpdated {#fuchsia.fonts/FontSetEventListener.OnFontSetUpdated}
 
 <p>The set of fonts available in the <code>Provider</code> has changed. See
 <a class='link' href='#FontSetUpdatedEvent'>FontSetUpdatedEvent</a>.</p>
@@ -38,7 +38,7 @@
 <p>Provider of digital font files and metadata.</p>
 <p>TODO(I18N-12): Remove deprecated methods and move to provider.fidl.</p>
 
-### GetFamilyInfo {#GetFamilyInfo}
+### GetFamilyInfo {#fuchsia.fonts/Provider.GetFamilyInfo}
 
 <p>Deprecated. See <code>GetFontFamilyInfo</code>.</p>
 <p>Returns information for the specified font family or null if there is
@@ -67,7 +67,7 @@ FamilyInfo for &quot;Roboto Slab&quot;.</p>
             </td>
         </tr></table>
 
-### GetFont {#GetFont}
+### GetFont {#fuchsia.fonts/Provider.GetFont}
 
 <p>Deprecated. See <code>GetTypeface</code>.</p>
 <p>Returns font that matches specified <code>request</code>.</p>
@@ -93,7 +93,7 @@ FamilyInfo for &quot;Roboto Slab&quot;.</p>
             </td>
         </tr></table>
 
-### GetFontFamilyInfo {#GetFontFamilyInfo}
+### GetFontFamilyInfo {#fuchsia.fonts/Provider.GetFontFamilyInfo}
 
 <p>Returns information for the specified font family, or an empty table if there is no family
 with the specified name.</p>
@@ -122,7 +122,7 @@ alias for the canonical name &quot;Roboto Slab&quot;. A request for &quot;roboto
             </td>
         </tr></table>
 
-### GetTypeface {#GetTypeface}
+### GetTypeface {#fuchsia.fonts/Provider.GetTypeface}
 
 <p>Returns a typeface that matches the specified <code>request</code>, or an empty table if no matching
 face is found. (The latter is more likely to happen if <code>TypefaceRequestFlags.EXACT_FAMILY</code>
@@ -149,7 +149,7 @@ is used to disable fallbacks.)</p>
             </td>
         </tr></table>
 
-### RegisterFontSetEventListener {#RegisterFontSetEventListener}
+### RegisterFontSetEventListener {#fuchsia.fonts/Provider.RegisterFontSetEventListener}
 
 <p>Register a listener to be notified when the set of available fonts or mappings has changed.
 A client can register as many listeners as it wishes.</p>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.input/input.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.input/input.fidl#61)*
 
 
-### GetBootProtocol {#GetBootProtocol}
+### GetBootProtocol {#fuchsia.hardware.input/Device.GetBootProtocol}
 
 <p>Get the HID boot interface protocol this device supports</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetDeviceIds {#GetDeviceIds}
+### GetDeviceIds {#fuchsia.hardware.input/Device.GetDeviceIds}
 
 <p>Get the Device's IDs. If this is a real HID device, the IDs will come from the device.
 If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
@@ -50,7 +50,7 @@ If it is a mock HID decice, the IDs will either be 0's or user defined.</p>
             </td>
         </tr></table>
 
-### GetDeviceReportsReader {#GetDeviceReportsReader}
+### GetDeviceReportsReader {#fuchsia.hardware.input/Device.GetDeviceReportsReader}
 
 <p>Open a new DeviceReportsReader on this device. Opening a DeviceReportsReader
 allocates a new FIFO for receiving input reports.</p>
@@ -76,7 +76,7 @@ allocates a new FIFO for receiving input reports.</p>
             </td>
         </tr></table>
 
-### GetReport {#GetReport}
+### GetReport {#fuchsia.hardware.input/Device.GetReport}
 
 <p>Send a request to the hardware for a given report described by type and id.
 Returns the hardware's response. This interface is not intended
@@ -113,7 +113,7 @@ to be used for continuous polling of the reports.</p>
             </td>
         </tr></table>
 
-### GetReportDesc {#GetReportDesc}
+### GetReportDesc {#fuchsia.hardware.input/Device.GetReportDesc}
 
 <p>Get the report descriptor</p>
 
@@ -133,7 +133,7 @@ to be used for continuous polling of the reports.</p>
             </td>
         </tr></table>
 
-### GetReportsEvent {#GetReportsEvent}
+### GetReportsEvent {#fuchsia.hardware.input/Device.GetReportsEvent}
 
 <p>Receive an event that will signal on <code>ZX_USER_SIGNAL_0</code> when there are reports in the
 Device's report FIFO. This signal will be de-asserted when there are no
@@ -161,7 +161,7 @@ the client wishes to know if there are reports in the FIFO.</p>
             </td>
         </tr></table>
 
-### ReadReport {#ReadReport}
+### ReadReport {#fuchsia.hardware.input/Device.ReadReport}
 
 <p>Read one report out of the report FIFO. Only a single report will be
 returned in this API. <code>time</code> is the time the report was created, from
@@ -195,7 +195,7 @@ from <code>GetReportsEvent</code>.</p>
             </td>
         </tr></table>
 
-### ReadReports {#ReadReports}
+### ReadReports {#fuchsia.hardware.input/Device.ReadReports}
 
 <p>Read up to MAX_REPORT_DATA bytes of reports that have been sent from a device.
 This is the interface that is supposed to be used for continuous polling.
@@ -226,7 +226,7 @@ wait on the event from <code>GetReportsEvent</code>.</p>
             </td>
         </tr></table>
 
-### SetReport {#SetReport}
+### SetReport {#fuchsia.hardware.input/Device.SetReport}
 
 <p>Set a single report of the given (type, id) pair.</p>
 
@@ -261,7 +261,7 @@ wait on the event from <code>GetReportsEvent</code>.</p>
             </td>
         </tr></table>
 
-### SetTraceId {#SetTraceId}
+### SetTraceId {#fuchsia.hardware.input/Device.SetTraceId}
 
 <p>Set the trace ID that is used for HID report flow events.</p>
 
@@ -284,7 +284,7 @@ wait on the event from <code>GetReportsEvent</code>.</p>
 Calling <code>ReadReports</code> drains the Report FIFO. If the Report FIFO
 fills up between calls to <code>ReadReports</code> the channel will be closed.</p>
 
-### ReadReports {#ReadReports}
+### ReadReports {#fuchsia.hardware.input/DeviceReportsReader.ReadReports}
 
 <p>This is a Hanging-Get function to read the reports in the
 Report FIFO. This will block until there is at least one

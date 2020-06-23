@@ -9,7 +9,7 @@
 *Defined in [fuchsia.net/connectivity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/connectivity.fidl#8)*
 
 
-### OnNetworkReachable {#OnNetworkReachable}
+### OnNetworkReachable {#fuchsia.net/Connectivity.OnNetworkReachable}
 
 <p>This is triggered on a state change in network reachability. Clients
 should expect that network requests will succeed when <code>reachable</code> is
@@ -31,7 +31,7 @@ true.</p>
 *Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#52)*
 
 
-### LookupHostname {#LookupHostname}
+### LookupHostname {#fuchsia.net/NameLookup.LookupHostname}
 
 <p>Look up a hostname by IP address.</p>
 
@@ -56,7 +56,7 @@ true.</p>
             </td>
         </tr></table>
 
-### LookupIp {#LookupIp}
+### LookupIp {#fuchsia.net/NameLookup.LookupIp}
 
 <p>Look up a list of IP addresses by hostname.</p>
 <p>If <code>hostname</code> is an Internationalized Domain Name, it must be encoded as per RFC 3490.</p>

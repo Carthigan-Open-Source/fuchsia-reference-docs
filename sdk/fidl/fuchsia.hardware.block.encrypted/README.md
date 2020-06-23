@@ -15,7 +15,7 @@ This protocol allows the caller to make requests to unseal the device (by
 providing the appropriate key) and to seal the device (rendering its
 contents inaccessible).</p>
 
-### Seal {#Seal}
+### Seal {#fuchsia.hardware.block.encrypted/DeviceManager.Seal}
 
 <p>Seals the device, causing any previously-created child zxcrypt Device to
 be removed some time later.  (Someday we'd like this to only return once
@@ -39,7 +39,7 @@ Returns <code>ZX_OK</code> on success.</p>
             </td>
         </tr></table>
 
-### Shred {#Shred}
+### Shred {#fuchsia.hardware.block.encrypted/DeviceManager.Shred}
 
 <p>Shreds the device, permanently overwriting the keys that would allow
 <code>Unseal()</code>ing the device again in the future.  This call does <em>not</em>
@@ -65,7 +65,7 @@ Returns other errors if operations on the underlying block device return errors.
             </td>
         </tr></table>
 
-### Unseal {#Unseal}
+### Unseal {#fuchsia.hardware.block.encrypted/DeviceManager.Unseal}
 
 <p>Attempts to unseal the device by using the provided master key to unwrap
 the data key wrapped in the specified key slot.  If the key provided was

@@ -17,7 +17,7 @@ This notification is triggered on the following conditions:</p>
 <li>Client returning HANDLED stops the propagation to subsequent clients</li>
 </ol>
 
-### OnKeyEvent {#OnKeyEvent}
+### OnKeyEvent {#fuchsia.ui.input2/KeyListener.OnKeyEvent}
 
 
 #### Request
@@ -47,7 +47,7 @@ This notification is triggered on the following conditions:</p>
 <p>Components may request this service from their namespace to
 be notified of physical key events.</p>
 
-### SetListener {#SetListener}
+### SetListener {#fuchsia.ui.input2/Keyboard.SetListener}
 
 <p>Set key event listener for the specified View.</p>
 
@@ -78,7 +78,7 @@ be notified of physical key events.</p>
 <p>Input method editors should implement this protocol to populate
 <code>KeyEvent.symbol</code> field based on current key layout.</p>
 
-### Watch {#Watch}
+### Watch {#fuchsia.ui.input2/KeyboardLayoutState.Watch}
 
 <p>Get current key layout. Returns immediately on first call;
 subsequent calls return when the value changes.</p>

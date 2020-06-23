@@ -12,7 +12,7 @@
 <p>The currently active media session is the most recent existing media session
 to announce a &quot;Playing&quot; state on the local device, even if it is now paused.</p>
 
-### WatchActiveSession {#WatchActiveSession}
+### WatchActiveSession {#fuchsia.media.sessions2/ActiveSession.WatchActiveSession}
 
 <p>Watches the active session. The first request will be answered immediately
 with the current active session. Always leave a request hanging to receive
@@ -40,7 +40,7 @@ a reply when the active session changes.</p>
 <p><code>Discovery</code> observes the collection of published media sessions
 and connects clients to them.</p>
 
-### ConnectToSession {#ConnectToSession}
+### ConnectToSession {#fuchsia.media.sessions2/Discovery.ConnectToSession}
 
 <p>Connects to a <code>SessionControl</code> for <code>session_id</code> if present. Drops the
 given channel otherwise.</p>
@@ -62,7 +62,7 @@ given channel otherwise.</p>
 
 
 
-### WatchSessions {#WatchSessions}
+### WatchSessions {#fuchsia.media.sessions2/Discovery.WatchSessions}
 
 <p>Connects a session watcher configured with the given options.</p>
 
@@ -89,7 +89,7 @@ given channel otherwise.</p>
 <p><code>ObserverDiscovery</code> observes the collection of published media sessions
 and connects clients to them for observation without playback controls.</p>
 
-### ConnectToSession {#ConnectToSession}
+### ConnectToSession {#fuchsia.media.sessions2/ObserverDiscovery.ConnectToSession}
 
 <p>Connects to a <code>SessionObserver</code> for <code>session_id</code> if present. Drops the
 given channel otherwise.</p>
@@ -111,7 +111,7 @@ given channel otherwise.</p>
 
 
 
-### WatchSessions {#WatchSessions}
+### WatchSessions {#fuchsia.media.sessions2/ObserverDiscovery.WatchSessions}
 
 <p>Connects a session watcher configured with the given options.</p>
 
@@ -139,7 +139,7 @@ given channel otherwise.</p>
 no-ops.  Consult <code>PlaybackCapabilities</code>, sent by to learn which
 commands are supported.</p>
 
-### BindVolumeControl {#BindVolumeControl}
+### BindVolumeControl {#fuchsia.media.sessions2/Player.BindVolumeControl}
 
 <p>Binds to the session's volume control for control and notifications. If this method is not
 supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag in
@@ -158,7 +158,7 @@ by the service.</p>
 
 
 
-### NextItem {#NextItem}
+### NextItem {#fuchsia.media.sessions2/Player.NextItem}
 
 <p>Changes media to the next item (e.g. next song in playlist). If this method is not
 supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
@@ -171,7 +171,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 
 
 
-### Pause {#Pause}
+### Pause {#fuchsia.media.sessions2/Player.Pause}
 
 <p>Pauses playback and retains position in media. If this method is not supported as indicated
 by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
@@ -183,7 +183,7 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 
 
 
-### Play {#Play}
+### Play {#fuchsia.media.sessions2/Player.Play}
 
 <p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
 flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
@@ -195,7 +195,7 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 
 
-### PrevItem {#PrevItem}
+### PrevItem {#fuchsia.media.sessions2/Player.PrevItem}
 
 <p>Changes media to the previous item. If this method is not
 supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
@@ -208,7 +208,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 
 
-### Seek {#Seek}
+### Seek {#fuchsia.media.sessions2/Player.Seek}
 
 <p>Seeks to a specific position in media. Implementations are free to
 enter an error state if the position is out of bounds. <code>position</code>
@@ -227,7 +227,7 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
 
 
 
-### SetPlaybackRate {#SetPlaybackRate}
+### SetPlaybackRate {#fuchsia.media.sessions2/Player.SetPlaybackRate}
 
 <p>Sets the playback rate of the media. This will not change the playback mode. If this method
 is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
@@ -245,7 +245,7 @@ is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</cod
 
 
 
-### SetRepeatMode {#SetRepeatMode}
+### SetRepeatMode {#fuchsia.media.sessions2/Player.SetRepeatMode}
 
 <p>Sets repeat mode to any of the supported repeat modes.
 Whether this method takes effect depends on the <code>PlayerCapabilities</code> and <code>repeat_mode</code>:</p>
@@ -267,7 +267,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 
 
 
-### SetShuffleMode {#SetShuffleMode}
+### SetShuffleMode {#fuchsia.media.sessions2/Player.SetShuffleMode}
 
 <p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
 <code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
@@ -284,7 +284,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 
 
 
-### SkipForward {#SkipForward}
+### SkipForward {#fuchsia.media.sessions2/Player.SkipForward}
 
 <p>Skips forward in media by the player's default skip amount. If this method is not supported
 as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
@@ -297,7 +297,7 @@ does nothing.</p>
 
 
 
-### SkipReverse {#SkipReverse}
+### SkipReverse {#fuchsia.media.sessions2/Player.SkipReverse}
 
 <p>Skips in reverse in media by the player's default skip amount. If this method is not
 supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
@@ -310,7 +310,7 @@ this method does nothing.</p>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.media.sessions2/Player.Stop}
 
 <p>Stops playback. The session should close.</p>
 
@@ -321,7 +321,7 @@ this method does nothing.</p>
 
 
 
-### WatchInfoChange {#WatchInfoChange}
+### WatchInfoChange {#fuchsia.media.sessions2/Player.WatchInfoChange}
 
 <p>Gets the net player info change using the hanging get pattern.</p>
 
@@ -350,7 +350,7 @@ always know what capabilities will be supported when the method call reaches the
 calling a method that is not supported is simply ignored. In general, clients should not
 expect methods to work unless the player indicates sustained support.</p>
 
-### BindVolumeControl {#BindVolumeControl}
+### BindVolumeControl {#fuchsia.media.sessions2/PlayerControl.BindVolumeControl}
 
 <p>Binds to the session's volume control for control and notifications. If this method is not
 supported as indicated by the absence of the <code>HAS_GAIN_CONTROL</code> flag in
@@ -369,7 +369,7 @@ by the service.</p>
 
 
 
-### NextItem {#NextItem}
+### NextItem {#fuchsia.media.sessions2/PlayerControl.NextItem}
 
 <p>Changes media to the next item (e.g. next song in playlist). If this method is not
 supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> flag in
@@ -382,7 +382,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_NEXT_ITEM</code> fl
 
 
 
-### Pause {#Pause}
+### Pause {#fuchsia.media.sessions2/PlayerControl.Pause}
 
 <p>Pauses playback and retains position in media. If this method is not supported as indicated
 by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
@@ -394,7 +394,7 @@ by the absence of the <code>PAUSE</code> flag in <code>PlayerCapabilities</code>
 
 
 
-### Play {#Play}
+### Play {#fuchsia.media.sessions2/PlayerControl.Play}
 
 <p>Plays media. If this method is not supported as indicated by the absence of the <code>PLAY</code>
 flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
@@ -406,7 +406,7 @@ flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
 
 
 
-### PrevItem {#PrevItem}
+### PrevItem {#fuchsia.media.sessions2/PlayerControl.PrevItem}
 
 <p>Changes media to the previous item. If this method is not
 supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> flag in
@@ -419,7 +419,7 @@ supported as indicated by the absence of the <code>CHANGE_TO_PREV_ITEM</code> fl
 
 
 
-### Seek {#Seek}
+### Seek {#fuchsia.media.sessions2/PlayerControl.Seek}
 
 <p>Seeks to a specific position in media. Implementations are free to
 enter an error state if the position is out of bounds. <code>position</code>
@@ -438,7 +438,7 @@ by the absence of the <code>SEEK</code> flag in <code>PlayerCapabilities</code>,
 
 
 
-### SetPlaybackRate {#SetPlaybackRate}
+### SetPlaybackRate {#fuchsia.media.sessions2/PlayerControl.SetPlaybackRate}
 
 <p>Sets the playback rate of the media. This will not change the playback mode. If this method
 is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</code> flag in
@@ -456,7 +456,7 @@ is not supported as indicated by the absense of the <code>SET_PLAYBACK_RATE</cod
 
 
 
-### SetRepeatMode {#SetRepeatMode}
+### SetRepeatMode {#fuchsia.media.sessions2/PlayerControl.SetRepeatMode}
 
 <p>Sets repeat mode to any of the supported repeat modes.
 Whether this method takes effect depends on the <code>PlayerCapabilities</code> and <code>repeat_mode</code>:</p>
@@ -478,7 +478,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 
 
 
-### SetShuffleMode {#SetShuffleMode}
+### SetShuffleMode {#fuchsia.media.sessions2/PlayerControl.SetShuffleMode}
 
 <p>Sets shuffle mode. If this method is not supported as indicated by the absence of the
 <code>SHUFFLE</code> flag in <code>PlayerCapabilities</code>, this method does nothing.</p>
@@ -495,7 +495,7 @@ Whether this method takes effect depends on the <code>PlayerCapabilities</code> 
 
 
 
-### SkipForward {#SkipForward}
+### SkipForward {#fuchsia.media.sessions2/PlayerControl.SkipForward}
 
 <p>Skips forward in media by the player's default skip amount. If this method is not supported
 as indicated by the absence of the <code>SKIP_FORWARD</code> flag in <code>PlayerCapabilities</code>, this method
@@ -508,7 +508,7 @@ does nothing.</p>
 
 
 
-### SkipReverse {#SkipReverse}
+### SkipReverse {#fuchsia.media.sessions2/PlayerControl.SkipReverse}
 
 <p>Skips in reverse in media by the player's default skip amount. If this method is not
 supported as indicated by the absence of the <code>SKIP_REVERSE</code> flag in <code>PlayerCapabilities</code>,
@@ -521,7 +521,7 @@ this method does nothing.</p>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.media.sessions2/PlayerControl.Stop}
 
 <p>Stops playback. The session should close.</p>
 
@@ -538,7 +538,7 @@ this method does nothing.</p>
 <p><code>Publisher</code> publishes media players so they may be discovered and
 controlled by clients who have permission to do so.</p>
 
-### Publish {#Publish}
+### Publish {#fuchsia.media.sessions2/Publisher.Publish}
 
 
 #### Request
@@ -567,7 +567,7 @@ controlled by clients who have permission to do so.</p>
             </td>
         </tr></table>
 
-### PublishPlayer {#PublishPlayer}
+### PublishPlayer {#fuchsia.media.sessions2/Publisher.PublishPlayer}
 
 
 #### Request
@@ -593,7 +593,7 @@ controlled by clients who have permission to do so.</p>
 <p>Controls a media session and views its status.</p>
 <p>The channel will close if the media session is stopped.</p>
 
-### BindVolumeControl {#BindVolumeControl}
+### BindVolumeControl {#fuchsia.media.sessions2/SessionControl.BindVolumeControl}
 
 <p>Binds to the session's volume control for control and notifications.</p>
 
@@ -609,7 +609,7 @@ controlled by clients who have permission to do so.</p>
 
 
 
-### NextItem {#NextItem}
+### NextItem {#fuchsia.media.sessions2/SessionControl.NextItem}
 
 <p>Changes media to the next item (e.g. next song in playlist).</p>
 
@@ -620,7 +620,7 @@ controlled by clients who have permission to do so.</p>
 
 
 
-### Pause {#Pause}
+### Pause {#fuchsia.media.sessions2/SessionControl.Pause}
 
 <p>Pauses playback and retains position in media</p>
 
@@ -631,7 +631,7 @@ controlled by clients who have permission to do so.</p>
 
 
 
-### Play {#Play}
+### Play {#fuchsia.media.sessions2/SessionControl.Play}
 
 <p>Plays media.</p>
 
@@ -642,7 +642,7 @@ controlled by clients who have permission to do so.</p>
 
 
 
-### PrevItem {#PrevItem}
+### PrevItem {#fuchsia.media.sessions2/SessionControl.PrevItem}
 
 <p>Changes media to the previous item.</p>
 
@@ -653,7 +653,7 @@ controlled by clients who have permission to do so.</p>
 
 
 
-### Seek {#Seek}
+### Seek {#fuchsia.media.sessions2/SessionControl.Seek}
 
 <p>Seeks to a specific position in media. Implementations are free to
 enter an error state if the position is out of bounds. <code>position</code>
@@ -671,7 +671,7 @@ is an offset from the beginning of the media.</p>
 
 
 
-### SetPlaybackRate {#SetPlaybackRate}
+### SetPlaybackRate {#fuchsia.media.sessions2/SessionControl.SetPlaybackRate}
 
 <p>Sets the playback rate of the media. This will not change the
 playback mode.</p>
@@ -688,7 +688,7 @@ playback mode.</p>
 
 
 
-### SetRepeatMode {#SetRepeatMode}
+### SetRepeatMode {#fuchsia.media.sessions2/SessionControl.SetRepeatMode}
 
 <p>Sets repeat mode to any of the supported repeat modes.</p>
 
@@ -704,7 +704,7 @@ playback mode.</p>
 
 
 
-### SetShuffleMode {#SetShuffleMode}
+### SetShuffleMode {#fuchsia.media.sessions2/SessionControl.SetShuffleMode}
 
 <p>Sets shuffle mode.</p>
 
@@ -720,7 +720,7 @@ playback mode.</p>
 
 
 
-### SkipForward {#SkipForward}
+### SkipForward {#fuchsia.media.sessions2/SessionControl.SkipForward}
 
 <p>Skips forward in media by the player's default skip amount.</p>
 
@@ -731,7 +731,7 @@ playback mode.</p>
 
 
 
-### SkipReverse {#SkipReverse}
+### SkipReverse {#fuchsia.media.sessions2/SessionControl.SkipReverse}
 
 <p>Skips in reverse in media by the player's default skip amount.</p>
 
@@ -742,7 +742,7 @@ playback mode.</p>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.media.sessions2/SessionControl.Stop}
 
 <p>Stops playback. The session should close.</p>
 
@@ -753,7 +753,7 @@ playback mode.</p>
 
 
 
-### WatchStatus {#WatchStatus}
+### WatchStatus {#fuchsia.media.sessions2/SessionControl.WatchStatus}
 
 <p>Watches the session status. Leave a request hanging to receive a reply when
 the session status changes. The first request will be answered immediately with
@@ -781,7 +781,7 @@ the current state.</p>
 <p>Views a media session's status.</p>
 <p>The channel will close if the media session is stopped.</p>
 
-### WatchStatus {#WatchStatus}
+### WatchStatus {#fuchsia.media.sessions2/SessionObserver.WatchStatus}
 
 <p>Watches the session status. Leave a request hanging to receive a reply when
 the session status changes. The first request will be answered immediately with
@@ -808,7 +808,7 @@ the current state.</p>
 
 <p><code>SessionsWatcher</code> watches the collection of published sessions.</p>
 
-### SessionRemoved {#SessionRemoved}
+### SessionRemoved {#fuchsia.media.sessions2/SessionsWatcher.SessionRemoved}
 
 <p>Called by the registry service when a session is removed from the registered
 collection.</p>
@@ -831,7 +831,7 @@ Delinquent watchers who do not reply will eventually be disconnected.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SessionUpdated {#SessionUpdated}
+### SessionUpdated {#fuchsia.media.sessions2/SessionsWatcher.SessionUpdated}
 
 <p>Called by the registry service when a session is updated. On first connection,
 this will be called as many times as needed to communicate the state of the

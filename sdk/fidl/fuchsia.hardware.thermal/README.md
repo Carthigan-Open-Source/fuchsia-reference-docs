@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#98)*
 
 
-### GetDeviceInfo {#GetDeviceInfo}
+### GetDeviceInfo {#fuchsia.hardware.thermal/Device.GetDeviceInfo}
 
 <p>Get information about the device's thermal capabilities and trip points.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### GetDvfsInfo {#GetDvfsInfo}
+### GetDvfsInfo {#fuchsia.hardware.thermal/Device.GetDvfsInfo}
 
 <p>Get the device's operating points.
 TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same information.</p>
@@ -65,7 +65,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetDvfsOperatingPoint {#GetDvfsOperatingPoint}
+### GetDvfsOperatingPoint {#fuchsia.hardware.thermal/Device.GetDvfsOperatingPoint}
 
 <p>Get the current operating point index.</p>
 
@@ -95,7 +95,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetFanLevel {#GetFanLevel}
+### GetFanLevel {#fuchsia.hardware.thermal/Device.GetFanLevel}
 
 <p>Get the current fan level.</p>
 
@@ -120,7 +120,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hardware.thermal/Device.GetInfo}
 
 <p>Get information about the device's current state.</p>
 
@@ -145,7 +145,7 @@ TODO(bradenkell): Can this be removed? GetDeviceInfo() provides the same informa
             </td>
         </tr></table>
 
-### GetStateChangeEvent {#GetStateChangeEvent}
+### GetStateChangeEvent {#fuchsia.hardware.thermal/Device.GetStateChangeEvent}
 
 <p>Get an event to get trip point notifications on. <code>ZX_USER_SIGNAL_</code>0 is changed when either
 trip point is reached. It is deasserted when the state is read via GetInfo.</p>
@@ -171,7 +171,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### GetStateChangePort {#GetStateChangePort}
+### GetStateChangePort {#fuchsia.hardware.thermal/Device.GetStateChangePort}
 
 <p>Get a port to get trip point notification packets.</p>
 
@@ -196,7 +196,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### GetTemperatureCelsius {#GetTemperatureCelsius}
+### GetTemperatureCelsius {#fuchsia.hardware.thermal/Device.GetTemperatureCelsius}
 
 <p>Get the current temperature in degrees Celsius.</p>
 
@@ -221,7 +221,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetDvfsOperatingPoint {#SetDvfsOperatingPoint}
+### SetDvfsOperatingPoint {#fuchsia.hardware.thermal/Device.SetDvfsOperatingPoint}
 
 <p>Set the operating point index.</p>
 
@@ -251,7 +251,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetFanLevel {#SetFanLevel}
+### SetFanLevel {#fuchsia.hardware.thermal/Device.SetFanLevel}
 
 <p>Set the fan level.</p>
 
@@ -276,7 +276,7 @@ trip point is reached. It is deasserted when the state is read via GetInfo.</p>
             </td>
         </tr></table>
 
-### SetTripCelsius {#SetTripCelsius}
+### SetTripCelsius {#fuchsia.hardware.thermal/Device.SetTripCelsius}
 
 <p>Sets a trip point in degrees Celsius. When the sensor reaches the trip point temperature the
 device will notify on an event.</p>

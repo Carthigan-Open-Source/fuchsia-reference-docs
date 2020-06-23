@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#30)*
 
 
-### SubordinateTransfer {#SubordinateTransfer}
+### SubordinateTransfer {#fuchsia.hardware.i2c/Device.SubordinateTransfer}
 
 <p>Send and receive data on the I2C device.</p>
 
@@ -43,7 +43,7 @@
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#38)*
 
 
-### Transfer {#Transfer}
+### Transfer {#fuchsia.hardware.i2c/Device2.Transfer}
 
 <p>Write and read segments of data for a particular I2C device.</p>
 <p>The <code>segments_is_write</code> vector specifies the type (write or read) of each segment.

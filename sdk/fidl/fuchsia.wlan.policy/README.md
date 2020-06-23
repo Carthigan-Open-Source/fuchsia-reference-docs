@@ -12,7 +12,7 @@
 includes whether the device will act as an access point and provide a wlan
 network for other co-located devices.</p>
 
-### StartAccessPoint {#StartAccessPoint}
+### StartAccessPoint {#fuchsia.wlan.policy/AccessPointController.StartAccessPoint}
 
 <p>Enables wlan to initiate AccessPoint operation using the provided network
 configuration, connectivity mode and band.</p>
@@ -48,7 +48,7 @@ configuration, connectivity mode and band.</p>
             </td>
         </tr></table>
 
-### StopAccessPoint {#StopAccessPoint}
+### StopAccessPoint {#fuchsia.wlan.policy/AccessPointController.StopAccessPoint}
 
 <p>Deactivate AccessPoint operation for a specified network configuration.</p>
 
@@ -73,7 +73,7 @@ configuration, connectivity mode and band.</p>
             </td>
         </tr></table>
 
-### StopAllAccessPoints {#StopAllAccessPoints}
+### StopAllAccessPoints {#fuchsia.wlan.policy/AccessPointController.StopAllAccessPoints}
 
 <p>Deactivates all AccessPoints currently operating on the device.</p>
 
@@ -90,7 +90,7 @@ configuration, connectivity mode and band.</p>
 <p>The AccessPointListener API provides a mechanism for callers to receive state change
 updates about wlan access point operation.</p>
 
-### GetListener {#GetListener}
+### GetListener {#fuchsia.wlan.policy/AccessPointListener.GetListener}
 
 <p>Registration for callers to receive wlan access point (ap) mode state updates.</p>
 
@@ -117,7 +117,7 @@ applications to change wlan state without explicit user control.</p>
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
-### GetController {#GetController}
+### GetController {#fuchsia.wlan.policy/AccessPointProvider.GetController}
 
 <p>Control channel used by a single caller to trigger wlan access point (ap) mode
 state changes.  The caller also provides a channel to receive wlan ap updates.
@@ -147,7 +147,7 @@ will result in the new caller's provided channel being closed.</p>
 
 <p>AccessPoint operation status changes along with associated connection status.</p>
 
-### OnAccessPointStateUpdate {#OnAccessPointStateUpdate}
+### OnAccessPointStateUpdate {#fuchsia.wlan.policy/AccessPointStateUpdates.OnAccessPointStateUpdate}
 
 <p>Updates registered listeners with the current summary of wlan access point
 operating states.  This will be called when there are changes with active
@@ -181,7 +181,7 @@ configuration changes.</p>
 <p>Individual calls provided by the API are triggered after registering with
 the wlan ClientProvider via the OpenControlChannel call.</p>
 
-### Connect {#Connect}
+### Connect {#fuchsia.wlan.policy/ClientController.Connect}
 
 <p>Request to attempt a connection to the specified network.  The target of the
 connect call must already be a saved network.  This call is not a
@@ -213,7 +213,7 @@ with scanning and connecting via network selection.</p>
             </td>
         </tr></table>
 
-### GetSavedNetworks {#GetSavedNetworks}
+### GetSavedNetworks {#fuchsia.wlan.policy/ClientController.GetSavedNetworks}
 
 <p>Retrieve the currently saved networks using the provided iterator.</p>
 
@@ -229,7 +229,7 @@ with scanning and connecting via network selection.</p>
 
 
 
-### RemoveNetwork {#RemoveNetwork}
+### RemoveNetwork {#fuchsia.wlan.policy/ClientController.RemoveNetwork}
 
 <p>Removes a saved network configuration, if one exists.  This method will
 automatically trigger a disconnection if the NetworkConfig was used to
@@ -256,7 +256,7 @@ establish the connection.</p>
             </td>
         </tr></table>
 
-### SaveNetwork {#SaveNetwork}
+### SaveNetwork {#fuchsia.wlan.policy/ClientController.SaveNetwork}
 
 <p>Saves a network and any credential information needed to connect.  Multiple
 entries for the same NetworkIdentifier can exist if the credentials are
@@ -285,7 +285,7 @@ the method will effectively be a no-op.</p>
             </td>
         </tr></table>
 
-### ScanForNetworks {#ScanForNetworks}
+### ScanForNetworks {#fuchsia.wlan.policy/ClientController.ScanForNetworks}
 
 <p>Triggers a network scan.  Note, even in normal operation, some scan requests
 may be rejected due to timing with connection establishment or other critical
@@ -304,7 +304,7 @@ notified via a status update in the ScanResultIterator.</p>
 
 
 
-### StartClientConnections {#StartClientConnections}
+### StartClientConnections {#fuchsia.wlan.policy/ClientController.StartClientConnections}
 
 <p>Enables wlan to initiate connections to networks (either autoconnect to
 saved networks or act on incoming calls triggering connections).  Depending
@@ -327,7 +327,7 @@ device operation (for example, acting as an access point).</p>
             </td>
         </tr></table>
 
-### StopClientConnections {#StopClientConnections}
+### StopClientConnections {#fuchsia.wlan.policy/ClientController.StopClientConnections}
 
 <p>Disables connections to wlan networks and tears down any existing connections.</p>
 
@@ -353,7 +353,7 @@ device operation (for example, acting as an access point).</p>
 <p>The ClientListener API provides a mechanism for callers to receive state change
 updates about wlan operation.</p>
 
-### GetListener {#GetListener}
+### GetListener {#fuchsia.wlan.policy/ClientListener.GetListener}
 
 <p>Registration for callers to receive wlan client mode state updates.</p>
 
@@ -380,7 +380,7 @@ state without explicit user control.</p>
 paradigm by limiting the number of controlling applications.  A single caller
 at a time is permitted to make API calls that impact wlan state.</p>
 
-### GetController {#GetController}
+### GetController {#fuchsia.wlan.policy/ClientProvider.GetController}
 
 <p>Control channel used by a single caller to trigger wlan client mode state
 changes.  The caller also provides a channel to receive wlan updates.
@@ -416,7 +416,7 @@ attempt information.  The connection and network related calls are based on
 NetworkIdentifier to allow multiple simultaneous connections on supporting
 devices.</p>
 
-### OnClientStateUpdate {#OnClientStateUpdate}
+### OnClientStateUpdate {#fuchsia.wlan.policy/ClientStateUpdates.OnClientStateUpdate}
 
 <p>Updates registered listeners with the current summary of wlan client state.
 This will be called when there is any change to the state and the
@@ -444,7 +444,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 
 <p>Iterator used by callers to retrieve saved network information.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.wlan.policy/NetworkConfigIterator.GetNext}
 
 <p>Method allowing the next block of saved networks to be handled.</p>
 
@@ -471,7 +471,7 @@ changed (since this is dependent on when they last acknowledged the update).</p>
 will be closed after the scan is complete and results are returned or fails due
 to an error.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.wlan.policy/ScanResultIterator.GetNext}
 
 <p>Allows caller to request the next set of scan results.  When all scan results
 have been handled, GetNext will return an empty vector and the channel will

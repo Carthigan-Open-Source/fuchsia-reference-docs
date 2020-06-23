@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.camera/camera.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.camera/camera.fidl#10)*
 
 
-### GetChannel {#GetChannel}
+### GetChannel {#fuchsia.hardware.camera/Device.GetChannel}
 
 <p>Note: this method obtains a channel to the capture device which
 communicates using a non-simple fidl interface.  Once the
@@ -31,7 +31,7 @@ versions of the protocol.</p>
 
 
 
-### GetChannel2 {#GetChannel2}
+### GetChannel2 {#fuchsia.hardware.camera/Device.GetChannel2}
 
 
 #### Request

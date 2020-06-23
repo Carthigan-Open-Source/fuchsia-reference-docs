@@ -11,7 +11,7 @@
 <p>Represents the bt-emulator device protocol. A bt-emulator device is used for configuring and
 publishing fake bt-hci devices.</p>
 
-### Open {#Open}
+### Open {#fuchsia.hardware.bluetooth/Emulator.Open}
 
 <p>Opens a fake controller management channel that speaks the
 &quot;//sdk/fidl/fuchsia.bluetooth.test.HciEmulator&quot; protocol.
@@ -34,7 +34,7 @@ device.</p>
 *Defined in [fuchsia.hardware.bluetooth/hci.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.bluetooth/hci.fidl#10)*
 
 
-### OpenAclDataChannel {#OpenAclDataChannel}
+### OpenAclDataChannel {#fuchsia.hardware.bluetooth/Hci.OpenAclDataChannel}
 
 <p>Opens a acl data channel on the provided handle. The zircon channel is
 closed in the event of an error opening the hci channel or if the hci
@@ -52,7 +52,7 @@ channel is already associated with a handle to another zircon channel.</p>
 
 
 
-### OpenCommandChannel {#OpenCommandChannel}
+### OpenCommandChannel {#fuchsia.hardware.bluetooth/Hci.OpenCommandChannel}
 
 <p>Opens a command/event channel on the provided handle. The zircon channel
 is closed in the event of an error opening the hci channel or if the hci
@@ -70,7 +70,7 @@ channel is already associated with a handle to another zircon channel.</p>
 
 
 
-### OpenSnoopChannel {#OpenSnoopChannel}
+### OpenSnoopChannel {#fuchsia.hardware.bluetooth/Hci.OpenSnoopChannel}
 
 <p>Opens a snoop channel on the provided handle. The zircon channel is
 closed in the event of an error opening the hci channel or if the hci
@@ -92,7 +92,7 @@ channel is already associated with a handle to another zircon channel.</p>
 *Defined in [fuchsia.hardware.bluetooth/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.bluetooth/host.fidl#10)*
 
 
-### Open {#Open}
+### Open {#fuchsia.hardware.bluetooth/Host.Open}
 
 <p>Connects to the host driver on the provided handle. The zircon channel
 is closed in the event of an error connecting to the driver. This

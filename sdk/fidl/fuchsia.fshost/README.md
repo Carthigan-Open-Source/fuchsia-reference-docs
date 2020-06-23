@@ -10,7 +10,7 @@
 
 <p>Manages fshost lifecycle</p>
 
-### Shutdown {#Shutdown}
+### Shutdown {#fuchsia.fshost/Admin.Shutdown}
 
 <p>Causes fshost to unmount all filesystems and exit. Fshost has
 successfully unmounted all filesystems when this function returns, and
@@ -32,7 +32,7 @@ exits immediately after writing the response to this function.</p>
 
 <p>Manages the block watcher.</p>
 
-### Pause {#Pause}
+### Pause {#fuchsia.fshost/BlockWatcher.Pause}
 
 <p>Pauses the block watcher. This causes the block watcher to drop all
 new block device events.
@@ -54,7 +54,7 @@ Returns ZX_ERR_UNAVAILABLE if the watcher has been paused too many times.</p>
             </td>
         </tr></table>
 
-### Resume {#Resume}
+### Resume {#fuchsia.fshost/BlockWatcher.Resume}
 
 <p>Resumes the block watcher. The block watcher won't resume until every
 Pause() call has had a corresponding Resume().
@@ -81,7 +81,7 @@ Returns ZX_ERR_BAD_STATE if the watcher isn't paused.</p>
 
 <p>A collection of all registered filesystems.</p>
 
-### Clone {#Clone}
+### Clone {#fuchsia.fshost/Filesystems.Clone}
 
 <p>Create another connection to the same remote object.</p>
 <p><code>flags</code> may be any of:</p>
@@ -117,7 +117,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
 
 
 
-### Close {#Close}
+### Close {#fuchsia.fshost/Filesystems.Close}
 
 <p>Terminates connection with object.</p>
 <p>This method does not require any rights.</p>
@@ -138,7 +138,7 @@ It is invalid to pass any of the <code>OPEN_RIGHT_*</code> flags together with
             </td>
         </tr></table>
 
-### Describe {#Describe}
+### Describe {#fuchsia.fshost/Filesystems.Describe}
 
 <p>Returns extra information about the type of the object.
 If the <code>Describe</code> operation fails, the connection is closed.</p>
@@ -160,7 +160,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetAttr {#GetAttr}
+### GetAttr {#fuchsia.fshost/Filesystems.GetAttr}
 
 <p>Acquires information about the node.</p>
 <p>This method does not require any rights.</p>
@@ -186,7 +186,7 @@ If the <code>Describe</code> operation fails, the connection is closed.</p>
             </td>
         </tr></table>
 
-### GetToken {#GetToken}
+### GetToken {#fuchsia.fshost/Filesystems.GetToken}
 
 <p>Acquires a token to a Directory which can be used to identify
 access to it at a later point in time.</p>
@@ -213,7 +213,7 @@ access to it at a later point in time.</p>
             </td>
         </tr></table>
 
-### Link {#Link}
+### Link {#fuchsia.fshost/Filesystems.Link}
 
 <p>Creates a link to an object named src by the name dst, within a directory represented by
 token.</p>
@@ -254,7 +254,7 @@ return <code>ZX_ERR_INVALID_ARGS</code>.</p>
             </td>
         </tr></table>
 
-### NodeGetFlags {#NodeGetFlags}
+### NodeGetFlags {#fuchsia.fshost/Filesystems.NodeGetFlags}
 
 <p>Acquires the <code>Directory.Open</code> rights and flags used to access this file.</p>
 <p>This method does not require any rights.
@@ -282,7 +282,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### NodeSetFlags {#NodeSetFlags}
+### NodeSetFlags {#fuchsia.fshost/Filesystems.NodeSetFlags}
 
 <p>Changes the <code>Directory.Open</code> flags used to access the file.
 Supported flags which can be turned on / off:</p>
@@ -314,7 +314,7 @@ meant as an in-progress replacement.</p>
             </td>
         </tr></table>
 
-### OnOpen {#OnOpen}
+### OnOpen {#fuchsia.fshost/Filesystems.OnOpen}
 
 <p>An event produced eagerly by a FIDL server if requested by <code>OPEN_FLAG_DESCRIBE</code>.</p>
 <p>Indicates the success or failure of the open operation, and optionally describes the
@@ -338,7 +338,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.fshost/Filesystems.Open}
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
@@ -384,7 +384,7 @@ the <code>OPEN_FLAG_NODE_REFERENCE</code> flag.</p>
 
 
 
-### ReadDirents {#ReadDirents}
+### ReadDirents {#fuchsia.fshost/Filesystems.ReadDirents}
 
 <p>Reads a collection of variably sized dirents into a buffer.
 The number of dirents in a directory may be very large: akin to
@@ -432,7 +432,7 @@ directory contents by triggering name conflicts during file creation.</p>
             </td>
         </tr></table>
 
-### Rename {#Rename}
+### Rename {#fuchsia.fshost/Filesystems.Rename}
 
 <p>Renames an object named src to the name dst, in a directory represented by token.</p>
 <p><code>src/dst</code> must be resolved object names. Including &quot;/&quot; in any position
@@ -472,7 +472,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Rewind {#Rewind}
+### Rewind {#fuchsia.fshost/Filesystems.Rewind}
 
 <p>Resets the directory seek offset.</p>
 <p>This method does not require any rights, similar to ReadDirents.</p>
@@ -493,7 +493,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### SetAttr {#SetAttr}
+### SetAttr {#fuchsia.fshost/Filesystems.SetAttr}
 
 <p>Updates information about the node.
 <code>flags</code> may be any of <code>NODE_ATTRIBUTE_FLAG_*</code>.</p>
@@ -525,7 +525,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Sync {#Sync}
+### Sync {#fuchsia.fshost/Filesystems.Sync}
 
 <p>Synchronizes updates to the node to the underlying media, if it exists.</p>
 <p>This method does not require any rights.</p>
@@ -546,7 +546,7 @@ directory, or else <code>ZX_ERR_NOT_DIR</code> should be returned.</p>
             </td>
         </tr></table>
 
-### Unlink {#Unlink}
+### Unlink {#fuchsia.fshost/Filesystems.Unlink}
 
 <p>Detaches an object from this directory object.</p>
 <p>The underlying object may or may not be deleted after this method
@@ -591,7 +591,7 @@ allow writable access.
             </td>
         </tr></table>
 
-### Watch {#Watch}
+### Watch {#fuchsia.fshost/Filesystems.Watch}
 
 <p>Watches a directory, receiving events of added messages on the
 watcher request channel.</p>
@@ -644,7 +644,7 @@ Options must be zero; it is reserved.</p>
 
 <p>Manages filesystems which wish to be globally exposed under the filesystem host.</p>
 
-### RegisterFilesystem {#RegisterFilesystem}
+### RegisterFilesystem {#fuchsia.fshost/Registry.RegisterFilesystem}
 
 <p>Registers the output directory of a filesystem. These filesystems are
 exported from the fuchsia.fshost.Filesystems service, where they are

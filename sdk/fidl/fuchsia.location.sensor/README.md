@@ -11,7 +11,7 @@
 
 <p>Passively accepts WLAN scan results.</p>
 
-### ReportCurrentStations {#ReportCurrentStations}
+### ReportCurrentStations {#fuchsia.location.sensor/WlanBaseStationWatcher.ReportCurrentStations}
 
 <p>Provides a handle with which to enumerate the stations currently visible
 to the device.</p>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.cpu.insntrace/insntrace.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.cpu.insntrace/insntrace.fidl#83)*
 
 
-### AllocateBuffer {#AllocateBuffer}
+### AllocateBuffer {#fuchsia.hardware.cpu.insntrace/Controller.AllocateBuffer}
 
 <p>Allocate a trace buffer.
 When tracing cpus, buffers are auto-assigned to cpus: the resulting
@@ -36,7 +36,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
             </td>
         </tr></table>
 
-### AssignThreadBuffer {#AssignThreadBuffer}
+### AssignThreadBuffer {#fuchsia.hardware.cpu.insntrace/Controller.AssignThreadBuffer}
 
 <p>Assign a buffer to a thread.</p>
 
@@ -66,7 +66,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
             </td>
         </tr></table>
 
-### FreeBuffer {#FreeBuffer}
+### FreeBuffer {#fuchsia.hardware.cpu.insntrace/Controller.FreeBuffer}
 
 <p>Free a previously allocated trace buffer.</p>
 
@@ -86,7 +86,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetAllocation {#GetAllocation}
+### GetAllocation {#fuchsia.hardware.cpu.insntrace/Controller.GetAllocation}
 
 <p>Return the trace allocation configuration.</p>
 
@@ -106,7 +106,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
             </td>
         </tr></table>
 
-### GetBufferConfig {#GetBufferConfig}
+### GetBufferConfig {#fuchsia.hardware.cpu.insntrace/Controller.GetBufferConfig}
 
 <p>Fetch a buffer's configuration.</p>
 
@@ -131,7 +131,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
             </td>
         </tr></table>
 
-### GetBufferState {#GetBufferState}
+### GetBufferState {#fuchsia.hardware.cpu.insntrace/Controller.GetBufferState}
 
 <p>Fetch runtime information about a buffer.</p>
 
@@ -156,7 +156,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
             </td>
         </tr></table>
 
-### GetChunkHandle {#GetChunkHandle}
+### GetChunkHandle {#fuchsia.hardware.cpu.insntrace/Controller.GetChunkHandle}
 
 <p>Fetch the handle of a chunk of a trace buffer.</p>
 
@@ -186,7 +186,7 @@ trace buffer descriptor is the number of the cpu using the buffer.</p>
             </td>
         </tr></table>
 
-### Initialize {#Initialize}
+### Initialize {#fuchsia.hardware.cpu.insntrace/Controller.Initialize}
 
 <p>Initialize the trace.
 This does not include allocating space for the trace buffers, that is
@@ -213,7 +213,7 @@ done later by <code>AllocateBuffer()</code>.</p>
             </td>
         </tr></table>
 
-### ReleaseThreadBuffer {#ReleaseThreadBuffer}
+### ReleaseThreadBuffer {#fuchsia.hardware.cpu.insntrace/Controller.ReleaseThreadBuffer}
 
 <p>Release a previously assigned buffer from a thread.</p>
 
@@ -243,7 +243,7 @@ done later by <code>AllocateBuffer()</code>.</p>
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.hardware.cpu.insntrace/Controller.Start}
 
 <p>Start tracing.
 Must be called after <code>Initialize()</code> + <code>AllocateBuffer()</code>,
@@ -260,7 +260,7 @@ with tracing off.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Stop {#Stop}
+### Stop {#fuchsia.hardware.cpu.insntrace/Controller.Stop}
 
 <p>Stop tracing.
 May be called any time after <code>Allocate()</code> has been called and before
@@ -278,7 +278,7 @@ May be called multiple times.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Terminate {#Terminate}
+### Terminate {#fuchsia.hardware.cpu.insntrace/Controller.Terminate}
 
 <p>Free all trace buffers and any other resources allocated for the trace.
 This is also done when the connection is closed (as well as stopping

@@ -15,7 +15,7 @@ may choose to pass along the service that it received from its parent to its own
 override it and apply additional customizations.</p>
 <p>See also <code>fuchsia.ui.views.View</code>.</p>
 
-### GetProfile {#GetProfile}
+### GetProfile {#fuchsia.intl/PropertyProvider.GetProfile}
 
 <p>Gets the user's internationalization profile.</p>
 
@@ -35,7 +35,7 @@ override it and apply additional customizations.</p>
             </td>
         </tr></table>
 
-### OnChange {#OnChange}
+### OnChange {#fuchsia.intl/PropertyProvider.OnChange}
 
 <p>Indicates that the properties may have changed and the client should query them again.</p>
 

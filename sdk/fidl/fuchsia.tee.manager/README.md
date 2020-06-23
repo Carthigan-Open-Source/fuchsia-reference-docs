@@ -12,7 +12,7 @@
 for things like persistent storage, since the TEE may make upward RPC-like
 requests to the REE.</p>
 
-### RequestPersistentStorage {#RequestPersistentStorage}
+### RequestPersistentStorage {#fuchsia.tee.manager/Provider.RequestPersistentStorage}
 
 
 #### Request

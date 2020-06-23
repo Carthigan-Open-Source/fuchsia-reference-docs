@@ -11,7 +11,7 @@
 <p>Routes interaction requests to the application instance identified
 by |session_id|.</p>
 
-### SendInteraction {#SendInteraction}
+### SendInteraction {#fuchsia.castwindow/InteractionHandler.SendInteraction}
 
 
 #### Request

@@ -10,7 +10,7 @@
 
 <p>Service for exposing state and events of devices, such as media buttons.</p>
 
-### RegisterMediaButtonsListener {#RegisterMediaButtonsListener}
+### RegisterMediaButtonsListener {#fuchsia.ui.policy/DeviceListenerRegistry.RegisterMediaButtonsListener}
 
 <p>Registers a listener to receive media button related events, such as
 changes from volume buttons and mute switches.</p>
@@ -34,7 +34,7 @@ changes from volume buttons and mute switches.</p>
 will consume this listener interface and call <code>OnMediaButtonsEvent</code> when the
 registered media buttons event occurs.</p>
 
-### OnMediaButtonsEvent {#OnMediaButtonsEvent}
+### OnMediaButtonsEvent {#fuchsia.ui.policy/MediaButtonsListener.OnMediaButtonsEvent}
 
 
 #### Request
@@ -55,7 +55,7 @@ registered media buttons event occurs.</p>
 <p><code>Presentation.CapturePointerEvent</code> will consume this listener interface and
 call <code>OnEvent</code> when a pointer event occurs.</p>
 
-### OnPointerEvent {#OnPointerEvent}
+### OnPointerEvent {#fuchsia.ui.policy/PointerCaptureListenerHACK.OnPointerEvent}
 
 
 #### Request
@@ -76,7 +76,7 @@ call <code>OnEvent</code> when a pointer event occurs.</p>
 <p>Allows clients of Presenter.Present() to control a presentation.
 Experimental.</p>
 
-### CapturePointerEventsHACK {#CapturePointerEventsHACK}
+### CapturePointerEventsHACK {#fuchsia.ui.policy/Presentation.CapturePointerEventsHACK}
 
 <p>This call exists so that base shell can capture pointer events.</p>
 
@@ -99,7 +99,7 @@ Experimental.</p>
 added to a view tree, leaving any window management concerns up to the
 discretion of the presenter implementation.</p>
 
-### PresentOrReplaceView {#PresentOrReplaceView}
+### PresentOrReplaceView {#fuchsia.ui.policy/Presenter.PresentOrReplaceView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
 Destroys any existing presentations and replaces them with the new one.
@@ -123,7 +123,7 @@ PresentOrReplaceView or to PresentView.</p>
 
 
 
-### PresentView {#PresentView}
+### PresentView {#fuchsia.ui.policy/Presenter.PresentView}
 
 <p>Request that the View's contents be displayed on the screen as a <code>Presentation</code>.
 Each call to <code>PresentView</code> creates a new <code>Presentation</code>. Having more than one simultaneous

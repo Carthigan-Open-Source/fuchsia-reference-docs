@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#75)*
 
 
-### AllocateBlock {#AllocateBlock}
+### AllocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.AllocateBlock}
 
 
 #### Request
@@ -43,7 +43,7 @@
             </td>
         </tr></table>
 
-### ClaimSharedBlock {#ClaimSharedBlock}
+### ClaimSharedBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.ClaimSharedBlock}
 
 
 #### Request
@@ -77,7 +77,7 @@
             </td>
         </tr></table>
 
-### DeallocateBlock {#DeallocateBlock}
+### DeallocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.DeallocateBlock}
 
 
 #### Request
@@ -101,7 +101,7 @@
             </td>
         </tr></table>
 
-### Ping {#Ping}
+### Ping {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.Ping}
 
 
 #### Request
@@ -130,7 +130,7 @@
             </td>
         </tr></table>
 
-### UnclaimSharedBlock {#UnclaimSharedBlock}
+### UnclaimSharedBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.UnclaimSharedBlock}
 
 
 #### Request
@@ -158,7 +158,7 @@
 *Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#39)*
 
 
-### OpenChildDriver {#OpenChildDriver}
+### OpenChildDriver {#fuchsia.hardware.goldfish/AddressSpaceDevice.OpenChildDriver}
 
 
 #### Request
@@ -183,7 +183,7 @@
 
 <p>Interface for the Goldfish control driver providing color buffers.</p>
 
-### CreateColorBuffer {#CreateColorBuffer}
+### CreateColorBuffer {#fuchsia.hardware.goldfish/ControlDevice.CreateColorBuffer}
 
 <p>Create shared color buffer. Color buffer is automatically freed when
 all references to <code>vmo</code> have been closed. Fails if VMO is not
@@ -226,7 +226,7 @@ Returns ZX_ERR_ALREADY_EXISTS if color buffer has already been created.</p>
             </td>
         </tr></table>
 
-### GetColorBuffer {#GetColorBuffer}
+### GetColorBuffer {#fuchsia.hardware.goldfish/ControlDevice.GetColorBuffer}
 
 <p>Get color buffer for VMO. Fails if VMO is not associated with a color
 buffer.</p>
@@ -261,7 +261,7 @@ buffer.</p>
 *Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#32)*
 
 
-### DoCall {#DoCall}
+### DoCall {#fuchsia.hardware.goldfish/Pipe.DoCall}
 
 <p>Writes count bytes from the IO buffer at specified write
 offset. Blocks if pipe device is not writable. Subsequently reads
@@ -312,7 +312,7 @@ this method attempting to compile as if it were a constructor.</p>
             </td>
         </tr></table>
 
-### GetBuffer {#GetBuffer}
+### GetBuffer {#fuchsia.hardware.goldfish/Pipe.GetBuffer}
 
 <p>Acquire VMO for IO buffer. Can be called multiple times. Each call
 returns a new handle to the VMO.</p>
@@ -338,7 +338,7 @@ returns a new handle to the VMO.</p>
             </td>
         </tr></table>
 
-### Read {#Read}
+### Read {#fuchsia.hardware.goldfish/Pipe.Read}
 
 <p>Attempt to read up to count bytes into IO buffer at specified offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
@@ -374,7 +374,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not readable.</p>
             </td>
         </tr></table>
 
-### SetBufferSize {#SetBufferSize}
+### SetBufferSize {#fuchsia.hardware.goldfish/Pipe.SetBufferSize}
 
 <p>Request new IO buffer size. Can fail if out of memory. Discards
 contents of existing buffer on success. Leaves existing buffer
@@ -401,7 +401,7 @@ intact on failure.</p>
             </td>
         </tr></table>
 
-### SetEvent {#SetEvent}
+### SetEvent {#fuchsia.hardware.goldfish/Pipe.SetEvent}
 
 <p>Set event used to signal device state. Discards existing event
 after having transferred device state to the new event.</p>
@@ -418,7 +418,7 @@ after having transferred device state to the new event.</p>
 
 
 
-### Write {#Write}
+### Write {#fuchsia.hardware.goldfish/Pipe.Write}
 
 <p>Writes up to count bytes from the IO buffer at specified offset.
 Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
@@ -459,7 +459,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
 
 <p>Interface for the Goldfish pipe driver.</p>
 
-### OpenPipe {#OpenPipe}
+### OpenPipe {#fuchsia.hardware.goldfish/PipeDevice.OpenPipe}
 
 <p>Open pipe. A protocol request <code>pipe_request</code> provides an interface
 to the pipe. Multiple pipes can be opened for a single device.

@@ -11,7 +11,7 @@
 <p>Controller to control observer.cmx.
 This is only to be used from tests.</p>
 
-### Stop {#Stop}
+### Stop {#fuchsia.diagnostics.test/Controller.Stop}
 
 <p>Consume/Drain all the pending messages and connection requests and clean exit.
 Clients should check for observer to die as this connection would be closed as

@@ -10,7 +10,7 @@
 
 <p>Protocol used by the TEE Manager to proxy requests for TEE access to the driver.</p>
 
-### ConnectTee {#ConnectTee}
+### ConnectTee {#fuchsia.hardware.tee/DeviceConnector.ConnectTee}
 
 <p>Requests service from the TEE driver while the caller provides a client end to a
 Provider server that supports the driver on any RPCs.</p>
@@ -33,7 +33,7 @@ Provider server that supports the driver on any RPCs.</p>
 
 
 
-### ConnectToApplication {#ConnectToApplication}
+### ConnectToApplication {#fuchsia.hardware.tee/DeviceConnector.ConnectToApplication}
 
 <p>Requests an <code>Application</code> connection from the TEE driver while the caller provides a client
 channel end to a <code>Provider</code> server that supports the driver on any RPCs.</p>
@@ -61,7 +61,7 @@ channel end to a <code>Provider</code> server that supports the driver on any RP
 
 
 
-### ConnectToDeviceInfo {#ConnectToDeviceInfo}
+### ConnectToDeviceInfo {#fuchsia.hardware.tee/DeviceConnector.ConnectToDeviceInfo}
 
 <p>Requests a <code>DeviceInfo</code> connection to the TEE driver to enumerate device info.</p>
 <p>The sole caller of this should be the TEE Manager.</p>

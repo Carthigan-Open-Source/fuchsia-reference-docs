@@ -10,7 +10,7 @@
 
 <p>Display Listener protocol implemented by clients.</p>
 
-### OnDisplayAdded {#OnDisplayAdded}
+### OnDisplayAdded {#fuchsia.ui.display/DisplayListener.OnDisplayAdded}
 
 <p>Called when displays are added. This method will also be called when
 the listener is registered for any connected displays.</p>
@@ -27,7 +27,7 @@ the listener is registered for any connected displays.</p>
 
 
 
-### OnDisplayOwnershipChanged {#OnDisplayOwnershipChanged}
+### OnDisplayOwnershipChanged {#fuchsia.ui.display/DisplayListener.OnDisplayOwnershipChanged}
 
 <p>Called when the client gains or loses ownership of the displays.</p>
 <p>New clients should assume they do not have ownership of the display
@@ -51,7 +51,7 @@ gained more than once.</p>
 
 
 
-### OnDisplayRemoved {#OnDisplayRemoved}
+### OnDisplayRemoved {#fuchsia.ui.display/DisplayListener.OnDisplayRemoved}
 
 <p>Called when displays are removed.</p>
 
@@ -75,7 +75,7 @@ displays and allows changing of display configuration. Every display is
 associated with a DisplayRef which can also be used as a parameter to other
 apis (e.g. Scenic).</p>
 
-### AddDisplayListener {#AddDisplayListener}
+### AddDisplayListener {#fuchsia.ui.display/DisplayManager.AddDisplayListener}
 
 
 #### Request

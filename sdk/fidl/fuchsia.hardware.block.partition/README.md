@@ -11,7 +11,7 @@
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
 
-### AttachVmo {#AttachVmo}
+### AttachVmo {#fuchsia.hardware.block.partition/Partition.AttachVmo}
 
 <p>Attaches a VMO to the currently running FIFO server.</p>
 
@@ -41,7 +41,7 @@ with distinguishing identifiers.</p>
             </td>
         </tr></table>
 
-### CloseFifo {#CloseFifo}
+### CloseFifo {#fuchsia.hardware.block.partition/Partition.CloseFifo}
 
 <p>Shuts down the fifo server, waiting for it to be ready to be started again.</p>
 <p>When this method returns, a client may safely invoke GetFifo to acquire
@@ -68,7 +68,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetFifo {#GetFifo}
+### GetFifo {#fuchsia.hardware.block.partition/Partition.GetFifo}
 
 <p>Sets up a FIFO-based server on the block device; acquire the handle to it.</p>
 
@@ -93,7 +93,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hardware.block.partition/Partition.GetInfo}
 
 <p>Get information about the underlying block device.</p>
 
@@ -118,7 +118,7 @@ however, the client will have no guarantee that the next invocation of
             </td>
         </tr></table>
 
-### GetInstanceGuid {#GetInstanceGuid}
+### GetInstanceGuid {#fuchsia.hardware.block.partition/Partition.GetInstanceGuid}
 
 <p>Gets the instance GUID of the partition (if one exists).
 If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -144,7 +144,7 @@ If the partition has no instance GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### GetName {#GetName}
+### GetName {#fuchsia.hardware.block.partition/Partition.GetName}
 
 <p>Gets the name of the partition (if one exists).
 If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -170,7 +170,7 @@ If the partition has no name, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### GetStats {#GetStats}
+### GetStats {#fuchsia.hardware.block.partition/Partition.GetStats}
 
 <p>Returns stats about the block device on the provided buffer and optionally
 clears the counters.</p>
@@ -201,7 +201,7 @@ clears the counters.</p>
             </td>
         </tr></table>
 
-### GetTypeGuid {#GetTypeGuid}
+### GetTypeGuid {#fuchsia.hardware.block.partition/Partition.GetTypeGuid}
 
 <p>Gets the type GUID of the partition (if one exists).
 If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
@@ -227,7 +227,7 @@ If the partition has no type GUID, ZX_ERR_NOT_SUPPORTED is returned.</p>
             </td>
         </tr></table>
 
-### RebindDevice {#RebindDevice}
+### RebindDevice {#fuchsia.hardware.block.partition/Partition.RebindDevice}
 
 <p>Rebinds the block device (if supported).</p>
 <p>WARNING: This is only added for parity with block device ioctls;

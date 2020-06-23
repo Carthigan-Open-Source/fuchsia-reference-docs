@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#17)*
 
 
-### ConfigIn {#ConfigIn}
+### ConfigIn {#fuchsia.hardware.gpio/Gpio.ConfigIn}
 
 <p>Configures a GPIO for input.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### ConfigOut {#ConfigOut}
+### ConfigOut {#fuchsia.hardware.gpio/Gpio.ConfigOut}
 
 <p>Configures a GPIO for output.</p>
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### Read {#Read}
+### Read {#fuchsia.hardware.gpio/Gpio.Read}
 
 <p>Reads the current value of a GPIO (0 or 1).</p>
 
@@ -79,7 +79,7 @@
             </td>
         </tr></table>
 
-### Write {#Write}
+### Write {#fuchsia.hardware.gpio/Gpio.Write}
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
 

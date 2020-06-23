@@ -21,7 +21,7 @@ possible.</p>
 <p>Performing illegal actions on the interface will result in the interface
 being closed.</p>
 
-### AcknowledgeVsync {#AcknowledgeVsync}
+### AcknowledgeVsync {#fuchsia.hardware.display/Controller.AcknowledgeVsync}
 
 
 #### Request
@@ -36,7 +36,7 @@ being closed.</p>
 
 
 
-### ApplyConfig {#ApplyConfig}
+### ApplyConfig {#fuchsia.hardware.display/Controller.ApplyConfig}
 
 
 #### Request
@@ -46,7 +46,7 @@ being closed.</p>
 
 
 
-### CheckConfig {#CheckConfig}
+### CheckConfig {#fuchsia.hardware.display/Controller.CheckConfig}
 
 
 #### Request
@@ -75,7 +75,7 @@ being closed.</p>
             </td>
         </tr></table>
 
-### CreateLayer {#CreateLayer}
+### CreateLayer {#fuchsia.hardware.display/Controller.CreateLayer}
 
 
 #### Request
@@ -99,7 +99,7 @@ being closed.</p>
             </td>
         </tr></table>
 
-### DestroyLayer {#DestroyLayer}
+### DestroyLayer {#fuchsia.hardware.display/Controller.DestroyLayer}
 
 
 #### Request
@@ -114,7 +114,7 @@ being closed.</p>
 
 
 
-### EnableVsync {#EnableVsync}
+### EnableVsync {#fuchsia.hardware.display/Controller.EnableVsync}
 
 
 #### Request
@@ -129,7 +129,7 @@ being closed.</p>
 
 
 
-### GetSingleBufferFramebuffer {#GetSingleBufferFramebuffer}
+### GetSingleBufferFramebuffer {#fuchsia.hardware.display/Controller.GetSingleBufferFramebuffer}
 
 
 #### Request
@@ -158,7 +158,7 @@ being closed.</p>
             </td>
         </tr></table>
 
-### ImportBufferCollection {#ImportBufferCollection}
+### ImportBufferCollection {#fuchsia.hardware.display/Controller.ImportBufferCollection}
 
 
 #### Request
@@ -187,7 +187,7 @@ being closed.</p>
             </td>
         </tr></table>
 
-### ImportEvent {#ImportEvent}
+### ImportEvent {#fuchsia.hardware.display/Controller.ImportEvent}
 
 <p>Imports an event into the driver and associates it with the given id.</p>
 <p>It is illegal for id to be equal to INVALID_DISP_ID, and it is undefined to
@@ -213,7 +213,7 @@ before referencing the id again.</p>
 
 
 
-### ImportGammaTable {#ImportGammaTable}
+### ImportGammaTable {#fuchsia.hardware.display/Controller.ImportGammaTable}
 
 <p>Import a gamma table for display calibration.</p>
 <p>Each array is a quantized representation of the gamma curve for a single
@@ -253,7 +253,7 @@ provides invalid tables.</p>
 
 
 
-### ImportImage {#ImportImage}
+### ImportImage {#fuchsia.hardware.display/Controller.ImportImage}
 
 
 #### Request
@@ -292,7 +292,7 @@ provides invalid tables.</p>
             </td>
         </tr></table>
 
-### ImportImageForCapture {#ImportImageForCapture}
+### ImportImageForCapture {#fuchsia.hardware.display/Controller.ImportImageForCapture}
 
 <p>Imports a buffer collection backed VMO into the display controller. The VMO
 will be used by display controller to capture the image being displayed.
@@ -332,7 +332,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### ImportVmoImage {#ImportVmoImage}
+### ImportVmoImage {#fuchsia.hardware.display/Controller.ImportVmoImage}
 
 
 #### Request
@@ -371,7 +371,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### IsCaptureSupported {#IsCaptureSupported}
+### IsCaptureSupported {#fuchsia.hardware.display/Controller.IsCaptureSupported}
 
 <p>Returns true if Capture is supported on the platform.</p>
 
@@ -391,7 +391,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### OnClientOwnershipChange {#OnClientOwnershipChange}
+### OnClientOwnershipChange {#fuchsia.hardware.display/Controller.OnClientOwnershipChange}
 
 
 
@@ -406,7 +406,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### OnDisplaysChanged {#OnDisplaysChanged}
+### OnDisplaysChanged {#fuchsia.hardware.display/Controller.OnDisplaysChanged}
 
 
 
@@ -426,7 +426,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### OnVsync {#OnVsync}
+### OnVsync {#fuchsia.hardware.display/Controller.OnVsync}
 
 
 
@@ -456,7 +456,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### ReleaseBufferCollection {#ReleaseBufferCollection}
+### ReleaseBufferCollection {#fuchsia.hardware.display/Controller.ReleaseBufferCollection}
 
 
 #### Request
@@ -471,7 +471,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 
 
 
-### ReleaseCapture {#ReleaseCapture}
+### ReleaseCapture {#fuchsia.hardware.display/Controller.ReleaseCapture}
 
 <p>Releases resources allocated for capture.
 Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
@@ -497,7 +497,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
             </td>
         </tr></table>
 
-### ReleaseEvent {#ReleaseEvent}
+### ReleaseEvent {#fuchsia.hardware.display/Controller.ReleaseEvent}
 
 <p>Releases the event imported with the given id.</p>
 <p>If any images are currently using the given event, the event
@@ -517,7 +517,7 @@ active config has references to it.</p>
 
 
 
-### ReleaseGammaTable {#ReleaseGammaTable}
+### ReleaseGammaTable {#fuchsia.hardware.display/Controller.ReleaseGammaTable}
 
 <p>Release an imported gamma table.</p>
 <p>Subsequent calls to SetDisplayGammaTable cannot reference this
@@ -537,7 +537,7 @@ safe, and will not modify the output of the display.</p>
 
 
 
-### ReleaseImage {#ReleaseImage}
+### ReleaseImage {#fuchsia.hardware.display/Controller.ReleaseImage}
 
 
 #### Request
@@ -552,7 +552,7 @@ safe, and will not modify the output of the display.</p>
 
 
 
-### SetBufferCollectionConstraints {#SetBufferCollectionConstraints}
+### SetBufferCollectionConstraints {#fuchsia.hardware.display/Controller.SetBufferCollectionConstraints}
 
 
 #### Request
@@ -581,7 +581,7 @@ safe, and will not modify the output of the display.</p>
             </td>
         </tr></table>
 
-### SetDisplayColorConversion {#SetDisplayColorConversion}
+### SetDisplayColorConversion {#fuchsia.hardware.display/Controller.SetDisplayColorConversion}
 
 
 #### Request
@@ -611,7 +611,7 @@ safe, and will not modify the output of the display.</p>
 
 
 
-### SetDisplayGammaTable {#SetDisplayGammaTable}
+### SetDisplayGammaTable {#fuchsia.hardware.display/Controller.SetDisplayGammaTable}
 
 <p>Set the gamma correction table for a display.</p>
 <p>gamma_table_id must be a table registered with ImportGammaTable. It is
@@ -635,7 +635,7 @@ display output.</p>
 
 
 
-### SetDisplayLayers {#SetDisplayLayers}
+### SetDisplayLayers {#fuchsia.hardware.display/Controller.SetDisplayLayers}
 
 
 #### Request
@@ -655,7 +655,7 @@ display output.</p>
 
 
 
-### SetDisplayMode {#SetDisplayMode}
+### SetDisplayMode {#fuchsia.hardware.display/Controller.SetDisplayMode}
 
 
 #### Request
@@ -675,7 +675,7 @@ display output.</p>
 
 
 
-### SetLayerColorConfig {#SetLayerColorConfig}
+### SetLayerColorConfig {#fuchsia.hardware.display/Controller.SetLayerColorConfig}
 
 
 #### Request
@@ -700,7 +700,7 @@ display output.</p>
 
 
 
-### SetLayerCursorConfig {#SetLayerCursorConfig}
+### SetLayerCursorConfig {#fuchsia.hardware.display/Controller.SetLayerCursorConfig}
 
 
 #### Request
@@ -720,7 +720,7 @@ display output.</p>
 
 
 
-### SetLayerCursorPosition {#SetLayerCursorPosition}
+### SetLayerCursorPosition {#fuchsia.hardware.display/Controller.SetLayerCursorPosition}
 
 
 #### Request
@@ -745,7 +745,7 @@ display output.</p>
 
 
 
-### SetLayerImage {#SetLayerImage}
+### SetLayerImage {#fuchsia.hardware.display/Controller.SetLayerImage}
 
 
 #### Request
@@ -775,7 +775,7 @@ display output.</p>
 
 
 
-### SetLayerPrimaryAlpha {#SetLayerPrimaryAlpha}
+### SetLayerPrimaryAlpha {#fuchsia.hardware.display/Controller.SetLayerPrimaryAlpha}
 
 
 #### Request
@@ -800,7 +800,7 @@ display output.</p>
 
 
 
-### SetLayerPrimaryConfig {#SetLayerPrimaryConfig}
+### SetLayerPrimaryConfig {#fuchsia.hardware.display/Controller.SetLayerPrimaryConfig}
 
 
 #### Request
@@ -820,7 +820,7 @@ display output.</p>
 
 
 
-### SetLayerPrimaryPosition {#SetLayerPrimaryPosition}
+### SetLayerPrimaryPosition {#fuchsia.hardware.display/Controller.SetLayerPrimaryPosition}
 
 
 #### Request
@@ -850,7 +850,7 @@ display output.</p>
 
 
 
-### SetVirtconMode {#SetVirtconMode}
+### SetVirtconMode {#fuchsia.hardware.display/Controller.SetVirtconMode}
 
 
 #### Request
@@ -865,7 +865,7 @@ display output.</p>
 
 
 
-### StartCapture {#StartCapture}
+### StartCapture {#fuchsia.hardware.display/Controller.StartCapture}
 
 <p>Starts capture. Client must provide a valid signal_event_id and
 image_id. signal_event_id must have been imported into the driver
@@ -906,7 +906,7 @@ Returns ZX_ERR_NOT_SUPPORTED if controller does not support capture</p>
 <p>The driver supports two simultaneous clients - a primary client and a virtcon
 client.</p>
 
-### OpenController {#OpenController}
+### OpenController {#fuchsia.hardware.display/Provider.OpenController}
 
 <p>Open a primary client. <code>device</code> should be a handle to one endpoint of a
 channel that (on success) will become an open connection to a new
@@ -942,7 +942,7 @@ will return <code>ZX_ERR_ALREADY_BOUND</code>.</p>
             </td>
         </tr></table>
 
-### OpenVirtconController {#OpenVirtconController}
+### OpenVirtconController {#fuchsia.hardware.display/Provider.OpenVirtconController}
 
 <p>Open a virtcon client. <code>device</code> should be a handle to one endpoint of a
 channel that (on success) will become an open connection to a new

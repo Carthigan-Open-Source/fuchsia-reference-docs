@@ -11,7 +11,7 @@
 <p>Components may request this service from their namespace to be notified of
 physical key events.</p>
 
-### AddListener {#AddListener}
+### AddListener {#fuchsia.ui.input3/Keyboard.AddListener}
 
 <p>Add a key event listener for the specified View.
 If multiple listeners are added, each will receive key events independently and
@@ -43,7 +43,7 @@ should respond with a <code>Status</code>.</p>
 
 <p>Client should implement this protocol to get notified of key events.</p>
 
-### OnKeyEvent {#OnKeyEvent}
+### OnKeyEvent {#fuchsia.ui.input3/KeyboardListener.OnKeyEvent}
 
 <p>Called when a key event takes place, such as key press or release.
 Protocol implementers must respond to acknowledge the event by returning Status

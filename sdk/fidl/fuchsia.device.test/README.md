@@ -10,7 +10,7 @@
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
-### Destroy {#Destroy}
+### Destroy {#fuchsia.device.test/Device.Destroy}
 
 <p>Unload this device.</p>
 
@@ -21,7 +21,7 @@
 
 
 
-### RunTests {#RunTests}
+### RunTests {#fuchsia.device.test/Device.RunTests}
 
 <p>Execute the tests for this device. Returns the status from the test. If
 used as part of the Device protocol then Test output will be streamed to
@@ -48,7 +48,7 @@ the socket set by SetOutputSocket().</p>
             </td>
         </tr></table>
 
-### SetChannel {#SetChannel}
+### SetChannel {#fuchsia.device.test/Device.SetChannel}
 
 <p>Set a channel for the test to use in a test-specific manner.</p>
 
@@ -64,7 +64,7 @@ the socket set by SetOutputSocket().</p>
 
 
 
-### SetOutputSocket {#SetOutputSocket}
+### SetOutputSocket {#fuchsia.device.test/Device.SetOutputSocket}
 
 <p>Set a socket to stream test output to.</p>
 
@@ -85,7 +85,7 @@ the socket set by SetOutputSocket().</p>
 
 <p>Interface for creating devices within a devhost.</p>
 
-### CreateDevice {#CreateDevice}
+### CreateDevice {#fuchsia.device.test/RootDevice.CreateDevice}
 
 <p>Create a device with the given <code>name</code> that is a child of this device.
 If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p>
@@ -127,7 +127,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
 *Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#23)*
 
 
-### RunTests {#RunTests}
+### RunTests {#fuchsia.device.test/Test.RunTests}
 
 <p>Execute the tests for this device. Returns the status from the test. If
 used as part of the Device protocol then Test output will be streamed to

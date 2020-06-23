@@ -9,7 +9,7 @@
 *Defined in [fuchsia.sysinfo/sysinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysinfo/sysinfo.fidl#24)*
 
 
-### GetBoardName {#GetBoardName}
+### GetBoardName {#fuchsia.sysinfo/SysInfo.GetBoardName}
 
 <p>Return the board name for the platform we are running on.</p>
 
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### GetBoardRevision {#GetBoardRevision}
+### GetBoardRevision {#fuchsia.sysinfo/SysInfo.GetBoardRevision}
 
 <p>Return the board revision for the board we are running on.</p>
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### GetBootloaderVendor {#GetBootloaderVendor}
+### GetBootloaderVendor {#fuchsia.sysinfo/SysInfo.GetBootloaderVendor}
 
 <p>Return the bootloader vendor for the platform we are running on.</p>
 
@@ -84,7 +84,7 @@
             </td>
         </tr></table>
 
-### GetHypervisorResource {#GetHypervisorResource}
+### GetHypervisorResource {#fuchsia.sysinfo/SysInfo.GetHypervisorResource}
 
 <p>Return the hypervisor resource (with only ZX_RIGHT_TRANSFER).</p>
 
@@ -109,7 +109,7 @@
             </td>
         </tr></table>
 
-### GetInterruptControllerInfo {#GetInterruptControllerInfo}
+### GetInterruptControllerInfo {#fuchsia.sysinfo/SysInfo.GetInterruptControllerInfo}
 
 <p>Return interrupt controller information.</p>
 

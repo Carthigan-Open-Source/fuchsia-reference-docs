@@ -10,7 +10,7 @@
 
 <p>Simple interface to serve devices over fidl.</p>
 
-### ServeDevice {#ServeDevice}
+### ServeDevice {#fuchsia.netemul.network/DeviceProxy.ServeDevice}
 
 <p>Fulfills the device request.
 The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
@@ -32,7 +32,7 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
 
 <p>Virtual ethernet endpoint.</p>
 
-### GetConfig {#GetConfig}
+### GetConfig {#fuchsia.netemul.network/Endpoint.GetConfig}
 
 
 #### Request
@@ -51,7 +51,7 @@ The fulfilled requests's protocol is defined by the <code>Endpoint</code>'s <cod
             </td>
         </tr></table>
 
-### GetDevice {#GetDevice}
+### GetDevice {#fuchsia.netemul.network/Endpoint.GetDevice}
 
 <p>Opens a channel with the underlying device protocol.
 The resulting <code>DeviceConnection</code> variant is defined by this <code>Endpoint</code>'s <code>EndpointBacking</code>.</p>
@@ -72,7 +72,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
             </td>
         </tr></table>
 
-### GetName {#GetName}
+### GetName {#fuchsia.netemul.network/Endpoint.GetName}
 
 <p>Gets endpoint name.</p>
 
@@ -92,7 +92,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
             </td>
         </tr></table>
 
-### GetProxy {#GetProxy}
+### GetProxy {#fuchsia.netemul.network/Endpoint.GetProxy}
 
 <p>Gets a proxy to open requests with zircon ethernet device.</p>
 
@@ -108,7 +108,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 
 
-### SetLinkUp {#SetLinkUp}
+### SetLinkUp {#fuchsia.netemul.network/Endpoint.SetLinkUp}
 
 <p>Sends link up or down signal</p>
 
@@ -133,7 +133,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Manages virtual endpoints.</p>
 
-### CreateEndpoint {#CreateEndpoint}
+### CreateEndpoint {#fuchsia.netemul.network/EndpointManager.CreateEndpoint}
 
 <p>Creates endpoint with given name and config.</p>
 
@@ -168,7 +168,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
             </td>
         </tr></table>
 
-### GetEndpoint {#GetEndpoint}
+### GetEndpoint {#fuchsia.netemul.network/EndpointManager.GetEndpoint}
 
 <p>Gets a handle to an endpoint.</p>
 
@@ -193,7 +193,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
             </td>
         </tr></table>
 
-### ListEndpoints {#ListEndpoints}
+### ListEndpoints {#fuchsia.netemul.network/EndpointManager.ListEndpoints}
 
 <p>Lists endpoints by name.</p>
 
@@ -218,7 +218,7 @@ The resulting <code>DeviceConnection</code> variant is defined by this <code>End
 
 <p>Fake endpoint can be added to a network to snoop or inject packets.</p>
 
-### Read {#Read}
+### Read {#fuchsia.netemul.network/FakeEndpoint.Read}
 
 <p>Reads a single frame from the network.</p>
 <p>Blocks until new data is available to be read. FakeEndpoint will keep a limited amount of
@@ -248,7 +248,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Write {#fuchsia.netemul.network/FakeEndpoint.Write}
 
 <p>Writes a frame to the network.</p>
 
@@ -273,7 +273,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Virtual network.</p>
 
-### AttachEndpoint {#AttachEndpoint}
+### AttachEndpoint {#fuchsia.netemul.network/Network.AttachEndpoint}
 
 <p>Attaches endpoint with given name to network.</p>
 
@@ -298,7 +298,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             </td>
         </tr></table>
 
-### CreateFakeEndpoint {#CreateFakeEndpoint}
+### CreateFakeEndpoint {#fuchsia.netemul.network/Network.CreateFakeEndpoint}
 
 <p>Injects a fake endpoint.</p>
 
@@ -314,7 +314,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
-### GetConfig {#GetConfig}
+### GetConfig {#fuchsia.netemul.network/Network.GetConfig}
 
 <p>Gets network configuration.</p>
 
@@ -334,7 +334,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             </td>
         </tr></table>
 
-### GetName {#GetName}
+### GetName {#fuchsia.netemul.network/Network.GetName}
 
 <p>Gets network name.</p>
 
@@ -354,7 +354,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             </td>
         </tr></table>
 
-### RemoveEndpoint {#RemoveEndpoint}
+### RemoveEndpoint {#fuchsia.netemul.network/Network.RemoveEndpoint}
 
 <p>Removes endpoint with given name from network.</p>
 
@@ -379,7 +379,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             </td>
         </tr></table>
 
-### SetConfig {#SetConfig}
+### SetConfig {#fuchsia.netemul.network/Network.SetConfig}
 
 <p>Updates network configuration.</p>
 
@@ -409,7 +409,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 <p>Main entry point to manage virtual networks and endpoints.</p>
 
-### GetEndpointManager {#GetEndpointManager}
+### GetEndpointManager {#fuchsia.netemul.network/NetworkContext.GetEndpointManager}
 
 
 #### Request
@@ -424,7 +424,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
-### GetNetworkManager {#GetNetworkManager}
+### GetNetworkManager {#fuchsia.netemul.network/NetworkContext.GetNetworkManager}
 
 
 #### Request
@@ -439,7 +439,7 @@ to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 
 
 
-### Setup {#Setup}
+### Setup {#fuchsia.netemul.network/NetworkContext.Setup}
 
 <p>Creates a collection of networks described by <code>networks</code>.
 <code>status</code> is <code>ZX_OK</code> for success
@@ -477,7 +477,7 @@ the created networks and endpoints.</p>
 
 <p>Manages virtual networks.</p>
 
-### CreateNetwork {#CreateNetwork}
+### CreateNetwork {#fuchsia.netemul.network/NetworkManager.CreateNetwork}
 
 <p>Creates a new network with given name and config.</p>
 
@@ -512,7 +512,7 @@ the created networks and endpoints.</p>
             </td>
         </tr></table>
 
-### GetNetwork {#GetNetwork}
+### GetNetwork {#fuchsia.netemul.network/NetworkManager.GetNetwork}
 
 <p>Gets a handle to a network.</p>
 
@@ -537,7 +537,7 @@ the created networks and endpoints.</p>
             </td>
         </tr></table>
 
-### ListNetworks {#ListNetworks}
+### ListNetworks {#fuchsia.netemul.network/NetworkManager.ListNetworks}
 
 <p>Lists emulated networks by name.</p>
 

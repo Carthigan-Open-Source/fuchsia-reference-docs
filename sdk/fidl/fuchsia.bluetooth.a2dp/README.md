@@ -10,7 +10,7 @@
 
 <p>A protocol for specifying which A2DP role this device should operate.</p>
 
-### SetRole {#SetRole}
+### SetRole {#fuchsia.bluetooth.a2dp/AudioMode.SetRole}
 
 <p>Switch the device to act as the specified A2DP Role. If the device is already
 set to the requested role, calling this method is a no-op.</p>

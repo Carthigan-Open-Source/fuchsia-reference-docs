@@ -11,7 +11,7 @@
 <p>Protocol for querying the lifecycle of a component beyond that which
 is provided by zircon primitives.</p>
 
-### GetState {#GetState}
+### GetState {#fuchsia.bluetooth.component/Lifecycle.GetState}
 
 <p>Hanging Get method for querying the <code>LifecycleState</code> of a component</p>
 

@@ -10,7 +10,7 @@
 
 <p>A protocol for monitoring the usage activity of the AudioRenderers.</p>
 
-### WatchRenderActivity {#WatchRenderActivity}
+### WatchRenderActivity {#fuchsia.media/ActivityReporter.WatchRenderActivity}
 
 <p>Notifies the client whenever there is a change in the set of active AudioRenderUsages.
 It returns immediately the first time that it is called.</p>
@@ -35,7 +35,7 @@ It returns immediately the first time that it is called.</p>
 *Defined in [fuchsia.media/audio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio.fidl#8)*
 
 
-### CreateAudioCapturer {#CreateAudioCapturer}
+### CreateAudioCapturer {#fuchsia.media/Audio.CreateAudioCapturer}
 
 <p>Create an AudioCapturer which either captures from the current default
 audio input device, or loops-back from the current default audio output
@@ -58,7 +58,7 @@ device based on value passed for the loopback flag.</p>
 
 
 
-### CreateAudioRenderer {#CreateAudioRenderer}
+### CreateAudioRenderer {#fuchsia.media/Audio.CreateAudioRenderer}
 
 
 #### Request
@@ -73,7 +73,7 @@ device based on value passed for the loopback flag.</p>
 
 
 
-### SetSystemGain {#SetSystemGain}
+### SetSystemGain {#fuchsia.media/Audio.SetSystemGain}
 
 
 #### Request
@@ -88,7 +88,7 @@ device based on value passed for the loopback flag.</p>
 
 
 
-### SetSystemMute {#SetSystemMute}
+### SetSystemMute {#fuchsia.media/Audio.SetSystemMute}
 
 
 #### Request
@@ -103,7 +103,7 @@ device based on value passed for the loopback flag.</p>
 
 
 
-### SystemGainMuteChanged {#SystemGainMuteChanged}
+### SystemGainMuteChanged {#fuchsia.media/Audio.SystemGainMuteChanged}
 
 
 
@@ -307,7 +307,7 @@ of 'async' mode should be careful to use a buffer large enough to ensure that
 they will be able to process their data before an AudioCapturer will be
 forced to overwrite it.</p>
 
-### AddPayloadBuffer {#AddPayloadBuffer}
+### AddPayloadBuffer {#fuchsia.media/AudioCapturer.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
 connection. A <code>StreamPacket</code> struct reference a payload buffer in the
@@ -332,7 +332,7 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### BindGainControl {#BindGainControl}
+### BindGainControl {#fuchsia.media/AudioCapturer.BindGainControl}
 
 <p>Binds to the gain control for this AudioCapturer.</p>
 
@@ -348,7 +348,7 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### CaptureAt {#CaptureAt}
+### CaptureAt {#fuchsia.media/AudioCapturer.CaptureAt}
 
 <p>Explicitly specify a region of the shared payload buffer for the audio
 input to capture into.</p>
@@ -384,7 +384,7 @@ input to capture into.</p>
             </td>
         </tr></table>
 
-### DiscardAllPackets {#DiscardAllPackets}
+### DiscardAllPackets {#fuchsia.media/AudioCapturer.DiscardAllPackets}
 
 
 #### Request
@@ -398,7 +398,7 @@ input to capture into.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+### DiscardAllPacketsNoReply {#fuchsia.media/AudioCapturer.DiscardAllPacketsNoReply}
 
 
 #### Request
@@ -408,7 +408,7 @@ input to capture into.</p>
 
 
 
-### GetReferenceClock {#GetReferenceClock}
+### GetReferenceClock {#fuchsia.media/AudioCapturer.GetReferenceClock}
 
 <p>Retrieves the stream's reference clock. The returned handle will have READ, DUPLICATE
 and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINUOUS.</p>
@@ -429,7 +429,7 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
             </td>
         </tr></table>
 
-### GetStreamType {#GetStreamType}
+### GetStreamType {#fuchsia.media/AudioCapturer.GetStreamType}
 
 <p>Gets the currently configured stream type. Note: for an AudioCapturer
 which was just created and has not yet had its stream type explicitly
@@ -453,7 +453,7 @@ AudioCapturer is bound.</p>
             </td>
         </tr></table>
 
-### OnEndOfStream {#OnEndOfStream}
+### OnEndOfStream {#fuchsia.media/AudioCapturer.OnEndOfStream}
 
 <p>Indicates that the stream has ended.</p>
 
@@ -464,7 +464,7 @@ AudioCapturer is bound.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnPacketProduced {#OnPacketProduced}
+### OnPacketProduced {#fuchsia.media/AudioCapturer.OnPacketProduced}
 
 <p>Delivers a packet produced by the service. When the client is done with
 the payload memory, the client must call <code>ReleasePacket</code> to release the
@@ -482,7 +482,7 @@ payload memory.</p>
             </td>
         </tr></table>
 
-### ReleasePacket {#ReleasePacket}
+### ReleasePacket {#fuchsia.media/AudioCapturer.ReleasePacket}
 
 <p>Releases payload memory associated with a packet previously delivered
 via <code>OnPacketProduced</code>.</p>
@@ -499,7 +499,7 @@ via <code>OnPacketProduced</code>.</p>
 
 
 
-### RemovePayloadBuffer {#RemovePayloadBuffer}
+### RemovePayloadBuffer {#fuchsia.media/AudioCapturer.RemovePayloadBuffer}
 
 <p>Removes a payload buffer from the current buffer set associated with the
 connection.</p>
@@ -518,7 +518,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 
-### SetPcmStreamType {#SetPcmStreamType}
+### SetPcmStreamType {#fuchsia.media/AudioCapturer.SetPcmStreamType}
 
 <p>Sets the stream type of the stream to be delivered.  Causes the source
 material to be reformatted/resampled if needed in order to produce the
@@ -537,7 +537,7 @@ after the payload buffer has been established.</p>
 
 
 
-### SetReferenceClock {#SetReferenceClock}
+### SetReferenceClock {#fuchsia.media/AudioCapturer.SetReferenceClock}
 
 <p>Sets the reference clock that controls this capturer's playback rate. If the input
 parameter is valid, it must have READ, DUPLICATE, TRANSFER rights and refer to a clock
@@ -566,7 +566,7 @@ its rate only if needed.</p>
 
 
 
-### SetUsage {#SetUsage}
+### SetUsage {#fuchsia.media/AudioCapturer.SetUsage}
 
 <p>Sets the usage of the capture stream.  This may be changed on the fly, but
 packets in flight may be affected by the new usage.  By default the
@@ -584,7 +584,7 @@ Capturer is created with the FOREGROUND usage.</p>
 
 
 
-### StartAsyncCapture {#StartAsyncCapture}
+### StartAsyncCapture {#fuchsia.media/AudioCapturer.StartAsyncCapture}
 
 <p>Place the AudioCapturer into 'async' capture mode and begin to produce
 packets of exactly 'frames_per_packet' number of frames each. The
@@ -603,7 +603,7 @@ of produced packets.</p>
 
 
 
-### StopAsyncCapture {#StopAsyncCapture}
+### StopAsyncCapture {#fuchsia.media/AudioCapturer.StopAsyncCapture}
 
 <p>Stop capturing in 'async' capture mode and (optionally) deliver a
 callback that may be used by the client if explicit synchronization
@@ -620,7 +620,7 @@ is needed.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### StopAsyncCaptureNoReply {#StopAsyncCaptureNoReply}
+### StopAsyncCaptureNoReply {#fuchsia.media/AudioCapturer.StopAsyncCaptureNoReply}
 
 
 #### Request
@@ -635,7 +635,7 @@ is needed.</p>
 
 <p>Interface for playing and controlling audio</p>
 
-### BindVolumeControl {#BindVolumeControl}
+### BindVolumeControl {#fuchsia.media/AudioConsumer.BindVolumeControl}
 
 <p>Binds to this <code>AudioConsumer</code> volume control for control and notifications.</p>
 
@@ -651,7 +651,7 @@ is needed.</p>
 
 
 
-### CreateStreamSink {#CreateStreamSink}
+### CreateStreamSink {#fuchsia.media/AudioConsumer.CreateStreamSink}
 
 <p>Creates a <code>StreamSink</code> for the consumer with the indicated properties.</p>
 <p>Multiple stream sinks may be acquired using this method, but they are intended to be used
@@ -690,7 +690,7 @@ the second stream sink is used, and so on.</p>
 
 
 
-### OnEndOfStream {#OnEndOfStream}
+### OnEndOfStream {#fuchsia.media/AudioConsumer.OnEndOfStream}
 
 <p>Indicates that the last packet prior to the end of the stream has been rendered.</p>
 
@@ -701,7 +701,7 @@ the second stream sink is used, and so on.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetRate {#SetRate}
+### SetRate {#fuchsia.media/AudioConsumer.SetRate}
 
 <p>Requests to change the playback rate of the renderer. 1.0 means normal
 playback. Negative rates are not supported. The new rate will be
@@ -719,7 +719,7 @@ reflected in the updated status. The default rate of any newly created <code>Str
 
 
 
-### Start {#Start}
+### Start {#fuchsia.media/AudioConsumer.Start}
 
 <p>Starts rendering as indicated by <code>flags</code>.</p>
 <p><code>media_time</code> indicates the packet timestamp that corresponds to <code>reference_time</code>.
@@ -764,7 +764,7 @@ specified.</p>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.media/AudioConsumer.Stop}
 
 <p>Stops rendering as soon as possible after this method is called. The actual stop time will
 be reflected in the updated status.</p>
@@ -776,7 +776,7 @@ be reflected in the updated status.</p>
 
 
 
-### WatchStatus {#WatchStatus}
+### WatchStatus {#fuchsia.media/AudioConsumer.WatchStatus}
 
 <p>Gets the current status of the consumer using the long get pattern. The consumer responds
 to this method when the status changes - initially with respect to the initial status value
@@ -802,7 +802,7 @@ and thereafter with respect to the previously-reported status value.</p>
 *Defined in [fuchsia.media/audio_core.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_core.fidl#82)*
 
 
-### BindUsageVolumeControl {#BindUsageVolumeControl}
+### BindUsageVolumeControl {#fuchsia.media/AudioCore.BindUsageVolumeControl}
 
 <p>Binds to a volume control protocol for the given usage.</p>
 
@@ -823,7 +823,7 @@ and thereafter with respect to the previously-reported status value.</p>
 
 
 
-### CreateAudioCapturer {#CreateAudioCapturer}
+### CreateAudioCapturer {#fuchsia.media/AudioCore.CreateAudioCapturer}
 
 <p>Create an AudioCapturer which either captures from the current default
 audio input device, or loops-back from the current default audio output
@@ -846,7 +846,7 @@ device based on value passed for the loopback flag.</p>
 
 
 
-### CreateAudioCapturerWithConfiguration {#CreateAudioCapturerWithConfiguration}
+### CreateAudioCapturerWithConfiguration {#fuchsia.media/AudioCore.CreateAudioCapturerWithConfiguration}
 
 <p>Create a new Audio Capturer according to the given requirements.</p>
 <p><code>pcm_stream_type</code> sets the stream type of the stream to be delivered.
@@ -880,7 +880,7 @@ can be created.</p>
 
 
 
-### CreateAudioRenderer {#CreateAudioRenderer}
+### CreateAudioRenderer {#fuchsia.media/AudioCore.CreateAudioRenderer}
 
 <p>Create an AudioRenderer which outputs audio to the default device.</p>
 
@@ -896,7 +896,7 @@ can be created.</p>
 
 
 
-### EnableDeviceSettings {#EnableDeviceSettings}
+### EnableDeviceSettings {#fuchsia.media/AudioCore.EnableDeviceSettings}
 
 
 #### Request
@@ -911,7 +911,7 @@ can be created.</p>
 
 
 
-### LoadDefaults {#LoadDefaults}
+### LoadDefaults {#fuchsia.media/AudioCore.LoadDefaults}
 
 <p>Re-loads the platform policy configuration.  Falls back to a default config if the platform
 does not provide a config.</p>
@@ -923,7 +923,7 @@ does not provide a config.</p>
 
 
 
-### ResetInteractions {#ResetInteractions}
+### ResetInteractions {#fuchsia.media/AudioCore.ResetInteractions}
 
 <p>Re-initializes the set of rules that are currently governing the interaction of streams in
 audio_core.  The default behavior is 'NONE'.</p>
@@ -935,7 +935,7 @@ audio_core.  The default behavior is 'NONE'.</p>
 
 
 
-### SetCaptureUsageGain {#SetCaptureUsageGain}
+### SetCaptureUsageGain {#fuchsia.media/AudioCore.SetCaptureUsageGain}
 
 <p>Set the Usage gain applied to Capturers. By default, the gain for all
 capture usages is set to Unity (0 db).</p>
@@ -957,7 +957,7 @@ capture usages is set to Unity (0 db).</p>
 
 
 
-### SetInteraction {#SetInteraction}
+### SetInteraction {#fuchsia.media/AudioCore.SetInteraction}
 
 <p>SetInteraction allows changing how audio_core handles interactions of multiple active
 streams simultaneously.  If streams of Usage <code>active</code> are processing audio, and streams of
@@ -986,7 +986,7 @@ Usage <code>affected</code> are as well, the Behavior specified will be applied 
 
 
 
-### SetRenderUsageGain {#SetRenderUsageGain}
+### SetRenderUsageGain {#fuchsia.media/AudioCore.SetRenderUsageGain}
 
 <p>Set the Usage gain applied to Renderers. By default, the gain for all
 render usages is set to Unity (0 db).</p>
@@ -1008,7 +1008,7 @@ render usages is set to Unity (0 db).</p>
 
 
 
-### SetSystemGain {#SetSystemGain}
+### SetSystemGain {#fuchsia.media/AudioCore.SetSystemGain}
 
 <p>System Gain and Mute</p>
 <p>Fuchsia clients control the volume of individual audio streams via the
@@ -1035,7 +1035,7 @@ Does not affect System Mute.</p>
 
 
 
-### SetSystemMute {#SetSystemMute}
+### SetSystemMute {#fuchsia.media/AudioCore.SetSystemMute}
 
 <p>Sets/clears the systemwide 'Mute' state for audio output devices.
 Audio input devices are unaffected. Changes to the System Mute state do
@@ -1053,7 +1053,7 @@ not affect the value of System Gain.</p>
 
 
 
-### SystemGainMuteChanged {#SystemGainMuteChanged}
+### SystemGainMuteChanged {#fuchsia.media/AudioCore.SystemGainMuteChanged}
 
 <p>Provides current values for systemwide Gain and Mute. When a client
 connects to AudioCore, the system immediately sends that client a
@@ -1081,7 +1081,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 *Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#41)*
 
 
-### AddDeviceByChannel {#AddDeviceByChannel}
+### AddDeviceByChannel {#fuchsia.media/AudioDeviceEnumerator.AddDeviceByChannel}
 
 
 #### Request
@@ -1106,7 +1106,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 
 
 
-### AddDeviceByChannel2 {#AddDeviceByChannel2}
+### AddDeviceByChannel2 {#fuchsia.media/AudioDeviceEnumerator.AddDeviceByChannel2}
 
 
 #### Request
@@ -1131,7 +1131,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
 
 
 
-### GetDefaultInputDevice {#GetDefaultInputDevice}
+### GetDefaultInputDevice {#fuchsia.media/AudioDeviceEnumerator.GetDefaultInputDevice}
 
 <p>Default Device</p>
 <p>Fetch the device ID of the current default input or output device, or
@@ -1153,7 +1153,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
             </td>
         </tr></table>
 
-### GetDefaultOutputDevice {#GetDefaultOutputDevice}
+### GetDefaultOutputDevice {#fuchsia.media/AudioDeviceEnumerator.GetDefaultOutputDevice}
 
 
 #### Request
@@ -1172,7 +1172,7 @@ Subsequent events will be sent when these Gain|Mute values change.</p>
             </td>
         </tr></table>
 
-### GetDeviceGain {#GetDeviceGain}
+### GetDeviceGain {#fuchsia.media/AudioDeviceEnumerator.GetDeviceGain}
 
 <p>Gain/Mute/AGC control</p>
 <p>Note that each of these operations requires a device_token in order to
@@ -1217,7 +1217,7 @@ status to be changed simultaneously.</p>
             </td>
         </tr></table>
 
-### GetDevices {#GetDevices}
+### GetDevices {#fuchsia.media/AudioDeviceEnumerator.GetDevices}
 
 <p>Obtain the list of currently active audio devices.</p>
 
@@ -1237,7 +1237,7 @@ status to be changed simultaneously.</p>
             </td>
         </tr></table>
 
-### OnDefaultDeviceChanged {#OnDefaultDeviceChanged}
+### OnDefaultDeviceChanged {#fuchsia.media/AudioDeviceEnumerator.OnDefaultDeviceChanged}
 
 
 
@@ -1257,7 +1257,7 @@ status to be changed simultaneously.</p>
             </td>
         </tr></table>
 
-### OnDeviceAdded {#OnDeviceAdded}
+### OnDeviceAdded {#fuchsia.media/AudioDeviceEnumerator.OnDeviceAdded}
 
 <p>Events sent when devices are added or removed, or when properties of a
 device change.</p>
@@ -1274,7 +1274,7 @@ device change.</p>
             </td>
         </tr></table>
 
-### OnDeviceGainChanged {#OnDeviceGainChanged}
+### OnDeviceGainChanged {#fuchsia.media/AudioDeviceEnumerator.OnDeviceGainChanged}
 
 
 
@@ -1294,7 +1294,7 @@ device change.</p>
             </td>
         </tr></table>
 
-### OnDeviceRemoved {#OnDeviceRemoved}
+### OnDeviceRemoved {#fuchsia.media/AudioDeviceEnumerator.OnDeviceRemoved}
 
 
 
@@ -1309,7 +1309,7 @@ device change.</p>
             </td>
         </tr></table>
 
-### SetDeviceGain {#SetDeviceGain}
+### SetDeviceGain {#fuchsia.media/AudioDeviceEnumerator.SetDeviceGain}
 
 
 #### Request
@@ -1348,7 +1348,7 @@ enqueued when these &quot;configuring&quot; methods are called. Thus it is best 
 <code>DiscardAllPackets</code> on the AudioRenderer (and ideally <code>Stop</code> before <code>DiscardAllPackets</code>), prior
 to reconfiguring the renderer.</p>
 
-### AddPayloadBuffer {#AddPayloadBuffer}
+### AddPayloadBuffer {#fuchsia.media/AudioRenderer.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
 connection. A <code>StreamPacket</code> struct reference a payload buffer in the
@@ -1373,7 +1373,7 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### BindGainControl {#BindGainControl}
+### BindGainControl {#fuchsia.media/AudioRenderer.BindGainControl}
 
 <p>Binds to the gain control for this AudioRenderer.</p>
 
@@ -1389,7 +1389,7 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### DiscardAllPackets {#DiscardAllPackets}
+### DiscardAllPackets {#fuchsia.media/AudioRenderer.DiscardAllPackets}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released. The response is sent after all packets have been
@@ -1406,7 +1406,7 @@ released.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+### DiscardAllPacketsNoReply {#fuchsia.media/AudioRenderer.DiscardAllPacketsNoReply}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released.</p>
@@ -1418,7 +1418,7 @@ and not yet released.</p>
 
 
 
-### EnableMinLeadTimeEvents {#EnableMinLeadTimeEvents}
+### EnableMinLeadTimeEvents {#fuchsia.media/AudioRenderer.EnableMinLeadTimeEvents}
 
 <p>Enable or disable notifications about changes to the minimum clock lead
 time (in nanoseconds) for this AudioRenderer. Calling this method with
@@ -1451,7 +1451,7 @@ need to be skipped in order to present the packet at the scheduled time.</p>
 
 
 
-### EndOfStream {#EndOfStream}
+### EndOfStream {#fuchsia.media/AudioRenderer.EndOfStream}
 
 <p>Indicates the stream has ended. The precise semantics of this method are
 determined by the inheriting interface.</p>
@@ -1463,7 +1463,7 @@ determined by the inheriting interface.</p>
 
 
 
-### GetMinLeadTime {#GetMinLeadTime}
+### GetMinLeadTime {#fuchsia.media/AudioRenderer.GetMinLeadTime}
 
 <p>While it is possible to call <code>GetMinLeadTime</code> before <code>SetPcmStreamType</code>,
 there's little reason to do so. This is because lead time is a function
@@ -1488,7 +1488,7 @@ response to <code>SetPcmStreamType</code>.</p>
             </td>
         </tr></table>
 
-### GetReferenceClock {#GetReferenceClock}
+### GetReferenceClock {#fuchsia.media/AudioRenderer.GetReferenceClock}
 
 <p>Retrieves the stream's reference clock. The returned handle will have READ, DUPLICATE
 and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINUOUS.</p>
@@ -1509,7 +1509,7 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
             </td>
         </tr></table>
 
-### OnMinLeadTimeChanged {#OnMinLeadTimeChanged}
+### OnMinLeadTimeChanged {#fuchsia.media/AudioRenderer.OnMinLeadTimeChanged}
 
 
 
@@ -1524,7 +1524,7 @@ and TRANSFER rights, and will refer to a zx::clock that is MONOTONIC and CONTINU
             </td>
         </tr></table>
 
-### Pause {#Pause}
+### Pause {#fuchsia.media/AudioRenderer.Pause}
 
 <p>Immediately put the AudioRenderer into the paused state and then report
 the relationship between the media and reference timelines which was
@@ -1551,7 +1551,7 @@ established (if requested).</p>
             </td>
         </tr></table>
 
-### PauseNoReply {#PauseNoReply}
+### PauseNoReply {#fuchsia.media/AudioRenderer.PauseNoReply}
 
 
 #### Request
@@ -1561,7 +1561,7 @@ established (if requested).</p>
 
 
 
-### Play {#Play}
+### Play {#fuchsia.media/AudioRenderer.Play}
 
 <p>Immediately put the AudioRenderer into a playing state. Start the advance
 of the media timeline, using specific values provided by the caller (or
@@ -1695,7 +1695,7 @@ clock) 'reference_time'. Here the user would call
             </td>
         </tr></table>
 
-### PlayNoReply {#PlayNoReply}
+### PlayNoReply {#fuchsia.media/AudioRenderer.PlayNoReply}
 
 
 #### Request
@@ -1715,7 +1715,7 @@ clock) 'reference_time'. Here the user would call
 
 
 
-### RemovePayloadBuffer {#RemovePayloadBuffer}
+### RemovePayloadBuffer {#fuchsia.media/AudioRenderer.RemovePayloadBuffer}
 
 <p>Removes a payload buffer from the current buffer set associated with the
 connection.</p>
@@ -1734,7 +1734,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 
-### SendPacket {#SendPacket}
+### SendPacket {#fuchsia.media/AudioRenderer.SendPacket}
 
 <p>Sends a packet to the service. The response is sent when the service is
 done with the associated payload memory.</p>
@@ -1757,7 +1757,7 @@ will close the connection.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SendPacketNoReply {#SendPacketNoReply}
+### SendPacketNoReply {#fuchsia.media/AudioRenderer.SendPacketNoReply}
 
 <p>Sends a packet to the service. This interface doesn't define how the
 client knows when the sink is done with the associated payload memory.
@@ -1777,7 +1777,7 @@ will close the connection.</p>
 
 
 
-### SetPcmStreamType {#SetPcmStreamType}
+### SetPcmStreamType {#fuchsia.media/AudioRenderer.SetPcmStreamType}
 
 <p>Sets the type of the stream to be delivered by the client. Using this method implies
 that the stream encoding is <code>AUDIO_ENCODING_LPCM</code>.</p>
@@ -1797,7 +1797,7 @@ methods such as <code>SendPacket</code>/<code>SendPacketNoReply</code>.</p>
 
 
 
-### SetPtsContinuityThreshold {#SetPtsContinuityThreshold}
+### SetPtsContinuityThreshold {#fuchsia.media/AudioRenderer.SetPtsContinuityThreshold}
 
 <p>Sets the maximum threshold (in seconds) between explicit user-provided PTS
 and expected PTS (determined using interpolation). Beyond this threshold,
@@ -1869,7 +1869,7 @@ unit of 1 nanosec) will result in a default continuity threshold of zero.</p>
 
 
 
-### SetPtsUnits {#SetPtsUnits}
+### SetPtsUnits {#fuchsia.media/AudioRenderer.SetPtsUnits}
 
 <p>Sets the units used by the presentation (media) timeline. By default, PTS units are
 nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).</p>
@@ -1891,7 +1891,7 @@ nanoseconds (as if this were called with numerator of 1e9 and denominator of 1).
 
 
 
-### SetReferenceClock {#SetReferenceClock}
+### SetReferenceClock {#fuchsia.media/AudioRenderer.SetReferenceClock}
 
 <p>Sets the reference clock that controls this renderer's playback rate. If the input
 parameter is valid, it must have READ, DUPLICATE, TRANSFER rights and refer to a clock
@@ -1918,7 +1918,7 @@ reference clock, subseqently adjusting its rate only if needed.</p>
 
 
 
-### SetUsage {#SetUsage}
+### SetUsage {#fuchsia.media/AudioRenderer.SetUsage}
 
 <p>Sets the usage of the render stream. This method may not be called after
 <code>SetPcmStreamType</code> is called. The default usage is <code>MEDIA</code>.</p>
@@ -1939,7 +1939,7 @@ reference clock, subseqently adjusting its rate only if needed.</p>
 *Defined in [fuchsia.media/profile_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/profile_provider.fidl#10)*
 
 
-### RegisterHandler {#RegisterHandler}
+### RegisterHandler {#fuchsia.media/ProfileProvider.RegisterHandler}
 
 <p>Register a thread as a media thread. This notifies the media subsystem
 that this thread should have an elevated scheduling profile applied to
@@ -1990,7 +1990,7 @@ was selected. Returns 0 if no deadline profile was selected.</p>
 
 <p>Interface for creating audio consumers bound to a session</p>
 
-### CreateAudioConsumer {#CreateAudioConsumer}
+### CreateAudioConsumer {#fuchsia.media/SessionAudioConsumerFactory.CreateAudioConsumer}
 
 <p>Creates an <code>AudioConsumer</code> which is an interface for playing audio bound
 to a particular session. <code>session_id</code> is the identifier of the media session
@@ -2018,7 +2018,7 @@ for which audio is to be rendered.</p>
 
 <p>A StreamSink that uses StreamBufferSet for buffer management.</p>
 
-### AddPayloadBuffer {#AddPayloadBuffer}
+### AddPayloadBuffer {#fuchsia.media/SimpleStreamSink.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
 connection. A <code>StreamPacket</code> struct reference a payload buffer in the
@@ -2043,7 +2043,7 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### DiscardAllPackets {#DiscardAllPackets}
+### DiscardAllPackets {#fuchsia.media/SimpleStreamSink.DiscardAllPackets}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released. The response is sent after all packets have been
@@ -2060,7 +2060,7 @@ released.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+### DiscardAllPacketsNoReply {#fuchsia.media/SimpleStreamSink.DiscardAllPacketsNoReply}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released.</p>
@@ -2072,7 +2072,7 @@ and not yet released.</p>
 
 
 
-### EndOfStream {#EndOfStream}
+### EndOfStream {#fuchsia.media/SimpleStreamSink.EndOfStream}
 
 <p>Indicates the stream has ended. The precise semantics of this method are
 determined by the inheriting interface.</p>
@@ -2084,7 +2084,7 @@ determined by the inheriting interface.</p>
 
 
 
-### RemovePayloadBuffer {#RemovePayloadBuffer}
+### RemovePayloadBuffer {#fuchsia.media/SimpleStreamSink.RemovePayloadBuffer}
 
 <p>Removes a payload buffer from the current buffer set associated with the
 connection.</p>
@@ -2103,7 +2103,7 @@ invoked, otherwise the service will will close the connection.</p>
 
 
 
-### SendPacket {#SendPacket}
+### SendPacket {#fuchsia.media/SimpleStreamSink.SendPacket}
 
 <p>Sends a packet to the service. The response is sent when the service is
 done with the associated payload memory.</p>
@@ -2126,7 +2126,7 @@ will close the connection.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SendPacketNoReply {#SendPacketNoReply}
+### SendPacketNoReply {#fuchsia.media/SimpleStreamSink.SendPacketNoReply}
 
 <p>Sends a packet to the service. This interface doesn't define how the
 client knows when the sink is done with the associated payload memory.
@@ -2153,7 +2153,7 @@ will close the connection.</p>
 inherited along with <code>StreamSink</code> or <code>StreamSource</code> to enable the transport
 of elementary streams between clients and services.</p>
 
-### AddPayloadBuffer {#AddPayloadBuffer}
+### AddPayloadBuffer {#fuchsia.media/StreamBufferSet.AddPayloadBuffer}
 
 <p>Adds a payload buffer to the current buffer set associated with the
 connection. A <code>StreamPacket</code> struct reference a payload buffer in the
@@ -2178,7 +2178,7 @@ invoked, otherwise the service will close the connection.</p>
 
 
 
-### RemovePayloadBuffer {#RemovePayloadBuffer}
+### RemovePayloadBuffer {#fuchsia.media/StreamBufferSet.RemovePayloadBuffer}
 
 <p>Removes a payload buffer from the current buffer set associated with the
 connection.</p>
@@ -2301,7 +2301,7 @@ doing so can sometimes skip over re-allocation of buffers. This can be a
 useful thing to do for cases like seeking to a new location - at the
 StreamProcessor interface that can look like switching to a new stream.</p>
 
-### AddInputBuffer {#AddInputBuffer}
+### AddInputBuffer {#fuchsia.media/StreamProcessor.AddInputBuffer}
 
 <p>The client is required to add all the input buffers before sending any
 message that starts a new stream else the stream processor will close
@@ -2324,7 +2324,7 @@ QueueInputPacket() after sending the last AddInputBuffer().</p>
 
 
 
-### AddOutputBuffer {#AddOutputBuffer}
+### AddOutputBuffer {#fuchsia.media/StreamProcessor.AddOutputBuffer}
 
 
 #### Request
@@ -2339,7 +2339,7 @@ QueueInputPacket() after sending the last AddInputBuffer().</p>
 
 
 
-### CloseCurrentStream {#CloseCurrentStream}
+### CloseCurrentStream {#fuchsia.media/StreamProcessor.CloseCurrentStream}
 
 <p>This &quot;closes&quot; the current stream, leaving no current stream.  In
 addition, this message can optionally release input buffers or output
@@ -2381,7 +2381,7 @@ buffers and new buffers (not all clients are).</p>
 
 
 
-### CompleteOutputBufferPartialSettings {#CompleteOutputBufferPartialSettings}
+### CompleteOutputBufferPartialSettings {#fuchsia.media/StreamProcessor.CompleteOutputBufferPartialSettings}
 
 <p>After SetOutputBufferPartialSettings(), the server won't send
 OnOutputConstraints(), OnOutputFormat(), OnOutputPacket(), or
@@ -2409,7 +2409,7 @@ output, and then send CompleteOutputBufferPartialSettings().</p>
 
 
 
-### EnableOnStreamFailed {#EnableOnStreamFailed}
+### EnableOnStreamFailed {#fuchsia.media/StreamProcessor.EnableOnStreamFailed}
 
 <p>Permit the server to use OnStreamFailed() instead of the server just
 closing the whole StreamProcessor channel on stream failure.</p>
@@ -2424,7 +2424,7 @@ OnStreamFailed().</p>
 
 
 
-### FlushEndOfStreamAndCloseStream {#FlushEndOfStreamAndCloseStream}
+### FlushEndOfStreamAndCloseStream {#fuchsia.media/StreamProcessor.FlushEndOfStreamAndCloseStream}
 
 <p>This message is optional.</p>
 <p>This message is only valid after QueueInputEndOfStream() for this stream.
@@ -2474,7 +2474,7 @@ closes.</p>
 
 
 
-### OnFreeInputPacket {#OnFreeInputPacket}
+### OnFreeInputPacket {#fuchsia.media/StreamProcessor.OnFreeInputPacket}
 
 <p>The server sends this message when the stream processor is done
 consuming this packet and the packet can be re-filled by the client.</p>
@@ -2497,7 +2497,7 @@ offset and length set.</p>
             </td>
         </tr></table>
 
-### OnInputConstraints {#OnInputConstraints}
+### OnInputConstraints {#fuchsia.media/StreamProcessor.OnInputConstraints}
 
 <p>The server sends this shortly after StreamProcessor creation to indicate
 input buffer constraints.  The &quot;min&quot; and &quot;max&quot; input constraints don't
@@ -2534,7 +2534,7 @@ values.</p>
             </td>
         </tr></table>
 
-### OnOutputConstraints {#OnOutputConstraints}
+### OnOutputConstraints {#fuchsia.media/StreamProcessor.OnOutputConstraints}
 
 <p>This event informs the client of new output constraints.</p>
 <p>This message is ordered with respect to other output (such as output
@@ -2614,7 +2614,7 @@ to OnOutputFormat().</p>
             </td>
         </tr></table>
 
-### OnOutputEndOfStream {#OnOutputEndOfStream}
+### OnOutputEndOfStream {#fuchsia.media/StreamProcessor.OnOutputEndOfStream}
 
 <p>After QueueInputEndOfStream() is sent by the StreamProcessor client,
 within a reasonable duration the corresponding OnOutputEndOfStream()
@@ -2658,7 +2658,7 @@ error_detected_before bool in OnOutputPacket().</p>
             </td>
         </tr></table>
 
-### OnOutputFormat {#OnOutputFormat}
+### OnOutputFormat {#fuchsia.media/StreamProcessor.OnOutputFormat}
 
 <p>This message is sent by the server before the first output packet of any
 stream, and potentially mid-stream between output packets of the stream,
@@ -2715,7 +2715,7 @@ SetOutputBufferPartialSettings() etc).</p>
             </td>
         </tr></table>
 
-### OnOutputPacket {#OnOutputPacket}
+### OnOutputPacket {#fuchsia.media/StreamProcessor.OnOutputPacket}
 
 <p>This is how the stream processor emits an output packet to the stream
 processor client.</p>
@@ -2766,7 +2766,7 @@ output_packet.</p>
             </td>
         </tr></table>
 
-### OnStreamFailed {#OnStreamFailed}
+### OnStreamFailed {#fuchsia.media/StreamProcessor.OnStreamFailed}
 
 <p>The stream has failed, but the StreamProcessor instance is still usable
 for a new stream.</p>
@@ -2808,7 +2808,7 @@ have otherwise expected.</p>
             </td>
         </tr></table>
 
-### QueueInputEndOfStream {#QueueInputEndOfStream}
+### QueueInputEndOfStream {#fuchsia.media/StreamProcessor.QueueInputEndOfStream}
 
 <p>Inform the server that all QueueInputPacket() messages for this stream
 have been sent.</p>
@@ -2855,7 +2855,7 @@ StreamProcessor channel.</p>
 
 
 
-### QueueInputFormatDetails {#QueueInputFormatDetails}
+### QueueInputFormatDetails {#fuchsia.media/StreamProcessor.QueueInputFormatDetails}
 
 <p>If the input format details are still the same as specified during
 StreamProcessor creation, this message is unnecessary and does not need
@@ -2896,7 +2896,7 @@ StreamProcessor channel might close as described above.</p>
 
 
 
-### QueueInputPacket {#QueueInputPacket}
+### QueueInputPacket {#fuchsia.media/StreamProcessor.QueueInputPacket}
 
 <p>This message queues input data to the stream processor for processing.</p>
 <p>If the stream doesn't exist yet, this message creates the new stream.</p>
@@ -2921,7 +2921,7 @@ generate the first OnOutputConstraints().</p>
 
 
 
-### RecycleOutputPacket {#RecycleOutputPacket}
+### RecycleOutputPacket {#fuchsia.media/StreamProcessor.RecycleOutputPacket}
 
 <p>After the client is done with an output packet, the client needs to tell
 the stream processor that the output packet can be re-used for more
@@ -2945,7 +2945,7 @@ stale RecycleOutputPacket() calls.</p>
 
 
 
-### SetInputBufferPartialSettings {#SetInputBufferPartialSettings}
+### SetInputBufferPartialSettings {#fuchsia.media/StreamProcessor.SetInputBufferPartialSettings}
 
 <p>This is the replacement for SetInputBufferSettings().</p>
 <p>When the client is using sysmem to allocate buffers, this message is
@@ -2980,7 +2980,7 @@ the information from sysmem.</p>
 
 
 
-### SetInputBufferSettings {#SetInputBufferSettings}
+### SetInputBufferSettings {#fuchsia.media/StreamProcessor.SetInputBufferSettings}
 
 <p>Clients should use SetInputBufferPartialSettings() instead.</p>
 <p>Configuring input buffers (the old way) consists of calling
@@ -3015,7 +3015,7 @@ one.</p>
 
 
 
-### SetOutputBufferPartialSettings {#SetOutputBufferPartialSettings}
+### SetOutputBufferPartialSettings {#fuchsia.media/StreamProcessor.SetOutputBufferPartialSettings}
 
 <p>This is the replacement for SetOutputBufferSettings().</p>
 <p>When the client is using sysmem to allocate buffers, this message is
@@ -3049,7 +3049,7 @@ client knows that there's no longer a current stream.</p>
 
 
 
-### SetOutputBufferSettings {#SetOutputBufferSettings}
+### SetOutputBufferSettings {#fuchsia.media/StreamProcessor.SetOutputBufferSettings}
 
 <p>These are not permitted until after the first OnOutputConstraints().</p>
 <p>Roughly speaking, these messages are sent in response to
@@ -3081,7 +3081,7 @@ client knows that there's no longer a current stream.</p>
 
 
 
-### Sync {#Sync}
+### Sync {#fuchsia.media/StreamProcessor.Sync}
 
 <p>On completion, all previous StreamProcessor calls have done what they're
 going to do server-side, <em>except</em> for processing of data queued using
@@ -3124,7 +3124,7 @@ channel itself gets too far behind.</p>
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
 clients to services.</p>
 
-### DiscardAllPackets {#DiscardAllPackets}
+### DiscardAllPackets {#fuchsia.media/StreamSink.DiscardAllPackets}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released. The response is sent after all packets have been
@@ -3141,7 +3141,7 @@ released.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+### DiscardAllPacketsNoReply {#fuchsia.media/StreamSink.DiscardAllPacketsNoReply}
 
 <p>Discards packets previously sent via <code>SendPacket</code> or <code>SendPacketNoReply</code>
 and not yet released.</p>
@@ -3153,7 +3153,7 @@ and not yet released.</p>
 
 
 
-### EndOfStream {#EndOfStream}
+### EndOfStream {#fuchsia.media/StreamSink.EndOfStream}
 
 <p>Indicates the stream has ended. The precise semantics of this method are
 determined by the inheriting interface.</p>
@@ -3165,7 +3165,7 @@ determined by the inheriting interface.</p>
 
 
 
-### SendPacket {#SendPacket}
+### SendPacket {#fuchsia.media/StreamSink.SendPacket}
 
 <p>Sends a packet to the service. The response is sent when the service is
 done with the associated payload memory.</p>
@@ -3188,7 +3188,7 @@ will close the connection.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SendPacketNoReply {#SendPacketNoReply}
+### SendPacketNoReply {#fuchsia.media/StreamSink.SendPacketNoReply}
 
 <p>Sends a packet to the service. This interface doesn't define how the
 client knows when the sink is done with the associated payload memory.
@@ -3215,7 +3215,7 @@ will close the connection.</p>
 with <code>StreamBufferSet</code> to enable the transport of elementary streams from
 services to clients.</p>
 
-### DiscardAllPackets {#DiscardAllPackets}
+### DiscardAllPackets {#fuchsia.media/StreamSource.DiscardAllPackets}
 
 
 #### Request
@@ -3229,7 +3229,7 @@ services to clients.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### DiscardAllPacketsNoReply {#DiscardAllPacketsNoReply}
+### DiscardAllPacketsNoReply {#fuchsia.media/StreamSource.DiscardAllPacketsNoReply}
 
 
 #### Request
@@ -3239,7 +3239,7 @@ services to clients.</p>
 
 
 
-### OnEndOfStream {#OnEndOfStream}
+### OnEndOfStream {#fuchsia.media/StreamSource.OnEndOfStream}
 
 <p>Indicates that the stream has ended.</p>
 
@@ -3250,7 +3250,7 @@ services to clients.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### OnPacketProduced {#OnPacketProduced}
+### OnPacketProduced {#fuchsia.media/StreamSource.OnPacketProduced}
 
 <p>Delivers a packet produced by the service. When the client is done with
 the payload memory, the client must call <code>ReleasePacket</code> to release the
@@ -3268,7 +3268,7 @@ payload memory.</p>
             </td>
         </tr></table>
 
-### ReleasePacket {#ReleasePacket}
+### ReleasePacket {#fuchsia.media/StreamSource.ReleasePacket}
 
 <p>Releases payload memory associated with a packet previously delivered
 via <code>OnPacketProduced</code>.</p>
@@ -3291,7 +3291,7 @@ via <code>OnPacketProduced</code>.</p>
 <p>A protocol for watching changes to usage gain settings.</p>
 <p>The channel will close when the device is not present.</p>
 
-### OnGainMuteChanged {#OnGainMuteChanged}
+### OnGainMuteChanged {#fuchsia.media/UsageGainListener.OnGainMuteChanged}
 
 <p>Called immediately on connection and afterward any time
 the usage gain setting changes.</p>
@@ -3324,7 +3324,7 @@ events will eventually be disconnected.</p>
 
 <p>A protocol for setting up watchers of usage gain.</p>
 
-### RegisterListener {#RegisterListener}
+### RegisterListener {#fuchsia.media/UsageGainReporter.RegisterListener}
 
 <p>Connects a listener to a stream of usage gain setting changes
 for <code>usage</code> on the device identified by <code>device_token</code>. Usage
@@ -3363,7 +3363,7 @@ an id at runtime.</p>
 
 <p>A protocol for setting up watchers of audio usages.</p>
 
-### Watch {#Watch}
+### Watch {#fuchsia.media/UsageReporter.Watch}
 
 
 #### Request
@@ -3390,7 +3390,7 @@ an id at runtime.</p>
 <p>User actions, such as lowering the volume or muting a stream, are not reflected in this
 API.</p>
 
-### OnStateChanged {#OnStateChanged}
+### OnStateChanged {#fuchsia.media/UsageWatcher.OnStateChanged}
 
 <p>Called on first connection and whenever the watched usage changes. The provided
 usage will always be the bound usage; it is provided so that an implementation of

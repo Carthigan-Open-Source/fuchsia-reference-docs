@@ -9,7 +9,7 @@
 *Defined in [fuchsia.scheduler/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scheduler/profile.fidl#15)*
 
 
-### GetCpuAffinityProfile {#GetCpuAffinityProfile}
+### GetCpuAffinityProfile {#fuchsia.scheduler/ProfileProvider.GetCpuAffinityProfile}
 
 <p>Obtain a handle for a profile that sets CPU affinity.</p>
 
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GetDeadlineProfile {#GetDeadlineProfile}
+### GetDeadlineProfile {#fuchsia.scheduler/ProfileProvider.GetDeadlineProfile}
 
 <p>Obtain a deadline profile handle.</p>
 
@@ -84,7 +84,7 @@
             </td>
         </tr></table>
 
-### GetProfile {#GetProfile}
+### GetProfile {#fuchsia.scheduler/ProfileProvider.GetProfile}
 
 <p>Obtain a profile handle.</p>
 

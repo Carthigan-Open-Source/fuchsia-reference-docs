@@ -11,7 +11,7 @@
 <p>Legacy synchronous device interface.
 New drivers should implement NewDevice instead.</p>
 
-### GetClass {#GetClass}
+### GetClass {#fuchsia.hardware.serial/Device.GetClass}
 
 <p>Lookup what type of serial device this is.</p>
 
@@ -31,7 +31,7 @@ New drivers should implement NewDevice instead.</p>
             </td>
         </tr></table>
 
-### SetConfig {#SetConfig}
+### SetConfig {#fuchsia.hardware.serial/Device.SetConfig}
 
 <p>Set the configuration of this serial device.</p>
 
@@ -63,7 +63,7 @@ New drivers should implement NewDevice instead.</p>
 instead of the synchronous FDIO-backed read/write interface.
 New drivers should implement this instead of the Device interface above.</p>
 
-### GetClass {#GetClass}
+### GetClass {#fuchsia.hardware.serial/NewDevice.GetClass}
 
 <p>Lookup what type of serial device this is.</p>
 
@@ -83,7 +83,7 @@ New drivers should implement this instead of the Device interface above.</p>
             </td>
         </tr></table>
 
-### Read {#Read}
+### Read {#fuchsia.hardware.serial/NewDevice.Read}
 
 <p>Reads data from the serial port</p>
 
@@ -103,7 +103,7 @@ New drivers should implement this instead of the Device interface above.</p>
             </td>
         </tr></table>
 
-### SetConfig {#SetConfig}
+### SetConfig {#fuchsia.hardware.serial/NewDevice.SetConfig}
 
 <p>Set the configuration of this serial device.</p>
 
@@ -128,7 +128,7 @@ New drivers should implement this instead of the Device interface above.</p>
             </td>
         </tr></table>
 
-### Write {#Write}
+### Write {#fuchsia.hardware.serial/NewDevice.Write}
 
 <p>Writes data to the serial port</p>
 
@@ -157,7 +157,7 @@ New drivers should implement this instead of the Device interface above.</p>
 *Defined in [fuchsia.hardware.serial/serial.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.serial/serial.fidl#77)*
 
 
-### GetChannel {#GetChannel}
+### GetChannel {#fuchsia.hardware.serial/NewDeviceProxy.GetChannel}
 
 
 #### Request

@@ -13,7 +13,7 @@ with the <code>TraceRegistry</code> to participate in tracing.</p>
 <p>See //zircon/system/ulib/trace-provider/ for a C++ implementation of
 this interface which can easily be configured by an application.</p>
 
-### Initialize {#Initialize}
+### Initialize {#fuchsia.tracing.provider/Provider.Initialize}
 
 <p>Initialize tracing and prepare for writing trace records for events in
 the specified <code>categories</code> into <code>buffer</code> using <code>fifo</code> for signaling.
@@ -33,7 +33,7 @@ requests received prior to a <code>Terminate()</code> call must be ignored.</p>
 
 
 
-### Start {#Start}
+### Start {#fuchsia.tracing.provider/Provider.Start}
 
 <p>Begin tracing.</p>
 <p>If tracing has already started the provider must ignore the request.</p>
@@ -52,7 +52,7 @@ packet on <code>fifo</code> to indicate success/failure of starting.</p>
 
 
 
-### Stop {#Stop}
+### Stop {#fuchsia.tracing.provider/Provider.Stop}
 
 <p>Stop tracing.</p>
 <p>If tracing has already stopped the provider must ignore the request.</p>
@@ -68,7 +68,7 @@ Note that multiple <code>Start,Stop</code> requests can be received between
 
 
 
-### Terminate {#Terminate}
+### Terminate {#fuchsia.tracing.provider/Provider.Terminate}
 
 <p>Terminate tracing.</p>
 <p>Tracing is stopped first if not already stopped.
@@ -91,7 +91,7 @@ the tracing system.
 Note that one property of this interface is that once registration is made
 the provider can drop this connection.</p>
 
-### RegisterProvider {#RegisterProvider}
+### RegisterProvider {#fuchsia.tracing.provider/Registry.RegisterProvider}
 
 <p>Registers the trace provider.
 Note: Registration is asynchronous, it's only at some point after this
@@ -122,7 +122,7 @@ provider. Both of these are used in logging and diagnostic messages.</p>
 
 
 
-### RegisterProviderSynchronously {#RegisterProviderSynchronously}
+### RegisterProviderSynchronously {#fuchsia.tracing.provider/Registry.RegisterProviderSynchronously}
 
 <p>Registers the trace provider synchronously. The call doesn't return
 until the provider is registered.

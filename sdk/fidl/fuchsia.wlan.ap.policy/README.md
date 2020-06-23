@@ -9,7 +9,7 @@
 *Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#11)*
 
 
-### OpenControlChannels {#OpenControlChannels}
+### OpenControlChannels {#fuchsia.wlan.ap.policy/ApPolicy.OpenControlChannels}
 
 
 #### Request
@@ -33,7 +33,7 @@
 *Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#16)*
 
 
-### StartAccessPoint {#StartAccessPoint}
+### StartAccessPoint {#fuchsia.wlan.ap.policy/Requests.StartAccessPoint}
 
 
 #### Request
@@ -57,7 +57,7 @@
             </td>
         </tr></table>
 
-### StopAccessPoint {#StopAccessPoint}
+### StopAccessPoint {#fuchsia.wlan.ap.policy/Requests.StopAccessPoint}
 
 
 #### Request
@@ -85,7 +85,7 @@
 *Defined in [fuchsia.wlan.ap.policy/wlan_ap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.ap/wlan_ap.fidl#22)*
 
 
-### OnAccessPointClientUpdate {#OnAccessPointClientUpdate}
+### OnAccessPointClientUpdate {#fuchsia.wlan.ap.policy/StateUpdates.OnAccessPointClientUpdate}
 
 
 
@@ -110,7 +110,7 @@
             </td>
         </tr></table>
 
-### OnAccessPointStatusChange {#OnAccessPointStatusChange}
+### OnAccessPointStatusChange {#fuchsia.wlan.ap.policy/StateUpdates.OnAccessPointStatusChange}
 
 
 

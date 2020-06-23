@@ -10,7 +10,7 @@
 
 <p>PPP device driver interface.</p>
 
-### Enable {#Enable}
+### Enable {#fuchsia.net.ppp/Device.Enable}
 
 <p>On up, obtain exclusive access to the serial port, and begin continuously reading all
 protocol types. On down, stop reading and release access to the serial port. Errors only
@@ -39,7 +39,7 @@ must be called before the driver can send or receive data.</p>
             </td>
         </tr></table>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.net.ppp/Device.GetInfo}
 
 <p>Obtain information about device configuration.</p>
 
@@ -59,7 +59,7 @@ must be called before the driver can send or receive data.</p>
             </td>
         </tr></table>
 
-### GetStatus {#GetStatus}
+### GetStatus {#fuchsia.net.ppp/Device.GetStatus}
 
 <p>Obtain status of a given protocol. If a protocol is <code>up</code>, <code>Rx</code> and <code>Tx</code> may be called with
 the same protocol to send and receive PPP frames.</p>
@@ -85,7 +85,7 @@ the same protocol to send and receive PPP frames.</p>
             </td>
         </tr></table>
 
-### Rx {#Rx}
+### Rx {#fuchsia.net.ppp/Device.Rx}
 
 <p>Receive data.</p>
 
@@ -110,7 +110,7 @@ the same protocol to send and receive PPP frames.</p>
             </td>
         </tr></table>
 
-### SetStatus {#SetStatus}
+### SetStatus {#fuchsia.net.ppp/Device.SetStatus}
 
 <p>Set status of a given protocol. If a protocol is <code>up</code>, <code>Rx</code> and <code>Tx</code> may be called with the
 same protocol to send and receive PPP frames.</p>
@@ -132,7 +132,7 @@ same protocol to send and receive PPP frames.</p>
 
 
 
-### Tx {#Tx}
+### Tx {#fuchsia.net.ppp/Device.Tx}
 
 <p>Transmit data. When this call returns, it is guaranteed that the data has either been
 written or that the write failed and the caller may attempt to retransmit.</p>
@@ -167,7 +167,7 @@ written or that the write failed and the caller may attempt to retransmit.</p>
 *Defined in [fuchsia.net.ppp/ppp.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.ppp/ppp.fidl#62)*
 
 
-### GetInstance {#GetInstance}
+### GetInstance {#fuchsia.net.ppp/DeviceBootstrap.GetInstance}
 
 <p>Obtain a unique channel to be used with the driver. This is desirable to avoid blocking
 other consumers of the device protocol, and should be removed when the DDK has a better
@@ -196,7 +196,7 @@ concurrently reply to calls.</p>
 
 <p>PPP service interface.</p>
 
-### Close {#Close}
+### Close {#fuchsia.net.ppp/Ppp.Close}
 
 <p>If a connection is currently open, close it. Otherwise return an error.</p>
 
@@ -216,7 +216,7 @@ concurrently reply to calls.</p>
             </td>
         </tr></table>
 
-### Open {#Open}
+### Open {#fuchsia.net.ppp/Ppp.Open}
 
 <p>Given an instance of the driver and options, attempt to open a PPP connection.
 Uses the provided options to determine how to configure the link, and whether or not to

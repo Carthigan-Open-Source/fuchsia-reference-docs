@@ -9,7 +9,7 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#85)*
 
 
-### ClearCountry {#ClearCountry}
+### ClearCountry {#fuchsia.wlan.device.service/DeviceService.ClearCountry}
 
 
 #### Request
@@ -33,7 +33,7 @@
             </td>
         </tr></table>
 
-### CreateIface {#CreateIface}
+### CreateIface {#fuchsia.wlan.device.service/DeviceService.CreateIface}
 
 
 #### Request
@@ -62,7 +62,7 @@
             </td>
         </tr></table>
 
-### DestroyIface {#DestroyIface}
+### DestroyIface {#fuchsia.wlan.device.service/DeviceService.DestroyIface}
 
 
 #### Request
@@ -86,7 +86,7 @@
             </td>
         </tr></table>
 
-### GetApSme {#GetApSme}
+### GetApSme {#fuchsia.wlan.device.service/DeviceService.GetApSme}
 
 
 #### Request
@@ -115,7 +115,7 @@
             </td>
         </tr></table>
 
-### GetClientSme {#GetClientSme}
+### GetClientSme {#fuchsia.wlan.device.service/DeviceService.GetClientSme}
 
 
 #### Request
@@ -144,7 +144,7 @@
             </td>
         </tr></table>
 
-### GetCountry {#GetCountry}
+### GetCountry {#fuchsia.wlan.device.service/DeviceService.GetCountry}
 
 
 #### Request
@@ -168,7 +168,7 @@
             </td>
         </tr></table>
 
-### GetIfaceStats {#GetIfaceStats}
+### GetIfaceStats {#fuchsia.wlan.device.service/DeviceService.GetIfaceStats}
 
 
 #### Request
@@ -197,7 +197,7 @@
             </td>
         </tr></table>
 
-### GetMeshSme {#GetMeshSme}
+### GetMeshSme {#fuchsia.wlan.device.service/DeviceService.GetMeshSme}
 
 
 #### Request
@@ -226,7 +226,7 @@
             </td>
         </tr></table>
 
-### GetMinstrelList {#GetMinstrelList}
+### GetMinstrelList {#fuchsia.wlan.device.service/DeviceService.GetMinstrelList}
 
 
 #### Request
@@ -255,7 +255,7 @@
             </td>
         </tr></table>
 
-### GetMinstrelStats {#GetMinstrelStats}
+### GetMinstrelStats {#fuchsia.wlan.device.service/DeviceService.GetMinstrelStats}
 
 
 #### Request
@@ -289,7 +289,7 @@
             </td>
         </tr></table>
 
-### ListIfaces {#ListIfaces}
+### ListIfaces {#fuchsia.wlan.device.service/DeviceService.ListIfaces}
 
 
 #### Request
@@ -308,7 +308,7 @@
             </td>
         </tr></table>
 
-### ListPhys {#ListPhys}
+### ListPhys {#fuchsia.wlan.device.service/DeviceService.ListPhys}
 
 
 #### Request
@@ -327,7 +327,7 @@
             </td>
         </tr></table>
 
-### QueryIface {#QueryIface}
+### QueryIface {#fuchsia.wlan.device.service/DeviceService.QueryIface}
 
 
 #### Request
@@ -356,7 +356,7 @@
             </td>
         </tr></table>
 
-### QueryPhy {#QueryPhy}
+### QueryPhy {#fuchsia.wlan.device.service/DeviceService.QueryPhy}
 
 
 #### Request
@@ -385,7 +385,7 @@
             </td>
         </tr></table>
 
-### SetCountry {#SetCountry}
+### SetCountry {#fuchsia.wlan.device.service/DeviceService.SetCountry}
 
 
 #### Request
@@ -409,7 +409,7 @@
             </td>
         </tr></table>
 
-### WatchDevices {#WatchDevices}
+### WatchDevices {#fuchsia.wlan.device.service/DeviceService.WatchDevices}
 
 
 #### Request
@@ -428,7 +428,7 @@
 *Defined in [fuchsia.wlan.device.service/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.device.service/service.fidl#77)*
 
 
-### OnIfaceAdded {#OnIfaceAdded}
+### OnIfaceAdded {#fuchsia.wlan.device.service/DeviceWatcher.OnIfaceAdded}
 
 
 
@@ -443,7 +443,7 @@
             </td>
         </tr></table>
 
-### OnIfaceRemoved {#OnIfaceRemoved}
+### OnIfaceRemoved {#fuchsia.wlan.device.service/DeviceWatcher.OnIfaceRemoved}
 
 
 
@@ -458,7 +458,7 @@
             </td>
         </tr></table>
 
-### OnPhyAdded {#OnPhyAdded}
+### OnPhyAdded {#fuchsia.wlan.device.service/DeviceWatcher.OnPhyAdded}
 
 
 
@@ -473,7 +473,7 @@
             </td>
         </tr></table>
 
-### OnPhyRemoved {#OnPhyRemoved}
+### OnPhyRemoved {#fuchsia.wlan.device.service/DeviceWatcher.OnPhyRemoved}
 
 
 

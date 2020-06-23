@@ -19,7 +19,7 @@ channel[3] &lt;- image_isp + h264_encoder</p>
 <p>The number of channels and which bit patterns to use for each port
 are hardware specific.</p>
 
-### MeasureBandwidth {#MeasureBandwidth}
+### MeasureBandwidth {#fuchsia.hardware.ram.metrics/Device.MeasureBandwidth}
 
 <p>Trigger one measurement. This can be called again before the reply
 arrives but it won't be serviced until previous requests are completed.</p>

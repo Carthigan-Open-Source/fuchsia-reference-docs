@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.midi/midi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.midi/midi.fidl#16)*
 
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hardware.midi/Device.GetInfo}
 
 <p>Get information about the type of MIDI device</p>
 

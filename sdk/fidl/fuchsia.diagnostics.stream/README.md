@@ -24,7 +24,7 @@ records that are generated while the retriever drains the buffer. Double bufferi
 recommended to prevent excessive blocking, but this protocol does not mandate a specific
 approach to handling records generated while buffers are full.</p>
 
-### OnBufferDone {#OnBufferDone}
+### OnBufferDone {#fuchsia.diagnostics.stream/Source.OnBufferDone}
 
 <p>Asks the connected retriever to finish working with <code>buffer</code>, usually because the <code>Source</code>
 does not intend to write further records.</p>
@@ -41,7 +41,7 @@ does not intend to write further records.</p>
             </td>
         </tr></table>
 
-### OnBufferInit {#OnBufferInit}
+### OnBufferInit {#fuchsia.diagnostics.stream/Source.OnBufferInit}
 
 <p>Notifies the connected retriever of a new stream buffer. Should be emitted as soon as each
 buffer is (re)initialized.</p>
@@ -59,7 +59,7 @@ buffer is (re)initialized.</p>
             </td>
         </tr></table>
 
-### RetireBuffer {#RetireBuffer}
+### RetireBuffer {#fuchsia.diagnostics.stream/Source.RetireBuffer}
 
 <p>Notifies the <code>Source</code> that the retriever is done reading from the buffer. If the <code>Source</code>
 wishes it should zero the buffer's contents and recycle it for future records. Buffers must

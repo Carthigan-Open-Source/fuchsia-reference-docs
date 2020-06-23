@@ -11,7 +11,7 @@
 <p>Stub interface; eventually to be replaced by something based on the 802.11
 SME / MSGCF.</p>
 
-### ClearSavedNetworks {#ClearSavedNetworks}
+### ClearSavedNetworks {#fuchsia.wlan.service/Wlan.ClearSavedNetworks}
 
 
 #### Request
@@ -25,7 +25,7 @@ SME / MSGCF.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### Connect {#Connect}
+### Connect {#fuchsia.wlan.service/Wlan.Connect}
 
 
 #### Request
@@ -49,7 +49,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### Disconnect {#Disconnect}
+### Disconnect {#fuchsia.wlan.service/Wlan.Disconnect}
 
 
 #### Request
@@ -68,7 +68,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### Scan {#Scan}
+### Scan {#fuchsia.wlan.service/Wlan.Scan}
 
 
 #### Request
@@ -92,7 +92,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### StartBss {#StartBss}
+### StartBss {#fuchsia.wlan.service/Wlan.StartBss}
 
 
 #### Request
@@ -116,7 +116,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### Stats {#Stats}
+### Stats {#fuchsia.wlan.service/Wlan.Stats}
 
 
 #### Request
@@ -135,7 +135,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### Status {#Status}
+### Status {#fuchsia.wlan.service/Wlan.Status}
 
 
 #### Request
@@ -154,7 +154,7 @@ SME / MSGCF.</p>
             </td>
         </tr></table>
 
-### StopBss {#StopBss}
+### StopBss {#fuchsia.wlan.service/Wlan.StopBss}
 
 
 #### Request

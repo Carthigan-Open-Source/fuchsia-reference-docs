@@ -11,7 +11,7 @@
 <p>This protocol currently is a temporary measure to allow for services to get the physical address
 of a previously pinned VMO until trusted services can be handed BTI handles.</p>
 
-### GetSecureMemoryPhysicalAddress {#GetSecureMemoryPhysicalAddress}
+### GetSecureMemoryPhysicalAddress {#fuchsia.hardware.securemem/Device.GetSecureMemoryPhysicalAddress}
 
 <p>Gets the physical address of a previously pinned VMO.</p>
 <p>Note:</p>

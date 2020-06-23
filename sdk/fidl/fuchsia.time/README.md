@@ -13,7 +13,7 @@ keeping it up-to-date with external time sources.</p>
 <p>The client does not own the UTC clock, but is given
 a lease in order to keep the time synchronized.</p>
 
-### GetWritableUtcClock {#GetWritableUtcClock}
+### GetWritableUtcClock {#fuchsia.time/Maintenance.GetWritableUtcClock}
 
 <p>Retrieve a UTC clock handle with write rights.</p>
 
@@ -38,7 +38,7 @@ a lease in order to keep the time synchronized.</p>
 
 <p>Metadata about a device's approximation of UTC time, commonly referred to as &quot;system time.&quot;</p>
 
-### WatchState {#WatchState}
+### WatchState {#fuchsia.time/Utc.WatchState}
 
 <p>Notifies clients of updates to the UTC timeline. The first call on a channel returns
 immediately, and subsequent calls on the same channel will return when the state

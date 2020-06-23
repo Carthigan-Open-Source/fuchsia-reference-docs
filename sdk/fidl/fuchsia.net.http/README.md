@@ -13,7 +13,7 @@
 all the outstanding requests and will cancel them all if the client closes
 the loader interface.</p>
 
-### Fetch {#Fetch}
+### Fetch {#fuchsia.net.http/Loader.Fetch}
 
 <p>Initiate the given HTTP request, follow redirects, and return the final
 response.</p>
@@ -43,7 +43,7 @@ request, either close the loader interface or close the peer to the
             </td>
         </tr></table>
 
-### Start {#Start}
+### Start {#fuchsia.net.http/Loader.Start}
 
 <p>Initiate the given HTTP request and return all intermediate responses to
 the given client.</p>
@@ -74,7 +74,7 @@ to the <code>LoaderClient</code>.</p>
 <p>A client interface used with <code>Loader.Start</code>.</p>
 <p>Closing the underlying channel will cancel the associated HTTP transaction.</p>
 
-### OnResponse {#OnResponse}
+### OnResponse {#fuchsia.net.http/LoaderClient.OnResponse}
 
 <p>Called by the loader when the loader receives an HTTP response.</p>
 <p>If the server has requested a redirect, then <code>redirect</code> in <code>response</code>

@@ -9,7 +9,7 @@
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#138)*
 
 
-### AddEthernetDevice {#AddEthernetDevice}
+### AddEthernetDevice {#fuchsia.netstack/Netstack.AddEthernetDevice}
 
 
 #### Request
@@ -43,7 +43,7 @@
             </td>
         </tr></table>
 
-### BridgeInterfaces {#BridgeInterfaces}
+### BridgeInterfaces {#fuchsia.netstack/Netstack.BridgeInterfaces}
 
 <p>Creates a bridge and returns the newly created nicid or an
 error if the creation fails.</p>
@@ -74,7 +74,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetDhcpClient {#GetDhcpClient}
+### GetDhcpClient {#fuchsia.netstack/Netstack.GetDhcpClient}
 
 
 #### Request
@@ -103,7 +103,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetInterfaces {#GetInterfaces}
+### GetInterfaces {#fuchsia.netstack/Netstack.GetInterfaces}
 
 <p>Returns the list of registered network interfaces.</p>
 
@@ -123,7 +123,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetInterfaces2 {#GetInterfaces2}
+### GetInterfaces2 {#fuchsia.netstack/Netstack.GetInterfaces2}
 
 
 #### Request
@@ -142,7 +142,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetRouteTable {#GetRouteTable}
+### GetRouteTable {#fuchsia.netstack/Netstack.GetRouteTable}
 
 <p>Returns current route table.</p>
 
@@ -162,7 +162,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### GetRouteTable2 {#GetRouteTable2}
+### GetRouteTable2 {#fuchsia.netstack/Netstack.GetRouteTable2}
 
 
 #### Request
@@ -181,7 +181,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### OnInterfacesChanged {#OnInterfacesChanged}
+### OnInterfacesChanged {#fuchsia.netstack/Netstack.OnInterfacesChanged}
 
 
 
@@ -196,7 +196,7 @@ error if the creation fails.</p>
             </td>
         </tr></table>
 
-### RemoveInterfaceAddress {#RemoveInterfaceAddress}
+### RemoveInterfaceAddress {#fuchsia.netstack/Netstack.RemoveInterfaceAddress}
 
 <p>Removes the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
@@ -232,7 +232,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### SetInterfaceAddress {#SetInterfaceAddress}
+### SetInterfaceAddress {#fuchsia.netstack/Netstack.SetInterfaceAddress}
 
 <p>Sets the address for the interface with the given nicid.
 Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
@@ -268,7 +268,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### SetInterfaceMetric {#SetInterfaceMetric}
+### SetInterfaceMetric {#fuchsia.netstack/Netstack.SetInterfaceMetric}
 
 <p>Sets the route metric for the interface with the given nicid.</p>
 
@@ -298,7 +298,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
             </td>
         </tr></table>
 
-### SetInterfaceStatus {#SetInterfaceStatus}
+### SetInterfaceStatus {#fuchsia.netstack/Netstack.SetInterfaceStatus}
 
 <p>Sets the status (up or down) for the interface with the given nicid.</p>
 
@@ -319,7 +319,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
 
 
 
-### StartRouteTableTransaction {#StartRouteTableTransaction}
+### StartRouteTableTransaction {#fuchsia.netstack/Netstack.StartRouteTableTransaction}
 
 <p>Begin a route transaction for atomically getting and setting the route
 table.  Returns true if a transaction can be started.</p>
@@ -349,7 +349,7 @@ table.  Returns true if a transaction can be started.</p>
 *Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#180)*
 
 
-### AddRoute {#AddRoute}
+### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}
 
 
 #### Request
@@ -373,7 +373,7 @@ table.  Returns true if a transaction can be started.</p>
             </td>
         </tr></table>
 
-### DelRoute {#DelRoute}
+### DelRoute {#fuchsia.netstack/RouteTableTransaction.DelRoute}
 
 
 #### Request

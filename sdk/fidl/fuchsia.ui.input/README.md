@@ -10,7 +10,7 @@
 
 <p>The service provided by an IME</p>
 
-### DispatchKey {#DispatchKey}
+### DispatchKey {#fuchsia.ui.input/ImeService.DispatchKey}
 
 
 #### Request
@@ -34,7 +34,7 @@
             </td>
         </tr></table>
 
-### DispatchKey3 {#DispatchKey3}
+### DispatchKey3 {#fuchsia.ui.input/ImeService.DispatchKey3}
 
 
 #### Request
@@ -58,7 +58,7 @@
             </td>
         </tr></table>
 
-### GetInputMethodEditor {#GetInputMethodEditor}
+### GetInputMethodEditor {#fuchsia.ui.input/ImeService.GetInputMethodEditor}
 
 
 #### Request
@@ -93,7 +93,7 @@
 
 
 
-### HideKeyboard {#HideKeyboard}
+### HideKeyboard {#fuchsia.ui.input/ImeService.HideKeyboard}
 
 
 #### Request
@@ -103,7 +103,7 @@
 
 
 
-### InjectInput {#InjectInput}
+### InjectInput {#fuchsia.ui.input/ImeService.InjectInput}
 
 
 #### Request
@@ -118,7 +118,7 @@
 
 
 
-### ShowKeyboard {#ShowKeyboard}
+### ShowKeyboard {#fuchsia.ui.input/ImeService.ShowKeyboard}
 
 
 #### Request
@@ -128,7 +128,7 @@
 
 
 
-### ViewFocusChanged {#ViewFocusChanged}
+### ViewFocusChanged {#fuchsia.ui.input/ImeService.ViewFocusChanged}
 
 
 #### Request
@@ -153,7 +153,7 @@
 <p>Onscreen keyboard containers connect to this to know when a keyboard
 should be shown or hidden.</p>
 
-### OnKeyboardVisibilityChanged {#OnKeyboardVisibilityChanged}
+### OnKeyboardVisibilityChanged {#fuchsia.ui.input/ImeVisibilityService.OnKeyboardVisibilityChanged}
 
 
 
@@ -172,7 +172,7 @@ should be shown or hidden.</p>
 *Defined in [fuchsia.ui.input/input_device_registry.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input/input_device_registry.fidl#17)*
 
 
-### DispatchReport {#DispatchReport}
+### DispatchReport {#fuchsia.ui.input/InputDevice.DispatchReport}
 
 <p>Dispatch an <code>InputReport</code> from the device <code>token</code></p>
 
@@ -195,7 +195,7 @@ should be shown or hidden.</p>
 <p>Input devices can describe their capabilities using <code>DeviceDescriptor</code>
 and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
-### RegisterDevice {#RegisterDevice}
+### RegisterDevice {#fuchsia.ui.input/InputDeviceRegistry.RegisterDevice}
 
 <p>Register a device with the capabilities described by <code>DeviceDescriptor</code></p>
 
@@ -221,7 +221,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 <p>A interface for interacting with a text input control.</p>
 
-### Hide {#Hide}
+### Hide {#fuchsia.ui.input/InputMethodEditor.Hide}
 
 
 #### Request
@@ -231,7 +231,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 
-### InjectInput {#InjectInput}
+### InjectInput {#fuchsia.ui.input/InputMethodEditor.InjectInput}
 
 
 #### Request
@@ -246,7 +246,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 
-### SetKeyboardType {#SetKeyboardType}
+### SetKeyboardType {#fuchsia.ui.input/InputMethodEditor.SetKeyboardType}
 
 
 #### Request
@@ -261,7 +261,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 
-### SetState {#SetState}
+### SetState {#fuchsia.ui.input/InputMethodEditor.SetState}
 
 
 #### Request
@@ -276,7 +276,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 
-### Show {#Show}
+### Show {#fuchsia.ui.input/InputMethodEditor.Show}
 
 
 #### Request
@@ -291,7 +291,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 <p>An interface to receive information from <code>TextInputService</code>.</p>
 
-### DidUpdateState {#DidUpdateState}
+### DidUpdateState {#fuchsia.ui.input/InputMethodEditorClient.DidUpdateState}
 
 
 #### Request
@@ -311,7 +311,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 
 
-### OnAction {#OnAction}
+### OnAction {#fuchsia.ui.input/InputMethodEditorClient.OnAction}
 
 
 #### Request
@@ -331,7 +331,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 
 <p>A method of obtaining global pointer events, regardless of view focus.</p>
 
-### OnPointerEvent {#OnPointerEvent}
+### OnPointerEvent {#fuchsia.ui.input/PointerCaptureListener.OnPointerEvent}
 
 
 #### Request
@@ -356,7 +356,7 @@ and register themselves with the <code>InputDeviceRegistry</code>.</p>
 <p>Injects a listener protocol, along with a ViewRef that defines the coordinate space of the
 captured pointer events.</p>
 
-### RegisterListener {#RegisterListener}
+### RegisterListener {#fuchsia.ui.input/PointerCaptureListenerRegistry.RegisterListener}
 
 <p>This protocol will be subsumed by gesture disambiguation.</p>
 

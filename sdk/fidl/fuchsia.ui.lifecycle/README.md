@@ -10,7 +10,7 @@
 
 <p>An interface implemented by system UI components that wish to terminate gracefully.</p>
 
-### Terminate {#Terminate}
+### Terminate {#fuchsia.ui.lifecycle/LifecycleController.Terminate}
 
 <p>The controller of this component has requested that this component terminate gracefully.
 If the component does not terminate itself in a timely manner, the client may forcibly

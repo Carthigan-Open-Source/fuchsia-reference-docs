@@ -10,7 +10,7 @@
 
 <p>Allows clients to play fire-and-forget sounds.</p>
 
-### AddSoundBuffer {#AddSoundBuffer}
+### AddSoundBuffer {#fuchsia.media.sounds/Player.AddSoundBuffer}
 
 <p>Adds a sound, in the form of a buffer containing raw PCM samples, to the collection
 maintained for the client. The service will retain a handle to the buffer's VMO until the
@@ -40,7 +40,7 @@ connection.</p>
 
 
 
-### AddSoundFromFile {#AddSoundFromFile}
+### AddSoundFromFile {#fuchsia.media.sounds/Player.AddSoundFromFile}
 
 <p>Adds a sound to the collection maintained for the client, reading the sound from a file.
 If <code>id</code> identifies an existing sound in the collection, the service will close the
@@ -74,7 +74,7 @@ operation.</p>
             </td>
         </tr></table>
 
-### PlaySound {#PlaySound}
+### PlaySound {#fuchsia.media.sounds/Player.PlaySound}
 
 <p>Plays the existing sound identified by <code>id</code> using a renderer with usage <code>usage</code>. The
 sound is played as soon as possible. The reply is sent when the sound is finished playing.
@@ -109,7 +109,7 @@ be stopped using <code>StopPlayingSound</code>, in which case, this method retur
             </td>
         </tr></table>
 
-### RemoveSound {#RemoveSound}
+### RemoveSound {#fuchsia.media.sounds/Player.RemoveSound}
 
 <p>Removes a sound from the collection maintained for the client. A sound can be removed even
 if a <code>PlaySound</code> method is pending for that sound.</p>
@@ -131,7 +131,7 @@ the VMO required to store the uncompressed sound.</p>
 
 
 
-### StopPlayingSound {#StopPlayingSound}
+### StopPlayingSound {#fuchsia.media.sounds/Player.StopPlayingSound}
 
 <p>Stops playback of the sound identified by <code>id</code> invoked by the the most recent call to
 <code>PlaySound</code> for that sound. If <code>id</code> doesn't identify an existing sound in the collection

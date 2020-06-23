@@ -10,7 +10,7 @@
 *Defined in [fuchsia.scpi/scpi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.scpi/scpi.fidl#55)*
 
 
-### GetDvfsInfo {#GetDvfsInfo}
+### GetDvfsInfo {#fuchsia.scpi/SystemController.GetDvfsInfo}
 
 
 #### Request
@@ -39,7 +39,7 @@
             </td>
         </tr></table>
 
-### GetSystemStatus {#GetSystemStatus}
+### GetSystemStatus {#fuchsia.scpi/SystemController.GetSystemStatus}
 
 
 #### Request

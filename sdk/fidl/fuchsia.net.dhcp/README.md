@@ -10,7 +10,7 @@
 
 <p>Client provides control operations on a DHCP client.</p>
 
-### Start {#Start}
+### Start {#fuchsia.net.dhcp/Client.Start}
 
 <p>Start runs the DHCP client represented by this protocol.</p>
 <h1>Errors</h1>
@@ -35,7 +35,7 @@ value in case new errors are returned in the future.</p>
             </td>
         </tr></table>
 
-### Stop {#Stop}
+### Stop {#fuchsia.net.dhcp/Client.Stop}
 
 <p>Stops the DHCP client (if it is running).</p>
 <h1>Errors</h1>
@@ -65,7 +65,7 @@ value in case new errors are returned in the future.</p>
 
 <p>Provides methods for DHCP Server configuration.</p>
 
-### ClearLeases {#ClearLeases}
+### ClearLeases {#fuchsia.net.dhcp/Server.ClearLeases}
 
 <p>Clears all leases maintained by the Server. On success, ClearLeases will
 take effect immediately. Server administrators should take care when
@@ -91,7 +91,7 @@ which a Server can notify a client that its lease has been cleared.</p>
             </td>
         </tr></table>
 
-### GetOption {#GetOption}
+### GetOption {#fuchsia.net.dhcp/Server.GetOption}
 
 <p>Returns the requested Option if it is supported.</p>
 <ul>
@@ -125,7 +125,7 @@ which a Server can notify a client that its lease has been cleared.</p>
             </td>
         </tr></table>
 
-### GetParameter {#GetParameter}
+### GetParameter {#fuchsia.net.dhcp/Server.GetParameter}
 
 <p>Returns the requested Parameter if it is supported.</p>
 <ul>
@@ -159,7 +159,7 @@ which a Server can notify a client that its lease has been cleared.</p>
             </td>
         </tr></table>
 
-### IsServing {#IsServing}
+### IsServing {#fuchsia.net.dhcp/Server.IsServing}
 
 <p>Returns whether or not the server is serving DHCP leases.</p>
 
@@ -179,7 +179,7 @@ which a Server can notify a client that its lease has been cleared.</p>
             </td>
         </tr></table>
 
-### ListOptions {#ListOptions}
+### ListOptions {#fuchsia.net.dhcp/Server.ListOptions}
 
 <p>Lists all DHCP options for which the Server has a value. Any option
 which does not have a value will be omitted from the returned list.
@@ -210,7 +210,7 @@ octet code and 256 is the maximum number of such codes.</li>
             </td>
         </tr></table>
 
-### ListParameters {#ListParameters}
+### ListParameters {#fuchsia.net.dhcp/Server.ListParameters}
 
 <p>Lists all DHCP server parameters. ListParameters provides administrators
 a means to print a server's configuration as opposed to querying the
@@ -241,7 +241,7 @@ ListOptions.</li>
             </td>
         </tr></table>
 
-### ResetOptions {#ResetOptions}
+### ResetOptions {#fuchsia.net.dhcp/Server.ResetOptions}
 
 <p>Resets all DHCP options to have no value. On success, ResetOptions will
 take effect immediately.</p>
@@ -265,7 +265,7 @@ take effect immediately.</p>
             </td>
         </tr></table>
 
-### ResetParameters {#ResetParameters}
+### ResetParameters {#fuchsia.net.dhcp/Server.ResetParameters}
 
 <p>Resets all DHCP server parameters to their default value. On success,
 the reset parameter values can be queried immediately with GetParameter
@@ -293,7 +293,7 @@ parameter values take effect.</p>
             </td>
         </tr></table>
 
-### SetOption {#SetOption}
+### SetOption {#fuchsia.net.dhcp/Server.SetOption}
 
 <p>Sets the Option to the argument. On success, a SetOption will take
 effect immediately.</p>
@@ -326,7 +326,7 @@ argument.</li>
             </td>
         </tr></table>
 
-### SetParameter {#SetParameter}
+### SetParameter {#fuchsia.net.dhcp/Server.SetParameter}
 
 <p>Sets the Parameter to the argument. On success, the new parameter value
 can be queried by GetParameter or ListParameter immediately. However,
@@ -363,7 +363,7 @@ this argument.</li>
             </td>
         </tr></table>
 
-### StartServing {#StartServing}
+### StartServing {#fuchsia.net.dhcp/Server.StartServing}
 
 <p>Starts serving DHCP leases.</p>
 <p>Starts the DHCP server with the current set of parameters.</p>
@@ -387,7 +387,7 @@ already serving, <code>StartServing</code> is a no-op.</p>
             </td>
         </tr></table>
 
-### StopServing {#StopServing}
+### StopServing {#fuchsia.net.dhcp/Server.StopServing}
 
 <p>Stops serving DHCP leases.</p>
 <p>Stopping causes all the listening ports to be closed.</p>

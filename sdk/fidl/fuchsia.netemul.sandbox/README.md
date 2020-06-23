@@ -18,7 +18,7 @@ services) is bound to the connection to the Sandbox service.
 If the channel is closed, all the environments and the
 components created within them will be terminated.</p>
 
-### CreateEnvironment {#CreateEnvironment}
+### CreateEnvironment {#fuchsia.netemul.sandbox/Sandbox.CreateEnvironment}
 
 <p>Creates a new empty environment <code>root_env</code> configured by <code>options</code>.</p>
 
@@ -39,7 +39,7 @@ components created within them will be terminated.</p>
 
 
 
-### GetNetworkContext {#GetNetworkContext}
+### GetNetworkContext {#fuchsia.netemul.sandbox/Sandbox.GetNetworkContext}
 
 <p>Gets this sandbox's NetworkContext.</p>
 
@@ -55,7 +55,7 @@ components created within them will be terminated.</p>
 
 
 
-### GetSyncManager {#GetSyncManager}
+### GetSyncManager {#fuchsia.netemul.sandbox/Sandbox.GetSyncManager}
 
 <p>Gets this sandbox's SyncManager.</p>
 

@@ -12,7 +12,7 @@
 Cast-specific factory data: public certificates and keys for
 authentication with Cast servers.</p>
 
-### GetFactoryStore {#GetFactoryStore}
+### GetFactoryStore {#fuchsia.factory/CastCredentialsFactoryStoreProvider.GetFactoryStore}
 
 
 #### Request
@@ -37,7 +37,7 @@ surfaced by a component that implements FactoryStoreProvider (or any
 protocol that depends on it) are expected to be validated for consistency
 before being exposed to clients.</p>
 
-### GetFactoryStore {#GetFactoryStore}
+### GetFactoryStore {#fuchsia.factory/FactoryStoreProvider.GetFactoryStore}
 
 
 #### Request
@@ -61,7 +61,7 @@ audio files, factory process metadata files, and more. Any raw files not
 covered by other FactoryStoreProviders or methods in fuchsia.hwinfo will
 appear here.</p>
 
-### GetFactoryStore {#GetFactoryStore}
+### GetFactoryStore {#fuchsia.factory/MiscFactoryStoreProvider.GetFactoryStore}
 
 
 #### Request
@@ -83,7 +83,7 @@ appear here.</p>
 PlayReady-specific factory data: public certificates and keys for
 authentication with PlayReady systems.</p>
 
-### GetFactoryStore {#GetFactoryStore}
+### GetFactoryStore {#fuchsia.factory/PlayReadyFactoryStoreProvider.GetFactoryStore}
 
 
 #### Request
@@ -105,7 +105,7 @@ authentication with PlayReady systems.</p>
 Weave-specific factory data: public certificates, signing keys, and
 identity files for interoperation with a Weave-based home-area-network.</p>
 
-### GetFactoryStore {#GetFactoryStore}
+### GetFactoryStore {#fuchsia.factory/WeaveFactoryStoreProvider.GetFactoryStore}
 
 
 #### Request
@@ -127,7 +127,7 @@ identity files for interoperation with a Weave-based home-area-network.</p>
 Widevine-specific factory data: public certificates and keys for
 authentication with Widevine systems.</p>
 
-### GetFactoryStore {#GetFactoryStore}
+### GetFactoryStore {#fuchsia.factory/WidevineFactoryStoreProvider.GetFactoryStore}
 
 
 #### Request

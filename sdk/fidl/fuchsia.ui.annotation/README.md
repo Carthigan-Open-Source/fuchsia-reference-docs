@@ -12,7 +12,7 @@
 <code>ViewHolder</code>, linked with an annotation <code>View</code> drawn within the View-space
 of the existing client <code>View</code>.</p>
 
-### CreateAnnotationViewHolder {#CreateAnnotationViewHolder}
+### CreateAnnotationViewHolder {#fuchsia.ui.annotation/Registry.CreateAnnotationViewHolder}
 
 <p>Creates a new annotation <code>ViewHolder</code>. The created ViewHolder holds an
 annotation <code>View</code> which renders within the existing client's View-space

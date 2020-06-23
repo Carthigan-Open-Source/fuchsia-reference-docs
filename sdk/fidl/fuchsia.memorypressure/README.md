@@ -10,7 +10,7 @@
 
 <p>Registration protocol</p>
 
-### RegisterWatcher {#RegisterWatcher}
+### RegisterWatcher {#fuchsia.memorypressure/Provider.RegisterWatcher}
 
 <p>Used to register for memory pressure level changes.
 <code>watcher</code>: memory pressure <code>Watcher</code> channel that the <code>Provider</code> will use to send
@@ -42,7 +42,7 @@ memory pressure by controlling the behavior of children jobs in its tree.</p>
 <p>Watcher protocol
 To be implemented by clients who wish to be notified on memory pressure level changes.</p>
 
-### OnLevelChanged {#OnLevelChanged}
+### OnLevelChanged {#fuchsia.memorypressure/Watcher.OnLevelChanged}
 
 <p>Sent to the registered client when the memory pressure level changes.
 <code>level</code>: indicates the current memory pressure level.</p>

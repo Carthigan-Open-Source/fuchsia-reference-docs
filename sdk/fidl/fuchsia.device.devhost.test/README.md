@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.devhost.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/devhost-test/test.fidl#9)*
 
 
-### AddChildDevice {#AddChildDevice}
+### AddChildDevice {#fuchsia.device.devhost.test/TestDevice.AddChildDevice}
 
 <p>Add child test device</p>
 

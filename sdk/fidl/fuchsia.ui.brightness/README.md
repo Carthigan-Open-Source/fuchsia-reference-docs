@@ -12,7 +12,7 @@
 The UI component that controls brightness and screen tint uses this protocol to request changes
 to the screen's color adjustment matrix.</p>
 
-### SetColorAdjustment {#SetColorAdjustment}
+### SetColorAdjustment {#fuchsia.ui.brightness/ColorAdjustmentHandler.SetColorAdjustment}
 
 <p>Called when the color adjustment  has changed.</p>
 
@@ -33,7 +33,7 @@ to the screen's color adjustment matrix.</p>
 
 <p>Control provides an interface to manage the brightness component.</p>
 
-### SetAutoBrightness {#SetAutoBrightness}
+### SetAutoBrightness {#fuchsia.ui.brightness/Control.SetAutoBrightness}
 
 <p>Turns the auto-brightness mode on.
 SetManualBrightness will turn it off.</p>
@@ -45,7 +45,7 @@ SetManualBrightness will turn it off.</p>
 
 
 
-### SetAutoBrightnessAdjustment {#SetAutoBrightnessAdjustment}
+### SetAutoBrightnessAdjustment {#fuchsia.ui.brightness/Control.SetAutoBrightnessAdjustment}
 
 <p>Sets the brightness adjustment.
 This will change the brightness curve by the factor of the adjustment.
@@ -63,7 +63,7 @@ The adjustment is in the range of -1.0 to 1.0.</p>
 
 
 
-### SetBrightnessTable {#SetBrightnessTable}
+### SetBrightnessTable {#fuchsia.ui.brightness/Control.SetBrightnessTable}
 
 <p>Sets the brightness curve as a set of points.
 This will override the built-in brightness curve.
@@ -82,7 +82,7 @@ The connection will be closed if table errors are detected.</p>
 
 
 
-### SetManualBrightness {#SetManualBrightness}
+### SetManualBrightness {#fuchsia.ui.brightness/Control.SetManualBrightness}
 
 <p>Turns auto-brightness mode off.
 Used by e.g. Settings to set manual brightness using a slider
@@ -101,7 +101,7 @@ will be clamped if out of range.</p>
 
 
 
-### SetManualBrightnessSmooth {#SetManualBrightnessSmooth}
+### SetManualBrightnessSmooth {#fuchsia.ui.brightness/Control.SetManualBrightnessSmooth}
 
 <p>Set manual brightness specifying the duration over which the
 target brightness will be set.</p>
@@ -123,7 +123,7 @@ target brightness will be set.</p>
 
 
 
-### WatchAutoBrightness {#WatchAutoBrightness}
+### WatchAutoBrightness {#fuchsia.ui.brightness/Control.WatchAutoBrightness}
 
 <p>Requests the current auto-brightness mode.
 This call implements the Hanging Get protocol.</p>
@@ -144,7 +144,7 @@ This call implements the Hanging Get protocol.</p>
             </td>
         </tr></table>
 
-### WatchAutoBrightnessAdjustment {#WatchAutoBrightnessAdjustment}
+### WatchAutoBrightnessAdjustment {#fuchsia.ui.brightness/Control.WatchAutoBrightnessAdjustment}
 
 <p>Gets the current auto brightness adjustment.
 This call implements the Hanging Get protocol.</p>
@@ -165,7 +165,7 @@ This call implements the Hanging Get protocol.</p>
             </td>
         </tr></table>
 
-### WatchCurrentBrightness {#WatchCurrentBrightness}
+### WatchCurrentBrightness {#fuchsia.ui.brightness/Control.WatchCurrentBrightness}
 
 <p>Gets the current brightness in the range 0.0 to 1.0.
 This result is valid for both manual and auto-brightness modes

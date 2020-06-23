@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.usb.device/usb-device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.device/usb-device.fidl#19)*
 
 
-### GetConfiguration {#GetConfiguration}
+### GetConfiguration {#fuchsia.hardware.usb.device/Device.GetConfiguration}
 
 <p>Returns the device's current configuration.</p>
 
@@ -29,7 +29,7 @@
             </td>
         </tr></table>
 
-### GetConfigurationDescriptor {#GetConfigurationDescriptor}
+### GetConfigurationDescriptor {#fuchsia.hardware.usb.device/Device.GetConfigurationDescriptor}
 
 <p>Returns the device's USB configuration descriptor for the given configuration.</p>
 
@@ -59,7 +59,7 @@
             </td>
         </tr></table>
 
-### GetConfigurationDescriptorSize {#GetConfigurationDescriptorSize}
+### GetConfigurationDescriptorSize {#fuchsia.hardware.usb.device/Device.GetConfigurationDescriptorSize}
 
 <p>Returns the total size of the USB configuration descriptor for the given configuration.</p>
 
@@ -89,7 +89,7 @@
             </td>
         </tr></table>
 
-### GetDeviceDescriptor {#GetDeviceDescriptor}
+### GetDeviceDescriptor {#fuchsia.hardware.usb.device/Device.GetDeviceDescriptor}
 
 <p>Returns the device's USB device descriptor.</p>
 
@@ -109,7 +109,7 @@
             </td>
         </tr></table>
 
-### GetDeviceId {#GetDeviceId}
+### GetDeviceId {#fuchsia.hardware.usb.device/Device.GetDeviceId}
 
 <p>Returns an implementation specific device ID for a USB device.
 For informational purposes only.</p>
@@ -130,7 +130,7 @@ For informational purposes only.</p>
             </td>
         </tr></table>
 
-### GetDeviceSpeed {#GetDeviceSpeed}
+### GetDeviceSpeed {#fuchsia.hardware.usb.device/Device.GetDeviceSpeed}
 
 <p>Returns the speed of the USB device as a usb_speed_t value.</p>
 
@@ -150,7 +150,7 @@ For informational purposes only.</p>
             </td>
         </tr></table>
 
-### GetHubDeviceId {#GetHubDeviceId}
+### GetHubDeviceId {#fuchsia.hardware.usb.device/Device.GetHubDeviceId}
 
 <p>Returns the implementation specific device ID for the hub that a USB device is connected to.
 For informational purposes only.</p>
@@ -171,7 +171,7 @@ For informational purposes only.</p>
             </td>
         </tr></table>
 
-### GetStringDescriptor {#GetStringDescriptor}
+### GetStringDescriptor {#fuchsia.hardware.usb.device/Device.GetStringDescriptor}
 
 <p>Fetches a string descriptor from the USB device.</p>
 <p>desc_id          :   The ID of the string descriptor to fetch, or 0 to fetch
@@ -224,7 +224,7 @@ language ID table.</p>
             </td>
         </tr></table>
 
-### SetConfiguration {#SetConfiguration}
+### SetConfiguration {#fuchsia.hardware.usb.device/Device.SetConfiguration}
 
 <p>Sets the device's current configuration.</p>
 
@@ -249,7 +249,7 @@ language ID table.</p>
             </td>
         </tr></table>
 
-### SetInterface {#SetInterface}
+### SetInterface {#fuchsia.hardware.usb.device/Device.SetInterface}
 
 <p>Selects an alternate setting for an interface on a USB device.</p>
 

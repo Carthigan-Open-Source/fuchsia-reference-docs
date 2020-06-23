@@ -9,7 +9,7 @@
 *Defined in [fidl.examples.echo/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/examples/fidl/services/echo.test.fidl#13)*
 
 
-### EchoString {#EchoString}
+### EchoString {#fidl.examples.echo/Echo.EchoString}
 
 
 #### Request

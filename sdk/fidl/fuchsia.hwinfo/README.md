@@ -10,7 +10,7 @@
 
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hwinfo/Board.GetInfo}
 
 
 #### Request
@@ -34,7 +34,7 @@
 
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hwinfo/Device.GetInfo}
 
 
 #### Request
@@ -58,7 +58,7 @@
 
 <p>Product provides an interface to retrieve product-specific properties.</p>
 
-### GetInfo {#GetInfo}
+### GetInfo {#fuchsia.hwinfo/Product.GetInfo}
 
 
 #### Request

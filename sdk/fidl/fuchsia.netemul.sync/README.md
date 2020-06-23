@@ -12,7 +12,7 @@
 a bus is a broadcast pub/sub network that distributes Events.
 Events are not stored, only forwarded to attached clients.</p>
 
-### EnsurePublish {#EnsurePublish}
+### EnsurePublish {#fuchsia.netemul.sync/Bus.EnsurePublish}
 
 <p>Publishes data on bus and only returns when data has been dispatched.
 Use this if you need guarantees that the data was broadcast before continuing.
@@ -35,7 +35,7 @@ but it cannot guarantee that all clients will have observed the event before it 
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetClients {#GetClients}
+### GetClients {#fuchsia.netemul.sync/Bus.GetClients}
 
 <p>Get list of named clients.</p>
 
@@ -55,7 +55,7 @@ but it cannot guarantee that all clients will have observed the event before it 
             </td>
         </tr></table>
 
-### OnBusData {#OnBusData}
+### OnBusData {#fuchsia.netemul.sync/Bus.OnBusData}
 
 <p>Notifies client of new event.</p>
 
@@ -71,7 +71,7 @@ but it cannot guarantee that all clients will have observed the event before it 
             </td>
         </tr></table>
 
-### OnClientAttached {#OnClientAttached}
+### OnClientAttached {#fuchsia.netemul.sync/Bus.OnClientAttached}
 
 <p>Notifies a client is now attached.
 Upon subscribing to a bus, a client will always receive an <code>OnClientAttached</code> event for each
@@ -89,7 +89,7 @@ client present on the bus at the moment it joined.</p>
             </td>
         </tr></table>
 
-### OnClientDetached {#OnClientDetached}
+### OnClientDetached {#fuchsia.netemul.sync/Bus.OnClientDetached}
 
 <p>Notifies a client was detached.</p>
 
@@ -105,7 +105,7 @@ client present on the bus at the moment it joined.</p>
             </td>
         </tr></table>
 
-### Publish {#Publish}
+### Publish {#fuchsia.netemul.sync/Bus.Publish}
 
 <p>Publishes event on the bus.</p>
 
@@ -121,7 +121,7 @@ client present on the bus at the moment it joined.</p>
 
 
 
-### WaitForClients {#WaitForClients}
+### WaitForClients {#fuchsia.netemul.sync/Bus.WaitForClients}
 
 <p>Waits for up to <code>timeout</code> (nsec) for all the clients in <code>clients</code>.
 Returns true if all clients are present on the bus before timeout expired.
@@ -160,7 +160,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
             </td>
         </tr></table>
 
-### WaitForEvent {#WaitForEvent}
+### WaitForEvent {#fuchsia.netemul.sync/Bus.WaitForEvent}
 
 <p>Waits for up to <code>timeout</code> (nsec) for an event that matches <code>data</code>.
 Event equality is performed by comparing <em>all</em> set fields in <code>data</code>.
@@ -200,7 +200,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 primitives.
 The client's 'ticket' to remain on the bus is the channel obtained through the 'BusSubscribe' call.</p>
 
-### BusSubscribe {#BusSubscribe}
+### BusSubscribe {#fuchsia.netemul.sync/SyncManager.BusSubscribe}
 
 <p>Subscribes to bus 'busName' with a given client name.
 Duplicate client names are disallowed and will cause the request to return unfulfilled.</p>
@@ -227,7 +227,7 @@ Duplicate client names are disallowed and will cause the request to return unful
 
 
 
-### WaitForBarrierThreshold {#WaitForBarrierThreshold}
+### WaitForBarrierThreshold {#fuchsia.netemul.sync/SyncManager.WaitForBarrierThreshold}
 
 <p>Waits on a named counter barrier with name <code>barrierName</code>.
 Functon will return true if the number of waits pending on the barrier matches or exceeds

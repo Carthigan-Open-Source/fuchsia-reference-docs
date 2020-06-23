@@ -9,7 +9,7 @@
 *Defined in [fuchsia.media.audio/effects_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.audio/effects_controller.fidl#15)*
 
 
-### UpdateEffect {#UpdateEffect}
+### UpdateEffect {#fuchsia.media.audio/EffectsController.UpdateEffect}
 
 <p>Sends the <code>config</code> message to an audio effect named <code>effect_name</code>. If the
 server closes the <code>EffectsController</code> connection for any reason, that
@@ -60,7 +60,7 @@ a tear-off of other interfaces. For example, <code>fuchsia.media.audio.Renderer<
 has a <code>BindGainControl</code> method that binds to a gain control that controls
 gain for the renderer.</p>
 
-### OnGainMuteChanged {#OnGainMuteChanged}
+### OnGainMuteChanged {#fuchsia.media.audio/GainControl.OnGainMuteChanged}
 
 <p>Notifies the client of changes in the current gain/mute values.</p>
 
@@ -81,7 +81,7 @@ gain for the renderer.</p>
             </td>
         </tr></table>
 
-### SetGain {#SetGain}
+### SetGain {#fuchsia.media.audio/GainControl.SetGain}
 
 <p>Sets the gain in decibels.</p>
 
@@ -97,7 +97,7 @@ gain for the renderer.</p>
 
 
 
-### SetGainWithRamp {#SetGainWithRamp}
+### SetGainWithRamp {#fuchsia.media.audio/GainControl.SetGainWithRamp}
 
 <p>Smoothly changes gain from its current value to specified value, over the
 specified duration (in milliseconds). If 'duration_ns' is 0, gain changes
@@ -153,7 +153,7 @@ Time 9: Ramp 3 completes; current scale value is now 0.0 (<code>MUTED_GAIN_DB</c
 
 
 
-### SetMute {#SetMute}
+### SetMute {#fuchsia.media.audio/GainControl.SetMute}
 
 <p>Sets the mute value. Ramping and mute are fully independent, although
 they both affect the scaling that is applied.</p>
@@ -175,7 +175,7 @@ they both affect the scaling that is applied.</p>
 
 <p>A protocol for controlling volume.</p>
 
-### OnVolumeMuteChanged {#OnVolumeMuteChanged}
+### OnVolumeMuteChanged {#fuchsia.media.audio/VolumeControl.OnVolumeMuteChanged}
 
 <p>Emitted when the volume or mute state of the audio element changes.</p>
 
@@ -196,7 +196,7 @@ they both affect the scaling that is applied.</p>
             </td>
         </tr></table>
 
-### SetMute {#SetMute}
+### SetMute {#fuchsia.media.audio/VolumeControl.SetMute}
 
 <p>Sets whether the controlled element is muted. Mute is not the same
 as setting volume to 0.0; volume will persist for the duration of
@@ -215,7 +215,7 @@ following unmute.</p>
 
 
 
-### SetVolume {#SetVolume}
+### SetVolume {#fuchsia.media.audio/VolumeControl.SetVolume}
 
 <p>Sets the volume of the audio element to the given value in
 [0.0, 1.0]. If the value is provided is outside of [0.0, 1.0],

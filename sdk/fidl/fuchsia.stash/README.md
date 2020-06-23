@@ -11,7 +11,7 @@
 <p>The iterator returned when a series of keys are being read. Returns an
 empty vector when there are no more remaining KeyValues.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.stash/GetIterator.GetNext}
 
 
 #### Request
@@ -36,7 +36,7 @@ empty vector when there are no more remaining KeyValues.</p>
 <p>The iterator returned when a series of keys are being listed. Returns an
 empty vector when there are no more remaining ListItems.</p>
 
-### GetNext {#GetNext}
+### GetNext {#fuchsia.stash/ListIterator.GetNext}
 
 
 #### Request
@@ -61,7 +61,7 @@ empty vector when there are no more remaining ListItems.</p>
 <p>Interface used to interact with a given client's key/value store. The bytes
 type is disabled in this store.</p>
 
-### CreateAccessor {#CreateAccessor}
+### CreateAccessor {#fuchsia.stash/SecureStore.CreateAccessor}
 
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
@@ -83,7 +83,7 @@ interface can be used to inspect and modify the state of the store.</p>
 
 
 
-### Identify {#Identify}
+### Identify {#fuchsia.stash/SecureStore.Identify}
 
 <p>Identify should be called at the beginning of a connection to identify
 which client service's store is to be accessed. In the future this will
@@ -107,7 +107,7 @@ be able to access its own store.</p>
 
 <p>Interface used to interact with a given client's key/value store</p>
 
-### CreateAccessor {#CreateAccessor}
+### CreateAccessor {#fuchsia.stash/Store.CreateAccessor}
 
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
@@ -129,7 +129,7 @@ interface can be used to inspect and modify the state of the store.</p>
 
 
 
-### Identify {#Identify}
+### Identify {#fuchsia.stash/Store.Identify}
 
 <p>Identify should be called at the beginning of a connection to identify
 which client service's store is to be accessed. In the future this will
@@ -154,7 +154,7 @@ be able to access its own store.</p>
 <p>A copy of |Store| in all but name. Behaves identically to |Store|.
 See: fxb/48802</p>
 
-### CreateAccessor {#CreateAccessor}
+### CreateAccessor {#fuchsia.stash/Store2.CreateAccessor}
 
 <p>Creates a accessor for interacting with the store. The resulting
 interface can be used to inspect and modify the state of the store.</p>
@@ -176,7 +176,7 @@ interface can be used to inspect and modify the state of the store.</p>
 
 
 
-### Identify {#Identify}
+### Identify {#fuchsia.stash/Store2.Identify}
 
 <p>Identify should be called at the beginning of a connection to identify
 which client service's store is to be accessed. In the future this will
@@ -200,7 +200,7 @@ be able to access its own store.</p>
 
 <p>The interface returned when a new accessor is created.</p>
 
-### Commit {#Commit}
+### Commit {#fuchsia.stash/StoreAccessor.Commit}
 
 <p>Atomically causes all of the state modifications that happened in this
 accessor to take place.</p>
@@ -212,7 +212,7 @@ accessor to take place.</p>
 
 
 
-### DeletePrefix {#DeletePrefix}
+### DeletePrefix {#fuchsia.stash/StoreAccessor.DeletePrefix}
 
 <p>Deletes the all keys under a given prefix.</p>
 
@@ -228,7 +228,7 @@ accessor to take place.</p>
 
 
 
-### DeleteValue {#DeleteValue}
+### DeleteValue {#fuchsia.stash/StoreAccessor.DeleteValue}
 
 <p>Deletes a single value in the store. Does nothing if the value doesn't
 exist. Commit() must be called for this change to take effect.</p>
@@ -245,7 +245,7 @@ exist. Commit() must be called for this change to take effect.</p>
 
 
 
-### Flush {#Flush}
+### Flush {#fuchsia.stash/StoreAccessor.Flush}
 
 <p>Atomically causes all of the state modifications that happened
 in this accessor to take place, returning only when those
@@ -269,7 +269,7 @@ Returns a FlushError if this operations could not be committed.</p>
             </td>
         </tr></table>
 
-### GetPrefix {#GetPrefix}
+### GetPrefix {#fuchsia.stash/StoreAccessor.GetPrefix}
 
 <p>Reads the values of all keys under a given prefix.</p>
 
@@ -290,7 +290,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 
 
-### GetValue {#GetValue}
+### GetValue {#fuchsia.stash/StoreAccessor.GetValue}
 
 <p>Gets a single value from the store.</p>
 
@@ -315,7 +315,7 @@ Returns a FlushError if this operations could not be committed.</p>
             </td>
         </tr></table>
 
-### ListPrefix {#ListPrefix}
+### ListPrefix {#fuchsia.stash/StoreAccessor.ListPrefix}
 
 <p>Lists all keys under a given prefix.</p>
 
@@ -336,7 +336,7 @@ Returns a FlushError if this operations could not be committed.</p>
 
 
 
-### SetValue {#SetValue}
+### SetValue {#fuchsia.stash/StoreAccessor.SetValue}
 
 <p>Sets a single value in the store. Overwrites existing values. Commit()
 must be called for this change to take effect.</p>

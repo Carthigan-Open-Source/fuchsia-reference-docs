@@ -11,7 +11,7 @@
 <p>Protocol meant for clients interested in handling exceptions for a
 particular service.</p>
 
-### OnException {#OnException}
+### OnException {#fuchsia.exception/Handler.OnException}
 
 <p>This exception mirrors closely the information provided by exception
 channels. The design is to have clients of this API behave as closely as
@@ -55,7 +55,7 @@ limbo, meaning that the system is now ready to capture crashing processes.
 As the debugger got a notification that the limbo is now active, it can
 correctly handle newly excepted processes and do its normal workflow.</p>
 
-### AppendFilters {#AppendFilters}
+### AppendFilters {#fuchsia.exception/ProcessLimbo.AppendFilters}
 
 <p>Adds filters to the limbo. Filters determine what processes the limbo
 will store when receiving an exception. Repeated filters will be
@@ -96,7 +96,7 @@ the limbo.</p>
             </td>
         </tr></table>
 
-### GetFilters {#GetFilters}
+### GetFilters {#fuchsia.exception/ProcessLimbo.GetFilters}
 
 <p>Returns filters that are currently active within the limbo. If the limbo
 is inactive, it will return an empty vector.</p>
@@ -117,7 +117,7 @@ is inactive, it will return an empty vector.</p>
             </td>
         </tr></table>
 
-### ReleaseProcess {#ReleaseProcess}
+### ReleaseProcess {#fuchsia.exception/ProcessLimbo.ReleaseProcess}
 
 <p>Removes the process from limbo, releasing the exception. This will make
 it &quot;bubble up&quot; beyond the scope of of this limbo, making it
@@ -144,7 +144,7 @@ unretrievable in the future from here.</p>
             </td>
         </tr></table>
 
-### RemoveFilters {#RemoveFilters}
+### RemoveFilters {#fuchsia.exception/ProcessLimbo.RemoveFilters}
 
 <p>Removes filters to the limbo. Any filters that are not currently present
 on the limbo will be ignored.</p>
@@ -171,7 +171,7 @@ on the limbo will be ignored.</p>
             </td>
         </tr></table>
 
-### RetrieveException {#RetrieveException}
+### RetrieveException {#fuchsia.exception/ProcessLimbo.RetrieveException}
 
 <p>Removes the process from limbo and retrieves the exception handle and
 associated metadata from an exception.</p>
@@ -201,7 +201,7 @@ Returns ZX_ERR_UNAVAILABLE if limbo is not active.</p>
             </td>
         </tr></table>
 
-### SetActive {#SetActive}
+### SetActive {#fuchsia.exception/ProcessLimbo.SetActive}
 
 <p>Set the active state of the limbo. Will trigger the <code>WatchActive</code> event
 if there was a change, meaning that any listening components will receive
@@ -226,7 +226,7 @@ limbo.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### WatchActive {#WatchActive}
+### WatchActive {#fuchsia.exception/ProcessLimbo.WatchActive}
 
 <p>Watchs for changes determining whether the limbo is currently active,
 using a Hanging Get pattern. An active limbo could be empty (not have
@@ -249,7 +249,7 @@ When a limbo is inactive, there will not be any processes waiting on it.</p>
             </td>
         </tr></table>
 
-### WatchProcessesWaitingOnException {#WatchProcessesWaitingOnException}
+### WatchProcessesWaitingOnException {#fuchsia.exception/ProcessLimbo.WatchProcessesWaitingOnException}
 
 <p>Watch for processes that are waiting on exceptions, using a Hanging Get
 Pattern.</p>

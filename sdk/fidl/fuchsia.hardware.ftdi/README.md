@@ -9,7 +9,7 @@
 *Defined in [fuchsia.hardware.ftdi/ftdi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ftdi/ftdi.fidl#28)*
 
 
-### CreateI2C {#CreateI2C}
+### CreateI2C {#fuchsia.hardware.ftdi/Device.CreateI2C}
 
 <p>Create an I2c bus on the FTDI device with a given <code>layout</code> and
 with <code>device</code> attached to it.</p>

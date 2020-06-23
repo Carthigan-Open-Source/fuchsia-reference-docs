@@ -9,7 +9,7 @@
 *Defined in [fuchsia.ui.scenic/scenic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/scenic.fidl#22)*
 
 
-### CreateSession {#CreateSession}
+### CreateSession {#fuchsia.ui.scenic/Scenic.CreateSession}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 
@@ -30,7 +30,7 @@
 
 
 
-### CreateSession2 {#CreateSession2}
+### CreateSession2 {#fuchsia.ui.scenic/Scenic.CreateSession2}
 
 <p>Create a new Session, which is the primary way to interact with Scenic.</p>
 <p>In this variant, the caller may register a request for focus management.
@@ -60,7 +60,7 @@ for authority by <code>view_focuser</code> must come from <code>session</code>.<
 
 
 
-### GetDisplayInfo {#GetDisplayInfo}
+### GetDisplayInfo {#fuchsia.ui.scenic/Scenic.GetDisplayInfo}
 
 <p>Get information about the Scenic's primary display.</p>
 
@@ -80,7 +80,7 @@ for authority by <code>view_focuser</code> must come from <code>session</code>.<
             </td>
         </tr></table>
 
-### GetDisplayOwnershipEvent {#GetDisplayOwnershipEvent}
+### GetDisplayOwnershipEvent {#fuchsia.ui.scenic/Scenic.GetDisplayOwnershipEvent}
 
 <p>Gets an event signaled with displayOwnedSignal or displayNotOwnedSignal
 when display ownership changes.</p>
@@ -101,7 +101,7 @@ when display ownership changes.</p>
             </td>
         </tr></table>
 
-### TakeScreenshot {#TakeScreenshot}
+### TakeScreenshot {#fuchsia.ui.scenic/Scenic.TakeScreenshot}
 
 <p>Take a screenshot and return the data in <code>img_data</code>. <code>img_data</code> will
 not contain BGRA data if <code>success</code> is false.</p>
@@ -133,7 +133,7 @@ not contain BGRA data if <code>success</code> is false.</p>
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
 
-### Enqueue {#Enqueue}
+### Enqueue {#fuchsia.ui.scenic/Session.Enqueue}
 
 
 #### Request
@@ -148,7 +148,7 @@ that create or modify resources.</p>
 
 
 
-### OnFramePresented {#OnFramePresented}
+### OnFramePresented {#fuchsia.ui.scenic/Session.OnFramePresented}
 
 <p>This event is fired whenever a set of one or more Present2s are
 presented simultaenously, and are therefore no longer in flight.</p>
@@ -165,7 +165,7 @@ presented simultaenously, and are therefore no longer in flight.</p>
             </td>
         </tr></table>
 
-### Present {#Present}
+### Present {#fuchsia.ui.scenic/Session.Present}
 
 <p>Present all previously enqueued operations.  In order to pipeline the
 preparation of the resources required to render the scene, two lists of
@@ -280,7 +280,7 @@ resources made via the Session API are automatically synchronized.</p>
             </td>
         </tr></table>
 
-### Present2 {#Present2}
+### Present2 {#fuchsia.ui.scenic/Session.Present2}
 
 <p>Present all previously enqueued operations. In order to pipeline the
 preparation of the resources required to render the scene, two lists of
@@ -321,7 +321,7 @@ what arguments are passed in and their role.</p>
             </td>
         </tr></table>
 
-### RequestPresentationTimes {#RequestPresentationTimes}
+### RequestPresentationTimes {#fuchsia.ui.scenic/Session.RequestPresentationTimes}
 
 <p>Returns information about future presentation times, and their
 respective latch points. Clients can use the returned information to
@@ -353,7 +353,7 @@ displayed at a given <code>presentation_time</code>, they should aim to have all
             </td>
         </tr></table>
 
-### SetDebugName {#SetDebugName}
+### SetDebugName {#fuchsia.ui.scenic/Session.SetDebugName}
 
 <p>Set an optional debug name for the session. The debug name will be
 output in things such as logging and trace events.</p>
@@ -375,7 +375,7 @@ output in things such as logging and trace events.</p>
 
 <p>Listens for events which occur within the session.</p>
 
-### OnScenicError {#OnScenicError}
+### OnScenicError {#fuchsia.ui.scenic/SessionListener.OnScenicError}
 
 <p>Called when an error has occurred and the session will be torn down.</p>
 
@@ -391,7 +391,7 @@ output in things such as logging and trace events.</p>
 
 
 
-### OnScenicEvent {#OnScenicEvent}
+### OnScenicEvent {#fuchsia.ui.scenic/SessionListener.OnScenicEvent}
 
 <p>Called to deliver a batch of one or more events to the listener.
 Use <code>SetEventMaskCmd</code> to enable event delivery for a resource.</p>

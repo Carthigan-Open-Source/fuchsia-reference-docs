@@ -12,7 +12,7 @@
 <code>WlantapPhyConfig</code> passed in. The newly created wlantap-phy device will use the channel to
 allow a <code>WlantapPhy</code> client to observe and control its behavior.</p>
 
-### CreatePhy {#CreatePhy}
+### CreatePhy {#fuchsia.wlan.tap/WlantapCtl.CreatePhy}
 
 
 #### Request
@@ -52,7 +52,7 @@ Implements a subset of <code>wlanmac_ifc_t</code> and <code>wlanmac_protocol_ops
 Implements a subset of <code>WlanphyImpl</code> protocol in
 //zircon/system/banjo/ddk.protocol.wlanphyimpl/wlanphy-impl.banjo</p>
 
-### ConfigureBss {#ConfigureBss}
+### ConfigureBss {#fuchsia.wlan.tap/WlantapPhy.ConfigureBss}
 
 <p>AP: The device is to use args.config as a template for beacon frames.
 Client: The device is to be configured with this BSS as it peer.</p>
@@ -69,7 +69,7 @@ Client: The device is to be configured with this BSS as it peer.</p>
             </td>
         </tr></table>
 
-### ReportTxStatus {#ReportTxStatus}
+### ReportTxStatus {#fuchsia.wlan.tap/WlantapPhy.ReportTxStatus}
 
 <p>For rate selection (Minstrel), the device's last frame transmission is a success/failure,
 with a certain number of retries.</p>
@@ -91,7 +91,7 @@ with a certain number of retries.</p>
 
 
 
-### Rx {#Rx}
+### Rx {#fuchsia.wlan.tap/WlantapPhy.Rx}
 
 <p>The device &quot;receives&quot; a frame &quot;over the air&quot; and pass it up to driver.</p>
 
@@ -117,7 +117,7 @@ with a certain number of retries.</p>
 
 
 
-### SetChannel {#SetChannel}
+### SetChannel {#fuchsia.wlan.tap/WlantapPhy.SetChannel}
 
 <p>The device is to switch to the specified channel.</p>
 
@@ -133,7 +133,7 @@ with a certain number of retries.</p>
             </td>
         </tr></table>
 
-### SetCountry {#SetCountry}
+### SetCountry {#fuchsia.wlan.tap/WlantapPhy.SetCountry}
 
 <p>The device is to change its radio and power settings to conform to the regulation of the
 specified country.</p>
@@ -150,7 +150,7 @@ specified country.</p>
             </td>
         </tr></table>
 
-### SetKey {#SetKey}
+### SetKey {#fuchsia.wlan.tap/WlantapPhy.SetKey}
 
 <p>The device is to install the keys (often coming from RSN, exceptions apply).</p>
 
@@ -166,7 +166,7 @@ specified country.</p>
             </td>
         </tr></table>
 
-### Status {#Status}
+### Status {#fuchsia.wlan.tap/WlantapPhy.Status}
 
 <p>The device report its status to the driver. (Not used).</p>
 
@@ -187,7 +187,7 @@ specified country.</p>
 
 
 
-### Tx {#Tx}
+### Tx {#fuchsia.wlan.tap/WlantapPhy.Tx}
 
 <p>The device is to send a frame &quot;over the air&quot;.</p>
 
@@ -203,7 +203,7 @@ specified country.</p>
             </td>
         </tr></table>
 
-### WlanmacStart {#WlanmacStart}
+### WlanmacStart {#fuchsia.wlan.tap/WlantapPhy.WlanmacStart}
 
 <p>The device created by its parent device (wlantap-phy: wlanphy) is
 detected and being connected by wlanstack/wlancfg.

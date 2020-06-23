@@ -9,7 +9,7 @@
 *Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#258)*
 
 
-### CreateDecoder {#CreateDecoder}
+### CreateDecoder {#fuchsia.mediacodec/CodecFactory.CreateDecoder}
 
 
 #### Request
@@ -29,7 +29,7 @@
 
 
 
-### CreateEncoder {#CreateEncoder}
+### CreateEncoder {#fuchsia.mediacodec/CodecFactory.CreateEncoder}
 
 
 #### Request
@@ -49,7 +49,7 @@
 
 
 
-### OnCodecList {#OnCodecList}
+### OnCodecList {#fuchsia.mediacodec/CodecFactory.OnCodecList}
 
 
 

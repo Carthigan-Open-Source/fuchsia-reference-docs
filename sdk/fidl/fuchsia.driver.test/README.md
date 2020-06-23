@@ -9,7 +9,7 @@
 *Defined in [fuchsia.driver.test/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.driver.test/logger.fidl#21)*
 
 
-### LogMessage {#LogMessage}
+### LogMessage {#fuchsia.driver.test/Logger.LogMessage}
 
 <p>Logs a message from the driver unit test.</p>
 
@@ -25,7 +25,7 @@
 
 
 
-### LogTestCase {#LogTestCase}
+### LogTestCase {#fuchsia.driver.test/Logger.LogTestCase}
 
 <p>Logs the results of a test case.</p>
 

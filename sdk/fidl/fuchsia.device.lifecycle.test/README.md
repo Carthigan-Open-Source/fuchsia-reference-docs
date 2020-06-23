@@ -9,7 +9,7 @@
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-lifecycle/lifecycle.test.fidl#33)*
 
 
-### OnChildPreRelease {#OnChildPreRelease}
+### OnChildPreRelease {#fuchsia.device.lifecycle.test/Lifecycle.OnChildPreRelease}
 
 <p>Sent when the ChildPreRelease hook is called.</p>
 
@@ -29,7 +29,7 @@
 *Defined in [fuchsia.device.lifecycle.test/lifecycle.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-lifecycle/lifecycle.test.fidl#9)*
 
 
-### AddChild {#AddChild}
+### AddChild {#fuchsia.device.lifecycle.test/TestDevice.AddChild}
 
 <p>Adds a child device and returns a unique |id| for the created device.
 |complete_init| specifies whether the init hook should be replied to immediately,
@@ -61,7 +61,7 @@ or completed later by the caller with |CompleteChildInit|.</p>
             </td>
         </tr></table>
 
-### AsyncRemoveChild {#AsyncRemoveChild}
+### AsyncRemoveChild {#fuchsia.device.lifecycle.test/TestDevice.AsyncRemoveChild}
 
 <p>Asynchronously removes a child device.
 The remove must be completed with CompleteUnbind.</p>
@@ -87,7 +87,7 @@ The remove must be completed with CompleteUnbind.</p>
             </td>
         </tr></table>
 
-### CompleteChildInit {#CompleteChildInit}
+### CompleteChildInit {#fuchsia.device.lifecycle.test/TestDevice.CompleteChildInit}
 
 <p>Replies to the child init hook.
 Returns an error if the child has no pending init.</p>
@@ -113,7 +113,7 @@ Returns an error if the child has no pending init.</p>
             </td>
         </tr></table>
 
-### CompleteUnbind {#CompleteUnbind}
+### CompleteUnbind {#fuchsia.device.lifecycle.test/TestDevice.CompleteUnbind}
 
 <p>Finishes an unbind started by AsyncRemoveChild.</p>
 
@@ -138,7 +138,7 @@ Returns an error if the child has no pending init.</p>
             </td>
         </tr></table>
 
-### RemoveChild {#RemoveChild}
+### RemoveChild {#fuchsia.device.lifecycle.test/TestDevice.RemoveChild}
 
 <p>Removes the child device of the given |id|.</p>
 
@@ -163,7 +163,7 @@ Returns an error if the child has no pending init.</p>
             </td>
         </tr></table>
 
-### SubscribeToLifecycle {#SubscribeToLifecycle}
+### SubscribeToLifecycle {#fuchsia.device.lifecycle.test/TestDevice.SubscribeToLifecycle}
 
 <p>Registers the client for device lifecycle events.</p>
 

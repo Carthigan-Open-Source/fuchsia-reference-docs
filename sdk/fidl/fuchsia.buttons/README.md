@@ -11,7 +11,7 @@
 <p>Protocol for other devices to get the state of buttons and register for
 notifications of state change.</p>
 
-### GetState {#GetState}
+### GetState {#fuchsia.buttons/Buttons.GetState}
 
 <p>Gets the state of the button requested.
 <code>type</code> : Button type.
@@ -38,7 +38,7 @@ notifications of state change.</p>
             </td>
         </tr></table>
 
-### OnNotify {#OnNotify}
+### OnNotify {#fuchsia.buttons/Buttons.OnNotify}
 
 <p>Notify event. Called when state of previously registered button changes.
 <code>type</code> : Button type.
@@ -61,7 +61,7 @@ notifications of state change.</p>
             </td>
         </tr></table>
 
-### RegisterNotify {#RegisterNotify}
+### RegisterNotify {#fuchsia.buttons/Buttons.RegisterNotify}
 
 <p>Registers to receive notifications of a state change for some buttons.
 <code>types</code> : Bitmask which indicates the interested buttons. 0 means not

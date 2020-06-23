@@ -10,7 +10,7 @@
 
 <p>Represents a connection to an application running in the TEE.</p>
 
-### CloseSession {#CloseSession}
+### CloseSession {#fuchsia.tee/Application.CloseSession}
 
 <p>Closes an established session.</p>
 
@@ -30,7 +30,7 @@
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetOsInfo {#GetOsInfo}
+### GetOsInfo {#fuchsia.tee/Application.GetOsInfo}
 
 
 #### Request
@@ -49,7 +49,7 @@
             </td>
         </tr></table>
 
-### InvokeCommand {#InvokeCommand}
+### InvokeCommand {#fuchsia.tee/Application.InvokeCommand}
 
 <p>Requests the trusted application perform the provided command. The command is unique to the
 trusted application.</p>
@@ -85,7 +85,7 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### OpenSession {#OpenSession}
+### OpenSession {#fuchsia.tee/Application.OpenSession}
 
 
 #### Request
@@ -119,7 +119,7 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### OpenSession2 {#OpenSession2}
+### OpenSession2 {#fuchsia.tee/Application.OpenSession2}
 
 <p>Initiates a communication session with the trusted application.</p>
 
@@ -153,7 +153,7 @@ trusted application.</p>
 *Defined in [fuchsia.tee/tee.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.tee/tee.fidl#109)*
 
 
-### CloseSession {#CloseSession}
+### CloseSession {#fuchsia.tee/Device.CloseSession}
 
 <p>Closes an established session.</p>
 
@@ -173,7 +173,7 @@ trusted application.</p>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### GetOsInfo {#GetOsInfo}
+### GetOsInfo {#fuchsia.tee/Device.GetOsInfo}
 
 <p>Obtains information about the TEE OS</p>
 
@@ -193,7 +193,7 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### InvokeCommand {#InvokeCommand}
+### InvokeCommand {#fuchsia.tee/Device.InvokeCommand}
 
 <p>Requests the trusted application perform the provided command. The command is unique to the
 trusted application.</p>
@@ -229,7 +229,7 @@ trusted application.</p>
             </td>
         </tr></table>
 
-### OpenSession {#OpenSession}
+### OpenSession {#fuchsia.tee/Device.OpenSession}
 
 <p>Initiates a communication session with the specified trusted application.</p>
 
@@ -269,7 +269,7 @@ trusted application.</p>
 
 <p>Provides information about the TEE device.</p>
 
-### GetOsInfo {#GetOsInfo}
+### GetOsInfo {#fuchsia.tee/DeviceInfo.GetOsInfo}
 
 <p>Obtains information about the TEE OS.</p>
 

@@ -11,7 +11,7 @@
 <p>Protocol for providing a <code>ZX_RSRC_KIND_VMEX</code> to programs that should be
 able to mark VMOs as executable.</p>
 
-### Get {#Get}
+### Get {#fuchsia.security.resource/Vmex.Get}
 
 <p>Get a VMEX resource handle as <code>resource</code>.</p>
 
