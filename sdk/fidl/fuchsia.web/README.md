@@ -1551,7 +1551,6 @@ e.g. &quot;/&quot; allows access from all paths.</p>
             <td><p>Service directory to be used by the context. The following services must be present in the
 directory:</p>
 <ul>
-<li><a class='link' href='#fuchsia.accessibility.semantics.SemanticsManager'>fuchsia.accessibility.semantics.SemanticsManager</a></li>
 <li><a class='link' href='#fuchsia.device.NameProvider'>fuchsia.device.NameProvider</a></li>
 <li><a class='link' href='#fuchsia.fonts.Provider'>fuchsia.fonts.Provider</a></li>
 <li><a class='link' href='#fuchsia.intl.PropertyProvider'>fuchsia.intl.PropertyProvider</a></li>
@@ -1562,6 +1561,7 @@ directory:</p>
 <p>The following services must be present in order to present web content in a Scenic view
 using <a class='link' href='../fuchsia.web.Frame/'>fuchsia.web.Frame</a>/<a class='link' href='../fuchsia.web.Frame/#CreateView'>CreateView</a>:</p>
 <ul>
+<li><a class='link' href='#fuchsia.accessibility.semantics.SemanticsManager'>fuchsia.accessibility.semantics.SemanticsManager</a></li>
 <li><a class='link' href='#fuchsia.ui.input.ImeService'>fuchsia.ui.input.ImeService</a></li>
 <li><a class='link' href='#fuchsia.ui.input.ImeVisibilityService'>fuchsia.ui.input.ImeVisibilityService</a></li>
 <li><a class='link' href='#fuchsia.ui.scenic.Scenic'>fuchsia.ui.scenic.Scenic</a></li>
