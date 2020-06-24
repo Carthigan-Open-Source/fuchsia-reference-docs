@@ -19,3 +19,4 @@ Command | Description
 [gc](cmd/gc.md) | garbage collect packages on the target (reboots!)
 [mkinstaller](cmd/mkinstaller.md) | make a Fuchsia installer image
 [save-package-stats](cmd/save-package-stats.md) | take a snapshot of all built Fuchsia packages
+[unarchive-package](cmd/unarchive-package.md) | unarchive a Fuchsia package in FAR format

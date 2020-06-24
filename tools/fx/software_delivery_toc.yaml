@@ -33,3 +33,5 @@ toc:
   path: /reference/tools/fx/cmd/mkinstaller.md
 - title: "save-package-stats"
   path: /reference/tools/fx/cmd/save-package-stats.md
+- title: "unarchive-package"
+  path: /reference/tools/fx/cmd/unarchive-package.md

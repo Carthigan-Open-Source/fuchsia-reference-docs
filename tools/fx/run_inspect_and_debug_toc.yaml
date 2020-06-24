@@ -37,20 +37,22 @@ toc:
   path: /reference/tools/fx/cmd/bugreport.md
 - title: "component-graph"
   path: /reference/tools/fx/cmd/component-graph.md
+- title: "cpu-stats"
+  path: /reference/tools/fx/cmd/cpu-stats.md
 - title: "dart-remote-test"
   path: /reference/tools/fx/cmd/dart-remote-test.md
 - title: "dart-tunnel"
   path: /reference/tools/fx/cmd/dart-tunnel.md
 - title: "debug"
   path: /reference/tools/fx/cmd/debug.md
+- title: "extract_pprof"
+  path: /reference/tools/fx/cmd/extract_pprof.md
 - title: "fidlcat"
   path: /reference/tools/fx/cmd/fidlcat.md
 - title: "flutter-attach"
   path: /reference/tools/fx/cmd/flutter-attach.md
 - title: "fuzz"
   path: /reference/tools/fx/cmd/fuzz.md
-- title: "iquery"
-  path: /reference/tools/fx/cmd/iquery.md
 - title: "overnet"
   path: /reference/tools/fx/cmd/overnet.md
 - title: "run-dart-action"

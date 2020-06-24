@@ -85,7 +85,7 @@ Command | Category | Description
 [status](cmd/status.md) | [Other](other) | print relevant information about the developer setup
 [symbolize](cmd/symbolize.md) | [Run, inspect and debug](run_inspect_and_debug) | symbolize backtraces and program locations provided as input on stdin
 [syslog](cmd/syslog.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! [deprecated] alias for fx log
-[test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | [EXPERIMENTAL] Entry point for all Fuchsia tests (host and target)
+[test](cmd/test.md) | [Run, inspect and debug](run_inspect_and_debug) | Entry point for all Fuchsia tests (host, target and end-to-end)
 [unset-device](cmd/unset-device.md) | [Device discovery](device_discovery) | unset the default device to interact with
 [update](cmd/update.md) | [Software delivery](software_delivery) | alias for fx ota
 [update-if-in-base](cmd/update-if-in-base.md) | [Software delivery](software_delivery) | check if packages are in base and update the device if needed
@@ -113,11 +113,13 @@ Command | Category | Description
 [compdb](cmd/compdb.md) | [Build](build) | generate a compilation database for the current build configuration
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other) | produce a dump of v1 components in CSV form.
+[cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of CPU stats from a bugreport
 [dart-remote-test](cmd/dart-remote-test.md) | [Run, inspect and debug](run_inspect_and_debug) | runs a single remote test target through //scripts/run-dart-action.py
 [dart-tunnel](cmd/dart-tunnel.md) | [Run, inspect and debug](run_inspect_and_debug) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug) | run the debug agent on target and connect to it with zxdb
 [delta](cmd/delta.md) | [Software delivery](software_delivery) | compare all built Fuchsia packages with a prior package snapshot
 [exec-host-tests](cmd/exec-host-tests.md) | [Other](other) | 
+[extract_pprof](cmd/extract_pprof.md) | [Run, inspect and debug](run_inspect_and_debug) | Extract pprof data from inspect.json
 [extract-zbi](cmd/extract-zbi.md) | [Other](other) | 
 [fidlcat](cmd/fidlcat.md) | [Run, inspect and debug](run_inspect_and_debug) | run fidlcat on given target.
 [fidldoc](cmd/fidldoc.md) | [Documentation](documentation) | generate documentation for FIDL
@@ -131,10 +133,10 @@ Command | Category | Description
 [gen-cargo](cmd/gen-cargo.md) | [Source tree](source_tree) | generate symlinks to Rust Cargo.toml output files
 [goma](cmd/goma.md) | [Build](build) | manage Goma distributed compilation client
 [init-partition-tables](cmd/init-partition-tables.md) | [Other](other) | run bootserver for initializing partition tables
-[iquery](cmd/iquery.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report with component exposed data
+[iquery](cmd/iquery.md) | [Other](other) | 
 [lint](cmd/lint.md) | [Source tree](source_tree) | runs source linters on modified files
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | [Other](other) | build a fuchsia persistent disk
-[make-integration-patch](cmd/make-integration-patch.md) | [Source tree](source_tree) | DEPRECATED! deprecated: This command was used to creates an integration CL to test other CLs in the global
+[make-integration-patch](cmd/make-integration-patch.md) | [Source tree](source_tree) | Creates an integration CL to test other CLs in the global integration commit queue.
 [mkinstaller](cmd/mkinstaller.md) | [Software delivery](software_delivery) | make a Fuchsia installer image
 [overnet](cmd/overnet.md) | [Run, inspect and debug](run_inspect_and_debug) | start an overnet host-pipe to target device
 [pending-commits](cmd/pending-commits.md) | [Source tree](source_tree) | view commits not yet published to global integration
@@ -154,9 +156,13 @@ Command | Category | Description
 [set-petal](cmd/set-petal.md) | [Source tree](source_tree) | configure jiri to manage a specific petal
 [set-relay](cmd/set-relay.md) | [Other](other) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other) | Setup udev rules for USB CDC ethernet
+[smoke-test](cmd/smoke-test.md) | [Other](other) | Runs a Python helper script inside the fx environment
+[smoke-test](cmd/smoke-test.md) | [Build](build) | Finds and runs tests affected by the current change.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug) | packet capture and display tool
+[sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree) | sync integration and deps to a state matching fuchsia.git state
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of error conditions
+[unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery) | unarchive a Fuchsia package in FAR format
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree) | updates rustc\_library and rustc\_binary third\_party dependencies
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | [Other](other) | run zedmon client

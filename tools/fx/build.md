@@ -23,3 +23,4 @@ Command | Description
 [check-deps](cmd/check-deps.md) | checks dependency graph in areas
 [compdb](cmd/compdb.md) | generate a compilation database for the current build configuration
 [goma](cmd/goma.md) | manage Goma distributed compilation client
+[smoke-test](cmd/smoke-test.md) | Finds and runs tests affected by the current change.

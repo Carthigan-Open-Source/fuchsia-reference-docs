@@ -39,6 +39,8 @@ toc:
   path: /reference/tools/fx/cmd/gen-cargo.md
 - title: "init-partition-tables"
   path: /reference/tools/fx/cmd/init-partition-tables.md
+- title: "iquery"
+  path: /reference/tools/fx/cmd/iquery.md
 - title: "make-fuchsia-vol"
   path: /reference/tools/fx/cmd/make-fuchsia-vol.md
 - title: "qemu-cipd-ensure"
@@ -53,6 +55,8 @@ toc:
   path: /reference/tools/fx/cmd/set-relay.md
 - title: "setup-usb-ethernet"
   path: /reference/tools/fx/cmd/setup-usb-ethernet.md
+- title: "smoke-test"
+  path: /reference/tools/fx/cmd/smoke-test.md
 - title: "wipe-partition-tables"
   path: /reference/tools/fx/cmd/wipe-partition-tables.md
 - title: "zedmon"

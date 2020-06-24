@@ -22,6 +22,7 @@ Command | Description
 [gce](cmd/gce.md) | Google Compute Engine commands
 [gen-cargo](cmd/gen-cargo.md) | Runs a Rust helper script inside the fx environment
 [init-partition-tables](cmd/init-partition-tables.md) | run bootserver for initializing partition tables
+[iquery](cmd/iquery.md) | 
 [make-fuchsia-vol](cmd/make-fuchsia-vol.md) | build a fuchsia persistent disk
 [qemu-cipd-ensure](cmd/qemu-cipd-ensure.md) | Generate CIPD files to download the current QEMU package.
 [roll-compiler](cmd/roll-compiler.md) | 
@@ -29,5 +30,6 @@ Command | Description
 [rustfmt](cmd/rustfmt.md) | Runs a Rust helper script inside the fx environment
 [set-relay](cmd/set-relay.md) | Actuates the state of an external relay by writing a single byte to \|tty\|.
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | Setup udev rules for USB CDC ethernet
+[smoke-test](cmd/smoke-test.md) | Runs a Python helper script inside the fx environment
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | run zedmon client
