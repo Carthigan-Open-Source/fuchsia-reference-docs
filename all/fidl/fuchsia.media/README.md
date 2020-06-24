@@ -5217,7 +5217,7 @@ false.</p>
 </td>
         </tr><tr>
             <td>7</td>
-            <td><code>qp_params</code></td>
+            <td><code>quantization_params</code></td>
             <td>
                 <code><a class='link' href='#H264QuantizationParameters'>H264QuantizationParameters</a></code>
             </td>
@@ -5246,7 +5246,7 @@ the requested bitrate.</p>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>qp_i_base</code></td>
+            <td><code>i_base</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -5254,7 +5254,7 @@ the requested bitrate.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>qp_i_min</code></td>
+            <td><code>i_min</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -5262,7 +5262,7 @@ the requested bitrate.</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>qp_i_max</code></td>
+            <td><code>i_max</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -5270,7 +5270,7 @@ the requested bitrate.</p>
 </td>
         </tr><tr>
             <td>4</td>
-            <td><code>qp_p_base</code></td>
+            <td><code>p_base</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -5278,7 +5278,7 @@ the requested bitrate.</p>
 </td>
         </tr><tr>
             <td>5</td>
-            <td><code>qp_p_min</code></td>
+            <td><code>p_min</code></td>
             <td>
                 <code>uint32</code>
             </td>
@@ -5286,7 +5286,7 @@ the requested bitrate.</p>
 </td>
         </tr><tr>
             <td>6</td>
-            <td><code>qp_p_max</code></td>
+            <td><code>p_max</code></td>
             <td>
                 <code>uint32</code>
             </td>

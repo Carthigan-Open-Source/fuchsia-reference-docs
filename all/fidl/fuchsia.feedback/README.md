@@ -19,36 +19,41 @@ component data and will not service new connections.</p>
 
 ### Upsert {#fuchsia.feedback/ComponentDataRegister.Upsert}
 
-<p>Updates or inserts extra component data to be included in feedback reports.</p>
+<p>Upserts, i.e. updates or inserts, extra component data to be included in feedback reports.</p>
 <p>The namespace and each annotation key are used to decide whether to update or insert an
 annotation. If an annotation is already present for a given key within the same namespace,
 update the value, otherwise insert the annotation with that key under that namespace.</p>
 <p>For instance, assuming these are the data already held by the server (from previous calls
-to Upsert()):
-{
-&quot;bar&quot;: { # namespace
-&quot;channel&quot;: &quot;stable&quot;,
-},
-&quot;foo&quot;: { # namespace
-&quot;version&quot;: &quot;0.2&quot;,
-},
-}</p>
-<p>then Upsert({
-&quot;namespace&quot;: &quot;bar&quot;,
-&quot;annotations&quot;: [
-&quot;version&quot;: &quot;1.2.3.45&quot;,
-&quot;channel&quot;: &quot;beta&quot;,
-]
-}) would result in the server now holding:
-{
-&quot;bar&quot;: { # namespace
-&quot;channel&quot;: &quot;beta&quot;, # updated
-&quot;version&quot;: &quot;1.2.3.45&quot; # inserted
-},
-&quot;foo&quot;: { # namespace
-&quot;version&quot;: &quot;0.2&quot;, # untouched
-},
-}</p>
+to Upsert()):</p>
+<pre><code>{
+  &quot;bar&quot;: { # namespace
+    &quot;channel&quot;: &quot;stable&quot;,
+  },
+  &quot;foo&quot;: { # namespace
+    &quot;version&quot;: &quot;0.2&quot;,
+  }
+}
+</code></pre>
+<p>then:</p>
+<pre><code>Upsert({
+  &quot;namespace&quot;: &quot;bar&quot;,
+  &quot;annotations&quot;: [
+    &quot;version&quot;: &quot;1.2.3.45&quot;,
+    &quot;channel&quot;: &quot;beta&quot;,
+  ]
+})
+</code></pre>
+<p>would result in the server now holding:</p>
+<pre><code>{
+  &quot;bar&quot;: { # namespace
+    &quot;channel&quot;: &quot;beta&quot;, # updated
+    &quot;version&quot;: &quot;1.2.3.45&quot; # inserted
+  },
+  &quot;foo&quot;: { # namespace
+    &quot;version&quot;: &quot;0.2&quot;, # untouched
+  }
+}
+</code></pre>
 <p>Note that the server will only hold at most MAX_NUM_ANNOTATIONS_PER_NAMESPACE distinct
 annotation keys per namespace, picking up the latest values.</p>
 
@@ -111,8 +116,8 @@ platform's exception handling and crash reporting.</p>
 
 ### Upsert {#fuchsia.feedback/CrashReportingProductRegister.Upsert}
 
-<p>Updates or inserts a crash reporting product for a given component URL.</p>
-<p>Upsert() may be called multiple times for the same |component_url|, e.g., once for each
+<p>Upserts, i.e. updates or inserts, a crash reporting product for a given component URL.</p>
+<p>Upsert() may be called multiple times for the same <code>component_url</code>, e.g., once for each
 launch of the component, in which case only the most recent call's product information
 will be used in crash reports.</p>
 
@@ -537,7 +542,7 @@ separately to index or augment them so we provide them separately as well.</p>
 ### ComponentData {#ComponentData}
 
 
-*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#63)*
+*Defined in [fuchsia.feedback/data_register.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#70)*
 
 <p>Data known to a component, but not exposed to the platform, to attach to feedback reports.</p>
 
@@ -1017,7 +1022,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NAMESPACE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#59">MAX_NAMESPACE_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#66">MAX_NAMESPACE_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1033,7 +1038,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PER_NAMESPACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#60">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_register.fidl#67">MAX_NUM_ANNOTATIONS_PER_NAMESPACE</a></td>
             <td>
                     <code>16</code>
                 </td>
