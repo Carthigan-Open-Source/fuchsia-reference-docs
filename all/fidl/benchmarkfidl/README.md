@@ -29,7 +29,7 @@
 ## **STRUCTS**
 
 ### BoolArray256 {#BoolArray256}
-*Defined in [benchmarkfidl/bool_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/bool_array.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/bool_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/bool_array.gen.test.fidl#9)*
 
 
 
@@ -45,7 +45,7 @@
 </table>
 
 ### ByteArray16 {#ByteArray16}
-*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#9)*
 
 
 
@@ -61,7 +61,7 @@
 </table>
 
 ### ByteArray256 {#ByteArray256}
-*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#15)*
+*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#13)*
 
 
 
@@ -77,7 +77,7 @@
 </table>
 
 ### ByteArray4096 {#ByteArray4096}
-*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#20)*
+*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#18)*
 
 
 
@@ -93,7 +93,7 @@
 </table>
 
 ### ByteArray65536 {#ByteArray65536}
-*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#25)*
+*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#23)*
 
 
 
@@ -141,7 +141,7 @@
 </table>
 
 ### DatagramSocketRecvMsgRequest {#DatagramSocketRecvMsgRequest}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#10)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#9)*
 
 
 
@@ -178,7 +178,7 @@
 </table>
 
 ### DatagramSocketRecvMsgResponse {#DatagramSocketRecvMsgResponse}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#18)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#16)*
 
 
 
@@ -215,7 +215,7 @@
 </table>
 
 ### DatagramSocketRecvMsgResultStruct {#DatagramSocketRecvMsgResultStruct}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#32)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#28)*
 
 
 
@@ -231,7 +231,7 @@
 </table>
 
 ### DatagramSocketSendMsg2Request {#DatagramSocketSendMsg2Request}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#39)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#34)*
 
 
 
@@ -268,7 +268,7 @@
 </table>
 
 ### DatagramSocketSendMsg2Response {#DatagramSocketSendMsg2Response}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#47)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#41)*
 
 
 
@@ -284,7 +284,7 @@
 </table>
 
 ### DatagramSocketSendMsg2ResultStruct {#DatagramSocketSendMsg2ResultStruct}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#58)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#50)*
 
 
 
@@ -309,7 +309,7 @@
 </table>
 
 ### EnumArray256 {#EnumArray256}
-*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#15)*
+*Defined in [benchmarkfidl/enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/enum_array.gen.test.fidl#14)*
 
 
 
@@ -399,7 +399,7 @@
 </table>
 
 ### ExecuteImmediateCommandsRequest {#ExecuteImmediateCommandsRequest}
-*Defined in [benchmarkfidl/gpu_magma.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/gpu_magma.test.fidl#11)*
+*Defined in [benchmarkfidl/gpu_magma.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/gpu_magma.test.fidl#10)*
 
 
 
@@ -429,7 +429,7 @@
 </table>
 
 ### FloatArray256 {#FloatArray256}
-*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/float_array.gen.test.fidl#9)*
 
 
 
@@ -445,7 +445,7 @@
 </table>
 
 ### Int32Array256 {#Int32Array256}
-*Defined in [benchmarkfidl/int32_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/int32_array.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/int32_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/int32_array.gen.test.fidl#9)*
 
 
 
@@ -514,7 +514,7 @@
 </table>
 
 ### OnVsyncEvent {#OnVsyncEvent}
-*Defined in [benchmarkfidl/hardware_display.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/hardware_display.test.fidl#9)*
+*Defined in [benchmarkfidl/hardware_display.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/hardware_display.test.fidl#8)*
 
 
 
@@ -590,7 +590,7 @@
 </table>
 
 ### PaddedStructTree2 {#PaddedStructTree2}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#16)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#15)*
 
 
 
@@ -613,7 +613,7 @@
 </table>
 
 ### PaddedStructTree3 {#PaddedStructTree3}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#22)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#20)*
 
 
 
@@ -636,7 +636,7 @@
 </table>
 
 ### PaddedStructTree4 {#PaddedStructTree4}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#28)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#25)*
 
 
 
@@ -659,7 +659,7 @@
 </table>
 
 ### PaddedStructTree5 {#PaddedStructTree5}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#34)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#30)*
 
 
 
@@ -682,7 +682,7 @@
 </table>
 
 ### PaddedStructTree6 {#PaddedStructTree6}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#40)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#35)*
 
 
 
@@ -705,7 +705,7 @@
 </table>
 
 ### PaddedStructTree7 {#PaddedStructTree7}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#46)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#40)*
 
 
 
@@ -728,7 +728,7 @@
 </table>
 
 ### PaddedStructTree8 {#PaddedStructTree8}
-*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#52)*
+*Defined in [benchmarkfidl/padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/padded_struct_tree.gen.test.fidl#45)*
 
 
 
@@ -809,7 +809,7 @@
 </table>
 
 ### StringStruct {#StringStruct}
-*Defined in [benchmarkfidl/string.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/string.test.fidl#8)*
+*Defined in [benchmarkfidl/string.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/string.test.fidl#7)*
 
 
 
@@ -825,7 +825,7 @@
 </table>
 
 ### StructArray256 {#StructArray256}
-*Defined in [benchmarkfidl/struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_array.gen.test.fidl#16)*
+*Defined in [benchmarkfidl/struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_array.gen.test.fidl#15)*
 
 
 
@@ -864,7 +864,7 @@
 </table>
 
 ### StructField16 {#StructField16}
-*Defined in [benchmarkfidl/struct_field.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_field.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/struct_field.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_field.gen.test.fidl#9)*
 
 
 
@@ -985,7 +985,7 @@
 </table>
 
 ### StructField256 {#StructField256}
-*Defined in [benchmarkfidl/struct_field.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_field.gen.test.fidl#30)*
+*Defined in [benchmarkfidl/struct_field.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_field.gen.test.fidl#29)*
 
 
 
@@ -2809,7 +2809,7 @@
 </table>
 
 ### StructTree2 {#StructTree2}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#15)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#14)*
 
 
 
@@ -2832,7 +2832,7 @@
 </table>
 
 ### StructTree3 {#StructTree3}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#21)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#19)*
 
 
 
@@ -2855,7 +2855,7 @@
 </table>
 
 ### StructTree4 {#StructTree4}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#27)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#24)*
 
 
 
@@ -2878,7 +2878,7 @@
 </table>
 
 ### StructTree5 {#StructTree5}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#33)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#29)*
 
 
 
@@ -2901,7 +2901,7 @@
 </table>
 
 ### StructTree6 {#StructTree6}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#39)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#34)*
 
 
 
@@ -2924,7 +2924,7 @@
 </table>
 
 ### StructTree7 {#StructTree7}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#45)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#39)*
 
 
 
@@ -2947,7 +2947,7 @@
 </table>
 
 ### StructTree8 {#StructTree8}
-*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#51)*
+*Defined in [benchmarkfidl/struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/struct_tree.gen.test.fidl#44)*
 
 
 
@@ -3009,7 +3009,7 @@
 </table>
 
 ### Table16Struct {#Table16Struct}
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#19)*
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#17)*
 
 
 
@@ -3025,7 +3025,7 @@
 </table>
 
 ### Table1Struct {#Table1Struct}
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#9)*
 
 
 
@@ -3041,7 +3041,7 @@
 </table>
 
 ### Table256Struct {#Table256Struct}
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#43)*
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#41)*
 
 
 
@@ -3057,7 +3057,7 @@
 </table>
 
 ### TableReserved16Struct {#TableReserved16Struct}
-*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#9)*
 
 
 
@@ -3073,7 +3073,7 @@
 </table>
 
 ### TableReserved256Struct {#TableReserved256Struct}
-*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#34)*
+*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#33)*
 
 
 
@@ -3089,7 +3089,7 @@
 </table>
 
 ### Union16Struct {#Union16Struct}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#19)*
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#17)*
 
 
 
@@ -3105,7 +3105,7 @@
 </table>
 
 ### Union1Struct {#Union1Struct}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#9)*
 
 
 
@@ -3121,7 +3121,7 @@
 </table>
 
 ### Union256Struct {#Union256Struct}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#43)*
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#40)*
 
 
 
@@ -3165,7 +3165,7 @@ Type: <code>uint32</code>
 ### Table1 {#Table1}
 
 
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#14)*
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#13)*
 
 
 
@@ -3183,7 +3183,7 @@ Type: <code>uint32</code>
 ### Table16 {#Table16}
 
 
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#23)*
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#21)*
 
 
 
@@ -3306,7 +3306,7 @@ Type: <code>uint32</code>
 ### Table256 {#Table256}
 
 
-*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#47)*
+*Defined in [benchmarkfidl/table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table.gen.test.fidl#45)*
 
 
 
@@ -5109,7 +5109,7 @@ Type: <code>uint32</code>
 ### TableReserved16 {#TableReserved16}
 
 
-*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#14)*
+*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#13)*
 
 
 
@@ -5232,7 +5232,7 @@ Type: <code>uint32</code>
 ### TableReserved256 {#TableReserved256}
 
 
-*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#38)*
+*Defined in [benchmarkfidl/table_reserved.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/table_reserved.gen.test.fidl#37)*
 
 
 
@@ -7037,7 +7037,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DatagramSocketRecvMsgResult {#DatagramSocketRecvMsgResult}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#26)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#23)*
 
 
 <table>
@@ -7056,7 +7056,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DatagramSocketSendMsg2Result {#DatagramSocketSendMsg2Result}
-*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#52)*
+*Defined in [benchmarkfidl/socket.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/socket.test.fidl#45)*
 
 
 <table>
@@ -7094,7 +7094,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Union1 {#Union1}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#14)*
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#13)*
 
 
 <table>
@@ -7107,7 +7107,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Union16 {#Union16}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#23)*
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#21)*
 
 
 <table>
@@ -7210,7 +7210,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Union256 {#Union256}
-*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#47)*
+*Defined in [benchmarkfidl/union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/union.gen.test.fidl#44)*
 
 
 <table>
