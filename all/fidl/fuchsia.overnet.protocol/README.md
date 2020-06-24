@@ -914,6 +914,14 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>Optional label for debugging</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>key</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Optional key (used on lossy connections to uniquely identify a handshake pair)</p>
+</td>
         </tr></table>
 
 

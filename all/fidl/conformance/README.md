@@ -998,6 +998,722 @@
         </tr>
 </table>
 
+### PaddedTableStruct {#PaddedTableStruct}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#216)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>t</code></td>
+            <td>
+                <code><a class='link' href='#PaddedTable'>PaddedTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedUnionStruct {#PaddedUnionStruct}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#206)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>u</code></td>
+            <td>
+                <code><a class='link' href='#PaddedUnion'>PaddedUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingBetweenFieldsInt16Int32 {#PaddingBetweenFieldsInt16Int32}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingBetweenFieldsInt16Int64 {#PaddingBetweenFieldsInt16Int64}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingBetweenFieldsInt32Int64 {#PaddingBetweenFieldsInt32Int64}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingBetweenFieldsInt8Int16 {#PaddingBetweenFieldsInt8Int16}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingBetweenFieldsInt8Int32 {#PaddingBetweenFieldsInt8Int32}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingBetweenFieldsInt8Int64 {#PaddingBetweenFieldsInt8Int64}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#17)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject1Byte {#PaddingEndOfInlineObject1Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#74)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct1Byte'>Struct1Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject2Byte {#PaddingEndOfInlineObject2Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#78)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct2Byte'>Struct2Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject3Byte {#PaddingEndOfInlineObject3Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#82)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct3Byte'>Struct3Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject4Byte {#PaddingEndOfInlineObject4Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#86)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct4Byte'>Struct4Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject5Byte {#PaddingEndOfInlineObject5Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#90)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct5Byte'>Struct5Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject6Byte {#PaddingEndOfInlineObject6Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#94)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct6Byte'>Struct6Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObject7Byte {#PaddingEndOfInlineObject7Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#98)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code><a class='link' href='#Struct7Byte'>Struct7Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject1Byte {#PaddingEndOfInlineObjectBeforeNextObject1Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#102)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct1Byte'>Struct1Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject2Byte {#PaddingEndOfInlineObjectBeforeNextObject2Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#107)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct2Byte'>Struct2Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject3Byte {#PaddingEndOfInlineObjectBeforeNextObject3Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#112)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct3Byte'>Struct3Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject4Byte {#PaddingEndOfInlineObjectBeforeNextObject4Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#117)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct4Byte'>Struct4Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject5Byte {#PaddingEndOfInlineObjectBeforeNextObject5Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#122)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct5Byte'>Struct5Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject6Byte {#PaddingEndOfInlineObjectBeforeNextObject6Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#127)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct6Byte'>Struct6Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfInlineObjectBeforeNextObject7Byte {#PaddingEndOfInlineObjectBeforeNextObject7Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#132)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>in_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct7Byte'>Struct7Byte</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject1Byte {#PaddingEndOfOutOfLineObject1Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#137)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct1Byte'>Struct1Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject2Byte {#PaddingEndOfOutOfLineObject2Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#141)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct2Byte'>Struct2Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject3Byte {#PaddingEndOfOutOfLineObject3Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#145)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct3Byte'>Struct3Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject4Byte {#PaddingEndOfOutOfLineObject4Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#149)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct4Byte'>Struct4Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject5Byte {#PaddingEndOfOutOfLineObject5Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#153)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct5Byte'>Struct5Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject6Byte {#PaddingEndOfOutOfLineObject6Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#157)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct6Byte'>Struct6Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingEndOfOutOfLineObject7Byte {#PaddingEndOfOutOfLineObject7Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#161)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>out_of_line</code></td>
+            <td>
+                <code><a class='link' href='#Struct7Byte'>Struct7Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects1Byte {#PaddingInBetweenOutOfLineObjects1Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#165)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct1Byte'>Struct1Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects2Byte {#PaddingInBetweenOutOfLineObjects2Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#170)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct2Byte'>Struct2Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects3Byte {#PaddingInBetweenOutOfLineObjects3Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#175)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct3Byte'>Struct3Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects4Byte {#PaddingInBetweenOutOfLineObjects4Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#180)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct4Byte'>Struct4Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects5Byte {#PaddingInBetweenOutOfLineObjects5Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#185)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct5Byte'>Struct5Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects6Byte {#PaddingInBetweenOutOfLineObjects6Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#190)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct6Byte'>Struct6Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddingInBetweenOutOfLineObjects7Byte {#PaddingInBetweenOutOfLineObjects7Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#195)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>first</code></td>
+            <td>
+                <code><a class='link' href='#Struct7Byte'>Struct7Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>second</code></td>
+            <td>
+                <code><a class='link' href='#Struct8Byte'>Struct8Byte</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Persistent1Message {#Persistent1Message}
 *Defined in [conformance/persistent.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/persistent.test.fidl#7)*
 
@@ -2355,6 +3071,169 @@
         </tr>
 </table>
 
+### Struct1Byte {#Struct1Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct2Byte {#Struct2Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#41)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct3Byte {#Struct3Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct4Byte {#Struct4Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#50)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct5Byte {#Struct5Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#54)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct6Byte {#Struct6Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#59)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct7Byte {#Struct7Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#64)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>int16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>c</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Struct8Byte {#Struct8Byte}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#70)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### StructOfReverseOrdinalTable {#StructOfReverseOrdinalTable}
 *Defined in [conformance/tables.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/tables.test.fidl#41)*
 
@@ -3385,6 +4264,24 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### PaddedTable {#PaddedTable}
+
+
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#212)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>field</code></td>
+            <td>
+                <code>int8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### RecursiveOptionalAndTable {#RecursiveOptionalAndTable}
 
 
@@ -4118,6 +5015,19 @@ Type: <code>uint32</code>
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#MutualRecursionUnionStruct'>MutualRecursionUnionStruct</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### PaddedUnion {#PaddedUnion}
+*Defined in [conformance/padding.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/padding.test.fidl#202)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>field</code></td>
+            <td>
+                <code>int8</code>
             </td>
             <td></td>
         </tr></table>

@@ -119,67 +119,6 @@
 
 ## **STRUCTS**
 
-### InterfaceAddress {#InterfaceAddress}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#30)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>ip_address</code></td>
-            <td>
-                <code><a class='link' href='#IpAddress'>IpAddress</a></code>
-            </td>
-            <td><p>The IP address of the interface.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>prefix_len</code></td>
-            <td>
-                <code>uint8</code>
-            </td>
-            <td><p>The length of the network portion of the interface IP address.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Ipv4Address {#Ipv4Address}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#14)*
-
-<p>Ipv4Address is expressed in network byte order, so the most significant byte
-(&quot;127&quot; in the address &quot;127.0.0.1&quot;) will be at index 0.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>addr</code></td>
-            <td>
-                <code>uint8[4]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Ipv6Address {#Ipv6Address}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#20)*
-
-<p>Ipv6Address is expressed in network byte order, so the most significant byte
-(&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>addr</code></td>
-            <td>
-                <code>uint8[16]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### RemoteControl_Connect_Response {#RemoteControl_Connect_Response}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
 
@@ -293,7 +232,7 @@ Type: <code>uint32</code>
 ### IdentifyHostError {#IdentifyHostError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#43)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#15)*
 
 
 
@@ -351,7 +290,7 @@ Type: <code>uint32</code>
 ### IdentifyHostResponse {#IdentifyHostResponse}
 
 
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#38)*
+*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#10)*
 
 
 
@@ -361,7 +300,7 @@ Type: <code>uint32</code>
             <td>1</td>
             <td><code>addresses</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#InterfaceAddress'>InterfaceAddress</a>&gt;[255]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net.stack/'>fuchsia.net.stack</a>/<a class='link' href='../fuchsia.net.stack/#InterfaceAddress'>InterfaceAddress</a>&gt;[255]</code>
             </td>
             <td></td>
         </tr><tr>
@@ -376,26 +315,6 @@ Type: <code>uint32</code>
 
 
 ## **UNIONS**
-
-### IpAddress {#IpAddress}
-*Defined in [fuchsia.developer.remotecontrol/host-identification.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/host-identification.fidl#25)*
-
-<p>Represents an IP address that may be either v4 or v6.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>ipv4</code></td>
-            <td>
-                <code><a class='link' href='#Ipv4Address'>Ipv4Address</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>ipv6</code></td>
-            <td>
-                <code><a class='link' href='#Ipv6Address'>Ipv6Address</a></code>
-            </td>
-            <td></td>
-        </tr></table>
 
 ### RemoteControl_Connect_Result {#RemoteControl_Connect_Result}
 *Defined in [fuchsia.developer.remotecontrol/remote-control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.remotecontrol/remote-control.fidl#37)*
