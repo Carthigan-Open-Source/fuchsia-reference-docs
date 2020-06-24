@@ -194,6 +194,11 @@ On success, the returned <code>local_device_id</code> is the identifier assigned
                 <code>bool</code>
             </td>
         </tr><tr>
+            <td><code>inspect</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
+            </td>
+        </tr><tr>
             <td><code>client_remote</code></td>
             <td>
                 <code>handle&lt;channel&gt;?</code>
@@ -259,6 +264,11 @@ visible (via MakeVisible).</p>
             <td><code>has_init</code></td>
             <td>
                 <code>bool</code>
+            </td>
+        </tr><tr>
+            <td><code>inspect</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
             </td>
         </tr><tr>
             <td><code>client_remote</code></td>

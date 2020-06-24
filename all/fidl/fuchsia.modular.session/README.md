@@ -14,7 +14,7 @@
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#134)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#132)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -42,7 +42,7 @@
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#125)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#123)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -71,7 +71,7 @@ session shell, story shell, and agents.</p>
 ### BaseShellConfig {#BaseShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#40)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#38)*
 
 
 
@@ -162,19 +162,17 @@ Default: false</p>
 </td>
         </tr><tr>
             <td>7</td>
-            <td><code>sessionmgr</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
+                <code></code>
             </td>
-            <td><p>Temporary placeholder to pass configurations to sessionmgr. Will be
-removed with the completion of MF-10.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#143)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#141)*
 
 <p>Contains the configurations for the modular framework components.</p>
 
@@ -200,7 +198,7 @@ removed with the completion of MF-10.</p>
 ### SessionShellConfig {#SessionShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#59)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#57)*
 
 
 
@@ -246,7 +244,7 @@ removed with the completion of MF-10.</p>
 ### SessionShellMapEntry {#SessionShellMapEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#51)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#49)*
 
 
 
@@ -273,7 +271,7 @@ removed with the completion of MF-10.</p>
 ### SessionmgrConfig {#SessionmgrConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#84)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#82)*
 
 
 
@@ -376,7 +374,7 @@ restart it individually, preserving the session.</p>
 ### StoryShellConfig {#StoryShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#79)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#77)*
 
 
 

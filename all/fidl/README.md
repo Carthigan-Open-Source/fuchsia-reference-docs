@@ -24,10 +24,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.benchmarks/index">fidl.benchmarks</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.examples.alignment/index">fidl.examples.alignment</a></td>
     <td></td>
 </tr>

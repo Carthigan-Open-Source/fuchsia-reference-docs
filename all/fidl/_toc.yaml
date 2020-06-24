@@ -11,8 +11,6 @@ toc:
     path: /reference/fidl/componentmanager.test
   - title: conformance
     path: /reference/fidl/conformance
-  - title: fidl.benchmarks
-    path: /reference/fidl/fidl.benchmarks
   - title: fidl.examples.alignment
     path: /reference/fidl/fidl.examples.alignment
   - title: fidl.examples.echo
