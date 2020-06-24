@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#145)*
+*Defined in [fuchsia.component.runner/component_runner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.runner/component_runner.fidl#146)*
 
 <p>A protocol for binding and controlling the lifetime of a component instance
 started using <code>ComponentRunner.Start()</code>. The component manager is the
@@ -52,7 +52,8 @@ loaded, or the referenced binary was invalid for this runner.</li>
 lack of resources.</li>
 <li><code>INTERNAL</code>: An unexpected internal runner error was encountered.</li>
 <li><code>INSTANCE_DIED</code>: The component instance was started but
-subsequently terminated unexpectedly.</li>
+subsequently terminated, possibly because it crashed or possibly
+because it exited voluntarily.</li>
 <li><code>ZX_OK</code>: The component instance was successfully terminated without
 error.</li>
 <li>Other status codes (e.g. <code>ZX_ERR_PEER_CLOSED</code>) may indicate a failure
