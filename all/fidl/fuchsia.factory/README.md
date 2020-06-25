@@ -5,6 +5,25 @@
 
 ## **PROTOCOLS**
 
+## AlphaFactoryStoreProvider {#AlphaFactoryStoreProvider}
+*Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#65)*
+
+
+### GetFactoryStore {#fuchsia.factory/AlphaFactoryStoreProvider.GetFactoryStore}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## CastCredentialsFactoryStoreProvider {#CastCredentialsFactoryStoreProvider}
 *Defined in [fuchsia.factory/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory/factory.fidl#26)*
 
