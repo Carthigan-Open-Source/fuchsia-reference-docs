@@ -64,7 +64,7 @@ cause the <code>DnsServerWatcher</code> channel to be closed.</p>
     <tr>
             <td><code>servers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DnsServer'>DnsServer</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -110,7 +110,8 @@ conditions above.</li>
 <ul>
 <li>request <code>servers</code> The list of servers to use for domain name resolution, in priority
 order. An empty list means no servers will be used and name resolution may fail. Each
-<code>DnsServer</code> in <code>servers</code> must hold a valid unicast socket address.</li>
+<code>SocketAddress</code> in <code>servers</code> must be a valid unicast socket address. The list of servers
+will be deduplicated.</li>
 </ul>
 <ul>
 <li>error Returns <code>ZX_ERR_INVALID_ARGS</code> if any of the provided addresses does not meet the
@@ -123,7 +124,7 @@ conditions above.</li>
     <tr>
             <td><code>servers</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#DnsServer'>DnsServer</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#SocketAddress'>SocketAddress</a>&gt;</code>
             </td>
         </tr></table>
 
@@ -152,7 +153,7 @@ conditions above.</li>
 </table>
 
 ### LookupAdmin_SetDnsServers_Response {#LookupAdmin_SetDnsServers_Response}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#33)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#34)*
 
 
 
@@ -328,7 +329,7 @@ conditions above.</li>
         </tr></table>
 
 ### LookupAdmin_SetDnsServers_Result {#LookupAdmin_SetDnsServers_Result}
-*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#33)*
+*Defined in [fuchsia.net.name/lookup_admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.name/lookup_admin.fidl#34)*
 
 
 <table>

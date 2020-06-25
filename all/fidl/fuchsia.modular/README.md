@@ -1648,7 +1648,7 @@ when the state changes.</p>
 ## **STRUCTS**
 
 ### AddMod {#AddMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#44)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#41)*
 
 <p>Adds a mod described by <code>intent</code> to the story with name <code>mod_name</code>. If
 <code>mod_name</code> already exists in the story, the mod is updated.</p>
@@ -1884,7 +1884,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### FocusMod {#FocusMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#98)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#89)*
 
 <p>Instructs the session shell to focus the mod under <code>mod_name</code>.</p>
 
@@ -2140,7 +2140,7 @@ DEPRECATED.</p>
 </table>
 
 ### RemoveMod {#RemoveMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#74)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#71)*
 
 <p>Removes the mod under <code>mod_name</code> from the story.</p>
 
@@ -2170,7 +2170,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SetFocusState {#SetFocusState}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#38)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#35)*
 
 
 
@@ -2179,30 +2179,6 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
             <td><code>focused</code></td>
             <td>
                 <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetLinkValue {#SetLinkValue}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#92)*
-
-<p>Sets the value of link at <code>path</code> to <code>value</code>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>path</code></td>
-            <td>
-                <code><a class='link' href='#LinkPath'>LinkPath</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a>?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -3243,7 +3219,7 @@ the Module for the constraint to be considered satisfied.</p>
         </tr></table>
 
 ### StoryCommand {#StoryCommand}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#17)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#15)*
 
 <p>StoryCommands are POD structures that describe the set of operations that
 can be performed on a story by components outside the modular framework. All commands are:</p>
@@ -3276,13 +3252,11 @@ to control a story.</p>
             <td><p>Removes an existing Mod.</p>
 </td>
         </tr><tr>
-            <td><code>set_link_value</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#SetLinkValue'>SetLinkValue</a></code>
+                <code></code>
             </td>
-            <td><p>Sets the value of a Link.
-DEPRECATED. This command is a no-op.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td><code>focus_mod</code></td>
             <td>
