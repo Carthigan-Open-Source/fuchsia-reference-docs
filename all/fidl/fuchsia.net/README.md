@@ -305,10 +305,9 @@ interface identifier.</p>
 </table>
 
 ### Subnet {#Subnet}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#38)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#39)*
 
-<p>Subnet describes an IP subnetwork, where all host IP addresses share the same most significant
-bits.</p>
+<p>An IP address with its subnet prefix length.</p>
 
 
 <table>
@@ -317,8 +316,7 @@ bits.</p>
             <td>
                 <code><a class='link' href='#IpAddress'>IpAddress</a></code>
             </td>
-            <td><p>The Ipv4 or Ipv6 address. Only the <code>prefix_len</code> most significant bits may be set in <code>addr</code>;
-all bits in the host portion of the address must be zero.</p>
+            <td><p>The Ipv4 or Ipv6 address.</p>
 </td>
             <td>No default</td>
         </tr><tr>
