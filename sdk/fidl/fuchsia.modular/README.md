@@ -1648,7 +1648,7 @@ when the state changes.</p>
 ## **STRUCTS**
 
 ### AddMod {#AddMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#45)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#44)*
 
 <p>Adds a mod described by <code>intent</code> to the story with name <code>mod_name</code>. If
 <code>mod_name</code> already exists in the story, the mod is updated.</p>
@@ -1884,7 +1884,7 @@ changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
 </table>
 
 ### FocusMod {#FocusMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#99)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#98)*
 
 <p>Instructs the session shell to focus the mod under <code>mod_name</code>.</p>
 
@@ -2140,7 +2140,7 @@ DEPRECATED.</p>
 </table>
 
 ### RemoveMod {#RemoveMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#75)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#74)*
 
 <p>Removes the mod under <code>mod_name</code> from the story.</p>
 
@@ -2170,7 +2170,7 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </table>
 
 ### SetFocusState {#SetFocusState}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#39)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#38)*
 
 
 
@@ -2185,25 +2185,8 @@ a single item. If both are provided, <code>mod_name</code> is ignored.</p>
         </tr>
 </table>
 
-### SetKindOfProtoStoryOption {#SetKindOfProtoStoryOption}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#117)*
-
-<p>Updates the kind_of_proto_story option in a story.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### SetLinkValue {#SetLinkValue}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#93)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_command.fidl#92)*
 
 <p>Sets the value of link at <code>path</code> to <code>value</code>.</p>
 
@@ -3308,13 +3291,11 @@ DEPRECATED. This command is a no-op.</p>
             <td><p>Brings focus to a mod.</p>
 </td>
         </tr><tr>
-            <td><code>set_kind_of_proto_story_option</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#SetKindOfProtoStoryOption'>SetKindOfProtoStoryOption</a></code>
+                <code></code>
             </td>
-            <td><p>Updates the kind_of_proto_story option in a story.
-DEPRECATED. This command is a no-op.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### StoryController_Annotate_Result {#StoryController_Annotate_Result}
