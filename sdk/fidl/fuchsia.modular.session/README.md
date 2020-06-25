@@ -14,7 +14,7 @@
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#132)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#135)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -42,7 +42,7 @@
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#123)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#126)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -172,7 +172,7 @@ Default: false</p>
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#141)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#144)*
 
 <p>Contains the configurations for the modular framework components.</p>
 
@@ -355,9 +355,10 @@ startup with PuppetMaster and FocusProvider services.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#AgentServiceIndexEntry'>AgentServiceIndexEntry</a>&gt;</code>
             </td>
-            <td><p>A list of supported services and the URL of the agent known to provide
-that service. Used by the Session Manager to implement
-<code>ComponentContext</code> method ConnectToAgentService().</p>
+            <td><p>A list of services mapped to the component URL that serves it.
+Valid components to specify here are agents or the session shell.
+Services listed here are available in the incoming namespaces for
+modules, shells, and agents.</p>
 </td>
         </tr><tr>
             <td>11</td>
@@ -368,6 +369,7 @@ that service. Used by the Session Manager to implement
             <td><p>A list of agent URLs that will cause the session to be restarted
 when they terminate. If an agent is not in this list, sessionmgr will
 restart it individually, preserving the session.</p>
+<p>The session shell is automatically added to this list.</p>
 </td>
         </tr></table>
 
