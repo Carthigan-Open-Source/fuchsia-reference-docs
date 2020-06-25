@@ -305,6 +305,24 @@ changes thereafter.</p>
 
 
 
+### SetPlaybackRate {#fuchsia.media.playback/Player.SetPlaybackRate}
+
+<p>Sets the rate to be used when the player is playing. <code>rate</code> must be positive. The
+<code>timeline_function</code> field of <code>PlayerStatus</code> indicates the actual rate when the player
+is playing.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>playback_rate</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+
 ### SetSource {#fuchsia.media.playback/Player.SetSource}
 
 <p>Sets the source for this player to use. If source is null, the player
@@ -588,7 +606,7 @@ transition.</p>
 ## **STRUCTS**
 
 ### PlayerStatus {#PlayerStatus}
-*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#46)*
+*Defined in [fuchsia.media.playback/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.playback/player.fidl#51)*
 
 <p>Player status information.</p>
 
