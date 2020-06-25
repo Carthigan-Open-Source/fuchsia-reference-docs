@@ -492,7 +492,7 @@ is running.</p>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#138)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#129)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
@@ -958,7 +958,7 @@ Type: <code>uint64</code>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#122)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#114)*
 
 <p>The configuration necessary to connect to a mirror.</p>
 
@@ -983,12 +983,11 @@ Type: <code>uint64</code>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>blob_key</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#RepositoryBlobKey'>RepositoryBlobKey</a></code>
+                <code></code>
             </td>
-            <td><p>The private (or symmetric) key used to decrypt blobs fetched from this mirror. Optional.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>4</td>
             <td><code>blob_mirror_url</code></td>
@@ -1209,22 +1208,6 @@ Optional, defaulting to 1.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
             <td></td>
-        </tr></table>
-
-### RepositoryBlobKey {#RepositoryBlobKey}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#116)*
-
-<p>A key used to decrypt blobs.</p>
-<p>The only supported algorithm at the moment is aes.</p>
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>aes_key</code></td>
-            <td>
-                <code>vector&lt;uint8&gt;</code>
-            </td>
-            <td><p>A raw aes key as binary data.</p>
-</td>
         </tr></table>
 
 ### RepositoryKeyConfig {#RepositoryKeyConfig}
