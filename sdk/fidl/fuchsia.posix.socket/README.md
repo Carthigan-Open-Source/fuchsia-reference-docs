@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BaseSocket {#BaseSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#36)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#37)*
 
 <p>A network socket.</p>
 <p>Once a socket has been retrieved from a <code>Provider</code>, this interface is then used to further
@@ -415,7 +415,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## DatagramSocket {#DatagramSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#59)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#60)*
 
 <p>A datagram socket.</p>
 <p>This type's <a class='link' href='../fuchsia.io.Node/'>fuchsia.io.Node</a>/<a class='link' href='../fuchsia.io.Node/#Describe'>Describe</a> method returns an eventpair which is used to signal
@@ -965,9 +965,30 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#92)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#106)*
 
 <p>Provider implements the POSIX sockets API.</p>
+
+### GetInterfaceAddresses {#fuchsia.posix.socket/Provider.GetInterfaceAddresses}
+
+<p>Requests a list of <a class='link' href='#fuchsia.posix.socket.InterfaceAddresses'>fuchsia.posix.socket.InterfaceAddresses</a>
+describing the network interfaces on the system.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>interfaces</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#InterfaceAddresses'>InterfaceAddresses</a>&gt;</code>
+            </td>
+        </tr></table>
 
 ### InterfaceIndexToName {#fuchsia.posix.socket/Provider.InterfaceIndexToName}
 
@@ -1057,7 +1078,7 @@ specified name doesn't exist.</p>
         </tr></table>
 
 ## StreamSocket {#StreamSocket}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#80)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#81)*
 
 <p>A stream socket.</p>
 <p>This type's <a class='link' href='../fuchsia.io.Node/'>fuchsia.io.Node</a>/<a class='link' href='../fuchsia.io.Node/#Describe'>Describe</a> method returns a socket which is used to transfer data
@@ -1519,7 +1540,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 ## **STRUCTS**
 
 ### BaseSocket_Bind_Response {#BaseSocket_Bind_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#40)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#41)*
 
 
 
@@ -1528,7 +1549,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### BaseSocket_Connect_Response {#BaseSocket_Connect_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#42)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#43)*
 
 
 
@@ -1537,7 +1558,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### BaseSocket_GetPeerName_Response {#BaseSocket_GetPeerName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#46)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#47)*
 
 
 
@@ -1553,7 +1574,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### BaseSocket_GetSockName_Response {#BaseSocket_GetSockName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#44)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#45)*
 
 
 
@@ -1569,7 +1590,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### BaseSocket_GetSockOpt_Response {#BaseSocket_GetSockOpt_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#50)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#51)*
 
 
 
@@ -1585,7 +1606,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### BaseSocket_SetSockOpt_Response {#BaseSocket_SetSockOpt_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#48)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#49)*
 
 
 
@@ -1594,7 +1615,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### DatagramSocket_RecvMsg_Response {#DatagramSocket_RecvMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#65)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#66)*
 
 
 
@@ -1631,7 +1652,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### DatagramSocket_SendMsg2_Response {#DatagramSocket_SendMsg2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#69)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#70)*
 
 
 
@@ -1647,7 +1668,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### DatagramSocket_SendMsg_Response {#DatagramSocket_SendMsg_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#67)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#68)*
 
 
 
@@ -1663,7 +1684,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### DatagramSocket_Shutdown_Response {#DatagramSocket_Shutdown_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#63)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#64)*
 
 
 
@@ -1672,7 +1693,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#98)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#112)*
 
 
 
@@ -1688,7 +1709,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#101)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#115)*
 
 
 
@@ -1704,7 +1725,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_Socket2_Response {#Provider_Socket2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#94)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#108)*
 
 
 
@@ -1720,7 +1741,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### StreamSocket_Accept_Response {#StreamSocket_Accept_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#87)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#88)*
 
 
 
@@ -1736,7 +1757,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### StreamSocket_Listen_Response {#StreamSocket_Listen_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#85)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#86)*
 
 
 
@@ -1748,12 +1769,59 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 
 
+## **TABLES**
+
+### InterfaceAddresses {#InterfaceAddresses}
+
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#92)*
+
+<p>Holds information about an interface and its addresses.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>ID of the interface.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='#interface_name'>interface_name</a></code>
+            </td>
+            <td><p>Name of the interface.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Contains the interface flags, as returned by the SIOCGIFFLAGS ioctl
+operation.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a>&gt;</code>
+            </td>
+            <td><p>All addresses currently assigned to the interface.</p>
+</td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
 ### BaseSocket_Bind_Result {#BaseSocket_Bind_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#40)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#41)*
 
 
 <table>
@@ -1772,7 +1840,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### BaseSocket_Connect_Result {#BaseSocket_Connect_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#42)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#43)*
 
 
 <table>
@@ -1791,7 +1859,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### BaseSocket_GetPeerName_Result {#BaseSocket_GetPeerName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#46)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#47)*
 
 
 <table>
@@ -1810,7 +1878,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### BaseSocket_GetSockName_Result {#BaseSocket_GetSockName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#44)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#45)*
 
 
 <table>
@@ -1829,7 +1897,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### BaseSocket_GetSockOpt_Result {#BaseSocket_GetSockOpt_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#50)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#51)*
 
 
 <table>
@@ -1848,7 +1916,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### BaseSocket_SetSockOpt_Result {#BaseSocket_SetSockOpt_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#48)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#49)*
 
 
 <table>
@@ -1867,7 +1935,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### DatagramSocket_RecvMsg_Result {#DatagramSocket_RecvMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#65)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#66)*
 
 
 <table>
@@ -1886,7 +1954,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### DatagramSocket_SendMsg2_Result {#DatagramSocket_SendMsg2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#69)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#70)*
 
 
 <table>
@@ -1905,7 +1973,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### DatagramSocket_SendMsg_Result {#DatagramSocket_SendMsg_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#67)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#68)*
 
 
 <table>
@@ -1924,7 +1992,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### DatagramSocket_Shutdown_Result {#DatagramSocket_Shutdown_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#63)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#64)*
 
 
 <table>
@@ -1943,7 +2011,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#98)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#112)*
 
 
 <table>
@@ -1962,7 +2030,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#101)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#115)*
 
 
 <table>
@@ -1981,7 +2049,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### Provider_Socket2_Result {#Provider_Socket2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#94)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#108)*
 
 
 <table>
@@ -2000,7 +2068,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### StreamSocket_Accept_Result {#StreamSocket_Accept_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#87)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#88)*
 
 
 <table>
@@ -2019,7 +2087,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ### StreamSocket_Listen_Result {#StreamSocket_Listen_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#85)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#86)*
 
 
 <table>
@@ -2045,7 +2113,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INTERFACE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#20">INTERFACE_NAME_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#21">INTERFACE_NAME_LENGTH</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -2062,19 +2130,19 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="interface_name">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#23">interface_name</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#24">interface_name</a></td>
             <td>
                 <code>string</code>[<code><a class='link' href='#INTERFACE_NAME_LENGTH'>INTERFACE_NAME_LENGTH</a></code>]</td>
             <td><p>An interface name as a sequence of bytes.</p>
 </td>
         </tr><tr id="sockaddr">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#11">sockaddr</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#12">sockaddr</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>Chosen to match <code>sizeof(struct sockaddr_storage)</code>.</p>
 </td>
         </tr><tr id="sockopt">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#16">sockopt</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#17">sockopt</a></td>
             <td>
                 <code>vector</code></td>
             <td><p>Chosen to be large enough to hold whatever we might want to cram in it. So long as we support
