@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#181)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#184)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
@@ -240,6 +240,44 @@ Once this event is called, the execution context is destroyed.</p>
             </td>
         </tr></table>
 
+### OnResult {#fuchsia.shell/Shell.OnResult}
+
+<p>Called when an execution context has a result (emit_result instruction). If the result is
+too big to fit into one message, this event is called several times.
+This event can be called several times for one context if several emit_result instructions
+are used.</p>
+<ul>
+<li><code>context_id</code> the execution context id.</li>
+<li><code>nodes</code> the nodes of the result. The last node of OnResult for which partial_result is
+false is the root node which defines the result (all the other nodes are children of
+this node). All nodes are implicitly numbered starting at one for the first node in the
+vector.</li>
+<li><code>partial_result</code> if true, the result is partial and at least one other event will be
+called. All the nodes must be used to reconstruct the original value.</li>
+</ul>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>context_id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
+            <td><code>nodes</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>partial_result</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
 ### OnTextResult {#fuchsia.shell/Shell.OnTextResult}
 
 <p>Called when an execution context has a textual result. If the result is too big to fit
@@ -368,7 +406,7 @@ There is no negative zero. That means that, for zero, negative should be false.<
 </table>
 
 ### NodeDefinition {#NodeDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#158)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#161)*
 
 <p>Defines a node which has to be inserted in the AST. The node will stay pending until it is used
 by another node.</p>
@@ -771,7 +809,15 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
-            <td><p>The value of a previously defined variable;</p>
+            <td><p>The value of a previously defined variable. The node id refers to the variable_definition's
+node id.</p>
+</td>
+        </tr><tr>
+            <td><code>emit_result</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>Emits a result. The value of the expression is sent back to the client using OnResult.</p>
 </td>
         </tr><tr>
             <td><code>addition</code></td>
