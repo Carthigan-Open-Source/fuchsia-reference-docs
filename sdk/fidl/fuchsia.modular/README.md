@@ -1756,76 +1756,6 @@ shell, base shell, story shell.</p>
         </tr>
 </table>
 
-### CreateLinkInfo {#CreateLinkInfo}
-*Defined in [fuchsia.modular/create_link.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_link.fidl#10)*
-
-<p>Defines the attributes for a Link when the Link is created.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>initial_data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td><p>Passed as root_json argument to StoryProvider.CreateStoryWithInfo()
-Link.Set() to set the value in the root link of the new Story's primary
-module.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>allowed_types</code></td>
-            <td>
-                <code><a class='link' href='#LinkAllowedTypes'>LinkAllowedTypes</a>?</code>
-            </td>
-            <td><p>If <code>allowed_types</code> is null, the Link contains JSON. No schema validation
-is performed.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateModuleParameterMapEntry {#CreateModuleParameterMapEntry}
-*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#13)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>key</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>value</code></td>
-            <td>
-                <code><a class='link' href='#CreateModuleParameterInfo'>CreateModuleParameterInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CreateModuleParameterMapInfo {#CreateModuleParameterMapInfo}
-*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#8)*
-
-<p>Module parameters are named pointers to link instances.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>property_info</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#CreateModuleParameterMapEntry'>CreateModuleParameterMapEntry</a>&gt;?</code>
-            </td>
-            <td><p>Contains instructions to create each name in the parameter map.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ExecuteResult {#ExecuteResult}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#37)*
 
@@ -2010,53 +1940,6 @@ with the data for this parameter under a link called <code>name</code>.</p>
             </td>
             <td><p>The data that will be passed to the intent handler.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LinkAllowedTypes {#LinkAllowedTypes}
-*Defined in [fuchsia.modular/create_link.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_link.fidl#21)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>allowed_entity_types</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The Link must contain an Entity (see Link.SetEntity()) that has at least
-one of <code>allowed_entity_types</code> in its <code>Entity.GetTypes()</code> return value.</p>
-<p>If empty, allows any Entity type.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### LinkPath {#LinkPath}
-*Defined in [fuchsia.modular/link_path.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/module/link_path.fidl#12)*
-
-<p>Addresses a Link within a story. A LinkPath struct should be treated as an
-opaque unique identifier of a link instance.  The <code>module_path</code> and
-<code>link_name</code> components are leftovers from legacy code and have no external
-meaning.
-TODO(thatguy,lindkvist): Replace this structure with a vector&lt;&gt;. MI4-1021</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>module_path</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>link_name</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -3151,27 +3034,6 @@ user-defined, and not enforced by the framework.</p>
             <td><code>buffer</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### CreateModuleParameterInfo {#CreateModuleParameterInfo}
-*Defined in [fuchsia.modular/create_module_parameter_map.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/create_module_parameter_map.fidl#18)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>link_path</code></td>
-            <td>
-                <code><a class='link' href='#LinkPath'>LinkPath</a></code>
-            </td>
-            <td><p>Instructs parameter map initialization to either use an existing Link
-(<code>link_path</code> is set) or create a new Link (<code>create_link</code> is set).</p>
-</td>
-        </tr><tr>
-            <td><code>create_link</code></td>
-            <td>
-                <code><a class='link' href='#CreateLinkInfo'>CreateLinkInfo</a></code>
             </td>
             <td></td>
         </tr></table>
