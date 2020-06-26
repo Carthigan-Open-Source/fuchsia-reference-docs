@@ -807,10 +807,10 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>variable</code></td>
             <td>
-                <code><a class='link' href='#NodeId'>NodeId</a></code>
+                <code>string</code>
             </td>
-            <td><p>The value of a previously defined variable. The node id refers to the variable_definition's
-node id.</p>
+            <td><p>The value of a previously defined variable. It refers to a previously created variable
+definition using its name.</p>
 </td>
         </tr><tr>
             <td><code>emit_result</code></td>
