@@ -38,6 +38,22 @@ a signel <code>FacadeProvider</code> instance.
 NOTE: The current implementation uses ComponentsV1 and only supports a single <code>FacadeProvider</code>
 instance. This is intended to change and may result in changes to the protocol.</p>
 
+### Cleanup {#fuchsia.testing.sl4f/FacadeProvider.Cleanup}
+
+<p>Cleans up any resources and transient state associated with SL4F facades hosted by this
+<code>FacadeProvider</code>. Returns on completion.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Execute {#fuchsia.testing.sl4f/FacadeProvider.Execute}
 
 <p>Executes ‘command’ on ‘facade’. Returns an optional result JSON blob and error string.</p>
@@ -93,6 +109,21 @@ instance. This is intended to change and may result in changes to the protocol.<
         </tr></table>
 
 
+
+### Print {#fuchsia.testing.sl4f/FacadeProvider.Print}
+
+<p>Prints the state of all facades hosted by this <code>FacadeProvider</code>. Returns on completion.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
