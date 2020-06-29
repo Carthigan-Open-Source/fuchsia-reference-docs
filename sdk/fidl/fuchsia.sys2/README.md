@@ -781,10 +781,10 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
         </tr>
 </table>
 
-### RealmRef {#RealmRef}
+### ParentRef {#ParentRef}
 *Defined in [fuchsia.sys2/relative_refs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/relative_refs.fidl#21)*
 
-<p>A reference to a component’s containing realm, i.e. the parent component.</p>
+<p>A reference to a component’s parent instance.</p>
 
 
 <table>
@@ -3310,9 +3310,9 @@ component.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>realm</code></td>
+            <td><code>parent</code></td>
             <td>
-                <code><a class='link' href='#RealmRef'>RealmRef</a></code>
+                <code><a class='link' href='#ParentRef'>ParentRef</a></code>
             </td>
             <td></td>
         </tr><tr>
