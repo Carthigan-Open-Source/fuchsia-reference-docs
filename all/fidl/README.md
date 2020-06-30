@@ -545,6 +545,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.device.inspect.test/index">fuchsia.device.inspect.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.device.instancelifecycle.test/index">fuchsia.device.instancelifecycle.test</a></td>
     <td></td>
 </tr>

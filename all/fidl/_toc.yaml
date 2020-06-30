@@ -269,6 +269,8 @@ toc:
     path: /reference/fidl/fuchsia.device
   - title: fuchsia.device.devhost.test
     path: /reference/fidl/fuchsia.device.devhost.test
+  - title: fuchsia.device.inspect.test
+    path: /reference/fidl/fuchsia.device.inspect.test
   - title: fuchsia.device.instancelifecycle.test
     path: /reference/fidl/fuchsia.device.instancelifecycle.test
   - title: fuchsia.device.lifecycle.test
