@@ -112,7 +112,7 @@
 
 
 ## TicTacToe {#TicTacToe}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#59)*
+*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#64)*
 
 
 ### MakeMove {#fuchsia.examples/TicTacToe.MakeMove}
@@ -184,7 +184,7 @@
 ## **STRUCTS**
 
 ### Color {#Color}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#31)*
+*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#36)*
 
 
 
@@ -207,7 +207,7 @@
 </table>
 
 ### GameState {#GameState}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#56)*
+*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#61)*
 
 
 
@@ -222,7 +222,7 @@
 ### LocationType {#LocationType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#23)*
+*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#28)*
 
 
 
@@ -248,7 +248,7 @@ Type: <code>uint32</code>
 ### User {#User}
 
 
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#46)*
+*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#51)*
 
 
 
@@ -282,7 +282,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### JsonValue {#JsonValue}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#38)*
+*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#43)*
 
 
 <table>
@@ -335,7 +335,7 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BOARD_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#10">BOARD_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#15">BOARD_SIZE</a></td>
             <td>
                     <code>9</code>
                 </td>
@@ -351,7 +351,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
     <tr id="NAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#11">NAME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#16">NAME</a></td>
             <td><code>Tic-Tac-Toe</code></td>
                     <td><code>String</code></td>
             <td></td>
