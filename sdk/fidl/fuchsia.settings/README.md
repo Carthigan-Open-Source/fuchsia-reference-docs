@@ -209,26 +209,6 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Display.Watch}
-
-<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Display_Watch_Result'>Display_Watch_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Watch2 {#fuchsia.settings/Display.Watch2}
 
 <p>Gets the current [DisplaySettings]. Returns immediately on first call;
@@ -249,31 +229,6 @@ will be closed.</p>
             <td><code>settings</code></td>
             <td>
                 <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
-            </td>
-        </tr></table>
-
-### WatchLightSensor {#fuchsia.settings/Display.WatchLightSensor}
-
-<p>DEPRECATED: new watches should use WatchLightSensor2.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>delta</code></td>
-            <td>
-                <code>float32</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Display_WatchLightSensor_Result'>Display_WatchLightSensor_Result</a></code>
             </td>
         </tr></table>
 
@@ -839,44 +794,12 @@ will be closed.</p>
 </table>
 
 ### Display_Set_Response {#Display_Set_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#32)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Display_WatchLightSensor_Response {#Display_WatchLightSensor_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#29)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>light_sensor_data</code></td>
-            <td>
-                <code><a class='link' href='#LightSensorData'>LightSensorData</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### Display_Watch_Response {#Display_Watch_Response}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#DisplaySettings'>DisplaySettings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### DoNotDisturb_Set_Response {#DoNotDisturb_Set_Response}
@@ -1219,7 +1142,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#71)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#61)*
 
 
 
@@ -1538,7 +1461,7 @@ is currently running. Read-only field, cannot be set by client.</p>
 ### DisplaySettings {#DisplaySettings}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#52)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
 
 <p>DisplaySettings are used to determine the output state of the display.
 The display can be toggled between two modes, auto-brightness on and
@@ -1741,7 +1664,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#63)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#53)*
 
 
 
@@ -1960,7 +1883,7 @@ regardless of <code>level</code>.</p>
         </tr></table>
 
 ### Display_Set_Result {#Display_Set_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#42)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#32)*
 
 
 <table>
@@ -1968,44 +1891,6 @@ regardless of <code>level</code>.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Display_Set_Response'>Display_Set_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Display_WatchLightSensor_Result {#Display_WatchLightSensor_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#29)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Display_WatchLightSensor_Response'>Display_WatchLightSensor_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Display_Watch_Result {#Display_Watch_Result}
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#17)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Display_Watch_Response'>Display_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
