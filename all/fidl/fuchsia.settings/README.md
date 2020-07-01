@@ -735,6 +735,82 @@ will be closed.</p>
             </td>
         </tr></table>
 
+## System {#System}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#12)*
+
+<p>Settings related to the general system.</p>
+<p>Supported SettingsEpitaph enums:
+REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
+
+### Set {#fuchsia.settings/System.Set}
+
+<p>Changes the settings specified in [SystemSettings]. Any field not set in the table will
+not perform any system operation.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SystemSettings'>SystemSettings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#System_Set_Result'>System_Set_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch {#fuchsia.settings/System.Watch}
+
+<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#System_Watch_Result'>System_Watch_Result</a></code>
+            </td>
+        </tr></table>
+
+### Watch2 {#fuchsia.settings/System.Watch2}
+
+<p>Gets the current [SystemSettings]. Returns immediately on first call;
+subsequent calls return when the value changes.</p>
+<p>If this call fails, it is considered a fatal error and the channel
+will be closed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SystemSettings'>SystemSettings</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
@@ -852,6 +928,31 @@ will be closed.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### System_Set_Response {#System_Set_Response}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#27)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### System_Watch_Response {#System_Watch_Response}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#SystemSettings'>SystemSettings</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 
@@ -1100,6 +1201,32 @@ Type: <code>uint32</code>
             <td><code>SIMPLE</code></td>
             <td><code>3</code></td>
             <td><p>Light can only be turned on or off.</p>
+</td>
+        </tr></table>
+
+### LoginOverride {#LoginOverride}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#37)*
+
+<p>What preferred login behavior has been set.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>1</code></td>
+            <td><p>No override has been set.</p>
+</td>
+        </tr><tr>
+            <td><code>AUTOLOGIN_GUEST</code></td>
+            <td><code>2</code></td>
+            <td><p>Do not require an account and login always as guest.</p>
+</td>
+        </tr><tr>
+            <td><code>AUTH_PROVIDER</code></td>
+            <td><code>3</code></td>
+            <td><p>Requires a provisioned account through auth provider.</p>
 </td>
         </tr></table>
 
@@ -1756,6 +1883,26 @@ over during setup.</p>
 </td>
         </tr></table>
 
+### SystemSettings {#SystemSettings}
+
+
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#31)*
+
+<p>Settings related to the general system.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#LoginOverride'>LoginOverride</a></code>
+            </td>
+            <td><p>If set, indicates a login behavior specified at runtime.</p>
+</td>
+        </tr></table>
+
 ### Volume {#Volume}
 
 
@@ -2038,6 +2185,44 @@ to 255, where 0 means the light is off.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Setup_Set_Response'>Setup_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### System_Set_Result {#System_Set_Result}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#27)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#System_Set_Response'>System_Set_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### System_Watch_Result {#System_Watch_Result}
+*Defined in [fuchsia.settings/system.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/system.fidl#15)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#System_Watch_Response'>System_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
