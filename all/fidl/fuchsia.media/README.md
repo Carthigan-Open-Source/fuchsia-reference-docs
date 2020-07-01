@@ -5077,7 +5077,7 @@ a decryptor.</li>
 ### FormatDetails {#FormatDetails}
 
 
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#646)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#658)*
 
 <p>FormatDetails</p>
 <p>This describes/details the format on input or output of a StreamProcessor
@@ -5291,6 +5291,43 @@ the requested bitrate.</p>
                 <code>uint32</code>
             </td>
             <td><p>Largest allowed value for quantization of predicted frames.</p>
+</td>
+        </tr></table>
+
+### HevcEncoderSettings {#HevcEncoderSettings}
+
+
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#614)*
+
+<p>Settings for HEVC/H265 Encoders.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>bit_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Target bits per second for encoded stream. Defaults to 200,000 if
+omitted.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>frame_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Target frames per second for encoded stream. Defaults to 30 if omitted.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>gop_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Number of pictures per keyframe. Defaults to 8 if omitted.</p>
 </td>
         </tr></table>
 
@@ -6547,7 +6584,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### EncoderSettings {#EncoderSettings}
-*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#615)*
+*Defined in [fuchsia.media/stream_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#626)*
 
 <p>Settings for encoders that tell them how to encode raw
 formats.</p>
@@ -6569,6 +6606,12 @@ formats.</p>
             <td><code>h264</code></td>
             <td>
                 <code><a class='link' href='#H264EncoderSettings'>H264EncoderSettings</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>hevc</code></td>
+            <td>
+                <code><a class='link' href='#HevcEncoderSettings'>HevcEncoderSettings</a></code>
             </td>
             <td></td>
         </tr></table>
