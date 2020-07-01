@@ -38,28 +38,6 @@ no-op, and will not make any changes.</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Accessibility.Watch}
-
-<p>This call may fail if AccessibilitySettings are not accessible, possibly because of file
-system errors, not being supported on this product, or general service failures.</p>
-<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Accessibility_Watch_Result'>Accessibility_Watch_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Watch2 {#fuchsia.settings/Accessibility.Watch2}
 
 <p>Gets the current value of all accessibility settings. Returns
@@ -827,28 +805,12 @@ will be closed.</p>
 ## **STRUCTS**
 
 ### Accessibility_Set_Response {#Accessibility_Set_Response}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#28)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Accessibility_Watch_Response {#Accessibility_Watch_Response}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#AccessibilitySettings'>AccessibilitySettings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Audio_Set_Response {#Audio_Set_Response}
@@ -1035,7 +997,7 @@ calculates and changes the volume. The volume is not stored for this source.</p>
 ### CaptionFontFamily {#CaptionFontFamily}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#108)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#100)*
 
 <p>Font family groups for closed captions, specified by 47 CFR §79.102(k).</p>
 
@@ -1078,7 +1040,7 @@ Type: <code>uint32</code>
 ### ColorBlindnessType {#ColorBlindnessType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#61)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#53)*
 
 
 
@@ -1109,7 +1071,7 @@ light.</p>
 ### EdgeStyle {#EdgeStyle}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#120)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#112)*
 
 <p>Edge style for fonts as specified in 47 CFR §79.103(c)(7)</p>
 
@@ -1314,7 +1276,7 @@ Type: <code>uint32</code>
 ### AccessibilitySettings {#AccessibilitySettings}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#40)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#32)*
 
 <p>Supported accessibility settings.</p>
 
@@ -1458,7 +1420,7 @@ one AudioStreamSettings for each fuchsia.media.AudioRenderUsage.</p>
 ### CaptionFontStyle {#CaptionFontStyle}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#95)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#87)*
 
 <p>Font, size, and color of closed captions text.</p>
 
@@ -1503,7 +1465,7 @@ establishes).</p>
 ### CaptionsSettings {#CaptionsSettings}
 
 
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#77)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#69)*
 
 <p>What kind of sources get closed captions, and how they look.</p>
 
@@ -1941,7 +1903,7 @@ regardless of <code>level</code>.</p>
 ## **UNIONS**
 
 ### Accessibility_Set_Result {#Accessibility_Set_Result}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#36)*
+*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#28)*
 
 
 <table>
@@ -1949,25 +1911,6 @@ regardless of <code>level</code>.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Accessibility_Set_Response'>Accessibility_Set_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Accessibility_Watch_Result {#Accessibility_Watch_Result}
-*Defined in [fuchsia.settings/accessibility.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/accessibility.fidl#20)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Accessibility_Watch_Response'>Accessibility_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
