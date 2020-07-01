@@ -1224,6 +1224,30 @@ deleted if new value is null.</p>
             </td>
         </tr></table>
 
+### WatchAnnotations {#fuchsia.modular/StoryPuppetMaster.WatchAnnotations}
+
+<p>Returns the annotations attached to this story.</p>
+<p>This is a &quot;hanging get&quot; that returns the current annotations on
+first call, and on subsequent calls returns the full set of
+annotations once they are updated.</p>
+<p>Returns AnnotationError.NOT_FOUND if the story does not exist.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#StoryPuppetMaster_WatchAnnotations_Result'>StoryPuppetMaster_WatchAnnotations_Result</a></code>
+            </td>
+        </tr></table>
+
 ## StoryShell {#StoryShell}
 *Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/story_shell.fidl#21)*
 
@@ -2180,6 +2204,22 @@ StoryProvider#GetStories.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### StoryPuppetMaster_WatchAnnotations_Response {#StoryPuppetMaster_WatchAnnotations_Response}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#116)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[100]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
 </table>
 
 ### SurfaceInfo {#SurfaceInfo}
@@ -3187,6 +3227,25 @@ to control a story.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#ConfigureStoryError'>ConfigureStoryError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### StoryPuppetMaster_WatchAnnotations_Result {#StoryPuppetMaster_WatchAnnotations_Result}
+*Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#116)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#StoryPuppetMaster_WatchAnnotations_Response'>StoryPuppetMaster_WatchAnnotations_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#AnnotationError'>AnnotationError</a></code>
             </td>
             <td></td>
         </tr></table>
