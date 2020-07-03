@@ -31,8 +31,28 @@ rest.</p>
             </td>
         </tr></table>
 
+### GetWeaveCertificate {#fuchsia.weave/FactoryDataManager.GetWeaveCertificate}
+
+<p>Returns the factory provisioned Weave certificate in PEM format.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#FactoryDataManager_GetWeaveCertificate_Result'>FactoryDataManager_GetWeaveCertificate_Result</a></code>
+            </td>
+        </tr></table>
+
 ## FactoryDataManagerV2 {#FactoryDataManagerV2}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#37)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#40)*
 
 <p>This protocol is used to retrieve factory data that may be encrypted at
 rest. Transitional protocol to avoid breaking SDK users.</p>
@@ -276,7 +296,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 ## **STRUCTS**
 
 ### FactoryDataManagerV2_GetPairingCode_Response {#FactoryDataManagerV2_GetPairingCode_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#39)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#42)*
 
 
 
@@ -292,7 +312,7 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
 </table>
 
 ### FactoryDataManagerV2_GetWeaveCertificate_Response {#FactoryDataManagerV2_GetWeaveCertificate_Response}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#42)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#45)*
 
 
 
@@ -317,6 +337,22 @@ cause the channel to be closed with <code>ZX_ERR_BAD_STATE</code>.</p>
             <td><code>pairing_code</code></td>
             <td>
                 <code>vector&lt;uint8&gt;[16]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### FactoryDataManager_GetWeaveCertificate_Response {#FactoryDataManager_GetWeaveCertificate_Response}
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>certificate</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -511,7 +547,7 @@ has been completed as expected as specified in the configuration.</p>
 ## **UNIONS**
 
 ### FactoryDataManagerV2_GetPairingCode_Result {#FactoryDataManagerV2_GetPairingCode_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#39)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#42)*
 
 
 <table>
@@ -530,7 +566,7 @@ has been completed as expected as specified in the configuration.</p>
         </tr></table>
 
 ### FactoryDataManagerV2_GetWeaveCertificate_Result {#FactoryDataManagerV2_GetWeaveCertificate_Result}
-*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#42)*
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#45)*
 
 
 <table>
@@ -557,6 +593,25 @@ has been completed as expected as specified in the configuration.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#FactoryDataManager_GetPairingCode_Response'>FactoryDataManager_GetPairingCode_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FactoryDataManager_GetWeaveCertificate_Result {#FactoryDataManager_GetWeaveCertificate_Result}
+*Defined in [fuchsia.weave/auth.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/auth.fidl#34)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#FactoryDataManager_GetWeaveCertificate_Response'>FactoryDataManager_GetWeaveCertificate_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
