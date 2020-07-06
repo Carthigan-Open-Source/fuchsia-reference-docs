@@ -7,8 +7,33 @@
 
 ## **STRUCTS**
 
+### AntennaId {#AntennaId}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#69)*
+
+<p>Identifier for antenna.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>freq</code></td>
+            <td>
+                <code><a class='link' href='#AntennaFreq'>AntennaFreq</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>index</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td><p>0 indexed antenna number of freq.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ApMlmeStats {#ApMlmeStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#49)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#181)*
 
 
 
@@ -24,7 +49,7 @@
 </table>
 
 ### ClientMlmeStats {#ClientMlmeStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#39)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#163)*
 
 
 
@@ -77,6 +102,38 @@
                 <code><a class='link' href='#RssiStats'>RssiStats</a></code>
             </td>
             <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>noise_floor_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#NoiseFloorHistogram'>NoiseFloorHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Noise floor histogram(s).</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rssi_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RssiHistogram'>RssiHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Received signal strength indicator (RSSI) histogram(s).</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rx_rate_index_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#RxRateIndexHistogram'>RxRateIndexHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Received rate index histogram(s).</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>snr_histograms</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#SnrHistogram'>SnrHistogram</a>&gt;[8]</code>
+            </td>
+            <td><p>Signal to noise ratio (SNR) histogram(s).</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -141,8 +198,35 @@
         </tr>
 </table>
 
+### HistBucket {#HistBucket}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#40)*
+
+<p>Histogram bucket.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>bucket_index</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Index into a lookup table for each histogram type. The lookup table for each type is
+described below in the comments for each type.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>num_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The count of samples in the bucket.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### IfaceStats {#IfaceStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#60)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#192)*
 
 
 
@@ -161,6 +245,50 @@
             </td>
             <td></td>
             <td>No default</td>
+        </tr>
+</table>
+
+### NoiseFloorHistogram {#NoiseFloorHistogram}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#83)*
+
+<p>Histogram for noise floor samples.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#HistScope'>HistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>noise_floor_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HistBucket'>HistBucket</a>&gt;[255]</code>
+            </td>
+            <td><p>Sparse histogram of noise floor of current channel in dBm. Each sample's bucket_index is an
+index into this list of dBm values: [-255, -254, ... -1]. For example, if
+noise_floor_samples contains a HistBucket with bucket_index = 165 and num_samples = 50, that
+means there were 50 frames counted that had a noise floor of -90 dBm.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>0</td>
         </tr>
 </table>
 
@@ -215,6 +343,50 @@
         </tr>
 </table>
 
+### RssiHistogram {#RssiHistogram}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#131)*
+
+<p>Histogram for received signal strength indicator (RSSI).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#HistScope'>HistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rssi_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HistBucket'>HistBucket</a>&gt;[255]</code>
+            </td>
+            <td><p>Sparse histogram of RSSI of AP in dBm. Each sample's bucket_index is an index
+into this list of dBm values: [-255, -254, ... -1]. For example, if rssi_samples
+contains a HistBucket with bucket_index = 225 and num_samples = 50, that means
+there were 50 frames counted that had a signal level of -30 dBm.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>0</td>
+        </tr>
+</table>
+
 ### RssiStats {#RssiStats}
 *Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#34)*
 
@@ -234,7 +406,157 @@ where r is defined in [-128, 0] in dBm.</p>
         </tr>
 </table>
 
+### RxRateIndexHistogram {#RxRateIndexHistogram}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#97)*
 
+<p>Histogram for received data rate.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#HistScope'>HistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>rx_rate_index_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HistBucket'>HistBucket</a>&gt;[196]</code>
+            </td>
+            <td><p>Sparse histogram of count of received frames for each rate. Each sample's bucket_index is an
+index into this lookup table:
+0-3: B-MCS 0-3
+4-11: G-MCS 0-7
+12-27: N-MCS 0-15 (BW20)
+28-43: N-MCS 0-15 (BW40)
+44-59: N-MCS 0-15 (BW20:SGI)
+60-75: N-MCS 0-15 (BW40:SGI)
+76-85: AC-MCS 0-9 (VHT:BW20:NSS1)
+86-95: AC-MCS 0-9 (VHT:BW20:NSS2)
+96-105: AC-MCS 0-9 (VHT:BW40:NSS1)
+106-115: AC-MCS 0-9 (VHT:BW40:NSS2)
+116-125: AC-MCS 0-9 (VHT:BW80:NSS1)
+126-135: AC-MCS 0-9 (VHT:BW80:NSS2)
+136-145: AC-MCS 0-9 (VHT:BW20:NSS1:SGI)
+146-155: AC-MCS 0-9 (VHT:BW20:NSS2:SGI)
+156-165: AC-MCS 0-9 (VHT:BW40:NSS1:SGI)
+166-175: AC-MCS 0-9 (VHT:BW40:NSS2:SGI)
+176-185: AC-MCS 0-9 (VHT:BW80:NSS1:SGI)
+186-195: AC-MCS 0-9 (VHT:BW80:NSS2:SGI)</p>
+<p>For example, if rx_rate_index_samples contains a HistBucket with bucket_index = 75
+and num_samples = 50, that means there were 50 frames counted that had a rate corresponding
+to N-MCS 15 (BW40:SGI).</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>0</td>
+        </tr>
+</table>
+
+### SnrHistogram {#SnrHistogram}
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#145)*
+
+<p>Histogram for signal to noise ratio (SNR).</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hist_scope</code></td>
+            <td>
+                <code><a class='link' href='#HistScope'>HistScope</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>antenna_id</code></td>
+            <td>
+                <code><a class='link' href='#AntennaId'>AntennaId</a>?</code>
+            </td>
+            <td><p>If hist_scope is PER_ANTENNA, antenna_id must be provided.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>snr_samples</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#HistBucket'>HistBucket</a>&gt;[256]</code>
+            </td>
+            <td><p>Sparse histogram of signal to noise ratio in dB. Each sample's bucket_index is an index
+into this list of dB values: [0, 1, ... 255]. For example, if snr_samples contains a
+HistBucket with value = 60 and num_samples = 50, that means there were 50 frames
+counted that had a SNR of 60 dB.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>invalid_samples</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Count of invalid samples encountered, if any.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### AntennaFreq {#AntennaFreq}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#61)*
+
+<p>Antenna frequency.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ANTENNA_2_G</code></td>
+            <td><code>1</code></td>
+            <td><p>2.4 GHz.</p>
+</td>
+        </tr><tr>
+            <td><code>ANTENNA_5_G</code></td>
+            <td><code>2</code></td>
+            <td><p>5 GHz.</p>
+</td>
+        </tr></table>
+
+### HistScope {#HistScope}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#77)*
+
+<p>The scope of the histogram, e.g. if the histogram contains data for the entire station, or has
+data for just a single antenna.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>STATION</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>PER_ANTENNA</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
 
 
 
@@ -243,7 +565,7 @@ where r is defined in [-128, 0] in dBm.</p>
 ## **UNIONS**
 
 ### MlmeStats {#MlmeStats}
-*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#55)*
+*Defined in [fuchsia.wlan.stats/wlan_stats.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#187)*
 
 
 <table>
@@ -268,7 +590,57 @@ where r is defined in [-128, 0] in dBm.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="RSSI_BINS">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_HISTOGRAMS_PER_TYPE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#161">MAX_HISTOGRAMS_PER_TYPE</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>For each histogram type (e.g. RSSI), there can be multiple histograms up to this limit. For
+example, an interface might have 1 histogram for station-wide RSSI, but also 1 for each of the
+antennas used by the interface.</p>
+</td>
+        </tr>
+    <tr id="MAX_NOISE_FLOOR_SAMPLES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#52">MAX_NOISE_FLOOR_SAMPLES</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>All histograms have a fixed number of buckets. To save space, each histogram type
+uses a vector to hold only non-empty buckets (a sparse histogram), with these constants as the
+max size of each vector.
+Noise floor values range from -255 to -1 dBm.</p>
+</td>
+        </tr>
+    <tr id="MAX_RSSI_SAMPLES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#56">MAX_RSSI_SAMPLES</a></td>
+            <td>
+                    <code>255</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>RSSI values range from -255 to -1 dBm.</p>
+</td>
+        </tr>
+    <tr id="MAX_RX_RATE_INDEX_SAMPLES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#54">MAX_RX_RATE_INDEX_SAMPLES</a></td>
+            <td>
+                    <code>196</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Size of RxRateIndexHistogram lookup table (see comments in RxRateIndexHistogram).</p>
+</td>
+        </tr>
+    <tr id="MAX_SNR_SAMPLES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#58">MAX_SNR_SAMPLES</a></td>
+            <td>
+                    <code>256</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>SNR values range from 0 to 255 dB.</p>
+</td>
+        </tr>
+    <tr id="RSSI_BINS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.stats/wlan_stats.fidl#29">RSSI_BINS</a></td>
             <td>
                     <code>129</code>

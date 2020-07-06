@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousMethods {#DangerousMethods}
-*Defined in [fidl.test.dangerous.method.names.lower/fidl.test.dangerous.method.names.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.method.names.lower.test.fidl#7)*
+*Defined in [fidl.test.dangerous.method.names.lower/fidl.test.dangerous.method.names.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/dangerous_identifiers/fidl/fidl.test.dangerous.method.names.lower.test.fidl#7)*
 
 
 ### abstract {#fidl.test.dangerous.method.names.lower/DangerousMethods.abstract}

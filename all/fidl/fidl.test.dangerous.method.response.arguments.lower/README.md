@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## DangerousResponseArguments {#DangerousResponseArguments}
-*Defined in [fidl.test.dangerous.method.response.arguments.lower/fidl.test.dangerous.method.response.arguments.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.method.response.arguments.lower.test.fidl#8)*
+*Defined in [fidl.test.dangerous.method.response.arguments.lower/fidl.test.dangerous.method.response.arguments.lower.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/dangerous_identifiers/fidl/fidl.test.dangerous.method.response.arguments.lower.test.fidl#8)*
 
 
 ### Method0 {#fidl.test.dangerous.method.response.arguments.lower/DangerousResponseArguments.Method0}
@@ -4095,7 +4095,7 @@
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="argtype">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/garnet/tests/fidl-dangerous-identifiers/fidl/fidl.test.dangerous.method.response.arguments.lower.test.fidl#6">argtype</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/dangerous_identifiers/fidl/fidl.test.dangerous.method.response.arguments.lower.test.fidl#6">argtype</a></td>
             <td>
                 <code>uint32</code></td>
             <td></td>
