@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fuchsia.examples/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.fidl#10)*
+*Defined in [fuchsia.examples/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#10)*
 
 
 ### EchoString {#fuchsia.examples/Echo.EchoString}
@@ -64,7 +64,7 @@
 
 
 ## EchoLauncher {#EchoLauncher}
-*Defined in [fuchsia.examples/echo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.fidl#18)*
+*Defined in [fuchsia.examples/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#18)*
 
 
 ### GetEcho {#fuchsia.examples/EchoLauncher.GetEcho}
@@ -112,7 +112,7 @@
 
 
 ## TicTacToe {#TicTacToe}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#64)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#64)*
 
 
 ### MakeMove {#fuchsia.examples/TicTacToe.MakeMove}
@@ -184,7 +184,7 @@
 ## **STRUCTS**
 
 ### Color {#Color}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#36)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#36)*
 
 
 
@@ -207,7 +207,7 @@
 </table>
 
 ### GameState {#GameState}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#61)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#61)*
 
 
 
@@ -222,7 +222,7 @@
 ### LocationType {#LocationType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#28)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#28)*
 
 
 
@@ -248,7 +248,7 @@ Type: <code>uint32</code>
 ### User {#User}
 
 
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#51)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#51)*
 
 
 
@@ -282,7 +282,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### JsonValue {#JsonValue}
-*Defined in [fuchsia.examples/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#43)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#43)*
 
 
 <table>
@@ -335,7 +335,7 @@ Type: <code>uint16</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="BOARD_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#15">BOARD_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#15">BOARD_SIZE</a></td>
             <td>
                     <code>9</code>
                 </td>
@@ -343,7 +343,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
     <tr id="MAX_STRING_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.fidl#7">MAX_STRING_LENGTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#7">MAX_STRING_LENGTH</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -351,7 +351,7 @@ Type: <code>uint16</code>
             <td></td>
         </tr>
     <tr id="NAME">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.fidl#16">NAME</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#16">NAME</a></td>
             <td><code>Tic-Tac-Toe</code></td>
                     <td><code>String</code></td>
             <td></td>
