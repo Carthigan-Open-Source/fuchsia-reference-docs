@@ -315,6 +315,8 @@ toc:
     path: /reference/fidl/fuchsia.factory
   - title: fuchsia.factory.camera
     path: /reference/fidl/fuchsia.factory.camera
+  - title: fuchsia.factory.lowpan
+    path: /reference/fidl/fuchsia.factory.lowpan
   - title: fuchsia.factory.wlan
     path: /reference/fidl/fuchsia.factory.wlan
   - title: fuchsia.feedback

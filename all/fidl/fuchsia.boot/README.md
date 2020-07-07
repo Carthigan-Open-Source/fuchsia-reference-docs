@@ -185,7 +185,7 @@ extra field set to <code>extra</code>.</p>
         </tr></table>
 
 ## Items {#Items}
-*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/items.fidl#11)*
+*Defined in [fuchsia.boot/items.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/items.fidl#13)*
 
 <p>Protocol for retrieving boot item payloads.</p>
 
@@ -193,6 +193,7 @@ extra field set to <code>extra</code>.</p>
 
 <p>Get a <code>payload</code> for a boot item of <code>type</code> and <code>extra</code>.
 NOTE: We return the <code>length</code> of the item, as VMOs must be page-aligned.</p>
+<p>TODO: Refactor API: fxbug.dev/34597</p>
 <p>For a list of <code>type</code>s, refer to &lt;zircon/boot/image.h&gt;.
 For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.</p>
 
@@ -224,6 +225,32 @@ For a list of <code>extra</code>s, refer to &lt;zircon/boot/driver-config.h&gt;.
             <td><code>length</code></td>
             <td>
                 <code>uint32</code>
+            </td>
+        </tr></table>
+
+### GetBootloaderFile {#fuchsia.boot/Items.GetBootloaderFile}
+
+<p>Gets the <code>payload</code> for a <code>ZBI_TYPE_BOOTLOADER_FILE</code> boot item.
+Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>filename</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;?</code>
             </td>
         </tr></table>
 
@@ -422,6 +449,14 @@ INSPECT | ENUMERATE | DUPLICATE | TRANSFER</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/arguments.fidl#11">MAX_ARGS_VECTOR_LENGTH</a></td>
             <td>
                     <code>32</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td></td>
+        </tr>
+    <tr id="MAX_FILE_NAME_LENGTH">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/items.fidl#9">MAX_FILE_NAME_LENGTH</a></td>
+            <td>
+                    <code>255</code>
                 </td>
                 <td><code>uint8</code></td>
             <td></td>
