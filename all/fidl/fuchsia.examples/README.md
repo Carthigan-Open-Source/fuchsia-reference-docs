@@ -112,7 +112,7 @@
 
 
 ## TicTacToe {#TicTacToe}
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#64)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#66)*
 
 
 ### MakeMove {#fuchsia.examples/TicTacToe.MakeMove}
@@ -207,7 +207,7 @@
 </table>
 
 ### GameState {#GameState}
-*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#61)*
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#59)*
 
 
 
