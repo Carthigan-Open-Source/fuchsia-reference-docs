@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AudioTuner {#AudioTuner}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#67)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#94)*
 
 
 ### DeleteAudioDeviceProfile {#fuchsia.media.tuning/AudioTuner.DeleteAudioDeviceProfile}
@@ -178,73 +178,8 @@ can be applied to the same media pipeline.</p>
 
 ## **STRUCTS**
 
-### AudioEffectConfig {#AudioEffectConfig}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#26)*
-
-<p>Details of an audio effect and its configuration to be applied to an audio stream(s).</p>
-<p>An audio effect type can be instantiated multiple times, differentiable by its unique
-name. For example, an 'equalizer' effect type can be instantiated twice as
-'equalizer1' and 'equalizer2'.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>instance_name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-            <td><p>Unique identifier of the audio effect instance.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>type</code></td>
-            <td>
-                <code><a class='link' href='#AudioEffectType'>AudioEffectType</a></code>
-            </td>
-            <td><p>Detailed specification of the audio effect type.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>configuration</code></td>
-            <td>
-                <code>string[4096]</code>
-            </td>
-            <td><p>JSON string of the audio effect configuration to be applied to an audio stream(s).</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### AudioEffectType {#AudioEffectType}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#14)*
-
-<p>Specification of an audio stream effect name and compiled library module.</p>
-<p>A valid <code>AudioEffectType</code> includes a specific module and audio effect name,
-such as module 'google_audio_effects.so' with name 'equalizer'.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>module_name</code></td>
-            <td>
-                <code>string[64]</code>
-            </td>
-            <td><p>Library module associated with the effect, such as 'my_audio_effects.so'.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>effect_name</code></td>
-            <td>
-                <code>string[255]</code>
-            </td>
-            <td><p>Name of the effect type within the module.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### AudioMixGroup {#AudioMixGroup}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#45)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#66)*
 
 <p>Audio effects configuration details applied to audio streams within
 a device's media pipeline.</p>
@@ -286,16 +221,34 @@ a device's media pipeline.</p>
         </tr><tr>
             <td><code>streams</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioRenderUsage'>AudioRenderUsage</a>&gt;[8]</code>
+                <code>vector&lt;<a class='link' href='#StreamType'>StreamType</a>&gt;[8]</code>
             </td>
             <td><p>Names of the audio streams to which the <code>effects</code> are applied.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>output_rate</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Framerate of the mix stage output, which can accommodate upsampling and downsampling.
+A different rate may be chosen if the specified rate cannot be accommodated by hardware.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>output_channels</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Channelization of the mix stream output before any effects are applied; effects can apply
+additional rechannelization.</p>
 </td>
             <td>No default</td>
         </tr>
 </table>
 
 ### Volume {#Volume}
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#36)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#57)*
 
 <p>Association of a volume level with its decibel value.</p>
 
@@ -322,6 +275,52 @@ a device's media pipeline.</p>
 
 
 
+## **ENUMS**
+
+### StreamType {#StreamType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#10)*
+
+<p>Usage annotating the purpose of the stream that may be processed in tuning.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>RENDER_BACKGROUND</code></td>
+            <td><code>0</code></td>
+            <td><p>Stream is intended to be used for ambient or background renderer audio.</p>
+</td>
+        </tr><tr>
+            <td><code>RENDER_MEDIA</code></td>
+            <td><code>1</code></td>
+            <td><p>Stream is intended to be used for normal renderer functionality.</p>
+</td>
+        </tr><tr>
+            <td><code>RENDER_INTERRUPTION</code></td>
+            <td><code>2</code></td>
+            <td><p>Renderer stream is intended to interrupt any ongoing function of the device.</p>
+</td>
+        </tr><tr>
+            <td><code>RENDER_SYSTEM_AGENT</code></td>
+            <td><code>3</code></td>
+            <td><p>Stream is for interaction with a system agent renderer.</p>
+</td>
+        </tr><tr>
+            <td><code>RENDER_COMMUNICATION</code></td>
+            <td><code>4</code></td>
+            <td><p>Stream is intended to be used for some form of real time user to user
+communication render.</p>
+</td>
+        </tr><tr>
+            <td><code>RENDER_ULTRASOUND</code></td>
+            <td><code>5</code></td>
+            <td><p>Stream is intended to be used for ultrasound-specific renderer streams.
+A standard renderer is not able to assign this usage; rather, an ultrasound
+renderer is explicitly created with fuchsia.ultrasound.Factory.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -329,7 +328,7 @@ a device's media pipeline.</p>
 ### AudioDeviceTuningProfile {#AudioDeviceTuningProfile}
 
 
-*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#59)*
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#86)*
 
 <p>Specification of the audio effects mixes and volume curve for a device.</p>
 
@@ -351,6 +350,84 @@ a device's media pipeline.</p>
                 <code>vector&lt;<a class='link' href='#Volume'>Volume</a>&gt;[16]</code>
             </td>
             <td><p>Set of associations between volume level and decibel value.</p>
+</td>
+        </tr></table>
+
+### AudioEffectConfig {#AudioEffectConfig}
+
+
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#44)*
+
+<p>Details of an audio effect and its configuration to be applied to an audio stream(s).</p>
+<p>An audio effect type can be instantiated multiple times, differentiable by its unique
+name. For example, an 'equalizer' effect type can be instantiated twice as
+'equalizer1' and 'equalizer2'.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>instance_name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>Unique identifier of the audio effect instance.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#AudioEffectType'>AudioEffectType</a></code>
+            </td>
+            <td><p>Detailed specification of the audio effect type.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>configuration</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+            <td><p>JSON string of the audio effect configuration to be applied to an audio stream(s).</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>output_channels</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Rechannelization defined by the effect and applied to the audio stream output; this 
+is in addition to channelization provided by the AudioMixGroup.</p>
+</td>
+        </tr></table>
+
+### AudioEffectType {#AudioEffectType}
+
+
+*Defined in [fuchsia.media.tuning/audio_tuner.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.tuning/audio_tuner.fidl#32)*
+
+<p>Specification of an audio stream effect name and compiled library module.</p>
+<p>A valid <code>AudioEffectType</code> includes a specific module and audio effect name,
+such as module 'google_audio_effects.so' with name 'equalizer'.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>module_name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+            <td><p>Library module associated with the effect, such as 'my_audio_effects.so'.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>effect_name</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+            <td><p>Name of the effect type within the module.</p>
 </td>
         </tr></table>
 
