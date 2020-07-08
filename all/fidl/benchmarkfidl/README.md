@@ -5,6 +5,34 @@
 
 ## **PROTOCOLS**
 
+## ByteVectorEchoCall {#ByteVectorEchoCall}
+*Defined in [benchmarkfidl/byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_vector.test.fidl#15)*
+
+
+### Echo {#benchmarkfidl/ByteVectorEchoCall.Echo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vec</code></td>
+            <td>
+                <code><a class='link' href='#ByteVector'>ByteVector</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vec</code></td>
+            <td>
+                <code><a class='link' href='#ByteVector'>ByteVector</a></code>
+            </td>
+        </tr></table>
+
 ## ByteVectorEventProtocol {#ByteVectorEventProtocol}
 *Defined in [benchmarkfidl/byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_vector.test.fidl#11)*
 
