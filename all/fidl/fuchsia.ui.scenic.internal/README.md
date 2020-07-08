@@ -73,7 +73,8 @@ any previously added children.</p>
 
 ### ClearGraph {#fuchsia.ui.scenic.internal/Flatland.ClearGraph}
 
-<p>This function will reset all state on this interface.</p>
+<p>This function will reset all state on this interface. This includes destroying all existing
+Links without returning the associated Token to the caller.</p>
 
 #### Request
 <table>
