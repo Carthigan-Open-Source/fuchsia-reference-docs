@@ -170,26 +170,6 @@ provided separately.</p>
             </td>
         </tr></table>
 
-### GetData {#fuchsia.feedback/DataProvider.GetData}
-
-<p>Returns all the feedback data except the screenshot, which is provided separately.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#DataProvider_GetData_Result'>DataProvider_GetData_Result</a></code>
-            </td>
-        </tr></table>
-
 ### GetScreenshot {#fuchsia.feedback/DataProvider.GetScreenshot}
 
 <p>Returns an image of the current view encoded in the provided <code>encoding</code>.</p>
@@ -337,22 +317,6 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
-### DataProvider_GetData_Response {#DataProvider_GetData_Response}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#16)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>data</code></td>
-            <td>
-                <code><a class='link' href='#Data'>Data</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### DeviceIdProvider_GetId_Response {#DeviceIdProvider_GetId_Response}
 *Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
 
@@ -370,7 +334,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot {#Screenshot}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#98)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#76)*
 
 <p>An encoded image of the screen.</p>
 
@@ -418,7 +382,7 @@ Type: <code>uint32</code>
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#93)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#71)*
 
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
@@ -507,7 +471,7 @@ unable to  recover from an error.</p>
 ### Bugreport {#Bugreport}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#74)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#52)*
 
 <p>Represents a bugreport.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
@@ -701,45 +665,6 @@ server causing a crash in a high-level UI widget.</p>
 </td>
         </tr></table>
 
-### Data {#Data}
-
-
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#43)*
-
-<p>Data to attach to feedback reports.</p>
-<p>Clients typically upload the data straight to servers without expecting some
-particular fields. So the data comes in the form of arbitrary key-value pairs
-that clients can directly forward to the servers.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>annotations</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
-            </td>
-            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>attachment_bundle</code></td>
-            <td>
-                <code><a class='link' href='#Attachment'>Attachment</a></code>
-            </td>
-            <td><p>A bundle of Attachments objects stored as an Attachment itself, e.g., it
-could be a ZIP archive bundling a vector of Attachment objects.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code></code></td>
-            <td>
-                <code></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### GenericCrashReport {#GenericCrashReport}
 
 
@@ -767,7 +692,7 @@ asked the same request.</p>
 ### GetBugreportParameters {#GetBugreportParameters}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#56)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#34)*
 
 <p>Parameters for the DataProvider::GetBugreport() method.</p>
 
@@ -913,25 +838,6 @@ always have a value this field is provided.</p>
             <td></td>
         </tr></table>
 
-### DataProvider_GetData_Result {#DataProvider_GetData_Result}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#16)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#DataProvider_GetData_Response'>DataProvider_GetData_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### DeviceIdProvider_GetId_Result {#DeviceIdProvider_GetId_Result}
 *Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#15)*
 
@@ -1046,7 +952,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#36">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#31">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
             <td>
                     <code>64</code>
                 </td>
