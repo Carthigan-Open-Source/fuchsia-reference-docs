@@ -278,7 +278,7 @@
 </table>
 
 ### FlexibleEnumStruct {#FlexibleEnumStruct}
-*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#26)*
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#89)*
 
 
 
@@ -294,7 +294,7 @@
 </table>
 
 ### FlexibleEnumUint64Struct {#FlexibleEnumUint64Struct}
-*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#30)*
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#93)*
 
 
 
@@ -2961,8 +2961,8 @@
         </tr>
 </table>
 
-### StrictEnumStruct {#StrictEnumStruct}
-*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#22)*
+### StrictEnumInt16Struct {#StrictEnumInt16Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#61)*
 
 
 
@@ -2970,7 +2970,119 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>e</code></td>
             <td>
-                <code><a class='link' href='#StrictEnum'>StrictEnum</a></code>
+                <code><a class='link' href='#StrictEnumInt16'>StrictEnumInt16</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumInt32Struct {#StrictEnumInt32Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#65)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumInt32'>StrictEnumInt32</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumInt64Struct {#StrictEnumInt64Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#69)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumInt64'>StrictEnumInt64</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumInt8Struct {#StrictEnumInt8Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#57)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumInt8'>StrictEnumInt8</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumUint16Struct {#StrictEnumUint16Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#77)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumUint16'>StrictEnumUint16</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumUint32Struct {#StrictEnumUint32Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#81)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumUint32'>StrictEnumUint32</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumUint64Struct {#StrictEnumUint64Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#85)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumUint64'>StrictEnumUint64</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictEnumUint8Struct {#StrictEnumUint8Struct}
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#73)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>e</code></td>
+            <td>
+                <code><a class='link' href='#StrictEnumUint8'>StrictEnumUint8</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -4152,7 +4264,7 @@ Type: <code>uint8</code>
 ### FlexibleEnum {#FlexibleEnum}
 Type: <code>uint32</code>
 
-*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#12)*
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#47)*
 
 
 
@@ -4170,6 +4282,42 @@ Type: <code>uint32</code>
 ### FlexibleEnumUint64 {#FlexibleEnumUint64}
 Type: <code>uint64</code>
 
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#52)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumInt16 {#StrictEnumInt16}
+Type: <code>int16</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumInt32 {#StrictEnumInt32}
+Type: <code>int32</code>
+
 *Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#17)*
 
 
@@ -4185,10 +4333,100 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### StrictEnum {#StrictEnum}
-Type: <code>uint32</code>
+### StrictEnumInt64 {#StrictEnumInt64}
+Type: <code>int64</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumInt8 {#StrictEnumInt8}
+Type: <code>int8</code>
 
 *Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumUint16 {#StrictEnumUint16}
+Type: <code>uint16</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumUint32 {#StrictEnumUint32}
+Type: <code>uint32</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumUint64 {#StrictEnumUint64}
+Type: <code>uint64</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>FIRST</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SECOND</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### StrictEnumUint8 {#StrictEnumUint8}
+Type: <code>uint8</code>
+
+*Defined in [conformance/enums.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/enums.test.fidl#27)*
 
 
 
