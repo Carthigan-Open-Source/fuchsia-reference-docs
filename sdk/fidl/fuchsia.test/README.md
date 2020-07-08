@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#78)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#84)*
 
 <p>Iterator for listing available test cases.</p>
 
@@ -31,7 +31,7 @@
         </tr></table>
 
 ## CaseListener {#CaseListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#62)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#68)*
 
 <p>Listens to updates from an individual test case run.</p>
 
@@ -53,7 +53,7 @@ available.</p>
 
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#69)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#75)*
 
 <p>Listens to updates from test runs.</p>
 
@@ -95,7 +95,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#84)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#90)*
 
 
 ### GetTests {#fuchsia.test/Suite.GetTests}
@@ -155,7 +155,7 @@ Closing <code>test_listener</code> marks the end of this call.</p>
 ### Status {#Status}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#23)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#26)*
 
 <p>Represents success, failure, or other possible conditions following a test invocation.</p>
 
@@ -206,12 +206,21 @@ A precondition for running the test was not satisfied.</p>
             <td><p>Uniquely identifies a test case within a test suite.
 This member is required.</p>
 </td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the test is enabled or disabled (marked ignored/skipped) by the developer.
+If the member is omitted, the test is assumed to be enabled.</p>
+</td>
         </tr></table>
 
 ### Invocation {#Invocation}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#41)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#44)*
 
 <p>Specification of a test to run.</p>
 
@@ -241,7 +250,7 @@ This field is not used by Suite protocol.</p>
 ### Result {#Result}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#56)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#62)*
 
 <p>Result of invoking a single test case.</p>
 
@@ -261,14 +270,23 @@ This field is not used by Suite protocol.</p>
 ### RunOptions {#RunOptions}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#52)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#55)*
 
 <p>Optional additional instructions for running test cases.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    </table>
+    <tr>
+            <td>1</td>
+            <td><code>include_disabled_tests</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If set to true, test cases that have been disabled by the test author will nonetheless be
+executed.</p>
+</td>
+        </tr></table>
 
 
 
