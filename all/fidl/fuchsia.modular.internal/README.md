@@ -122,12 +122,12 @@ tries to access won't be available.</p>
         </tr><tr>
             <td><code>session_shell</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AppConfig'>AppConfig</a></code>
+                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#AppConfig'>AppConfig</a></code>
             </td>
         </tr><tr>
             <td><code>story_shell</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AppConfig'>AppConfig</a></code>
+                <code><a class='link' href='../fuchsia.modular.session/'>fuchsia.modular.session</a>/<a class='link' href='../fuchsia.modular.session/#AppConfig'>AppConfig</a></code>
             </td>
         </tr><tr>
             <td><code>use_session_shell_for_story_shell_factory</code></td>
