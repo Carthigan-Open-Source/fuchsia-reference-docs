@@ -179,16 +179,52 @@
 
 
 ## ControlDevice {#ControlDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#17)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#24)*
 
-<p>Interface for the Goldfish control driver providing color buffers.</p>
+<p>Interface for the Goldfish control driver providing color buffers and
+data buffers.</p>
+
+### CreateBuffer {#fuchsia.hardware.goldfish/ControlDevice.CreateBuffer}
+
+<p>Create shared data buffer. Buffer is automatically freed when
+all references to <code>vmo</code> have been closed. Fails if VMO is not
+associated with goldfish heap memory.</p>
+<p>Returns ZX_ERR_ALREADY_EXISTS if a buffer or color buffer has
+already been created for this VMO.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
 
 ### CreateColorBuffer {#fuchsia.hardware.goldfish/ControlDevice.CreateColorBuffer}
 
 <p>Create shared color buffer. Color buffer is automatically freed when
 all references to <code>vmo</code> have been closed. Fails if VMO is not
-associated with goldfish heap memory.
-Returns ZX_ERR_ALREADY_EXISTS if color buffer has already been created.</p>
+associated with goldfish heap memory.</p>
+<p>Returns ZX_ERR_ALREADY_EXISTS if a buffer or color buffer has
+already been created for this VMO.</p>
 
 #### Request
 <table>
@@ -226,10 +262,47 @@ Returns ZX_ERR_ALREADY_EXISTS if color buffer has already been created.</p>
             </td>
         </tr></table>
 
+### GetBufferHandle {#fuchsia.hardware.goldfish/ControlDevice.GetBufferHandle}
+
+<p>Get a buffer handle for VMO and the type of the handle.
+Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>type</code></td>
+            <td>
+                <code><a class='link' href='#BufferHandleType'>BufferHandleType</a></code>
+            </td>
+        </tr></table>
+
 ### GetColorBuffer {#fuchsia.hardware.goldfish/ControlDevice.GetColorBuffer}
 
 <p>Get color buffer for VMO. Fails if VMO is not associated with a color
 buffer.</p>
+<p>This method is deprecated. Please use |GetBufferHandle| instead.</p>
 
 #### Request
 <table>
@@ -567,10 +640,32 @@ Type: <code>uint32</code>
 </td>
         </tr></table>
 
+### BufferHandleType {#BufferHandleType}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>BUFFER</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>COLOR_BUFFER</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
 ### ColorBufferFormatType {#ColorBufferFormatType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#10)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#16)*
 
 <p>Color buffer formats.</p>
 
