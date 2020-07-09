@@ -52,6 +52,53 @@
             </td>
         </tr></table>
 
+## StreamPacketEchoCall {#StreamPacketEchoCall}
+*Defined in [benchmarkfidl/media.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl#23)*
+
+
+### Echo {#benchmarkfidl/StreamPacketEchoCall.Echo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
+## StreamPacketEventProtocol {#StreamPacketEventProtocol}
+*Defined in [benchmarkfidl/media.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl#19)*
+
+
+### Send {#benchmarkfidl/StreamPacketEventProtocol.Send}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#StreamPacket'>StreamPacket</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**

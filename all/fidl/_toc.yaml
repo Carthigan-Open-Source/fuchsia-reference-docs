@@ -73,8 +73,6 @@ toc:
     path: /reference/fidl/fidl.test.before
   - title: fidl.test.coding
     path: /reference/fidl/fidl.test.coding
-  - title: fidl.test.compatibility
-    path: /reference/fidl/fidl.test.compatibility
   - title: fidl.test.components
     path: /reference/fidl/fidl.test.components
   - title: fidl.test.dangerous.constants.camel
@@ -349,6 +347,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.block.encrypted
   - title: fuchsia.hardware.block.partition
     path: /reference/fidl/fuchsia.hardware.block.partition
+  - title: fuchsia.hardware.block.verified
+    path: /reference/fidl/fuchsia.hardware.block.verified
   - title: fuchsia.hardware.block.volume
     path: /reference/fidl/fuchsia.hardware.block.volume
   - title: fuchsia.hardware.bluetooth

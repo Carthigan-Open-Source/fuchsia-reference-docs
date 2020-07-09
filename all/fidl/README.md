@@ -148,10 +148,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.test.compatibility/index">fidl.test.compatibility</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.test.components/index">fidl.test.components</a></td>
     <td></td>
 </tr>
@@ -702,6 +698,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.hardware.block.partition/index">fuchsia.hardware.block.partition</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.hardware.block.verified/index">fuchsia.hardware.block.verified</a></td>
     <td></td>
 </tr>
 <tr>
