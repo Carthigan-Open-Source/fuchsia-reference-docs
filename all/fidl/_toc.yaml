@@ -13,6 +13,8 @@ toc:
     path: /reference/fidl/conformance
   - title: fidl.examples.alignment
     path: /reference/fidl/fidl.examples.alignment
+  - title: fidl.examples.bindingstest
+    path: /reference/fidl/fidl.examples.bindingstest
   - title: fidl.examples.echo
     path: /reference/fidl/fidl.examples.echo
   - title: fidl.examples.enums
