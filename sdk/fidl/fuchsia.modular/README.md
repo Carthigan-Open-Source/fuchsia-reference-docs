@@ -1755,31 +1755,6 @@ mod at <code>surface_parent_mod_name</code>.</p>
         </tr>
 </table>
 
-### AppConfig {#AppConfig}
-*Defined in [fuchsia.modular/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/config/config.fidl#9)*
-
-<p>Used to pass around configuration references to apps such as user
-shell, base shell, story shell.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>url</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>args</code></td>
-            <td>
-                <code>vector&lt;string&gt;?</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ExecuteResult {#ExecuteResult}
 *Defined in [fuchsia.modular/puppet_master.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story/puppet_master.fidl#37)*
 
