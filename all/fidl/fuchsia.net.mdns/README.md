@@ -891,7 +891,7 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="DEFAULT_PTR_TTL">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#311">DEFAULT_PTR_TTL</a></td>
             <td>
-                    <code>4500000000000</code>
+                    <code>120000000000</code>
                 </td>
                 <td><code>int64</code></td>
             <td></td>
