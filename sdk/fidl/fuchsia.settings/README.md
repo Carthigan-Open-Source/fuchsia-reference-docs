@@ -604,26 +604,6 @@ REQUEST_NOT_SUPPORTED, INTERNAL_SERVICE_ERROR, PERSISTENT_STORAGE_ERROR</p>
             </td>
         </tr></table>
 
-### Watch {#fuchsia.settings/Privacy.Watch}
-
-<p>TO BE DEPRECATED: new watches will use Watch2 in the future.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#Privacy_Watch_Result'>Privacy_Watch_Result</a></code>
-            </td>
-        </tr></table>
-
 ### Watch2 {#fuchsia.settings/Privacy.Watch2}
 
 <p>Notifies of a change in privacy settings.</p>
@@ -812,28 +792,12 @@ will be closed.</p>
 </table>
 
 ### Privacy_Set_Response {#Privacy_Set_Response}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#30)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#25)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### Privacy_Watch_Response {#Privacy_Watch_Response}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#15)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>settings</code></td>
-            <td>
-                <code><a class='link' href='#PrivacySettings'>PrivacySettings</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
 </table>
 
 ### Setup_Set2_Response {#Setup_Set2_Response}
@@ -1719,7 +1683,7 @@ turns the microphone off.</p>
 ### PrivacySettings {#PrivacySettings}
 
 
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#33)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#28)*
 
 
 
@@ -1973,7 +1937,7 @@ to 255, where 0 means the light is off.</p>
         </tr></table>
 
 ### Privacy_Set_Result {#Privacy_Set_Result}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#30)*
+*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#25)*
 
 
 <table>
@@ -1981,25 +1945,6 @@ to 255, where 0 means the light is off.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Privacy_Set_Response'>Privacy_Set_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#Error'>Error</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### Privacy_Watch_Result {#Privacy_Watch_Result}
-*Defined in [fuchsia.settings/privacy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/privacy.fidl#15)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#Privacy_Watch_Response'>Privacy_Watch_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
