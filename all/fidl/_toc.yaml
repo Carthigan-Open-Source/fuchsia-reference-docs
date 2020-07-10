@@ -73,6 +73,8 @@ toc:
     path: /reference/fidl/fidl.test.before
   - title: fidl.test.coding
     path: /reference/fidl/fidl.test.coding
+  - title: fidl.test.compatibility
+    path: /reference/fidl/fidl.test.compatibility
   - title: fidl.test.components
     path: /reference/fidl/fidl.test.components
   - title: fidl.test.dangerous.constants.camel
