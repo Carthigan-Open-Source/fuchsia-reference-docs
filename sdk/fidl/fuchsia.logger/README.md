@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Log {#Log}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#99)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#109)*
 
 <p>Interface for LogListenerSafe to register to listen to logs.</p>
 
@@ -94,8 +94,35 @@ filtering is requested.</p>
 
 
 
+### ListenSafeWithSelectors {#fuchsia.logger/Log.ListenSafeWithSelectors}
+
+<p>Listens to new log entries by calling Log() on <code>log_listener</code>.
+A null <code>options</code> indicates no filtering is requested.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>log_listener</code></td>
+            <td>
+                <code><a class='link' href='#LogListenerSafe'>LogListenerSafe</a></code>
+            </td>
+        </tr><tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#LogFilterOptions'>LogFilterOptions</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>selectors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#LogInterestSelector'>LogInterestSelector</a>&gt;[5]</code>
+            </td>
+        </tr></table>
+
+
+
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#144)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#159)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
@@ -140,7 +167,7 @@ filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#151)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#166)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -201,7 +228,7 @@ each batch in order to continue receiving future messages.</p>
     </table>
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#119)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#134)*
 
 <p>Drains a program's logs.</p>
 
@@ -329,8 +356,33 @@ Listener would be discarded if the limit is not followed.</p>
         </tr>
 </table>
 
+### LogInterestSelector {#LogInterestSelector}
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#81)*
+
+<p>Conveyance to couple a specified Interest with it's designated target,
+specified via a ComponentSelector.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>selector</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#ComponentSelector'>ComponentSelector</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>interest</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.diagnostics/'>fuchsia.diagnostics</a>/<a class='link' href='../fuchsia.diagnostics/#Interest'>Interest</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### LogMessage {#LogMessage}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#82)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#92)*
 
 
 
@@ -510,7 +562,7 @@ printable logs.</p>
 </td>
         </tr>
     <tr id="MAX_DATAGRAM_LEN_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#80">MAX_DATAGRAM_LEN_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#90">MAX_DATAGRAM_LEN_BYTES</a></td>
             <td>
                     <code>2032</code>
                 </td>
@@ -519,12 +571,21 @@ printable logs.</p>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#140">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#155">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Max log bytes per call to a listener.</p>
+</td>
+        </tr>
+    <tr id="MAX_LOG_SELECTORS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#77">MAX_LOG_SELECTORS</a></td>
+            <td>
+                    <code>5</code>
+                </td>
+                <td><code>uint8</code></td>
+            <td><p>Max number of LogInterestSelectors that can be specified via a listener.</p>
 </td>
         </tr>
     <tr id="MAX_TAGS">
@@ -537,7 +598,7 @@ printable logs.</p>
 </td>
         </tr>
     <tr id="MAX_TAGS_PER_LOG_MESSAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#77">MAX_TAGS_PER_LOG_MESSAGE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#87">MAX_TAGS_PER_LOG_MESSAGE</a></td>
             <td>
                     <code>5</code>
                 </td>
