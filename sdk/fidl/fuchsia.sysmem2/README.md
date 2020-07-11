@@ -1150,7 +1150,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="DISPLAY_USAGE_CURSOR">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#45">DISPLAY_USAGE_CURSOR</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#67">DISPLAY_USAGE_CURSOR</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1158,7 +1158,7 @@ cases that |vmo| can be un-set.</p>
             <td></td>
         </tr>
     <tr id="DISPLAY_USAGE_LAYER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#44">DISPLAY_USAGE_LAYER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#66">DISPLAY_USAGE_LAYER</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1434,7 +1434,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_CAPTURE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#54">VIDEO_USAGE_CAPTURE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#76">VIDEO_USAGE_CAPTURE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1442,7 +1442,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_DECRYPTOR_OUTPUT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#67">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#89">VIDEO_USAGE_DECRYPTOR_OUTPUT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1450,7 +1450,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_DECODER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#49">VIDEO_USAGE_HW_DECODER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#71">VIDEO_USAGE_HW_DECODER</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1458,7 +1458,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_DECODER_INTERNAL">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#71">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#93">VIDEO_USAGE_HW_DECODER_INTERNAL</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1466,7 +1466,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_ENCODER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#50">VIDEO_USAGE_HW_ENCODER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#72">VIDEO_USAGE_HW_ENCODER</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1474,15 +1474,151 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VIDEO_USAGE_HW_PROTECTED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#53">VIDEO_USAGE_HW_PROTECTED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#75">VIDEO_USAGE_HW_PROTECTED</a></td>
             <td>
                     <code>4</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#61">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td>
+                    <code>4194304</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#63">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td>
+                    <code>16777216</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#60">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td>
+                    <code>2097152</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#58">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td>
+                    <code>524288</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#56">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td>
+                    <code>131072</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#55">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td>
+                    <code>65536</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#59">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td>
+                    <code>1048576</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#57">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td>
+                    <code>262144</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#62">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td>
+                    <code>8388608</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#38">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#41">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#36">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#39">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_STORAGE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#37">VULKAN_IMAGE_USAGE_STORAGE</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#35">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#34">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#40">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="VULKAN_USAGE_COLOR_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#38">VULKAN_USAGE_COLOR_ATTACHMENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#48">VULKAN_USAGE_COLOR_ATTACHMENT</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -1490,7 +1626,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_INPUT_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#41">VULKAN_USAGE_INPUT_ATTACHMENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#51">VULKAN_USAGE_INPUT_ATTACHMENT</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -1498,7 +1634,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_SAMPLED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#36">VULKAN_USAGE_SAMPLED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#46">VULKAN_USAGE_SAMPLED</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -1506,7 +1642,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_STENCIL_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#39">VULKAN_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#49">VULKAN_USAGE_STENCIL_ATTACHMENT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1514,7 +1650,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_STORAGE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#37">VULKAN_USAGE_STORAGE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#47">VULKAN_USAGE_STORAGE</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -1522,7 +1658,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_TRANSFER_DST">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#35">VULKAN_USAGE_TRANSFER_DST</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#45">VULKAN_USAGE_TRANSFER_DST</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -1530,7 +1666,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_TRANSFER_SRC">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#34">VULKAN_USAGE_TRANSFER_SRC</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#44">VULKAN_USAGE_TRANSFER_SRC</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -1538,7 +1674,7 @@ vendor-defined.  See format_modifier.fidl for potentially-valid values.</p>
             <td></td>
         </tr>
     <tr id="VULKAN_USAGE_TRANSIENT_ATTACHMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#40">VULKAN_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/usages.fidl#50">VULKAN_USAGE_TRANSIENT_ATTACHMENT</a></td>
             <td>
                     <code>64</code>
                 </td>
