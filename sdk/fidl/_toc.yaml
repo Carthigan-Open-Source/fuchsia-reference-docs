@@ -287,6 +287,8 @@ toc:
     path: /reference/fidl/fuchsia.net
   - title: fuchsia.net.dhcp
     path: /reference/fidl/fuchsia.net.dhcp
+  - title: fuchsia.net.dhcpv6
+    path: /reference/fidl/fuchsia.net.dhcpv6
   - title: fuchsia.net.filter
     path: /reference/fidl/fuchsia.net.filter
   - title: fuchsia.net.http

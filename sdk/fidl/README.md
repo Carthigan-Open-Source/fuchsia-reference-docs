@@ -590,6 +590,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.dhcpv6/index">fuchsia.net.dhcpv6</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.filter/index">fuchsia.net.filter</a></td>
     <td></td>
 </tr>
