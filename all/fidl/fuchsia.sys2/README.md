@@ -1095,16 +1095,16 @@ started by binding to it.</p>
 ### StorageType {#StorageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/storage_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/storage_decl.fidl#10)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#17)*
 
-<p>The type of storage offered by this component.</p>
+<p>The type of storage offered or used by a component.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>DATA</code></td>
             <td><code>1</code></td>
-            <td><p>General data storage.</p>
+            <td><p>Persistent data storage.</p>
 </td>
         </tr><tr>
             <td><code>CACHE</code></td>
@@ -1534,11 +1534,11 @@ child, the containing realm, or the component's own outgoing namespace.</p>
 </td>
         </tr><tr>
             <td>5</td>
-            <td><code>facets</code></td>
+            <td><code>capabilities</code></td>
             <td>
-                <code><a class='link' href='#Object'>Object</a></code>
+                <code>vector&lt;<a class='link' href='#CapabilityDecl'>CapabilityDecl</a>&gt;</code>
             </td>
-            <td><p>Additional metadata about the component.</p>
+            <td><p>List of capabilities defined by the component.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -1559,24 +1559,6 @@ unique names.</p>
 </td>
         </tr><tr>
             <td>8</td>
-            <td><code>storage</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#StorageDecl'>StorageDecl</a>&gt;</code>
-            </td>
-            <td><p>List of storage capabilities created by this component.
-Storage capabilities can be offered to children.</p>
-</td>
-        </tr><tr>
-            <td>9</td>
-            <td><code>runners</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#RunnerDecl'>RunnerDecl</a>&gt;</code>
-            </td>
-            <td><p>List of runner capabilities created by this component.
-Runner capabilities can be exposed to the parent's realm or offered to children.</p>
-</td>
-        </tr><tr>
-            <td>10</td>
             <td><code>environments</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#EnvironmentDecl'>EnvironmentDecl</a>&gt;</code>
@@ -1586,21 +1568,12 @@ Environments are assigned to children and control aspects of a child component's
 runtime.</p>
 </td>
         </tr><tr>
-            <td>11</td>
-            <td><code>resolvers</code></td>
+            <td>9</td>
+            <td><code>facets</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#ResolverDecl'>ResolverDecl</a>&gt;</code>
+                <code><a class='link' href='#Object'>Object</a></code>
             </td>
-            <td><p>List of resolver capabilities created by this component.</p>
-<p>A component can:</p>
-<ul>
-<li>&quot;expose&quot; a resolver capability to its realm,</li>
-<li>&quot;offer&quot; a resolver capability to its children,</li>
-<li>register a resolver in an environment.</li>
-</ul>
-<p>A component cannot &quot;use&quot; a resolver capability directly. Component manager uses
-a resolver capability on behalf of a component when that component's environment
-contains the resolver capability.</p>
+            <td><p>Additional metadata about the component.</p>
 </td>
         </tr></table>
 
@@ -2074,7 +2047,7 @@ itself, or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2146,7 +2119,7 @@ point.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The provider of the event. Must be <code>realm</code>.</p>
+            <td><p>The provider of the event. Must be <code>parent</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2204,7 +2177,7 @@ FIDL protocol.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2262,7 +2235,7 @@ or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2310,7 +2283,7 @@ or one of its other children.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2360,7 +2333,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2416,7 +2389,7 @@ storage offered by the component itself.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The source of the storage capability. Must be <code>realm</code> or <code>storage</code>.</p>
+            <td><p>The source of the storage capability. Must be <code>parent</code> or <code>storage</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -2461,7 +2434,7 @@ storage offered by the component itself.</p>
 ### ResolverDecl {#ResolverDecl}
 
 
-*Defined in [fuchsia.sys2/resolver_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/resolver_decl.fidl#11)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#60)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -2514,7 +2487,7 @@ contain only the following characters: [a-z0-9-_.].</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -2532,7 +2505,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### RunnerDecl {#RunnerDecl}
 
 
-*Defined in [fuchsia.sys2/runner_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/runner_decl.fidl#10)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#46)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -2554,7 +2527,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the underlying service relative to the component itself.
-Must be <code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -2592,7 +2565,7 @@ defined by this component.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the capability relative to the component itself. Must be
-<code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+<code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -2647,7 +2620,7 @@ defined by this component.</p>
 ### StorageDecl {#StorageDecl}
 
 
-*Defined in [fuchsia.sys2/storage_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/storage_decl.fidl#24)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#31)*
 
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
@@ -2670,7 +2643,7 @@ or meta storage can be offered.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the underlying directory capability relative to the
-component itself. Must be <code>realm</code>, <code>self</code>, or <code>child</code>.</p>
+component itself. Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -2702,7 +2675,7 @@ component's environment.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the directory relative to the component itself. Must
-be <code>realm</code> or <code>framework</code>.</p>
+be <code>parent</code> or <code>framework</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2836,7 +2809,7 @@ FIDL protocol.</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the legacy service relative to the component itself.
-Must be <code>realm</code> or <code>framework</code>.</p>
+Must be <code>parent</code> or <code>framework</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2901,7 +2874,7 @@ https://fuchsia.dev/fuchsia-src/glossary#service</p>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
             <td><p>The provider of the service relative to the component itself. Must
-be <code>realm</code> or <code>framework</code>.</p>
+be <code>parent</code> or <code>framework</code>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -2989,6 +2962,32 @@ until it is canceled.</p>
 
 
 ## **UNIONS**
+
+### CapabilityDecl {#CapabilityDecl}
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#10)*
+
+<p>Declares a capability defined by this component.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>storage</code></td>
+            <td>
+                <code><a class='link' href='#StorageDecl'>StorageDecl</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>runner</code></td>
+            <td>
+                <code><a class='link' href='#RunnerDecl'>RunnerDecl</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>resolver</code></td>
+            <td>
+                <code><a class='link' href='#ResolverDecl'>ResolverDecl</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### CapabilitySource {#CapabilitySource}
 *Defined in [fuchsia.sys2/events.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/events.fidl#67)*

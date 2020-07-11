@@ -16,7 +16,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vec</code></td>
+            <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#ByteVector'>ByteVector</a></code>
             </td>
@@ -27,7 +27,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vec</code></td>
+            <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#ByteVector'>ByteVector</a></code>
             </td>
@@ -46,7 +46,7 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>vec</code></td>
+            <td><code>val</code></td>
             <td>
                 <code><a class='link' href='#ByteVector'>ByteVector</a></code>
             </td>

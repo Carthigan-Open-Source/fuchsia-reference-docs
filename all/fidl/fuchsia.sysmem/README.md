@@ -2900,8 +2900,144 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
+    <tr id="VULKAN_BUFFER_USAGE_INDEX_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#64">VULKAN_BUFFER_USAGE_INDEX_BUFFER</a></td>
+            <td>
+                    <code>4194304</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_INDIRECT_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#66">VULKAN_BUFFER_USAGE_INDIRECT_BUFFER</a></td>
+            <td>
+                    <code>16777216</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_STORAGE_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#63">VULKAN_BUFFER_USAGE_STORAGE_BUFFER</a></td>
+            <td>
+                    <code>2097152</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#61">VULKAN_BUFFER_USAGE_STORAGE_TEXEL_BUFFER</a></td>
+            <td>
+                    <code>524288</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_TRANSFER_DST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#59">VULKAN_BUFFER_USAGE_TRANSFER_DST</a></td>
+            <td>
+                    <code>131072</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_TRANSFER_SRC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#58">VULKAN_BUFFER_USAGE_TRANSFER_SRC</a></td>
+            <td>
+                    <code>65536</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_UNIFORM_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#62">VULKAN_BUFFER_USAGE_UNIFORM_BUFFER</a></td>
+            <td>
+                    <code>1048576</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#60">VULKAN_BUFFER_USAGE_UNIFORM_TEXEL_BUFFER</a></td>
+            <td>
+                    <code>262144</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_BUFFER_USAGE_VERTEX_BUFFER">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#65">VULKAN_BUFFER_USAGE_VERTEX_BUFFER</a></td>
+            <td>
+                    <code>8388608</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#41">VULKAN_IMAGE_USAGE_COLOR_ATTACHMENT</a></td>
+            <td>
+                    <code>16</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#44">VULKAN_IMAGE_USAGE_INPUT_ATTACHMENT</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_SAMPLED">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#39">VULKAN_IMAGE_USAGE_SAMPLED</a></td>
+            <td>
+                    <code>4</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#42">VULKAN_IMAGE_USAGE_STENCIL_ATTACHMENT</a></td>
+            <td>
+                    <code>32</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_STORAGE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#40">VULKAN_IMAGE_USAGE_STORAGE</a></td>
+            <td>
+                    <code>8</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_TRANSFER_DST">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#38">VULKAN_IMAGE_USAGE_TRANSFER_DST</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_TRANSFER_SRC">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#37">VULKAN_IMAGE_USAGE_TRANSFER_SRC</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
+    <tr id="VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#43">VULKAN_IMAGE_USAGE_TRANSIENT_ATTACHMENT</a></td>
+            <td>
+                    <code>64</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td></td>
+        </tr>
     <tr id="cpuUsageRead">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#25">cpuUsageRead</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#28">cpuUsageRead</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2909,7 +3045,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageReadOften">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#26">cpuUsageReadOften</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#29">cpuUsageReadOften</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2917,7 +3053,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageWrite">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#27">cpuUsageWrite</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#30">cpuUsageWrite</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -2925,7 +3061,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="cpuUsageWriteOften">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#28">cpuUsageWriteOften</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#31">cpuUsageWriteOften</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2933,7 +3069,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="displayUsageCursor">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#43">displayUsageCursor</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#70">displayUsageCursor</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2941,7 +3077,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="displayUsageLayer">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#42">displayUsageLayer</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#69">displayUsageLayer</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2949,7 +3085,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="noneUsage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#21">noneUsage</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#24">noneUsage</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2957,7 +3093,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="videoUsageCapture">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#52">videoUsageCapture</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#79">videoUsageCapture</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -2965,7 +3101,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="videoUsageDecryptorOutput">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#65">videoUsageDecryptorOutput</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#92">videoUsageDecryptorOutput</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -2973,7 +3109,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwDecoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#47">videoUsageHwDecoder</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#74">videoUsageHwDecoder</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -2981,7 +3117,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwDecoderInternal">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#69">videoUsageHwDecoderInternal</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#96">videoUsageHwDecoderInternal</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2989,7 +3125,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwEncoder">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#48">videoUsageHwEncoder</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#75">videoUsageHwEncoder</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -2997,7 +3133,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="videoUsageHwProtected">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#51">videoUsageHwProtected</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#78">videoUsageHwProtected</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3005,7 +3141,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageColorAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#36">vulkanUsageColorAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#51">vulkanUsageColorAttachment</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -3013,7 +3149,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageInputAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#39">vulkanUsageInputAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#54">vulkanUsageInputAttachment</a></td>
             <td>
                     <code>128</code>
                 </td>
@@ -3021,7 +3157,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageSampled">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#34">vulkanUsageSampled</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#49">vulkanUsageSampled</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -3029,7 +3165,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageStencilAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#37">vulkanUsageStencilAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#52">vulkanUsageStencilAttachment</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -3037,7 +3173,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageStorage">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#35">vulkanUsageStorage</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#50">vulkanUsageStorage</a></td>
             <td>
                     <code>8</code>
                 </td>
@@ -3045,7 +3181,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransferDst">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#33">vulkanUsageTransferDst</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#48">vulkanUsageTransferDst</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -3053,7 +3189,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransferSrc">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#32">vulkanUsageTransferSrc</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#47">vulkanUsageTransferSrc</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -3061,7 +3197,7 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
             <td></td>
         </tr>
     <tr id="vulkanUsageTransientAttachment">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#38">vulkanUsageTransientAttachment</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/usages.fidl#53">vulkanUsageTransientAttachment</a></td>
             <td>
                     <code>64</code>
                 </td>
