@@ -1686,8 +1686,8 @@ when the state changes.</p>
             </td>
             <td><p>The name of the mod within the story. The mod's name acts as the unique
 ID of the mod, scoped to the story in which it is contained. Since
-AddMod is reused for observation and mod names are vector<string>
-inside the framework, they are vector<string> here as well.</p>
+AddMod is reused for observation and mod names are vector<a href="string:MAX">string:MAX</a>
+inside the framework, they are vector<a href="string:MAX">string:MAX</a>:MAX here as well.</p>
 <p>Clients should treat the full vector as a single opaque value.</p>
 <p>Clients should provide <code>mod_name_transitional</code> instead.
 If both are provided, <code>mod_name</code> is ignored.</p>
@@ -1966,7 +1966,7 @@ here.</p>
             <td>
                 <code>string?</code>
             </td>
-            <td><p>A human-readable string that can be used when suggesting this Module.
+            <td><p>A human-readable string:MAX that can be used when suggesting this Module.
 DEPRECATED.</p>
 </td>
             <td>No default</td>
@@ -2335,7 +2335,7 @@ Influences relative areas of surfaces on screen.</p>
 <p>Identifies a view provided to a session shell. The values of the <code>story_id</code>
 field match those used in the <code>StoryProvider</code> interface, allowing
 identification of the same story across interfaces.</p>
-<p>This is a struct rather than a naked string to allow for future evolution of
+<p>This is a struct rather than a naked string:MAX to allow for future evolution of
 the identifier without changing the <code>SessionShell</code> API itself.</p>
 
 
@@ -2685,7 +2685,7 @@ If parent is dismissed, child is dismissed as well.</p>
             <td>
                 <code><a class='link' href='#DisplayInfo'>DisplayInfo</a></code>
             </td>
-            <td><p>Defines presentation fields for a suggestion. The string fields might be
+            <td><p>Defines presentation fields for a suggestion. The string:MAX fields might be
 templated and will be filled from data in <code>parameter_mapping</code>.
 For example: &quot;Listen to $artistName&quot;</p>
 </td>
@@ -2909,8 +2909,8 @@ StoryShell.</p>
                 <code>string</code>
             </td>
             <td><p>The path in the intent parameter to get that name.
-<code>PARAMETER_PROPERTY</code> = string | string . <code>PARAMETER_PROPERTY</code>
-The first string in the dot-separated string is the name of the intent
+<code>PARAMETER_PROPERTY</code> = string:MAX | string:MAX . <code>PARAMETER_PROPERTY</code>
+The first string:MAX in the dot-separated string:MAX is the name of the intent
 parameter and the following are nested subfields.</p>
 </td>
         </tr></table>
