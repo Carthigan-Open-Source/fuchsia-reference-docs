@@ -199,8 +199,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.tee
   - title: fuchsia.hardware.telephony.transport
     path: /reference/fidl/fuchsia.hardware.telephony.transport
-  - title: fuchsia.hardware.test
-    path: /reference/fidl/fuchsia.hardware.test
   - title: fuchsia.hardware.thermal
     path: /reference/fidl/fuchsia.hardware.thermal
   - title: fuchsia.hardware.usb.device
