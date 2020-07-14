@@ -189,10 +189,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.device.lifecycle.test/index">fuchsia.device.lifecycle.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.device.manager/index">fuchsia.device.manager</a></td>
     <td></td>
 </tr>
