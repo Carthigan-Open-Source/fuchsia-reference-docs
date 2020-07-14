@@ -201,10 +201,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.device.power.test/index">fuchsia.device.power.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.device.schedule.work.test/index">fuchsia.device.schedule.work.test</a></td>
     <td></td>
 </tr>
