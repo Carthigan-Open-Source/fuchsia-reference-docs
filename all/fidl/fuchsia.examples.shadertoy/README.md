@@ -121,7 +121,7 @@
         </tr><tr>
             <td><code>image_pipe</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe'>ImagePipe</a></code>
+                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImagePipe2'>ImagePipe2</a></code>
             </td>
         </tr></table>
 
