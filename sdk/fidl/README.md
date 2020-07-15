@@ -261,10 +261,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.ax88179/index">fuchsia.hardware.ax88179</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.backlight/index">fuchsia.hardware.backlight</a></td>
     <td></td>
 </tr>
