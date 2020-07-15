@@ -631,9 +631,9 @@ is needed.</p>
 
 
 ## AudioConsumer {#AudioConsumer}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#23)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#33)*
 
-<p>Interface for playing and controlling audio</p>
+<p>Interface for playing and controlling audio.</p>
 
 ### BindVolumeControl {#fuchsia.media/AudioConsumer.BindVolumeControl}
 
@@ -661,7 +661,7 @@ stream sink is closed or the <code>EndOfStream</code> method is called on that s
 the second stream sink is used, and so on.</p>
 <p>If an unsupported compression type is supplied, the
 <code>stream_sink_request</code> request will be closed with an epitaph value of
-<code>ZX_ERR_INVALID_ARGS</code></p>
+<code>ZX_ERR_INVALID_ARGS</code>.</p>
 
 #### Request
 <table>
@@ -1988,11 +1988,11 @@ was selected. Returns 0 if no deadline profile was selected.</p>
 ## SessionAudioConsumerFactory {#SessionAudioConsumerFactory}
 *Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#12)*
 
-<p>Interface for creating audio consumers bound to a session</p>
+<p>Interface for creating audio consumers bound to a session.</p>
 
 ### CreateAudioConsumer {#fuchsia.media/SessionAudioConsumerFactory.CreateAudioConsumer}
 
-<p>Creates an <code>AudioConsumer</code> which is an interface for playing audio bound
+<p>Creates an <code>AudioConsumer</code>, which is an interface for playing audio, bound
 to a particular session. <code>session_id</code> is the identifier of the media session
 for which audio is to be rendered.</p>
 
@@ -3285,6 +3285,33 @@ via <code>OnPacketProduced</code>.</p>
 
 
 
+## UsageAudioConsumerFactory {#UsageAudioConsumerFactory}
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#24)*
+
+<p>Interface for creating audio consumers for local rendering.</p>
+
+### CreateAudioConsumer {#fuchsia.media/UsageAudioConsumerFactory.CreateAudioConsumer}
+
+<p>Creates an <code>AudioConsumer</code>, which is an interface for playing audio, given a usage value.
+Audio submitted to such a consumer is always rendered locally.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>usage</code></td>
+            <td>
+                <code><a class='link' href='#AudioRenderUsage'>AudioRenderUsage</a></code>
+            </td>
+        </tr><tr>
+            <td><code>audio_consumer_request</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#AudioConsumer'>AudioConsumer</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## UsageGainListener {#UsageGainListener}
 *Defined in [fuchsia.media/usage_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/usage_reporter.fidl#75)*
 
@@ -4328,7 +4355,7 @@ displayed.</p>
 </table>
 
 ### Void {#Void}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#131)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#141)*
 
 
 
@@ -4883,7 +4910,7 @@ Type: <code>uint32</code>
 ### AudioConsumerStatus {#AudioConsumerStatus}
 
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#105)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#115)*
 
 <p>Represents the status of the consumer. In the initial status, <code>error</code> and
 <code>presentation_timeline</code> are absent. The lead time fields are always present.</p>
@@ -6489,7 +6516,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioConsumerError {#AudioConsumerError}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#135)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#145)*
 
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
 
