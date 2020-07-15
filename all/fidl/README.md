@@ -856,6 +856,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.usb.peripheral.block/index">fuchsia.hardware.usb.peripheral.block</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.usb.virtual.bus/index">fuchsia.hardware.usb.virtual.bus</a></td>
     <td></td>
 </tr>

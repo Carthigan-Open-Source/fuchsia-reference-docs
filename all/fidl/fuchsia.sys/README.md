@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ComponentController {#ComponentController}
-*Defined in [fuchsia.sys/component_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/component_controller.fidl#36)*
+*Defined in [fuchsia.sys/component_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/component_controller.fidl#38)*
 
 <p>An interface for controlling components.</p>
 <p>Closing this interface implicitly kills the controlled component unless
@@ -813,6 +813,11 @@ Type: <code>uint32</code>
             <td><code>UNSUPPORTED</code></td>
             <td><code>8</code></td>
             <td><p>Attempted to use an unsupported feature.</p>
+</td>
+        </tr><tr>
+            <td><code>REALM_SHUTTING_DOWN</code></td>
+            <td><code>9</code></td>
+            <td><p>Attempted to create a component in a realm which is shutting down.</p>
 </td>
         </tr></table>
 

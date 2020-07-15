@@ -423,6 +423,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.usb.hcitest
   - title: fuchsia.hardware.usb.peripheral
     path: /reference/fidl/fuchsia.hardware.usb.peripheral
+  - title: fuchsia.hardware.usb.peripheral.block
+    path: /reference/fidl/fuchsia.hardware.usb.peripheral.block
   - title: fuchsia.hardware.usb.virtual.bus
     path: /reference/fidl/fuchsia.hardware.usb.virtual.bus
   - title: fuchsia.hardware.usb.virtualbustest
