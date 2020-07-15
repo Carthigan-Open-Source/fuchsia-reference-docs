@@ -633,6 +633,8 @@ toc:
     path: /reference/fidl/fuchsia.scheduler
   - title: fuchsia.scpi
     path: /reference/fidl/fuchsia.scpi
+  - title: fuchsia.security.codelabsmartdoor
+    path: /reference/fidl/fuchsia.security.codelabsmartdoor
   - title: fuchsia.security.resource
     path: /reference/fidl/fuchsia.security.resource
   - title: fuchsia.services.examples
