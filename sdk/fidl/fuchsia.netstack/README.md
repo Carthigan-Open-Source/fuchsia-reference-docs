@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Netstack {#Netstack}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#138)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#130)*
 
 
 ### AddEthernetDevice {#fuchsia.netstack/Netstack.AddEthernetDevice}
@@ -346,7 +346,7 @@ table.  Returns true if a transaction can be started.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#180)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#172)*
 
 
 ### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}
@@ -430,15 +430,6 @@ and destruction of the interface, or in accessing the interface using netdump.</
             </td>
             <td></td>
             <td>No default</td>
-        </tr><tr>
-            <td><code>ip_address_config</code></td>
-            <td>
-                <code><a class='link' href='#IpAddressConfig'>IpAddressConfig</a></code>
-            </td>
-            <td><p>Deprecated; to configure a network interface, use SetDhcpClientStatus
-and SetInterfaceAddress instead.</p>
-</td>
-            <td>No default</td>
         </tr>
 </table>
 
@@ -466,7 +457,7 @@ and SetInterfaceAddress instead.</p>
 </table>
 
 ### NetInterface {#NetInterface}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#52)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#44)*
 
 <p>https://linux.die.net/man/7/netdevice</p>
 
@@ -557,7 +548,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### NetInterface2 {#NetInterface2}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#82)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#74)*
 
 <p>New version that includes a metric value.</p>
 
@@ -655,7 +646,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#170)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#162)*
 
 
 
@@ -664,7 +655,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### RouteTableEntry {#RouteTableEntry}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#114)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#106)*
 
 
 
@@ -701,7 +692,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### RouteTableEntry2 {#RouteTableEntry2}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#124)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#116)*
 
 <p>New version that includes a metric value.</p>
 
@@ -746,7 +737,7 @@ unspecified IPv4 address (0.0.0.0).</p>
 </table>
 
 ### SocketAddress {#SocketAddress}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#132)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#124)*
 
 
 
@@ -834,27 +825,8 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
-### IpAddressConfig {#IpAddressConfig}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#46)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>static_ip</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>dhcp</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
-        </tr></table>
-
 ### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#170)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#162)*
 
 
 <table>
@@ -880,7 +852,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="NetInterfaceFlagDhcp">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#112">NetInterfaceFlagDhcp</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#104">NetInterfaceFlagDhcp</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -888,7 +860,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="NetInterfaceFlagUp">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#111">NetInterfaceFlagUp</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#103">NetInterfaceFlagUp</a></td>
             <td>
                     <code>1</code>
                 </td>
