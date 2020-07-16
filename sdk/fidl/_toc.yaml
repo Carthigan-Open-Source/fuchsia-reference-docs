@@ -199,8 +199,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.usb.peripheral
   - title: fuchsia.hardware.usb.virtual.bus
     path: /reference/fidl/fuchsia.hardware.usb.virtual.bus
-  - title: fuchsia.hardware.usb.virtualbustest
-    path: /reference/fidl/fuchsia.hardware.usb.virtualbustest
   - title: fuchsia.hardware.virtioconsole
     path: /reference/fidl/fuchsia.hardware.virtioconsole
   - title: fuchsia.hwinfo
