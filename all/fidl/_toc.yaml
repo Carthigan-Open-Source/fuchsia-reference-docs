@@ -323,6 +323,8 @@ toc:
     path: /reference/fidl/fuchsia.factory.wlan
   - title: fuchsia.feedback
     path: /reference/fidl/fuchsia.feedback
+  - title: fuchsia.feedback.testing
+    path: /reference/fidl/fuchsia.feedback.testing
   - title: fuchsia.fibonacci
     path: /reference/fidl/fuchsia.fibonacci
   - title: fuchsia.fonts

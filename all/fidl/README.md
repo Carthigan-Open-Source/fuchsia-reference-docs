@@ -653,6 +653,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.feedback.testing/index">fuchsia.feedback.testing</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.fibonacci/index">fuchsia.fibonacci</a></td>
     <td></td>
 </tr>
