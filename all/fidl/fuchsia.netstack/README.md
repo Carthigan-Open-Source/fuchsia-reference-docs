@@ -21,7 +21,7 @@
                 <code>string</code>
             </td>
         </tr><tr>
-            <td><code>interfaceConfig</code></td>
+            <td><code>interface_config</code></td>
             <td>
                 <code><a class='link' href='#InterfaceConfig'>InterfaceConfig</a></code>
             </td>
@@ -215,7 +215,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
         </tr><tr>
-            <td><code>prefixLen</code></td>
+            <td><code>prefix_len</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -251,7 +251,7 @@ Masks off addr.PrefixLen bits from addr.Addr to set the subnet.</p>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
             </td>
         </tr><tr>
-            <td><code>prefixLen</code></td>
+            <td><code>prefix_len</code></td>
             <td>
                 <code>uint8</code>
             </td>
@@ -328,7 +328,7 @@ table.  Returns true if a transaction can be started.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>routeTableTransaction</code></td>
+            <td><code>route_table_transaction</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#RouteTableTransaction'>RouteTableTransaction</a>&gt;</code>
             </td>
