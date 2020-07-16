@@ -216,6 +216,26 @@ requests and handles corresponding replies, as defined in
 Section 7.2</a>.</p>
 </td>
         </tr>
+    <tr id="RELAY_AGENT_AND_SERVER_LINK_LOCAL_MULTICAST_ADDRESS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/server.fidl#11">RELAY_AGENT_AND_SERVER_LINK_LOCAL_MULTICAST_ADDRESS</a></td>
+            <td><code>ff02::1:2</code></td>
+                    <td><code>String</code></td>
+            <td><p>The link-local multicast address used by a client to communicate with
+neighboring (i.e. on-link) DHCPv6 relay agents and servers, as per
+<a href="https://tools.ietf.org/html/rfc8415#section-7.1">RFC 8415, section 7.1</a>.
+All servers and relay agents are members of this multicast group.</p>
+</td>
+        </tr>
+    <tr id="RELAY_AGENT_AND_SERVER_PORT">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcpv6/server.fidl#15">RELAY_AGENT_AND_SERVER_PORT</a></td>
+            <td>
+                    <code>547</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>The port a DHCPv6 server or relay agent listens to according to <a href="https://tools.ietf.org/html/rfc8415#section-7.2">RFC 8415,
+Section 7.2</a>.</p>
+</td>
+        </tr>
     
 </table>
 
