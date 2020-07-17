@@ -5,38 +5,8 @@
 
 ## **PROTOCOLS**
 
-## AttemptsMonitor {#AttemptsMonitor}
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#8)*
-
-<p>Monitors update attempts as they start.</p>
-
-### OnStart {#fuchsia.update.installer/AttemptsMonitor.OnStart}
-
-<p>Emitted when a new update attempt has started.</p>
-<ul>
-<li>request <code>attempt_id</code> UUID identifying this update attempt.</li>
-<li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
-</ul>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>attempt_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor</code></td>
-            <td>
-                <code><a class='link' href='#Monitor'>Monitor</a></code>
-            </td>
-        </tr></table>
-
 ## Installer {#Installer}
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#14)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#16)*
 
 <p>Updates the system.</p>
 <p>This protocol is intended to be consumed by a component capable of
@@ -85,7 +55,7 @@ that attempt, every field in the result will be absent.</p>
     <tr>
             <td><code>attempt_id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#AttemptId'>AttemptId</a></code>
             </td>
         </tr></table>
 
@@ -100,44 +70,14 @@ that attempt, every field in the result will be absent.</p>
             </td>
         </tr></table>
 
-### MonitorAllUpdates {#fuchsia.update.installer/Installer.MonitorAllUpdates}
-
-<p>Monitor all update attempts as they start, as well as an in-progress
-attempt, if there is one.</p>
-<ul>
-<li>request <code>attempts_monitor</code> A protocol on which to receive <a class='link' href='#Monitor'>Monitor</a>
-instances as update attempts start.</li>
-<li>request <code>monitor_options</code> Configuration options to control the behavior of the
-given <a class='link' href='#Monitor'>Monitor</a>.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>attempts_monitor</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#AttemptsMonitor'>AttemptsMonitor</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor_options</code></td>
-            <td>
-                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### MonitorUpdate {#fuchsia.update.installer/Installer.MonitorUpdate}
 
-<p>Attempt to monitor a specific update attempt, if it exists. This API
+<p>Attempt to monitor a specific update attempt, if it exists. This request
 will not start an update if one is not already running.</p>
 <ul>
 <li>request <code>attempt_id</code> UUID identifying the requested update attempt. If
 not given, monitor any active update attempt.</li>
 <li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
-<li>request <code>monitor_options</code> Configuration options to control the behavior of the
-given <a class='link' href='#Monitor'>Monitor</a>.</li>
 </ul>
 <ul>
 <li>response <code>attached</code> Whether or not the provided monitor was attached
@@ -151,17 +91,12 @@ by the server.</li>
     <tr>
             <td><code>attempt_id</code></td>
             <td>
-                <code>string?</code>
+                <code><a class='link' href='#AttemptId'>AttemptId</a></code>
             </td>
         </tr><tr>
             <td><code>monitor</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>monitor_options</code></td>
-            <td>
-                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
+                <code><a class='link' href='#Monitor'>Monitor</a></code>
             </td>
         </tr></table>
 
@@ -179,14 +114,19 @@ by the server.</li>
 ### StartUpdate {#fuchsia.update.installer/Installer.StartUpdate}
 
 <p>Start an update if one is not running, or attach to a pending update
-attempt. Attach the provided monitor to the update attempt.</p>
+attempt if one is running and
+<a class='link' href='#Options.allow_attach_to_existing_attempt'>Options.allow_attach_to_existing_attempt</a> is true. If an update
+attempt is started or attached to, provide status updates through
+<code>monitor</code>.</p>
 <ul>
 <li>request <code>url</code> The fuchsia-pkg URL of the update package to update to.</li>
-<li>request <code>options</code> Configuration options for this update attempt. Ignored or merged
-with the existing <code>options</code> if an update attempt is already in progress.</li>
+<li>request <code>options</code> Configuration options for this update attempt.
+Ignored or merged with the existing <code>options</code> if an update attempt
+is already in progress.</li>
 <li>request <code>monitor</code> A protocol on which to receive progress updates.</li>
-<li>request <code>monitor_options</code> Configuration options to control the behavior of the
-given <a class='link' href='#Monitor'>Monitor</a>.</li>
+<li>request <code>reboot_controller</code> An optional protocol to control the timing
+of the reboot into the update system. If not provided, the update
+attempt will initiate the reboot as soon as it is ready.</li>
 </ul>
 <ul>
 <li>response <code>attempt_id</code> UUID identifying this update attempt. For
@@ -201,7 +141,7 @@ attempts that start post-reboot.</li>
     <tr>
             <td><code>url</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#PackageUrl'>PackageUrl</a></code>
             </td>
         </tr><tr>
             <td><code>options</code></td>
@@ -211,12 +151,12 @@ attempts that start post-reboot.</li>
         </tr><tr>
             <td><code>monitor</code></td>
             <td>
-                <code>request&lt;<a class='link' href='#Monitor'>Monitor</a>&gt;</code>
+                <code><a class='link' href='#Monitor'>Monitor</a></code>
             </td>
         </tr><tr>
-            <td><code>monitor_options</code></td>
+            <td><code>reboot_controller</code></td>
             <td>
-                <code><a class='link' href='#MonitorOptions'>MonitorOptions</a></code>
+                <code>request&lt;<a class='link' href='#RebootController'>RebootController</a>&gt;?</code>
             </td>
         </tr></table>
 
@@ -225,58 +165,44 @@ attempts that start post-reboot.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>attempt_id</code></td>
+            <td><code>result</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#Installer_StartUpdate_Result'>Installer_StartUpdate_Result</a></code>
             </td>
         </tr></table>
 
 ## Monitor {#Monitor}
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#23)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#12)*
 
-<p>Monitors an update attempt.</p>
-<p>When a Monitor is attached to an update attempt with
-<a class='link' href='#MonitorOptions.should_notify'>MonitorOptions.should_notify</a> set to true, the server will emit events on
-the protocol that the client must consume. Clients that attach to an attempt
-will be sent any events they may have missed (by attaching to an update
-attempt after it has started, for example).</p>
+<p>Monitors a single update installation attempt.</p>
+<p>Clients interested in receiving progress information for an update attempt
+should implement this protocol and provide the client end to
+<a class='link' href='#Installer.StartUpdate'>Installer.StartUpdate</a> or <a class='link' href='#Installer.MonitorUpdate'>Installer.MonitorUpdate</a>.</p>
 
-### GetNextProgress {#fuchsia.update.installer/Monitor.GetNextProgress}
+### OnState {#fuchsia.update.installer/Monitor.OnState}
 
-<p>Retrieve the latest progress of this update attempt, blocking until
-newer progress is available if this client has already seen the
-currently available progress. If this update attempt has completed (or
-failed), this API immediately returns the final progress.</p>
+<p>Receives a status update for this installation attempt.</p>
+<p>This request will be called for all state changes, skipping none.
+However, message delivery is throttled by the rate at which the
+implementation acknowledges the messages.</p>
+<p>The throttled delivery doesn't impact the underlying state of the
+<a class='link' href='#Installer'>Installer</a>.  It does not wait for any acknowledgements before it
+moves on to the next state in its state machine.  The <a class='link' href='#Installer'>Installer</a> will
+simply queue up the states for the <a class='link' href='#Monitor'>Monitor</a> implementor to receive.</p>
+<p>During states with data that changes as the updage progress, the
+<a class='link' href='#Installer'>Installer</a> may, at its discretion, collapse redundant information
+like the fraction completed, in the event that the <a class='link' href='#Monitor'>Monitor</a>
+implementation is not responding to the <code>OnState()</code> requests in a timely
+manner.</p>
 <ul>
-<li>response <code>progress</code> The latest progress of this update attempt.</li>
+<li>request <code>state</code> The new state of the update installation attempt.</li>
+</ul>
+<ul>
+<li>response        The implementation is ready to receive the next
+<a class='link' href='#State'>State</a> from the <a class='link' href='#Installer'>Installer</a>.</li>
 </ul>
 
 #### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>progress</code></td>
-            <td>
-                <code><a class='link' href='#Progress'>Progress</a></code>
-            </td>
-        </tr></table>
-
-### OnStateEnter {#fuchsia.update.installer/Monitor.OnStateEnter}
-
-<p>Emitted when transitioning from one state to another.</p>
-<ul>
-<li>response <code>state</code> The new state.</li>
-</ul>
-
-
-
-#### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
@@ -287,8 +213,66 @@ failed), this API immediately returns the final progress.</p>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+## RebootController {#RebootController}
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#79)*
+
+<p>Controls the timing of the reboot into the updated system.</p>
+<p>If the client end of a <a class='link' href='#RebootController'>RebootController</a> is closed without calling
+<a class='link' href='#RebootController.Detach()'>RebootController.Detach()</a>, the update attempt will fall back to the
+default behavior of rebooting as soon as it is ready.</p>
+
+### Detach {#fuchsia.update.installer/RebootController.Detach}
+
+<p>Informs the update attempt that it should wait to reboot indefinitely,
+even if this <a class='link' href='#RebootController'>RebootController</a> connection is dropped.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+### Unblock {#fuchsia.update.installer/RebootController.Unblock}
+
+<p>Informs the update attempt that it may reboot when ready, unblocking a
+pending reboot if it is already ready to reboot.</p>
+<p>If a controller is dropped without sending this request or
+<a class='link' href='#RebootController.Detach'>RebootController.Detach</a>, the update attempt reclaims control of the
+timing of the reboot, behaving as if the update attempt was not given a
+<a class='link' href='#RebootController'>RebootController</a> at all.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+
 
 ## **STRUCTS**
+
+### Installer_StartUpdate_Response {#Installer_StartUpdate_Response}
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>attempt_id</code></td>
+            <td>
+                <code><a class='link' href='#AttemptId'>AttemptId</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 
 
@@ -297,130 +281,196 @@ failed), this API immediately returns the final progress.</p>
 ### Initiator {#Initiator}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#116)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#130)*
 
-<p>Who or what initiated the update check.</p>
+<p>Who or what initiated the update installation.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>USER</code></td>
             <td><code>0</code></td>
-            <td><p>The update check was initiated by an interactive user, or the user is
-otherwise blocked and waiting for the result of this update check.</p>
+            <td><p>The install was initiated by an interactive user, or the user is
+otherwise blocked and waiting for the result of this update.</p>
 </td>
         </tr><tr>
             <td><code>SERVICE</code></td>
             <td><code>1</code></td>
-            <td><p>The update check was initiated by a service, in the background.</p>
+            <td><p>The install was initiated by a service, in the background.</p>
 </td>
         </tr></table>
 
-### State {#State}
+### UpdateNotStartedReason {#UpdateNotStartedReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#40)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#140)*
 
-<p>States that an update attempt may transition through. An update attempt
-always starts in <a class='link' href='#State.PREPARE'>State.PREPARE</a>. See each state for more details.</p>
+<p>The set of values that are returned by an request to start an update.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>PREPARE</code></td>
-            <td><code>0</code></td>
-            <td><p>Fetching required metadata to begin the update. This state will also
-compute and expose an estimate of the required download size.</p>
-<h2>Next States</h2>
-<ul>
-<li><a class='link' href='#State.DOWNLOAD'>State.DOWNLOAD</a> on success.</li>
-<li><a class='link' href='#State.FAIL'>State.FAIL</a> on error.</li>
-</ul>
-</td>
-        </tr><tr>
-            <td><code>DOWNLOAD</code></td>
+            <td><code>ALREADY_IN_PROGRESS</code></td>
             <td><code>1</code></td>
-            <td><p>Downloading packages and kernel images.</p>
-<h2>Next States</h2>
-<ul>
-<li><a class='link' href='#State.STAGE'>State.STAGE</a> on success.</li>
-<li><a class='link' href='#State.FAIL'>State.FAIL</a> on error.</li>
-</ul>
+            <td><p>There was already another update attempt in progress when this request was
+made.  A new update attempt will not be started.</p>
 </td>
-        </tr><tr>
-            <td><code>STAGE</code></td>
-            <td><code>2</code></td>
-            <td><p>Writing kernel images and preparing to switch over to the new system.</p>
-<h2>Next States</h2>
-<ul>
-<li><a class='link' href='#State.REBOOT'>State.REBOOT</a> if a reboot is required to complete the update.</li>
-<li><a class='link' href='#State.FINALIZE'>State.FINALIZE</a> if a reboot is not required to complete the update.</li>
-<li><a class='link' href='#State.FAIL'>State.FAIL</a> on error.</li>
-</ul>
-</td>
-        </tr><tr>
-            <td><code>REBOOT</code></td>
-            <td><code>3</code></td>
-            <td><p>Waiting to reboot.</p>
-<h2>Next States</h2>
-<ul>
-<li><a class='link' href='#State.FINALIZE'>State.FINALIZE</a> if a reboot is not required to complete the update.</li>
-<li><a class='link' href='#State.FAIL'>State.FAIL</a> on error.</li>
-</ul>
-</td>
-        </tr><tr>
-            <td><code>FINALIZE</code></td>
-            <td><code>4</code></td>
-            <td><p>Running final tasks post-reboot.</p>
-<h2>Next States</h2>
-<ul>
-<li><a class='link' href='#State.COMPLETE'>State.COMPLETE</a> on success.</li>
-<li><a class='link' href='#State.FAIL'>State.FAIL</a> on error.</li>
-</ul>
-</td>
-        </tr><tr>
-            <td><code>COMPLETE</code></td>
-            <td><code>5</code></td>
-            <td><p>Terminal states. An update attempt will eventually end up in one of
-these and will not transition out of them.</p>
-<h2>Next States</h2>
-<p>none</p>
-</td>
-        </tr><tr>
-            <td><code>FAIL</code></td>
-            <td><code>6</code></td>
-            <td></td>
         </tr></table>
 
 
 
 ## **TABLES**
 
-### MonitorOptions {#MonitorOptions}
+### CompleteData {#CompleteData}
 
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#109)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#165)*
 
-<p>Configuration options for the <a class='link' href='#Monitor'>Monitor</a> protocol.</p>
+<p>Data associated with <a class='link' href='#State.complete'>State.complete</a>.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>should_notify</code></td>
+            <td><code>info</code></td>
             <td>
-                <code>bool</code>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td><p>True if events should be sent over the <a class='link' href='#Monitor'>Monitor</a> protocol. Assumed to
-be false if absent.</p>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FailFetchData {#FailFetchData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#175)*
+
+<p>Data associated with <a class='link' href='#State.fail_fetch'>State.fail_fetch</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FailPrepareData {#FailPrepareData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#171)*
+
+<p>Data associated with <a class='link' href='#State.fail_prepare'>State.fail_prepare</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### FailStageData {#FailStageData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#181)*
+
+<p>Data associated with <a class='link' href='#State.fail_stage'>State.fail_stage</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### FetchData {#FetchData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#141)*
+
+<p>Data associated with <a class='link' href='#State.fetch'>State.fetch</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### InstallationProgress {#InstallationProgress}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#195)*
+
+<p>Current progress for an installation attempt.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>fraction_completed</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The fraction [0-1.0f] of the installation that has been completed.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>bytes_downloaded</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>The number of bytes downloaded during this installation attempt. Less
+than or equal to <a class='link' href='#UpdateInfo.download_size'>UpdateInfo.download_size</a> and only present if that
+field is also present.</p>
 </td>
         </tr></table>
 
 ### Options {#Options}
 
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#103)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#112)*
 
 <p>Configuration options for an update attempt.</p>
 
@@ -435,59 +485,120 @@ be false if absent.</p>
             </td>
             <td><p>What initiated this update attempt. Required.</p>
 </td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>allow_attach_to_existing_attempt</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If an update is already in progress, it's acceptable to instead attach a
+Monitor to that in-progress update instead of failing this request to
+install the update.  Setting this option to true may convert situations
+that would have resulted in the ALREADY_IN_PROGRESS to be treated as
+non-error cases. A controller, if provided, will be ignored if the
+running update attempt already has a controller.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>should_write_recovery</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Determines if the installer should update the recovery partition if an
+update is available.  Defaults to true.</p>
+</td>
         </tr></table>
 
-### Progress {#Progress}
+### PrepareData {#PrepareData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#91)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#137)*
 
-<p>State of an update attempt.</p>
+<p>Data associated with <a class='link' href='#State.prepare'>State.prepare</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+### RebootData {#RebootData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#153)*
+
+<p>Data associated with <a class='link' href='#State.reboot'>State.reboot</a>.</p>
 
 
 <table>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>state</code></td>
+            <td><code>info</code></td>
             <td>
-                <code><a class='link' href='#State'>State</a></code>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
             </td>
-            <td><p>The current state of the update. Always present.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td>2</td>
-            <td><code>percent_complete</code></td>
+            <td><code>progress</code></td>
             <td>
-                <code>uint8</code>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
             </td>
-            <td><p>When not present, progress is not yet known. When present, must be less
-than or equal to <a class='link' href='#PERCENT_MAX'>PERCENT_MAX</a>.</p>
-</td>
+            <td></td>
+        </tr></table>
+
+### StageData {#StageData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#147)*
+
+<p>Data associated with <a class='link' href='#State.stage'>State.stage</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
         </tr><tr>
-            <td>3</td>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### UpdateInfo {#UpdateInfo}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#188)*
+
+<p>Metadata for an update.  Once a field is populated during an installation
+attempt, the value will not change.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
             <td><code>download_size</code></td>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>The number of bytes that must be downloaded to apply this update.
-Populated during <a class='link' href='#State.PREPARE'>State.PREPARE</a>.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
-            <td><code>bytes_downloaded</code></td>
-            <td>
-                <code>uint64</code>
-            </td>
-            <td><p>The number of bytes downloaded during this update attempt. Less than or
-equal to <a class='link' href='#download_size'>download_size</a>.</p>
+            <td><p>The total number of bytes that may be downloaded to apply this update.
+Optional, the installer may not be able to provide this value.</p>
 </td>
         </tr></table>
 
 ### UpdateResult {#UpdateResult}
 
 
-*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#80)*
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#95)*
 
 <p>Metadata about a prior update attempt.</p>
 
@@ -498,28 +609,21 @@ equal to <a class='link' href='#download_size'>download_size</a>.</p>
             <td>1</td>
             <td><code>attempt_id</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='#AttemptId'>AttemptId</a></code>
             </td>
-            <td><p>UUID for this specific update attempt. Always present.</p>
+            <td><p>Unique identifier for this specific update attempt. Always present.</p>
 </td>
         </tr><tr>
             <td>2</td>
-            <td><code>source_version</code></td>
+            <td><code>url</code></td>
             <td>
-                <code>string</code>
+                <code><a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#PackageUrl'>PackageUrl</a></code>
             </td>
-            <td><p>Source version of this update attempt. Always present.</p>
+            <td><p>fuchsia-pkg:// url for the update package associated with this update
+attempt. Always present.</p>
 </td>
         </tr><tr>
             <td>3</td>
-            <td><code>target_version</code></td>
-            <td>
-                <code>string</code>
-            </td>
-            <td><p>Target version of this update attempt, if known.</p>
-</td>
-        </tr><tr>
-            <td>4</td>
             <td><code>options</code></td>
             <td>
                 <code><a class='link' href='#Options'>Options</a></code>
@@ -527,20 +631,190 @@ equal to <a class='link' href='#download_size'>download_size</a>.</p>
             <td><p>Configuration options for this update attempt. Always present.</p>
 </td>
         </tr><tr>
-            <td>5</td>
+            <td>4</td>
             <td><code>state</code></td>
             <td>
                 <code><a class='link' href='#State'>State</a></code>
             </td>
-            <td><p>Terminal state of this update attempt. Always present.</p>
+            <td><p>Terminal state of this update attempt. Always present if the update
+failed. None if the update succeeded.</p>
+</td>
+        </tr></table>
+
+### WaitToRebootData {#WaitToRebootData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#159)*
+
+<p>Data associated with <a class='link' href='#State.wait_to_reboot'>State.wait_to_reboot</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+## **UNIONS**
+
+### Installer_StartUpdate_Result {#Installer_StartUpdate_Result}
+*Defined in [fuchsia.update.installer/installer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#56)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Installer_StartUpdate_Response'>Installer_StartUpdate_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#UpdateNotStartedReason'>UpdateNotStartedReason</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### State {#State}
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#72)*
+
+<p>The set of states that a <a class='link' href='#Monitor'>Monitor</a> can receive during an update
+installation attempt.</p>
+<p>An installation attempt ends when it enters a terminal state, denoted below
+as the states on the right-hand side of the diagram with no arrows leading
+out of them.</p>
+<h1>State Machine Diagram</h1>
+<pre><code>    +---------+     +----------------+
+    | prepare |----&gt;|  fail_prepare  |
+    +---------+     +----------------+
+         |
+         v
+    +---------+     +----------------+
+    |  fetch  |----&gt;|   fail_fetch   |
+    +---------+     +----------------+
+         |
+         v
+    +---------+     +----------------+
+    |  stage  |----&gt;|   fail_stage   |
+    +---------+     +----------------+
+         |
+         |          +----------------+
+         +---------&gt;|     reboot     |
+         |          +----------------+
+         |
+         |          +----------------+
+         +---------&gt;| wait_to_reboot |
+         |          +----------------+
+         |
+         |          +----------------+
+         +---------&gt;|    complete    |
+                    +----------------+
+</code></pre>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>prepare</code></td>
+            <td>
+                <code><a class='link' href='#PrepareData'>PrepareData</a></code>
+            </td>
+            <td><p>Fetching required metadata to begin the update and verifying system
+state.</p>
+<p>Next States:</p>
+<ul>
+<li><code>fetch</code> system is ready to install the update.</li>
+<li><code>fail_prepare</code> on error.</li>
+</ul>
 </td>
         </tr><tr>
-            <td>6</td>
-            <td><code>when</code></td>
+            <td><code>fetch</code></td>
             <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+                <code><a class='link' href='#FetchData'>FetchData</a></code>
             </td>
-            <td><p>When this update attempt started. Always present.</p>
+            <td><p>Fetching packages and kernel images.</p>
+<p>Next States:</p>
+<ul>
+<li><code>stage</code> required assets are ready to be staged for next boot.</li>
+<li><code>fail_fetch</code> on error.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>stage</code></td>
+            <td>
+                <code><a class='link' href='#StageData'>StageData</a></code>
+            </td>
+            <td><p>Writing kernel images and preparing to switch over to the new system.</p>
+<p>Next States:</p>
+<ul>
+<li><code>reboot</code> if the installer was instructed to initiate the reboot.</li>
+<li><code>wait_to_reboot</code> if the installer was instructed to let the initiator
+perform the reboot.</li>
+<li><code>complete</code> if no reboot was necessary to complete the update.</li>
+<li><code>fail_stage</code> on error.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>reboot</code></td>
+            <td>
+                <code><a class='link' href='#RebootData'>RebootData</a></code>
+            </td>
+            <td><p>The installer has initiated a system reboot into the updated OS.</p>
+<p><strong>This is a terminal state</strong></p>
+</td>
+        </tr><tr>
+            <td><code>wait_to_reboot</code></td>
+            <td>
+                <code><a class='link' href='#WaitToRebootData'>WaitToRebootData</a></code>
+            </td>
+            <td><p>The system is configured to boot the updated OS on next boot, and the
+installer is waiting for the initiator to reboot the system.</p>
+<p><strong>This is a terminal state</strong></p>
+</td>
+        </tr><tr>
+            <td><code>complete</code></td>
+            <td>
+                <code><a class='link' href='#CompleteData'>CompleteData</a></code>
+            </td>
+            <td><p>The update is complete and no reboot was required.</p>
+<p><strong>This is a terminal state</strong></p>
+</td>
+        </tr><tr>
+            <td><code>fail_prepare</code></td>
+            <td>
+                <code><a class='link' href='#FailPrepareData'>FailPrepareData</a></code>
+            </td>
+            <td><p>An error occured while preparing the install.</p>
+<p><strong>This is a terminal state</strong></p>
+</td>
+        </tr><tr>
+            <td><code>fail_fetch</code></td>
+            <td>
+                <code><a class='link' href='#FailFetchData'>FailFetchData</a></code>
+            </td>
+            <td><p>An error occured while fetching the required artifacts.</p>
+<p><strong>This is a terminal state</strong></p>
+</td>
+        </tr><tr>
+            <td><code>fail_stage</code></td>
+            <td>
+                <code><a class='link' href='#FailStageData'>FailStageData</a></code>
+            </td>
+            <td><p>An error occured while staging the new OS.</p>
+<p><strong>This is a terminal state</strong></p>
 </td>
         </tr></table>
 
@@ -550,20 +824,13 @@ equal to <a class='link' href='#download_size'>download_size</a>.</p>
 
 
 
-## **CONSTANTS**
+## **TYPE ALIASES**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="PERCENT_MAX">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#88">PERCENT_MAX</a></td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AttemptId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#9">AttemptId</a></td>
             <td>
-                    <code>100</code>
-                </td>
-                <td><code>uint8</code></td>
-            <td><p>Fixed precision decimal representing 100%.</p>
-</td>
-        </tr>
-    
-</table>
-
-
+                <code>string</code></td>
+            <td></td>
+        </tr></table>
 
