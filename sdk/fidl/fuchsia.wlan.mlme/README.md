@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Connector {#Connector}
-*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#778)*
+*Defined in [fuchsia.wlan.mlme/wlan_mlme.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme.fidl#786)*
 
 <p>This protocol is used to connect to the interface's underlying MLME.</p>
 
@@ -486,6 +486,36 @@
             </td>
         </tr></table>
 
+### OnSaeFrameRx {#fuchsia.wlan.mlme/MLME.OnSaeFrameRx}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>frame</code></td>
+            <td>
+                <code><a class='link' href='#SaeFrame'>SaeFrame</a></code>
+            </td>
+        </tr></table>
+
+### OnSaeHandshakeInd {#fuchsia.wlan.mlme/MLME.OnSaeHandshakeInd}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ind</code></td>
+            <td>
+                <code><a class='link' href='#SaeHandshakeIndication'>SaeHandshakeIndication</a></code>
+            </td>
+        </tr></table>
+
 ### OnScanEnd {#fuchsia.wlan.mlme/MLME.OnScanEnd}
 
 
@@ -560,6 +590,36 @@
             <td><code>req</code></td>
             <td>
                 <code><a class='link' href='#ResetRequest'>ResetRequest</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SaeFrameTx {#fuchsia.wlan.mlme/MLME.SaeFrameTx}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>frame</code></td>
+            <td>
+                <code><a class='link' href='#SaeFrame'>SaeFrame</a></code>
+            </td>
+        </tr></table>
+
+
+
+### SaeHandshakeResp {#fuchsia.wlan.mlme/MLME.SaeHandshakeResp}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>resp</code></td>
+            <td>
+                <code><a class='link' href='#SaeHandshakeResponse'>SaeHandshakeResponse</a></code>
             </td>
         </tr></table>
 
@@ -2157,6 +2217,82 @@ This value is specifically meant for beacon reception.</p>
             <td><code>set_default_mib</code></td>
             <td>
                 <code>bool</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SaeFrame {#SaeFrame}
+*Defined in [fuchsia.wlan.mlme/wlan_mlme_ext.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme_ext.fidl#158)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#AuthenticateResultCodes'>AuthenticateResultCodes</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>seq_num</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>sae_fields</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SaeHandshakeIndication {#SaeHandshakeIndication}
+*Defined in [fuchsia.wlan.mlme/wlan_mlme_ext.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme_ext.fidl#149)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SaeHandshakeResponse {#SaeHandshakeResponse}
+*Defined in [fuchsia.wlan.mlme/wlan_mlme_ext.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme_ext.fidl#153)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>peer_sta_address</code></td>
+            <td>
+                <code>uint8[6]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>result_code</code></td>
+            <td>
+                <code><a class='link' href='#AuthenticateResultCodes'>AuthenticateResultCodes</a></code>
             </td>
             <td></td>
             <td>No default</td>
