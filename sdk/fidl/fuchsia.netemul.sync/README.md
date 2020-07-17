@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Bus {#Bus}
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/sync.fidl#17)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/sync.fidl#22)*
 
 <p>Represents a named bus:
 a bus is a broadcast pub/sub network that distributes Events.
@@ -194,7 +194,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
         </tr></table>
 
 ## SyncManager {#SyncManager}
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/sync.fidl#52)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/sync.fidl#57)*
 
 <p>The SyncManager is the entry point to attach a client to a bus or use other synchronization
 primitives.
@@ -209,12 +209,12 @@ Duplicate client names are disallowed and will cause the request to return unful
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>busName</code></td>
+            <td><code>bus_name</code></td>
             <td>
                 <code>string</code>
             </td>
         </tr><tr>
-            <td><code>clientName</code></td>
+            <td><code>client_name</code></td>
             <td>
                 <code>string</code>
             </td>
@@ -238,7 +238,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>barrierName</code></td>
+            <td><code>barrier_name</code></td>
             <td>
                 <code>string</code>
             </td>
@@ -278,7 +278,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
 ### Event {#Event}
 
 
-*Defined in [fuchsia.netemul.sync/sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/sync.fidl#5)*
+*Defined in [fuchsia.netemul.sync/sync.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/testing/netemul/lib/fidl/sync.fidl#10)*
 
 <p>Simple data structure passed on netemul bus.</p>
 
@@ -299,7 +299,7 @@ Use <code>timeout</code> &lt;= 0 for indefinite wait.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>string message.</p>
+            <td><p>string:MAX message.</p>
 </td>
         </tr><tr>
             <td>3</td>
