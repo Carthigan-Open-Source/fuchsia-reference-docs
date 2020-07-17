@@ -1908,6 +1908,11 @@ selected as generous upper limits.</p>
 ### NodeTypes {#NodeTypes}
 Type: <code>uint8</code>
 
+*Defined in [fuchsia.net.dhcp/options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#38)*
+
+<p>A NetBIOS over TCP/IP node type as defined in RFC 1001/1002. This bitflag is for use with the
+NetBiosOverTcpipNodeType option.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

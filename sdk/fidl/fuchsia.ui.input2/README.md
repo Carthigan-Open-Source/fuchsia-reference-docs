@@ -1326,6 +1326,11 @@ Key.GRAVE_ACCENT:
 ### Modifiers {#Modifiers}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.ui.input2/modifiers.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.input2/modifiers.fidl#9)*
+
+<p>Modifiers are special keys that modify the purpose or the function
+of other keys when used in combination with them.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

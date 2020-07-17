@@ -887,6 +887,10 @@ frame, including any header and trailer bytes for whatever protocol the
 ### EthernetFeatures {#EthernetFeatures}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.hardware.network/frames.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#20)*
+
+<p>Ethernet frame sub-types and features.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -920,6 +924,11 @@ is also present.</p>
 
 ### RxFlags {#RxFlags}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.network/frames.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#91)*
+
+<p>Flags set by a Device when handing a buffer to a client on the Rx path. Set by devices on the
+<code>inbound_flags</code> field of an Rx descriptor.</p>
 
 
 <table>
@@ -1018,6 +1027,10 @@ the <code>LISTEN_TX</code> flag.</p>
 ### SessionFlags {#SessionFlags}
 Type: <code>uint16</code>
 
+*Defined in [fuchsia.hardware.network/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/session.fidl#25)*
+
+<p>Additional session options.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1054,6 +1067,10 @@ in contrast, will NEVER receive an Rx frame with the <code>RX_VALIDATION_ERROR</
 ### StatusFlags {#StatusFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.hardware.network/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/device.fidl#23)*
+
+<p>Device status bits, reported in <a class='link' href='#Info'>Info</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1066,6 +1083,11 @@ and receive frames.</p>
 
 ### TxFlags {#TxFlags}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.network/frames.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#132)*
+
+<p>Flags set by a Client when handing a buffer to a client on the Tx path. Set by Clients on the
+<code>inbound_flags</code> field of a Tx descriptor.</p>
 
 
 <table>
@@ -1140,6 +1162,11 @@ n-th feature in <code>tx_accel</code> maps to the <code>TX_ACCEL_n</code> <code>
 
 ### TxReturnFlags {#TxReturnFlags}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.hardware.network/frames.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.network/frames.fidl#156)*
+
+<p>Flags set by a Device when returning a Tx buffer back to a client. Set by Devices on the
+<code>return_flags</code> field of a Tx descriptor.</p>
 
 
 <table>

@@ -620,6 +620,10 @@ If unspecified, the first stream format will be used.</p>
 ### CameraStreamType {#CameraStreamType}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.camera2/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera2/stream.fidl#51)*
+
+<p>Different Stream types provided by the camera stack.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

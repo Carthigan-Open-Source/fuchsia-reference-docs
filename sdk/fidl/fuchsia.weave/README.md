@@ -590,6 +590,10 @@ has been completed as expected as specified in the configuration.</p>
 ### ResetConfigFlags {#ResetConfigFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.weave/weavestack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.weave/weavestack.fidl#38)*
+
+<p>ResetConfig flags.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

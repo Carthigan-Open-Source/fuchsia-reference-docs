@@ -2152,6 +2152,9 @@ to 255, where 0 means the light is off.</p>
 ### ConfigurationInterfaces {#ConfigurationInterfaces}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.settings/setup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/setup.fidl#37)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

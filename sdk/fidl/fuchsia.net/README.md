@@ -460,6 +460,9 @@ correctly, or was too long).</p>
 ### LookupIpOptions {#LookupIpOptions}
 Type: <code>uint8</code>
 
+*Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#29)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

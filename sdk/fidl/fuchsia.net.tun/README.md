@@ -687,6 +687,10 @@ through the <a class='link' href='#InternalState'>InternalState</a> structure.</
 ### Signals {#Signals}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.net.tun/tun.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/network/tun/fidl/tun.fidl#24)*
+
+<p>Signals set in the <code>eventpair</code> returned by <a class='link' href='#Device.GetSignals'>Device.GetSignals</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

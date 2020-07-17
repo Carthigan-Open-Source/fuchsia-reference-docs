@@ -1103,6 +1103,12 @@ Not all Zircon types are supported.</p>
 ### ChannelRights {#ChannelRights}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#57)*
+
+<p>Channel rights.
+Overnet treats rights as per-object type, to reduce the space of things that can be communicated
+over its wire format. Transfer rights are always assumed present.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1117,6 +1123,10 @@ Type: <code>uint32</code>
 
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#115)*
+
+<p>Selector bits for what to probe during Diagnostic/Probe.</p>
 
 
 <table>
@@ -1139,6 +1149,12 @@ Type: <code>uint64</code>
 
 ### SocketRights {#SocketRights}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.overnet.protocol/zircon_proxy.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/zircon_proxy.fidl#65)*
+
+<p>Socket rights.
+Overnet treats rights as per-object type, to reduce the space of things that can be communicated
+over its wire format. Transfer rights are always assumed present.</p>
 
 
 <table>
