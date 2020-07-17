@@ -130,6 +130,19 @@ Type: <code>uint32</code>
             <td><code>5</code></td>
             <td></td>
         </tr><tr>
+            <td><code>SAE_SME_AUTH</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SAE_DRIVER_AUTH</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MFP</code></td>
+            <td><code>8</code></td>
+            <td><p>Indicates support for management frame protection and IGTK.</p>
+</td>
+        </tr><tr>
             <td><code>TEMP_DIRECT_SME_CHANNEL</code></td>
             <td><code>3141592</code></td>
             <td><p>Temporary feature flag for incrementally transitioning drivers to use
@@ -146,7 +159,7 @@ TODO(41640): Remove this flag once FullMAC drivers no longer use SME.</p>
 ### GuardInterval {#GuardInterval}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.common/wlan_common.fidl#77)*
+*Defined in [fuchsia.wlan.common/wlan_common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.common/wlan_common.fidl#81)*
 
 <p>HT and VHT guard interval.
 See IEEE 802.11-2016 Table 19-1 and Table 21-1.</p>
