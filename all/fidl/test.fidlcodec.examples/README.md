@@ -1880,6 +1880,9 @@ Type: <code>int8</code>
 ### DefaultBits {#DefaultBits}
 Type: <code>uint32</code>
 
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#201)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1902,6 +1905,9 @@ Type: <code>uint32</code>
 
 ### I16Bits {#I16Bits}
 Type: <code>uint16</code>
+
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#215)*
+
 
 
 <table>
@@ -1926,6 +1932,9 @@ Type: <code>uint16</code>
 ### I32Bits {#I32Bits}
 Type: <code>uint64</code>
 
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#222)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1949,6 +1958,9 @@ Type: <code>uint64</code>
 ### I64Bits {#I64Bits}
 Type: <code>uint64</code>
 
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#229)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1971,6 +1983,9 @@ Type: <code>uint64</code>
 
 ### I8Bits {#I8Bits}
 Type: <code>uint8</code>
+
+*Defined in [test.fidlcodec.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl_codec/testdata/types.test.fidl#208)*
+
 
 
 <table>

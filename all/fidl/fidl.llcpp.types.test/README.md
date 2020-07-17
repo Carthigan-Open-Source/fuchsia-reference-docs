@@ -319,6 +319,12 @@ Type: <code>uint32</code>
 ### SampleBits {#SampleBits}
 Type: <code>uint8</code>
 
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#37)*
+
+<p>Verifies that user code can manipulate these bits.</p>
+<p>We use a uint8 since most bitwise operations will cast their operands to
+int, and therefore special casting is required to properly compile.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

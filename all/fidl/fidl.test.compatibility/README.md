@@ -3410,6 +3410,9 @@ Type: <code>uint8</code>
 ### default_bits {#default_bits}
 Type: <code>uint32</code>
 
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#345)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -3424,6 +3427,9 @@ Type: <code>uint32</code>
 
 ### u16_bits {#u16_bits}
 Type: <code>uint16</code>
+
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#358)*
+
 
 
 <table>
@@ -3455,6 +3461,9 @@ Type: <code>uint16</code>
 
 ### u32_bits {#u32_bits}
 Type: <code>uint32</code>
+
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#367)*
+
 
 
 <table>
@@ -3490,6 +3499,9 @@ Type: <code>uint32</code>
 
 ### u64_bits {#u64_bits}
 Type: <code>uint64</code>
+
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#377)*
+
 
 
 <table>
@@ -3529,6 +3541,9 @@ Type: <code>uint64</code>
 
 ### u8_bits {#u8_bits}
 Type: <code>uint8</code>
+
+*Defined in [fidl.test.compatibility/compatibility_service.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fidl/compatibility_test/compatibility_service.test.fidl#350)*
+
 
 
 <table>

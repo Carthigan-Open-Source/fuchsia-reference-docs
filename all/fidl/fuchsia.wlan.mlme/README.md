@@ -3255,6 +3255,13 @@ Type: <code>uint32</code>
 ### MgmtFrameCaptureFlags {#MgmtFrameCaptureFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.wlan.mlme/wlan_mlme_ext.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.mlme/wlan_mlme_ext.fidl#94)*
+
+<p>Bits used to request management frame subtypes to be captured. Also used in
+StartCaptureFramesResponse to indicate what management frames are supported.</p>
+<p>These values are set at <code>1 &lt;&lt; MgmtFrameSubtypeValue</code>
+See IEEE Std 802.11-2016, 9.2.4.1.3, for value of each management frame subtype</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

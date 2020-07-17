@@ -2505,6 +2505,11 @@ Mandatory, the TG must respond with a PlaybackStatus.</p>
 ### MajorPlayerType {#MajorPlayerType}
 Type: <code>uint8</code>
 
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#311)*
+
+<p>The Major Player Type associated with a media player.
+Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -2527,6 +2532,10 @@ Type: <code>uint8</code>
 
 ### Notifications {#Notifications}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#79)*
+
+<p>Change notifications that a controller client can register.</p>
 
 
 <table>
@@ -2579,6 +2588,11 @@ Type: <code>uint32</code>
 
 ### PlayerSubType {#PlayerSubType}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.avrcp/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.avrcp/types.fidl#325)*
+
+<p>The Player Sub Type associated with a media player.
+Defined by AVRCP 1.6.2 section 6.10.2.1.</p>
 
 
 <table>

@@ -502,6 +502,10 @@ These values are for informational/display purposes.</p>
 ### EventConfigFlags {#EventConfigFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#71)*
+
+<p>Bits for EventConfig.flags field.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -539,6 +543,10 @@ This is only available when the underlying system supports it.</p>
 
 ### PropertyFlags {#PropertyFlags}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.perfmon.cpu/perfmon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.perfmon.cpu/perfmon.fidl#28)*
+
+<p>Bits for Properties.flags field.</p>
 
 
 <table>

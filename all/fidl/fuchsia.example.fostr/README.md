@@ -163,6 +163,9 @@ Type: <code>uint32</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.example.fostr/fostr.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/garnet/public/lib/fostr/test/fuchsia.example.fostr/fostr.test.fidl#3)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

@@ -3735,6 +3735,9 @@ is added the event only contains that route, not the full routing table.</p>
 ### Band {#Band}
 Type: <code>uint8</code>
 
+*Defined in [fuchsia.router.config/wireless.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.router.config/wireless.fidl#15)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

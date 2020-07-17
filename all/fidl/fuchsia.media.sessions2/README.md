@@ -1430,6 +1430,9 @@ session is not active.</p>
 ### PlayerCapabilityFlags {#PlayerCapabilityFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.media.sessions2/player.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#192)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

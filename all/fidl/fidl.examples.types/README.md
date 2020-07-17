@@ -2007,6 +2007,9 @@ Type: <code>uint8</code>
 ### default_bits {#default_bits}
 Type: <code>uint32</code>
 
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#330)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -2017,6 +2020,9 @@ Type: <code>uint32</code>
 
 ### u16_bits {#u16_bits}
 Type: <code>uint16</code>
+
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#338)*
+
 
 
 <table>
@@ -2033,6 +2039,9 @@ Type: <code>uint16</code>
 ### u32_bits {#u32_bits}
 Type: <code>uint32</code>
 
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#343)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -2043,6 +2052,9 @@ Type: <code>uint32</code>
 
 ### u64_bits {#u64_bits}
 Type: <code>uint64</code>
+
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#347)*
+
 
 
 <table>
@@ -2058,6 +2070,9 @@ Type: <code>uint64</code>
 
 ### u8_bits {#u8_bits}
 Type: <code>uint8</code>
+
+*Defined in [fidl.examples.types/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/zircon/tools/fidl/examples/types.test.fidl#334)*
+
 
 
 <table>

@@ -984,6 +984,10 @@ been enumerated. No more <code>existing</code> events will be received.</p>
 ### CapabilityFlags {#CapabilityFlags}
 Type: <code>uint64</code>
 
+*Defined in [fuchsia.media.target/target_discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#175)*
+
+<p>Capabilities of the target.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

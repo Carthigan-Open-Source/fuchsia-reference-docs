@@ -859,6 +859,10 @@ contain more than one typeface per file, e.g. TTC (TrueType Collection).</p>
 ### TypefaceRequestFlags {#TypefaceRequestFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.fonts/provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/provider.fidl#31)*
+
+<p>Boolean flags for <code>TypefaceRequest</code>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

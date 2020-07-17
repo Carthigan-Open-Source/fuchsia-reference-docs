@@ -614,6 +614,9 @@ Type: <code>uint32</code>
 ### SampleBits {#SampleBits}
 Type: <code>uint32</code>
 
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#12)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -632,6 +635,9 @@ Type: <code>uint32</code>
 
 ### Uint32Bits {#Uint32Bits}
 Type: <code>uint32</code>
+
+*Defined in [fidl.test.misc/fidl_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/fidl_test.test.fidl#7)*
+
 
 
 <table>

@@ -3380,6 +3380,10 @@ additionally the result of the connection-time negotiation via its tag.</p>
 ### ConnectionFlags {#ConnectionFlags}
 Type: <code>uint64</code>
 
+*Defined in [fuchsia.io2/connection-options.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/connection-options.fidl#200)*
+
+<p>Flags applicable to both <a class='link' href='#Directory.Open'>Directory.Open</a> and <a class='link' href='#Node.Reopen'>Node.Reopen</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -3427,6 +3431,11 @@ Requires the <a class='link' href='#Rights.WRITE_BYTES'>Rights.WRITE_BYTES</a> r
 ### ConnectionInfoQuery {#ConnectionInfoQuery}
 Type: <code>uint64</code>
 
+*Defined in [fuchsia.io2/connection-info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/connection-info.fidl#33)*
+
+<p>Set the relevant bit to one to fetch the corresponding field
+during <a class='link' href='#Node.Describe'>Node.Describe</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -3448,6 +3457,9 @@ Type: <code>uint64</code>
 
 ### DeviceSignal {#DeviceSignal}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.io2/deprecated.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/deprecated.fidl#10)*
+
 
 
 <table>
@@ -3481,6 +3493,11 @@ Type: <code>uint32</code>
 ### DirectoryWatchMask {#DirectoryWatchMask}
 Type: <code>uint64</code>
 
+*Defined in [fuchsia.io2/directory-watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/directory-watcher.fidl#53)*
+
+<p>Used by <a class='link' href='#Directory.Watch'>Directory.Watch</a> to indicate the types of events
+interested by a watcher.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -3508,6 +3525,9 @@ Type: <code>uint64</code>
 ### FileSignal {#FileSignal}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#213)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -3524,6 +3544,12 @@ Type: <code>uint32</code>
 
 ### NodeAttributesQuery {#NodeAttributesQuery}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.io2/node-attributes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/node-attributes.fidl#61)*
+
+<p>When calling <a class='link' href='#Node.GetAttributes'>Node.GetAttributes</a>, set the corresponding bit to one
+to query that particular attribute.
+The elements here correspond one-to-one with <a class='link' href='#NodeAttributes'>NodeAttributes</a>.</p>
 
 
 <table>
@@ -3571,6 +3597,22 @@ Type: <code>uint64</code>
 
 ### NodeProtocols {#NodeProtocols}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.io2/connection-info.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/connection-info.fidl#102)*
+
+<p>A node may have multiple supported representations when opening, even though
+it may have a fixed underlying identity.</p>
+<p>Today, a file is accessed via the <a class='link' href='#File'>File</a> protocol, and sends a
+<a class='link' href='#Representation.FileInfo'>Representation.FileInfo</a> when opened with <code>GET_CONNECTION_INFO</code>. However,
+in the future we might introduce a more sophisticated <code>FileV2</code> protocol, or
+a more efficient <code>SuperFastFile</code> backed by a specialized kernel object.
+New clients can request the more advanced representations by specifying
+the corresponding bits in <a class='link' href='#NodeProtocols'>NodeProtocols</a>, whereas existing clients
+would continue to talk to the node via the old representation.</p>
+<p><a class='link' href='#NodeProtocols'>NodeProtocols</a> enables forward-compatibility through a form of protocol
+negotiation.</p>
+<p>The elements have one-to-one correspondence with the members of
+<a class='link' href='#Representation'>Representation</a>.</p>
 
 
 <table>
@@ -3632,6 +3674,13 @@ The connection will speak the <a class='link' href='#Debuglog'>Debuglog</a> prot
 
 ### Operations {#Operations}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.io2/rights-abilities.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/rights-abilities.fidl#11)*
+
+<p>The common members definition behind <a class='link' href='#Rights'>Rights</a> and <a class='link' href='#Abilities'>Abilities</a>.
+Note that Directory operations are distinct from File operations, with the
+exception of some common operations (e.g. <code>GET_ATTRIBUTES</code>) defined on the
+underlying <a class='link' href='#Node'>Node</a>.</p>
 
 
 <table>
@@ -3695,6 +3744,9 @@ contents by triggering name conflicts during node creation.</p>
 
 ### VmoFlags {#VmoFlags}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.io2/file.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io2/file.fidl#159)*
+
 
 
 <table>

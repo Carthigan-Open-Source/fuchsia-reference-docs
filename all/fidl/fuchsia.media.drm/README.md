@@ -1899,6 +1899,9 @@ the list must not be empty.</p>
 ### Features {#Features}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.media.drm/properties.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/properties.fidl#7)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

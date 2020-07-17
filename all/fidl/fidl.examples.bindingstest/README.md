@@ -1620,6 +1620,9 @@ Type: <code>uint32</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint32</code>
 
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#45)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

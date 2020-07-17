@@ -280,6 +280,12 @@ volume manager. Note that this value may change in the mean time.</p>
 ### FilesystemInfoQuery {#FilesystemInfoQuery}
 Type: <code>uint64</code>
 
+*Defined in [fuchsia.fs/query.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fs/query.fidl#72)*
+
+<p>When calling <a class='link' href='#Query.GetInfo'>Query.GetInfo</a>, set the corresponding bit to one
+to query a particular field.
+The elements here correspond one-to-one with <a class='link' href='#FilesystemInfo'>FilesystemInfo</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

@@ -100,6 +100,9 @@ Type: <code>uint8</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint8</code>
 
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#3)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

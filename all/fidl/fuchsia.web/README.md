@@ -2313,6 +2313,12 @@ client.</p>
 ### ContextFeatureFlags {#ContextFeatureFlags}
 Type: <code>uint64</code>
 
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#58)*
+
+<p>Feature flags that allow augmenting Context behavior. Some features require additional services
+in the service directory provided during context initialization. See
+<a class='link' href='../fuchsia.web.CreateContextParams/'>fuchsia.web.CreateContextParams</a>/<a class='link' href='../fuchsia.web.CreateContextParams/#service_directory'>service_directory</a>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -2374,6 +2380,10 @@ Not compatible with the <a class='link' href='#VULKAN'>VULKAN</a> flag.</p>
 
 ### InputTypes {#InputTypes}
 Type: <code>uint64</code>
+
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#31)*
+
+<p>Identifies the types of input events which may be handled by a View.</p>
 
 
 <table>

@@ -6795,6 +6795,10 @@ permit fairly fast random access to image data.</p>
 ### AudioConsumerStartFlags {#AudioConsumerStartFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#92)*
+
+<p>Flags passed to <code>AudioConsumer.Start</code>.</p>
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -6815,6 +6819,9 @@ flag is not set, packets arrive on demand.</p>
 ### AudioGainInfoFlags {#AudioGainInfoFlags}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#10)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -6833,6 +6840,9 @@ Type: <code>uint32</code>
 
 ### AudioGainValidFlags {#AudioGainValidFlags}
 Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/audio_device_enumerator.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_device_enumerator.fidl#34)*
+
 
 
 <table>

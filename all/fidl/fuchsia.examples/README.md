@@ -313,6 +313,9 @@ Type: <code>uint32</code>
 ### FileMode {#FileMode}
 Type: <code>uint16</code>
 
+*Defined in [fuchsia.examples/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/types.test.fidl#20)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

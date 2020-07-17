@@ -450,6 +450,9 @@ obtained and an io buffer vmo has been registered.</p>
 ### DeviceStatus {#DeviceStatus}
 Type: <code>uint32</code>
 
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#39)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>

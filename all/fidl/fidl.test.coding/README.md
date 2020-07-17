@@ -1946,6 +1946,9 @@ Type: <code>uint8</code>
 ### Int16Bits {#Int16Bits}
 Type: <code>uint16</code>
 
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/extra_messages.test.fidl#103)*
+
+
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
@@ -1964,6 +1967,9 @@ Type: <code>uint16</code>
 
 ### Int32Bits {#Int32Bits}
 Type: <code>uint32</code>
+
+*Defined in [fidl.test.coding/extra_messages.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/extra_messages.test.fidl#113)*
+
 
 
 <table>
