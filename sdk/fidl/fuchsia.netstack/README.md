@@ -11,6 +11,7 @@
 
 ### AddEthernetDevice {#fuchsia.netstack/Netstack.AddEthernetDevice}
 
+<p>Adds a new interface backed by the given ethernet device.</p>
 
 #### Request
 <table>
@@ -37,9 +38,9 @@
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>nicid</code></td>
+            <td><code>result</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='#Netstack_AddEthernetDevice_Result'>Netstack_AddEthernetDevice_Result</a></code>
             </td>
         </tr></table>
 
@@ -346,7 +347,7 @@ table.  Returns true if a transaction can be started.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#172)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#173)*
 
 
 ### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}
@@ -645,8 +646,24 @@ unspecified IPv4 address (0.0.0.0).</p>
         </tr>
 </table>
 
+### Netstack_AddEthernetDevice_Response {#Netstack_AddEthernetDevice_Response}
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#158)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>nicid</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Netstack_GetDhcpClient_Response {#Netstack_GetDhcpClient_Response}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#162)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#163)*
 
 
 
@@ -825,8 +842,27 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Netstack_AddEthernetDevice_Result {#Netstack_AddEthernetDevice_Result}
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#158)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Netstack_AddEthernetDevice_Response'>Netstack_AddEthernetDevice_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Netstack_GetDhcpClient_Result {#Netstack_GetDhcpClient_Result}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#162)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#163)*
 
 
 <table>
