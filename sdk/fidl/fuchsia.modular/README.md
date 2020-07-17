@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Agent {#Agent}
-*Defined in [fuchsia.modular/agent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent.fidl#38)*
+*Defined in [fuchsia.modular/agent.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent.fidl#37)*
 
 <p>An agent is a component whose lifecycle is not tied to any Story.</p>
 <ul>
@@ -29,8 +29,7 @@ following reasons:</p>
 may exit itself, or is killed by framework after a timeout.</p>
 <p>For more info see:</p>
 <ul>
-<li>fuchsia.modular.AgentContext and fuchsia.modular.ComponentContext for
-capabilities an agent has.</li>
+<li>fuchsia.modular.ComponentContext for capabilities an agent has.</li>
 <li>fuchsia.modular.Lifecycle for how Components get lifecycle events.</li>
 </ul>
 
@@ -71,28 +70,6 @@ StoryCommand.AddMod/surface_relation_parent.</p>
 
 
 
-## AgentContext {#AgentContext}
-*Defined in [fuchsia.modular/agent_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent_context.fidl#9)*
-
-<p>An instance of this service is exposed to agents in their namespace.</p>
-
-### GetComponentContext {#fuchsia.modular/AgentContext.GetComponentContext}
-
-<p>DEPRECATED: ComponentContext is now available in the
-namespace/environment for Modules.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#ComponentContext'>ComponentContext</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## AgentController {#AgentController}
 *Defined in [fuchsia.modular/agent_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/agent_controller.fidl#12)*
 
@@ -102,11 +79,9 @@ tell the framework that it is still interested in keeping this Agent running.</p
 the count goes to zero.</p>
 
 ## ComponentContext {#ComponentContext}
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component_context.fidl#14)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component_context.fidl#12)*
 
-<p>Provided to all component instances in their respective initialization
-information by the framework. For example, a Module gets it from its
-ModuleContext and an Agent gets it from its AgentContext.</p>
+<p>Provided to all component instances in their incoming namespace.</p>
 
 ### DeprecatedConnectToAgent {#fuchsia.modular/ComponentContext.DeprecatedConnectToAgent}
 
@@ -2705,7 +2680,7 @@ of it.</p>
 ### AgentServiceRequest {#AgentServiceRequest}
 
 
-*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component_context.fidl#44)*
+*Defined in [fuchsia.modular/component_context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/component_context.fidl#42)*
 
 <p>Used by ComponentContext.ConnectToAgentService</p>
 
