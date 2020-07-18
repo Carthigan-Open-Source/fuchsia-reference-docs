@@ -1449,6 +1449,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.testing.proxy/index">fuchsia.testing.proxy</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.testing.runner/index">fuchsia.testing.runner</a></td>
     <td></td>
 </tr>

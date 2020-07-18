@@ -713,6 +713,8 @@ toc:
     path: /reference/fidl/fuchsia.testing.chrealm
   - title: fuchsia.testing.modular
     path: /reference/fidl/fuchsia.testing.modular
+  - title: fuchsia.testing.proxy
+    path: /reference/fidl/fuchsia.testing.proxy
   - title: fuchsia.testing.runner
     path: /reference/fidl/fuchsia.testing.runner
   - title: fuchsia.testing.sl4f
