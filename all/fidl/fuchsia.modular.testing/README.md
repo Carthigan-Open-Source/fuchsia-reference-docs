@@ -442,9 +442,9 @@ parent environment.</p>
             </td>
             <td></td>
         </tr><tr>
-            <td><code>agent_context</code></td>
+            <td><code></code></td>
             <td>
-                <code>request&lt;<a class='link' href='../fuchsia.modular/'>fuchsia.modular</a>/<a class='link' href='../fuchsia.modular/#AgentContext'>AgentContext</a>&gt;</code>
+                <code></code>
             </td>
             <td></td>
         </tr></table>
