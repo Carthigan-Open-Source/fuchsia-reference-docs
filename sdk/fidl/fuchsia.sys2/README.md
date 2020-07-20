@@ -683,7 +683,7 @@ provider (i.e., the framework) and no one else.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent. If <code>collection</code> is set,
 <code>name</code> is scoped to <code>collection</code> and the child is a dynamic instance.
@@ -693,7 +693,7 @@ Required.</p>
         </tr><tr>
             <td><code>collection</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#collection_name'>collection_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The collection <code>name</code> belongs to. If omitted, <code>name</code> references a static
 instance. This field must be omitted if the <code>ChildRef</code> is being used in
@@ -713,7 +713,7 @@ a component declaration. Optional.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#collection_name'>collection_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -847,7 +847,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1095,7 +1095,7 @@ started by binding to it.</p>
 ### StorageType {#StorageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#17)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#18)*
 
 <p>The type of storage offered or used by a component.</p>
 
@@ -1311,7 +1311,7 @@ For a runner capability, this is the name.</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#child_name'>child_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name assigned to the child by its parent.</p>
 <p>Must be non-empty, unique among all siblings, and contain only the
@@ -1338,7 +1338,7 @@ following characters: [a-z0-9-_.].</p>
             <td>4</td>
             <td><code>environment</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The environment assigned to this child.</p>
 <p>Must be non-empty, reference an environment defined in the containing
@@ -1361,7 +1361,7 @@ following characters: [a-z0-9-_.].</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#collection_name'>collection_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the collection. Instances created in the collection are
 scoped to this name.</p>
@@ -1378,7 +1378,7 @@ scoped to this name.</p>
             <td>3</td>
             <td><code>environment</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The environment assigned to child instances in this collection.</p>
 <p>Must be non-empty, reference an environment defined in the containing
@@ -1667,7 +1667,7 @@ runtime.</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#environment_name'>environment_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this environment.</p>
 </td>
@@ -1864,10 +1864,10 @@ framework.</p>
 
 *Defined in [fuchsia.sys2/expose_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/expose_decl.fidl#51)*
 
-<p>Declares a legacy service exposed to a component's containing realm, such as
-a legacy service exposed by the component or one of its children at runtime.</p>
-<p>A legacy service is a service with a single instance, provided by a single
-FIDL protocol.</p>
+<p>Declares a protocol exposed to a component's containing realm, such as
+a protocol exposed by the component or one of its children at runtime.</p>
+<p>To learn more about protocols, see:
+https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
@@ -1887,7 +1887,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>
                 <code>string[1024]</code>
             </td>
-            <td><p>Path identifying the legacy service, by which it was presented to this
+            <td><p>Path identifying the protocol, by which it was presented to this
 component.</p>
 </td>
         </tr><tr>
@@ -1896,8 +1896,8 @@ component.</p>
             <td>
                 <code><a class='link' href='#Ref'>Ref</a></code>
             </td>
-            <td><p>The destination to which the legacy service is exposed: either the component's realm or the
-framework.</p>
+            <td><p>The destination to which the protocol is exposed: either the component's
+realm or the framework.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -1934,7 +1934,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the resolver, by which it was presented to this component.</p>
 </td>
@@ -1951,7 +1951,7 @@ framework.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
@@ -1981,7 +1981,7 @@ be <code>self</code> or <code>child</code>.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the runner, by which it was presented to this component.</p>
 </td>
@@ -1998,7 +1998,7 @@ framework.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the capability is being exposed.</p>
 </td>
@@ -2197,7 +2197,7 @@ point.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the event being offered.</p>
 </td>
@@ -2213,7 +2213,7 @@ point.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name under which the event is being offered.</p>
 </td>
@@ -2233,11 +2233,11 @@ for some events.</p>
 
 *Defined in [fuchsia.sys2/offer_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/offer_decl.fidl#65)*
 
-<p>Declares a legacy service offered by a component to one of its children,
+<p>Declares a protocol offered by a component to one of its children,
 which may have been offered by the component's containing realm, the
 component itself, or one of its other children.</p>
-<p>A legacy service is a service with a single instance, provided by a single
-FIDL protocol.</p>
+<p>To learn more about protocols, see:
+https://fuchsia.dev/fuchsia-src/glossary#protocol</p>
 
 
 <table>
@@ -2313,7 +2313,7 @@ or one of its other children.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the resolver being offered.</p>
 </td>
@@ -2330,7 +2330,7 @@ or one of its other children.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
 </td>
@@ -2361,7 +2361,7 @@ or one of its other children.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name of the runner being offered.</p>
 </td>
@@ -2378,7 +2378,7 @@ or one of its other children.</p>
             <td>4</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name under which the capability is being offered.</p>
 </td>
@@ -2530,7 +2530,7 @@ storage offered by the component itself.</p>
 ### ResolverDecl {#ResolverDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#60)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#73)*
 
 <p>Declares a resolver which is responsible for resolving component URLs to actual components.
 See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are expected to implement.</p>
@@ -2542,7 +2542,7 @@ See <code>fuchsia.sys2.ComponentResolver</code> for the protocol resolvers are e
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this resolver.
 Must be non-empty, unique among resolvers declared in the same <code>ComponentDecl</code>, and
@@ -2572,7 +2572,7 @@ contain only the following characters: [a-z0-9-_.].</p>
             <td>1</td>
             <td><code>resolver</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#resolver_name'>resolver_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the resolver.</p>
 </td>
@@ -2601,7 +2601,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
 ### RunnerDecl {#RunnerDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#46)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#59)*
 
 <p>Declares a runner capability backed by a service.</p>
 
@@ -2612,7 +2612,7 @@ lowercase ASCII letters, digits, <code>+</code>, <code>-</code>, and <code>.</co
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this runner.</p>
 </td>
@@ -2649,7 +2649,7 @@ Must be <code>parent</code>, <code>self</code>, or <code>child</code>.</p>
             <td>1</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the runner capability as it's exposed to, offered, or
 defined by this component.</p>
@@ -2667,7 +2667,7 @@ defined by this component.</p>
             <td>3</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name by which the runner is made available in this environment.</p>
 </td>
@@ -2710,6 +2710,36 @@ defined by this component.</p>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>Time when the component started.</p>
+</td>
+        </tr></table>
+
+### ServiceDecl {#ServiceDecl}
+
+
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#34)*
+
+<p>Declares a service capability backed by this component.</p>
+<p>To learn more about services, see:
+https://fuchsia.dev/fuchsia-src/glossary#service</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string[100]</code>
+            </td>
+            <td><p>The name of this service.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>source_path</code></td>
+            <td>
+                <code>string[1024]</code>
+            </td>
+            <td><p>The path to the service in the component's outgoing directory.</p>
 </td>
         </tr></table>
 
@@ -2764,7 +2794,7 @@ defined by this component.</p>
 ### StorageDecl {#StorageDecl}
 
 
-*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#31)*
+*Defined in [fuchsia.sys2/capability_decl.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/decls/capability_decl.fidl#44)*
 
 <p>Declares a storage capability backed by a directory from which data, cache,
 or meta storage can be offered.</p>
@@ -2776,7 +2806,7 @@ or meta storage can be offered.</p>
             <td>1</td>
             <td><code>name</code></td>
             <td>
-                <code>string[100]</code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of this storage</p>
 </td>
@@ -2880,7 +2910,7 @@ namespace.</p>
             <td>2</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>Name identifying the event which was presented to this component.</p>
 </td>
@@ -2888,7 +2918,7 @@ namespace.</p>
             <td>3</td>
             <td><code>target_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#event_name'>event_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name which the component will use to refer to this event.</p>
 </td>
@@ -2991,7 +3021,7 @@ environment.</p>
             <td>1</td>
             <td><code>source_name</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#runner_name'>runner_name</a></code>
+                <code><a class='link' href='../fuchsia.component/'>fuchsia.component</a>/<a class='link' href='../fuchsia.component/#name'>name</a></code>
             </td>
             <td><p>The name of the runner, as it was presented to this component by the
 realm.</p>
@@ -3114,6 +3144,12 @@ until it is canceled.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>service</code></td>
+            <td>
+                <code><a class='link' href='#ServiceDecl'>ServiceDecl</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
             <td><code>storage</code></td>
             <td>
                 <code><a class='link' href='#StorageDecl'>StorageDecl</a></code>
