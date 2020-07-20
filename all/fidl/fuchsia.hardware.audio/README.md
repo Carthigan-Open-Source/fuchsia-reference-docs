@@ -249,8 +249,9 @@ either 48 or 96KHz, the driver would reply with 1 <code>SupportedFormats</code>:
 ### WatchGainState {#fuchsia.hardware.audio/StreamConfig.WatchGainState}
 
 <p>Get the gain state via a hanging get. The driver will reply to the first <code>WatchGainState</code>
-sent by the client. The driver will not respond to subsequent client <code>WatchGainState</code> calls
-until the gain state changes from what was most recently reported.</p>
+sent by the client and this reply must include a <code>gain_db</code> set to 0dB or lower. The driver
+will not respond to subsequent client <code>WatchGainState</code> calls until the gain state changes
+from what was most recently reported.</p>
 
 #### Request
 <table>
@@ -563,7 +564,7 @@ Type: <code>uint8</code>
 
 *Defined in [fuchsia.hardware.audio/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.audio/stream.fidl#100)*
 
-<p>Gain state requested by the client or returned a current by the driver.</p>
+<p>Gain state requested by the client or returned by the driver.</p>
 
 
 <table>
