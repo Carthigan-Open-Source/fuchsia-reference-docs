@@ -963,7 +963,7 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="host_name">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#27">host_name</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>255</code>]</td>
             <td><p>Identifies a host. Host names consist of one or more labels separated by
 '.'s. A host name must not end with a '.'. Labels must each be 63 characters
 or less (not including the separator) and are UTF-8-encoded. A complete host
@@ -972,7 +972,7 @@ name, including separators, must be 255 characters or less.</p>
         </tr><tr id="instance_name">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#40">instance_name</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>63</code>]</td>
             <td><p>Identifies a specific instance of a service being published. Instance names
 consist of a single label, which is at most 63 characters long and which
 contains no '.'s. Instance names are UTF-8-encoded.</p>
@@ -980,7 +980,7 @@ contains no '.'s. Instance names are UTF-8-encoded.</p>
         </tr><tr id="service_name">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#35">service_name</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>22</code>]</td>
             <td><p>Identifies a (type of) service being published. Service names consist of
 two labels, both terminated with a '.'. The first label must start with an
 underscore and be 16 characters or less, including the underscore. The
@@ -991,7 +991,7 @@ Service names are UTF-8-encoded.</p>
         </tr><tr id="subtype_name">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#45">subtype_name</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>63</code>]</td>
             <td><p>Identifies a subtype of a service. Subtype names consist of a single label,
 which is at most 63 characters long and which contains no '.'s. Subtype
 names are UTF-8-encoded.</p>
@@ -999,7 +999,7 @@ names are UTF-8-encoded.</p>
         </tr><tr id="txt_string">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.mdns/mdns.fidl#50">txt_string</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>255</code>]</td>
             <td><p>Provides description relating to a service instance. In typical use, TXT
 strings consist of a key and value separated by '='. TXT strings must be
 at most 255 characters long and are UTF-8-encoded.</p>

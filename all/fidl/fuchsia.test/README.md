@@ -302,13 +302,13 @@ executed.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Name">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#10">Name</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>512</code>]</td>
             <td><p>Human-readable name for a test case.</p>
 </td>
         </tr><tr id="Tag">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#13">Tag</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>512</code>]</td>
             <td><p>Optional unique tag to identitfy Invocation.</p>
 </td>
         </tr></table>

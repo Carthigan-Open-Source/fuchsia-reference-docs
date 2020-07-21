@@ -1066,7 +1066,7 @@ within an auth provider type.</p>
         </tr><tr id="ServiceProvider">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.identity.tokens/token_manager.fidl#18">ServiceProvider</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>256</code>]</td>
             <td><p>The primary domain name of the service provider used to authorize accounts.
 Only one <code>AuthProvider</code> component can be installed for each service provider
 at a time.</p>

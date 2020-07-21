@@ -376,7 +376,7 @@ set.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Method">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.http/client.fidl#11">Method</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>1024</code>]</td>
             <td></td>
         </tr></table>
 

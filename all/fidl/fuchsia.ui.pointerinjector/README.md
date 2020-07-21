@@ -554,7 +554,7 @@ The particular dispatch policy is specified in |Config|.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Extents">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#15">Extents</a></td>
             <td>
-                <code>array</code></td>
+                <code>array</code>[<code>2</code>]</td>
             <td><p>A floating-point pair of points, representing minimal and maximal extents.</p>
 <ul>
 <li>The values are placed in (minimal, maximal) order.</li>
@@ -563,7 +563,7 @@ The particular dispatch policy is specified in |Config|.</p>
         </tr><tr id="Mat3">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#19">Mat3</a></td>
             <td>
-                <code>array</code></td>
+                <code>array</code>[<code>9</code>]</td>
             <td><p>A floating-point 3x3 matrix.</p>
 <ul>
 <li>The values are placed in column-major order.</li>
@@ -572,7 +572,7 @@ The particular dispatch policy is specified in |Config|.</p>
         </tr><tr id="Point2">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.pointerinjector/config.fidl#11">Point2</a></td>
             <td>
-                <code>array</code></td>
+                <code>array</code>[<code>2</code>]</td>
             <td><p>A floating-point two-dimensional point.</p>
 <ul>
 <li>The values are placed in (x, y) order.</li>

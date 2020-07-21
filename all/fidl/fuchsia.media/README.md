@@ -7297,7 +7297,7 @@ only intended to be plausible for some clients, not all clients.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="CompressionType">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_type.fidl#77">CompressionType</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>256</code>]</td>
             <td><p>An identifier for compression types.</p>
 </td>
         </tr><tr id="EncryptionScheme">

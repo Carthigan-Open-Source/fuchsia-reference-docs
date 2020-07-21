@@ -2138,13 +2138,13 @@ operation.</p>
         </tr><tr id="sockaddr">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#12">sockaddr</a></td>
             <td>
-                <code>vector</code></td>
+                <code>vector</code>[<code>128</code>]</td>
             <td><p>Chosen to match <code>sizeof(struct sockaddr_storage)</code>.</p>
 </td>
         </tr><tr id="sockopt">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#17">sockopt</a></td>
             <td>
-                <code>vector</code></td>
+                <code>vector</code>[<code>900</code>]</td>
             <td><p>Chosen to be large enough to hold whatever we might want to cram in it. So long as we support
 socket options, we don't have a good sense of what we might want to send as payload.</p>
 </td>

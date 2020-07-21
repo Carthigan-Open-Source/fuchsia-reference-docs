@@ -206,7 +206,7 @@ which instance of the named table to return. A value of |n| returns the
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AcpiTableSignature">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.acpi/acpi.fidl#11">AcpiTableSignature</a></td>
             <td>
-                <code>array</code></td>
+                <code>array</code>[<code>4</code>]</td>
             <td><p>An ACPI table name signature. This consists of four ASCII characters.</p>
 </td>
         </tr></table>

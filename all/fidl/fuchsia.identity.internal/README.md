@@ -1143,7 +1143,7 @@ necessary.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="EncryptedAccountData">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/identity/fidl/account_handler.fidl#324">EncryptedAccountData</a></td>
             <td>
-                <code>vector</code></td>
+                <code>vector</code>[<code>16000</code>]</td>
             <td><p>Encrypted form of AccountData.</p>
 </td>
         </tr><tr id="GlobalIdHash">

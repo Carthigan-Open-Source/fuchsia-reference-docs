@@ -1092,7 +1092,7 @@ time by a scan stream.</p>
         </tr><tr id="InterfaceName">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.lowpan.device/service.fidl#17">InterfaceName</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>32</code>]</td>
             <td><p>Type describing the name of the network interface.</p>
 <p>Interface names must satisfy the following regular expression:</p>
 <pre><code> ^[a-z_][-_.+0-9a-z]{1,31}$

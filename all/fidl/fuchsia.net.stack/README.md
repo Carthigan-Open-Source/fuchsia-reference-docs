@@ -1281,7 +1281,7 @@ of the next hop in the route.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="device_path">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#18">device_path</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>255</code>]</td>
             <td><p>A path to a device node.</p>
 </td>
         </tr><tr id="interface_address_list">
@@ -1293,7 +1293,7 @@ of the next hop in the route.</p>
         </tr><tr id="interface_list">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#21">interface_list</a></td>
             <td>
-                <code>vector</code></td>
+                <code>vector</code>[<code>255</code>]</td>
             <td><p>A list of interface descriptors.</p>
 </td>
         </tr></table>

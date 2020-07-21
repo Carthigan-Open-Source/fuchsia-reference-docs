@@ -417,6 +417,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.tee
   - title: fuchsia.hardware.telephony.transport
     path: /reference/fidl/fuchsia.hardware.telephony.transport
+  - title: fuchsia.hardware.temperature
+    path: /reference/fidl/fuchsia.hardware.temperature
   - title: fuchsia.hardware.test
     path: /reference/fidl/fuchsia.hardware.test
   - title: fuchsia.hardware.thermal
