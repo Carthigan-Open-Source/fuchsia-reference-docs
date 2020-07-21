@@ -830,7 +830,7 @@ installer is waiting for the initiator to reboot the system.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="AttemptId">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/installer.fidl#9">AttemptId</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>36</code>]</td>
             <td></td>
         </tr></table>
 

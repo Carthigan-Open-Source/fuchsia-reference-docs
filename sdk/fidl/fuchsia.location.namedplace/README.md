@@ -126,7 +126,7 @@ closed with <code>ZX_ERR_BAD_STATE</code>.</li>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="RegionCode">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.location.namedplace/namedplace.fidl#13">RegionCode</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>2</code>]</td>
             <td><p>Represents a regulatory region. These values should generally be chosen
 from <a href="https://en.wikipedia.org/wiki/ISO_3166-2">ISO 3166-2</a> codes. However,
 some radios may support extensions beyond the set of ISO 3166-2 codes.</p>

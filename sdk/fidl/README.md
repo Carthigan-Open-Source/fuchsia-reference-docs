@@ -396,6 +396,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.temperature/index">fuchsia.hardware.temperature</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.thermal/index">fuchsia.hardware.thermal</a></td>
     <td></td>
 </tr>

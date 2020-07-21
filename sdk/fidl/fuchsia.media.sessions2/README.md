@@ -1505,7 +1505,7 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Domain">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/player.fidl#18">Domain</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>1000</code>]</td>
             <td><p>A domain identifies the ecosystem in which the session takes place.</p>
 <p>Domains should take the form of</p>
 <pre><code>`domain://&lt;unique name for protocol&gt;.version`

@@ -1947,7 +1947,7 @@ NetBiosOverTcpipNodeType option.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="Addresses">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#16">Addresses</a></td>
             <td>
-                <code>vector</code></td>
+                <code>vector</code>[<code>63</code>]</td>
             <td><p>A list of IP addresses. The vector bounds of this list are MAX_OPTION_LEN /
 len(Ipv4Address), where MAX_OPTION_LEN is the maximum byte length of a value
 for a DHCP option as defined in https://tools.ietf.org/html/rfc2132#section-2:
@@ -1956,7 +1956,7 @@ for a DHCP option as defined in https://tools.ietf.org/html/rfc2132#section-2:
         </tr><tr id="AsciiString">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.dhcp/options.fidl#24">AsciiString</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>255</code>]</td>
             <td><p>An ASCII string with a length limit of 255. All DHCP Option values must have
 a length that can fit in an octet, cf. &quot;All other options are variable-length with a length octet following the tag octet.&quot;
 from https://tools.ietf.org/html/rfc2132#section-2. Similarly all DHCP Option

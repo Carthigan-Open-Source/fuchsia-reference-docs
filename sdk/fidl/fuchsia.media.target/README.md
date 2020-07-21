@@ -1025,7 +1025,7 @@ media with other devices.</p>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="DisplayName">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.target/target_discovery.fidl#24">DisplayName</a></td>
             <td>
-                <code>string</code></td>
+                <code>string</code>[<code>200</code>]</td>
             <td><p>A user-visible name for a target to display in user interface or read
 in voice interfaces.</p>
 </td>
