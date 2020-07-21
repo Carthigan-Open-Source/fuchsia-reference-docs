@@ -850,6 +850,37 @@ display output.</p>
 
 
 
+### SetMinimumRgb {#fuchsia.hardware.display/Controller.SetMinimumRgb}
+
+<p>Set the minimum value of rgb channels. Valid range [0 255] inclusive. Returns
+ZX_ERR_NOT_SUPPORTED when the display hardware does not support this feature.
+This API is meant to address backlight bleeding that may occur on some hardware
+that have a specific type of panel and hardware assembly. The evolution of this
+API is highly hardware and product dependant and therefore as products evolve, this
+API may change or support for this API may become non-existent. Therefore, this
+API should be used with caution.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>minimum_rgb</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_SetMinimumRgb_Result'>Controller_SetMinimumRgb_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetVirtconMode {#fuchsia.hardware.display/Controller.SetVirtconMode}
 
 
@@ -1050,6 +1081,15 @@ conversion and gamma tables.</p>
 
 ### Controller_ReleaseCapture_Response {#Controller_ReleaseCapture_Response}
 *Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#562)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Controller_SetMinimumRgb_Response {#Controller_SetMinimumRgb_Response}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#571)*
 
 
 
@@ -1511,6 +1551,25 @@ Type: <code>uint8</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Controller_ReleaseCapture_Response'>Controller_ReleaseCapture_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Controller_SetMinimumRgb_Result {#Controller_SetMinimumRgb_Result}
+*Defined in [fuchsia.hardware.display/display-controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.display/display-controller.fidl#571)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_SetMinimumRgb_Response'>Controller_SetMinimumRgb_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
