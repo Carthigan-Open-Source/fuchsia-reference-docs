@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## AddressSpaceChildDriver {#AddressSpaceChildDriver}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#75)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#73)*
 
 
 ### AllocateBlock {#fuchsia.hardware.goldfish/AddressSpaceChildDriver.AllocateBlock}
@@ -155,7 +155,7 @@
         </tr></table>
 
 ## AddressSpaceDevice {#AddressSpaceDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#39)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#38)*
 
 
 ### OpenChildDriver {#fuchsia.hardware.goldfish/AddressSpaceDevice.OpenChildDriver}
@@ -179,7 +179,7 @@
 
 
 ## ControlDevice {#ControlDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#24)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#23)*
 
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
@@ -331,7 +331,7 @@ buffer.</p>
         </tr></table>
 
 ## Pipe {#Pipe}
-*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#32)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#30)*
 
 
 ### DoCall {#fuchsia.hardware.goldfish/Pipe.DoCall}
@@ -528,7 +528,7 @@ Returns <code>ZX_ERR_SHOULD_WAIT</code> if pipe device is not writable.</p>
         </tr></table>
 
 ## PipeDevice {#PipeDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#23)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_pipe.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#22)*
 
 <p>Interface for the Goldfish pipe driver.</p>
 
@@ -556,7 +556,7 @@ TODO(DX-1766): Unify <code>device</code> and <code>pipe</code>.</p>
 ## **STRUCTS**
 
 ### AddressSpaceChildDriverPingMessage {#AddressSpaceChildDriverPingMessage}
-*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#64)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_address_space.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl#63)*
 
 <p>After opening the child driver, the client and hardware communicate via a
 child driver-specific protocol, with notifications driven by
