@@ -544,7 +544,7 @@ will be closed.</p>
         </tr></table>
 
 ## Light {#Light}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#78)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#82)*
 
 
 ### SetLightGroupValues {#fuchsia.settings/Light.SetLightGroupValues}
@@ -926,7 +926,7 @@ will be closed.</p>
 </table>
 
 ### Light_SetLightGroupValues_Response {#Light_SetLightGroupValues_Response}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#107)*
 
 
 
@@ -1165,7 +1165,7 @@ maximum number that the hour indicator will ever show.</p>
 ### LightError {#LightError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#62)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#66)*
 
 
 
@@ -1189,7 +1189,7 @@ Type: <code>uint32</code>
             <td><code>INVALID_VALUE</code></td>
             <td><code>4</code></td>
             <td><p>An invalid LightValue was provided that did not match the light group's
-LightType.</p>
+LightType or did not match the requirements for the value type.</p>
 </td>
         </tr></table>
 
@@ -1695,7 +1695,7 @@ fields.</p>
 ### LightGroup {#LightGroup}
 
 
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#44)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#48)*
 
 <p>Information about a controllable light group. A group may have one or more
 lights.</p>
@@ -2047,11 +2047,14 @@ to 255, where 0 means the light is off.</p>
                 <code><a class='link' href='../fuchsia.ui.types/'>fuchsia.ui.types</a>/<a class='link' href='../fuchsia.ui.types/#ColorRgb'>ColorRgb</a></code>
             </td>
             <td><p>Lights with LightType.RGB will have this value.</p>
+<p>Each color channel should be a value between 0.0 and 1.0 inclusive.
+Values outside this range will cause SetLightGroup to fail with
+INVALID_VALUE.</p>
 </td>
         </tr></table>
 
 ### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#103)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#107)*
 
 
 <table>
