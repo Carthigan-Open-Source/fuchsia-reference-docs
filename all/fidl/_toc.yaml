@@ -461,6 +461,8 @@ toc:
     path: /reference/fidl/fuchsia.images
   - title: fuchsia.input
     path: /reference/fidl/fuchsia.input
+  - title: fuchsia.input.injection
+    path: /reference/fidl/fuchsia.input.injection
   - title: fuchsia.input.report
     path: /reference/fidl/fuchsia.input.report
   - title: fuchsia.inspect
