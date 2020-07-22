@@ -235,12 +235,28 @@ Type: <code>uint32</code>
             <td><code>5</code></td>
             <td><p>Scroll node to make it visible.</p>
 </td>
+        </tr><tr>
+            <td><code>DECREMENT</code></td>
+            <td><code>6</code></td>
+            <td><p>Decrement a slider by one step value. The step size is defined by the
+owner of the semantic node that executes this action. For example, a
+volume slider may want to make steps 1, 2, 3, while a time slider may
+want to skip 30 seconds each step change.</p>
+</td>
+        </tr><tr>
+            <td><code>INCREMENT</code></td>
+            <td><code>7</code></td>
+            <td><p>Increment a slider by one step value. The step size is defined by the
+owner of the semantic node that executes this action. For example, a
+volume slider may want to make steps 1, 2, 3, while a time slider may
+want to skip 30 seconds each step change.</p>
+</td>
         </tr></table>
 
 ### CheckedState {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#56)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#83)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -271,7 +287,7 @@ Type: <code>uint32</code>
 ### Role {#Role}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#25)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#35)*
 
 <p>Represents a role of an element on a UI.</p>
 
@@ -302,6 +318,11 @@ Type: <code>uint32</code>
             <td><code>5</code></td>
             <td><p>A field containing text that is not a header.</p>
 </td>
+        </tr><tr>
+            <td><code>SLIDER</code></td>
+            <td><code>6</code></td>
+            <td><p>A slider, e.g. a volume slider or a time slider of a video.</p>
+</td>
         </tr></table>
 
 
@@ -311,7 +332,7 @@ Type: <code>uint32</code>
 ### Attributes {#Attributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#42)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#65)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -346,6 +367,15 @@ for truncating the label.</p>
                 <code>string[16384]</code>
             </td>
             <td><p>A description of what the secondary action on a node (equivalent to long press or right click) should do.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>range</code></td>
+            <td>
+                <code><a class='link' href='#RangeAttributes'>RangeAttributes</a></code>
+            </td>
+            <td><p>The range attributes are filled if the element is a slider / a range
+control.</p>
 </td>
         </tr></table>
 
@@ -383,7 +413,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#91)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#123)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -462,10 +492,47 @@ have only one parent.</p>
 </td>
         </tr></table>
 
+### RangeAttributes {#RangeAttributes}
+
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#51)*
+
+<p>Slider / range control attributes.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>min_value</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The minimum value a range control element can take.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>max_value</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The maximum value a range control element can take.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>step_delta</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>The step delta the element applies when the action DECREMENT or 
+INCREMENT are invoked.</p>
+</td>
+        </tr></table>
+
 ### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#70)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#97)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -514,6 +581,16 @@ in an important point, which is frequency of change.</p>
             </td>
             <td><p>The user-entered value of the element, if applicable. If longer than MAX_VALUE_SIZE the
 client is responsible for truncating.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>range_value</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+            <td><p>If the element is a slider or a range control, this field contains the
+current value. Note that this is not the same as the value field above,
+as this is generated by the client and just adjusted by the user.</p>
 </td>
         </tr></table>
 
