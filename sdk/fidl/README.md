@@ -658,6 +658,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.posix/index">fuchsia.posix</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.posix.socket/index">fuchsia.posix.socket</a></td>
     <td></td>
 </tr>
