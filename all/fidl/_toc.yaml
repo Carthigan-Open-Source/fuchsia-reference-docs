@@ -615,6 +615,8 @@ toc:
     path: /reference/fidl/fuchsia.pkg
   - title: fuchsia.pkg.rewrite
     path: /reference/fidl/fuchsia.pkg.rewrite
+  - title: fuchsia.posix
+    path: /reference/fidl/fuchsia.posix
   - title: fuchsia.posix.socket
     path: /reference/fidl/fuchsia.posix.socket
   - title: fuchsia.power
