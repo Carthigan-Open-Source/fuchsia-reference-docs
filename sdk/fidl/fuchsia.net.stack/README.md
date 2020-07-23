@@ -137,7 +137,7 @@ does not allow duplicates, this method will return an error.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr><tr>
             <td><code>addr</code></td>
@@ -167,7 +167,7 @@ does not allow duplicates, this method will return an error.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
@@ -220,7 +220,7 @@ error is returned.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr><tr>
             <td><code>addr</code></td>
@@ -250,7 +250,7 @@ error is returned.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
@@ -290,7 +290,7 @@ error is returned.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
@@ -315,7 +315,7 @@ error is returned.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
@@ -355,7 +355,7 @@ error is returned.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
@@ -416,7 +416,7 @@ error is returned.</p>
     <tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
         </tr></table>
 
@@ -534,7 +534,7 @@ Its MAC address and MAC filtering is controlled by the provided <code>mac</code>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>An opaque identifier for the interface, assigned by the stack.
 This identifier will never be 0, and will not be reused even if the device is removed and
@@ -645,7 +645,7 @@ fuchsia.hardware.ethernet.<code>INFO_FEATURE_*</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>The opaque identifier of the device that had its status change.</p>
 </td>
@@ -679,7 +679,7 @@ fuchsia.hardware.ethernet.<code>INFO_FEATURE_*</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -713,7 +713,7 @@ fuchsia.hardware.ethernet.<code>INFO_FEATURE_*</code>.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -984,7 +984,7 @@ of the next hop in the route.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>device_id</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>The opaque identifier of the device to which packets should be forwarded.</p>
 </td>
