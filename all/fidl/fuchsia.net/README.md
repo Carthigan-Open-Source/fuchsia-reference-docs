@@ -92,7 +92,7 @@ true.</p>
 ## **STRUCTS**
 
 ### Endpoint {#Endpoint}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#28)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#31)*
 
 <p>Endpoint describes an IP address and port. The network protocol associated
 with the Endpoint will be known from context or communicated through
@@ -153,7 +153,7 @@ additional structures.</p>
 </table>
 
 ### Ipv4Address {#Ipv4Address}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#9)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#12)*
 
 <p>Ipv4Address is expressed in network byte order, so the most significant byte
 (&quot;127&quot; in the address &quot;127.0.0.1&quot;) will be at index 0.</p>
@@ -198,7 +198,7 @@ additional structures.</p>
 </table>
 
 ### Ipv6Address {#Ipv6Address}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#15)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#18)*
 
 <p>Ipv6Address is expressed in network byte order, so the most significant byte
 (&quot;ff&quot; in the address &quot;ff02::1&quot;) will be at index 0.</p>
@@ -242,7 +242,7 @@ additional structures.</p>
         </tr><tr>
             <td><code>zone_index</code></td>
             <td>
-                <code>uint64</code>
+                <code><a class='link' href='#interface_id'>interface_id</a></code>
             </td>
             <td><p>Provides a means to identify to which zone a non-global address belongs.</p>
 <p>A node may have interfaces attached to different zones of the same scope, for example
@@ -256,7 +256,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#51)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#54)*
 
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
@@ -305,7 +305,7 @@ interface identifier.</p>
 </table>
 
 ### Subnet {#Subnet}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#39)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#42)*
 
 <p>An IP address with its subnet prefix length.</p>
 
@@ -376,7 +376,7 @@ correctly, or was too long).</p>
 ## **UNIONS**
 
 ### IpAddress {#IpAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#20)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#23)*
 
 <p>Represents an IP address that may be either v4 or v6.</p>
 
@@ -514,6 +514,12 @@ each label within a name must not be longer than 63 characters as per
 <a href="https://tools.ietf.org/html/rfc1035#section-2.3.4">RFC 1035 section 2.3.4</a>.
 A label in a host name is the alphanumeric characters or hyphens, seperated
 by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
+</td>
+        </tr><tr id="interface_id">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#8">interface_id</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>A unique interface identifier;</p>
 </td>
         </tr></table>
 
