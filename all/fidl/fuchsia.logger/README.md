@@ -436,7 +436,7 @@ count.</p>
         </tr><tr>
             <td><code>msg</code></td>
             <td>
-                <code>string[2032]</code>
+                <code>string[32768]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -564,7 +564,7 @@ printable logs.</p>
     <tr id="MAX_DATAGRAM_LEN_BYTES">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#90">MAX_DATAGRAM_LEN_BYTES</a></td>
             <td>
-                    <code>2032</code>
+                    <code>32768</code>
                 </td>
                 <td><code>uint32</code></td>
             <td><p>Max byte size for message payload.</p>
