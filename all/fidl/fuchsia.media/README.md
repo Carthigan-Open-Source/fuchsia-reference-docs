@@ -1330,7 +1330,7 @@ device change.</p>
 
 
 ## AudioRenderer {#AudioRenderer}
-*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#23)*
+*Defined in [fuchsia.media/audio_renderer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#26)*
 
 <p>AudioRenderers can be in one of two states at any time: <em>configurable</em> or <em>operational</em>. A
 renderer is considered operational whenever it has packets queued to be rendered; otherwise it
@@ -6988,6 +6988,15 @@ Type: <code>uint32</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
+        </tr>
+    <tr id="MAX_FRAMES_PER_RENDERER_PACKET">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_renderer.fidl#11">MAX_FRAMES_PER_RENDERER_PACKET</a></td>
+            <td>
+                    <code>262143</code>
+                </td>
+                <td><code>int64</code></td>
+            <td><p>The maximum number of frames that may be contained within a single StreamPacket.</p>
+</td>
         </tr>
     <tr id="MAX_INIT_VECTOR_SIZE">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/stream_common.fidl#10">MAX_INIT_VECTOR_SIZE</a></td>
