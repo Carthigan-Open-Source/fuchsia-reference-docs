@@ -252,6 +252,10 @@ information from their parent before calling Present(), if they wish.</p>
 <p>If executing an operation produces an error (e.g., CreateTransform(0)), Present() will
 return an error. Operations that produce errors are ignored. Future operations are still
 executed.</p>
+<p>Flatland will not access any content or shared buffers created since the previous
+Present() until the caller signals all acquire_fences. As a result, the updates associated
+with a Present() will not be visible to the user until the caller signals all
+acquire_fences.</p>
 <p>TODO(36166): Present should stop execution, and kill the channel, when irrecoverable errors
 are detected.</p>
 <p>The client may only call Present() a certain number of times before it must wait for this
@@ -265,7 +269,12 @@ allowed to call Present() again.</p>
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>acquire_fences</code></td>
+            <td>
+                <code>vector&lt;event&gt;[16]</code>
+            </td>
+        </tr></table>
 
 
 #### Response
@@ -714,7 +723,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#163)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#168)*
 
 
 
@@ -968,7 +977,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#163)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#168)*
 
 
 <table>
