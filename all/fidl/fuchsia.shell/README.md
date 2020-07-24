@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Shell {#Shell}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#184)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#194)*
 
 <p>Defines the protocol to communicate with a shell interpreter.</p>
 
@@ -345,8 +345,9 @@ empty).</li>
 ## **STRUCTS**
 
 ### Addition {#Addition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#125)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#133)*
 
+<p>Defines an addition.</p>
 
 
 <table>
@@ -372,6 +373,32 @@ empty).</li>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Right term.</p>
+</td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Assignment {#Assignment}
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#125)*
+
+<p>Defines an assignment.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>destination</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The destination. It must be a L Value.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>source</code></td>
+            <td>
+                <code><a class='link' href='#NodeId'>NodeId</a></code>
+            </td>
+            <td><p>The source. It's an expression.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -406,7 +433,7 @@ There is no negative zero. That means that, for zero, negative should be false.<
 </table>
 
 ### NodeDefinition {#NodeDefinition}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#161)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#171)*
 
 <p>Defines a node which has to be inserted in the AST. The node will stay pending until it is used
 by another node.</p>
@@ -754,7 +781,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Node {#Node}
-*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#135)*
+*Defined in [fuchsia.shell/shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/developer/shell/fidl/fuchsia.shell/shell.fidl#143)*
 
 <p>Defines a node (expression, instruction, ...).</p>
 
@@ -818,6 +845,13 @@ definition using its name.</p>
                 <code><a class='link' href='#NodeId'>NodeId</a></code>
             </td>
             <td><p>Emits a result. The value of the expression is sent back to the client using OnResult.</p>
+</td>
+        </tr><tr>
+            <td><code>assignment</code></td>
+            <td>
+                <code><a class='link' href='#Assignment'>Assignment</a></code>
+            </td>
+            <td><p>Assign an expression (L Value) with the computed value of another expression.</p>
 </td>
         </tr><tr>
             <td><code>addition</code></td>
