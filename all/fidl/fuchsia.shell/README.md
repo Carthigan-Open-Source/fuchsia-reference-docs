@@ -114,48 +114,6 @@ CreateExecutionContext.</li>
 
 
 
-### LoadGlobal {#fuchsia.shell/Shell.LoadGlobal}
-
-<p>Loads the value of the global variable specified by name.
-This gives the value for the interpreter associated with the connection. The value is
-independent from an execution context. However, if one or several execution contexts are
-running when this method is called, the value of the variable is just a snapshot value (it
-may be modified later by the running code).</p>
-<p>The return value is a set of nodes; the node ids are assumed to be their index in the
-vector + 1 (node id 0 is reserved for null).</p>
-<ul>
-<li>
-<p><code>name</code> the name of the variable to load.</p>
-</li>
-<li>
-<p><code>nodes</code> all the node needed to reconstruct the value. The last node in the vector is the
-root node. All nodes are implicitly numbered starting at one for the first node in the
-vector.
-if the vector is empty, the value is undefined.</p>
-</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>nodes</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='#Node'>Node</a>&gt;</code>
-            </td>
-        </tr></table>
-
 ### OnDumpDone {#fuchsia.shell/Shell.OnDumpDone}
 
 <p>Signals that the shell has dumped all the pending instructions.</p>
