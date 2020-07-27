@@ -26,7 +26,7 @@ file, which causes subsequent `fx` commands to use that build directory. Use
 
 Ensures Goma is ready (if Goma is enabled).
 
-This is a wrapper around running `gn gen --check BUILDDIR --args ...`.
+This is a wrapper around running `gn gen --check=system BUILDDIR --args ...`.
 If GN fails with an error, `fx set` does not change anything.
 
 optional arguments:
@@ -86,16 +86,30 @@ optional arguments:
                         separated by a slash (e.g. `--variant asan/my_test`)
                         for the latter.
   --with GNLABEL        Labels of additional packages to include in the
-                        universe of available packages. These packages can
-                        be run ephemerally. Multiple labels can be provided
-                        delimited by commas or the --with argument can be
-                        provided multiple times.
+                        'universe' set of available packages. These packages
+                        can be run ephemerally. Multiple labels can be
+                        provided delimited by commas or the --with argument
+                        can be provided multiple times.
   --with-base GNLABEL   Labels of additional packages to include in the
-                        base set of packages. These packages are included in
+                        'base' set of packages. These packages are included in
                         the system image and can be updated only with an OTA.
                         Multiple labels can be provided delimited by commas
                         or the --with-base argument can be provided multiple
                         times.
+  --with-cache GNLABEL  Labels of additional packages to include in the
+                        'cache' set of packages. These packages are made
+                        available on disk immediately after paving and in
+                        factory flows. These packages are not updated with
+                        an OTA, but are instead updated ephemerally. This
+                        cache of software can be evicted by the system if
+                        storage pressure arises or other policies indicate.
+                        Multiple labels can be provided delimited by commas
+                        or the --with-cache argument can be provided
+                        multiple times.
+  --with-host GNLABEL   Labels of additional host-only targets to be
+                        produced by the build. Multiple labels can be
+                        provided delimited by commas or the --with-host
+                        argument can be provided multiple times.
   --cargo-toml-gen      Enable generation of Cargo.toml files
 
 Example:

@@ -4,15 +4,21 @@ generate a report of error conditions
 
 ```none
 usage: fx triage [--config <config-file>]
-                 [--bugreport <path-to-bugreport>]
-Processes "fx bugreport" output looking for problems specified in a config
-file. If no bugreport output is specified (no '--inspect') it runs a new
+                 [--select <select-string>]
+                 [--data <path-to-bugreport>]
+Without 'select':
+Processes "fx bugreport" output looking for problems specified in config
+files. If no bugreport output is specified (no '--data') it runs a new
 "fx bugreport" and uses its "inspect.json" file.
+With 'select':
+Generates selectors from the bugreport, filtered by select-string.
+--config, --tag, --exclude-tag options are ignored.
 
    --config <config-file-or-dir>      Path to config file or dir
    --data <bugreport-or-dir>          Path to bugreport.zip or uncompressed dir
    --tag <tag>                        Adds an action tag to include
    --exclude-tag <tag>                Adds an action tag to exclude
+   --select <string>                  Generates selectors filtered by <string>
    --test                             (deprecated) Run self-tests (only)
 
 0 or more --config paths may be given. Path is relative to CWD, or absolute.
@@ -36,6 +42,11 @@ If no --tag values or --exclude-tag values are included then all of the
   Currently, the only supported filetype is inspect.json.
   Future versions will add support for different files.
   If no --data is given,`fx bugreport` will be invoked and analyzed.
+
+0 or more --select strings may be given. --select changes the
+operation of the program: it generates all selectors for all
+data in the bugreport and then filters them (via grep) through
+all the --select strings.
 ```
 
 [triage source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/triage)
