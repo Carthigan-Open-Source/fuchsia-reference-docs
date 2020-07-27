@@ -18,6 +18,14 @@ Type: <code>uint64</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ADJUST_VALUE_GRANULARITY</code></td>
+            <td><code>8210983379247096031</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>ADJUST_VALUE_HINT</code></td>
+            <td><code>2490787332288424173</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>CELL_SUMMARY</code></td>
             <td><code>12824267356227381055</code></td>
             <td></td>
@@ -58,6 +66,14 @@ Type: <code>uint64</code>
             <td><code>15744285294974769601</code></td>
             <td></td>
         </tr><tr>
+            <td><code>FORM_CONTROL_GRANULARITY</code></td>
+            <td><code>2139717185236762978</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>HEADING_GRANULARITY</code></td>
+            <td><code>1898018200146268077</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>HEADING_LEVEL_1</code></td>
             <td><code>17907679546340800226</code></td>
             <td></td>
@@ -90,12 +106,20 @@ Type: <code>uint64</code>
             <td><code>9364154493234389860</code></td>
             <td></td>
         </tr><tr>
+            <td><code>LINK_GRANULARITY</code></td>
+            <td><code>7227564821109894985</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>LIST_ITEMS</code></td>
             <td><code>8421425324792992835</code></td>
             <td></td>
         </tr><tr>
             <td><code>NO_FOCUS_ALERT</code></td>
             <td><code>8961678669421205299</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>NORMAL_NAVIGATION_GRANULARITY</code></td>
+            <td><code>345101285066001663</code></td>
             <td></td>
         </tr><tr>
             <td><code>RADIO_BUTTON_SELECTED</code></td>
@@ -160,6 +184,14 @@ Type: <code>uint64</code>
         </tr><tr>
             <td><code>ROLE_TABLE</code></td>
             <td><code>14229885271868736074</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SCREEN_READER_OFF_HINT</code></td>
+            <td><code>13326639426041925151</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SCREEN_READER_ON_HINT</code></td>
+            <td><code>12726649481581979392</code></td>
             <td></td>
         </tr><tr>
             <td><code>TABLE_SUMMARY</code></td>

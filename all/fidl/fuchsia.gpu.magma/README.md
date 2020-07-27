@@ -137,7 +137,7 @@
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#134)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#196)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -162,8 +162,49 @@ Primary.EnablePerformanceCounterAccess.</p>
             </td>
         </tr></table>
 
+## PerformanceCounterEvents {#PerformanceCounterEvents}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#202)*
+
+
+### OnPerformanceCounterReadCompleted {#fuchsia.gpu.magma/PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
+
+<p>Signals that a performance counter buffer has data. These will be output in the order of
+when the reads are completed.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>trigger_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_offset</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>timestamp</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code><a class='link' href='#ResultFlags'>ResultFlags</a></code>
+            </td>
+        </tr></table>
+
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#54)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#72)*
 
 
 ### AccessPerformanceCounters {#fuchsia.gpu.magma/Primary.AccessPerformanceCounters}
@@ -179,6 +220,52 @@ device.</p>
             <td><code>access_token</code></td>
             <td>
                 <code>handle&lt;event&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+### AddPerformanceCounterBufferOffsetsToPool {#fuchsia.gpu.magma/Primary.AddPerformanceCounterBufferOffsetsToPool}
+
+<p>Adds set of a offsets into buffers to the pool. |offsets[n].buffer_id| is the koid of a
+buffer that was previously imported using ImportBuffer(). The same buffer may be added to
+multiple pools. The pool will hold on to a reference to the buffer even after ReleaseBuffer
+is called.  When dumped into this entry, counters will be written starting at
+|buffer_offset| bytes into the buffer, and up to |offsets[n].buffer_offset| +
+|offsets[n].buffer_size|. |offsets[n].buffer_size| must be large enough to fit all enabled
+counters. Performance counter access must have been enabled using AccessPerformanceCounters
+before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pool</code></td>
+            <td>
+                <code><a class='link' href='#PerfCountPoolId'>PerfCountPoolId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>offsets</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#BufferOffset'>BufferOffset</a>&gt;[64]</code>
+            </td>
+        </tr></table>
+
+
+
+### ClearPerformanceCounters {#fuchsia.gpu.magma/Primary.ClearPerformanceCounters}
+
+<p>Sets the values of all listed performance counters to 0. May not be supported by some
+hardware. Performance counter access must have been enabled using AccessPerformanceCounters
+before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>counters</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;[64]</code>
             </td>
         </tr></table>
 
@@ -227,6 +314,29 @@ buffer are backed by physical memory.</p>
 
 
 
+### CreatePerformanceCounterBufferPool {#fuchsia.gpu.magma/Primary.CreatePerformanceCounterBufferPool}
+
+<p>Creates a pool of buffers that performance counters can be dumped into. |pool| can be an
+arbitrary integer that's currently not in use. Performance counter access must have been
+enabled using AccessPerformanceCounters before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pool</code></td>
+            <td>
+                <code><a class='link' href='#PerfCountPoolId'>PerfCountPoolId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>event_channel</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#PerformanceCounterEvents'>PerformanceCounterEvents</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### DestroyContext {#fuchsia.gpu.magma/Primary.DestroyContext}
 
 <p>Destroys context <code>context_id</code>.</p>
@@ -243,6 +353,30 @@ buffer are backed by physical memory.</p>
 
 
 
+### DumpPerformanceCounters {#fuchsia.gpu.magma/Primary.DumpPerformanceCounters}
+
+<p>Triggers dumping of the performance counters into a buffer pool. May fail silently if there
+are no buffers in the pool. |trigger_id| is an arbitrary ID assigned by the client that can
+be returned in OnPerformanceCounterReadCompleted. Performance counter access must have been
+enabled using AccessPerformanceCounters before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pool</code></td>
+            <td>
+                <code><a class='link' href='#PerfCountPoolId'>PerfCountPoolId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>trigger_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+
 ### EnableFlowControl {#fuchsia.gpu.magma/Primary.EnableFlowControl}
 
 <p>Enables the events OnNotifyMessagesConsumed and OnNotifyMemoryImported.</p>
@@ -251,6 +385,25 @@ buffer are backed by physical memory.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+
+
+### EnablePerformanceCounters {#fuchsia.gpu.magma/Primary.EnablePerformanceCounters}
+
+<p>Enables a set of performance counters (the precise definition depends on the GPU driver).
+Disables enabled performance counters that are not in the new set. Performance counters will
+also be automatically disabled on connection close. Performance counter access must have
+been enabled using AccessPerformanceCounters before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>counters</code></td>
+            <td>
+                <code>vector&lt;uint64&gt;[64]</code>
+            </td>
+        </tr></table>
 
 
 
@@ -512,6 +665,47 @@ is sent by the server only when the consumed count reaches half the maximum.</p>
 
 
 
+### ReleasePerformanceCounterBufferPool {#fuchsia.gpu.magma/Primary.ReleasePerformanceCounterBufferPool}
+
+<p>Releases a pool of performance counter buffers. Performance counter access must have been
+enabled using AccessPerformanceCounters before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pool</code></td>
+            <td>
+                <code><a class='link' href='#PerfCountPoolId'>PerfCountPoolId</a></code>
+            </td>
+        </tr></table>
+
+
+
+### RemovePerformanceCounterBufferFromPool {#fuchsia.gpu.magma/Primary.RemovePerformanceCounterBufferFromPool}
+
+<p>Removes every offset of a buffer from the pool. Once this is method is finished being
+handled on the server, no more dumps will be processed into this buffer. In-flight dumps
+into this buffer may be lost.  Performance counter access must have been enabled using
+AccessPerformanceCounters before calling this method.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>pool</code></td>
+            <td>
+                <code><a class='link' href='#PerfCountPoolId'>PerfCountPoolId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### UnmapBufferGpu {#fuchsia.gpu.magma/Primary.UnmapBufferGpu}
 
 <p>Releases the mapping at <code>gpu_va</code> from the GPU.
@@ -537,6 +731,36 @@ Buffers will also be implicitly unmapped when released.</p>
 
 
 ## **STRUCTS**
+
+### BufferOffset {#BufferOffset}
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#66)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>offset</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
 
 ### CommandBuffer {#CommandBuffer}
 *Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#49)*
@@ -636,6 +860,24 @@ Type: <code>uint32</code>
 
 
 
+## **BITS**
+
+### ResultFlags {#ResultFlags}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#60)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>DISCONTINUITY</td>
+            <td>1</td>
+            <td><p>This bit is set in result_flags if the performance counters missed some samples, e.g. due to
+the GPU being in protected mode for part of the time.</p>
+</td>
+        </tr></table>
+
 
 
 ## **CONSTANTS**
@@ -654,4 +896,18 @@ Type: <code>uint32</code>
 </table>
 
 
+
+## **TYPE ALIASES**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PerfCountPoolId">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#58">PerfCountPoolId</a></td>
+            <td>
+                <code>uint64</code></td>
+            <td><p>Performance counter pools contain byte ranges of buffers. Whenever a performance counter dump is
+triggered, the driver removes a range from the pool, writes the performance counter values from
+the hardware into it, then signals the client using OnPerformanceCounterReadCompleted. Pool IDs
+are arbitrary uint64 values that are allocated by the client.</p>
+</td>
+        </tr></table>
 

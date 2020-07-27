@@ -573,6 +573,8 @@ toc:
     path: /reference/fidl/fuchsia.net.oldhttp
   - title: fuchsia.net.ppp
     path: /reference/fidl/fuchsia.net.ppp
+  - title: fuchsia.net.routes
+    path: /reference/fidl/fuchsia.net.routes
   - title: fuchsia.net.stack
     path: /reference/fidl/fuchsia.net.stack
   - title: fuchsia.net.tun

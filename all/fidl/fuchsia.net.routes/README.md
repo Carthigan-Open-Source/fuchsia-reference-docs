@@ -1,0 +1,166 @@
+[TOC]
+
+# fuchsia.net.routes
+
+
+## **PROTOCOLS**
+
+## State {#State}
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#36)*
+
+<p>Provides access to the system's routing state.</p>
+
+### Resolve {#fuchsia.net.routes/State.Resolve}
+
+<p>Resolves the route to a destination.</p>
+<ul>
+<li>request <code>destination</code> the IP address to resolve a route to. If the unspecified address
+(all zeroes) is provided, the default route will be returned. The variant of
+<code>destination</code> determines variant of <a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a> fields in the
+resolved route.</li>
+</ul>
+<ul>
+<li>response <code>result</code> contains the resolved route to <code>destination</code>.</li>
+</ul>
+<ul>
+<li>error <code>ZX_ERR_ADDRESS_UNREACHABLE</code> if <code>destination</code> can't be resolved.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>destination</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#State_Resolve_Result'>State_Resolve_Result</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### State_Resolve_Response {#State_Resolve_Response}
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#48)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Resolved'>Resolved</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+## **TABLES**
+
+### Destination {#Destination}
+
+
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#13)*
+
+<p>Collection of addresses and identifiers describing a network destination.</p>
+<p>A <code>Destination</code> is the &quot;next-hop&quot; for a routed packet.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>address</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#IpAddress'>IpAddress</a></code>
+            </td>
+            <td><p>The IP address of the destination.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>mac</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
+            </td>
+            <td><p>The MAC address of the destination. Only set if the destination is on a link that requires a
+MAC address.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>interface_id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+            <td><p>The interface identifier over which the destination can be reached.</p>
+</td>
+        </tr></table>
+
+
+
+## **UNIONS**
+
+### Resolved {#Resolved}
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#27)*
+
+<p>A resolved route.</p>
+<p>Contains the information for the &quot;next-hop&quot; or immediate-destination that is the result of a
+route resolution. A resolved route is only meaningful in the context of a requested destination.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>direct</code></td>
+            <td>
+                <code><a class='link' href='#Destination'>Destination</a></code>
+            </td>
+            <td><p>The requested destination is directly reachable.</p>
+</td>
+        </tr><tr>
+            <td><code>gateway</code></td>
+            <td>
+                <code><a class='link' href='#Destination'>Destination</a></code>
+            </td>
+            <td><p>The requested destination is reachable through a gateway, thus the next hop is the gateway.</p>
+</td>
+        </tr></table>
+
+### State_Resolve_Result {#State_Resolve_Result}
+*Defined in [fuchsia.net.routes/routes.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.routes/routes.fidl#48)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#State_Resolve_Response'>State_Resolve_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+

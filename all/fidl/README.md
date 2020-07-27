@@ -1168,6 +1168,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.routes/index">fuchsia.net.routes</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.stack/index">fuchsia.net.stack</a></td>
     <td></td>
 </tr>
