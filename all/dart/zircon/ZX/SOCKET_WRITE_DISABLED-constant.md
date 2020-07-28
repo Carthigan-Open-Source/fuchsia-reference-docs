@@ -1,0 +1,18 @@
+
+# SOCKET_WRITE_DISABLED constant
+
+
+[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const SOCKET_WRITE_DISABLED
+  
+
+
+
+## Implementation
+
+```dart
+static const int SOCKET_WRITE_DISABLED = __ZX_OBJECT_SIGNAL_5
+
+
+```
+
+

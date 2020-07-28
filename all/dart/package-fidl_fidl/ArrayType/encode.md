@@ -1,0 +1,22 @@
+
+# encode method
+
+
+- @override
+
+void encode
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+_override_
+
+
+## Implementation
+
+```dart
+@override
+void encode(Encoder encoder, T value, int offset) {
+  validate(value);
+  element.encodeArray(encoder, value, offset);
+}
+```
+
+

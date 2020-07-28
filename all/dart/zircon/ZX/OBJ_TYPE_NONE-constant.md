@@ -1,0 +1,18 @@
+
+# OBJ_TYPE_NONE constant
+
+
+[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const OBJ_TYPE_NONE
+  
+
+
+
+## Implementation
+
+```dart
+static const int OBJ_TYPE_NONE = 0
+
+
+```
+
+
