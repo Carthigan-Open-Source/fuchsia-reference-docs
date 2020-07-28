@@ -91,7 +91,8 @@ for clock recovery.</p>
 
 ### Start {#fuchsia.hardware.audio/RingBuffer.Start}
 
-<p>Start the ring buffer.</p>
+<p>Start the ring buffer. The <code>start_time</code> value (in the CLOCK_MONOTONIC timeline) indicates
+when position began moving, starting at the beginning of the ring buffer.</p>
 
 #### Request
 <table>
