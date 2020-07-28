@@ -166,6 +166,23 @@ specified country.</p>
             </td>
         </tr></table>
 
+### Shutdown {#fuchsia.wlan.tap/WlantapPhy.Shutdown}
+
+<p>Shutdown the phy device so that it does not respond to any further calls.
+Once shutdown, there is no way to restart the device.
+It can only be called at the end of a test.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### Status {#fuchsia.wlan.tap/WlantapPhy.Status}
 
 <p>The device report its status to the driver. (Not used).</p>
@@ -226,7 +243,7 @@ The device is to enter the &quot;running&quot; state.</p>
 ## **STRUCTS**
 
 ### ConfigureBssArgs {#ConfigureBssArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#162)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#167)*
 
 
 
@@ -249,7 +266,7 @@ The device is to enter the &quot;running&quot; state.</p>
 </table>
 
 ### SetChannelArgs {#SetChannelArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#157)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#162)*
 
 
 
@@ -291,7 +308,7 @@ See also phy.fidl CountryCode.</p>
 </table>
 
 ### SetKeyArgs {#SetKeyArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#167)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#172)*
 
 
 
@@ -314,7 +331,7 @@ See also phy.fidl CountryCode.</p>
 </table>
 
 ### TxArgs {#TxArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#152)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#157)*
 
 
 
@@ -644,7 +661,7 @@ See wlan_tx_status_entry_t for details about each field.</p>
 </table>
 
 ### WlanmacStartArgs {#WlanmacStartArgs}
-*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#172)*
+*Defined in [fuchsia.wlan.tap/wlantap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.tap/wlantap.fidl#177)*
 
 
 
