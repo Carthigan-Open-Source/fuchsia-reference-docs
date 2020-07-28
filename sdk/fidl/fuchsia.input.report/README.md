@@ -185,7 +185,7 @@ again will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DeviceInfo {#DeviceInfo}
-*Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#15)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#13)*
 
 <p>DeviceInfo provides more information about the device and lets a client
 distinguish between devices (e.g between two touchscreens that come from
@@ -214,13 +214,6 @@ assign sensible ids.</p>
             <td><code>version</code></td>
             <td>
                 <code>uint32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string[256]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -876,7 +869,7 @@ and they should be in the same units as <code>position_x</code> and <code>positi
 ### DeviceDescriptor {#DeviceDescriptor}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#25)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#22)*
 
 <p><code>DeviceDescriptor</code> describes a physical input device. Some physical devices may
 send multiple types of reports (E.g: a physical touchscreen can send touch and
@@ -1098,7 +1091,7 @@ Deprecated: in process of migration to input3.</p>
             <td>1</td>
             <td><code>pressed_keys</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a>&gt;[15]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.ui.input2/'>fuchsia.ui.input2</a>/<a class='link' href='../fuchsia.ui.input2/#Key'>Key</a>&gt;[256]</code>
             </td>
             <td><p>The list of keys that are currently pressed down.
 Deprecated: in process of migration to input3.</p>
@@ -1107,7 +1100,7 @@ Deprecated: in process of migration to input3.</p>
             <td>2</td>
             <td><code>pressed_keys3</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[15]</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.input/'>fuchsia.input</a>/<a class='link' href='../fuchsia.input/#Key'>Key</a>&gt;[256]</code>
             </td>
             <td><p>The list of keys that are currently pressed down.</p>
 </td>
@@ -1127,7 +1120,7 @@ Deprecated: in process of migration to input3.</p>
             <td>1</td>
             <td><code>leds</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
             </td>
             <td><p>The list of keyboard LEDs that can be toggled.</p>
 </td>
@@ -1147,7 +1140,7 @@ Deprecated: in process of migration to input3.</p>
             <td>1</td>
             <td><code>enabled_leds</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[10]</code>
+                <code>vector&lt;<a class='link' href='#LedType'>LedType</a>&gt;[256]</code>
             </td>
             <td><p>Each LED in this list will be turned on. Any LED not in this list will be
 turned off.</p>
@@ -1320,7 +1313,7 @@ The main use of position is from virtual mice like over VNC.</p>
 ### OutputDescriptor {#OutputDescriptor}
 
 
-*Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#50)*
+*Defined in [fuchsia.input.report/descriptor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#47)*
 
 <p>Describes the output reports that a physical input device will accept.
 Output information typically represents device output to the user
@@ -1743,21 +1736,13 @@ if we ever see keyboards with more objects than can be represented.</p>
     <tr id="KEYBOARD_MAX_NUM_LEDS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#13">KEYBOARD_MAX_NUM_LEDS</a></td>
             <td>
-                    <code>10</code>
+                    <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
         </tr>
     <tr id="KEYBOARD_MAX_PRESSED_KEYS">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/keyboard.fidl#14">KEYBOARD_MAX_PRESSED_KEYS</a></td>
-            <td>
-                    <code>15</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    <tr id="MAX_DEVICE_NAME_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/descriptor.fidl#7">MAX_DEVICE_NAME_LENGTH</a></td>
             <td>
                     <code>256</code>
                 </td>
