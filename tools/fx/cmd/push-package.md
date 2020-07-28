@@ -1,9 +1,17 @@
-# fx push-package
+# DEPRECATED! fx push-package
 
-push packages to a device
+DEPRECATED! push packages to a device
 
 ```none
 usage: fx push-package [pkg1 pkg2 ...]
+
+Deprecated: This command is deprecated as it is misleading. Packages in
+Fuchsia are only cached, not installed, and the cache is updated on-demand
+when a component is launched from a fuchsia package URL. An attempt to "push"
+a package as implemented here only performs one of these resolutions, and may
+or may not influence what happens "next" if a user "runs" a component url. As
+such this command influences a poor mental model of the system and should be
+avoided.
 
 Push packages to a device. One or more package names may be supplied. If no
 package name is suppled all packages in the build output will be pushed. The

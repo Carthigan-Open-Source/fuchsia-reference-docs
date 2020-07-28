@@ -20,7 +20,7 @@ Command | Category | Description
 [aemu](cmd/aemu.md) | [Device management](device_management) | DEPRECATED! deprecated: alias for fx emu
 [args](cmd/args.md) | [Build](build) | manually edit args.gn for the current build directory
 [build](cmd/build.md) | [Build](build) | Run Ninja to build Fuchsia
-[build-push](cmd/build-push.md) | [Software delivery](software_delivery) | build Fuchsia and push to device
+[build-push](cmd/build-push.md) | [Software delivery](software_delivery) | DEPRECATED! build Fuchsia and push to device
 [cipd](cmd/cipd.md) | [Source tree](source_tree) | run the cipd command line tool
 [clean](cmd/clean.md) | [Build](build) | clean the current Fuchsia and Zircon build artifacts
 [clean-build](cmd/clean-build.md) | [Build](build) | clean the build directory and then perform a full build
@@ -60,10 +60,10 @@ Command | Category | Description
 [pave](cmd/pave.md) | [Software delivery](software_delivery) | run bootserver for paving
 [pave-remote](cmd/pave-remote.md) | [Other](other) | Remotely build, fetch and pave
 [pave-zedboot](cmd/pave-zedboot.md) | [Software delivery](software_delivery) | run bootserver for paving zedboot
-[push-package](cmd/push-package.md) | [Software delivery](software_delivery) | push packages to a device
+[push-package](cmd/push-package.md) | [Software delivery](software_delivery) | DEPRECATED! push packages to a device
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management) | reboot a target fuchsia system
-[run](cmd/run.md) | [Run, inspect and debug](run_inspect_and_debug) | run a component on the current target
+[run](cmd/run.md) | [Software delivery](software_delivery) | build Fuchsia and push to device
 [run-host-tests](cmd/run-host-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build and run tests on host
 [run-netboot](cmd/run-netboot.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu via netboot
 [run-test](cmd/run-test.md) | [Run, inspect and debug](run_inspect_and_debug) | DEPRECATED! build a test package and run on target.
@@ -113,6 +113,7 @@ Command | Category | Description
 [compdb](cmd/compdb.md) | [Build](build) | generate a compilation database for the current build configuration
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other) | produce a dump of v1 components in CSV form.
+[core-tests](cmd/core-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run zircon core-tests
 [cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of CPU stats from a bugreport
 [dart-remote-test](cmd/dart-remote-test.md) | [Run, inspect and debug](run_inspect_and_debug) | runs a single remote test target through //scripts/run-dart-action.py
 [dart-tunnel](cmd/dart-tunnel.md) | [Run, inspect and debug](run_inspect_and_debug) | forward local ports to Dart VMs on the device.
@@ -146,6 +147,8 @@ Command | Category | Description
 [run-e2e-tests](cmd/run-e2e-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run e2e tests
 [run-in-build](cmd/run-in-build.md) | [Run, inspect and debug](run_inspect_and_debug) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug) | start Fuchsia System Recovery in qemu
+[run-zbi-test](cmd/run-zbi-test.md) | [Run, inspect and debug](run_inspect_and_debug) | Run a ZBI test
+[run-zbi-test.py](cmd/run-zbi-test.py.md) | [Other](other) | 
 [rustdoc](cmd/rustdoc.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other) | Runs a Rust helper script inside the fx environment
@@ -159,6 +162,7 @@ Command | Category | Description
 [smoke-test](cmd/smoke-test.md) | [Other](other) | Runs a Python helper script inside the fx environment
 [smoke-test](cmd/smoke-test.md) | [Build](build) | Finds and runs tests affected by the current change.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug) | packet capture and display tool
+[symbol-index](cmd/symbol-index.md) | [Build](build) | manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree) | sync integration and deps to a state matching fuchsia.git state
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of error conditions

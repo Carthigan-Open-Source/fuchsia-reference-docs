@@ -3,14 +3,15 @@
 Command | Description
 ------- | -----------
 [add-update-source](cmd/add-update-source.md) | register dev host as target's update source
-[build-push](cmd/build-push.md) | build Fuchsia and push to device
+[build-push](cmd/build-push.md) | DEPRECATED! build Fuchsia and push to device
 [is-package-server-running](cmd/is-package-server-running.md) | check if the package server is running
 [mkzedboot](cmd/mkzedboot.md) | make a zedboot USB key
 [netboot](cmd/netboot.md) | run bootserver for netbooting
 [ota](cmd/ota.md) | perform a system OTA on a connected device
 [pave](cmd/pave.md) | run bootserver for paving
 [pave-zedboot](cmd/pave-zedboot.md) | run bootserver for paving zedboot
-[push-package](cmd/push-package.md) | push packages to a device
+[push-package](cmd/push-package.md) | DEPRECATED! push packages to a device
+[run](cmd/run.md) | build Fuchsia and push to device
 [serve](cmd/serve.md) | start `pave` and `serve-updates` in a single command
 [serve-updates](cmd/serve-updates.md) | start the update server and attach to a running fuchsia device
 [update](cmd/update.md) | alias for fx ota
