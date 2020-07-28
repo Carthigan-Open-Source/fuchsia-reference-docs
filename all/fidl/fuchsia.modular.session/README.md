@@ -3,7 +3,54 @@
 # fuchsia.modular.session
 
 
+## **PROTOCOLS**
 
+## Launcher {#Launcher}
+*Defined in [fuchsia.modular.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/launcher.fidl#12)*
+
+<p>A protocol used to launch sessionmgr.</p>
+<p>basemgr serves this protocol to session components.</p>
+
+### LaunchSessionmgr {#fuchsia.modular.session/Launcher.LaunchSessionmgr}
+
+<p>Launches an instance of sessionmgr with the given Modular configuration.</p>
+<p>|config| should contain all configuration necessary for starting a
+session. When LaunchSessionmgr is called, basemgr uses only |config| to
+configure the session. It does not use any fields from its startup
+configuration (/config(_override)/data/startup.config).</p>
+<p>|config| cannot include a session launcher component.</p>
+<p>If sessionmgr is already running, it will be stopped and restarted with
+the new configuration.</p>
+<p>On error, the protocol channel is closed with:</p>
+<ul>
+<li>
+<p><code>ZX_ERR_INVALID_ARGS</code>: |config| is invalid, could not be read, or
+includes a session launcher component.</p>
+</li>
+<li>
+<p><code>ZX_ERR_BAD_STATE</code>: The session cannot be launched because
+basemgr is shutting down.</p>
+</li>
+<li>
+<p><code>config</code> Modular configuration serialized as UTF-8 JSON</p>
+</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>config</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+
+
+
+## **STRUCTS**
 
 
 
@@ -14,7 +61,7 @@
 ### AgentServiceIndexEntry {#AgentServiceIndexEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#135)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#144)*
 
 <p>A service and the URL of the agent known to provide that service.</p>
 
@@ -42,7 +89,7 @@
 ### AppConfig {#AppConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#126)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#135)*
 
 <p>Used to pass around configuration references to apps such as base shell,
 session shell, story shell, and agents.</p>
@@ -71,7 +118,7 @@ session shell, story shell, and agents.</p>
 ### BaseShellConfig {#BaseShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#38)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#47)*
 
 
 
@@ -167,12 +214,24 @@ Default: false</p>
                 <code></code>
             </td>
             <td></td>
+        </tr><tr>
+            <td>8</td>
+            <td><code>session_launcher</code></td>
+            <td>
+                <code><a class='link' href='#AppConfig'>AppConfig</a></code>
+            </td>
+            <td><p>Launch configuration for a session launcher component.</p>
+<p>If specified, this component is started instead of sessionmgr,
+and all other configuration fields are ignored, except <code>enable_cobalt</code>.</p>
+<p>The session launcher component can then use the <code>Launcher</code> protocol
+to launch sessionmgr with a particular configuration.</p>
+</td>
         </tr></table>
 
 ### ModularConfig {#ModularConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#144)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#153)*
 
 <p>Contains the configurations for the modular framework components.</p>
 
@@ -198,7 +257,7 @@ Default: false</p>
 ### SessionShellConfig {#SessionShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#57)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#66)*
 
 
 
@@ -244,7 +303,7 @@ Default: false</p>
 ### SessionShellMapEntry {#SessionShellMapEntry}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#49)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#58)*
 
 
 
@@ -271,7 +330,7 @@ Default: false</p>
 ### SessionmgrConfig {#SessionmgrConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#82)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#91)*
 
 
 
@@ -376,7 +435,7 @@ restart it individually, preserving the session.</p>
 ### StoryShellConfig {#StoryShellConfig}
 
 
-*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#77)*
+*Defined in [fuchsia.modular.session/modular_config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular.session/modular_config.fidl#86)*
 
 
 

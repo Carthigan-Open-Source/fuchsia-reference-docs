@@ -13,10 +13,13 @@ state within the <code>basemgr</code> process.</p>
 
 ### RestartSession {#fuchsia.modular.internal/BasemgrDebug.RestartSession}
 
-<p>Restarts the current session. If the original session was started with
-a random session ID the new session will use a different random ID. If
-the original session was started with a stable ID the new session will
-use the same ID.</p>
+<p>Restarts the current session.</p>
+<p>If the original session was started with a random session ID the new
+session will use a different random ID. If the original session was
+started with a stable ID the new session will use the same ID.</p>
+<p>The restarted session will use the same configuration as the
+current session.</p>
+<p>If no session is running, does nothing.</p>
 
 #### Request
 <table>
@@ -31,8 +34,8 @@ use the same ID.</p>
 
 ### Shutdown {#fuchsia.modular.internal/BasemgrDebug.Shutdown}
 
-<p>Kills the running instance of basemgr. Closes the channel with ZX_OK
-after successful shutdown.</p>
+<p>Kills the running instance of basemgr.</p>
+<p>Closes the channel with ZX_OK after successful shutdown.</p>
 
 #### Request
 <table>
@@ -43,8 +46,8 @@ after successful shutdown.</p>
 
 ### StartSessionWithRandomId {#fuchsia.modular.internal/BasemgrDebug.StartSessionWithRandomId}
 
-<p>Starts a new session using a randomly generated session ID. This has no
-effect if a session is already running.</p>
+<p>Starts a new session using a randomly generated session ID.</p>
+<p>This has no effect if a session is already running.</p>
 
 #### Request
 <table>
