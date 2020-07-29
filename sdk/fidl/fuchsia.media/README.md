@@ -626,9 +626,10 @@ that may be used by the client if explicit synchronization is needed.</p>
 
 
 ## AudioConsumer {#AudioConsumer}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#23)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#24)*
 
-<p>Interface for playing and controlling audio</p>
+<p>Interface for playing and controlling audio. Service side should emit epitaphs with 
+<code>AudioError</code> when it disconnects the channel due to an error.</p>
 
 ### BindVolumeControl {#fuchsia.media/AudioConsumer.BindVolumeControl}
 
@@ -4321,7 +4322,7 @@ displayed.</p>
 </table>
 
 ### Void {#Void}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#131)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#132)*
 
 
 
@@ -4525,6 +4526,24 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>MAX</code></td>
             <td><code>2147483647</code></td>
+            <td></td>
+        </tr></table>
+
+### AudioError {#AudioError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.media/audio_errors.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_errors.fidl#8)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>DEVICE_DISCONNECTED</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MEDIA_SESSION_CLOSED</code></td>
+            <td><code>2</code></td>
             <td></td>
         </tr></table>
 
@@ -4876,7 +4895,7 @@ Type: <code>uint32</code>
 ### AudioConsumerStatus {#AudioConsumerStatus}
 
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#105)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#106)*
 
 <p>Represents the status of the consumer. In the initial status, <code>error</code> and
 <code>presentation_timeline</code> are absent. The lead time fields are always present.</p>
@@ -6482,7 +6501,7 @@ mute the volume of all streams with this usage.</p>
         </tr></table>
 
 ### AudioConsumerError {#AudioConsumerError}
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#135)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#136)*
 
 <p>Represents a <code>AudioConsumer</code> error condition.</p>
 
@@ -6788,7 +6807,7 @@ permit fairly fast random access to image data.</p>
 ### AudioConsumerStartFlags {#AudioConsumerStartFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#92)*
+*Defined in [fuchsia.media/audio_consumer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/audio_consumer.fidl#93)*
 
 <p>Flags passed to <code>AudioConsumer.Start</code>.</p>
 
