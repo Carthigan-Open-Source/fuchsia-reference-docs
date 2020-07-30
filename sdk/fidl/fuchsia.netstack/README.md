@@ -184,6 +184,8 @@ error if the creation fails.</p>
 
 ### OnInterfacesChanged {#fuchsia.netstack/Netstack.OnInterfacesChanged}
 
+<p>Emitted when an interface is added or removed, or when an interface's properties changed.</p>
+<p>Synthetically emitted when the protocol request is bound.</p>
 
 
 
@@ -347,7 +349,7 @@ table.  Returns true if a transaction can be started.</p>
         </tr></table>
 
 ## RouteTableTransaction {#RouteTableTransaction}
-*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#173)*
+*Defined in [fuchsia.netstack/netstack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.netstack/netstack.fidl#176)*
 
 
 ### AddRoute {#fuchsia.netstack/RouteTableTransaction.AddRoute}
