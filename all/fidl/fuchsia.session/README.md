@@ -205,7 +205,7 @@ be destroyed.</p>
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#75)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#79)*
 
 <p>A <code>ViewController</code> gives clients of <code>GraphicalPresenter</code> control over the views
 they present.</p>
@@ -589,6 +589,15 @@ Required.</p>
 </td>
         </tr><tr>
             <td>2</td>
+            <td><code>view_ref</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
+            </td>
+            <td><p>The <code>ViewRef</code> of the presented view.
+Required.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
             <td><code>annotations</code></td>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
