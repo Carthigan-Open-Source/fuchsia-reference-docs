@@ -1222,7 +1222,7 @@ Type: <code>uint32</code>
 ### LowLightMode {#LowLightMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#80)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#82)*
 
 
 
@@ -1586,6 +1586,14 @@ settings for either mode.</p>
             </td>
             <td><p>The low light mode state of the device.</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>screen_enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the screen is enabled.</p>
+</td>
         </tr></table>
 
 ### DoNotDisturbSettings {#DoNotDisturbSettings}
@@ -1744,7 +1752,7 @@ visible until the light group is back on.</p>
 ### LightSensorData {#LightSensorData}
 
 
-*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#72)*
+*Defined in [fuchsia.settings/display.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/display.fidl#74)*
 
 
 
