@@ -304,6 +304,11 @@ Type: <code>uint32</code>
             <td><code>4</code></td>
             <td><p>Sessionmgr has failed.</p>
 </td>
+        </tr><tr>
+            <td><code>SYSTEM_FAILURE</code></td>
+            <td><code>5</code></td>
+            <td><p>Some core system component has failed.</p>
+</td>
         </tr></table>
 
 ### SystemPowerState {#SystemPowerState}
