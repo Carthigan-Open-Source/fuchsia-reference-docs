@@ -16,7 +16,8 @@ _override_
 void encode(Encoder encoder, T value, int offset) {
   &#47;&#47; Determining max ordinal.
   int maxOrdinal = 0;
-  value.$fields.forEach((ordinal, field) {
+  final fields = value.$fields
+    ..forEach((ordinal, field) {
     if (!members.containsKey(ordinal)) {
       throw FidlError(
           &#39;Cannot encode unknown table member with ordinal: $ordinal&#39;);
@@ -43,7 +44,7 @@ void encode(Encoder encoder, T value, int offset) {
 
   &#47;&#47; Envelopes, and fields.
   for (int ordinal = 1; ordinal &lt;= maxOrdinal; ordinal++) {
-    final field = value.$fields[ordinal];
+    final field = fields[ordinal];
     final fieldPresent = field != null;
     if (fieldPresent) {
       final fieldType = members[ordinal];
