@@ -29,6 +29,11 @@ _read-only, override_
    
 _read-only_
 
+##### [koid](../zircon/Handle/koid.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html)
+
+   
+_read-only_
+
 ##### [runtimeType](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Type-class.html)
 
 A representation of the runtime type of the object.   

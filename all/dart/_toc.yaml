@@ -1371,6 +1371,7 @@ toc:
     - {title: handle, path: /reference/dart/zircon/Handle/handle.md}
     - {title: hashCode, path: /reference/dart/zircon/Handle/hashCode.md}
     - {title: isValid, path: /reference/dart/zircon/Handle/isValid.md}
+    - {title: koid, path: /reference/dart/zircon/Handle/koid.md}
   - title: HandlePairResult
     path: /reference/dart/zircon/HandlePairResult-class.md
     section:
