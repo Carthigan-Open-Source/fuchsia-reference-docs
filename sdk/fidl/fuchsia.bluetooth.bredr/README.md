@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ConnectionReceiver {#ConnectionReceiver}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#53)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#82)*
 
 <p>Represents a service which is registered by this profile.  Closing this protocol will remove the
 service registration.</p>
@@ -211,7 +211,7 @@ are present on the peer record.</li>
     </table>
 
 ## Profile {#Profile}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#86)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#115)*
 
 <p>Service provides Bluetooth BR/EDR profiles a way to register a service definition, making a
 profile discoverable by peers. Registered services can receive L2CAP connections made to the
@@ -261,10 +261,10 @@ suitable epitaph.</p>
 
 ### Connect {#fuchsia.bluetooth.bredr/Profile.Connect}
 
-<p>Connect an L2CAP channel to the connected peer identified by <code>peer_id</code> using the desired
-channel <code>parameters</code> listed.  Dynamic PSMs can be specified for the <code>psm</code> to connect to.
-See also the defined PSMs in <code>service.fidl</code> Returns the channel connected once established,
-or an error code if the channel could not be connected.</p>
+<p>Connect an L2CAP or RFCOMM channel to the connected peer identified by <code>peer_id</code> using the
+desired <code>connection</code> parameters listed.  Dynamic PSMs can be specified in <code>connection</code>.</p>
+<p>Returns the channel connected once established, or an error code if the channel could not
+be connected.</p>
 
 #### Request
 <table>
@@ -275,14 +275,9 @@ or an error code if the channel could not be connected.</p>
                 <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#PeerId'>PeerId</a></code>
             </td>
         </tr><tr>
-            <td><code>psm</code></td>
+            <td><code>connection</code></td>
             <td>
-                <code>uint16</code>
-            </td>
-        </tr><tr>
-            <td><code>parameters</code></td>
-            <td>
-                <code><a class='link' href='#ChannelParameters'>ChannelParameters</a></code>
+                <code><a class='link' href='#ConnectParameters'>ConnectParameters</a></code>
             </td>
         </tr></table>
 
@@ -378,7 +373,7 @@ Dropping the <code>observer</code> will cease the updates from the server for th
     </table>
 
 ## SearchResults {#SearchResults}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#66)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#95)*
 
 <p>Represents an active search which can produce results when peers are connected.  Closing this
 protocol will result in the associated search not being performed on new connected peers.</p>
@@ -482,7 +477,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 </table>
 
 ### Profile_Connect_Response {#Profile_Connect_Response}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#117)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#147)*
 
 
 
@@ -529,7 +524,7 @@ Usually used to describe a protocol endpoint in a ProtocolDescriptorList</p>
 ### ChannelMode {#ChannelMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#25)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#54)*
 
 <p>Used to specify preferred and accepted L2CAP channel modes.  If the peer rejects a non-BASIC
 mode, the Bluetooth system will attempt to open the channel in BASIC mode instead.  For a
@@ -787,7 +782,7 @@ Video Distribution Profile (VDP)</p>
 ### Channel {#Channel}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#42)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#71)*
 
 <p>Used to return an opened channel. If there was an error in opening the channel, <code>Channel</code> will
 be empty. Otherwise, all fields will be present.</p>
@@ -824,7 +819,7 @@ be empty. Otherwise, all fields will be present.</p>
 ### ChannelParameters {#ChannelParameters}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#31)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#60)*
 
 <p>Used to specify preferred L2CAP channel parameters.</p>
 
@@ -898,10 +893,58 @@ Must be present.</p>
 </td>
         </tr></table>
 
+### L2capParameters {#L2capParameters}
+
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#22)*
+
+<p>The parameters associated with a connection over the L2CAP protocol.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>psm</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Required. Dynamic PSM for the connection. See the defined PSMs in <code>service.fidl</code>.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>parameters</code></td>
+            <td>
+                <code><a class='link' href='#ChannelParameters'>ChannelParameters</a></code>
+            </td>
+            <td><p>Optional. L2CAP channel parameters.</p>
+</td>
+        </tr></table>
+
+### RfcommParameters {#RfcommParameters}
+
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#16)*
+
+<p>The parameters associated with a connection over the RFCOMM protocol.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>channel</code></td>
+            <td>
+                <code><a class='link' href='#RfcommChannel'>RfcommChannel</a></code>
+            </td>
+            <td><p>Required. RFCOMM channel for the connection.</p>
+</td>
+        </tr></table>
+
 ### SecurityRequirements {#SecurityRequirements}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#11)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#40)*
 
 <p>Authentication and permission requirements to access an advertised service.</p>
 
@@ -1000,6 +1043,28 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 
 ## **UNIONS**
 
+### ConnectParameters {#ConnectParameters}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#31)*
+
+<p>The channel and relevant parameters for a connection.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>l2cap</code></td>
+            <td>
+                <code><a class='link' href='#L2capParameters'>L2capParameters</a></code>
+            </td>
+            <td><p>An L2CAP connection.</p>
+</td>
+        </tr><tr>
+            <td><code>rfcomm</code></td>
+            <td>
+                <code><a class='link' href='#RfcommParameters'>RfcommParameters</a></code>
+            </td>
+            <td><p>An RFCOMM connection.</p>
+</td>
+        </tr></table>
+
 ### DataElement {#DataElement}
 *Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#20)*
 
@@ -1094,7 +1159,7 @@ expresssed in DataElements.</p>
         </tr></table>
 
 ### Profile_Connect_Result {#Profile_Connect_Result}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#117)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#147)*
 
 
 <table>
@@ -1221,7 +1286,7 @@ Section 5</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#62">MAX_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#91">MAX_ATTRIBUTES</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -1250,7 +1315,7 @@ peer, it is truncated.</p>
 </td>
         </tr>
     <tr id="MAX_SERVICES_PER_ADVERTISEMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#81">MAX_SERVICES_PER_ADVERTISEMENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#110">MAX_SERVICES_PER_ADVERTISEMENT</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -1397,6 +1462,14 @@ Used in DataElement as protocol parameters for L2CAP.</p>
                 <code>vector</code>[<code><a class='link' href='#MAX_SEQUENCE_LENGTH'>MAX_SEQUENCE_LENGTH</a></code>]</td>
             <td><p>A ProtocolDescriptorList is a list of protocols in a &quot;stack&quot; from lowest to highest,
 Specifying a specific protocol endpoint that can be connected.</p>
+</td>
+        </tr><tr id="RfcommChannel">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#13">RfcommChannel</a></td>
+            <td>
+                <code>uint8</code></td>
+            <td><p>The RFCOMM channel ID used when requesting to open a channel.
+This is known as a ServerChannel in RFCOMM. It must be within the
+range [1,30] (inclusive). See RFCOMM 5.4.</p>
 </td>
         </tr></table>
 
