@@ -65,8 +65,6 @@ toc:
     path: /reference/fidl/fidl.rust.test.compilation
   - title: fidl.rust.test.compilation.compose
     path: /reference/fidl/fidl.rust.test.compilation.compose
-  - title: fidl.service.test
-    path: /reference/fidl/fidl.service.test
   - title: fidl.test.after
     path: /reference/fidl/fidl.test.after
   - title: fidl.test.before
@@ -171,8 +169,6 @@ toc:
     path: /reference/fidl/fidl.test.llcpp.dirent
   - title: fidl.test.misc
     path: /reference/fidl/fidl.test.misc
-  - title: fidl.test.simple
-    path: /reference/fidl/fidl.test.simple
   - title: fidl.test.unionmigration
     path: /reference/fidl/fidl.test.unionmigration
   - title: fidl.types.test

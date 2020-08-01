@@ -5,25 +5,103 @@
 
 ## **PROTOCOLS**
 
-## CameraFactory {#CameraFactory}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#28)*
+## Controller {#Controller}
+*Defined in [fuchsia.factory.camera/factory.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/factory/factory.test.fidl#24)*
 
-<p>A protocol for all devices with cameras going through factory calibration
-procedures. The devices are exposed as servers; this is meant to receive calls from
-and send data back to a SL4F Facade.</p>
+<p>This interface provides access to factory-only functionality in the ISP driver.</p>
 
-### CaptureImage {#fuchsia.factory.camera/CameraFactory.CaptureImage}
+### CaptureFrames {#fuchsia.factory.camera/Controller.CaptureFrames}
 
-<p>Instructs the device to save a frame from the stream, and send it back to the
-host.</p>
+<p>Instructs the device to capture a frame from the stream, and write it to disk.</p>
 <ul>
-<li>response <code>image_data</code> A blob of bytes representing the captured image.</li>
+<li>request <code>amount</code> The number of frames to capture.</li>
+<li>request <code>dir_path</code> Specifies where to write the captured frames.</li>
+</ul>
+<ul>
+<li>response <code>s</code> The operation's status code:
+<code>ZX_OK</code> if the operation succeeded.
+<code>ZX_ERR_UNAVAILABLE</code> if there are no active streams to capture from.
+<code>ZX_ERR_NOT_DIR</code> if the specified <code>dir_path</code> does not exist or is
+not a directory.</li>
 <li>response <code>image_info</code> A struct outlining the image's properties, e.g.
 width/height, pixel format, etc.</li>
 </ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>amount</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>dir_path</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>image_info</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
+            </td>
+        </tr></table>
+
+### DisplayToScreen {#fuchsia.factory.camera/Controller.DisplayToScreen}
+
+<p>Displays a single stream the DUT's screen.</p>
 <ul>
-<li>error A value indicating the type of failure, if any. This may occur if there
-is no camera or it is not streaming.</li>
+<li>request <code>stream_index</code> The index of the stream in the DUT's
+<code>fuchsia.camera3.Device.Configuration</code> vector.</li>
+</ul>
+<ul>
+<li>response <code>s</code> The operation's status code:
+<code>ZX_OK</code> if the operation succeeded.
+<code>ZX_ERR_UNAVAILABLE</code> if there are no active streams to display from.
+<code>ZX_ERR_NOT_SUPPORTED</code> if the DUT does not have a screen.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>stream_index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetOtpData {#fuchsia.factory.camera/Controller.GetOtpData}
+
+<p>Retrieves the data stored in the sensor's One-Time Programmable Memory.</p>
+<ul>
+<li>response <code>s</code> The operation's status code:
+<code>ZX_OK</code> if the operation succeeded.
+<code>ZX_ERR_IO</code> if the sensor is not initialized or otherwise unavailable.
+<code>ZX_ERR_NOT_SUPPORTED</code> if the sensor does not have an OTP.</li>
+<li>response <code>otp_data</code> A handle to a VMO containing the requested OTP data.</li>
 </ul>
 
 #### Request
@@ -36,24 +114,26 @@ is no camera or it is not streaming.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#CameraFactory_CaptureImage_Result'>CameraFactory_CaptureImage_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>otp_data</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
             </td>
         </tr></table>
 
-### DetectCamera {#fuchsia.factory.camera/CameraFactory.DetectCamera}
+### GetSensorTemperature {#fuchsia.factory.camera/Controller.GetSensorTemperature}
 
-<p>Checks whether the device under test has a camera and provides information about
-it. If the device has multiple cameras, the first one listed is chosen.</p>
+<p>Retrieves the sensor's temperature.</p>
 <ul>
-<li>response <code>camera_id</code> Identifies the camera. This should not change throughout
-the lifetime of the camera.</li>
-<li>response <code>camera_info</code> A table providing identifying information about the
-camera.</li>
-</ul>
-<ul>
-<li>error A value indicating whether there is a camera.</li>
+<li>response <code>s</code> The operation's status code:
+<code>ZX_OK</code> if the operation succeeded.
+<code>ZX_ERR_IO</code> if the sensor is not initialized or otherwise unavailable.
+<code>ZX_ERR_NOT_SUPPORTED</code> if the sensor does not support this feature.</li>
+<li>response <code>temp</code> The sensor's operating temperature (in degrees Kelvin).</li>
 </ul>
 
 #### Request
@@ -66,27 +146,123 @@ camera.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>result</code></td>
+            <td><code>s</code></td>
             <td>
-                <code><a class='link' href='#CameraFactory_DetectCamera_Result'>CameraFactory_DetectCamera_Result</a></code>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>temp</code></td>
+            <td>
+                <code>int32</code>
             </td>
         </tr></table>
 
-### SetConfig {#fuchsia.factory.camera/CameraFactory.SetConfig}
+### SetAEMode {#fuchsia.factory.camera/Controller.SetAEMode}
 
-<p>Sets the parameters for the camera's sensor config.</p>
+<p>Enables or disables the ISP's Auto Exposure feature.</p>
 <ul>
-<li>request <code>mode</code> One of the camera's predefined sensor modes (fpms, resolution,
+<li>request <code>mode</code> An AE mode.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#ExposureMode'>ExposureMode</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetAWBMode {#fuchsia.factory.camera/Controller.SetAWBMode}
+
+<p>Enables or disables the ISP's Auto White Balance (AWB) feature.</p>
+<ul>
+<li>request <code>mode</code> An AWB mode.</li>
+<li>request <code>temp</code> The white balance temperature to use (in degrees Kelvin).
+Has no effect if the mode is not set to MANUAL.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#WhiteBalanceMode'>WhiteBalanceMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>temp</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetConfig {#fuchsia.factory.camera/Controller.SetConfig}
+
+<p>Sets the parameters for the sensor's manual exposure settings.</p>
+<ul>
+<li>request <code>integration_time</code> The sensor's integration time parameter.
+Has no effect if the mode is not set to FULL_MANUAL or
+MANUAL_EXPOSURE_TIME.</li>
+<li>request <code>analog_gain</code> The sensor's analog gain parameter.
+Has no effect if the mode is not set to FULL_MANUAL or MANUAL_GAIN.</li>
+<li>request <code>digital_gain</code> The sensor's digital gain parameter.
+Has no effect if the mode is not set to FULL_MANUAL or MANUAL_GAIN.</li>
+</ul>
+<ul>
+<li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on these params:
+//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>integration_time</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr><tr>
+            <td><code>analog_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr><tr>
+            <td><code>digital_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetSensorMode {#fuchsia.factory.camera/Controller.SetSensorMode}
+
+<p>Selects the sensor mode.</p>
+<ul>
+<li>request <code>mode</code> The index of one of the predefined sensor modes (fps, resolution,
 etc).</li>
-<li>request <code>integration_time</code> The camera's sensor integration time parameter.</li>
-<li>request <code>analog_gain</code> The camera's sensor analog gain parameter.</li>
-<li>request <code>digital_gain</code> The camera's sensor digital gain parameter.</li>
 </ul>
 <ul>
-<li>error A value indicating the type of failure, if any. This may occur if there
-is no camera or it is not streaming.</li>
-<li>See <a class='link' href='#camerasensor.banjo'>camerasensor.banjo</a> for more information on these params:
-//zircon/system/banjo/ddk.protocol.camerasensor/camerasensor.banjo</li>
+<li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on this param:
+//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
 </ul>
 
 #### Request
@@ -97,20 +273,32 @@ is no camera or it is not streaming.</li>
             <td>
                 <code>uint32</code>
             </td>
-        </tr><tr>
-            <td><code>integration_time</code></td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetTestPatternMode {#fuchsia.factory.camera/Controller.SetTestPatternMode}
+
+<p>Selects the sensor test pattern mode.</p>
+<ul>
+<li>request <code>mode</code> One of the predefined sensor test pattern modes.</li>
+</ul>
+<ul>
+<li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on this param:
+//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
             <td>
-                <code>int32</code>
-            </td>
-        </tr><tr>
-            <td><code>analog_gain</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-        </tr><tr>
-            <td><code>digital_gain</code></td>
-            <td>
-                <code>int32</code>
+                <code>uint16</code>
             </td>
         </tr></table>
 
@@ -118,16 +306,11 @@ is no camera or it is not streaming.</li>
 #### Response
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_SetConfig_Result'>CameraFactory_SetConfig_Result</a></code>
-            </td>
-        </tr></table>
+    </table>
 
-### Start {#fuchsia.factory.camera/CameraFactory.Start}
+### StartStreaming {#fuchsia.factory.camera/Controller.StartStreaming}
 
-<p>Initializes the camera sensor (and associated MIPI) and connects to a stream.</p>
+<p>Connects to all available streams and begins streaming.</p>
 
 #### Request
 <table>
@@ -136,9 +319,10 @@ is no camera or it is not streaming.</li>
 
 
 
-### Stop {#fuchsia.factory.camera/CameraFactory.Stop}
+### StopStreaming {#fuchsia.factory.camera/Controller.StopStreaming}
 
-<p>Stops the camera sensor (and associated MIPI) stream.</p>
+<p>Stops streaming.
+This is safe to call even if there are no active streams.</p>
 
 #### Request
 <table>
@@ -146,216 +330,56 @@ is no camera or it is not streaming.</li>
     </table>
 
 
-
-### WriteCalibrationData {#fuchsia.factory.camera/CameraFactory.WriteCalibrationData}
-
-<p>Instructs the device to save tuning data to a persistent factory partition.</p>
-<ul>
-<li>request <code>calibration_data</code> A blob of calibration data to be written to disk.</li>
-<li>request <code>file_path</code> Outlines where on device the data is to be written.</li>
-</ul>
-<ul>
-<li>error A value indicating an IO failure, if any.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>calibration_data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-        </tr><tr>
-            <td><code>file_path</code></td>
-            <td>
-                <code>string[1024]</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>result</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_WriteCalibrationData_Result'>CameraFactory_WriteCalibrationData_Result</a></code>
-            </td>
-        </tr></table>
 
 
 
 ## **STRUCTS**
 
-### CameraFactory_CaptureImage_Response {#CameraFactory_CaptureImage_Response}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>image_data</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>image_info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.images/'>fuchsia.images</a>/<a class='link' href='../fuchsia.images/#ImageInfo'>ImageInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CameraFactory_DetectCamera_Response {#CameraFactory_DetectCamera_Response}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#37)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>camera_id</code></td>
-            <td>
-                <code>int32</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>camera_info</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.camera2/'>fuchsia.camera2</a>/<a class='link' href='../fuchsia.camera2/#DeviceInfo'>DeviceInfo</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### CameraFactory_SetConfig_Response {#CameraFactory_SetConfig_Response}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#58)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
-### CameraFactory_WriteCalibrationData_Response {#CameraFactory_WriteCalibrationData_Response}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#79)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
-</table>
-
 
 
 ## **ENUMS**
 
-### CameraFactoryError {#CameraFactoryError}
-Type: <code>uint32</code>
+### ExposureMode {#ExposureMode}
+Type: <code>uint8</code>
 
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#14)*
+*Defined in [fuchsia.factory.camera/factory.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/factory/factory.test.fidl#15)*
 
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>NO_CAMERA</code></td>
+            <td><code>AUTO</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>FULL_MANUAL</code></td>
             <td><code>1</code></td>
-            <td><p>The device does not have a camera, or the camera stack can otherwise not be
-reached.</p>
-</td>
+            <td></td>
         </tr><tr>
-            <td><code>STREAMING</code></td>
+            <td><code>MANUAL_GAIN</code></td>
             <td><code>2</code></td>
-            <td><p>No image could be captured. Most likely because the stream has not been started.</p>
-</td>
-        </tr></table>
-
-
-
-
-
-## **UNIONS**
-
-### CameraFactory_CaptureImage_Result {#CameraFactory_CaptureImage_Result}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#68)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_CaptureImage_Response'>CameraFactory_CaptureImage_Response</a></code>
-            </td>
             <td></td>
         </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactoryError'>CameraFactoryError</a></code>
-            </td>
+            <td><code>MANUAL_EXPOSURE_TIME</code></td>
+            <td><code>3</code></td>
             <td></td>
         </tr></table>
 
-### CameraFactory_DetectCamera_Result {#CameraFactory_DetectCamera_Result}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#37)*
+### WhiteBalanceMode {#WhiteBalanceMode}
+Type: <code>uint8</code>
+
+*Defined in [fuchsia.factory.camera/factory.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/factory/factory.test.fidl#10)*
+
 
 
 <table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_DetectCamera_Response'>CameraFactory_DetectCamera_Response</a></code>
-            </td>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>AUTO</code></td>
+            <td><code>0</code></td>
             <td></td>
         </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactoryError'>CameraFactoryError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### CameraFactory_SetConfig_Result {#CameraFactory_SetConfig_Result}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#58)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_SetConfig_Response'>CameraFactory_SetConfig_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactoryError'>CameraFactoryError</a></code>
-            </td>
-            <td></td>
-        </tr></table>
-
-### CameraFactory_WriteCalibrationData_Result {#CameraFactory_WriteCalibrationData_Result}
-*Defined in [fuchsia.factory.camera/factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#79)*
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>response</code></td>
-            <td>
-                <code><a class='link' href='#CameraFactory_WriteCalibrationData_Response'>CameraFactory_WriteCalibrationData_Response</a></code>
-            </td>
-            <td></td>
-        </tr><tr>
-            <td><code>err</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
+            <td><code>MANUAL</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr></table>
 
@@ -363,19 +387,9 @@ reached.</p>
 
 
 
-## **CONSTANTS**
 
-<table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="FILE_PATH_MAX_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.factory.camera/factory.fidl#12">FILE_PATH_MAX_LENGTH</a></td>
-            <td>
-                    <code>1024</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
-        </tr>
-    
-</table>
+
+
 
 
 

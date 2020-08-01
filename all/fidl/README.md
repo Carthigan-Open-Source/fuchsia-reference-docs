@@ -132,10 +132,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.service.test/index">fidl.service.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fidl.test.after/index">fidl.test.after</a></td>
     <td></td>
 </tr>
@@ -341,10 +337,6 @@
 </tr>
 <tr>
     <td><a href="fidl.test.misc/index">fidl.test.misc</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
     <td></td>
 </tr>
 <tr>
