@@ -5,10 +5,6 @@ toc:
   section:
   - title: fidl.examples.echo
     path: /reference/fidl/fidl.examples.echo
-  - title: fidl.service.test
-    path: /reference/fidl/fidl.service.test
-  - title: fidl.test.simple
-    path: /reference/fidl/fidl.test.simple
   - title: fuchsia.accessibility.gesture
     path: /reference/fidl/fuchsia.accessibility.gesture
   - title: fuchsia.accessibility.semantics

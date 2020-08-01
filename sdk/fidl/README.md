@@ -12,14 +12,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fidl.service.test/index">fidl.service.test</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fidl.test.simple/index">fidl.test.simple</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.accessibility.gesture/index">fuchsia.accessibility.gesture</a></td>
     <td></td>
 </tr>
