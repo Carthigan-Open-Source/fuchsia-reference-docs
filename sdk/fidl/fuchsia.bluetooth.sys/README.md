@@ -905,6 +905,36 @@ See Volume 3, Part C, Table 5.3 and 5.4</p>
             <td></td>
         </tr></table>
 
+### LeSecurityMode {#LeSecurityMode}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.sys/security_mode.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/security_mode.fidl#11)*
+
+<p>The LE Security Mode of a BLE device determines the possible security properties of the device.
+The security mode does not make specific guarantees about the current security properties of a
+device's connections; it sets restrictions on the allowable security properties. See Core Spec
+v5.2 Vol. 3, Part C 10.2 for more details.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MODE_1</code></td>
+            <td><code>1</code></td>
+            <td><p>In LE Security Mode 1, communication is secured by encryption, and BLE-based services may
+specify varying requirements for authentication, key size, or Secure Connections protection
+on the encryption keys.</p>
+</td>
+        </tr><tr>
+            <td><code>SECURE_CONNECTIONS_ONLY</code></td>
+            <td><code>2</code></td>
+            <td><p>In Secure Connections Only mode, all secure communication must use 128 bit, authenticated,
+and LE Secure Connections-generated encryption keys. If these encryption key properties
+cannot be satisfied by a device due to system constraints, any connection involving such
+a device will not be able to secure the link at all. This mode does not prevent unencrypted
+communication; it merely enforces stricter policies on all encrypted communication.</p>
+</td>
+        </tr></table>
+
 ### OutputCapability {#OutputCapability}
 Type: <code>uint32</code>
 

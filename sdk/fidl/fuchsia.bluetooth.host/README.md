@@ -394,6 +394,25 @@ the bt-host device will close its end of the given channel.</p>
             </td>
         </tr></table>
 
+### SetLeSecurityMode {#fuchsia.bluetooth.host/Host.SetLeSecurityMode}
+
+<p>Set the GAP LE Security Mode of the host. bt-host only supports encrypted, connection-based
+security modes, i.e. Mode 1 and Secure Connections Only mode. If the security mode is set
+to Secure Connections Only, any existing encrypted connections which do not meet the
+security requirements of Secure Connections Only mode will be disconnected.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>le_security_mode</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#LeSecurityMode'>LeSecurityMode</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### SetLocalData {#fuchsia.bluetooth.host/Host.SetLocalData}
 
 <p>Assigns local data to this host.</p>
