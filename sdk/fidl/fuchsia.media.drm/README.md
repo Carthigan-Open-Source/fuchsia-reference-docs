@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ClearKey {#ClearKey}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#115)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#100)*
 
 <p>A service hub providing access to the ClearKey key system. This key system
 is defined by the <a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>. It uses plain-text
@@ -109,32 +109,6 @@ the server should close the <code>cdm</code>.</p>
             <td><code>cdm</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### DestroyDataStore {#fuchsia.media.drm/ClearKey.DestroyDataStore}
-
-<p>Destroys the client data store.</p>
-<p>This method permanently removes this data store and all of its contents.
-This means that all provisioning and license data will be removed and
-any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
-closed.</p>
-<ul>
-<li>request <code>data_store_id</code> the client-assigned identifier for the data
-store to be removed. It is invalid for the client to provide
-<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
-been added.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data_store_id</code></td>
-            <td>
-                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -513,32 +487,6 @@ the server should close the <code>cdm</code>.</p>
 
 
 
-### DestroyDataStore {#fuchsia.media.drm/KeySystem.DestroyDataStore}
-
-<p>Destroys the client data store.</p>
-<p>This method permanently removes this data store and all of its contents.
-This means that all provisioning and license data will be removed and
-any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
-closed.</p>
-<ul>
-<li>request <code>data_store_id</code> the client-assigned identifier for the data
-store to be removed. It is invalid for the client to provide
-<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
-been added.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data_store_id</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr></table>
-
-
-
 ### DestroyDataStoreAndConfirm {#fuchsia.media.drm/KeySystem.DestroyDataStoreAndConfirm}
 
 <p>Destroys the client data store.</p>
@@ -775,7 +723,7 @@ state of the <code>LicenseSession</code>.</li>
         </tr></table>
 
 ## PlayReady {#PlayReady}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#162)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#147)*
 
 <p>A service hub providing access to the PlayReady key system.</p>
 <p>If the client closes the <code>PlayReady</code> channel, derived
@@ -876,32 +824,6 @@ the server should close the <code>cdm</code>.</p>
             <td><code>cdm</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### DestroyDataStore {#fuchsia.media.drm/PlayReady.DestroyDataStore}
-
-<p>Destroys the client data store.</p>
-<p>This method permanently removes this data store and all of its contents.
-This means that all provisioning and license data will be removed and
-any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
-closed.</p>
-<ul>
-<li>request <code>data_store_id</code> the client-assigned identifier for the data
-store to be removed. It is invalid for the client to provide
-<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
-been added.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data_store_id</code></td>
-            <td>
-                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -1150,7 +1072,7 @@ provisioning server.</li>
         </tr></table>
 
 ## Widevine {#Widevine}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#132)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#117)*
 
 <p>A service hub providing access to the Widevine key system.</p>
 <p>If the client closes the <code>Widevine</code> channel, derived
@@ -1272,32 +1194,6 @@ the server should close the <code>cdm</code>.</p>
             <td><code>provisioner</code></td>
             <td>
                 <code>request&lt;<a class='link' href='#Provisioner'>Provisioner</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### DestroyDataStore {#fuchsia.media.drm/Widevine.DestroyDataStore}
-
-<p>Destroys the client data store.</p>
-<p>This method permanently removes this data store and all of its contents.
-This means that all provisioning and license data will be removed and
-any active <a class='link' href='#ContentDecryptionModule'>ContentDecryptionModule</a> using this data store will be
-closed.</p>
-<ul>
-<li>request <code>data_store_id</code> the client-assigned identifier for the data
-store to be removed. It is invalid for the client to provide
-<a class='link' href='#NO_DATA_STORE'>NO_DATA_STORE</a> or a <code>data_store_id</code> value that has not previously
-been added.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>data_store_id</code></td>
-            <td>
-                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -1743,7 +1639,7 @@ Type: <code>uint32</code>
 ### DataStoreParams {#DataStoreParams}
 
 
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#87)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#72)*
 
 
 
