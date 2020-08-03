@@ -95,12 +95,13 @@ width/height, pixel format, etc.</li>
 
 ### GetOtpData {#fuchsia.factory.camera/Controller.GetOtpData}
 
-<p>Retrieves the data stored in the sensor's One-Time Programmable Memory.</p>
+<p>Retrieves the data stored in the camera module's One-Time Programmable Memory.</p>
 <ul>
 <li>response <code>s</code> The operation's status code:
 <code>ZX_OK</code> if the operation succeeded.
-<code>ZX_ERR_IO</code> if the sensor is not initialized or otherwise unavailable.
-<code>ZX_ERR_NOT_SUPPORTED</code> if the sensor does not have an OTP.</li>
+<code>ZX_ERR_IO</code> if the camera module is not initialized or is otherwise
+unavailable.
+<code>ZX_ERR_NOT_SUPPORTED</code> if the camera module does not have an OTP.</li>
 <li>response <code>otp_data</code> A handle to a VMO containing the requested OTP data.</li>
 </ul>
 
@@ -153,7 +154,7 @@ width/height, pixel format, etc.</li>
         </tr><tr>
             <td><code>temp</code></td>
             <td>
-                <code>int32</code>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -200,7 +201,7 @@ Has no effect if the mode is not set to MANUAL.</li>
         </tr><tr>
             <td><code>temp</code></td>
             <td>
-                <code>int32</code>
+                <code>uint32</code>
             </td>
         </tr></table>
 
@@ -210,17 +211,19 @@ Has no effect if the mode is not set to MANUAL.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
-### SetConfig {#fuchsia.factory.camera/Controller.SetConfig}
+### SetExposure {#fuchsia.factory.camera/Controller.SetExposure}
 
 <p>Sets the parameters for the sensor's manual exposure settings.</p>
 <ul>
 <li>request <code>integration_time</code> The sensor's integration time parameter.
-Has no effect if the mode is not set to FULL_MANUAL or
+Has no effect if the AE mode is not set to FULL_MANUAL or
 MANUAL_EXPOSURE_TIME.</li>
 <li>request <code>analog_gain</code> The sensor's analog gain parameter.
-Has no effect if the mode is not set to FULL_MANUAL or MANUAL_GAIN.</li>
+Has no effect if the AE mode is not set to FULL_MANUAL or
+MANUAL_GAIN.</li>
 <li>request <code>digital_gain</code> The sensor's digital gain parameter.
-Has no effect if the mode is not set to FULL_MANUAL or MANUAL_GAIN.</li>
+Has no effect if the AE mode is not set to FULL_MANUAL or
+MANUAL_GAIN.</li>
 </ul>
 <ul>
 <li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on these params:
@@ -330,6 +333,229 @@ This is safe to call even if there are no active streams.</p>
     </table>
 
 
+
+## Isp {#Isp}
+*Defined in [fuchsia.factory.camera/factory.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/factory/factory.test.fidl#127)*
+
+<p>This interface provides access to factory-only functionality in the ISP driver.</p>
+
+### GetOtpData {#fuchsia.factory.camera/Isp.GetOtpData}
+
+<p>Retrieves the data stored in the camera module's One-Time Programmable Memory.</p>
+<ul>
+<li>response <code>s</code> The operation's status code:
+<code>ZX_OK</code> if the operation succeeded.
+<code>ZX_ERR_IO</code> if the camera module is not initialized or is otherwise
+unavailable.
+<code>ZX_ERR_NOT_SUPPORTED</code> if the camera module does not have an OTP.</li>
+<li>response <code>otp_data</code> A handle to a VMO containing the requested OTP data.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>otp_data</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr></table>
+
+### GetSensorTemperature {#fuchsia.factory.camera/Isp.GetSensorTemperature}
+
+<p>Retrieves the sensor's temperature.</p>
+<ul>
+<li>response <code>s</code> The operation's status code:
+<code>ZX_OK</code> if the operation succeeded.
+<code>ZX_ERR_IO</code> if the sensor is not initialized or is otherwise unavailable.
+<code>ZX_ERR_NOT_SUPPORTED</code> if the sensor does not support this feature.</li>
+<li>response <code>temp</code> The sensor's operating temperature (in degrees Kelvin).</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>temp</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+### SetAEMode {#fuchsia.factory.camera/Isp.SetAEMode}
+
+<p>Enables or disables the ISP's Auto Exposure feature.</p>
+<ul>
+<li>request <code>mode</code> An AE mode.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#ExposureMode'>ExposureMode</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetAWBMode {#fuchsia.factory.camera/Isp.SetAWBMode}
+
+<p>Enables or disables the ISP's Auto White Balance (AWB) feature.</p>
+<ul>
+<li>request <code>mode</code> An AWB mode.</li>
+<li>request <code>temp</code> The white balance temperature to use (in degrees Kelvin).
+Has no effect if the mode is not set to MANUAL.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code><a class='link' href='#WhiteBalanceMode'>WhiteBalanceMode</a></code>
+            </td>
+        </tr><tr>
+            <td><code>temp</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetExposure {#fuchsia.factory.camera/Isp.SetExposure}
+
+<p>Sets the parameters for the sensor's manual exposure settings.</p>
+<ul>
+<li>request <code>integration_time</code> The sensor's integration time parameter.
+Has no effect if the AE mode is not set to FULL_MANUAL or
+MANUAL_EXPOSURE_TIME.</li>
+<li>request <code>analog_gain</code> The sensor's analog gain parameter.
+Has no effect if the AE mode is not set to FULL_MANUAL or
+MANUAL_GAIN.</li>
+<li>request <code>digital_gain</code> The sensor's digital gain parameter.
+Has no effect if the AE mode is not set to FULL_MANUAL or
+MANUAL_GAIN.</li>
+</ul>
+<ul>
+<li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on these params:
+//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>integration_time</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr><tr>
+            <td><code>analog_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr><tr>
+            <td><code>digital_gain</code></td>
+            <td>
+                <code>float32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetSensorMode {#fuchsia.factory.camera/Isp.SetSensorMode}
+
+<p>Selects the sensor mode.</p>
+<ul>
+<li>request <code>mode</code> The index of one of the predefined sensor modes (fps, resolution,
+etc).</li>
+</ul>
+<ul>
+<li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on this param:
+//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+### SetTestPatternMode {#fuchsia.factory.camera/Isp.SetTestPatternMode}
+
+<p>Selects the sensor test pattern mode.</p>
+<ul>
+<li>request <code>mode</code> One of the predefined sensor test pattern modes.</li>
+</ul>
+<ul>
+<li>See <a class='link' href='#camera-sensor.banjo'>camera-sensor.banjo</a> for more information on this param:
+//sdk/banjo/ddk.protocol.camera.sensor/camera-sensor.banjo</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
 
 
 
