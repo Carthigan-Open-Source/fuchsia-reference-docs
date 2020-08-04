@@ -521,6 +521,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.debugger/index">fuchsia.debugger</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.deprecatedtimezone/index">fuchsia.deprecatedtimezone</a></td>
     <td></td>
 </tr>

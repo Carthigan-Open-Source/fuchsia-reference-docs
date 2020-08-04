@@ -257,6 +257,8 @@ toc:
     path: /reference/fidl/fuchsia.data
   - title: fuchsia.debugdata
     path: /reference/fidl/fuchsia.debugdata
+  - title: fuchsia.debugger
+    path: /reference/fidl/fuchsia.debugger
   - title: fuchsia.deprecatedtimezone
     path: /reference/fidl/fuchsia.deprecatedtimezone
   - title: fuchsia.developer.bridge

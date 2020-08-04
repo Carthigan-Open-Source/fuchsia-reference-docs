@@ -324,9 +324,35 @@ made.  A new update attempt will not be started.</p>
 ### CompleteData {#CompleteData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#165)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#178)*
 
 <p>Data associated with <a class='link' href='#State.complete'>State.complete</a>.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>info</code></td>
+            <td>
+                <code><a class='link' href='#UpdateInfo'>UpdateInfo</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>progress</code></td>
+            <td>
+                <code><a class='link' href='#InstallationProgress'>InstallationProgress</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### DeferRebootData {#DeferRebootData}
+
+
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#172)*
+
+<p>Data associated with <a class='link' href='#State.defer_reboot'>State.defer_reboot</a>.</p>
 
 
 <table>
@@ -350,7 +376,7 @@ made.  A new update attempt will not be started.</p>
 ### FailFetchData {#FailFetchData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#175)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#188)*
 
 <p>Data associated with <a class='link' href='#State.fail_fetch'>State.fail_fetch</a>.</p>
 
@@ -376,7 +402,7 @@ made.  A new update attempt will not be started.</p>
 ### FailPrepareData {#FailPrepareData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#171)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#184)*
 
 <p>Data associated with <a class='link' href='#State.fail_prepare'>State.fail_prepare</a>.</p>
 
@@ -388,7 +414,7 @@ made.  A new update attempt will not be started.</p>
 ### FailStageData {#FailStageData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#181)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#194)*
 
 <p>Data associated with <a class='link' href='#State.fail_stage'>State.fail_stage</a>.</p>
 
@@ -414,7 +440,7 @@ made.  A new update attempt will not be started.</p>
 ### FetchData {#FetchData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#141)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#148)*
 
 <p>Data associated with <a class='link' href='#State.fetch'>State.fetch</a>.</p>
 
@@ -440,7 +466,7 @@ made.  A new update attempt will not be started.</p>
 ### InstallationProgress {#InstallationProgress}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#195)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#208)*
 
 <p>Current progress for an installation attempt.</p>
 
@@ -512,7 +538,7 @@ update is available.  Defaults to true.</p>
 ### PrepareData {#PrepareData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#137)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#144)*
 
 <p>Data associated with <a class='link' href='#State.prepare'>State.prepare</a>.</p>
 
@@ -524,7 +550,7 @@ update is available.  Defaults to true.</p>
 ### RebootData {#RebootData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#153)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#166)*
 
 <p>Data associated with <a class='link' href='#State.reboot'>State.reboot</a>.</p>
 
@@ -550,7 +576,7 @@ update is available.  Defaults to true.</p>
 ### StageData {#StageData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#147)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#154)*
 
 <p>Data associated with <a class='link' href='#State.stage'>State.stage</a>.</p>
 
@@ -576,7 +602,7 @@ update is available.  Defaults to true.</p>
 ### UpdateInfo {#UpdateInfo}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#188)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#201)*
 
 <p>Metadata for an update.  Once a field is populated during an installation
 attempt, the value will not change.</p>
@@ -644,7 +670,7 @@ failed. None if the update succeeded.</p>
 ### WaitToRebootData {#WaitToRebootData}
 
 
-*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#159)*
+*Defined in [fuchsia.update.installer/progress.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/sys/pkg/fidl/fuchsia.update.installer/progress.fidl#160)*
 
 <p>Data associated with <a class='link' href='#State.wait_to_reboot'>State.wait_to_reboot</a>.</p>
 
@@ -699,31 +725,31 @@ installation attempt.</p>
 as the states on the right-hand side of the diagram with no arrows leading
 out of them.</p>
 <h1>State Machine Diagram</h1>
-<pre><code>    +---------+     +----------------+
-    | prepare |----&gt;|  fail_prepare  |
-    +---------+     +----------------+
-         |
-         v
-    +---------+     +----------------+
-    |  fetch  |----&gt;|   fail_fetch   |
-    +---------+     +----------------+
-         |
-         v
-    +---------+     +----------------+
-    |  stage  |----&gt;|   fail_stage   |
-    +---------+     +----------------+
-         |
-         |          +----------------+
-         +---------&gt;|     reboot     |
-         |          +----------------+
-         |
-         |          +----------------+
-         +---------&gt;| wait_to_reboot |
-         |          +----------------+
-         |
-         |          +----------------+
-         +---------&gt;|    complete    |
-                    +----------------+
+<pre><code>    +----------------+     +----------------+
+    |    prepare     |----&gt;|  fail_prepare  |
+    +----------------+     +----------------+
+            |
+            v
+    +----------------+     +----------------+
+    |     fetch      |----&gt;|   fail_fetch   |
+    +----------------+     +----------------+
+            |
+            v
+    +----------------+     +----------------+
+    |     stage      |----&gt;|   fail_stage   |
+    +----------------+     +----------------+
+            |
+            |              +----------------+
+            +-------------&gt;|    complete    |
+            |              +----------------+
+            v
+    +----------------+     +----------------+
+    | wait_to_reboot |----&gt;|  defer_reboot  |
+    +----------------+     +----------------+
+            |
+            |              +----------------+
+            +-------------&gt;|     reboot     |
+                           +----------------+
 </code></pre>
 
 <table>
@@ -760,11 +786,22 @@ state.</p>
             <td><p>Writing kernel images and preparing to switch over to the new system.</p>
 <p>Next States:</p>
 <ul>
-<li><code>reboot</code> if the installer was instructed to initiate the reboot.</li>
-<li><code>wait_to_reboot</code> if the installer was instructed to let the initiator
-perform the reboot.</li>
-<li><code>complete</code> if no reboot was necessary to complete the update.</li>
+<li><code>wait_to_reboot</code> if a reboot is necessary to complete the update.</li>
+<li><code>complete</code> if no reboot is necessary to complete the update.</li>
 <li><code>fail_stage</code> on error.</li>
+</ul>
+</td>
+        </tr><tr>
+            <td><code>wait_to_reboot</code></td>
+            <td>
+                <code><a class='link' href='#WaitToRebootData'>WaitToRebootData</a></code>
+            </td>
+            <td><p>The system is configured to boot the updated OS on next boot, and the
+installer is waiting for the trigger to reboot the system.</p>
+<p>Next States:</p>
+<ul>
+<li><code>reboot</code> when the installer decides it is time to initiate the reboot.</li>
+<li><code>defer_reboot</code> if the initiator specifically requests to not reboot.</li>
 </ul>
 </td>
         </tr><tr>
@@ -776,12 +813,12 @@ perform the reboot.</li>
 <p><strong>This is a terminal state</strong></p>
 </td>
         </tr><tr>
-            <td><code>wait_to_reboot</code></td>
+            <td><code>defer_reboot</code></td>
             <td>
-                <code><a class='link' href='#WaitToRebootData'>WaitToRebootData</a></code>
+                <code><a class='link' href='#DeferRebootData'>DeferRebootData</a></code>
             </td>
-            <td><p>The system is configured to boot the updated OS on next boot, and the
-installer is waiting for the initiator to reboot the system.</p>
+            <td><p>The initiator specifically requested to skip the reboot, but a reboot is
+still required to complete the update.</p>
 <p><strong>This is a terminal state</strong></p>
 </td>
         </tr><tr>

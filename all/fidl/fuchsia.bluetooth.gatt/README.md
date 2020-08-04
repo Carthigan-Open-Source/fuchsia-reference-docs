@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Client {#Client}
-*Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#156)*
+*Defined in [fuchsia.bluetooth.gatt/client.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.gatt/client.fidl#159)*
 
 
 ### ConnectToService {#fuchsia.bluetooth.gatt/Client.ConnectToService}
@@ -301,8 +301,10 @@ client.</p>
 characteristic properties. Indications will be preferred if they are
 supported.</p>
 <p>This operation fails if the characteristic does not have the &quot;notify&quot; or
-&quot;indicate&quot; property or does not contain a Client Characteristic
-Configuration descriptor.</p>
+&quot;indicate&quot; property.</p>
+<p>A write request will be issued to configure the characteristic for notifications/indications
+if it contains a Client Characteristic Configuration descriptor. This method fails if an
+error occurs while writing to the descriptor.</p>
 <p>On success, the OnCharacteristicValueUpdated event will be sent whenever
 the peer sends a notification or indication. The local host will
 automically confirm indications.</p>
