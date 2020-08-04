@@ -391,6 +391,48 @@ no effect (the client may retry by obtaining another protocol handle).</p>
             </td>
         </tr></table>
 
+## Configuration {#Configuration}
+*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl#37)*
+
+<p>Protocol to configure parameters and features for the core Bluetooth system. These settings
+apply to all bt-host drivers known to the system.</p>
+<p>This protocol should only be exposed to highly privileged components (e.g. Bluetooth developer
+tools in a testing/qualification environment).</p>
+
+### Update {#fuchsia.bluetooth.sys/Configuration.Update}
+
+<p>Applies the fields present in <code>settings</code> to all bt-host drivers known to the system. Any
+fields not present in <code>settings</code> will remain unchanged.</p>
+<ul>
+<li>request <code>settings</code> The new settings for active bt-host drivers - only modified settings
+need be present.</li>
+</ul>
+<ul>
+<li>response <code>result</code> A fully-populated table with the resultant settings after the new
+settings are applied.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>settings</code></td>
+            <td>
+                <code><a class='link' href='#Settings'>Settings</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Settings'>Settings</a></code>
+            </td>
+        </tr></table>
+
 ## HostWatcher {#HostWatcher}
 *Defined in [fuchsia.bluetooth.sys/host_watcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/host_watcher.fidl#45)*
 
@@ -1548,6 +1590,54 @@ appearance information was obtained over advertising and/or GATT.</p>
                 <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
             </td>
             <td><p>The list of service UUIDs known to be available on this peer.</p>
+</td>
+        </tr></table>
+
+### Settings {#Settings}
+
+
+*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl#9)*
+
+<p>Represents the Bluetooth Host Subsystem parameters available for configuration. Each parameter
+is set to a default upon Bluetooth system initialization. The default values for each parameter
+can be found in //src/connectivity/bluetooth/core/bt-gap/config/default.js.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>le_privacy</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true then enable the LE Privacy feature, if false disable it. If not present, leaves the
+current value unchanged. When enabled, all BLE procedures that broadcast the local device
+address (active scanning, connection initiation, and advertising) use a Resolvable Private
+Address type. When disabled, these procedures reveal the local public identity address
+assigned to the controller.</p>
+<p>Enabling this feature is highly recommended on products.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>le_background_scan</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true then enable LE background-scan feature, if false disable it. If not present, leaves
+the current value unchanged. When enabled, the system maintains an on-going passive scan
+and establishes connections to bonded peers that are in &quot;Connectable&quot; or &quot;Directed
+Connectable&quot; mode.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>bredr_connectable_mode</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true then enable BR/EDR connectable mode, if false disable it. If not present, leaves
+the current value unchanged. When enabled, bt-host devices are put into BR/EDR page scan
+mode and accept connections.</p>
 </td>
         </tr></table>
 

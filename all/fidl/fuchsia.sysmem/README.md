@@ -895,10 +895,9 @@ will close).</p>
 
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#13)*
+*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#10)*
 
 <p>Manages resources on a specific sysmem heap.</p>
-<p>Needs ForDeprecatedCBindings because used with &quot;FIDL Simple C Bindings&quot;.</p>
 
 ### AllocateVmo {#fuchsia.sysmem/Heap.AllocateVmo}
 
