@@ -1647,7 +1647,7 @@ when the state changes.</p>
 ## **STRUCTS**
 
 ### AddMod {#AddMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_command.fidl#41)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_command.fidl#37)*
 
 <p>Adds a mod described by <code>intent</code> to the story with name <code>mod_name</code>. If
 <code>mod_name</code> already exists in the story, the mod is updated.</p>
@@ -1782,36 +1782,6 @@ mod at <code>surface_parent_mod_name</code>.</p>
             </td>
             <td><p>The time the focused story on the device <code>device_id</code> was last
 changed. 0 if no focus has ever been set for device <code>device_id</code>.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### FocusMod {#FocusMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_command.fidl#89)*
-
-<p>Instructs the session shell to focus the mod under <code>mod_name</code>.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>mod_name</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>The name of the mod within the story.</p>
-<p>Clients should provide <code>mod_name_transitional</code> instead.
-If both are provided, <code>mod_name</code> is ignored.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>mod_name_transitional</code></td>
-            <td>
-                <code>string?</code>
-            </td>
-            <td><p>The name of the mod within the story. This should be used instead of
-<code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
-a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -1997,7 +1967,7 @@ DEPRECATED.</p>
 </table>
 
 ### RemoveMod {#RemoveMod}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_command.fidl#71)*
+*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_command.fidl#67)*
 
 <p>Removes the mod under <code>mod_name</code> from the story.</p>
 
@@ -2022,22 +1992,6 @@ If both are provided, <code>mod_name</code> is ignored.</p>
 <code>mod_name</code>. If provided, it is equivalent to passing <code>mod_name</code> with
 a single item. If both are provided, <code>mod_name</code> is ignored.</p>
 </td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### SetFocusState {#SetFocusState}
-*Defined in [fuchsia.modular/story_command.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_command.fidl#35)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>focused</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -3083,12 +3037,11 @@ to control a story.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>set_focus_state</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#SetFocusState'>SetFocusState</a></code>
+                <code></code>
             </td>
-            <td><p>Sets the focus state of the story to <code>set_focus_state.focused</code>.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td><code>add_mod</code></td>
             <td>
@@ -3110,12 +3063,11 @@ to control a story.</p>
             </td>
             <td></td>
         </tr><tr>
-            <td><code>focus_mod</code></td>
+            <td><code></code></td>
             <td>
-                <code><a class='link' href='#FocusMod'>FocusMod</a></code>
+                <code></code>
             </td>
-            <td><p>Brings focus to a mod.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td><code></code></td>
             <td>
