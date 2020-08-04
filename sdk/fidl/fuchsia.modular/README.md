@@ -583,36 +583,6 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 
-### GetFocusController {#fuchsia.modular/SessionShellContext.GetFocusController}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#FocusController'>FocusController</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### GetFocusProvider {#fuchsia.modular/SessionShellContext.GetFocusProvider}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#FocusProvider'>FocusProvider</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### GetPresentation {#fuchsia.modular/SessionShellContext.GetPresentation}
 
 
@@ -666,7 +636,7 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 ## SessionShellPresentationProvider {#SessionShellPresentationProvider}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session_shell.fidl#79)*
+*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session_shell.fidl#77)*
 
 <p>Session shell provides this service to the framework which may plumb it to
 different subscribers, such as story shell and intelligence provider.</p>
