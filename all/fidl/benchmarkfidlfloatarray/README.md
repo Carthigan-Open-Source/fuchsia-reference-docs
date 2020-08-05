@@ -1,0 +1,37 @@
+[TOC]
+
+# benchmarkfidlfloatarray
+
+
+
+
+## **STRUCTS**
+
+### FloatArray256 {#FloatArray256}
+*Defined in [benchmarkfidlfloatarray/benchmarkfidlfloatarray_float_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlfloatarray_float_array.gen.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>float32[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

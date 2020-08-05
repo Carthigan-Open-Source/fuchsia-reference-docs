@@ -1,0 +1,44 @@
+[TOC]
+
+# benchmarkfidloptionalstructtree
+
+
+
+
+## **STRUCTS**
+
+### OptionalStructTree {#OptionalStructTree}
+*Defined in [benchmarkfidloptionalstructtree/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidloptionalstructtree_optional_struct_tree.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#OptionalStructTree'>OptionalStructTree</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#OptionalStructTree'>OptionalStructTree</a>?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

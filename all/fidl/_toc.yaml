@@ -5,6 +5,54 @@ toc:
   section:
   - title: benchmarkfidl
     path: /reference/fidl/benchmarkfidl
+  - title: benchmarkfidlboolarray
+    path: /reference/fidl/benchmarkfidlboolarray
+  - title: benchmarkfidlbytearray
+    path: /reference/fidl/benchmarkfidlbytearray
+  - title: benchmarkfidlbytevector
+    path: /reference/fidl/benchmarkfidlbytevector
+  - title: benchmarkfidlbytevectorlimit
+    path: /reference/fidl/benchmarkfidlbytevectorlimit
+  - title: benchmarkfidlenumarray
+    path: /reference/fidl/benchmarkfidlenumarray
+  - title: benchmarkfidlfloatarray
+    path: /reference/fidl/benchmarkfidlfloatarray
+  - title: benchmarkfidlgpumagma
+    path: /reference/fidl/benchmarkfidlgpumagma
+  - title: benchmarkfidlhardwaredisplay
+    path: /reference/fidl/benchmarkfidlhardwaredisplay
+  - title: benchmarkfidlinline
+    path: /reference/fidl/benchmarkfidlinline
+  - title: benchmarkfidlint32array
+    path: /reference/fidl/benchmarkfidlint32array
+  - title: benchmarkfidlint32vector
+    path: /reference/fidl/benchmarkfidlint32vector
+  - title: benchmarkfidlmedia
+    path: /reference/fidl/benchmarkfidlmedia
+  - title: benchmarkfidloptionalstructtree
+    path: /reference/fidl/benchmarkfidloptionalstructtree
+  - title: benchmarkfidlpaddedstructtree
+    path: /reference/fidl/benchmarkfidlpaddedstructtree
+  - title: benchmarkfidlresult
+    path: /reference/fidl/benchmarkfidlresult
+  - title: benchmarkfidlsocket
+    path: /reference/fidl/benchmarkfidlsocket
+  - title: benchmarkfidlstring
+    path: /reference/fidl/benchmarkfidlstring
+  - title: benchmarkfidlstructarray
+    path: /reference/fidl/benchmarkfidlstructarray
+  - title: benchmarkfidlstructfield
+    path: /reference/fidl/benchmarkfidlstructfield
+  - title: benchmarkfidlstructtree
+    path: /reference/fidl/benchmarkfidlstructtree
+  - title: benchmarkfidlstructvector
+    path: /reference/fidl/benchmarkfidlstructvector
+  - title: benchmarkfidltable
+    path: /reference/fidl/benchmarkfidltable
+  - title: benchmarkfidltablereserved
+    path: /reference/fidl/benchmarkfidltablereserved
+  - title: benchmarkfidlunion
+    path: /reference/fidl/benchmarkfidlunion
   - title: bindingstest
     path: /reference/fidl/bindingstest
   - title: componentmanager.test

@@ -2,7 +2,6 @@
 
 # fuchsia.net.neighbor
 
-<h1>Overview of fuchsia.net.neighbor</h1>
 <p>The neighbor table helps decide where to send IP packets. It allows for the
 translation between IP addresses and MAC addresses.</p>
 <p>With current implementations, the neighbor table uses the ARP or NDP
@@ -15,7 +14,7 @@ interface configuration.</li>
 <li>See <a class='link' href='#Controller'>Controller</a> for adding static neighbor table
 entries, removing entries, and updating interface configuration.</li>
 </ul>
-<h2>Important Concepts</h2>
+<h1>Important Concepts</h1>
 <p><a class='link' href='#InterfaceID'>InterfaceID</a> is an identifier for a network interface. Identifiers are
 assigned and managed by the networking stack. They are the same interface
 identifiers used by <a class='link' href='#fuchsia.net.stack'>fuchsia.net.stack</a>.</p>
@@ -25,12 +24,12 @@ table, which is also managed by the networking stack.</p>
 behavior of Neighbor Unreachability Detection (NUD). This allows
 implementations to operate over links with widely varying performance
 characteristics.</p>
-<h2>Privacy Considerations</h2>
+<h1>Privacy Considerations</h1>
 <p>The Neighbor API deals with MAC addresses, which are device identifiers and
 should not be exposed to most applications. There are separate protocols for
 inspecting and modifying the neighbor table; this is done to protect
 sensitive data.</p>
-<h2>Security Considerations</h2>
+<h1>Security Considerations</h1>
 <p>The Neighbor API enables clients to view and manipulate the neighbor table,
 which should both be privileged actions and granted only to trusted
 applications. Additionally, not all clients will need both read and write
@@ -44,7 +43,7 @@ processed by the networking stack where the DoS would first manifest.</p>
 ## **PROTOCOLS**
 
 ## Controller {#Controller}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#86)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#84)*
 
 <p>Modify the neighbor table and related interface configuration.</p>
 
@@ -262,7 +261,7 @@ invocation of this method.</li>
         </tr></table>
 
 ## View {#View}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#70)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#68)*
 
 <p>Inspect the neighbor table and related interface configuration.</p>
 
@@ -318,7 +317,7 @@ and optionally watching for state changes.</p>
 ## **STRUCTS**
 
 ### Controller_AddEntry_Response {#Controller_AddEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#99)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#97)*
 
 
 
@@ -327,7 +326,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_ClearEntries_Response {#Controller_ClearEntries_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#120)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#118)*
 
 
 
@@ -336,7 +335,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_RemoveEntry_Response {#Controller_RemoveEntry_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#109)*
 
 
 
@@ -345,7 +344,7 @@ and optionally watching for state changes.</p>
 </table>
 
 ### Controller_UpdateUnreachabilityConfig_Response {#Controller_UpdateUnreachabilityConfig_Response}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#136)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#134)*
 
 
 
@@ -365,7 +364,7 @@ items to yield.</p>
 </table>
 
 ### InterfaceUnreachabilityConfig {#InterfaceUnreachabilityConfig}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#141)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#139)*
 
 <p>Configuration stored on a per-interface basis for the operation of Neighbor
 Unreachability Detection (NUD), as defined by RFC 4861 section 7.3.</p>
@@ -716,7 +715,7 @@ determines its link-layer address has changed.</p>
 ## **UNIONS**
 
 ### Controller_AddEntry_Result {#Controller_AddEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#99)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#97)*
 
 
 <table>
@@ -735,7 +734,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_ClearEntries_Result {#Controller_ClearEntries_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#120)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#118)*
 
 
 <table>
@@ -754,7 +753,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_RemoveEntry_Result {#Controller_RemoveEntry_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#111)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#109)*
 
 
 <table>
@@ -773,7 +772,7 @@ determines its link-layer address has changed.</p>
         </tr></table>
 
 ### Controller_UpdateUnreachabilityConfig_Result {#Controller_UpdateUnreachabilityConfig_Result}
-*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#136)*
+*Defined in [fuchsia.net.neighbor/neighbor.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#134)*
 
 
 <table>
@@ -1036,7 +1035,7 @@ by RFC 4861 section 10.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="InterfaceID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#66">InterfaceID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.neighbor/neighbor.fidl#64">InterfaceID</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>An opaque identifier for an interface, assigned by the networking stack.

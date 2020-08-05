@@ -1,0 +1,60 @@
+[TOC]
+
+# benchmarkfidlstructvector
+
+
+
+
+## **STRUCTS**
+
+### StructVector {#StructVector}
+*Defined in [benchmarkfidlstructvector/benchmarkfidlstructvector_struct_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructvector_struct_vector.test.fidl#13)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>elems</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#StructVectorElement'>StructVectorElement</a>&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructVectorElement {#StructVectorElement}
+*Defined in [benchmarkfidlstructvector/benchmarkfidlstructvector_struct_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructvector_struct_vector.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

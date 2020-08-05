@@ -1,0 +1,57 @@
+[TOC]
+
+# benchmarkfidlenumarray
+
+
+
+
+## **STRUCTS**
+
+### EnumArray256 {#EnumArray256}
+*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### EnumArrayElement {#EnumArrayElement}
+Type: <code>uint32</code>
+
+*Defined in [benchmarkfidlenumarray/benchmarkfidlenumarray_enum_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlenumarray_enum_array.gen.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>A</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>B</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,60 @@
+[TOC]
+
+# benchmarkfidlstructarray
+
+
+
+
+## **STRUCTS**
+
+### StructArray256 {#StructArray256}
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>elems</code></td>
+            <td>
+                <code>[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StructArrayElement {#StructArrayElement}
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

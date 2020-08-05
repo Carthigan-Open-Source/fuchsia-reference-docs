@@ -1,0 +1,205 @@
+[TOC]
+
+# benchmarkfidlpaddedstructtree
+
+
+
+
+## **STRUCTS**
+
+### PaddedStructTree1 {#PaddedStructTree1}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree2 {#PaddedStructTree2}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#16)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree1'>PaddedStructTree1</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree1'>PaddedStructTree1</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree3 {#PaddedStructTree3}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree2'>PaddedStructTree2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree2'>PaddedStructTree2</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree4 {#PaddedStructTree4}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#28)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree3'>PaddedStructTree3</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree3'>PaddedStructTree3</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree5 {#PaddedStructTree5}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree4'>PaddedStructTree4</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree4'>PaddedStructTree4</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree6 {#PaddedStructTree6}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree5'>PaddedStructTree5</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree5'>PaddedStructTree5</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree7 {#PaddedStructTree7}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#46)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree6'>PaddedStructTree6</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree6'>PaddedStructTree6</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### PaddedStructTree8 {#PaddedStructTree8}
+*Defined in [benchmarkfidlpaddedstructtree/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlpaddedstructtree_padded_struct_tree.gen.test.fidl#52)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>left</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree7'>PaddedStructTree7</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>right</code></td>
+            <td>
+                <code><a class='link' href='#PaddedStructTree7'>PaddedStructTree7</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

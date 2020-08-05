@@ -1,0 +1,37 @@
+[TOC]
+
+# benchmarkfidlint32vector
+
+
+
+
+## **STRUCTS**
+
+### Int32Vector {#Int32Vector}
+*Defined in [benchmarkfidlint32vector/benchmarkfidlint32vector_int32_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlint32vector_int32_vector.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

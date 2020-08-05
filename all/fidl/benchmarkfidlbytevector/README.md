@@ -1,0 +1,86 @@
+[TOC]
+
+# benchmarkfidlbytevector
+
+
+## **PROTOCOLS**
+
+## ByteVectorEchoCall {#ByteVectorEchoCall}
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl#15)*
+
+
+### Echo {#benchmarkfidlbytevector/ByteVectorEchoCall.Echo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#ByteVector'>ByteVector</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#ByteVector'>ByteVector</a></code>
+            </td>
+        </tr></table>
+
+## ByteVectorEventProtocol {#ByteVectorEventProtocol}
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl#11)*
+
+
+### Send {#benchmarkfidlbytevector/ByteVectorEventProtocol.Send}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#ByteVector'>ByteVector</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### ByteVector {#ByteVector}
+*Defined in [benchmarkfidlbytevector/benchmarkfidlbytevector_byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytevector_byte_vector.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

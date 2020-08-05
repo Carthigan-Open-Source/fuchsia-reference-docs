@@ -5,28 +5,6 @@
 
 ## **PROTOCOLS**
 
-## Connectivity {#Connectivity}
-*Defined in [fuchsia.net/connectivity.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/connectivity.fidl#8)*
-
-
-### OnNetworkReachable {#fuchsia.net/Connectivity.OnNetworkReachable}
-
-<p>This is triggered on a state change in network reachability. Clients
-should expect that network requests will succeed when <code>reachable</code> is
-true.</p>
-
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>reachable</code></td>
-            <td>
-                <code>bool</code>
-            </td>
-        </tr></table>
-
 ## NameLookup {#NameLookup}
 *Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#52)*
 

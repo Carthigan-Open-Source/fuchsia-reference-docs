@@ -12,6 +12,102 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="benchmarkfidlboolarray/index">benchmarkfidlboolarray</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlbytearray/index">benchmarkfidlbytearray</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlbytevector/index">benchmarkfidlbytevector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlbytevectorlimit/index">benchmarkfidlbytevectorlimit</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlenumarray/index">benchmarkfidlenumarray</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlfloatarray/index">benchmarkfidlfloatarray</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlgpumagma/index">benchmarkfidlgpumagma</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlhardwaredisplay/index">benchmarkfidlhardwaredisplay</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlinline/index">benchmarkfidlinline</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlint32array/index">benchmarkfidlint32array</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlint32vector/index">benchmarkfidlint32vector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlmedia/index">benchmarkfidlmedia</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidloptionalstructtree/index">benchmarkfidloptionalstructtree</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlpaddedstructtree/index">benchmarkfidlpaddedstructtree</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlresult/index">benchmarkfidlresult</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlsocket/index">benchmarkfidlsocket</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlstring/index">benchmarkfidlstring</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlstructarray/index">benchmarkfidlstructarray</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlstructfield/index">benchmarkfidlstructfield</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlstructtree/index">benchmarkfidlstructtree</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlstructvector/index">benchmarkfidlstructvector</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidltable/index">benchmarkfidltable</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidltablereserved/index">benchmarkfidltablereserved</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlunion/index">benchmarkfidlunion</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="bindingstest/index">bindingstest</a></td>
     <td></td>
 </tr>
@@ -1153,7 +1249,8 @@
 </tr>
 <tr>
     <td><a href="fuchsia.net.neighbor/index">fuchsia.net.neighbor</a></td>
-    <td> # Overview of fuchsia.net.neighbor</td>
+    <td> The neighbor table helps decide where to send IP packets. It allows for the
+ translation between IP addresses and MAC addresses.</td>
 </tr>
 <tr>
     <td><a href="fuchsia.net.oldhttp/index">fuchsia.net.oldhttp</a></td>

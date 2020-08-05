@@ -1,0 +1,37 @@
+[TOC]
+
+# benchmarkfidlint32array
+
+
+
+
+## **STRUCTS**
+
+### Int32Array256 {#Int32Array256}
+*Defined in [benchmarkfidlint32array/benchmarkfidlint32array_int32_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlint32array_int32_array.gen.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>int32[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,37 @@
+[TOC]
+
+# benchmarkfidlboolarray
+
+
+
+
+## **STRUCTS**
+
+### BoolArray256 {#BoolArray256}
+*Defined in [benchmarkfidlboolarray/benchmarkfidlboolarray_bool_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlboolarray_bool_array.gen.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>values</code></td>
+            <td>
+                <code>bool[256]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+
