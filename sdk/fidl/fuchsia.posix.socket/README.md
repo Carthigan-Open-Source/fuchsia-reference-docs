@@ -965,9 +965,39 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
         </tr></table>
 
 ## Provider {#Provider}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#107)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#151)*
 
 <p>Provider implements the POSIX sockets API.</p>
+
+### DatagramSocket {#fuchsia.posix.socket/Provider.DatagramSocket}
+
+<p>Requests a datagram socket with the specified parameters.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='#Domain'>Domain</a></code>
+            </td>
+        </tr><tr>
+            <td><code>proto</code></td>
+            <td>
+                <code><a class='link' href='#DatagramSocketProtocol'>DatagramSocketProtocol</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_DatagramSocket_Result'>Provider_DatagramSocket_Result</a></code>
+            </td>
+        </tr></table>
 
 ### GetInterfaceAddresses {#fuchsia.posix.socket/Provider.GetInterfaceAddresses}
 
@@ -1074,6 +1104,36 @@ specified name doesn't exist.</p>
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#Provider_Socket2_Result'>Provider_Socket2_Result</a></code>
+            </td>
+        </tr></table>
+
+### StreamSocket {#fuchsia.posix.socket/Provider.StreamSocket}
+
+<p>Requests a stream socket with the specified parameters.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>domain</code></td>
+            <td>
+                <code><a class='link' href='#Domain'>Domain</a></code>
+            </td>
+        </tr><tr>
+            <td><code>proto</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocketProtocol'>StreamSocketProtocol</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Provider_StreamSocket_Result'>Provider_StreamSocket_Result</a></code>
             </td>
         </tr></table>
 
@@ -1692,8 +1752,24 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### Provider_DatagramSocket_Response {#Provider_DatagramSocket_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#160)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#DatagramSocket'>DatagramSocket</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Provider_InterfaceIndexToName_Response {#Provider_InterfaceIndexToName_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#113)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#164)*
 
 
 
@@ -1709,7 +1785,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_InterfaceNameToIndex_Response {#Provider_InterfaceNameToIndex_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#116)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#167)*
 
 
 
@@ -1725,7 +1801,7 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 ### Provider_Socket2_Response {#Provider_Socket2_Response}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#109)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#155)*
 
 
 
@@ -1734,6 +1810,22 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
             <td><code>s</code></td>
             <td>
                 <code><a class='link' href='#BaseSocket'>BaseSocket</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Provider_StreamSocket_Response {#Provider_StreamSocket_Response}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#158)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>s</code></td>
+            <td>
+                <code><a class='link' href='#StreamSocket'>StreamSocket</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1766,6 +1858,78 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 </table>
 
 
+
+## **ENUMS**
+
+### DatagramSocketProtocol {#DatagramSocketProtocol}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#122)*
+
+<p>Protocols supported by <a class='link' href='#DatagramSocket'>DatagramSocket</a>.</p>
+<p><code>DatagramSocketProtocol</code> enumerates the protocols supported by the network stack over datagram
+sockets.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UDP</code></td>
+            <td><code>1</code></td>
+            <td><p>UDP (User Datagram Protocol).</p>
+<p>A UDP socket is equivalent to the POSIX API of <code>SOCK_DGRAM</code> with a protocol of 0 or
+<code>IPPROTO_UDP</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>ICMP_ECHO</code></td>
+            <td><code>2</code></td>
+            <td><p>ICMP (Internet Control Message Protocol) echo.</p>
+<p>An ICMP echo socket is equivalent to the POSIX API of <code>SOCK_DGRAM</code> with a protocol of
+<code>IPPROTO_ICMP</code> <code>IPPROTO_ICMPV6</code> (depending on provided domain).</p>
+<p>Datagrams sent over an ICMP echo socket <em>must</em> have a valid ICMP or ICMPv6 echo header.</p>
+</td>
+        </tr></table>
+
+### Domain {#Domain}
+Type: <code>int16</code>
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#108)*
+
+<p>A socket's domain.</p>
+<p>Determines the addressing domain for a socket.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>IPV4</code></td>
+            <td><code>0</code></td>
+            <td><p>An IPv4 socket. Equivalent to <code>AF_INET</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>IPV6</code></td>
+            <td><code>1</code></td>
+            <td><p>An IPv6 socket. Equivalent to <code>AF_INET6</code>.</p>
+</td>
+        </tr></table>
+
+### StreamSocketProtocol {#StreamSocketProtocol}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#141)*
+
+<p>Protocols supported by <a class='link' href='#StreamSocket'>StreamSocket</a>.</p>
+<p><code>StreamSocketProtocol</code> enumerates the protocols supported by the network stack over stream
+sockets.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>TCP</code></td>
+            <td><code>0</code></td>
+            <td><p>TCP (Transmission Control Protocol).</p>
+<p>A TCP socket is equivalent to the POSIX API of <code>SOCK_STREAM</code> with a protocol of 0 or
+<code>IPPROTO_TCP</code>.</p>
+</td>
+        </tr></table>
 
 
 
@@ -2010,8 +2174,27 @@ operation.</p>
             <td></td>
         </tr></table>
 
+### Provider_DatagramSocket_Result {#Provider_DatagramSocket_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#160)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_DatagramSocket_Response'>Provider_DatagramSocket_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Provider_InterfaceIndexToName_Result {#Provider_InterfaceIndexToName_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#113)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#164)*
 
 
 <table>
@@ -2030,7 +2213,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_InterfaceNameToIndex_Result {#Provider_InterfaceNameToIndex_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#116)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#167)*
 
 
 <table>
@@ -2049,7 +2232,7 @@ operation.</p>
         </tr></table>
 
 ### Provider_Socket2_Result {#Provider_Socket2_Result}
-*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#109)*
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#155)*
 
 
 <table>
@@ -2057,6 +2240,25 @@ operation.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Provider_Socket2_Response'>Provider_Socket2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix/'>fuchsia.posix</a>/<a class='link' href='../fuchsia.posix/#Errno'>Errno</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Provider_StreamSocket_Result {#Provider_StreamSocket_Result}
+*Defined in [fuchsia.posix.socket/socket.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.posix.socket/socket.fidl#158)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Provider_StreamSocket_Response'>Provider_StreamSocket_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
