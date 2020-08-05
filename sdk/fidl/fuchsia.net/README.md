@@ -69,34 +69,6 @@
 
 ## **STRUCTS**
 
-### Endpoint {#Endpoint}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#31)*
-
-<p>Endpoint describes an IP address and port. The network protocol associated
-with the Endpoint will be known from context or communicated through
-additional structures.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>addr</code></td>
-            <td>
-                <code><a class='link' href='#IpAddress'>IpAddress</a></code>
-            </td>
-            <td><p>The IP address of the endpoint.</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>port</code></td>
-            <td>
-                <code>uint16</code>
-            </td>
-            <td><p>The port number of the endpoint.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### IpAddressInfo {#IpAddressInfo}
 *Defined in [fuchsia.net/namelookup.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/namelookup.fidl#7)*
 
@@ -234,7 +206,7 @@ interface identifier.</p>
 </table>
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#54)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#43)*
 
 <p>A MAC address used to identify a network interface on the data link layer within the network.</p>
 
@@ -283,7 +255,7 @@ interface identifier.</p>
 </table>
 
 ### Subnet {#Subnet}
-*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#42)*
+*Defined in [fuchsia.net/net.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#31)*
 
 <p>An IP address with its subnet prefix length.</p>
 
