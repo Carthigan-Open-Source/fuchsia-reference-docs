@@ -33,6 +33,8 @@ toc:
   path: /reference/tools/fx/cmd/blobstats.md
 - title: "bugreport"
   path: /reference/tools/fx/cmd/bugreport.md
+- title: "codesize"
+  path: /reference/tools/fx/cmd/codesize.md
 - title: "component-graph"
   path: /reference/tools/fx/cmd/component-graph.md
 - title: "core-tests"

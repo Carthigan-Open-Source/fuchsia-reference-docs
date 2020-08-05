@@ -77,7 +77,7 @@ Command | Category | Description
 [set](cmd/set.md) | [Build](build) | set up a build directory
 [set-build-dir](cmd/set-build-dir.md) | [Build](build) | set the default build directory used by other fx commands
 [set-device](cmd/set-device.md) | [Device discovery](device_discovery) | set the default device to interact with
-[setup-macos](cmd/setup-macos.md) | [Other](other) | register Zircon tools at MacOS Application Firewall
+[setup-macos](cmd/setup-macos.md) | [Other](other) | register host tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | [Other](other) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [sftp](cmd/sftp.md) | [Device management](device_management) | invoke sftp with the build ssh config
 [shell](cmd/shell.md) | [Device management](device_management) | start a remote interactive shell in the target device
@@ -110,6 +110,7 @@ Command | Category | Description
 [check-deps](cmd/check-deps.md) | [Build](build) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
+[codesize](cmd/codesize.md) | [Run, inspect and debug](run_inspect_and_debug) | Code size attribution on binaries from the system image
 [compdb](cmd/compdb.md) | [Build](build) | generate a compilation database for the current build configuration
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other) | produce a dump of v1 components in CSV form.

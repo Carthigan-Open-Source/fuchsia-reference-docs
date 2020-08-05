@@ -3,7 +3,8 @@
 manage Goma distributed compilation client
 
 ```none
-Usage: fx goma [--browser] [--update]
+Usage: fx goma [--browser] [--update] [--disable-http2] [--disable-local-cache]
+               [--local-cache-dir ABS_PATH]
 
 This makes sure that both initial setup tasks are complete and that
 periodic maintenance actions are done.  It's probably only really
@@ -32,6 +33,22 @@ it attempts to launch a browser window to perform authentication.  This
 may or may not work, depending on your desktop and command-line setup.
 Without that switch, it will print out a URL you need to visit in your
 browser to (authenticate and) copy a token to paste into a prompt.
+
+The `--disable-http2` switch disables the experimental HTTP2 proxy.
+By default, the HTTP2 proxy is enabled to improve Goma network
+performance.
+
+The `--disable-local-cache` switch disables the experimental local
+output cache. By default, this is enabled to reduce Goma network
+traffic.
+
+The `--local-cache-dir ABS_PATH` switch sets the cache directory for Goma.
+By default it uses the `//.jiri_root/goma_cache` directory. If you have
+multiple Fuchsia checkouts, it is recommended to set its value to
+`${HOME}/.goma_cache` to allow cache sharing. The value needs to be an
+absolute path.
+
+The `--kill` switch shuts down all goma related processes.
 
 **NOTE:** _The following features are temporary for the transition._
 

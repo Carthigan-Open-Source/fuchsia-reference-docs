@@ -54,9 +54,7 @@ optional arguments:
   --goma|--no-goma      Whether to use the goma service during the build. Goma
                         attempts to make builds faster using remote build
                         servers. Defaults to detecting whether goma has been
-                        set up via `fx goma bootstrap`.
-  --goma-dir            The directory where goma is installed.
-                        By default, a Goma client from //prebuilt is used.
+                        set up via `fx goma`.
   --help-args           Display GN arguments documentation.  If --help-args
                         is followed by a GN build argument identifier, just
                         that argument's documentation is displayed.

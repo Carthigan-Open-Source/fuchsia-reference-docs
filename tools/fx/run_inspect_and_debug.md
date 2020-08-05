@@ -19,6 +19,7 @@ Command | Description
 [binutils](cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
 [bugreport](cmd/bugreport.md) | Obtain and parse a bugreport from a connected target.
+[codesize](cmd/codesize.md) | Code size attribution on binaries from the system image
 [component-graph](cmd/component-graph.md) | start component graph server to map component topology
 [core-tests](cmd/core-tests.md) | run zircon core-tests
 [cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a bugreport

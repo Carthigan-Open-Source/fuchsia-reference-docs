@@ -1,9 +1,13 @@
 # fx setup-macos
 
-register Zircon tools at MacOS Application Firewall
+register host tools at MacOS Application Firewall
 
 ```none
-No help found. Try `fx setup-macos -h`
+Register host tools at MacOS Application Firewall
+
+NOTE: This script uses sudo and will thus ask for your password!
+
+  -n|--dry-run         Just print all steps, don't do any configuration
 ```
 
 [setup-macos source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/setup-macos)

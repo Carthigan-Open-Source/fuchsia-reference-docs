@@ -10,7 +10,7 @@ Command | Description
 [pave-remote](cmd/pave-remote.md) | Remotely build, fetch and pave
 [self-test](cmd/self-test.md) | run tests of fx and subcommands
 [serve-remote](cmd/serve-remote.md) | serve from a remote workstation
-[setup-macos](cmd/setup-macos.md) | register Zircon tools at MacOS Application Firewall
+[setup-macos](cmd/setup-macos.md) | register host tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [status](cmd/status.md) | print relevant information about the developer setup
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
