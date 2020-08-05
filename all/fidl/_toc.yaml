@@ -405,6 +405,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.block.volume
   - title: fuchsia.hardware.bluetooth
     path: /reference/fidl/fuchsia.hardware.bluetooth
+  - title: fuchsia.hardware.btitest
+    path: /reference/fidl/fuchsia.hardware.btitest
   - title: fuchsia.hardware.camera
     path: /reference/fidl/fuchsia.hardware.camera
   - title: fuchsia.hardware.cpu.ctrl

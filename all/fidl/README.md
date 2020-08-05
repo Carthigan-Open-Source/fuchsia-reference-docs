@@ -817,6 +817,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.btitest/index">fuchsia.hardware.btitest</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.camera/index">fuchsia.hardware.camera</a></td>
     <td></td>
 </tr>
