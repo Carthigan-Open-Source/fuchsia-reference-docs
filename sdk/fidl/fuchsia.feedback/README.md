@@ -200,6 +200,32 @@ There are also a lot of clients that are not interested in the screenshot.</p>
             </td>
         </tr></table>
 
+### GetSnapshot {#fuchsia.feedback/DataProvider.GetSnapshot}
+
+<p>Returns a snapshot of the device's state.</p>
+<p><code>snpashot</code> may be empty if there was an issue generating the snpashot.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#GetSnapshotParameters'>GetSnapshotParameters</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>snapshot</code></td>
+            <td>
+                <code><a class='link' href='#Snapshot'>Snapshot</a></code>
+            </td>
+        </tr></table>
+
 ## DeviceIdProvider {#DeviceIdProvider}
 *Defined in [fuchsia.feedback/device_id_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/device_id_provider.fidl#13)*
 
@@ -334,7 +360,7 @@ Attachments are larger objects, e.g., log files. They may be binary or text data
 </table>
 
 ### Screenshot {#Screenshot}
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#76)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#117)*
 
 <p>An encoded image of the screen.</p>
 
@@ -382,7 +408,7 @@ Type: <code>uint32</code>
 ### ImageEncoding {#ImageEncoding}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#71)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#112)*
 
 <p>The encoding used for the image.</p>
 <p>Today, only PNG is supported, but in the future the screenshot could be
@@ -471,7 +497,7 @@ unable to  recover from an error.</p>
 ### Bugreport {#Bugreport}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#52)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#59)*
 
 <p>Represents a bugreport.</p>
 <p>Clients typically upload the data straight to servers. So the data comes in the form of
@@ -692,7 +718,7 @@ asked the same request.</p>
 ### GetBugreportParameters {#GetBugreportParameters}
 
 
-*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#34)*
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#41)*
 
 <p>Parameters for the DataProvider::GetBugreport() method.</p>
 
@@ -713,6 +739,33 @@ collection. It enables clients to get a partial yet valid bugreport under a cert
 <p>Note that this does not control how much total time the bugreport generation may take,
 which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
 the total time by using a timeout on the call to GetBugreport() on their side.</p>
+</td>
+        </tr></table>
+
+### GetSnapshotParameters {#GetSnapshotParameters}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#75)*
+
+<p>Parameters for the DataProvider::GetSnapshot() method.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>collection_timeout_per_data</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#duration'>duration</a></code>
+            </td>
+            <td><p>A snapshot aggregates various data from the platform (device uptime, logs, Inspect data,
+etc.) that are collected in parallel. Internally, each data collection is done within a
+timeout.</p>
+<p><code>collection_timeout_per_data</code> allows clients to control how much time is given to each data
+collection. It enables clients to get a partial yet valid snapshot under a certain time.</p>
+<p>Note that this does not control how much total time the snapshot generation may take,
+which is by construction higher than <code>collection_timeout_per_data</code>, as clients can control
+the total time by using a timeout on the call to GetSnapshot() on their side.</p>
 </td>
         </tr></table>
 
@@ -812,6 +865,41 @@ always have a value this field is provided.</p>
                 <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
             </td>
             <td><p>The text representation of the exception stack trace.</p>
+</td>
+        </tr></table>
+
+### Snapshot {#Snapshot}
+
+
+*Defined in [fuchsia.feedback/data_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#93)*
+
+<p>Represents a snapshot.</p>
+<p>Clients typically upload the data straight to servers. So the data comes in the form of
+arbitrary key-value pairs that clients can directly forward to the servers.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>archive</code></td>
+            <td>
+                <code><a class='link' href='#Attachment'>Attachment</a></code>
+            </td>
+            <td><p>A &lt;filename, ZIP archive&gt; pair.</p>
+<p>The ZIP archive contains several files corresponding to the various data it collected from
+the platform. There is typically one file for all the annotations (device uptime, build
+version, etc.) and one file per attachment (logs, Inspect data, etc.).</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>annotations</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Annotation'>Annotation</a>&gt;[64]</code>
+            </td>
+            <td><p>A vector of key-value string pairs. Keys are guaranteed to be unique.</p>
+<p>While the annotations are included in the ZIP archive itself, some clients also want them
+separately to index or augment them so we provide them separately as well.</p>
 </td>
         </tr></table>
 
@@ -952,7 +1040,7 @@ attachments for a given type of crashes, e.g., a <code>RuntimeCrashReport</code>
             <td></td>
         </tr>
     <tr id="MAX_NUM_ANNOTATIONS_PROVIDED">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#31">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.feedback/data_provider.fidl#38">MAX_NUM_ANNOTATIONS_PROVIDED</a></td>
             <td>
                     <code>64</code>
                 </td>
