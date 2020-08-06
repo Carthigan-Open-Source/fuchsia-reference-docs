@@ -2,7 +2,7 @@
 # CHANNEL_PEER_CLOSED constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const CHANNEL_PEER_CLOSED
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const CHANNEL_PEER_CLOSED
   
 
 

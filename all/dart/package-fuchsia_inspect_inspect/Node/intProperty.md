@@ -4,7 +4,7 @@
 
 
 [IntProperty](../../package-fuchsia_inspect_inspect/IntProperty-class.md) intProperty
-([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) name)
+([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name)
 
 
 <p>Returns an <a href="../../package-fuchsia_inspect_inspect/IntProperty-class.md">IntProperty</a> with <code>name</code> on this node.</p>
@@ -24,7 +24,7 @@ IntProperty intProperty(String name) {
   if (_properties.containsKey(name)) {
     if (_properties[name] is! IntProperty) {
       throw InspectStateError(
-          &quot;Can&#39;t create IntProperty named $name; a different type exists.&quot;);
+          "Can't create IntProperty named $name; a different type exists.");
     }
     return _properties[name];
   }

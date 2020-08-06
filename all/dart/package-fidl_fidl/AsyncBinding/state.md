@@ -12,7 +12,7 @@ _inherited_
 ## Implementation
 
 ```dart
-InterfaceState get state =&gt; _currentState;
+InterfaceState get state => _currentState;
 ```
 
 state=
@@ -27,12 +27,12 @@ _@protected, inherited_
 @protected
 set state(InterfaceState newState) {
   if (_currentState == newState) {
-    &#47;&#47; No change.
+    // No change.
     return;
   }
-  if (newState.index &lt; _currentState.index) {
+  if (newState.index < _currentState.index) {
     throw FidlStateException(
-        &quot;Can&#39;t change InterfaceState from $_currentState to $newState.&quot;);
+        "Can't change InterfaceState from $_currentState to $newState.");
   }
   _currentState = newState;
   _streamController.add(newState);

@@ -5,7 +5,7 @@
 - @override
 
 [UnknownRawData](../../package-fidl_fidl/UnknownRawData-class.md) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -15,11 +15,11 @@ _override_
 @override
 UnknownRawData decode(Decoder decoder, int offset) {
   final Uint8List data = Uint8List(numBytes);
-  for (var i = 0; i &lt; numBytes; i++) {
+  for (var i = 0; i < numBytes; i++) {
     data[i] = decoder.decodeUint8(offset + i);
   }
-  final handles = List&lt;Handle&gt;(numHandles);
-  for (var i = 0; i &lt; numHandles; i++) {
+  final handles = List<Handle>(numHandles);
+  for (var i = 0; i < numHandles; i++) {
     handles[i] = decoder.claimHandle();
   }
   return UnknownRawData(data, handles);

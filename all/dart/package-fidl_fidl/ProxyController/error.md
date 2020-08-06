@@ -3,7 +3,7 @@
 
 
 
-[Future](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-async/Future-class.html)&lt;[ProxyError](../../package-fidl_fidl/ProxyError-class.md)> error
+[Future](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/Future-class.html)&lt;[ProxyError](../../package-fidl_fidl/ProxyError-class.md)> error
   
 
 
@@ -12,7 +12,7 @@
 ## Implementation
 
 ```dart
-Future&lt;ProxyError&gt; get error =&gt; _errorCompleter.future;
+Future<ProxyError> get error => _errorCompleter.future;
 ```
 
 

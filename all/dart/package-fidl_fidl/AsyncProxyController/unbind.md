@@ -15,19 +15,19 @@ channel.</p>
 ## Implementation
 
 ```dart
-InterfaceHandle&lt;T&gt; unbind() {
+InterfaceHandle<T> unbind() {
   if (!isBound) {
     throw FidlStateException(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; isn&#39;t bound&quot;);
+        "AsyncProxyController<${$interfaceName}> isn't bound");
   }
   if (!_reader.isBound) {
     throw FidlError(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; reader isn&#39;t bound&quot;);
+        "AsyncProxyController<${$interfaceName}> reader isn't bound");
   }
 
   state = InterfaceState.closed;
 
-  return InterfaceHandle&lt;T&gt;(_reader.unbind());
+  return InterfaceHandle<T>(_reader.unbind());
 }
 ```
 

@@ -38,8 +38,8 @@ class FooServiceImpl extends fidl.FooService { ... }
 ## Implementation
 
 ```dart
-void exposeServiceProvider&lt;T extends Service&gt;(
-    ServiceProvider&lt;T&gt; serviceProvider, ServiceData&lt;T&gt; serviceData);
+void exposeServiceProvider<T extends Service>(
+    ServiceProvider<T> serviceProvider, ServiceData<T> serviceData);
 ```
 
 

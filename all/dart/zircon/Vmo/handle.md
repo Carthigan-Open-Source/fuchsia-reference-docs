@@ -11,7 +11,7 @@ _inherited_
 ## Implementation
 
 ```dart
-Handle get handle =&gt; _handle;
+Handle get handle => _handle;
 ```
 
 

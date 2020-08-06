@@ -16,9 +16,9 @@ _override_
 @override
 void close() {
   _isClosed = true;
-  &#47;&#47; schedule a task because if user closes this as soon as
-  &#47;&#47; they open a connection, dart fidl binding throws exception due to
-  &#47;&#47; event on this fidl.
+  // schedule a task because if user closes this as soon as
+  // they open a connection, dart fidl binding throws exception due to
+  // event on this fidl.
   scheduleMicrotask(() {
     for (var c in _connections) {
       c.closeBinding();

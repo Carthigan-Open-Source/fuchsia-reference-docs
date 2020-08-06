@@ -17,19 +17,19 @@ this method is called an <a href="../../package-fuchsia_services_services/Incomi
 ## Implementation
 
 ```dart
-void connectToServiceWithChannel&lt;T&gt;(
-    AsyncProxy&lt;T&gt; serviceProxy, Channel channel) {
+void connectToServiceWithChannel<T>(
+    AsyncProxy<T> serviceProxy, Channel channel) {
   if (serviceProxy == null) {
-    throw ArgumentError.notNull(&#39;serviceProxy&#39;);
+    throw ArgumentError.notNull('serviceProxy');
   }
   if (channel == null) {
-    throw ArgumentError.notNull(&#39;channel&#39;);
+    throw ArgumentError.notNull('channel');
   }
   final String serviceName = serviceProxy.ctrl.$serviceName;
   if (serviceName == null) {
     throw Exception(
-        &quot;${serviceProxy.ctrl.$interfaceName}&#39;s controller.\$serviceName must &quot;
-        &#39;not be null. Check the FIDL file for a missing [Discoverable]&#39;);
+        "${serviceProxy.ctrl.$interfaceName}'s controller.\$serviceName must "
+        'not be null. Check the FIDL file for a missing [Discoverable]');
   }
   connectToServiceByNameWithChannel(serviceName, channel);
 }

@@ -4,8 +4,8 @@
 
 - @override
 
-[List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/List-class.html)&lt;[double](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/double-class.html)> decodeArray
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+[List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[double](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/double-class.html)> decodeArray
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -13,7 +13,7 @@ _override_
 
 ```dart
 @override
-List&lt;double&gt; decodeArray(Decoder decoder, int count, int offset) {
+List<double> decodeArray(Decoder decoder, int count, int offset) {
   return decoder.data.buffer.asFloat32List(offset, count);
 }
 ```

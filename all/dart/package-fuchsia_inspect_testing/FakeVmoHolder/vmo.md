@@ -13,7 +13,7 @@
 
 ```dart
 @override
-Vmo get vmo =&gt; Vmo(null);
+Vmo get vmo => Vmo(null);
 ```
 
 

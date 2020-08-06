@@ -12,7 +12,7 @@ void notEquals
 ## Implementation
 
 ```dart
-void notEquals(dynamic val) =&gt; _internalEquals(val, true);
+void notEquals(dynamic val) => _internalEquals(val, true);
 ```
 
 

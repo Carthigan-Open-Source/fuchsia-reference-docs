@@ -4,7 +4,7 @@
 
 
 void encodeUint8
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) value, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) value, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 
 
 

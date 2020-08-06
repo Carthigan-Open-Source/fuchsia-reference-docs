@@ -3,15 +3,15 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) decodeUint8
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) decodeUint8
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 
 
 
 ## Implementation
 
 ```dart
-int decodeUint8(int offset) =&gt; data.getUint8(offset);
+int decodeUint8(int offset) => data.getUint8(offset);
 ```
 
 

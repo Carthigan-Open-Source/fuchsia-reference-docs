@@ -3,8 +3,8 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) write
-([ByteData](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-typed_data/ByteData-class.html) data, [[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) vmoOffset = 0])
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) write
+([ByteData](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-typed_data/ByteData-class.html) data, [[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) vmoOffset = 0])
 
 
 

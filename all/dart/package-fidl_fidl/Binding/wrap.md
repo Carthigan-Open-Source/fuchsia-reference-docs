@@ -16,7 +16,7 @@ decoded and dispatched to <code>impl</code>.</p>
 ## Implementation
 
 ```dart
-InterfaceHandle&lt;T&gt; wrap(T impl) {
+InterfaceHandle<T> wrap(T impl) {
   assert(!isBound);
   ChannelPair pair = ChannelPair();
   if (pair.status != ZX.OK) {
@@ -29,7 +29,7 @@ InterfaceHandle&lt;T&gt; wrap(T impl) {
     onBind();
   }
 
-  return InterfaceHandle&lt;T&gt;(pair.second);
+  return InterfaceHandle<T>(pair.second);
 }
 ```
 

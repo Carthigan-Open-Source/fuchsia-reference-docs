@@ -23,23 +23,23 @@ should instead rely on dynamic behavior.</p>
 ## Implementation
 
 ```dart
-void bind(T impl, InterfaceRequest&lt;dynamic&gt; interfaceRequest) {
+void bind(T impl, InterfaceRequest<dynamic> interfaceRequest) {
   if (!isUnbound) {
-    throw FidlStateException(&quot;AsyncBinding&lt;${$interfaceName}&gt; isn&#39;t unbound&quot;);
+    throw FidlStateException("AsyncBinding<${$interfaceName}> isn't unbound");
   }
   if (impl == null) {
     throw FidlError(
-        &quot;AsyncBinding&lt;${$interfaceName}&gt; can&#39;t bind to a null impl&quot;);
+        "AsyncBinding<${$interfaceName}> can't bind to a null impl");
   }
   if (interfaceRequest == null) {
     throw FidlError(
-        &quot;AsyncBinding&lt;${$interfaceName}&gt; can&#39;t bind to a null InterfaceRequest&quot;);
+        "AsyncBinding<${$interfaceName}> can't bind to a null InterfaceRequest");
   }
 
   Channel channel = interfaceRequest.passChannel();
   if (channel == null) {
     throw FidlError(
-        &quot;AsyncBinding&lt;${$interfaceName}&gt; can&#39;t bind to a null InterfaceRequest channel&quot;);
+        "AsyncBinding<${$interfaceName}> can't bind to a null InterfaceRequest channel");
   }
 
   _impl = impl;

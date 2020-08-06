@@ -3,7 +3,7 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) inlineSize
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) inlineSize
   
 _override_
 
@@ -12,7 +12,7 @@ _override_
 
 ```dart
 @override
-int get inlineSize =&gt; type.inlineSize;
+int get inlineSize => type.inlineSize;
 ```
 
 

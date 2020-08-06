@@ -3,7 +3,7 @@
 
 
 
-[bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) isBound
+[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) isBound
   
 _inherited_
 
@@ -12,7 +12,7 @@ _inherited_
 ## Implementation
 
 ```dart
-bool get isBound =&gt; _currentState == InterfaceState.bound;
+bool get isBound => _currentState == InterfaceState.bound;
 ```
 
 

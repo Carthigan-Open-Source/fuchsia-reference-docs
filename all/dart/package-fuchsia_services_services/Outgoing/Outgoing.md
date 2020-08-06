@@ -15,13 +15,13 @@ after it is closed. Calling close twice doesn't cause exception.</p>
 
 ```dart
 Outgoing() {
-  &#47;&#47; TODO(CF-540): remove &#39;public&#39; after transition is complete
+  // TODO(CF-540): remove 'public' after transition is complete
   _root
-    ..addNode(&#39;public&#39;, _public)
-    ..addNode(&#39;svc&#39;, _public)
-    ..addNode(&#39;debug&#39;, _debug)
-    ..addNode(&#39;diagnostics&#39;, _diagnostics)
-    ..addNode(&#39;ctrl&#39;, _ctrl);
+    ..addNode('public', _public)
+    ..addNode('svc', _public)
+    ..addNode('debug', _debug)
+    ..addNode('diagnostics', _diagnostics)
+    ..addNode('ctrl', _ctrl);
 }
 ```
 

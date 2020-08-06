@@ -13,7 +13,7 @@
 ## Implementation
 
 ```dart
-Node get root =&gt; _singleton.root;
+Node get root => _singleton.root;
 ```
 
 

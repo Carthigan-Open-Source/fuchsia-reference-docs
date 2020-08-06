@@ -2,7 +2,7 @@
 # READ_MAY_DISCARD constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const READ_MAY_DISCARD
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const READ_MAY_DISCARD
   
 
 

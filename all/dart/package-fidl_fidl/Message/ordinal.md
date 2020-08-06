@@ -3,7 +3,7 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) ordinal
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) ordinal
   
 
 
@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-int get ordinal =&gt; data.getUint64(kMessageOrdinalOffset, Endian.little);
+int get ordinal => data.getUint64(kMessageOrdinalOffset, Endian.little);
 ```
 
 

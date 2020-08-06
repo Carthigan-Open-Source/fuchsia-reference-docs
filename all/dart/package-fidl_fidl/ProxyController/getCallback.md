@@ -3,8 +3,8 @@
 
 
 
-[Function](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Function-class.html) getCallback
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) txid)
+[Function](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Function-class.html) getCallback
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) txid)
 
 
 <p>Returns the callback associated with the given response message.</p>
@@ -17,7 +17,7 @@ handling response messages.</p>
 Function getCallback(int txid) {
   final Function result = _callbackMap.remove(txid);
   if (result == null) {
-    proxyError(&#39;Message had unknown request id: $txid&#39;);
+    proxyError('Message had unknown request id: $txid');
     return null;
   }
   return result;

@@ -14,7 +14,7 @@ this connection.</p>
 
 ```dart
 void requestFocus() {
-  &#47;&#47; TODO(SCN-1186): Use new mechanism to implement RequestFocus.
+  // TODO(SCN-1186): Use new mechanism to implement RequestFocus.
 }
 ```
 

@@ -4,7 +4,7 @@
 
 - @override
 
-[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) toString
+[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) toString
 ()
 _override_
 
@@ -16,9 +16,9 @@ _override_
 @override
 String toString() {
   if (message == null)
-    return &#39;ZxStatusException: status = $status&#39;;
+    return 'ZxStatusException: status = $status';
   else
-    return &#39;ZxStatusException: status = $status, &quot;$message&quot;&#39;;
+    return 'ZxStatusException: status = $status, "$message"';
 }
 ```
 

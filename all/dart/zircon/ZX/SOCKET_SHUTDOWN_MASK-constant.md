@@ -2,7 +2,7 @@
 # SOCKET_SHUTDOWN_MASK constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const SOCKET_SHUTDOWN_MASK
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const SOCKET_SHUTDOWN_MASK
   
 
 

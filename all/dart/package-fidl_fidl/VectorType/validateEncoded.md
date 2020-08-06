@@ -4,7 +4,7 @@
 
 
 void validateEncoded
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) data)
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) data)
 
 
 
@@ -18,7 +18,7 @@ void validateEncoded(int count, int data) {
   } else if (data == kAllocPresent) {
     _throwIfExceedsLimit(count, maybeElementCount);
   } else {
-    throw FidlError(&#39;Invalid vector encoding: $data.&#39;);
+    throw FidlError('Invalid vector encoding: $data.');
   }
 }
 ```

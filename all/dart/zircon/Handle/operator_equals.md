@@ -4,12 +4,12 @@
 
 - @override
 
-[bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) operator ==
-([Object](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object-class.html) other)
+[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) operator ==
+([Object](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html) other)
 _override_
 
 <p>The equality operator.</p>
-<p>The default behavior for all <a href="https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object-class.html">Object</a>s is to return true if and
+<p>The default behavior for all <a href="https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html">Object</a>s is to return true if and
 only if <code>this</code> and <code>other</code> are the same object.</p>
 <p>Override this method to specify a different equality relation on
 a class. The overriding method must still be an equivalence relation.
@@ -41,8 +41,8 @@ the <a href="../../zircon/Handle/hashCode.md">hashCode</a> method as well to mai
 
 ```dart
 @override
-bool operator ==(Object other) =&gt;
-    (other is Handle) &amp;&amp; (handle == other.handle);
+bool operator ==(Object other) =>
+    (other is Handle) && (handle == other.handle);
 ```
 
 

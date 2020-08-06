@@ -13,7 +13,7 @@
 ```dart
 static GetSizeResult vmoGetSize(Handle vmo) {
   throw UnimplementedError(
-      &#39;System.vmoGetSize() is not implemented on this platform.&#39;);
+      'System.vmoGetSize() is not implemented on this platform.');
 }
 ```
 

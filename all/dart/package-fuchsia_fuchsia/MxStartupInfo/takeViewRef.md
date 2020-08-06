@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static Handle takeViewRef() =&gt; Handle.invalid();
+static Handle takeViewRef() => Handle.invalid();
 ```
 
 

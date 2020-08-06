@@ -3,7 +3,7 @@
 
 
 
-[bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) isLoggable
+[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) isLoggable
 ([Level](../../package-logging_logging/Level-class.md) value)
 
 
@@ -12,7 +12,7 @@
 ## Implementation
 
 ```dart
-bool isLoggable(Level value) =&gt; (value &gt;= level);
+bool isLoggable(Level value) => (value >= level);
 ```
 
 

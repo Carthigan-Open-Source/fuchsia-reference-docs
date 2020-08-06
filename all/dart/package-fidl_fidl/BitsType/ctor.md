@@ -10,7 +10,7 @@ _final_
 ## Implementation
 
 ```dart
-final BitsFactory&lt;T&gt; ctor
+final BitsFactory<T> ctor
 
 
 ```

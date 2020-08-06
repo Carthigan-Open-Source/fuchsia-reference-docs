@@ -2,7 +2,7 @@
 # RIGHT_MAP constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const RIGHT_MAP
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const RIGHT_MAP
   
 
 
@@ -10,7 +10,7 @@
 ## Implementation
 
 ```dart
-static const int RIGHT_MAP = 1 &lt;&lt; 5
+static const int RIGHT_MAP = 1 << 5
 
 
 ```

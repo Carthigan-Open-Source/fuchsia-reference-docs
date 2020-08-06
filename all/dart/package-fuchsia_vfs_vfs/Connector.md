@@ -12,6 +12,6 @@ used to serve connection over <code>request</code>.</p>
 ## Implementation
 
 ```dart
-typedef Connector&lt;T&gt; = void Function(fidl.InterfaceRequest&lt;T&gt; request);
+typedef Connector<T> = void Function(fidl.InterfaceRequest<T> request);
 ```
 

@@ -14,20 +14,20 @@ this method is called an <a href="../../package-fuchsia_services_services/Incomi
 ## Implementation
 
 ```dart
-void connectToService&lt;T&gt;(AsyncProxy&lt;T&gt; serviceProxy) {
+void connectToService<T>(AsyncProxy<T> serviceProxy) {
   if (serviceProxy == null) {
-    throw ArgumentError.notNull(&#39;serviceProxy&#39;);
+    throw ArgumentError.notNull('serviceProxy');
   }
   final String serviceName = serviceProxy.ctrl.$serviceName;
   if (serviceName == null) {
     throw Exception(
-        &quot;${serviceProxy.ctrl.$interfaceName}&#39;s controller.\$serviceName must &quot;
-        &#39;not be null. Check the FIDL file for a missing [Discoverable]&#39;);
+        "${serviceProxy.ctrl.$interfaceName}'s controller.\$serviceName must "
+        'not be null. Check the FIDL file for a missing [Discoverable]');
   }
 
-  &#47;&#47; Creates an interface request and binds one of the channels. Binding this
-  &#47;&#47; channel prior to connecting to the agent allows the developer to make
-  &#47;&#47; proxy calls without awaiting for the connection to actually establish.
+  // Creates an interface request and binds one of the channels. Binding this
+  // channel prior to connecting to the agent allows the developer to make
+  // proxy calls without awaiting for the connection to actually establish.
   final serviceProxyRequest = serviceProxy.ctrl.request();
 
   connectToServiceByNameWithChannel(

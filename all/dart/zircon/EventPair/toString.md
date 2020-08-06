@@ -4,7 +4,7 @@
 
 - @override
 
-[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) toString
+[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) toString
 ()
 _inherited_
 
@@ -14,7 +14,7 @@ _inherited_
 
 ```dart
 @override
-String toString() =&gt; &#39;$runtimeType($handle)&#39;;
+String toString() => '$runtimeType($handle)';
 ```
 
 

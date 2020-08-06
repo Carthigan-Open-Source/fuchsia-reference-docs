@@ -5,7 +5,7 @@
 - @override
 
 [Handle](../../zircon/Handle-class.md) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -13,7 +13,7 @@ _override_
 
 ```dart
 @override
-Handle decode(Decoder decoder, int offset) =&gt;
+Handle decode(Decoder decoder, int offset) =>
     _decodeHandle(decoder, offset, nullable);
 ```
 

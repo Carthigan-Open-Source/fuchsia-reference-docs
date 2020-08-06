@@ -3,7 +3,7 @@
 
 
 
-[List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html)> errors
+[List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)> errors
   
 
 
@@ -13,7 +13,7 @@
 
 ```dart
 @override
-List&lt;String&gt; get errors =&gt; _parent._errors;
+List<String> get errors => _parent._errors;
 ```
 
 

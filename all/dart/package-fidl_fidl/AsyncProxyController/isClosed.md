@@ -3,7 +3,7 @@
 
 
 
-[bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) isClosed
+[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) isClosed
   
 _inherited_
 
@@ -12,7 +12,7 @@ _inherited_
 ## Implementation
 
 ```dart
-bool get isClosed =&gt; _currentState == InterfaceState.closed;
+bool get isClosed => _currentState == InterfaceState.closed;
 ```
 
 

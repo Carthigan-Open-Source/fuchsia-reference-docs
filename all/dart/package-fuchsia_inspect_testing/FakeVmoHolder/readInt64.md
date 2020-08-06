@@ -4,8 +4,8 @@
 
 - @override
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) readInt64
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) readInt64
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 
 
 <p>Reads int64 from VMO.</p>
@@ -14,7 +14,7 @@
 
 ```dart
 @override
-int readInt64(int offset) =&gt; bytes.getInt64(offset, Endian.little);
+int readInt64(int offset) => bytes.getInt64(offset, Endian.little);
 ```
 
 

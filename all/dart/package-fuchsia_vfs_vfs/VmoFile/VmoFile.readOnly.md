@@ -18,7 +18,7 @@ VmoFile.readOnly(this._vmo, this._sharingMode)
         return _vmo.read(size).bytesAsUint8List();
       }) {
   if (_vmo == null) {
-    throw Exception(&#39;Vmo cannot be null&#39;);
+    throw Exception('Vmo cannot be null');
   }
 }
 ```

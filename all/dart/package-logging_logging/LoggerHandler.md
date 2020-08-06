@@ -2,7 +2,7 @@
 # LoggerHandler typedef
 
 
-- @[Deprecated](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Deprecated-class.html)(&#39;Will be removed in 1.0.0&#39;)
+- @[Deprecated](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Deprecated-class.html)(&#39;Will be removed in 1.0.0&#39;)
 
 void ~~LoggerHandler~~
 ([LogRecord](../package-logging_logging/LogRecord-class.md) record)
@@ -12,7 +12,7 @@ void ~~LoggerHandler~~
 ## Implementation
 
 ```dart
-@Deprecated(&#39;Will be removed in 1.0.0&#39;)
+@Deprecated('Will be removed in 1.0.0')
 typedef LoggerHandler = void Function(LogRecord record);
 ```
 

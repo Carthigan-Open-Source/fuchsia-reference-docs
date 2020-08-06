@@ -2,7 +2,7 @@
 # LOG_READABLE constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const LOG_READABLE
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const LOG_READABLE
   
 
 

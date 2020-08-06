@@ -4,7 +4,7 @@
 
 
 void add
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) delta)
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) delta)
 _inherited_
 
 <p>Adds <code>delta</code> to the value of this metric.</p>

@@ -13,7 +13,7 @@ T impl
 ## Implementation
 
 ```dart
-T get impl =&gt; _impl;
+T get impl => _impl;
 ```
 
 

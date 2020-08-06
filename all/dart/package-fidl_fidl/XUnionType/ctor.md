@@ -10,7 +10,7 @@ _final_
 ## Implementation
 
 ```dart
-final XUnionFactory&lt;T&gt; ctor
+final XUnionFactory<T> ctor
 
 
 ```

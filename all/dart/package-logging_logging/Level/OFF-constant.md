@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static const Level OFF = Level(&#39;OFF&#39;, 2000)
+static const Level OFF = Level('OFF', 2000)
 
 
 ```

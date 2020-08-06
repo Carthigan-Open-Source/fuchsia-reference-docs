@@ -5,7 +5,7 @@
 - @override
 
 void write
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset, [ByteData](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-typed_data/ByteData-class.html) data)
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset, [ByteData](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-typed_data/ByteData-class.html) data)
 
 
 <p>Writes to the "VMO".</p>

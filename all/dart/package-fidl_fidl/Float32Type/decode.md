@@ -4,8 +4,8 @@
 
 - @override
 
-[double](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/double-class.html) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+[double](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/double-class.html) decode
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -13,7 +13,7 @@ _override_
 
 ```dart
 @override
-double decode(Decoder decoder, int offset) =&gt; decoder.decodeFloat32(offset);
+double decode(Decoder decoder, int offset) => decoder.decodeFloat32(offset);
 ```
 
 

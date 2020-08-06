@@ -14,7 +14,7 @@ handle is bound to a <a href="../../package-fidl_fidl/Proxy-class.md">Proxy</a>.
 ## Implementation
 
 ```dart
-Channel get channel =&gt; _channel;
+Channel get channel => _channel;
 ```
 
 

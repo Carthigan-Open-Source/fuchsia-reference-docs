@@ -17,8 +17,8 @@ Level get level {
   Level effectiveLevel;
 
   if (parent == null) {
-    &#47;&#47; We&#39;re either the root logger or a detached logger.  Return our own
-    &#47;&#47; level.
+    // We're either the root logger or a detached logger.  Return our own
+    // level.
     effectiveLevel = _level;
   } else if (!hierarchicalLoggingEnabled) {
     effectiveLevel = root._level;
@@ -41,10 +41,10 @@ level=
 
 ```dart
 set level(Level value) {
-  if (!hierarchicalLoggingEnabled &amp;&amp; parent != null) {
+  if (!hierarchicalLoggingEnabled && parent != null) {
     throw UnsupportedError(
-        &#39;Please set &quot;hierarchicalLoggingEnabled&quot; to true if you want to &#39;
-        &#39;change the level on a non-root logger.&#39;);
+        'Please set "hierarchicalLoggingEnabled" to true if you want to '
+        'change the level on a non-root logger.');
   }
   _level = value;
 }

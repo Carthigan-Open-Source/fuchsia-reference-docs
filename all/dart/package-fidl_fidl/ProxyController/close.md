@@ -15,8 +15,8 @@ void close
 ```dart
 void close() {
   if (isBound) {
-    if (_pendingResponsesCount &gt; 0) {
-      proxyError(&#39;The proxy is closed.&#39;);
+    if (_pendingResponsesCount > 0) {
+      proxyError('The proxy is closed.');
     }
     _reset();
     _reader.close();

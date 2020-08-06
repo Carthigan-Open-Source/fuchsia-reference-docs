@@ -4,8 +4,8 @@
 
 - @override
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) connect
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) connect
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
 _override_
 
 <p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves
@@ -15,15 +15,15 @@ _override_
 
 ```dart
 @override
-int connect(int flags, int mode, fidl.InterfaceRequest&lt;Node&gt; request,
+int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
     [int parentFlags = Flags.fsRights]) {
   if (_isClosed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);
     return ZX.ERR_NOT_SUPPORTED;
   }
-  &#47;&#47; There should be no modeType* flags set, except for, possibly,
-  &#47;&#47; modeTypeDirectory when the target is a pseudo dir.
-  if ((mode &amp; ~modeProtectionMask) &amp; ~modeTypeDirectory != 0) {
+  // There should be no modeType* flags set, except for, possibly,
+  // modeTypeDirectory when the target is a pseudo dir.
+  if ((mode & ~modeProtectionMask) & ~modeTypeDirectory != 0) {
     sendErrorEvent(flags, ZX.ERR_INVALID_ARGS, request);
     return ZX.ERR_INVALID_ARGS;
   }
@@ -31,12 +31,12 @@ int connect(int flags, int mode, fidl.InterfaceRequest&lt;Node&gt; request,
   var connectFlags = filterForNodeReference(flags);
 
   if (Flags.isPosix(connectFlags)) {
-    &#47;&#47; grant POSIX clients additional rights
-    var parentRights = parentFlags &amp; Flags.fsRights;
+    // grant POSIX clients additional rights
+    var parentRights = parentFlags & Flags.fsRights;
     connectFlags |= parentRights;
-    connectFlags &amp;= ~openFlagPosix;
-    &#47;&#47; Mounting is not supported
-    connectFlags &amp;= ~openRightAdmin;
+    connectFlags &= ~openFlagPosix;
+    // Mounting is not supported
+    connectFlags &= ~openRightAdmin;
   }
 
   var status = _validateFlags(connectFlags);

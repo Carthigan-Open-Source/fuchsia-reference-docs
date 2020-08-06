@@ -16,11 +16,11 @@ request.</p>
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;T&gt; unbind() {
+InterfaceRequest<T> unbind() {
   if (!isBound) {
-    throw FidlStateException(&quot;AsyncBinding&lt;${$interfaceName}&gt; isn&#39;t bound&quot;);
+    throw FidlStateException("AsyncBinding<${$interfaceName}> isn't bound");
   }
-  final InterfaceRequest&lt;T&gt; result = InterfaceRequest&lt;T&gt;(_reader.unbind());
+  final InterfaceRequest<T> result = InterfaceRequest<T>(_reader.unbind());
   _impl = null;
 
   state = InterfaceState.closed;

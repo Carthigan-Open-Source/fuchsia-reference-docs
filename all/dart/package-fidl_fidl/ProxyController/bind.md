@@ -17,7 +17,7 @@ of the given <code>interfaceHandle</code> must not be null.</p>
 ## Implementation
 
 ```dart
-void bind(InterfaceHandle&lt;T&gt; interfaceHandle) {
+void bind(InterfaceHandle<T> interfaceHandle) {
   assert(!isBound);
   assert(interfaceHandle != null);
   assert(interfaceHandle.channel != null);

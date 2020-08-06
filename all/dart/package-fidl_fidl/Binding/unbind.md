@@ -16,9 +16,9 @@ request.</p>
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;T&gt; unbind() {
+InterfaceRequest<T> unbind() {
   assert(isBound);
-  final InterfaceRequest&lt;T&gt; result = InterfaceRequest&lt;T&gt;(_reader.unbind());
+  final InterfaceRequest<T> result = InterfaceRequest<T>(_reader.unbind());
   _impl = null;
 
   if (onUnbind != null) {

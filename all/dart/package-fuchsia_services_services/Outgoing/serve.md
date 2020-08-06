@@ -13,7 +13,7 @@ over it.</p>
 ## Implementation
 
 ```dart
-void serve(InterfaceRequest&lt;Node&gt; request) {
+void serve(InterfaceRequest<Node> request) {
   _ensureNotClosed();
   _root.serve(request);
 }

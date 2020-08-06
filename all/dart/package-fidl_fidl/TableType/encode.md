@@ -5,7 +5,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -14,36 +14,36 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset) {
-  &#47;&#47; Determining max ordinal.
+  // Determining max ordinal.
   int maxOrdinal = 0;
   final fields = value.$fields
     ..forEach((ordinal, field) {
     if (!members.containsKey(ordinal)) {
       throw FidlError(
-          &#39;Cannot encode unknown table member with ordinal: $ordinal&#39;);
+          'Cannot encode unknown table member with ordinal: $ordinal');
     }
     if (field != null) {
-      if (maxOrdinal &lt; ordinal) {
+      if (maxOrdinal < ordinal) {
         maxOrdinal = ordinal;
       }
     }
   });
 
-  &#47;&#47; Header.
+  // Header.
   encoder
     ..encodeUint64(maxOrdinal, offset)
     ..encodeUint64(kAllocPresent, offset + 8);
 
-  &#47;&#47; Early exit on empty table.
+  // Early exit on empty table.
   if (maxOrdinal == 0) {
     return;
   }
 
-  &#47;&#47; Sizing
+  // Sizing
   int envelopeOffset = encoder.alloc(maxOrdinal * _kEnvelopeSize);
 
-  &#47;&#47; Envelopes, and fields.
-  for (int ordinal = 1; ordinal &lt;= maxOrdinal; ordinal++) {
+  // Envelopes, and fields.
+  for (int ordinal = 1; ordinal <= maxOrdinal; ordinal++) {
     final field = fields[ordinal];
     final fieldPresent = field != null;
     if (fieldPresent) {

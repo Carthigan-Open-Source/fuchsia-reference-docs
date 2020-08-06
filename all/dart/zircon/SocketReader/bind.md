@@ -13,7 +13,7 @@ void bind
 ```dart
 void bind(Socket socket) {
   if (isBound) {
-    throw ZirconApiError(&#39;SocketReader is already bound.&#39;);
+    throw ZirconApiError('SocketReader is already bound.');
   }
   _socket = socket;
   _asyncWait();

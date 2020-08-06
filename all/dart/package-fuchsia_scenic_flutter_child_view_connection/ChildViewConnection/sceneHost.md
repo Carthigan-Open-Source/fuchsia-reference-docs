@@ -12,7 +12,7 @@ dynamic sceneHost
 ## Implementation
 
 ```dart
-SceneHost get sceneHost =&gt; _sceneHost;
+SceneHost get sceneHost => _sceneHost;
 ```
 
 

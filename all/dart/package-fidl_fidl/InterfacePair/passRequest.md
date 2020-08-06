@@ -11,8 +11,8 @@
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;T&gt; passRequest() {
-  final InterfaceRequest&lt;T&gt; result = request;
+InterfaceRequest<T> passRequest() {
+  final InterfaceRequest<T> result = request;
   request = null;
   return result;
 }

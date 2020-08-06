@@ -61,12 +61,12 @@ Function passed by service implementation which can be
 used to serve connection over <code>request</code>.   
 
 
-##### [ReadFn](../package-fuchsia_vfs_vfs/ReadFn.md)() [Uint8List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-typed_data/Uint8List-class.html)
+##### [ReadFn](../package-fuchsia_vfs_vfs/ReadFn.md)() [Uint8List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-typed_data/Uint8List-class.html)
 
    
 
 
-##### [ReadFnStr](../package-fuchsia_vfs_vfs/ReadFnStr.md)() [String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html)
+##### [ReadFnStr](../package-fuchsia_vfs_vfs/ReadFnStr.md)() [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)
 
    
 
@@ -76,12 +76,12 @@ used to serve connection over <code>request</code>.
    
 
 
-##### [WriteFn](../package-fuchsia_vfs_vfs/WriteFn.md)([Uint8List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-typed_data/Uint8List-class.html)) [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html)
+##### [WriteFn](../package-fuchsia_vfs_vfs/WriteFn.md)([Uint8List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-typed_data/Uint8List-class.html)) [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
 
    
 
 
-##### [WriteFnStr](../package-fuchsia_vfs_vfs/WriteFnStr.md)([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html)) [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html)
+##### [WriteFnStr](../package-fuchsia_vfs_vfs/WriteFnStr.md)([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)) [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
 
    
 

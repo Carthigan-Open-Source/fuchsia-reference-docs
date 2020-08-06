@@ -13,8 +13,8 @@ PseudoVmoFile.readOnly([VmoFn](../../package-fuchsia_vfs_vfs/VmoFn.md) _vmoFn)
 ## Implementation
 
 ```dart
-PseudoVmoFile.readOnly(this._vmoFn) : super.readOnly(() =&gt; Uint8List(0)) {
-  ArgumentError.checkNotNull(_vmoFn, &#39;Vmo Function&#39;);
+PseudoVmoFile.readOnly(this._vmoFn) : super.readOnly(() => Uint8List(0)) {
+  ArgumentError.checkNotNull(_vmoFn, 'Vmo Function');
 }
 ```
 

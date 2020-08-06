@@ -2,7 +2,7 @@
 # DEFAULT_INTERRUPT_RIGHTS constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const DEFAULT_INTERRUPT_RIGHTS
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const DEFAULT_INTERRUPT_RIGHTS
   
 
 

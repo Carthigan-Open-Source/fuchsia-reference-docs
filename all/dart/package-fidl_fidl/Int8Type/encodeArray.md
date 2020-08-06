@@ -5,7 +5,7 @@
 - @override
 
 void encodeArray
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/List-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html)> value, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)> value, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -13,7 +13,7 @@ _override_
 
 ```dart
 @override
-void encodeArray(Encoder encoder, List&lt;int&gt; value, int offset) {
+void encodeArray(Encoder encoder, List<int> value, int offset) {
   _copyInt8(encoder.data, value, offset);
 }
 ```

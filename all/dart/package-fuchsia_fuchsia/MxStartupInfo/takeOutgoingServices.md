@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static Handle takeOutgoingServices() =&gt; Handle.invalid();
+static Handle takeOutgoingServices() => Handle.invalid();
 ```
 
 

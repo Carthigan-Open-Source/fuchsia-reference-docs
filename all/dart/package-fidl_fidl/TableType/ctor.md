@@ -10,7 +10,7 @@ _final_
 ## Implementation
 
 ```dart
-final TableFactory&lt;T&gt; ctor
+final TableFactory<T> ctor
 
 
 ```

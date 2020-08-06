@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static const Level CONFIG = Level(&#39;CONFIG&#39;, 700)
+static const Level CONFIG = Level('CONFIG', 700)
 
 
 ```

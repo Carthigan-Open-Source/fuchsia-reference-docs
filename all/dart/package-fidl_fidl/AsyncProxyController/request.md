@@ -16,21 +16,21 @@ and sent to the returned channel.</p>
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;T&gt; request() {
+InterfaceRequest<T> request() {
   if (!isUnbound) {
     throw FidlStateException(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; isn&#39;t unbound&quot;);
+        "AsyncProxyController<${$interfaceName}> isn't unbound");
   }
 
   ChannelPair pair = ChannelPair();
   if (pair.status != ZX.OK) {
     throw FidlError(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; couldn&#39;t create channel: ${getStringForStatus(pair.status)}&quot;);
+        "AsyncProxyController<${$interfaceName}> couldn't create channel: ${getStringForStatus(pair.status)}");
   }
   _reader.bind(pair.first);
   state = InterfaceState.bound;
 
-  return InterfaceRequest&lt;T&gt;(pair.second);
+  return InterfaceRequest<T>(pair.second);
 }
 ```
 

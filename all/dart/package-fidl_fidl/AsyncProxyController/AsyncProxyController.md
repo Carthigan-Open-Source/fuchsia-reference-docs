@@ -4,7 +4,7 @@
 
 
 
-AsyncProxyController&lt;T>({[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) $serviceName, [String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) $interfaceName})
+AsyncProxyController&lt;T>({[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) $serviceName, [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) $interfaceName})
 
 <p>Creates proxy controller.</p>
 <p>Proxy controllers are not typically created directly. Instead, you
@@ -22,12 +22,12 @@ AsyncProxyController({this.$serviceName, this.$interfaceName}) {
     for (final Completer completer in _completerMap.values) {
       if (!completer.isCompleted) {
         completer.completeError(FidlError(
-            &#39;AsyncProxyController&lt;${$interfaceName}&gt; connection closed&#39;));
+            'AsyncProxyController<${$interfaceName}> connection closed'));
       }
     }
     _completerMap.clear();
   }, onError: (_) {
-    &#47;&#47; Ignore errors.
+    // Ignore errors.
   });
 }
 ```

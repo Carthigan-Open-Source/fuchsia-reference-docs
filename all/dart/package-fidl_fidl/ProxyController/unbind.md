@@ -15,7 +15,7 @@ channel.</p>
 ## Implementation
 
 ```dart
-InterfaceHandle&lt;T&gt; unbind() {
+InterfaceHandle<T> unbind() {
   assert(isBound);
   if (!_reader.isBound) {
     return null;
@@ -25,8 +25,8 @@ InterfaceHandle&lt;T&gt; unbind() {
     onUnbind();
   }
 
-  &#47;&#47; TODO(rosswang): Do we need to _reset() here?
-  return InterfaceHandle&lt;T&gt;(_reader.unbind());
+  // TODO(rosswang): Do we need to _reset() here?
+  return InterfaceHandle<T>(_reader.unbind());
 }
 ```
 

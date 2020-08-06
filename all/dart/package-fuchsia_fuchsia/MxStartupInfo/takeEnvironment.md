@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static Handle takeEnvironment() =&gt; Handle.invalid();
+static Handle takeEnvironment() => Handle.invalid();
 ```
 
 

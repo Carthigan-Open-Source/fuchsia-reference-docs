@@ -12,7 +12,7 @@ void equals
 ## Implementation
 
 ```dart
-void equals(dynamic val) =&gt; _internalEquals(val, false);
+void equals(dynamic val) => _internalEquals(val, false);
 ```
 
 

@@ -16,7 +16,7 @@ and sent to the returned channel.</p>
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;T&gt; request() {
+InterfaceRequest<T> request() {
   assert(!isBound);
   ChannelPair pair = ChannelPair();
   assert(pair.status == ZX.OK);
@@ -27,7 +27,7 @@ InterfaceRequest&lt;T&gt; request() {
     onBind();
   }
 
-  return InterfaceRequest&lt;T&gt;(pair.second);
+  return InterfaceRequest<T>(pair.second);
 }
 ```
 

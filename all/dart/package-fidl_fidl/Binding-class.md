@@ -15,9 +15,9 @@ Creates a binding object in an unbound state. [...](../package-fidl_fidl/Binding
 
 ## Properties
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html)
+##### [hashCode](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/hashCode.html)  
 _read-only, inherited_
 
 ##### [impl](../package-fidl_fidl/Binding/impl.md) &#8594; T
@@ -25,7 +25,7 @@ _read-only, inherited_
 The implementation of <code>T</code> bound using this object. [...](../package-fidl_fidl/Binding/impl.md)  
 _read-only_
 
-##### [isBound](../package-fidl_fidl/Binding/isBound.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html)
+##### [isBound](../package-fidl_fidl/Binding/isBound.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
 
 Whether this object is bound to a channel. [...](../package-fidl_fidl/Binding/isBound.md)  
 _read-only_
@@ -50,7 +50,7 @@ _read / write_
 Event for unbinding.   
 _read / write_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Type-class.html)
+##### [runtimeType](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Type-class.html)
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -73,9 +73,9 @@ Close the bound channel. [...](../package-fidl_fidl/Binding/close.md)
 Decodes the given message and dispatches the decoded message to <a href="../package-fidl_fidl/Binding/impl.md">impl</a>. [...](../package-fidl_fidl/Binding/handleMessage.md)  
 _@protected_
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)  
 _inherited_
 
 ##### [sendMessage](../package-fidl_fidl/Binding/sendMessage.md)([Message](../package-fidl_fidl/Message-class.md) response) void
@@ -83,7 +83,7 @@ _inherited_
 Sends the given message over the bound channel. [...](../package-fidl_fidl/Binding/sendMessage.md)  
 
 
-##### [toString](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html)
+##### [toString](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)
 
 Returns a string representation of this object.   
 _inherited_
@@ -101,9 +101,9 @@ Returns an interface handle whose peer is bound to the given object. [...](../pa
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html)
+##### [operator ==](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/operator_equals.html)  
 _inherited_
 
 

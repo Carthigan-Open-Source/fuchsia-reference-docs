@@ -2,7 +2,7 @@
 # ERR_INTERNAL_INTR_RETRY constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const ERR_INTERNAL_INTR_RETRY
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const ERR_INTERNAL_INTR_RETRY
   
 
 

@@ -16,13 +16,13 @@ void sendMessage
 void sendMessage(Message message) {
   if (!_reader.isBound) {
     proxyError(FidlStateException(
-        &#39;AsyncProxyController&lt;${$interfaceName}&gt; is closed.&#39;));
+        'AsyncProxyController<${$interfaceName}> is closed.'));
     return;
   }
   final int status = _reader.channel.write(message.data, message.handles);
   if (status != ZX.OK) {
     proxyError(FidlError(
-        &#39;AsyncProxyController&lt;${$interfaceName}&gt; failed to write to channel: ${_reader.channel} (status: $status)&#39;));
+        'AsyncProxyController<${$interfaceName}> failed to write to channel: ${_reader.channel} (status: $status)'));
   }
 }
 ```

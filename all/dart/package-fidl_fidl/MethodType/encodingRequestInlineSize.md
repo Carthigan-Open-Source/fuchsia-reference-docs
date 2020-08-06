@@ -3,7 +3,7 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) encodingRequestInlineSize
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) encodingRequestInlineSize
 ([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder)
 
 

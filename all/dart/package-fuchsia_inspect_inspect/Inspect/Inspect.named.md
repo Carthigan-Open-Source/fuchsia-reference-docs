@@ -4,7 +4,7 @@
 
 
 
-Inspect.named([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) name)
+Inspect.named([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name)
 
 <p>Returns a new <a href="../../package-fuchsia_inspect_inspect/Inspect-class.md">Inspect</a> object at <name>.inspect
 If called multiple times with the same name within a process, a unique

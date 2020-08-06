@@ -4,7 +4,7 @@
 
 
 [PropertyMatcher](../../package-fuchsia_inspect_testing/PropertyMatcher-class.md) property
-([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) name)
+([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name)
 
 
 <p>Get a PropertyMatcher for a property on this node.</p>
@@ -16,13 +16,13 @@ PropertyMatcher is returned.</p>
 ```dart
 PropertyMatcher property(String name) {
   if (!_valid) {
-    &#47;&#47; No error, it would have been added creating the node itself.
+    // No error, it would have been added creating the node itself.
     return PropertyMatcher._invalid(_parent);
   }
 
   int valueIndex = _parent._findNamedValue(name, _index);
   if (valueIndex == 0) {
-    _parent._addError(&#39;Cannot find property $name&#39;);
+    _parent._addError('Cannot find property $name');
     return PropertyMatcher._invalid(_parent);
   } else if ([
     BlockType.nodeValue,
@@ -30,7 +30,7 @@ PropertyMatcher property(String name) {
     BlockType.nameUtf8,
     BlockType.extent
   ].contains(Block.read(_parent._holder, valueIndex).type)) {
-    _parent._addError(&#39;Value $name found, but it is not a property type&#39;);
+    _parent._addError('Value $name found, but it is not a property type');
     return PropertyMatcher._invalid(_parent);
   }
 

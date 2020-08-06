@@ -3,7 +3,7 @@
 
 
 
-[Future](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-async/Future-class.html)&lt;[Null](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Null-class.html)> bound
+[Future](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/Future-class.html)&lt;[Null](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Null-class.html)> bound
   
 
 
@@ -12,7 +12,7 @@
 ## Implementation
 
 ```dart
-Future&lt;Null&gt; get bound =&gt; _boundCompleter.future;
+Future<Null> get bound => _boundCompleter.future;
 ```
 
 

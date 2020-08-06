@@ -14,7 +14,7 @@ avoid naming conflicts with the methods of <code>T</code>.</p>
 ## Implementation
 
 ```dart
-final AsyncProxyController&lt;T&gt; ctrl
+final AsyncProxyController<T> ctrl
 
 
 ```

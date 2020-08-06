@@ -11,8 +11,8 @@
 ## Implementation
 
 ```dart
-InterfaceHandle&lt;T&gt; passHandle() {
-  final InterfaceHandle&lt;T&gt; result = handle;
+InterfaceHandle<T> passHandle() {
+  final InterfaceHandle<T> result = handle;
   handle = null;
   return result;
 }

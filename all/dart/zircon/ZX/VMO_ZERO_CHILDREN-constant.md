@@ -2,7 +2,7 @@
 # VMO_ZERO_CHILDREN constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const VMO_ZERO_CHILDREN
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const VMO_ZERO_CHILDREN
   
 
 

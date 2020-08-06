@@ -5,7 +5,7 @@
 - @override
 
 T decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -14,29 +14,29 @@ _override_
 ```dart
 @override
 T decode(Decoder decoder, int offset) {
-  &#47;&#47; Header.
+  // Header.
   final int maxOrdinal = decoder.decodeUint64(offset);
   final int data = decoder.decodeUint64(offset + 8);
   switch (data) {
     case kAllocPresent:
-      break; &#47;&#47; good
+      break; // good
     case kAllocAbsent:
-      throw FidlError(&#39;Unexpected null reference&#39;);
+      throw FidlError('Unexpected null reference');
     default:
-      throw FidlError(&#39;Bad reference encoding&#39;);
+      throw FidlError('Bad reference encoding');
   }
 
-  &#47;&#47; Early exit on empty table.
+  // Early exit on empty table.
   if (maxOrdinal == 0) {
     return ctor({});
   }
 
-  &#47;&#47; Offsets.
+  // Offsets.
   int envelopeOffset = decoder.claimMemory(maxOrdinal * _kEnvelopeSize);
 
-  &#47;&#47; Envelopes, and fields.
-  final Map&lt;int, dynamic&gt; argv = {};
-  for (int ordinal = 1; ordinal &lt;= maxOrdinal; ordinal++) {
+  // Envelopes, and fields.
+  final Map<int, dynamic> argv = {};
+  for (int ordinal = 1; ordinal <= maxOrdinal; ordinal++) {
     final fieldType = members[ordinal];
     final field = _decodeEnvelope(
         decoder, envelopeOffset, _envelopeMode.kAllowUnknown, fieldType);

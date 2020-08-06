@@ -4,7 +4,7 @@
 
 - @override
 
-[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) toString
+[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) toString
 ()
 _override_
 
@@ -14,8 +14,8 @@ _override_
 
 ```dart
 @override
-String toString() =&gt;
-    &#39;ReadResult(status=$status, bytes=$bytes, numBytes=$numBytes, handles=$handles)&#39;;
+String toString() =>
+    'ReadResult(status=$status, bytes=$bytes, numBytes=$numBytes, handles=$handles)';
 ```
 
 

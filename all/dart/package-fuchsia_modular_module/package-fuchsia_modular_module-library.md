@@ -41,7 +41,7 @@ TODO(fxbug.dev/56605): remove.
 
 ##### [ModuleStateException](../package-fuchsia_modular_module/ModuleStateException-class.md)
 
-An <a href="https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Exception-class.html">Exception</a> indicating that the Module is in an
+An <a href="https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Exception-class.html">Exception</a> indicating that the Module is in an
 invalid state. This exception should only be thrown when
 the module is in a state which is cannot recover from and
 will need to crash. 

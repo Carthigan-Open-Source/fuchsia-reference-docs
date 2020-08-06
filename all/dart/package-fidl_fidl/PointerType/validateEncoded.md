@@ -4,7 +4,7 @@
 
 
 void validateEncoded
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) encoded)
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) encoded)
 
 
 
@@ -12,8 +12,8 @@ void validateEncoded
 
 ```dart
 void validateEncoded(int encoded) {
-  if (encoded != kAllocAbsent &amp;&amp; encoded != kAllocPresent) {
-    throw FidlError(&#39;Invalid pointer encoding: $encoded.&#39;);
+  if (encoded != kAllocAbsent && encoded != kAllocPresent) {
+    throw FidlError('Invalid pointer encoding: $encoded.');
   }
 }
 ```

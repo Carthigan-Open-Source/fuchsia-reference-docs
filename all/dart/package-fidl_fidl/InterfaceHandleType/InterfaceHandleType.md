@@ -4,7 +4,7 @@
 
 
 const
-InterfaceHandleType&lt;T>({[bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) nullable})
+InterfaceHandleType&lt;T>({[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) nullable})
 
 
 ## Implementation

@@ -13,7 +13,7 @@ HealthNode health
 ## Implementation
 
 ```dart
-HealthNode get health =&gt; _singleton.health;
+HealthNode get health => _singleton.health;
 ```
 
 

@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static const Level FINEST = Level(&#39;FINEST&#39;, 300)
+static const Level FINEST = Level('FINEST', 300)
 
 
 ```

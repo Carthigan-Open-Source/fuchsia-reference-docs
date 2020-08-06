@@ -4,7 +4,7 @@
 
 
 void validateEncoded
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) size, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) data)
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) size, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) data)
 
 
 
@@ -18,7 +18,7 @@ void validateEncoded(int size, int data) {
   } else if (data == kAllocPresent) {
     _throwIfExceedsLimit(size, maybeElementCount);
   } else {
-    throw FidlError(&#39;Invalid string encoding: $data.&#39;);
+    throw FidlError('Invalid string encoding: $data.');
   }
 }
 ```

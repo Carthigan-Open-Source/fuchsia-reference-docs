@@ -3,7 +3,7 @@
 
 
 
-[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) bytesAsUTF8String
+[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) bytesAsUTF8String
 ()
 
 
@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-String bytesAsUTF8String() =&gt; utf8.decode(bytesAsUint8List());
+String bytesAsUTF8String() => utf8.decode(bytesAsUint8List());
 ```
 
 

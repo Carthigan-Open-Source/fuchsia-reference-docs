@@ -3,7 +3,7 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) magic
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) magic
   
 
 
@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-int get magic =&gt; data.getUint8(kMessageMagicOffset);
+int get magic => data.getUint8(kMessageMagicOffset);
 ```
 
 

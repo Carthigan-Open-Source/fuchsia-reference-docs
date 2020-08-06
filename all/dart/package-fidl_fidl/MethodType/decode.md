@@ -4,8 +4,8 @@
 
 - @override
 
-[Null](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Null-class.html) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+[Null](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Null-class.html) decode
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -14,7 +14,7 @@ _override_
 ```dart
 @override
 Null decode(Decoder decoder, int offset) {
-  throw FidlError(&#39;Cannot decode a method.&#39;);
+  throw FidlError('Cannot decode a method.');
 }
 ```
 

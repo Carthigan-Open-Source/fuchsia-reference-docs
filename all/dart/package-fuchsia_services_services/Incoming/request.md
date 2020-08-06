@@ -16,7 +16,7 @@ an object which can bind the directory.</p>
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;Node&gt; request() =&gt;
+InterfaceRequest<Node> request() =>
     InterfaceRequest(_dirProxy.ctrl.request().passChannel());
 ```
 

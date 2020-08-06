@@ -11,7 +11,7 @@ _final_
 ## Implementation
 
 ```dart
-static final Logger root = Logger(&#39;&#39;)
+static final Logger root = Logger('')
 
 
 ```

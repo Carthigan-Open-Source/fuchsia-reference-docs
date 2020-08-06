@@ -2,7 +2,7 @@
 # JOB_NO_JOBS constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const JOB_NO_JOBS
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const JOB_NO_JOBS
   
 
 

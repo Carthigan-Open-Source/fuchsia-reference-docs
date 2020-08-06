@@ -5,7 +5,7 @@
 - @override
 
 void encode
-([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+([Encoder](../../package-fidl_fidl/Encoder-class.md) encoder, T value, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -24,13 +24,13 @@ void encode(Encoder encoder, T value, int offset) {
   } else {
     final int ordinal = value.$ordinal;
     var fieldType = members[ordinal];
-    if (fieldType == null &amp;&amp; flexible) {
+    if (fieldType == null && flexible) {
       UnknownRawData rawData = value.$data;
       fieldType =
           UnknownRawDataType(rawData.data.length, rawData.handles.length);
     }
     if (fieldType == null)
-      throw FidlError(&#39;Bad xunion ordinal: $ordinal&#39;,
+      throw FidlError('Bad xunion ordinal: $ordinal',
           FidlErrorCode.fidlStrictXUnionUnknownField);
 
     encoder.encodeUint64(ordinal, offset);

@@ -12,8 +12,8 @@
 
 ```dart
 Handle claimHandle() {
-  if (_nextHandle &gt;= handles.length) {
-    throw FidlError(&#39;Cannot access out of range handle&#39;);
+  if (_nextHandle >= handles.length) {
+    throw FidlError('Cannot access out of range handle');
   }
   return handles[_nextHandle++];
 }

@@ -4,7 +4,7 @@
 
 
 
-Channel.fromFile([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) path)
+Channel.fromFile([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) path)
 
 <p>Gets a Channel for accessing the file at <code>path</code>.</p>
 <p>The returned Channel supports read-only fdio operations on the file.</p>

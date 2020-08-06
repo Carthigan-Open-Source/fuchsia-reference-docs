@@ -4,7 +4,7 @@
 
 
 
-SizedVmo.fromUint8List([Uint8List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-typed_data/Uint8List-class.html) bytes)
+SizedVmo.fromUint8List([Uint8List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-typed_data/Uint8List-class.html) bytes)
 
 <p>Constructs a VMO using the given <code>bytes</code>. The returned Vmo is read-only.</p>
 

@@ -3,8 +3,8 @@
 
 
 
-[Completer](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-async/Completer-class.html) getCompleter
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) txid)
+[Completer](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/Completer-class.html) getCompleter
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) txid)
 
 
 <p>Returns the completer associated with the given response message.</p>
@@ -17,7 +17,7 @@ handling response messages.</p>
 Completer getCompleter(int txid) {
   final Completer result = _completerMap.remove(txid);
   if (result == null) {
-    proxyError(FidlError(&#39;Message had unknown request id: $txid&#39;));
+    proxyError(FidlError('Message had unknown request id: $txid'));
   }
   return result;
 }

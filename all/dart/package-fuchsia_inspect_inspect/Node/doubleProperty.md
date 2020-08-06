@@ -4,7 +4,7 @@
 
 
 [DoubleProperty](../../package-fuchsia_inspect_inspect/DoubleProperty-class.md) doubleProperty
-([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) name)
+([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name)
 
 
 <p>Returns a <a href="../../package-fuchsia_inspect_inspect/DoubleProperty-class.md">DoubleProperty</a> with <code>name</code> on this node.</p>
@@ -23,8 +23,8 @@ DoubleProperty doubleProperty(String name) {
   }
   if (_properties.containsKey(name)) {
     if (_properties[name] is! DoubleProperty) {
-      throw InspectStateError(&quot;Can&#39;t create DoubleProperty named $name;&quot;
-          &#39; a different type exists.&#39;);
+      throw InspectStateError("Can't create DoubleProperty named $name;"
+          ' a different type exists.');
     }
     return _properties[name];
   }

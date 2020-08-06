@@ -4,7 +4,7 @@
 
 
 [BoolProperty](../../package-fuchsia_inspect_inspect/BoolProperty-class.md) boolProperty
-([String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) name)
+([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name)
 
 
 <p>Returns an <a href="../../package-fuchsia_inspect_inspect/BoolProperty-class.md">BoolProperty</a> with <code>name</code> on this node.</p>
@@ -24,7 +24,7 @@ BoolProperty boolProperty(String name) {
   if (_properties.containsKey(name)) {
     if (_properties[name] is! BoolProperty) {
       throw InspectStateError(
-          &quot;Can&#39;t create BoolProperty named $name; a different type exists.&quot;);
+          "Can't create BoolProperty named $name; a different type exists.");
     }
     return _properties[name];
   }

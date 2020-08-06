@@ -10,7 +10,7 @@ _read / write_
 ## Implementation
 
 ```dart
-InterfaceHandle&lt;T&gt; handle
+InterfaceHandle<T> handle
 
 
 ```

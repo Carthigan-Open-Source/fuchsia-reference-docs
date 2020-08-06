@@ -12,7 +12,7 @@ void bind
 ## Implementation
 
 ```dart
-void bind(InterfaceRequest&lt;fidl.ServiceProvider&gt; interfaceRequest) {
+void bind(InterfaceRequest<fidl.ServiceProvider> interfaceRequest) {
   _binding.bind(this, interfaceRequest);
 }
 ```

@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static const Level ALL = Level(&#39;ALL&#39;, 0)
+static const Level ALL = Level('ALL', 0)
 
 
 ```

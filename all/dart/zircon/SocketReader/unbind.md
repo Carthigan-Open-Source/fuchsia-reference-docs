@@ -13,7 +13,7 @@
 ```dart
 Socket unbind() {
   if (!isBound) {
-    throw ZirconApiError(&#39;SocketReader is not bound&#39;);
+    throw ZirconApiError('SocketReader is not bound');
   }
   _waiter.cancel();
   final Socket result = _socket;

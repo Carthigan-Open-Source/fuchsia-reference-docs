@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-static const Level SEVERE = Level(&#39;SEVERE&#39;, 1000)
+static const Level SEVERE = Level('SEVERE', 1000)
 
 
 ```

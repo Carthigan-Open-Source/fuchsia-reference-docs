@@ -17,18 +17,18 @@ of the given <code>interfaceHandle</code> must not be null.</p>
 ## Implementation
 
 ```dart
-void bind(InterfaceHandle&lt;T&gt; interfaceHandle) {
+void bind(InterfaceHandle<T> interfaceHandle) {
   if (!isUnbound) {
     throw FidlStateException(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; isn&#39;t unbound&quot;);
+        "AsyncProxyController<${$interfaceName}> isn't unbound");
   }
   if (interfaceHandle == null) {
     throw FidlError(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; can&#39;t bind to null InterfaceHandle&quot;);
+        "AsyncProxyController<${$interfaceName}> can't bind to null InterfaceHandle");
   }
   if (interfaceHandle.channel == null) {
     throw FidlError(
-        &quot;AsyncProxyController&lt;${$interfaceName}&gt; can&#39;t bind to null InterfaceHandle channel&quot;);
+        "AsyncProxyController<${$interfaceName}> can't bind to null InterfaceHandle channel");
   }
 
   _reader.bind(interfaceHandle.passChannel());

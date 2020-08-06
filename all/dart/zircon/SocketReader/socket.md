@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-Socket get socket =&gt; _socket;
+Socket get socket => _socket;
 ```
 
 

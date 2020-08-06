@@ -11,7 +11,7 @@
 ## Implementation
 
 ```dart
-Channel get channel =&gt; _channel;
+Channel get channel => _channel;
 ```
 
 

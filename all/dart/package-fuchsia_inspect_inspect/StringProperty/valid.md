@@ -3,7 +3,7 @@
 
 
 
-[bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) valid
+[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) valid
   
 _inherited_
 
@@ -12,7 +12,7 @@ _inherited_
 ## Implementation
 
 ```dart
-bool get valid =&gt; _writer != null;
+bool get valid => _writer != null;
 ```
 
 

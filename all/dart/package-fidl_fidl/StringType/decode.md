@@ -4,8 +4,8 @@
 
 - @override
 
-[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) decode
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) offset)
+[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) decode
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
 _override_
 
 
@@ -25,7 +25,7 @@ String decode(Decoder decoder, int offset) {
   try {
     return const Utf8Decoder().convert(bytes, 0, size);
   } on FormatException {
-    throw FidlError(&#39;Received a string with invalid UTF8: $bytes&#39;);
+    throw FidlError('Received a string with invalid UTF8: $bytes');
   }
 }
 ```

@@ -4,8 +4,8 @@
 
 - @override
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) connect
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) connect
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
 _override_
 
 <p>Connect to this vnode.
@@ -19,7 +19,7 @@ This param is used by clone to restrict cloning.</p>
 
 ```dart
 @override
-int connect(int flags, int mode, fidl.InterfaceRequest&lt;Node&gt; request,
+int connect(int flags, int mode, fidl.InterfaceRequest<Node> request,
     [int parentFlags = Flags.fsRights]) {
   if (_closed) {
     sendErrorEvent(flags, ZX.ERR_NOT_SUPPORTED, request);

@@ -5,7 +5,7 @@
 - @override
 
 dynamic build
-({@required dynamic webViewPlatformCallbacksHandler, dynamic context, dynamic creationParams, dynamic onWebViewPlatformCreated, [Set](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/Set-class.html) gestureRecognizers})
+({@required dynamic webViewPlatformCallbacksHandler, dynamic context, dynamic creationParams, dynamic onWebViewPlatformCreated, [Set](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Set-class.html) gestureRecognizers})
 
 
 
@@ -18,7 +18,7 @@ Widget build({
   BuildContext context,
   CreationParams creationParams,
   WebViewPlatformCreatedCallback onWebViewPlatformCreated,
-  Set&lt;Factory&lt;OneSequenceGestureRecognizer&gt;&gt; gestureRecognizers,
+  Set<Factory<OneSequenceGestureRecognizer>> gestureRecognizers,
 }) {
   assert(webViewPlatformCallbacksHandler != null);
   return _EmbeddedWebview(

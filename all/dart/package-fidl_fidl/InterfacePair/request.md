@@ -10,7 +10,7 @@ _read / write_
 ## Implementation
 
 ```dart
-InterfaceRequest&lt;T&gt; request
+InterfaceRequest<T> request
 
 
 ```

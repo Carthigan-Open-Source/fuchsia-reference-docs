@@ -14,7 +14,7 @@ handle is bound to <a href="../../package-fidl_fidl/Binding-class.md">Binding</a
 ## Implementation
 
 ```dart
-Channel get channel =&gt; _channel;
+Channel get channel => _channel;
 ```
 
 

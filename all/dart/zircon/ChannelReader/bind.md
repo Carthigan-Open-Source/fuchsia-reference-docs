@@ -13,7 +13,7 @@ void bind
 ```dart
 void bind(Channel channel) {
   if (isBound) {
-    throw ZirconApiError(&#39;ChannelReader is already bound.&#39;);
+    throw ZirconApiError('ChannelReader is already bound.');
   }
   _channel = channel;
   _asyncWait();

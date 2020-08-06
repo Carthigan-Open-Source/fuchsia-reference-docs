@@ -2,7 +2,7 @@
 # DEFAULT_VMAR_RIGHTS constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) const DEFAULT_VMAR_RIGHTS
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const DEFAULT_VMAR_RIGHTS
   
 
 
@@ -10,7 +10,7 @@
 ## Implementation
 
 ```dart
-static const int DEFAULT_VMAR_RIGHTS = RIGHTS_BASIC &amp; (~RIGHT_WAIT)
+static const int DEFAULT_VMAR_RIGHTS = RIGHTS_BASIC & (~RIGHT_WAIT)
 
 
 ```

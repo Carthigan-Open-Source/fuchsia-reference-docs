@@ -16,21 +16,21 @@ decoded and dispatched to <code>impl</code>.</p>
 ## Implementation
 
 ```dart
-InterfaceHandle&lt;T&gt; wrap(T impl) {
+InterfaceHandle<T> wrap(T impl) {
   if (!isUnbound) {
-    throw FidlStateException(&quot;AsyncBinding&lt;${$interfaceName}&gt; isn&#39;t unbound&quot;);
+    throw FidlStateException("AsyncBinding<${$interfaceName}> isn't unbound");
   }
   ChannelPair pair = ChannelPair();
   if (pair.status != ZX.OK) {
     throw Exception(
-        &quot;AsyncBinding&lt;${$interfaceName}&gt; couldn&#39;t create channel: ${getStringForStatus(pair.status)}&quot;);
+        "AsyncBinding<${$interfaceName}> couldn't create channel: ${getStringForStatus(pair.status)}");
   }
   _impl = impl;
   _reader.bind(pair.first);
 
   state = InterfaceState.bound;
 
-  return InterfaceHandle&lt;T&gt;(pair.second);
+  return InterfaceHandle<T>(pair.second);
 }
 ```
 

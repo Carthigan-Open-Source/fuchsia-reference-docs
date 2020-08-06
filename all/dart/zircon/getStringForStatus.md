@@ -3,8 +3,8 @@
 
 
 
-[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) getStringForStatus
-([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) status)
+[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) getStringForStatus
+([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) status)
 
 
 ## Implementation
@@ -13,99 +13,99 @@
 String getStringForStatus(int status) {
   switch (status) {
     case ZX.OK:
-      return &#39;OK&#39;;
+      return 'OK';
     case ZX.ERR_INTERNAL:
-      return &#39;ERR_INTERNAL&#39;;
+      return 'ERR_INTERNAL';
     case ZX.ERR_NOT_SUPPORTED:
-      return &#39;ERR_NOT_SUPPORTED&#39;;
+      return 'ERR_NOT_SUPPORTED';
     case ZX.ERR_NO_RESOURCES:
-      return &#39;ERR_NO_RESOURCES&#39;;
+      return 'ERR_NO_RESOURCES';
     case ZX.ERR_NO_MEMORY:
-      return &#39;ERR_NO_MEMORY&#39;;
+      return 'ERR_NO_MEMORY';
     case ZX.ERR_INTERNAL_INTR_RETRY:
-      return &#39;ERR_INTERNAL_INTR_RETRY&#39;;
+      return 'ERR_INTERNAL_INTR_RETRY';
     case ZX.ERR_INVALID_ARGS:
-      return &#39;ERR_INVALID_ARGS&#39;;
+      return 'ERR_INVALID_ARGS';
     case ZX.ERR_BAD_HANDLE:
-      return &#39;ERR_BAD_HANDLE&#39;;
+      return 'ERR_BAD_HANDLE';
     case ZX.ERR_WRONG_TYPE:
-      return &#39;ERR_WRONG_TYPE&#39;;
+      return 'ERR_WRONG_TYPE';
     case ZX.ERR_BAD_SYSCALL:
-      return &#39;ERR_BAD_SYSCALL&#39;;
+      return 'ERR_BAD_SYSCALL';
     case ZX.ERR_OUT_OF_RANGE:
-      return &#39;ERR_OUT_OF_RANGE&#39;;
+      return 'ERR_OUT_OF_RANGE';
     case ZX.ERR_BUFFER_TOO_SMALL:
-      return &#39;ERR_BUFFER_TOO_SMALL&#39;;
+      return 'ERR_BUFFER_TOO_SMALL';
     case ZX.ERR_BAD_STATE:
-      return &#39;ERR_BAD_STATE&#39;;
+      return 'ERR_BAD_STATE';
     case ZX.ERR_TIMED_OUT:
-      return &#39;ERR_TIMED_OUT&#39;;
+      return 'ERR_TIMED_OUT';
     case ZX.ERR_SHOULD_WAIT:
-      return &#39;ERR_SHOULD_WAIT&#39;;
+      return 'ERR_SHOULD_WAIT';
     case ZX.ERR_CANCELED:
-      return &#39;ERR_CANCELED&#39;;
+      return 'ERR_CANCELED';
     case ZX.ERR_PEER_CLOSED:
-      return &#39;ERR_PEER_CLOSED&#39;;
+      return 'ERR_PEER_CLOSED';
     case ZX.ERR_NOT_FOUND:
-      return &#39;ERR_NOT_FOUND&#39;;
+      return 'ERR_NOT_FOUND';
     case ZX.ERR_ALREADY_EXISTS:
-      return &#39;ERR_ALREADY_EXISTS&#39;;
+      return 'ERR_ALREADY_EXISTS';
     case ZX.ERR_ALREADY_BOUND:
-      return &#39;ERR_ALREADY_BOUND&#39;;
+      return 'ERR_ALREADY_BOUND';
     case ZX.ERR_UNAVAILABLE:
-      return &#39;ERR_UNAVAILABLE&#39;;
+      return 'ERR_UNAVAILABLE';
     case ZX.ERR_ACCESS_DENIED:
-      return &#39;ERR_ACCESS_DENIED&#39;;
+      return 'ERR_ACCESS_DENIED';
     case ZX.ERR_IO:
-      return &#39;ERR_IO&#39;;
+      return 'ERR_IO';
     case ZX.ERR_IO_REFUSED:
-      return &#39;ERR_IO_REFUSED&#39;;
+      return 'ERR_IO_REFUSED';
     case ZX.ERR_IO_DATA_INTEGRITY:
-      return &#39;ERR_IO_DATA_INTEGRITY&#39;;
+      return 'ERR_IO_DATA_INTEGRITY';
     case ZX.ERR_IO_DATA_LOSS:
-      return &#39;ERR_IO_DATA_LOSS&#39;;
+      return 'ERR_IO_DATA_LOSS';
     case ZX.ERR_IO_NOT_PRESENT:
-      return &#39;ERR_IO_NOT_PRESENT&#39;;
+      return 'ERR_IO_NOT_PRESENT';
     case ZX.ERR_IO_OVERRUN:
-      return &#39;ERR_IO_OVERRUN&#39;;
+      return 'ERR_IO_OVERRUN';
     case ZX.ERR_IO_MISSED_DEADLINE:
-      return &#39;ERR_IO_MISSED_DEADLINE&#39;;
+      return 'ERR_IO_MISSED_DEADLINE';
     case ZX.ERR_IO_INVALID:
-      return &#39;ERR_IO_INVALID&#39;;
+      return 'ERR_IO_INVALID';
     case ZX.ERR_BAD_PATH:
-      return &#39;ERR_BAD_PATH&#39;;
+      return 'ERR_BAD_PATH';
     case ZX.ERR_NOT_DIR:
-      return &#39;ERR_NOT_DIR&#39;;
+      return 'ERR_NOT_DIR';
     case ZX.ERR_NOT_FILE:
-      return &#39;ERR_NOT_FILE&#39;;
+      return 'ERR_NOT_FILE';
     case ZX.ERR_FILE_BIG:
-      return &#39;ERR_FILE_BIG&#39;;
+      return 'ERR_FILE_BIG';
     case ZX.ERR_NO_SPACE:
-      return &#39;ERR_NO_SPACE&#39;;
+      return 'ERR_NO_SPACE';
     case ZX.ERR_NOT_EMPTY:
-      return &#39;ERR_NOT_EMPTY&#39;;
+      return 'ERR_NOT_EMPTY';
     case ZX.ERR_STOP:
-      return &#39;ERR_STOP&#39;;
+      return 'ERR_STOP';
     case ZX.ERR_NEXT:
-      return &#39;ERR_NEXT&#39;;
+      return 'ERR_NEXT';
     case ZX.ERR_ASYNC:
-      return &#39;ERR_ASYNC&#39;;
+      return 'ERR_ASYNC';
     case ZX.ERR_PROTOCOL_NOT_SUPPORTED:
-      return &#39;ERR_PROTOCOL_NOT_SUPPORTED&#39;;
+      return 'ERR_PROTOCOL_NOT_SUPPORTED';
     case ZX.ERR_ADDRESS_UNREACHABLE:
-      return &#39;ERR_ADDRESS_UNREACHABLE&#39;;
+      return 'ERR_ADDRESS_UNREACHABLE';
     case ZX.ERR_ADDRESS_IN_USE:
-      return &#39;ERR_ADDRESS_IN_USE&#39;;
+      return 'ERR_ADDRESS_IN_USE';
     case ZX.ERR_NOT_CONNECTED:
-      return &#39;ERR_NOT_CONNECTED&#39;;
+      return 'ERR_NOT_CONNECTED';
     case ZX.ERR_CONNECTION_REFUSED:
-      return &#39;ERR_CONNECTION_REFUSED&#39;;
+      return 'ERR_CONNECTION_REFUSED';
     case ZX.ERR_CONNECTION_RESET:
-      return &#39;ERR_CONNECTION_RESET&#39;;
+      return 'ERR_CONNECTION_RESET';
     case ZX.ERR_CONNECTION_ABORTED:
-      return &#39;ERR_CONNECTION_ABORTED&#39;;
+      return 'ERR_CONNECTION_ABORTED';
     default:
-      return &#39;(unknown: $status)&#39;;
+      return '(unknown: $status)';
   }
 }
 ```

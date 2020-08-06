@@ -16,7 +16,7 @@ factory Inspect() {
     var context = StartupContext.fromStartupInfo();
     var writer = VmoWriter.withSize(vmoSize);
     _singleton = InspectImpl(
-        context.outgoing.diagnosticsDir(), &#39;root.inspect&#39;, writer);
+        context.outgoing.diagnosticsDir(), 'root.inspect', writer);
   }
   return _singleton;
 }

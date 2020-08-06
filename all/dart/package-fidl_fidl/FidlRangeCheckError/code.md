@@ -12,7 +12,7 @@ _override_
 
 ```dart
 @override
-FidlErrorCode get code =&gt; FidlErrorCode.fidlIntOutOfRange;
+FidlErrorCode get code => FidlErrorCode.fidlIntOutOfRange;
 ```
 
 

@@ -17,7 +17,7 @@ decodes them, and dispatches the decoded messages to <code>impl</code>.</p>
 ## Implementation
 
 ```dart
-void bind(T impl, InterfaceRequest&lt;T&gt; interfaceRequest) {
+void bind(T impl, InterfaceRequest<T> interfaceRequest) {
   assert(!isBound);
   assert(impl != null);
   assert(interfaceRequest != null);

@@ -10,7 +10,7 @@ _final_
 ## Implementation
 
 ```dart
-final EnumFactory&lt;T&gt; ctor
+final EnumFactory<T> ctor
 
 
 ```

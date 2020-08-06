@@ -15,13 +15,13 @@ void sendMessage
 ```dart
 void sendMessage(Message message) {
   if (!_reader.isBound) {
-    proxyError(&#39;The proxy is closed.&#39;);
+    proxyError('The proxy is closed.');
     return;
   }
   final int status = _reader.channel.write(message.data, message.handles);
   if (status != ZX.OK)
     proxyError(
-        &#39;Failed to write to channel: ${_reader.channel} (status: $status)&#39;);
+        'Failed to write to channel: ${_reader.channel} (status: $status)');
 }
 ```
 

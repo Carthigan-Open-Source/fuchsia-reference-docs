@@ -18,32 +18,32 @@ it to the parent</p>
 ```dart
 @visibleForTesting
 static void inspectFromDiagnostic(DiagnosticsNode diagnostics, Node parent) {
-  &#47;&#47;&#47; Finds the name of the widget and assigns it to the name of the node.
-  String name = &#39;&#39;;
+  /// Finds the name of the widget and assigns it to the name of the node.
+  String name = '';
   for (DiagnosticsNode diagNode in diagnostics.getProperties()) {
-    &#47;&#47;&#47; Used to obtain the name of the widget by checking which
-    &#47;&#47;&#47; property is titled &quot;widget&quot;
-    if (diagNode.name == &#39;widget&#39;) {
+    /// Used to obtain the name of the widget by checking which
+    /// property is titled "widget"
+    if (diagNode.name == 'widget') {
       name = diagNode.value.toString();
       break;
     }
   }
 
-  &#47;&#47; If the name of the child does not exist log it and skip that node
-  if(name == &#39;&#39;){
-    print(&#39;Name of node cannot be found&#39;);
+  // If the name of the child does not exist log it and skip that node
+  if(name == ''){
+    print('Name of node cannot be found');
     return;
   }
 
-  &#47;&#47; Adds a hashcode to the name of the node so that the widgets with the same
-  &#47;&#47; names do not get their properties merged.
-  var childNode = parent.child(&#39;${name}_${diagnostics.hashCode}&#39;);
+  // Adds a hashcode to the name of the node so that the widgets with the same
+  // names do not get their properties merged.
+  var childNode = parent.child('${name}_${diagnostics.hashCode}');
 
-  &#47;&#47;&#47; For each property, add the property to the node.
+  /// For each property, add the property to the node.
   for (DiagnosticsNode diagNode in diagnostics.getProperties()) {
-    &#47;&#47;&#47; If the property isn&#39;t null, then get the name of the property
-    &#47;&#47;&#47; and assign its value. The value of the property can be null
-    &#47;&#47;&#47; but the property itself cannot be null.
+    /// If the property isn't null, then get the name of the property
+    /// and assign its value. The value of the property can be null
+    /// but the property itself cannot be null.
     if (diagNode.name != null) {
       childNode.stringProperty(diagNode.name).setValue(diagNode.toDescription());
     }

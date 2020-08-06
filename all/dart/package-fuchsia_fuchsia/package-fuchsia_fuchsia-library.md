@@ -16,7 +16,7 @@
 
 ## Functions
 
-##### [exit](../package-fuchsia_fuchsia/exit.md)([int](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/int-class.html) returnCode) void
+##### [exit](../package-fuchsia_fuchsia/exit.md)([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) returnCode) void
 
    
 

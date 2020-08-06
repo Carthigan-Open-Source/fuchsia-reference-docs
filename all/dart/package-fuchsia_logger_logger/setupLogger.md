@@ -4,7 +4,7 @@
 
 
 void setupLogger
-({[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html) name, [Level](../package-logging_logging/Level-class.md) level, [List](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/String-class.html)> globalTags, [bool](https://api.dart.dev/dev/2.10.0-0.0.dev/dart-core/bool-class.html) forceShowCodeLocation})
+({[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name, [Level](../package-logging_logging/Level-class.md) level, [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)> globalTags, [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) forceShowCodeLocation})
 
 <p>Sets up the default logger for the current Dart application.</p>
 <p>Every Dart application should call this <a href="../package-fuchsia_logger_logger/setupLogger.md">setupLogger</a> function in their main
@@ -31,27 +31,27 @@ will be added in production mode as well.</p>
 void setupLogger({
   String name,
   Level level,
-  List&lt;String&gt; globalTags,
+  List<String> globalTags,
   bool forceShowCodeLocation,
 }) {
-  &#47;&#47; set the log variable to the root logger and set the level to that
-  &#47;&#47; specified by level. We do this so subsequent calls to the log method
-  &#47;&#47; will not run the default setup method.
+  // set the log variable to the root logger and set the level to that
+  // specified by level. We do this so subsequent calls to the log method
+  // will not run the default setup method.
   log = Logger.root..level = level ?? Level.ALL;
 
-  &#47;&#47; connect to the logger writer here. If log has already been called this
-  &#47;&#47; method will be a noop. At this point, _logWriter will not be null
+  // connect to the logger writer here. If log has already been called this
+  // method will be a noop. At this point, _logWriter will not be null
   _connectToLogWriterIfNeeded();
 
   final loggerBaseName = name ??
-      Platform.script?.pathSegments?.lastWhere((_) =&gt; true, orElse: () =&gt; null);
+      Platform.script?.pathSegments?.lastWhere((_) => true, orElse: () => null);
 
-  &#47;&#47; Tags get appended to each log statement. We put the name, if present
-  &#47;&#47; as the first tag so it makes it easier to identify.
-  &#47;&#47; We remove any null values before sending them to the logger
-  final List&lt;String&gt; tags = []
+  // Tags get appended to each log statement. We put the name, if present
+  // as the first tag so it makes it easier to identify.
+  // We remove any null values before sending them to the logger
+  final List<String> tags = []
     ..addAll(globalTags ?? const [])
-    ..removeWhere((t) =&gt; t == null || t.isEmpty);
+    ..removeWhere((t) => t == null || t.isEmpty);
 
   bool inCheckedMode = false;
   assert(() {
