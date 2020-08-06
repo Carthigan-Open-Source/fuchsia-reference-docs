@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#30)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#31)*
 
 
 ### SubordinateTransfer {#fuchsia.hardware.i2c/Device.SubordinateTransfer}
@@ -40,7 +40,7 @@
         </tr></table>
 
 ## Device2 {#Device2}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#38)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#39)*
 
 
 ### Transfer {#fuchsia.hardware.i2c/Device2.Transfer}
@@ -95,7 +95,7 @@ read.</p>
 ## **STRUCTS**
 
 ### Device2_Transfer_Response {#Device2_Transfer_Response}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#57)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#58)*
 
 
 
@@ -111,7 +111,7 @@ read.</p>
 </table>
 
 ### Segment {#Segment}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#24)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#25)*
 
 <p>Segment header for a serialized SubordinateTransfer.
 TODO(ZX-3029): Avoid requiring serialization and have SubordinateTransfer take an argument of
@@ -172,7 +172,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Device2_Transfer_Result {#Device2_Transfer_Result}
-*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#57)*
+*Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#58)*
 
 
 <table>

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TapControl {#TapControl}
-*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#60)*
+*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#61)*
 
 <p>Ethertap driver interface.</p>
 
@@ -49,7 +49,7 @@ and no <code>device</code> is created.</p>
         </tr></table>
 
 ## TapDevice {#TapDevice}
-*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#45)*
+*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#46)*
 
 <p>Provides control over the created tap device. The lifetime of the device itself is tied to the
 channel over which this protocol is served, closing a <code>TapDevice</code> channel will trigger the
@@ -135,7 +135,7 @@ this event, containing the set parameters request arguments.</p>
 ## **STRUCTS**
 
 ### Config {#Config}
-*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#29)*
+*Defined in [fuchsia.hardware.ethertap/ethertap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethertap/ethertap.fidl#30)*
 
 <p>Configuration of an ethertap device.</p>
 

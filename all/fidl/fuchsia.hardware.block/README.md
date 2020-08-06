@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Block {#Block}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#80)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#83)*
 
 <p>Defines access to a device which is accessible in block-granularity chunks
 for reading and writing.</p>
@@ -251,7 +251,7 @@ this is going to move into the device FIDL API.</p>
 ## **STRUCTS**
 
 ### BlockInfo {#BlockInfo}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#26)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#27)*
 
 <p>Describes metatadata about a block device.</p>
 
@@ -301,7 +301,7 @@ Set to MAX_TRANSFER_UNBOUNDED if no such maximum exists.</p>
 </table>
 
 ### BlockStats {#BlockStats}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#46)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#48)*
 
 <p>Describes statistics about the operations on the block device since boot.
 storage_metrics.CallStat.bytes_transferred is number of bytes requested
@@ -377,7 +377,7 @@ to be transferred.</p>
 </table>
 
 ### VmoId {#VmoId}
-*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#69)*
+*Defined in [fuchsia.hardware.block/block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#72)*
 
 <p>A client-identifier to a VMO.
 This value may be utilized by clients to refer to a VMO which is being held
@@ -476,7 +476,7 @@ effectively exists no maximum for a single operation.</p>
 </td>
         </tr>
     <tr id="VMOID_INVALID">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#75">VMOID_INVALID</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block/block.fidl#78">VMOID_INVALID</a></td>
             <td>
                     <code>0</code>
                 </td>

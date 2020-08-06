@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/fuchsia-hardware-test/test.fidl#9)*
+*Defined in [fuchsia.hardware.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/fuchsia-hardware-test/test.fidl#10)*
 
 
 ### GetChannel {#fuchsia.hardware.test/Device.GetChannel}

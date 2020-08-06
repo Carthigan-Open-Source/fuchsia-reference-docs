@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## TestInterface {#TestInterface}
-*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl#17)*
+*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl#18)*
 
 <p>Test interface implemented by both C and LLCPP</p>
 
@@ -46,7 +46,7 @@
 ## **STRUCTS**
 
 ### SimpleStruct {#SimpleStruct}
-*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl#9)*
+*Defined in [fidl.test.llcpp.basictypes/basictypes.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/llcpp_interop_tests/basictypes.test.fidl#10)*
 
 
 

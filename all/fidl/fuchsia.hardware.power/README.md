@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Source {#Source}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#59)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#61)*
 
 
 ### GetBatteryInfo {#fuchsia.hardware.power/Source.GetBatteryInfo}
@@ -91,7 +91,7 @@ state is read via <code>GetPowerInfo</code>.</p>
 ## **STRUCTS**
 
 ### BatteryInfo {#BatteryInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#30)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#32)*
 
 
 
@@ -190,7 +190,7 @@ negative is discharging</p>
 </table>
 
 ### SourceInfo {#SourceInfo}
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#18)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#19)*
 
 
 
@@ -219,7 +219,7 @@ negative is discharging</p>
 ### BatteryUnit {#BatteryUnit}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#23)*
+*Defined in [fuchsia.hardware.power/power.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.power/power.fidl#24)*
 
 
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#73)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#76)*
 
 <p>Operation</p>
 <p>Packets are transmitted by writing data into the IO buffer and writing
@@ -355,7 +355,7 @@ obtained and an io buffer vmo has been registered.</p>
 ## **STRUCTS**
 
 ### Fifos {#Fifos}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#24)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#27)*
 
 
 
@@ -392,7 +392,7 @@ obtained and an io buffer vmo has been registered.</p>
 </table>
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#18)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#20)*
 
 
 
@@ -422,7 +422,7 @@ obtained and an io buffer vmo has been registered.</p>
 </table>
 
 ### MacAddress {#MacAddress}
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#9)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#10)*
 
 
 
@@ -450,7 +450,7 @@ obtained and an io buffer vmo has been registered.</p>
 ### DeviceStatus {#DeviceStatus}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#39)*
+*Defined in [fuchsia.hardware.ethernet/ethernet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#42)*
 
 
 
@@ -467,7 +467,7 @@ Type: <code>uint32</code>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="INFO_FEATURE_LOOPBACK">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#16">INFO_FEATURE_LOOPBACK</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#17">INFO_FEATURE_LOOPBACK</a></td>
             <td>
                     <code>4</code>
                 </td>
@@ -475,7 +475,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="INFO_FEATURE_SYNTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#15">INFO_FEATURE_SYNTH</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#16">INFO_FEATURE_SYNTH</a></td>
             <td>
                     <code>2</code>
                 </td>
@@ -483,7 +483,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="INFO_FEATURE_WLAN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#14">INFO_FEATURE_WLAN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#15">INFO_FEATURE_WLAN</a></td>
             <td>
                     <code>1</code>
                 </td>
@@ -491,7 +491,7 @@ Type: <code>uint32</code>
             <td></td>
         </tr>
     <tr id="MAX_CLIENT_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#44">MAX_CLIENT_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#47">MAX_CLIENT_NAME_LEN</a></td>
             <td>
                     <code>15</code>
                 </td>
@@ -500,7 +500,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="SET_CLIENT_NAME_MAX_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#48">SET_CLIENT_NAME_MAX_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#51">SET_CLIENT_NAME_MAX_LEN</a></td>
             <td>
                     <code>16</code>
                 </td>
@@ -510,7 +510,7 @@ null-terminator.</p>
 </td>
         </tr>
     <tr id="SIGNAL_STATUS">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#37">SIGNAL_STATUS</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ethernet/ethernet.fidl#40">SIGNAL_STATUS</a></td>
             <td>
                     <code>16777216</code>
                 </td>

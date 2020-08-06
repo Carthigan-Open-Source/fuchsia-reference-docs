@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#32)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#33)*
 
 <p>Interface for controlling a device created via RootDevice.CreateDevice</p>
 
@@ -81,7 +81,7 @@ the socket set by SetOutputSocket().</p>
 
 
 ## RootDevice {#RootDevice}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#53)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#54)*
 
 <p>Interface for creating devices within a devhost.</p>
 
@@ -124,7 +124,7 @@ If <code>name</code> contains a trailing &quot;.so&quot;, it will be removed.</p
         </tr></table>
 
 ## Test {#Test}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#23)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#24)*
 
 
 ### RunTests {#fuchsia.device.test/Test.RunTests}
@@ -159,7 +159,7 @@ the socket set by SetOutputSocket().</p>
 ## **STRUCTS**
 
 ### TestReport {#TestReport}
-*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#13)*
+*Defined in [fuchsia.device.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#14)*
 
 <p>Returns the result summary of a test run</p>
 
@@ -213,7 +213,7 @@ the socket set by SetOutputSocket().</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_NAME_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#46">MAX_DEVICE_NAME_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#47">MAX_DEVICE_NAME_LEN</a></td>
             <td>
                     <code>31</code>
                 </td>
@@ -222,7 +222,7 @@ the socket set by SetOutputSocket().</p>
 </td>
         </tr>
     <tr id="MAX_DEVICE_PATH_LEN">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#49">MAX_DEVICE_PATH_LEN</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.test/test.fidl#50">MAX_DEVICE_PATH_LEN</a></td>
             <td>
                     <code>1024</code>
                 </td>

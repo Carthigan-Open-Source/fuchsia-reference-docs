@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SkipBlock {#SkipBlock}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#76)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#78)*
 
 <p>SkipBlock is a layer on top of a raw NAND device that skips bad blocks, but provides no
 higher-level processing like wear leveling.</p>
@@ -182,7 +182,7 @@ range using either WriteBytes or Write method.</p>
 ## **STRUCTS**
 
 ### PartitionInfo {#PartitionInfo}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#12)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#13)*
 
 
 
@@ -215,7 +215,7 @@ range using either WriteBytes or Write method.</p>
 </table>
 
 ### ReadWriteOperation {#ReadWriteOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#21)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#23)*
 
 
 
@@ -256,7 +256,7 @@ range using either WriteBytes or Write method.</p>
 </table>
 
 ### WriteBytesOperation {#WriteBytesOperation}
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#54)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#56)*
 
 
 
@@ -313,7 +313,7 @@ Must be flash page aligned.</p>
 ### WriteBytesMode {#WriteBytesMode}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#32)*
+*Defined in [fuchsia.hardware.skipblock/skip-block.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.skipblock/skip-block.fidl#34)*
 
 
 

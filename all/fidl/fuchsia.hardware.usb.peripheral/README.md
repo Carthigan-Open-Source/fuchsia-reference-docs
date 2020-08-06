@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#49)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#50)*
 
 
 ### ClearFunctions {#fuchsia.hardware.usb.peripheral/Device.ClearFunctions}
@@ -75,7 +75,7 @@ At least one function descriptor must be provided.</p>
 
 
 ## Events {#Events}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#42)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#43)*
 
 <p>Events protocol that is used as a callback to inform the client
 of the completion of various server-side events.
@@ -113,7 +113,7 @@ method on the Device protocol.</p>
 ## **STRUCTS**
 
 ### DeviceDescriptor {#DeviceDescriptor}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#22)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#23)*
 
 <p>The fields in DeviceDescriptor match those in usb_descriptor_t in the USB specification,
 except for the string fields.</p>
@@ -208,7 +208,7 @@ except for the string fields.</p>
 </table>
 
 ### Device_SetConfiguration_Response {#Device_SetConfiguration_Response}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#55)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#56)*
 
 
 
@@ -217,7 +217,7 @@ except for the string fields.</p>
 </table>
 
 ### FunctionDescriptor {#FunctionDescriptor}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#14)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#15)*
 
 
 
@@ -255,7 +255,7 @@ except for the string fields.</p>
 ## **UNIONS**
 
 ### Device_SetConfiguration_Result {#Device_SetConfiguration_Result}
-*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#55)*
+*Defined in [fuchsia.hardware.usb.peripheral/usb-peripheral.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.usb.peripheral/usb-peripheral.fidl#56)*
 
 
 <table>
