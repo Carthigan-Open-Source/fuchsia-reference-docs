@@ -840,29 +840,17 @@ invocation with the current infor and state of each story known on the
 current device.</p>
 </li>
 <li>
-<p>Every time a change to StoryInfo is applied to the record of the story
-kept on the current device, including a new story created on another
-device becoming known on this device for the first time.</p>
+<p>Every time a change to StoryInfo is applied to the record of the story.</p>
 </li>
 <li>
-<p>Every time the StoryState of the story changes on this device. The
-StoryState on another device of a story known on this device is not made
-known on this device.</p>
-</li>
-<li>
-<p>Every time the StoryVisibilityState of the story changes on this device.
-The StoryVisibilityState on another device of a story known on this
-device is not made known on this device.</p>
-<p>I.e. if the story is started or stopped on <em>another</em> device, it does
-<em>not</em> cause an OnChange() call on <em>this</em> device. Cf. OnDelete() below.</p>
+<p>Every time the StoryState of the story changes.</p>
 </li>
 </ul>
 <p>The ID of the story the notifications are about are part of StoryInfo.</p>
 <p><code>story_state</code> is STOPPED if the story was just created or just became known
 on this device and was not yet started on the current device. It's RUNNING
 when the story is started on the current device.</p>
-<p><code>story_visibility_state</code> is DEFAULT until a mod on the current device
-requests for the visibility state to be changed.</p>
+<p><code>story_visibility_state</code> is deprecated and will always have a value of DEFAULT.</p>
 
 #### Request
 <table>
@@ -2284,30 +2272,19 @@ was called.</p>
 ### StoryVisibilityState {#StoryVisibilityState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/story_visibility_state.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_visibility_state.fidl#17)*
+*Defined in [fuchsia.modular/story_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_provider.fidl#77)*
 
-<p>Visibility state of a Story within the session shell.
-This state describes how a story should be displayed within the session shell,
-regardless of whether the story is in focus or not. Focus state and
-visibility state are orthogonal concepts.
-E.g A story can be out-of-focus and be in IMMERSIVE state at the same time
-if a user was playing a video, exits, then re-enters the story. The
-expectation in this scenario is that the story is in IMMERSIVE state upon
-re-enter.</p>
-<p>All state transitions are possible.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>DEFAULT</code></td>
             <td><code>1</code></td>
-            <td><p>Default state for a story.</p>
-</td>
+            <td></td>
         </tr><tr>
             <td><code>IMMERSIVE</code></td>
             <td><code>2</code></td>
-            <td><p>Full-screen user experience, e.g. playing a video.</p>
-</td>
+            <td></td>
         </tr></table>
 
 ### StoryVisualState {#StoryVisualState}
