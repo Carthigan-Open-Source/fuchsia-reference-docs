@@ -924,6 +924,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.virtualconsole/index">fuchsia.virtualconsole</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.vulkan.loader/index">fuchsia.vulkan.loader</a></td>
     <td></td>
 </tr>

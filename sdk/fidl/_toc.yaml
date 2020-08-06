@@ -453,6 +453,8 @@ toc:
     path: /reference/fidl/fuchsia.url
   - title: fuchsia.virtualaudio
     path: /reference/fidl/fuchsia.virtualaudio
+  - title: fuchsia.virtualconsole
+    path: /reference/fidl/fuchsia.virtualconsole
   - title: fuchsia.vulkan.loader
     path: /reference/fidl/fuchsia.vulkan.loader
   - title: fuchsia.weave
