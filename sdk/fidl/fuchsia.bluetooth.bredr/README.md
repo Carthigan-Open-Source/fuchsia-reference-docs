@@ -5,8 +5,39 @@
 
 ## **PROTOCOLS**
 
+## AudioDirectionExt {#AudioDirectionExt}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#96)*
+
+<p>Audio Priority Direction extension.
+Used to put the channel in a mode where A2DP packets are prioritized over other packets in the
+source or sink direction.</p>
+
+### SetPriority {#fuchsia.bluetooth.bredr/AudioDirectionExt.SetPriority}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>priority</code></td>
+            <td>
+                <code><a class='link' href='#A2dpDirectionPriority'>A2dpDirectionPriority</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#AudioDirectionExt_SetPriority_Result'>AudioDirectionExt_SetPriority_Result</a></code>
+            </td>
+        </tr></table>
+
 ## ConnectionReceiver {#ConnectionReceiver}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#82)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#102)*
 
 <p>Represents a service which is registered by this profile.  Closing this protocol will remove the
 service registration.</p>
@@ -211,7 +242,7 @@ are present on the peer record.</li>
     </table>
 
 ## Profile {#Profile}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#115)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#135)*
 
 <p>Service provides Bluetooth BR/EDR profiles a way to register a service definition, making a
 profile discoverable by peers. Registered services can receive L2CAP connections made to the
@@ -373,7 +404,7 @@ Dropping the <code>observer</code> will cease the updates from the server for th
     </table>
 
 ## SearchResults {#SearchResults}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#95)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#115)*
 
 <p>Represents an active search which can produce results when peers are connected.  Closing this
 protocol will result in the associated search not being performed on new connected peers.</p>
@@ -444,6 +475,15 @@ dropped if results are received while too many results are unacknowledged.</p>
         </tr>
 </table>
 
+### AudioDirectionExt_SetPriority_Response {#AudioDirectionExt_SetPriority_Response}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#97)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### ProfileDescriptor {#ProfileDescriptor}
 *Defined in [fuchsia.bluetooth.bredr/service.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/service.fidl#146)*
 
@@ -477,7 +517,7 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
 </table>
 
 ### Profile_Connect_Response {#Profile_Connect_Response}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#147)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#167)*
 
 
 
@@ -520,6 +560,30 @@ Usually used to describe a protocol endpoint in a ProtocolDescriptorList</p>
 
 
 ## **ENUMS**
+
+### A2dpDirectionPriority {#A2dpDirectionPriority}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#87)*
+
+<p>A2DP packet priority used in <code>AudioDirectionExt</code>. <code>NORMAL</code> should be used whenever audio is not
+streaming, and <code>SOURCE</code>/<code>SINK</code> should match the direction audio is being streamed.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NORMAL</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SOURCE</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>SINK</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
 
 ### ChannelMode {#ChannelMode}
 Type: <code>uint32</code>
@@ -782,10 +846,9 @@ Video Distribution Profile (VDP)</p>
 ### Channel {#Channel}
 
 
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#71)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#70)*
 
-<p>Used to return an opened channel. If there was an error in opening the channel, <code>Channel</code> will
-be empty. Otherwise, all fields will be present.</p>
+<p>A channel opened to a peer.</p>
 
 
 <table>
@@ -796,7 +859,8 @@ be empty. Otherwise, all fields will be present.</p>
             <td>
                 <code>handle&lt;socket&gt;</code>
             </td>
-            <td><p>Socket interface for sending/receiving SDUs on the channel.</p>
+            <td><p>Socket interface for sending/receiving SDUs on the channel.
+Missing if there was an error opening the channel, present otherwise.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -804,7 +868,8 @@ be empty. Otherwise, all fields will be present.</p>
             <td>
                 <code><a class='link' href='#ChannelMode'>ChannelMode</a></code>
             </td>
-            <td><p>Channel mode accepted by the peer.</p>
+            <td><p>Channel mode accepted by the peer.
+Present when <code>socket</code> is provided.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -812,7 +877,17 @@ be empty. Otherwise, all fields will be present.</p>
             <td>
                 <code>uint16</code>
             </td>
-            <td><p>Maximum SDU size the peer is capable of accepting.</p>
+            <td><p>Maximum SDU size the peer is capable of accepting.
+Present when <code>socket</code> is provided.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>ext_direction</code></td>
+            <td>
+                <code><a class='link' href='#AudioDirectionExt'>AudioDirectionExt</a></code>
+            </td>
+            <td><p>Audio Direction priority extension. See <code>AudioDirectionExt</code>.
+Present only if supported by the host.</p>
 </td>
         </tr></table>
 
@@ -1043,6 +1118,25 @@ All of these attributes should have an Attribute ID above 0x0200.</p>
 
 ## **UNIONS**
 
+### AudioDirectionExt_SetPriority_Result {#AudioDirectionExt_SetPriority_Result}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#97)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#AudioDirectionExt_SetPriority_Response'>AudioDirectionExt_SetPriority_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### ConnectParameters {#ConnectParameters}
 *Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#31)*
 
@@ -1159,7 +1253,7 @@ expresssed in DataElements.</p>
         </tr></table>
 
 ### Profile_Connect_Result {#Profile_Connect_Result}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#147)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#167)*
 
 
 <table>
@@ -1286,7 +1380,7 @@ Section 5</p>
 </td>
         </tr>
     <tr id="MAX_ATTRIBUTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#91">MAX_ATTRIBUTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#111">MAX_ATTRIBUTES</a></td>
             <td>
                     <code>512</code>
                 </td>
@@ -1315,7 +1409,7 @@ peer, it is truncated.</p>
 </td>
         </tr>
     <tr id="MAX_SERVICES_PER_ADVERTISEMENT">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#110">MAX_SERVICES_PER_ADVERTISEMENT</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#130">MAX_SERVICES_PER_ADVERTISEMENT</a></td>
             <td>
                     <code>32</code>
                 </td>
