@@ -205,6 +205,8 @@ toc:
     path: /reference/fidl/fidl.test.dart.benchmark
   - title: fidl.test.during
     path: /reference/fidl/fidl.test.during
+  - title: fidl.test.example.codingtables
+    path: /reference/fidl/fidl.test.example.codingtables
   - title: fidl.test.example.codingtablesdeps
     path: /reference/fidl/fidl.test.example.codingtablesdeps
   - title: fidl.test.frobinator
@@ -855,6 +857,8 @@ toc:
     path: /reference/fidl/fuchsia.validate.logs
   - title: fuchsia.virtualaudio
     path: /reference/fidl/fuchsia.virtualaudio
+  - title: fuchsia.virtualconsole
+    path: /reference/fidl/fuchsia.virtualconsole
   - title: fuchsia.virtualization
     path: /reference/fidl/fuchsia.virtualization
   - title: fuchsia.virtualization.hardware

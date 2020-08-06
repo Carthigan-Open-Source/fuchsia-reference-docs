@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### BoolArray256 {#BoolArray256}
-*Defined in [benchmarkfidlboolarray/benchmarkfidlboolarray_bool_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlboolarray_bool_array.gen.test.fidl#10)*
+*Defined in [benchmarkfidlboolarray/benchmarkfidlboolarray_bool_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlboolarray_bool_array.gen.test.fidl#9)*
 
 
 

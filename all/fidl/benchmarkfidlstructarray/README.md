@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### StructArray256 {#StructArray256}
-*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl#16)*
+*Defined in [benchmarkfidlstructarray/benchmarkfidlstructarray_struct_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlstructarray_struct_array.gen.test.fidl#15)*
 
 
 

@@ -27,6 +27,45 @@ changes from volume buttons and mute switches.</p>
 
 
 
+## DisplayBacklight {#DisplayBacklight}
+*Defined in [fuchsia.ui.policy/display_backlight.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/display_backlight.fidl#22)*
+
+<p>Manipulates global policy for display backlight. Serves as the main &quot;front
+end&quot; interface for usage by UX components; other protocols (such as
+fuchsia.ui.scenic.Session and fuchsia.hardware.display.Controller) act as
+implementation.</p>
+<p>Global Scope. All displays, in all display controllers, are affected uniformly.</p>
+<p>Effect Timing. This protocol does not guarantee a deadline by which the
+minimum value is applied to a display; it is best effort.</p>
+<p>Multiple clients. This protocol does not guarantee unique access to
+manipulate display backlight functionality.</p>
+<p>Reference. Related to fuchsia.hardware.display.Controller.</p>
+
+### SetMinimumRgb {#fuchsia.ui.policy/DisplayBacklight.SetMinimumRgb}
+
+<p>Submits a new minimum color channel value for display backlight.</p>
+<p>The valid range for a minimum value is [0, 255] (inclusive).  For a new
+minimum value M, each color channel's range will be limited to [M, 255].</p>
+<p>Flow control: The caller is allowed at most one in-flight
+|SetMinimumRgb| at at time. Subsequent calls must wait until the
+acknowledgment returns. Non-compliance results in channel closure.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>minimum_rgb</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## MediaButtonsListener {#MediaButtonsListener}
 *Defined in [fuchsia.ui.policy/device_listener.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.policy/device_listener.fidl#20)*
 

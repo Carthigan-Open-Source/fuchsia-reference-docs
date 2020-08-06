@@ -40,7 +40,7 @@
 </table>
 
 ### Union256Struct {#Union256Struct}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl#41)*
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl#40)*
 
 
 
@@ -180,7 +180,7 @@
         </tr></table>
 
 ### Union256 {#Union256}
-*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl#46)*
+*Defined in [benchmarkfidlunion/benchmarkfidlunion_union.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlunion_union.gen.test.fidl#44)*
 
 
 <table>

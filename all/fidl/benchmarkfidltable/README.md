@@ -205,7 +205,7 @@
 ### Table256 {#Table256}
 
 
-*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#46)*
+*Defined in [benchmarkfidltable/benchmarkfidltable_table.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidltable_table.gen.test.fidl#45)*
 
 
 

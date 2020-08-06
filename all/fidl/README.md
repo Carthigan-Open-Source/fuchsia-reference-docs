@@ -412,6 +412,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.example.codingtables/index">fidl.test.example.codingtables</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.example.codingtablesdeps/index">fidl.test.example.codingtablesdeps</a></td>
     <td></td>
 </tr>
@@ -1731,6 +1735,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.virtualaudio/index">fuchsia.virtualaudio</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.virtualconsole/index">fuchsia.virtualconsole</a></td>
     <td></td>
 </tr>
 <tr>
