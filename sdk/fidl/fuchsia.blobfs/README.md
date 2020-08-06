@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Blobfs {#Blobfs}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#16)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#17)*
 
 
 ### GetAllocatedRegions {#fuchsia.blobfs/Blobfs.GetAllocatedRegions}
@@ -66,7 +66,7 @@ any given time.</p>
         </tr></table>
 
 ## CorruptBlobHandler {#CorruptBlobHandler}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#26)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#27)*
 
 
 ### CorruptBlob {#fuchsia.blobfs/CorruptBlobHandler.CorruptBlob}
@@ -90,7 +90,7 @@ any given time.</p>
 ## **STRUCTS**
 
 ### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#10)*
+*Defined in [fuchsia.blobfs/blobfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.blobfs/blobfs.fidl#11)*
 
 <p>Describes contiguous run of allocated blocks.</p>
 

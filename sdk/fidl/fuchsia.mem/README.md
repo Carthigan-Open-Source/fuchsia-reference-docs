@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### Buffer {#Buffer}
-*Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/buffer.fidl#16)*
+*Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/buffer.fidl#17)*
 
 <p>A buffer for data whose size is not necessarily a multiple of the page
 size.</p>
@@ -92,7 +92,7 @@ physical size of the VMO.</p>
 ## **UNIONS**
 
 ### Data {#Data}
-*Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/buffer.fidl#36)*
+*Defined in [fuchsia.mem/buffer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mem/buffer.fidl#37)*
 
 <p>Binary data that might be stored inline or in a VMO.</p>
 <p>Useful for performance-sensitive protocols that sometimes receive small

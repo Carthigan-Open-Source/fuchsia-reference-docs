@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Minfs {#Minfs}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#55)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#57)*
 
 
 ### GetAllocatedRegions {#fuchsia.minfs/Minfs.GetAllocatedRegions}
@@ -119,7 +119,7 @@
 ## **STRUCTS**
 
 ### BlockRegion {#BlockRegion}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#49)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#51)*
 
 <p>Describes a contiguous run of allocated blocks.</p>
 
@@ -143,7 +143,7 @@
 </table>
 
 ### Metrics {#Metrics}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#11)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#12)*
 
 <p>Describes metrics about the running Minfs instance.</p>
 
@@ -215,7 +215,7 @@ The following fields track this information.</p>
 </table>
 
 ### MountState {#MountState}
-*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#30)*
+*Defined in [fuchsia.minfs/minfs.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.minfs/minfs.fidl#31)*
 
 
 

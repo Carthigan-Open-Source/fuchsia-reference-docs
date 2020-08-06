@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Partition {#Partition}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#21)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#22)*
 
 <p>Partition describes a region of one or more block devices, labelled
 with distinguishing identifiers.</p>
@@ -254,7 +254,7 @@ this is going to move into the device FIDL API.</p>
 ## **STRUCTS**
 
 ### GUID {#GUID}
-*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#14)*
+*Defined in [fuchsia.hardware.block.partition/partition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.block.partition/partition.fidl#15)*
 
 <p>A Globally Unique IDentifier, which may be utilized to identify
 a partition.</p>

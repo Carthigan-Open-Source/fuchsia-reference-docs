@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#99)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#104)*
 
 
 ### GetDeviceInfo {#fuchsia.hardware.thermal/Device.GetDeviceInfo}
@@ -312,7 +312,7 @@ device will notify on an event.</p>
 ## **STRUCTS**
 
 ### OperatingPoint {#OperatingPoint}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#32)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#33)*
 
 <p>scpi_opp_t is typedef'd to this.</p>
 
@@ -346,7 +346,7 @@ device will notify on an event.</p>
 </table>
 
 ### OperatingPointEntry {#OperatingPointEntry}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#42)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#44)*
 
 <p>scpi_opp_entry_t is typedef'd to this.</p>
 
@@ -372,7 +372,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalDeviceInfo {#ThermalDeviceInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#79)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#84)*
 
 
 
@@ -445,7 +445,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalInfo {#ThermalInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#50)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#53)*
 
 <p>Temperature units are degrees Celsius.</p>
 
@@ -495,7 +495,7 @@ device will notify on an event.</p>
 </table>
 
 ### ThermalTemperatureInfo {#ThermalTemperatureInfo}
-*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#64)*
+*Defined in [fuchsia.hardware.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.thermal/thermal.fidl#68)*
 
 <p>Temperature units are degrees Celsius.</p>
 
