@@ -300,6 +300,10 @@ Type: <code>uint32</code>
             <td><code>3</code></td>
             <td></td>
         </tr><tr>
+            <td><code>FACTORY_DATA_RESET</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>SESSION_FAILURE</code></td>
             <td><code>4</code></td>
             <td><p>Sessionmgr has failed.</p>
