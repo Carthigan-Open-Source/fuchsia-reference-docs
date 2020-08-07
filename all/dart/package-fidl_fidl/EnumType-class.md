@@ -16,7 +16,7 @@
 
 ## Constructors
 
-[EnumType](../package-fidl_fidl/EnumType/EnumType.md) ({[FidlType](../package-fidl_fidl/FidlType-class.md)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)> type, [EnumFactory](../package-fidl_fidl/EnumFactory.md)&lt;T> ctor})
+[EnumType](../package-fidl_fidl/EnumType/EnumType.md) ({[FidlType](../package-fidl_fidl/FidlType-class.md)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)> type, [Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)> values, [EnumFactory](../package-fidl_fidl/EnumFactory.md)&lt;T> ctor})
 
    
 _const_ 
@@ -45,6 +45,11 @@ A representation of the runtime type of the object.
 _read-only, inherited_
 
 ##### [type](../package-fidl_fidl/EnumType/type.md) &#8594; [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)>
+
+   
+_final_
+
+##### [values](../package-fidl_fidl/EnumType/values.md) &#8594; [Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)>
 
    
 _final_

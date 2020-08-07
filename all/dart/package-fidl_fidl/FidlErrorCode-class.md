@@ -11,6 +11,11 @@
    
 
 
+##### fidlInvalidEnumValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlNonNullableTypeWithNullValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
