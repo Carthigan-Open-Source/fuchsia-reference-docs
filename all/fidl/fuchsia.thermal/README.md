@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Actor {#Actor}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#59)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#104)*
 
 <p>The protocol to receive thermal state updates from the fuchsia.thermal/Controller.</p>
 
@@ -55,7 +55,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
     </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#34)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#49)*
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
 
@@ -113,17 +113,118 @@ time these points are crossed within the normalized range. The vector must:
             </td>
         </tr></table>
 
+### Subscribe2 {#fuchsia.thermal/Controller.Subscribe2}
+
+<p>Subscribes with the Controller to receive thermal state changes on the specified
+[fuchsia.thermal/Actor] proxy handle.</p>
+<p>The current thermal state will be sent immediately, with all subsequent state changes
+occuring based on the changing system thermal load and specified <code>trip_points</code>.</p>
+<p>A TripPoint is activated when the thermal load is &gt;= to its <code>high</code> value and deactivated
+when the thermal load drops below its <code>low</code> value. The Actor's thermal state is set to 1
+greater than the index of the highest active thermal state, or 0 if none are active.</p>
+<ul>
+<li>request <code>actor</code> a [fuchsia.thermal/Actor] proxy to handle the SetThermalState callbacks</li>
+<li>request <code>actor_type</code> a [fuchsia.thermal/ActorType] value to indicate the type of
+subsystem this actor is representing. The Controller may leverage this extra
+information to thermally limit only specific subsystems as needed.</li>
+<li>request <code>trip_points</code> a vector of <code>TripPoint</code>s specifying when the Actor should be
+transitioned between thermal states. The vector must:
+<ul>
+<li>have length in the range [1 - MAX_TRIP_POINT_COUNT]</li>
+<li>elementwise satisfy <code>low</code> &lt;= <code>high</code></li>
+<li>be monotonically increasing: <code>high[i]</code> &lt; <code>low[i+1]</code></li>
+<li>elementwise have <code>low</code> and <code>high</code> values in the range [1 - MAX_THERMAL_LOAD]
+Failure to meet these conditions will cause [fuchsia.thermal/Error].INVALID_ARGUMENTS to
+be returned.</li>
+</ul>
+</li>
+</ul>
+<ul>
+<li>error a [fuchsia.thermal/Error] value indicating the reason (if any) that Subscribe failed</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>actor</code></td>
+            <td>
+                <code><a class='link' href='#Actor'>Actor</a></code>
+            </td>
+        </tr><tr>
+            <td><code>actor_type</code></td>
+            <td>
+                <code><a class='link' href='#ActorType'>ActorType</a></code>
+            </td>
+        </tr><tr>
+            <td><code>trip_points</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#TripPoint'>TripPoint</a>&gt;[100]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Controller_Subscribe2_Result'>Controller_Subscribe2_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
-### Controller_Subscribe_Response {#Controller_Subscribe_Response}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#55)*
+### Controller_Subscribe2_Response {#Controller_Subscribe2_Response}
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#100)*
 
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Controller_Subscribe_Response {#Controller_Subscribe_Response}
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#72)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### TripPoint {#TripPoint}
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#37)*
+
+<p>Configuration for a single trip point. The trip point will be activated when the thermal load
+is greater than or equal to <code>high</code>, and deactivated when it is less than <code>low</code>.</p>
+<p><code>low</code> must be less than or equal to <code>high</code> as specified by
+[fuchsia.thermal/Controller.Subscribe2]. Hysteresis is achieved by setting <code>low &lt; high</code>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>low</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The next-lowest (less limited) thermal state will be activated when thermal load is less
+than <code>low</code>.</p>
+</td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>high</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>The next-highest (more limited) thermal state will be activated when thermal load is
+greater than or equal to <code>high</code>.</p>
+</td>
+            <td>No default</td>
+        </tr>
 </table>
 
 
@@ -177,8 +278,27 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Controller_Subscribe2_Result {#Controller_Subscribe2_Result}
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#100)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Controller_Subscribe2_Response'>Controller_Subscribe2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Controller_Subscribe_Result {#Controller_Subscribe_Result}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#55)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#72)*
 
 
 <table>
