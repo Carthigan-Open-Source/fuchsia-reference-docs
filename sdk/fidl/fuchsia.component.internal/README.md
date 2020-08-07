@@ -26,7 +26,13 @@
             <td>
                 <code>bool</code>
             </td>
-            <td></td>
+            <td><p>If true, component manager will be in debug mode. In this mode, component manager
+provides the <code>BlockingEventSource</code> protocol and exposes this protocol. Component
+manager will not start until it is resumed by a call to
+<code>BlockingEventSource.StartComponentTree</code>.</p>
+<p>This is done so that an external component (say an integration test) can subscribe
+to events before the root component has started.</p>
+</td>
         </tr></table>
 
 
