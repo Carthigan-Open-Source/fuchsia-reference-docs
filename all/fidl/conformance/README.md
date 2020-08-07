@@ -3,12 +3,6 @@
 # conformance
 
 
-## **PROTOCOLS**
-
-## EthernetDevice {#EthernetDevice}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#19)*
-
-
 
 
 ## **STRUCTS**
@@ -138,7 +132,7 @@
 </table>
 
 ### FileGetAttrResponse {#FileGetAttrResponse}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#49)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#46)*
 
 
 
@@ -310,7 +304,7 @@
 </table>
 
 ### Int64Struct {#Int64Struct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#54)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#51)*
 
 
 
@@ -326,7 +320,7 @@
 </table>
 
 ### InterfaceConfig {#InterfaceConfig}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#27)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#24)*
 
 
 
@@ -812,7 +806,7 @@
 </table>
 
 ### NodeAttributes {#NodeAttributes}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#39)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#36)*
 
 
 
@@ -3768,7 +3762,7 @@
 </table>
 
 ### TestAddEthernetDeviceRequest {#TestAddEthernetDeviceRequest}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#32)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#29)*
 
 
 
@@ -3798,7 +3792,7 @@
 </table>
 
 ### TestFlexibleXUnionInStruct {#TestFlexibleXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#93)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#90)*
 
 
 
@@ -3814,7 +3808,7 @@
 </table>
 
 ### TestInlineXUnionInStruct {#TestInlineXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#77)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#74)*
 
 
 
@@ -3844,7 +3838,7 @@
 </table>
 
 ### TestOptionalXUnionInStruct {#TestOptionalXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#83)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#80)*
 
 
 
@@ -3874,7 +3868,7 @@
 </table>
 
 ### TestStrictXUnionInStruct {#TestStrictXUnionInStruct}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#89)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#86)*
 
 
 
@@ -5226,7 +5220,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### IpAddressConfig {#IpAddressConfig}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#22)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#19)*
 
 
 <table>
@@ -5347,7 +5341,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SampleStrictXUnion {#SampleStrictXUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#71)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#68)*
 
 
 <table>
@@ -5372,7 +5366,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SampleXUnion {#SampleXUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#65)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#62)*
 
 
 <table>
@@ -5397,7 +5391,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SimpleUnion {#SimpleUnion}
-*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#58)*
+*Defined in [conformance/mix_and_match.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/mix_and_match.test.fidl#55)*
 
 
 <table>
