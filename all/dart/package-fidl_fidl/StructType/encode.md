@@ -14,15 +14,7 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset) {
-  final int count = members.length;
-  final List<Object> values = value.$fields;
-  if (values.length != count) {
-    throw FidlError(
-        'Unexpected number of members for $T. Expected $count. Got ${values.length}');
-  }
-  for (int i = 0; i < count; ++i) {
-    members[i].encode(encoder, values[i], offset);
-  }
+  value.$encode(members, encoder, offset);
 }
 ```
 

@@ -18,16 +18,16 @@ void encode(Encoder encoder, T value, int offset) {
   int maxOrdinal = 0;
   final fields = value.$fields
     ..forEach((ordinal, field) {
-    if (!members.containsKey(ordinal)) {
-      throw FidlError(
-          'Cannot encode unknown table member with ordinal: $ordinal');
-    }
-    if (field != null) {
-      if (maxOrdinal < ordinal) {
-        maxOrdinal = ordinal;
+      if (!members.containsKey(ordinal)) {
+        throw FidlError(
+            'Cannot encode unknown table member with ordinal: $ordinal');
       }
-    }
-  });
+      if (field != null) {
+        if (maxOrdinal < ordinal) {
+          maxOrdinal = ordinal;
+        }
+      }
+    });
 
   // Header.
   encoder
