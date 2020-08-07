@@ -816,6 +816,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.tracing.kernel/index">fuchsia.tracing.kernel</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.tracing.provider/index">fuchsia.tracing.provider</a></td>
     <td></td>
 </tr>
