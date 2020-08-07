@@ -895,7 +895,7 @@ will close).</p>
 
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#10)*
+*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#30)*
 
 <p>Manages resources on a specific sysmem heap.</p>
 
@@ -1006,6 +1006,26 @@ the heap can get the vmo's koid for the heap's mapping.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
+
+### OnRegister {#fuchsia.sysmem/Heap.OnRegister}
+
+<p>This event is triggered when the Heap is registered. Properties
+of this Heap will be sent to the sysmem device in the event.</p>
+<p>Implementations should guarantee that this event should be sent
+immediately when it binds to a channel, and this event should be
+triggered only once per Heap instance.</p>
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>properties</code></td>
+            <td>
+                <code><a class='link' href='#HeapProperties'>HeapProperties</a></code>
+            </td>
+        </tr></table>
 
 ## SecureMem {#SecureMem}
 *Defined in [fuchsia.sysmem/secure_mem.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/secure_mem.fidl#27)*
@@ -2585,6 +2605,67 @@ Compatible with ZX_PIXEL_FORMAT_GRAY_8 and ZX_PIXEL_FORMAT_MONO_8.</p>
         </tr></table>
 
 
+
+## **TABLES**
+
+### CoherencyDomainSupport {#CoherencyDomainSupport}
+
+
+*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#15)*
+
+<p>Sysmem Heaps can have different support for different coherency
+domains. This table contains the support status for each coherency
+domain of a Heap.</p>
+<p>Each member property should correspond to a coherency domain defined
+in the CoherencyDomain enum.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>cpu_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>ram_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>inaccessible_supported</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### HeapProperties {#HeapProperties}
+
+
+*Defined in [fuchsia.sysmem/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/heap.fidl#24)*
+
+<p>Memory properties for a sysmem Heap.
+Heaps send its properties to sysmem device at registration time based
+on which sysmem can select the correct Heap to use.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>coherency_domain_support</code></td>
+            <td>
+                <code><a class='link' href='#CoherencyDomainSupport'>CoherencyDomainSupport</a></code>
+            </td>
+            <td><p>Status of support for coherency domains.</p>
+</td>
+        </tr></table>
 
 
 
