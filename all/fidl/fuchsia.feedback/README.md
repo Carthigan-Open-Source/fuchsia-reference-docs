@@ -485,8 +485,14 @@ human or a program that interacts with the device on behalf of a human, such as 
         </tr><tr>
             <td><code>SESSION_FAILURE</code></td>
             <td><code>12</code></td>
-            <td><p>The device rebooted becuase of an issue with a session or because the session manager was
+            <td><p>The device rebooted because of an issue with a session or because the session manager was
 unable to  recover from an error.</p>
+</td>
+        </tr><tr>
+            <td><code>SYSTEM_FAILURE</code></td>
+            <td><code>13</code></td>
+            <td><p>The device rebooted because a core component was unable to recover from an error, e.g., the
+system manager crashed.</p>
 </td>
         </tr></table>
 

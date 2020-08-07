@@ -32,6 +32,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="benchmarkfidlenumarraynondense/index">benchmarkfidlenumarraynondense</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="benchmarkfidlfloatarray/index">benchmarkfidlfloatarray</a></td>
     <td></td>
 </tr>
@@ -1213,10 +1217,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.modular.session/index">fuchsia.modular.session</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.modular.storymodel/index">fuchsia.modular.storymodel</a></td>
     <td></td>
 </tr>
 <tr>
