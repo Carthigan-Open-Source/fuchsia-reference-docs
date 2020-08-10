@@ -392,7 +392,7 @@ no effect (the client may retry by obtaining another protocol handle).</p>
         </tr></table>
 
 ## Configuration {#Configuration}
-*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl#37)*
+*Defined in [fuchsia.bluetooth.sys/configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/configuration.fidl#43)*
 
 <p>Protocol to configure parameters and features for the core Bluetooth system. These settings
 apply to all bt-host drivers known to the system.</p>
@@ -1638,6 +1638,17 @@ Connectable&quot; mode.</p>
             <td><p>If true then enable BR/EDR connectable mode, if false disable it. If not present, leaves
 the current value unchanged. When enabled, bt-host devices are put into BR/EDR page scan
 mode and accept connections.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>le_security_mode</code></td>
+            <td>
+                <code><a class='link' href='#LeSecurityMode'>LeSecurityMode</a></code>
+            </td>
+            <td><p>If present then sets the LE Security mode of the Host Subsystem, if not present leaves the
+current value unchanged. See BT Core Spec v5.2 Vol. 3 Part C 10.2 for more details. If
+present and set to Secure Connections Only mode, any active connections not meeting the
+requirements of Secure Connections Only mode are disconnected.</p>
 </td>
         </tr></table>
 
