@@ -1413,11 +1413,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.scpi/index">fuchsia.scpi</a></td>
-    <td> System Control Power Interface
-</td>
-</tr>
-<tr>
     <td><a href="fuchsia.security.codelabsmartdoor/index">fuchsia.security.codelabsmartdoor</a></td>
     <td></td>
 </tr>
