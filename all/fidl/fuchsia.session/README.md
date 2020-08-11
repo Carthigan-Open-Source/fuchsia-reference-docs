@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ElementController {#ElementController}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#39)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#37)*
 
 
 ### GetAnnotations {#fuchsia.session/ElementController.GetAnnotations}
@@ -60,7 +60,7 @@
         </tr></table>
 
 ## ElementManager {#ElementManager}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#22)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#20)*
 
 <p>The ElementManager is responsible for service requests to add elements to a
 session.</p>
@@ -278,34 +278,6 @@ instance serving the view can be terminated.</p>
 
 ## **STRUCTS**
 
-### AdditionalCapabilities {#AdditionalCapabilities}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#85)*
-
-<p>Provides a list of capabilities to be offered to a proposed element, and a Directory from which
-another component can connect to the implementations of those capabilities.</p>
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>paths</code></td>
-            <td>
-                <code>vector&lt;string&gt;</code>
-            </td>
-            <td><p>A list of capabilities by absolute path name, relative to the given host_directory (for
-example, &quot;/svc/fuchsia.util.SomeService&quot;).</p>
-</td>
-            <td>No default</td>
-        </tr><tr>
-            <td><code>host_directory</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
-            </td>
-            <td><p>The <code>Directory</code> from which the capabilities are served.</p>
-</td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### Annotation {#Annotation}
 *Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#22)*
 
@@ -336,7 +308,7 @@ own conventions.</p>
 </table>
 
 ### ElementController_GetAnnotations_Response {#ElementController_GetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#45)*
 
 
 
@@ -352,7 +324,7 @@ own conventions.</p>
 </table>
 
 ### ElementController_SetAnnotations_Response {#ElementController_SetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#44)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#42)*
 
 
 
@@ -361,7 +333,7 @@ own conventions.</p>
 </table>
 
 ### ElementManager_ProposeElement_Response {#ElementManager_ProposeElement_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#36)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#34)*
 
 
 
@@ -443,7 +415,7 @@ Type: <code>uint32</code>
 ### ProposeElementError {#ProposeElementError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#51)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#49)*
 
 <p>Errors which can be returned when attempting to add elements to a session.</p>
 
@@ -511,7 +483,7 @@ Type: <code>uint32</code>
 ### ElementSpec {#ElementSpec}
 
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#62)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#60)*
 
 <p>Describes an Element to be added to a session.</p>
 
@@ -533,18 +505,6 @@ Type: <code>uint32</code>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
             <td><p>Initial metadata on the element. Optional.</p>
-</td>
-        </tr><tr>
-            <td>3</td>
-            <td><code>additional_capabilities</code></td>
-            <td>
-                <code><a class='link' href='#AdditionalCapabilities'>AdditionalCapabilities</a></code>
-            </td>
-            <td><p>Requests the Element Manager forward the given capabilities to the component at launch.
-The Element Manager should forward these capabilities to the relevant Runner, and the
-Runner should expose these capabilities to the launched component's incoming namespace.
-(This mechanism allows backward compatibility for Runners to launch v1 (<code>.cmx</code>) components
-that require additional services.)</p>
 </td>
         </tr></table>
 
@@ -619,7 +579,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ## **UNIONS**
 
 ### ElementController_GetAnnotations_Result {#ElementController_GetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#47)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#45)*
 
 
 <table>
@@ -638,7 +598,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### ElementController_SetAnnotations_Result {#ElementController_SetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#44)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#42)*
 
 
 <table>
@@ -657,7 +617,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### ElementManager_ProposeElement_Result {#ElementManager_ProposeElement_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#36)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#34)*
 
 
 <table>
