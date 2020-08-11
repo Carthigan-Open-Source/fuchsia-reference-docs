@@ -167,6 +167,11 @@ unavailable.
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
             </td>
         </tr><tr>
+            <td><code>byte_count</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr><tr>
             <td><code>otp_data</code></td>
             <td>
                 <code>handle&lt;vmo&gt;</code>
