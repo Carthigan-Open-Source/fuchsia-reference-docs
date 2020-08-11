@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Diagnostic {#Diagnostic}
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#127)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#131)*
 
 <p>Diagnostic information exported by Overnet peers.
 This interface is additionally exported to the Overnet mesh.</p>
@@ -658,6 +658,22 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
             </td>
             <td><p>A string saying something about the runtime environment of a node</p>
 </td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>binary</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>The name of the binary containing Overnet</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>hostname</code></td>
+            <td>
+                <code>string[32]</code>
+            </td>
+            <td><p>The hostname of the device running Overnet</p>
+</td>
         </tr></table>
 
 ### PeerConnectionDiagnosticInfo {#PeerConnectionDiagnosticInfo}
@@ -847,7 +863,7 @@ Currently used: 'fuchsia', 'linux', 'mac'</p>
 ### ProbeResult {#ProbeResult}
 
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#105)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#109)*
 
 <p>Composition of results from Diagnostic/Probe.</p>
 
@@ -1124,7 +1140,7 @@ over its wire format. Transfer rights are always assumed present.</p>
 ### ProbeSelector {#ProbeSelector}
 Type: <code>uint64</code>
 
-*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#115)*
+*Defined in [fuchsia.overnet.protocol/diagnostic.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet.protocol/diagnostic.fidl#119)*
 
 <p>Selector bits for what to probe during Diagnostic/Probe.</p>
 
