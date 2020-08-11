@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.midi/midi.fidl#16)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.midi/midi.fidl#17)*
 
 
 ### GetInfo {#fuchsia.hardware.midi/Device.GetInfo}
@@ -34,7 +34,7 @@
 ## **STRUCTS**
 
 ### Info {#Info}
-*Defined in [fuchsia.hardware.midi/midi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.midi/midi.fidl#8)*
+*Defined in [fuchsia.hardware.midi/midi.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.midi/midi.fidl#9)*
 
 <p>Describes what type of MIDI device an implementation of Device represents</p>
 
