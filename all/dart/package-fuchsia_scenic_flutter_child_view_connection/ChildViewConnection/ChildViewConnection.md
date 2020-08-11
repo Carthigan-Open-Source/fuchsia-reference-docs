@@ -4,19 +4,23 @@
 
 
 
-ChildViewConnection(dynamic viewHolderToken, {[ChildViewConnectionCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onAvailable, [ChildViewConnectionCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onUnavailable, [ChildViewConnectionStateCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md) onStateChanged})
+ChildViewConnection(dynamic viewHolderToken, {dynamic viewRef, [ChildViewConnectionCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onAvailable, [ChildViewConnectionCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionCallback.md) onUnavailable, [ChildViewConnectionStateCallback](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnectionStateCallback.md) onStateChanged, [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) usePlatformView: false})
 
 <p>Creates this connection from a ViewHolderToken.</p>
 
 ## Implementation
 
 ```dart
-ChildViewConnection(ViewHolderToken viewHolderToken,
-    {ChildViewConnectionCallback onAvailable,
-    ChildViewConnectionCallback onUnavailable,
-    ChildViewConnectionStateCallback onStateChanged})
-    : assert(viewHolderToken?.value != null) {
-  if (viewHolderToken.value.isValid) {
+ChildViewConnection(
+  this.viewHolderToken, {
+  this.viewRef,
+  this.onAvailable,
+  this.onUnavailable,
+  this.onStateChanged,
+  this.usePlatformView = false,
+})  : assert(viewHolderToken?.value != null),
+      assert(viewRef == null || viewRef.reference.handle.isValid) {
+  if (viewHolderToken.value.isValid && !usePlatformView) {
     _sceneHost = SceneHost(
         viewHolderToken.value.passHandle(),
         (onAvailable == null)

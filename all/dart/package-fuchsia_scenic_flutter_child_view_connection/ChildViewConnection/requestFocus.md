@@ -14,7 +14,9 @@ this connection.</p>
 
 ```dart
 void requestFocus() {
-  // TODO(SCN-1186): Use new mechanism to implement RequestFocus.
+  assert(viewRef != null);
+  final args = <String, dynamic>{'viewRef': viewRef.reference.handle.handle};
+  _platformViewChannel.invokeMethod('View.requestFocus', args);
 }
 ```
 
