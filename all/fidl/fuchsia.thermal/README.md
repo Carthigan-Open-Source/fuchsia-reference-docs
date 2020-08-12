@@ -55,7 +55,7 @@ ranges, which are defined based on the Actor's specified <code>trip_points</code
     </table>
 
 ## Controller {#Controller}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#49)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#48)*
 
 <p>A protocol providing the API for a client service to subscribe to receive thermal state updates.</p>
 
@@ -119,9 +119,10 @@ time these points are crossed within the normalized range. The vector must:
 [fuchsia.thermal/Actor] proxy handle.</p>
 <p>The current thermal state will be sent immediately, with all subsequent state changes
 occuring based on the changing system thermal load and specified <code>trip_points</code>.</p>
-<p>A TripPoint is activated when the thermal load is &gt;= to its <code>high</code> value and deactivated
-when the thermal load drops below its <code>low</code> value. The Actor's thermal state is set to 1
-greater than the index of the highest active thermal state, or 0 if none are active.</p>
+<p>A TripPoint is activated when the thermal load is greater than or equal to its <code>activate_at</code>
+value and deactivated when the thermal load drops below its <code>deactivate_below</code> value. The
+Actor's thermal state is set to 1 greater than the index of the highest active trip point,
+or 0 if none are active.</p>
 <ul>
 <li>request <code>actor</code> a [fuchsia.thermal/Actor] proxy to handle the SetThermalState callbacks</li>
 <li>request <code>actor_type</code> a [fuchsia.thermal/ActorType] value to indicate the type of
@@ -188,7 +189,7 @@ be returned.</li>
 </table>
 
 ### Controller_Subscribe_Response {#Controller_Subscribe_Response}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#72)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#71)*
 
 
 
@@ -197,31 +198,30 @@ be returned.</li>
 </table>
 
 ### TripPoint {#TripPoint}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#37)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#38)*
 
 <p>Configuration for a single trip point. The trip point will be activated when the thermal load
-is greater than or equal to <code>high</code>, and deactivated when it is less than <code>low</code>.</p>
-<p><code>low</code> must be less than or equal to <code>high</code> as specified by
-[fuchsia.thermal/Controller.Subscribe2]. Hysteresis is achieved by setting <code>low &lt; high</code>.</p>
+is greater than or equal to <code>activate_at</code>, and deactivated when it is less than
+<code>deactivate_below</code>.</p>
+<p>See [fuchsia.thermal/Controller.Subscribe2] for the relationship between trip points and thermal
+states.</p>
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>low</code></td>
+            <td><code>deactivate_below</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The next-lowest (less limited) thermal state will be activated when thermal load is less
-than <code>low</code>.</p>
+            <td><p>The trip point will be deactivated when thermal load drops below this value.</p>
 </td>
             <td>No default</td>
         </tr><tr>
-            <td><code>high</code></td>
+            <td><code>activate_at</code></td>
             <td>
                 <code>uint32</code>
             </td>
-            <td><p>The next-highest (more limited) thermal state will be activated when thermal load is
-greater than or equal to <code>high</code>.</p>
+            <td><p>The trip point will be activated when thermal load is greater than or equal to this value.</p>
 </td>
             <td>No default</td>
         </tr>
@@ -298,7 +298,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Controller_Subscribe_Result {#Controller_Subscribe_Result}
-*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#72)*
+*Defined in [fuchsia.thermal/thermal.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.thermal/thermal.fidl#71)*
 
 
 <table>
