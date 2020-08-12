@@ -79,6 +79,33 @@
             </td>
         </tr></table>
 
+### SetDriveStrength {#fuchsia.hardware.gpio/Gpio.SetDriveStrength}
+
+<p>Sets the drive strength of the GPIO.
+actual_ds_ua is always &gt;= ds_ua. If ds_ua is larger than max value, the drive strength will be set to the max value.
+Return error if unable to set drive strength. actual_ds_ua is not set in this case.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>ds_ua</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Gpio_SetDriveStrength_Result'>Gpio_SetDriveStrength_Result</a></code>
+            </td>
+        </tr></table>
+
 ### Write {#fuchsia.hardware.gpio/Gpio.Write}
 
 <p>Sets the current value of the GPIO (any non-zero value maps to 1).</p>
@@ -136,6 +163,22 @@
             <td><code>value</code></td>
             <td>
                 <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Gpio_SetDriveStrength_Response {#Gpio_SetDriveStrength_Response}
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#33)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>actual_ds_ua</code></td>
+            <td>
+                <code>uint64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -235,6 +278,25 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#Gpio_Read_Response'>Gpio_Read_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Gpio_SetDriveStrength_Result {#Gpio_SetDriveStrength_Result}
+*Defined in [fuchsia.hardware.gpio/gpio.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.gpio/gpio.fidl#33)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Gpio_SetDriveStrength_Response'>Gpio_SetDriveStrength_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
