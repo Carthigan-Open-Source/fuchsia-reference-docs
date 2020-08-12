@@ -33,6 +33,26 @@ to the screen's color adjustment matrix.</p>
 
 <p>Control provides an interface to manage the brightness component.</p>
 
+### GetMaxAbsoluteBrightness {#fuchsia.ui.brightness/Control.GetMaxAbsoluteBrightness}
+
+<p>Gets the maximum supported backlight brightness in nits, if known.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Control_GetMaxAbsoluteBrightness_Result'>Control_GetMaxAbsoluteBrightness_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetAutoBrightness {#fuchsia.ui.brightness/Control.SetAutoBrightness}
 
 <p>Turns the auto-brightness mode on.
@@ -193,7 +213,7 @@ This call implements the Hanging Get protocol.</p>
 ## **STRUCTS**
 
 ### BrightnessPoint {#BrightnessPoint}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#58)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#61)*
 
 <p>A tuple representing a point on the auto-brightness curve
 Ambient_lux and nits must be positive values.</p>
@@ -218,7 +238,7 @@ Ambient_lux and nits must be positive values.</p>
 </table>
 
 ### BrightnessTable {#BrightnessTable}
-*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#65)*
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#68)*
 
 <p>A set of points defining the auto-brightness curve.
 The ambient_lux values must be monotonically increasing.</p>
@@ -229,6 +249,22 @@ The ambient_lux values must be monotonically increasing.</p>
             <td><code>points</code></td>
             <td>
                 <code>vector&lt;<a class='link' href='#BrightnessPoint'>BrightnessPoint</a>&gt;[50]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Control_GetMaxAbsoluteBrightness_Response {#Control_GetMaxAbsoluteBrightness_Response}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#56)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>max_brightness</code></td>
+            <td>
+                <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -264,6 +300,27 @@ This field may be omitted to disable color adjustment.</p>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### Control_GetMaxAbsoluteBrightness_Result {#Control_GetMaxAbsoluteBrightness_Result}
+*Defined in [fuchsia.ui.brightness/brightness.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.brightness/brightness.fidl#56)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Control_GetMaxAbsoluteBrightness_Response'>Control_GetMaxAbsoluteBrightness_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
