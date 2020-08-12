@@ -1,0 +1,17 @@
+
+# $ordinal property
+
+
+
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) $ordinal
+  
+
+
+
+## Implementation
+
+```dart
+int get $ordinal;
+```
+
+

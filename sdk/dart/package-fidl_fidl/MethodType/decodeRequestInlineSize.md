@@ -1,0 +1,19 @@
+
+# decodeRequestInlineSize method
+
+
+
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) decodeRequestInlineSize
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder)
+
+
+
+## Implementation
+
+```dart
+int decodeRequestInlineSize(Decoder decoder) {
+  return requestInlineSize;
+}
+```
+
+

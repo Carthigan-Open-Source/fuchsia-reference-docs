@@ -1,0 +1,18 @@
+
+# VM_CAN_MAP_READ constant
+
+
+[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const VM_CAN_MAP_READ
+  
+
+
+
+## Implementation
+
+```dart
+static const int VM_CAN_MAP_READ = (1 << 7)
+
+
+```
+
+

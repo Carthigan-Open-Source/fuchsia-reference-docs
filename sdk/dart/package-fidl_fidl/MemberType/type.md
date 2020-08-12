@@ -1,0 +1,18 @@
+
+# type property
+
+
+[FidlType](../../package-fidl_fidl/FidlType-class.md) type
+  
+_final_
+
+
+## Implementation
+
+```dart
+final FidlType type
+
+
+```
+
+

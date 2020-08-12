@@ -1,0 +1,361 @@
+
+# fidl library
+
+
+
+## Classes
+
+##### [ArrayType](../package-fidl_fidl/ArrayType-class.md)&lt;T extends [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)>
+
+ 
+
+##### [AsyncBinding](../package-fidl_fidl/AsyncBinding-class.md)&lt;T>
+
+Listens for messages and dispatches them to an implementation of <code>T</code>. 
+
+##### [AsyncProxy](../package-fidl_fidl/AsyncProxy-class.md)&lt;T>
+
+Sends messages to a remote implementation of <code>T</code> 
+
+##### [AsyncProxyController](../package-fidl_fidl/AsyncProxyController-class.md)&lt;T>
+
+A controller for Future based proxies. 
+
+##### [Binding](../package-fidl_fidl/Binding-class.md)&lt;T>
+
+Listens for messages and dispatches them to an implementation of T. 
+
+##### [Bits](../package-fidl_fidl/Bits-class.md)
+
+ 
+
+##### [BitsType](../package-fidl_fidl/BitsType-class.md)&lt;T extends [Bits](../package-fidl_fidl/Bits-class.md)>
+
+ 
+
+##### [BoolType](../package-fidl_fidl/BoolType-class.md)
+
+ 
+
+##### [ChannelType](../package-fidl_fidl/ChannelType-class.md)
+
+ 
+
+##### [Decoder](../package-fidl_fidl/Decoder-class.md)
+
+ 
+
+##### [Encoder](../package-fidl_fidl/Encoder-class.md)
+
+ 
+
+##### [Enum](../package-fidl_fidl/Enum-class.md)
+
+ 
+
+##### [EnumType](../package-fidl_fidl/EnumType-class.md)&lt;T extends [Enum](../package-fidl_fidl/Enum-class.md)>
+
+ 
+
+##### [EnvelopeHeader](../package-fidl_fidl/EnvelopeHeader-class.md)
+
+ 
+
+##### [EventPairType](../package-fidl_fidl/EventPairType-class.md)
+
+ 
+
+##### [FidlType](../package-fidl_fidl/FidlType-class.md)&lt;T>
+
+ 
+
+##### [Float32Type](../package-fidl_fidl/Float32Type-class.md)
+
+ 
+
+##### [Float64Type](../package-fidl_fidl/Float64Type-class.md)
+
+ 
+
+##### [HandleType](../package-fidl_fidl/HandleType-class.md)
+
+ 
+
+##### [Int8Type](../package-fidl_fidl/Int8Type-class.md)
+
+ 
+
+##### [Int16Type](../package-fidl_fidl/Int16Type-class.md)
+
+ 
+
+##### [Int32Type](../package-fidl_fidl/Int32Type-class.md)
+
+ 
+
+##### [Int64Type](../package-fidl_fidl/Int64Type-class.md)
+
+ 
+
+##### [InterfaceHandle](../package-fidl_fidl/InterfaceHandle-class.md)&lt;T>
+
+A channel over which messages from interface T can be sent. [...](../package-fidl_fidl/InterfaceHandle-class.md)
+
+##### [InterfaceHandleType](../package-fidl_fidl/InterfaceHandleType-class.md)&lt;T>
+
+ 
+
+##### [InterfacePair](../package-fidl_fidl/InterfacePair-class.md)&lt;T>
+
+ 
+
+##### [InterfaceRequest](../package-fidl_fidl/InterfaceRequest-class.md)&lt;T>
+
+A channel over which messages from interface T can be received. [...](../package-fidl_fidl/InterfaceRequest-class.md)
+
+##### [InterfaceRequestType](../package-fidl_fidl/InterfaceRequestType-class.md)&lt;T>
+
+ 
+
+##### [MemberType](../package-fidl_fidl/MemberType-class.md)&lt;T>
+
+ 
+
+##### [Message](../package-fidl_fidl/Message-class.md)
+
+ 
+
+##### [MethodType](../package-fidl_fidl/MethodType-class.md)
+
+ 
+
+##### [NullableFidlType](../package-fidl_fidl/NullableFidlType-class.md)&lt;T>
+
+ 
+
+##### [PointerType](../package-fidl_fidl/PointerType-class.md)&lt;T>
+
+ 
+
+##### [Proxy](../package-fidl_fidl/Proxy-class.md)&lt;T>
+
+Sends messages to a remote implementation of <code>T</code> 
+
+##### [ProxyController](../package-fidl_fidl/ProxyController-class.md)&lt;T>
+
+The control plane for an interface proxy. [...](../package-fidl_fidl/ProxyController-class.md)
+
+##### [ProxyError](../package-fidl_fidl/ProxyError-class.md)
+
+The object that <code>ProxyController&lt;T&gt;.error</code> completes with when there is
+an error. 
+
+##### [Service](../package-fidl_fidl/Service-class.md)
+
+Representation of a service that all <code>T</code> implementations should extend from. 
+
+##### [ServiceData](../package-fidl_fidl/ServiceData-class.md)&lt;T>
+
+Exposes the ability to get a hold of the service runtime name and bindings. 
+
+##### [SocketType](../package-fidl_fidl/SocketType-class.md)
+
+ 
+
+##### [StatusType](../package-fidl_fidl/StatusType-class.md)
+
+ 
+
+##### [StringType](../package-fidl_fidl/StringType-class.md)
+
+ 
+
+##### [Struct](../package-fidl_fidl/Struct-class.md)
+
+ 
+
+##### [StructType](../package-fidl_fidl/StructType-class.md)&lt;T extends [Struct](../package-fidl_fidl/Struct-class.md)>
+
+ 
+
+##### [Table](../package-fidl_fidl/Table-class.md)
+
+ 
+
+##### [TableType](../package-fidl_fidl/TableType-class.md)&lt;T extends [Table](../package-fidl_fidl/Table-class.md)>
+
+ 
+
+##### [Uint8Type](../package-fidl_fidl/Uint8Type-class.md)
+
+ 
+
+##### [Uint16Type](../package-fidl_fidl/Uint16Type-class.md)
+
+ 
+
+##### [Uint32Type](../package-fidl_fidl/Uint32Type-class.md)
+
+ 
+
+##### [Uint64Type](../package-fidl_fidl/Uint64Type-class.md)
+
+ 
+
+##### [UnknownRawData](../package-fidl_fidl/UnknownRawData-class.md)
+
+ 
+
+##### [UnknownRawDataType](../package-fidl_fidl/UnknownRawDataType-class.md)
+
+This encodes/decodes the UnknowRawData assuming it is in an envelope, i.e.
+payload bytes followed directly by handles. 
+
+##### [VectorType](../package-fidl_fidl/VectorType-class.md)&lt;T extends [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)>
+
+ 
+
+##### [VmoType](../package-fidl_fidl/VmoType-class.md)
+
+ 
+
+##### [XUnion](../package-fidl_fidl/XUnion-class.md)
+
+ 
+
+##### [XUnionType](../package-fidl_fidl/XUnionType-class.md)&lt;T extends [XUnion](../package-fidl_fidl/XUnion-class.md)>
+
+ 
+
+
+
+
+## Constants
+
+##### [epitaphOrdinal](../package-fidl_fidl/epitaphOrdinal-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kAllocAbsent](../package-fidl_fidl/kAllocAbsent-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kAllocPresent](../package-fidl_fidl/kAllocPresent-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kHandleAbsent](../package-fidl_fidl/kHandleAbsent-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kHandlePresent](../package-fidl_fidl/kHandlePresent-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kMagicNumberInitial](../package-fidl_fidl/kMagicNumberInitial-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kMessageFlagOffset](../package-fidl_fidl/kMessageFlagOffset-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kMessageHeaderSize](../package-fidl_fidl/kMessageHeaderSize-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kMessageMagicOffset](../package-fidl_fidl/kMessageMagicOffset-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kMessageOrdinalOffset](../package-fidl_fidl/kMessageOrdinalOffset-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+##### [kMessageTxidOffset](../package-fidl_fidl/kMessageTxidOffset-constant.md) const [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+
+   
+
+
+
+
+
+## Enums
+
+##### [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+ 
+
+##### [InterfaceState](../package-fidl_fidl/InterfaceState-class.md)
+
+The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> can be in. 
+
+
+## Typedefs
+
+##### [BitsFactory](../package-fidl_fidl/BitsFactory.md)&lt;T>([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) value) T
+
+   
+
+
+##### [EnumFactory](../package-fidl_fidl/EnumFactory.md)&lt;T>([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) value) T
+
+   
+
+
+##### [EpitaphHandler](../package-fidl_fidl/EpitaphHandler.md)([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) statusCode) void
+
+   
+
+
+##### [MessageSink](../package-fidl_fidl/MessageSink.md)([Message](../package-fidl_fidl/Message-class.md) message) void
+
+   
+
+
+##### [StructFactory](../package-fidl_fidl/StructFactory.md)&lt;T>([List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[Object](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html)> argv) T
+
+   
+
+
+##### [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T>([Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), dynamic> argv) T
+
+   
+
+
+##### [XUnionFactory](../package-fidl_fidl/XUnionFactory.md)&lt;T>([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) index, [Object](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html) data) T
+
+   
+
+
+
+## Exceptions / Errors
+
+##### [FidlError](../package-fidl_fidl/FidlError-class.md)
+
+ 
+
+##### [FidlRangeCheckError](../package-fidl_fidl/FidlRangeCheckError-class.md)
+
+ 
+
+##### [FidlStateException](../package-fidl_fidl/FidlStateException-class.md)
+
+An exception that's thrown if an <a href="../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding</a> or <a href="../package-fidl_fidl/AsyncProxy-class.md">AsyncProxy</a> isn't in the required
+state for the requested operation. 
+
+##### [MethodException](../package-fidl_fidl/MethodException-class.md)&lt;T>
+
+ 
+
+
