@@ -973,7 +973,7 @@ interface channel will close instead of returning a result.</p>
         </tr></table>
 
 ## SystemStateTransition {#SystemStateTransition}
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#28)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#13)*
 
 <p>Provides protocol for managing driver manager and all the devices during a
 system state transition.</p>
@@ -985,9 +985,7 @@ On Success, the system power state is cached. The next time
 driver_manager's stop event is triggered, driver_manager suspends
 the system to &quot;state&quot;.
 Returns ZX_ERR_INVALID_ARGS if the system power state is not a shutdown/reboot
-state(SYSTEM_POWER_STATE_POWEROFF, SYSTEM_POWER_STATE_REBOOT,
-SYSTEM_POWER_STATE_REBOOT_BOOTLOADER,
-SYSTEM_POWER_STATE_REBOOT_RECOVERY, SYSTEM_POWER_STATE_MEXEC)
+state(POWEROFF, REBOOT, REBOOT_BOOTLOADER, REBOOT_RECOVERY, MEXEC)
 Returns ZX_ERR_BAD_STATE if driver_manager is unable to save the state.
 Each time the api is called the termination state is updated and cached.</p>
 
@@ -1391,7 +1389,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### SystemStateTransition_SetTerminationSystemState_Response {#SystemStateTransition_SetTerminationSystemState_Response}
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#39)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#22)*
 
 
 
@@ -1438,44 +1436,6 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr>
             <td><code>ERR_INTERNAL</code></td>
-            <td><code>7</code></td>
-            <td></td>
-        </tr></table>
-
-### SystemPowerState {#SystemPowerState}
-Type: <code>uint8</code>
-
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#14)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>SYSTEM_POWER_STATE_FULLY_ON</code></td>
-            <td><code>1</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT</code></td>
-            <td><code>2</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT_BOOTLOADER</code></td>
-            <td><code>3</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_REBOOT_RECOVERY</code></td>
-            <td><code>4</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_POWEROFF</code></td>
-            <td><code>5</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_MEXEC</code></td>
-            <td><code>6</code></td>
-            <td></td>
-        </tr><tr>
-            <td><code>SYSTEM_POWER_STATE_SUSPEND_RAM</code></td>
             <td><code>7</code></td>
             <td></td>
         </tr></table>
@@ -1791,7 +1751,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SystemStateTransition_SetTerminationSystemState_Result {#SystemStateTransition_SetTerminationSystemState_Result}
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#39)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#22)*
 
 
 <table>
@@ -1905,14 +1865,6 @@ Type: <code>uint32</code>
                 <td><code>uint32</code></td>
             <td><p>Maximum number of fragments that a composite device can have</p>
 </td>
-        </tr>
-    <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#23">MAX_SYSTEM_POWER_STATES</a></td>
-            <td>
-                    <code>7</code>
-                </td>
-                <td><code>uint32</code></td>
-            <td></td>
         </tr>
     <tr id="METADATA_BYTES_MAX">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/coordinator.fidl#44">METADATA_BYTES_MAX</a></td>
