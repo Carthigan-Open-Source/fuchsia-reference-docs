@@ -184,8 +184,9 @@ the event of multiple errors.</p>
         </tr><tr>
             <td><code>INVALID_OPTIONS</code></td>
             <td><code>2</code></td>
-            <td><p>If there are required options (or option values in conflict), provided
-via the CheckOptions table to CheckNow, this error will be returned.</p>
+            <td><p>If there are required arguments or options (or option values in
+conflict), provided via the CheckOptions table to CheckNow, this error
+will be returned.</p>
 </td>
         </tr><tr>
             <td><code>ALREADY_IN_PROGRESS</code></td>
