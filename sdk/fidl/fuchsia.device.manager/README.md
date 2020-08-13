@@ -973,7 +973,7 @@ interface channel will close instead of returning a result.</p>
         </tr></table>
 
 ## SystemStateTransition {#SystemStateTransition}
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#27)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#28)*
 
 <p>Provides protocol for managing driver manager and all the devices during a
 system state transition.</p>
@@ -997,7 +997,7 @@ Each time the api is called the termination state is updated and cached.</p>
     <tr>
             <td><code>state</code></td>
             <td>
-                <code><a class='link' href='#SystemPowerState'>SystemPowerState</a></code>
+                <code><a class='link' href='../fuchsia.hardware.power.statecontrol/'>fuchsia.hardware.power.statecontrol</a>/<a class='link' href='../fuchsia.hardware.power.statecontrol/#SystemPowerState'>SystemPowerState</a></code>
             </td>
         </tr></table>
 
@@ -1391,7 +1391,7 @@ Each time the api is called the termination state is updated and cached.</p>
 </table>
 
 ### SystemStateTransition_SetTerminationSystemState_Response {#SystemStateTransition_SetTerminationSystemState_Response}
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#38)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#39)*
 
 
 
@@ -1445,7 +1445,7 @@ Type: <code>uint32</code>
 ### SystemPowerState {#SystemPowerState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#13)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#14)*
 
 
 
@@ -1791,7 +1791,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### SystemStateTransition_SetTerminationSystemState_Result {#SystemStateTransition_SetTerminationSystemState_Result}
-*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#38)*
+*Defined in [fuchsia.device.manager/system-state-transition.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#39)*
 
 
 <table>
@@ -1907,7 +1907,7 @@ Type: <code>uint32</code>
 </td>
         </tr>
     <tr id="MAX_SYSTEM_POWER_STATES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#22">MAX_SYSTEM_POWER_STATES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.device.manager/system-state-transition.fidl#23">MAX_SYSTEM_POWER_STATES</a></td>
             <td>
                     <code>7</code>
                 </td>
