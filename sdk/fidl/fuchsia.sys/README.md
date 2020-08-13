@@ -271,7 +271,7 @@ to explicitly identify the realm below.</p>
         </tr></table>
 
 ## Launcher {#Launcher}
-*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#80)*
+*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#81)*
 
 <p>An interface for creating component instances.</p>
 <p>Typically obtained via <code>Environment.GetLauncher</code>.</p>
@@ -590,9 +590,10 @@ ease the transition from the previous component interfaces.</p>
             <td>
                 <code>handle&lt;channel&gt;?</code>
             </td>
-            <td><p>The interface request for a Directory that is passed through to the
-component and arrives in the component as its <code>directory_request</code>
-interface request.</p>
+            <td><p>The interface request for a Directory that points at the &quot;svc/&quot; subdirectory
+of the component's outgoing directory channel. The channel CANNOT be used
+to connect to other directories (such as &quot;debug/&quot; or &quot;diagnostics/&quot;) the component
+publishes in their outgoing directory.</p>
 </td>
             <td>No default</td>
         </tr><tr>
@@ -688,7 +689,7 @@ component, or &quot;data&quot; for a flutter/dart component.</p>
 </table>
 
 ### ServiceList {#ServiceList}
-*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#63)*
+*Defined in [fuchsia.sys/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys/launcher.fidl#64)*
 
 
 
