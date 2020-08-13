@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CodecFactory {#CodecFactory}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#258)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#278)*
 
 
 ### CreateDecoder {#fuchsia.mediacodec/CodecFactory.CreateDecoder}
@@ -69,7 +69,7 @@
 ## **STRUCTS**
 
 ### CodecDescription {#CodecDescription}
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#223)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#243)*
 
 
 
@@ -140,7 +140,7 @@
 ### CodecType {#CodecType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#218)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#238)*
 
 
 
@@ -222,6 +222,7 @@ decoder, but this boolean must be true for a decoder to accept and
 propagate timestamp values.</p>
 <p>This must be true when creating a video encoder, or the CodecFactory
 channel will close.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -245,6 +246,7 @@ will close.</p>
 (require_can_stream_bytes_input true), the client must feed a decoder
 separate AUs.  This means the client cannot have parts of two separate AUs
 in the same packet, unless require_can_stream_bytes_input is true.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -259,6 +261,7 @@ require_can_find_start without require_can_stream_bytes_input is invalid.</p>
 <p>With require_can_stream_bytes_input true but require_can_find_start false,
 the client must start the first packet with the start of an AU, but can
 send a stream of bytes after that.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>5</td>
@@ -273,6 +276,7 @@ state.</p>
 able to handle damaged input without closing the Codec channel.  Such a
 Codec is encouraged, but not required, to also satisfy requirements of
 require_report_all_detected_errors.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -307,6 +311,7 @@ discard damaged data vs. producing corresponding damaged output.  Only that
 the codec will set error_detected_* bools to true when appropriate.</p>
 <p>Regardless of this setting, not all timestamp_ish values provided on input
 are guaranteed to show up on output.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>7</td>
@@ -314,7 +319,9 @@ are guaranteed to show up on output.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>If true, require that the returned codec is HW-accelerated.</p>
+            <td><p>If true, require that the returned codec is HW-accelerated.  See also
+<code>require_sw</code>.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>8</td>
@@ -346,6 +353,7 @@ The main intent of this field is to avoid giving an innocent client using
 default value of false here a codec that can't properly handle split
 headers.  This is not an attempt at a mechanism to fully work around a
 codec that doesn't handle split headers.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr><tr>
             <td>9</td>
@@ -371,12 +379,26 @@ reject non-secure buffers on input.</p>
 on input by closing the StreamProcessor channel.</p>
 <p>If secure_input_mode ON, secure_output_mode must also be ON.</p>
 </td>
+        </tr><tr>
+            <td>11</td>
+            <td><code>require_sw</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, require that the returned codec is entirely SW-based, not
+HW-accelerated (other than possibly using vector CPU instructions).
+This can be useful for testing purposes or other special scenarios, but
+is not recommended for performance-sensitive scenarios.  Also, some
+builds may lack a SW-based decoder for some formats.  See also
+<code>require_hw</code>.</p>
+<p>If not set, defaults to false.</p>
+</td>
         </tr></table>
 
 ### CreateEncoder_Params {#CreateEncoder_Params}
 
 
-*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#204)*
+*Defined in [fuchsia.mediacodec/codec_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.mediacodec/codec_factory.fidl#223)*
 
 <p>Parameters used to request an encoder.</p>
 
@@ -401,6 +423,7 @@ format details for the encoder to use when reading buffers.</p>
                 <code>bool</code>
             </td>
             <td><p>If true, require that the returned codec is HW-accelerated.</p>
+<p>If not set, defaults to false.</p>
 </td>
         </tr></table>
 
