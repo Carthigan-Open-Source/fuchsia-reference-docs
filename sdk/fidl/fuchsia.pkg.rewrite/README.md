@@ -241,7 +241,7 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
 <p>Advances the iterator and returns the next batch of rules.</p>
 <ul>
 <li>response <code>rules</code> a vector of <a class='link' href='#Rule'>Rule</a> rules. Will return an empty
-vector when there are no more rules.</li>
+vector and then close the channel when there are no more rules.</li>
 </ul>
 
 #### Request
