@@ -14,7 +14,7 @@
 ### Config {#Config}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#7)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#13)*
 
 
 
@@ -33,6 +33,77 @@ manager will not start until it is resumed by a call to
 <p>This is done so that an external component (say an integration test) can subscribe
 to events before the root component has started.</p>
 </td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>list_children_batch_size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>How many children, maximum, are returned by a call to <code>Realm.ChildIterator.next()</code>.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>security_policy</code></td>
+            <td>
+                <code><a class='link' href='#SecurityPolicy'>SecurityPolicy</a></code>
+            </td>
+            <td><p>Security policy configuration.</p>
+</td>
+        </tr></table>
+
+### JobPolicyAllowlists {#JobPolicyAllowlists}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#37)*
+
+<p>Allowlists for Zircon job policy.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>ambient_mark_vmo_exec</code></td>
+            <td>
+                <code>vector&lt;string&gt;[128]</code>
+            </td>
+            <td><p>Absolute monikers for components allowed to be given the ZX_POL_AMBIENT_MARK_VMO_EXEC job
+policy.</p>
+<p>Components must request this policy by including &quot;job_policy_ambient_mark_vmo_exec: true&quot; in
+their CML's <code>program</code> section and must be using the ELF runner.
+This is equivalent to the v1 'deprecated-ambient-replace-as-executable' feature.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>main_process_critical</code></td>
+            <td>
+                <code>vector&lt;string&gt;[128]</code>
+            </td>
+            <td><p>Absolute monikers for components allowed to have their original process marked as critical
+to component_manager's job.</p>
+<p>Components must request this critical marking by including &quot;main_process_critical: true&quot; in
+their CML's <code>program</code> section and must be using the ELF runner.</p>
+</td>
+        </tr></table>
+
+### SecurityPolicy {#SecurityPolicy}
+
+
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#31)*
+
+<p>Runtime security policy.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>job_policy</code></td>
+            <td>
+                <code><a class='link' href='#JobPolicyAllowlists'>JobPolicyAllowlists</a></code>
+            </td>
+            <td><p>Allowlists for Zircon job policy.</p>
+</td>
         </tr></table>
 
 
@@ -40,6 +111,22 @@ to events before the root component has started.</p>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ALLOWLIST_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#11">MAX_ALLOWLIST_SIZE</a></td>
+            <td>
+                    <code>128</code>
+                </td>
+                <td><code>uint64</code></td>
+            <td><p>The maximum size of the JobPolicyAllowlists entries.
+This value is currently set arbitrarily.</p>
+</td>
+        </tr>
+    
+</table>
 
 
 
