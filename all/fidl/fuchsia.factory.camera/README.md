@@ -263,6 +263,29 @@ Has no effect if the mode is not set to MANUAL.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+### SetBypassMode {#fuchsia.factory.camera/Isp.SetBypassMode}
+
+<p>Sets the bypass mode.</p>
+<ul>
+<li>request <code>on</code> True to enable 19:4 (16-bit) bypass mode, outputting raw sensor bits</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>on</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### SetExposure {#fuchsia.factory.camera/Isp.SetExposure}
 
 <p>Sets the parameters for the sensor's manual exposure settings.</p>
