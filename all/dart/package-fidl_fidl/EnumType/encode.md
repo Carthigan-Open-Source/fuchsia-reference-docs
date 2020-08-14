@@ -14,14 +14,8 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset) {
-  // TODO(fxb/8008): Use _throwIfNotNullable instead once null enums are disallowed
-  if (value == null)
-    throw FidlError('Invalid enum value', FidlErrorCode.fidlInvalidEnumValue);
-  final int v = value.$value;
-  if (!values.containsKey(v))
-    throw FidlError(
-        'Invalid enum value: $v', FidlErrorCode.fidlInvalidEnumValue);
-  type.encode(encoder, v, offset);
+  if (value == null) _throwIfNotNullable(false);
+  type.encode(encoder, value.$value, offset);
 }
 ```
 

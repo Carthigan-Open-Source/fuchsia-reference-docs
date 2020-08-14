@@ -14,11 +14,7 @@ _override_
 ```dart
 @override
 T decode(Decoder decoder, int offset) {
-  final int v = type.decode(decoder, offset);
-  if (!values.containsKey(v))
-    throw FidlError(
-        'Invalid enum value: $v', FidlErrorCode.fidlInvalidEnumValue);
-  return ctor(v);
+  return ctor(type.decode(decoder, offset));
 }
 ```
 
