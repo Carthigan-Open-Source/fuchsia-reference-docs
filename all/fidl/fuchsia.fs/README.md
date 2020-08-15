@@ -132,6 +132,10 @@ Type: <code>uint32</code>
             <td><code>2657701153</code></td>
             <td></td>
         </tr><tr>
+            <td><code>FACTORYFS</code></td>
+            <td><code>510217505</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>MINFS</code></td>
             <td><code>1852394785</code></td>
             <td></td>
