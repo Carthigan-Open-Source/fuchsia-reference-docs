@@ -162,7 +162,7 @@
 
 
 ## PerformanceCounterAccess {#PerformanceCounterAccess}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#209)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#211)*
 
 <p>This protocol is implemented by ZX_PROTOCOL_GPU_PERFORMANCE_COUNTERS devices.</p>
 
@@ -188,7 +188,7 @@ Primary.EnablePerformanceCounterAccess.</p>
         </tr></table>
 
 ## PerformanceCounterEvents {#PerformanceCounterEvents}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#215)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#217)*
 
 
 ### OnPerformanceCounterReadCompleted {#fuchsia.gpu.magma/PerformanceCounterEvents.OnPerformanceCounterReadCompleted}
@@ -229,7 +229,7 @@ when the reads are completed.</p>
         </tr></table>
 
 ## Primary {#Primary}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#85)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#87)*
 
 
 ### AccessPerformanceCounters {#fuchsia.gpu.magma/Primary.AccessPerformanceCounters}
@@ -758,7 +758,7 @@ Buffers will also be implicitly unmapped when released.</p>
 ## **STRUCTS**
 
 ### BufferOffset {#BufferOffset}
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#79)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#81)*
 
 
 
@@ -798,14 +798,16 @@ Buffers will also be implicitly unmapped when released.</p>
             <td>
                 <code>uint32</code>
             </td>
-            <td></td>
+            <td><p>Index of the resource containing instructions to start the command buffer.</p>
+</td>
             <td>No default</td>
         </tr><tr>
             <td><code>batch_start_offset</code></td>
             <td>
-                <code>uint32</code>
+                <code>uint64</code>
             </td>
-            <td></td>
+            <td><p>Starting offset within the resource.</p>
+</td>
             <td>No default</td>
         </tr>
 </table>
@@ -1004,7 +1006,7 @@ Type: <code>uint32</code>
 ### ResultFlags {#ResultFlags}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#73)*
+*Defined in [fuchsia.gpu.magma/magma.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#75)*
 
 
 
@@ -1040,7 +1042,7 @@ the GPU being in protected mode for part of the time.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr id="PerfCountPoolId">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#71">PerfCountPoolId</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.gpu.magma/magma.fidl#73">PerfCountPoolId</a></td>
             <td>
                 <code>uint64</code></td>
             <td><p>Performance counter pools contain byte ranges of buffers. Whenever a performance counter dump is

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Buttons {#Buttons}
-*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.buttons/buttons.fidl#20)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.buttons/buttons.fidl#24)*
 
 <p>Protocol for other devices to get the state of buttons and register for
 notifications of state change.</p>
@@ -97,7 +97,7 @@ in subsequent calls are removed.
 ## **STRUCTS**
 
 ### Buttons_RegisterNotify_Response {#Buttons_RegisterNotify_Response}
-*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.buttons/buttons.fidl#33)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.buttons/buttons.fidl#37)*
 
 
 
@@ -135,8 +135,24 @@ Type: <code>uint8</code>
             <td><code>3</code></td>
             <td></td>
         </tr><tr>
-            <td><code>MAX</code></td>
+            <td><code>PLAY_PAUSE</code></td>
             <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>KEY_A</code></td>
+            <td><code>5</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>KEY_M</code></td>
+            <td><code>6</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CAM_MUTE</code></td>
+            <td><code>7</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>MAX</code></td>
+            <td><code>8</code></td>
             <td></td>
         </tr></table>
 
@@ -147,7 +163,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### Buttons_RegisterNotify_Result {#Buttons_RegisterNotify_Result}
-*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.buttons/buttons.fidl#33)*
+*Defined in [fuchsia.buttons/buttons.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.buttons/buttons.fidl#37)*
 
 
 <table>
