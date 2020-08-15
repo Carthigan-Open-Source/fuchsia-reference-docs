@@ -483,7 +483,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
         </tr><tr>
             <td><code>features</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Features'>Features</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -574,7 +574,7 @@ unspecified IPv4 address (0.0.0.0).</p>
         </tr><tr>
             <td><code>features</code></td>
             <td>
-                <code>uint32</code>
+                <code><a class='link' href='../fuchsia.hardware.ethernet/'>fuchsia.hardware.ethernet</a>/<a class='link' href='../fuchsia.hardware.ethernet/#Features'>Features</a></code>
             </td>
             <td></td>
             <td>No default</td>
