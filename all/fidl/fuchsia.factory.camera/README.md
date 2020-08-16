@@ -10,25 +10,6 @@
 
 <p>This interface provides access to factory-only functionality in the ISP driver.</p>
 
-### BindIspChannel {#fuchsia.factory.camera/Controller.BindIspChannel}
-
-<p>Retrieve a channel to the ISP.</p>
-<ul>
-<li>request <code>isp_req</code> The request to bind to the ISP interface.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>isp_req</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='#Isp'>Isp</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ### CaptureFrames {#fuchsia.factory.camera/Controller.CaptureFrames}
 
 <p>Instructs the device to capture a frame from the stream, and write it to disk.</p>
@@ -136,7 +117,7 @@ This is safe to call even if there are no active streams.</p>
 
 
 ## Isp {#Isp}
-*Defined in [fuchsia.factory.camera/factory.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/factory/factory.test.fidl#65)*
+*Defined in [fuchsia.factory.camera/factory.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/camera/bin/factory/factory.test.fidl#58)*
 
 <p>This interface provides access to factory-only functionality in the ISP driver.</p>
 
