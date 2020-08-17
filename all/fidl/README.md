@@ -893,6 +893,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power/index">fuchsia.hardware.power</a></td>
     <td></td>
 </tr>
