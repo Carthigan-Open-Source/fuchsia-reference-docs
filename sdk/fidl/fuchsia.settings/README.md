@@ -544,7 +544,7 @@ will be closed.</p>
         </tr></table>
 
 ## Light {#Light}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#82)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#81)*
 
 
 ### SetLightGroupValues {#fuchsia.settings/Light.SetLightGroupValues}
@@ -926,7 +926,7 @@ will be closed.</p>
 </table>
 
 ### Light_SetLightGroupValues_Response {#Light_SetLightGroupValues_Response}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#107)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#106)*
 
 
 
@@ -1165,7 +1165,7 @@ maximum number that the hour indicator will ever show.</p>
 ### LightError {#LightError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#66)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#65)*
 
 
 
@@ -1703,7 +1703,7 @@ fields.</p>
 ### LightGroup {#LightGroup}
 
 
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#48)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#47)*
 
 <p>Information about a controllable light group. A group may have one or more
 lights.</p>
@@ -2044,10 +2044,9 @@ depending on the light's LightType.</p>
         </tr><tr>
             <td><code>brightness</code></td>
             <td>
-                <code>uint8</code>
+                <code>float64</code>
             </td>
-            <td><p>Lights with LightType.BRIGHTNESS will have this value, an integer from 0
-to 255, where 0 means the light is off.</p>
+            <td><p>Lights with LightType.BRIGHTNESS will have this value, an floating point value from 0.0 to 1.0, where 0 means the light is off.</p>
 </td>
         </tr><tr>
             <td><code>color</code></td>
@@ -2062,7 +2061,7 @@ INVALID_VALUE.</p>
         </tr></table>
 
 ### Light_SetLightGroupValues_Result {#Light_SetLightGroupValues_Result}
-*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#107)*
+*Defined in [fuchsia.settings/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.settings/light.fidl#106)*
 
 
 <table>
