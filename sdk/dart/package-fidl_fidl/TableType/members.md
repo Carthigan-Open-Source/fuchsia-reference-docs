@@ -2,7 +2,7 @@
 # members property
 
 
-[Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), [FidlType](../../package-fidl_fidl/FidlType-class.md)> members
+[List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[FidlType](../../package-fidl_fidl/FidlType-class.md)> members
   
 _final_
 
@@ -10,7 +10,7 @@ _final_
 ## Implementation
 
 ```dart
-final Map<int, FidlType> members
+final List<FidlType> members
 
 
 ```
