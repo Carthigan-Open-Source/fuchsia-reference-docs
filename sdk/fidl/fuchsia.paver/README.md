@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BootManager {#BootManager}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#205)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#212)*
 
 <p>Protocol for managing boot configurations.</p>
 <p>All functions will first check the A/B/R metadata and reset it to
@@ -168,8 +168,10 @@ error during health check. This method would be then called on the new configura
         </tr></table>
 
 ## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#120)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#123)*
 
+<p>Protocol for reading and writing boot partitions.</p>
+<p>A note on DataSink.Flush() (and BootManager.Flush() coming after):</p>
 <p>Some platforms may implement the Flush() fidl interface of DataSink/BootManager. For these
 platforms, the update of some system images and A/B configuration is not persisted to storage
 immediately and only buffered internally when the write fidl interfaces return. The data is
@@ -182,7 +184,6 @@ sequences are safe in the sense that, new A/B configuration will not be persiste
 before new system images.
 DataSink.Write<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Set<a href="">...</a> --&gt; BootManager.Flush()
 DataSink.Write<a href="">...</a> --&gt; BootManager.Set<a href="">...</a> --&gt; DataSink.Flush() --&gt; BootManager.Flush()</p>
-<p>Protocol for reading and writing boot partitions.</p>
 
 ### Flush {#fuchsia.paver/DataSink.Flush}
 
@@ -364,6 +365,8 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 ### WriteFirmware {#fuchsia.paver/DataSink.WriteFirmware}
 
 <p>Writes firmware data from <code>payload</code>.</p>
+<p><code>configuration</code> represents the A/B/R configuration. For platforms that do not support
+firmware A/B/R, the parameter will be ignored by the underlying device-specific logic .</p>
 <p><code>type</code> is a device-specific string identifying the payload contents,
 used to select the proper paving logic. For example, a device with
 multiple bootloader stages might send them as separate calls to
@@ -377,6 +380,11 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr><tr>
             <td><code>type</code></td>
             <td>
                 <code>string[256]</code>
@@ -426,7 +434,7 @@ configurations.</p>
         </tr></table>
 
 ## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#193)*
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
@@ -653,6 +661,8 @@ been created with <code>ZX_VMO_RESIZABLE</code> or must be a child VMO that was 
 ### WriteFirmware {#fuchsia.paver/DynamicDataSink.WriteFirmware}
 
 <p>Writes firmware data from <code>payload</code>.</p>
+<p><code>configuration</code> represents the A/B/R configuration. For platforms that do not support
+firmware A/B/R, the parameter will be ignored by the underlying device-specific logic .</p>
 <p><code>type</code> is a device-specific string identifying the payload contents,
 used to select the proper paving logic. For example, a device with
 multiple bootloader stages might send them as separate calls to
@@ -666,6 +676,11 @@ VMO that was created with <code>ZX_VMO_CHILD_RESIZABLE</code>.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
+            </td>
+        </tr><tr>
             <td><code>type</code></td>
             <td>
                 <code>string[256]</code>
@@ -715,7 +730,7 @@ configurations.</p>
         </tr></table>
 
 ## Paver {#Paver}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#80)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#81)*
 
 
 ### FindBootManager {#fuchsia.paver/Paver.FindBootManager}
@@ -780,7 +795,7 @@ partitions within this block device.</p>
 
 
 ## PayloadStream {#PayloadStream}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#68)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#69)*
 
 <p>Protocol for streaming the FVM payload.</p>
 
@@ -836,7 +851,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 ## **STRUCTS**
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#207)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#214)*
 
 
 
@@ -852,7 +867,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#213)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#220)*
 
 
 
@@ -868,7 +883,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#124)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#127)*
 
 
 
@@ -884,7 +899,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#179)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
 
 
 
@@ -1006,7 +1021,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#207)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#214)*
 
 
 <table>
@@ -1025,7 +1040,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#213)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#220)*
 
 
 <table>
@@ -1044,7 +1059,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#124)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#127)*
 
 
 <table>
@@ -1063,7 +1078,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#179)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
 
 
 <table>
@@ -1122,11 +1137,12 @@ Type: <code>uint32</code>
             <td><p>The result status if a write was attempted.</p>
 </td>
         </tr><tr>
-            <td><code>unsupported_type</code></td>
+            <td><code>unsupported</code></td>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>True if a write was not attempted due to unsupported content type.</p>
+            <td><p>True if a write was not attempted due to unsupported firmware. This could
+be either unsupported content type or unsupported A/B configuration.</p>
 <p>Callers must not treat this as a fatal error, but instead ignore it and
 continue to update the device. This is important to be able to add new
 items to an update package without breaking updates on older devices.</p>
