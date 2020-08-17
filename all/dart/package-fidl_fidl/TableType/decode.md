@@ -37,7 +37,12 @@ T decode(Decoder decoder, int offset) {
   // Envelopes, and fields.
   final Map<int, dynamic> argv = {};
   for (int ordinal = 1; ordinal <= maxOrdinal; ordinal++) {
-    final fieldType = members[ordinal];
+    FidlType fieldType;
+    if (ordinal <= members.length) {
+      fieldType = members[ordinal - 1];
+    } else {
+      fieldType = null;
+    }
     final field = _decodeEnvelope(
         decoder, envelopeOffset, _envelopeMode.kAllowUnknown, fieldType);
     if (field != null) argv[ordinal] = field;

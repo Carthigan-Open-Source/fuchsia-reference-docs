@@ -16,7 +16,7 @@
 
 ## Constructors
 
-[TableType](../package-fidl_fidl/TableType/TableType.md) ({[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) inlineSize, [Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), [FidlType](../package-fidl_fidl/FidlType-class.md)> members, [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T> ctor})
+[TableType](../package-fidl_fidl/TableType/TableType.md) ({[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) inlineSize, [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[FidlType](../package-fidl_fidl/FidlType-class.md)> members, [TableFactory](../package-fidl_fidl/TableFactory.md)&lt;T> ctor})
 
    
 _const_ 
@@ -39,7 +39,7 @@ _read-only, inherited_
    
 _final, inherited_
 
-##### [members](../package-fidl_fidl/TableType/members.md) &#8594; [Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), [FidlType](../package-fidl_fidl/FidlType-class.md)>
+##### [members](../package-fidl_fidl/TableType/members.md) &#8594; [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[FidlType](../package-fidl_fidl/FidlType-class.md)>
 
    
 _final_

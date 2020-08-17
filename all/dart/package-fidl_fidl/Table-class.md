@@ -32,6 +32,11 @@ _read-only, inherited_
 
 ## Methods
 
+##### [$field](../package-fidl_fidl/Table/$field.md)([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) index) dynamic
+
+   
+
+
 ##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
 Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)  
