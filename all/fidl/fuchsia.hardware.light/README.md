@@ -11,7 +11,8 @@
 
 ### GetCurrentBrightnessValue {#fuchsia.hardware.light/Light.GetCurrentBrightnessValue}
 
-<p>Returns the current brightness value (0 - 255) of the light indicated by index.
+<p>Returns the current brightness value (0.0 - 1.0) of the light indicated by index, where 0.0
+is minimum brightness and 1.0 is maximum.
 If the capability 'BRIGHTNESS' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
@@ -96,7 +97,8 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 ### GetGroupCurrentBrightnessValue {#fuchsia.hardware.light/Light.GetGroupCurrentBrightnessValue}
 
-<p>Returns an array of the current brightness values (0 - 255) for the light group.
+<p>Returns an array of the current brightness values (0.0 - 1.0) for the light group, where 0.0
+is minimum brightness and 1.0 is maximum.
 If group_id is invalid, INVALID_INDEX will be returned.
 If the capability 'BRIGHTNESS' is not supported by this group, returns NOT_SUPPORTED.
 Use GetGroupInfo to check if group supports this operation.
@@ -280,7 +282,8 @@ The multiple lights are addressed using &quot;index&quot; parameter in the calls
 
 ### SetBrightnessValue {#fuchsia.hardware.light/Light.SetBrightnessValue}
 
-<p>Sets the current brightness value (0 - 255).
+<p>Sets the current brightness value (0.0 - 1.0), where 0.0 is minimum brightness and 1.0 is
+maximum.
 If the capability 'BRIGHTNESS' is not supported by this light, returns NOT_SUPPORTED.
 Use GetInfo to check if light supports this operation.
 index: a number between 0 inclusive and the count received from GetNumLights.</p>
@@ -296,7 +299,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
         </tr><tr>
             <td><code>value</code></td>
             <td>
-                <code>uint8</code>
+                <code>float64</code>
             </td>
         </tr></table>
 
@@ -313,7 +316,8 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 
 ### SetGroupBrightnessValue {#fuchsia.hardware.light/Light.SetGroupBrightnessValue}
 
-<p>Sets the current brightness values (0 - 255) for the light group through the values array.
+<p>Sets the current brightness values (0.0 - 1.0) for the light group through the values array, where
+0.0 is minimum brightness and 1.0 is maximum.
 If group_id is invalid, INVALID_INDEX will be returned.
 If the capability 'BRIGHTNESS' is not supported by this group, returns NOT_SUPPORTED.
 Use GetGroupInfo to check if group supports this operation.
@@ -330,7 +334,7 @@ group_id: a number between 0 inclusive and the count received from GetNumLightGr
         </tr><tr>
             <td><code>values</code></td>
             <td>
-                <code>vector&lt;uint8&gt;</code>
+                <code>vector&lt;float64&gt;</code>
             </td>
         </tr></table>
 
@@ -539,7 +543,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_GetCurrentBrightnessValue_Response {#Light_GetCurrentBrightnessValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#77)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#78)*
 
 
 
@@ -547,7 +551,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>value</code></td>
             <td>
-                <code>uint8</code>
+                <code>float64</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -555,7 +559,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_GetCurrentRgbValue_Response {#Light_GetCurrentRgbValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#89)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#91)*
 
 
 
@@ -587,7 +591,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_GetGroupCurrentBrightnessValue_Response {#Light_GetGroupCurrentBrightnessValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#122)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#125)*
 
 
 
@@ -595,7 +599,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>values</code></td>
             <td>
-                <code>vector&lt;uint8&gt;?</code>
+                <code>vector&lt;float64&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -603,7 +607,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_GetGroupCurrentRgbValue_Response {#Light_GetGroupCurrentRgbValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#136)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#140)*
 
 
 
@@ -619,7 +623,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_GetGroupCurrentSimpleValue_Response {#Light_GetGroupCurrentSimpleValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#107)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#109)*
 
 
 
@@ -635,7 +639,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_GetGroupInfo_Response {#Light_GetGroupInfo_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#99)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#101)*
 
 
 
@@ -667,7 +671,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_SetBrightnessValue_Response {#Light_SetBrightnessValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#83)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#85)*
 
 
 
@@ -676,7 +680,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_SetGroupBrightnessValue_Response {#Light_SetGroupBrightnessValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#129)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#133)*
 
 
 
@@ -685,7 +689,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_SetGroupRgbValue_Response {#Light_SetGroupRgbValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#143)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#147)*
 
 
 
@@ -694,7 +698,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_SetGroupSimpleValue_Response {#Light_SetGroupSimpleValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#115)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#117)*
 
 
 
@@ -703,7 +707,7 @@ index: a number between 0 inclusive and the count received from GetNumLights.</p
 </table>
 
 ### Light_SetRgbValue_Response {#Light_SetRgbValue_Response}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#95)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#97)*
 
 
 
@@ -813,7 +817,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Light_GetCurrentBrightnessValue_Result {#Light_GetCurrentBrightnessValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#77)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#78)*
 
 
 <table>
@@ -832,7 +836,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_GetCurrentRgbValue_Result {#Light_GetCurrentRgbValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#89)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#91)*
 
 
 <table>
@@ -870,7 +874,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_GetGroupCurrentBrightnessValue_Result {#Light_GetGroupCurrentBrightnessValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#122)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#125)*
 
 
 <table>
@@ -889,7 +893,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_GetGroupCurrentRgbValue_Result {#Light_GetGroupCurrentRgbValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#136)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#140)*
 
 
 <table>
@@ -908,7 +912,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_GetGroupCurrentSimpleValue_Result {#Light_GetGroupCurrentSimpleValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#107)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#109)*
 
 
 <table>
@@ -927,7 +931,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_GetGroupInfo_Result {#Light_GetGroupInfo_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#99)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#101)*
 
 
 <table>
@@ -965,7 +969,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_SetBrightnessValue_Result {#Light_SetBrightnessValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#83)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#85)*
 
 
 <table>
@@ -984,7 +988,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_SetGroupBrightnessValue_Result {#Light_SetGroupBrightnessValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#129)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#133)*
 
 
 <table>
@@ -1003,7 +1007,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_SetGroupRgbValue_Result {#Light_SetGroupRgbValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#143)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#147)*
 
 
 <table>
@@ -1022,7 +1026,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_SetGroupSimpleValue_Result {#Light_SetGroupSimpleValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#115)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#117)*
 
 
 <table>
@@ -1041,7 +1045,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### Light_SetRgbValue_Result {#Light_SetRgbValue_Result}
-*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#95)*
+*Defined in [fuchsia.hardware.light/light.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.light/light.fidl#97)*
 
 
 <table>
