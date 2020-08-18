@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Device {#Device}
-*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#15)*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#14)*
 
 <p>A Device represents a unique physical camera present in the system. Only one client may connect
 to an unbound physical camera, however the &quot;Rebind&quot; method can be used to create multiple
@@ -241,7 +241,7 @@ are coalesced by the server, so a given ID will only appear once in each list of
         </tr></table>
 
 ## Stream {#Stream}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#13)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#15)*
 
 <p>A Stream represents timing, sequencing, and other camera-specific properties applied to a buffer
 collection.</p>
@@ -463,7 +463,7 @@ the new resolution.</p>
 ## **STRUCTS**
 
 ### Configuration {#Configuration}
-*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#57)*
+*Defined in [fuchsia.camera3/device.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#56)*
 
 <p>Describes a distinct configuration for the camera.</p>
 
@@ -481,7 +481,7 @@ the new resolution.</p>
 </table>
 
 ### FrameInfo {#FrameInfo}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#75)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#77)*
 
 <p>Metadata concerning a given frame.</p>
 
@@ -527,7 +527,7 @@ populating the buffer.</p>
 </table>
 
 ### FrameRate {#FrameRate}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#95)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#97)*
 
 <p>The frequency at which a Stream produces frames. The value is <code>numerator</code> / <code>denominator</code>, with
 units of frames-per-second (Hz). The representation is not necessarily an irreducible fraction.</p>
@@ -554,7 +554,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 </table>
 
 ### StreamProperties {#StreamProperties}
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#104)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#106)*
 
 <p>Describes the properties of a given stream.</p>
 
@@ -584,6 +584,17 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
             <td><p>Indicates whether a stream supports the SetCropRegion method.</p>
 </td>
             <td>No default</td>
+        </tr><tr>
+            <td><code>supported_resolutions</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.math/'>fuchsia.math</a>/<a class='link' href='../fuchsia.math/#Size'>Size</a>&gt;[256]?</code>
+            </td>
+            <td><p>Describes the precise resolutions supported by a stream, i.e. those for which SetResolution
+results in a WatchResolution callback of the same value. If null, it indicates that the
+stream supports arbitrary resolutions. If non-null, the list contains at least one element
+reflecting the native resolution specified by |image_format|.</p>
+</td>
+            <td>No default</td>
         </tr>
 </table>
 
@@ -594,7 +605,7 @@ units of frames-per-second (Hz). The representation is not necessarily an irredu
 ### Orientation {#Orientation}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#118)*
+*Defined in [fuchsia.camera3/stream.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#126)*
 
 <p>Describes the intended orientation of a given stream relative to its encoded data. For clarity,
 the documentation for each enum value is accompanied by an orientation of the chiral '⮬' symbol
@@ -702,9 +713,9 @@ illustrating the orientation of the stream's encoded data.</p>
             <td></td>
         </tr>
     <tr id="MAX_RESOLUTIONS_PER_STREAM">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/device.fidl#10">MAX_RESOLUTIONS_PER_STREAM</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.camera3/stream.fidl#11">MAX_RESOLUTIONS_PER_STREAM</a></td>
             <td>
-                    <code>1024</code>
+                    <code>256</code>
                 </td>
                 <td><code>uint32</code></td>
             <td></td>
