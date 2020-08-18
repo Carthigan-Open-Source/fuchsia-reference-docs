@@ -14,7 +14,7 @@ _override_
 ```dart
 @override
 void encode(Encoder encoder, T value, int offset) {
-  value.$encode(members, encoder, offset);
+  value.$encode(encoder, offset);
 }
 ```
 
