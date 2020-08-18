@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ResponseListener {#ResponseListener}
-*Defined in [fuchsia.test.ui/response_listener.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.test.fidl#23)*
+*Defined in [fuchsia.test.ui/response_listener.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/ui/tests/e2e_input_tests/touch/response_listener.test.fidl#26)*
 
 <p>A test-specific scheme to gather signal from the client-under-test.</p>
 
@@ -69,6 +69,14 @@
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#time'>time</a></code>
             </td>
             <td><p>The monotonic time (ns) the pointer data was received by the client.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>device_pixel_ratio</code></td>
+            <td>
+                <code>float64</code>
+            </td>
+            <td><p>The number of physical pixels, per logical pixel, as reported by the client.</p>
 </td>
         </tr></table>
 

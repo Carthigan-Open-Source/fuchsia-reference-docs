@@ -5,6 +5,10 @@
 
 ## **PROTOCOLS**
 
+## Empty {#Empty}
+*Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#51)*
+
+
 ## ErrorMethods {#ErrorMethods}
 *Defined in [llcpptest.protocol.test/protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/protocol.test.fidl#34)*
 

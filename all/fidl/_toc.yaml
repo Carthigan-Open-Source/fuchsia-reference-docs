@@ -785,6 +785,8 @@ toc:
     path: /reference/fidl/fuchsia.thermal
   - title: fuchsia.time
     path: /reference/fidl/fuchsia.time
+  - title: fuchsia.time.external
+    path: /reference/fidl/fuchsia.time.external
   - title: fuchsia.tracing.controller
     path: /reference/fidl/fuchsia.tracing.controller
   - title: fuchsia.tracing.kernel
