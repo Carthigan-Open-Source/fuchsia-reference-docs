@@ -16,18 +16,13 @@
 
 ## Constructors
 
-[StructType](../package-fidl_fidl/StructType/StructType.md) ({[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) inlineSize, [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[MemberType](../package-fidl_fidl/MemberType-class.md)> members, [StructFactory](../package-fidl_fidl/StructFactory.md)&lt;T> ctor})
+[StructType](../package-fidl_fidl/StructType/StructType.md) ({[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) inlineSize, [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T> structDecode})
 
    
 _const_ 
 
 
 ## Properties
-
-##### [ctor](../package-fidl_fidl/StructType/ctor.md) &#8594; [StructFactory](../package-fidl_fidl/StructFactory.md)&lt;T>
-
-   
-_final_
 
 ##### [hashCode](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
 
@@ -39,15 +34,15 @@ _read-only, inherited_
    
 _final, inherited_
 
-##### [members](../package-fidl_fidl/StructType/members.md) &#8594; [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[MemberType](../package-fidl_fidl/MemberType-class.md)>
-
-   
-_final_
-
 ##### [runtimeType](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Type-class.html)
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
+
+##### [structDecode](../package-fidl_fidl/StructType/structDecode.md) &#8594; [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T>
+
+   
+_final_
 
 
 ## Methods

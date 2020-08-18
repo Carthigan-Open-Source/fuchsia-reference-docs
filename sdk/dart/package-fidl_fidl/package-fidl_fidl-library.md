@@ -323,7 +323,7 @@ The different states that an <a href="../package-fidl_fidl/AsyncBinding-class.md
    
 
 
-##### [StructFactory](../package-fidl_fidl/StructFactory.md)&lt;T>([List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[Object](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html)> argv) T
+##### [StructDecode](../package-fidl_fidl/StructDecode.md)&lt;T>([Decoder](../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset) T
 
    
 

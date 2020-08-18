@@ -14,12 +14,7 @@ _override_
 ```dart
 @override
 T decode(Decoder decoder, int offset) {
-  final int argc = members.length;
-  final List<Object> argv = List<Object>(argc);
-  for (int i = 0; i < argc; ++i) {
-    argv[i] = members[i].decode(decoder, offset);
-  }
-  return ctor(argv);
+  return structDecode(decoder, offset);
 }
 ```
 
