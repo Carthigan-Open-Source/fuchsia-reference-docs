@@ -31,11 +31,6 @@ width/height, pixel format, etc.</li>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>amount</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
             <td><code>dir_path</code></td>
             <td>
                 <code>string</code>
@@ -93,26 +88,22 @@ width/height, pixel format, etc.</li>
             </td>
         </tr></table>
 
-### StartStreaming {#fuchsia.factory.camera/Controller.StartStreaming}
+### IsIspBypassModeEnabled {#fuchsia.factory.camera/Controller.IsIspBypassModeEnabled}
 
-<p>Connects to all available streams and begins streaming.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### StopStreaming {#fuchsia.factory.camera/Controller.StopStreaming}
-
-<p>Stops streaming.
-This is safe to call even if there are no active streams.</p>
+<p>Instructs the controller to switch its stream format based on the ISP's output.
++ request <code>on</code> The ISP's streaming mode:
+<code>True</code> 16-bit portable grey map format.
+<code>False</code> 10-bit RGB format.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
-    </table>
+    <tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
 
 
 
