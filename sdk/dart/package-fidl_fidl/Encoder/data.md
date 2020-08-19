@@ -10,7 +10,7 @@ _read / write_
 ## Implementation
 
 ```dart
-ByteData data = ByteData(_kInitialBufferSize)
+ByteData data
 
 
 ```
