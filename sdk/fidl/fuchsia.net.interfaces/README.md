@@ -1,0 +1,275 @@
+[TOC]
+
+# fuchsia.net.interfaces
+
+
+## **PROTOCOLS**
+
+## State {#State}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#68)*
+
+<p>Network interface state inspection and observation.</p>
+
+### GetWatcher {#fuchsia.net.interfaces/State.GetWatcher}
+
+<p>Initialize a watcher for interface state.</p>
+<p>The server enqueues interface addition, deletion and property changes as
+they occur, which can then be retrieved via the pipelined protocol. If
+the queue cannot be allocated, the channel will be closed. Also, if the
+queue is full and a change event cannot be enqueued, the channel will be
+closed.</p>
+<ul>
+<li>request <code>watcher</code> the protocol channel over which changes can be
+observed.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>options</code></td>
+            <td>
+                <code><a class='link' href='#WatcherOptions'>WatcherOptions</a></code>
+            </td>
+        </tr><tr>
+            <td><code>watcher</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Watcher'>Watcher</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
+## Watcher {#Watcher}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#84)*
+
+<p>Observer protocol for changes to network interfaces (addition, deletion, and
+interface property changes).</p>
+
+### Watch {#fuchsia.net.interfaces/Watcher.Watch}
+
+<p>Hanging get for an interface addition/deletion change.</p>
+<p>Clients should only have one call of this method at a time; a second
+call to this method while a call is already pending will cause
+the channel to be closed.</p>
+<p>If there are N interfaces present at the time the channel was
+initialized, then the first N invocations of this method will return
+each existing interface, followed by an idle value indicating that
+all existing interfaces have been sent. Subsequent calls will
+immediately return if there is a change to be reported, or block until a
+change occurs.</p>
+<p>The server may choose to coalesce property change events, e.g. when
+multiple independent property changes occur. As a result, clients cannot
+assume that the order in which they observe the interface changes is the
+order in which the changes occurred.</p>
+<ul>
+<li>response <code>event</code> the interface change event. Properties of an added or
+existing interface will have all fields present. Property change
+events will always have the interface ID field present (the ID never
+changes); while other fields will only be present with the new value
+if the property has changed.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>event</code></td>
+            <td>
+                <code><a class='link' href='#Event'>Event</a></code>
+            </td>
+        </tr></table>
+
+
+
+## **STRUCTS**
+
+### Empty {#Empty}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+
+
+
+
+## **TABLES**
+
+### Address {#Address}
+
+
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#38)*
+
+<p>An address and its properties.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>addr</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#Subnet'>Subnet</a></code>
+            </td>
+            <td><p>The address and prefix length.</p>
+</td>
+        </tr></table>
+
+### Properties {#Properties}
+
+
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#44)*
+
+<p>Properties of a network interface.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>id</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+            <td><p>An opaque identifier for the interface. Its value will not be reused
+even if the device is removed and subsequently re-added.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>addresses</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#Address'>Address</a>&gt;</code>
+            </td>
+            <td><p>The addresses currently assigned to the interface.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>online</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>The online status of the interface.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>device_class</code></td>
+            <td>
+                <code><a class='link' href='#DeviceClass'>DeviceClass</a></code>
+            </td>
+            <td><p>The device class of the interface.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>has_default_ipv4_route</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether there is a default IPv4 route through this interface.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>has_default_ipv6_route</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether there is a default IPv6 route through this interface.</p>
+</td>
+        </tr></table>
+
+### WatcherOptions {#WatcherOptions}
+
+
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#63)*
+
+<p>Options for configuring the interface state watcher.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    </table>
+
+
+
+## **UNIONS**
+
+### DeviceClass {#DeviceClass}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#28)*
+
+<p>An interface's device class.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>loopback</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>The interface is loopback.</p>
+</td>
+        </tr><tr>
+            <td><code>device</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.hardware.network/'>fuchsia.hardware.network</a>/<a class='link' href='../fuchsia.hardware.network/#DeviceClass'>DeviceClass</a></code>
+            </td>
+            <td><p>The interface's network device class.</p>
+</td>
+        </tr></table>
+
+### Event {#Event}
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#14)*
+
+<p>An interface-state change event.</p>
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>exists</code></td>
+            <td>
+                <code><a class='link' href='#Properties'>Properties</a></code>
+            </td>
+            <td><p>Properties of an existing interface.</p>
+</td>
+        </tr><tr>
+            <td><code>added</code></td>
+            <td>
+                <code><a class='link' href='#Properties'>Properties</a></code>
+            </td>
+            <td><p>Properties of an interface that was added.</p>
+</td>
+        </tr><tr>
+            <td><code>removed</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
+            </td>
+            <td><p>ID of the interface that was removed.</p>
+</td>
+        </tr><tr>
+            <td><code>changed</code></td>
+            <td>
+                <code><a class='link' href='#Properties'>Properties</a></code>
+            </td>
+            <td><p>Properties of an interface that have changed.</p>
+</td>
+        </tr><tr>
+            <td><code>idle</code></td>
+            <td>
+                <code><a class='link' href='#Empty'>Empty</a></code>
+            </td>
+            <td><p>Sentinel value indicating there is no event to report.</p>
+</td>
+        </tr></table>
+
+
+
+
+
+
+

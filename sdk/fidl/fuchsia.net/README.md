@@ -469,7 +469,7 @@ by a period (e.g. abc.com has two labels, 'abc' and 'com').</p>
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net/net.fidl#8">interface_id</a></td>
             <td>
                 <code>uint64</code></td>
-            <td><p>A unique interface identifier;</p>
+            <td><p>A unique non-zero interface identifier.</p>
 </td>
         </tr></table>
 
