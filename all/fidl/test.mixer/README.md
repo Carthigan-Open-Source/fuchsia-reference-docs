@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### ExampleStruct {#ExampleStruct}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#11)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#11)*
 
 
 
@@ -30,7 +30,7 @@
 ### ExampleEnum {#ExampleEnum}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#7)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#7)*
 
 
 
@@ -48,7 +48,7 @@ Type: <code>uint8</code>
 ### ExampleTable {#ExampleTable}
 
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#15)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#15)*
 
 
 
@@ -68,7 +68,7 @@ Type: <code>uint8</code>
 ## **UNIONS**
 
 ### ExampleUnion {#ExampleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#19)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#19)*
 
 
 <table>
@@ -81,7 +81,7 @@ Type: <code>uint8</code>
         </tr></table>
 
 ### ExampleXUnion {#ExampleXUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#23)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#23)*
 
 
 <table>
@@ -100,7 +100,7 @@ Type: <code>uint8</code>
 ### ExampleBits {#ExampleBits}
 Type: <code>uint8</code>
 
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/mixer.test.fidl#3)*
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#3)*
 
 
 
