@@ -250,15 +250,18 @@ advertised records, and can open new connections on peers.</p>
 
 ### Advertise {#fuchsia.bluetooth.bredr/Profile.Advertise}
 
-<p>Register a set of services.
-These services will be discoverable via Service Discovery Protocol server.
+<p>Register a set of services.</p>
+<p>The call will resolve when the service advertisement terminates or if there was an error
+when advertising.</p>
+<p>These services will be discoverable via Service Discovery Protocol server.
 All services advertising the same channel must be added at once - if services are already
-registered on any channel advertised, registration will fail and the receiver will be closed
-with ZX_ERR_ALREADY_BOUND.
+registered on any channel advertised, registration will fail, the receiver will be closed
+with ZX_ERR_ALREADY_BOUND and an error will be returned.
 The ConnectionReceiver will get calls for connections to the channels included in the
 <code>protocol_descriptor</code> or <code>alternative_protocol_descriptors</code> in the services advertised.
-The receiver will be closed if the advertisement cannot be made for any reason with a
-suitable epitaph.</p>
+The receiver will be closed if there are any errors advertising.</p>
+<p>If the advertisement cannot be made for any reason, an error of <code>INVALID_ARGUMENTS</code>
+will be returned and the receiver will be closed with a suitable epitaph.</p>
 
 #### Request
 <table>
@@ -281,6 +284,15 @@ suitable epitaph.</p>
         </tr></table>
 
 
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Profile_Advertise_Result'>Profile_Advertise_Result</a></code>
+            </td>
+        </tr></table>
 
 ### Connect {#fuchsia.bluetooth.bredr/Profile.Connect}
 
@@ -508,8 +520,17 @@ See Bluetooth Specification v5.2 Vol 3, Part B, Section 5.1.11</p>
         </tr>
 </table>
 
+### Profile_Advertise_Response {#Profile_Advertise_Response}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#158)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Profile_Connect_Response {#Profile_Connect_Response}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#168)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#175)*
 
 
 
@@ -1255,8 +1276,27 @@ expresssed in DataElements.</p>
             <td></td>
         </tr></table>
 
+### Profile_Advertise_Result {#Profile_Advertise_Result}
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#158)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Profile_Advertise_Response'>Profile_Advertise_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#ErrorCode'>ErrorCode</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Profile_Connect_Result {#Profile_Connect_Result}
-*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#168)*
+*Defined in [fuchsia.bluetooth.bredr/profile.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.bredr/profile.fidl#175)*
 
 
 <table>
