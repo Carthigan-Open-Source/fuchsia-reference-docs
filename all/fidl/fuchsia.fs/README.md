@@ -136,6 +136,10 @@ Type: <code>uint32</code>
             <td><code>510217505</code></td>
             <td></td>
         </tr><tr>
+            <td><code>FATFS</code></td>
+            <td><code>3463007521</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>MINFS</code></td>
             <td><code>1852394785</code></td>
             <td></td>

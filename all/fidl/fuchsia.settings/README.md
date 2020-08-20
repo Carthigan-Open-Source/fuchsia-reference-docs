@@ -2044,10 +2044,10 @@ depending on the light's LightType.</p>
         </tr><tr>
             <td><code>brightness</code></td>
             <td>
-                <code>uint8</code>
+                <code>float64</code>
             </td>
-            <td><p>Lights with LightType.BRIGHTNESS will have this value, an integer from 0
-to 255, where 0 means the light is off.</p>
+            <td><p>Lights with LightType.BRIGHTNESS will have this value, a floating point
+value 0.0 to 1.0 inclusive, where 0.0 means the light is off.</p>
 </td>
         </tr><tr>
             <td><code>color</code></td>

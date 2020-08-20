@@ -104,6 +104,25 @@
             </td>
         </tr></table>
 
+### GetSuspendCompletionEvent {#fuchsia.device.power.test/TestDevice.GetSuspendCompletionEvent}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_GetSuspendCompletionEvent_Result'>TestDevice_GetSuspendCompletionEvent_Result</a></code>
+            </td>
+        </tr></table>
+
 ### SetTestStatusInfo {#fuchsia.device.power.test/TestDevice.SetTestStatusInfo}
 
 
@@ -190,6 +209,22 @@
             <td><code>cur_suspend_reason</code></td>
             <td>
                 <code>uint8</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### TestDevice_GetSuspendCompletionEvent_Response {#TestDevice_GetSuspendCompletionEvent_Response}
+*Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#34)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -320,6 +355,25 @@
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#TestDevice_GetCurrentSuspendReason_Response'>TestDevice_GetCurrentSuspendReason_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestDevice_GetSuspendCompletionEvent_Result {#TestDevice_GetSuspendCompletionEvent_Result}
+*Defined in [fuchsia.device.power.test/test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/devices/tests/ddk-power/test.fidl#34)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#TestDevice_GetSuspendCompletionEvent_Response'>TestDevice_GetSuspendCompletionEvent_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
