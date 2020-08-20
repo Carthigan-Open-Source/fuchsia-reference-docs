@@ -617,6 +617,8 @@ toc:
     path: /reference/fidl/fuchsia.net.http
   - title: fuchsia.net.icmp
     path: /reference/fidl/fuchsia.net.icmp
+  - title: fuchsia.net.interfaces
+    path: /reference/fidl/fuchsia.net.interfaces
   - title: fuchsia.net.mdns
     path: /reference/fidl/fuchsia.net.mdns
   - title: fuchsia.net.name

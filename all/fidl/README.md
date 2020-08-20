@@ -1256,6 +1256,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.net.interfaces/index">fuchsia.net.interfaces</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.net.mdns/index">fuchsia.net.mdns</a></td>
     <td></td>
 </tr>
