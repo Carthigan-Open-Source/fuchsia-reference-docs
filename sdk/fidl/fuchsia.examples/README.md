@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Echo {#Echo}
-*Defined in [fuchsia.examples/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#10)*
+*Defined in [fuchsia.examples/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#11)*
 
 
 ### EchoString {#fuchsia.examples/Echo.EchoString}
@@ -64,7 +64,7 @@
 
 
 ## EchoLauncher {#EchoLauncher}
-*Defined in [fuchsia.examples/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#18)*
+*Defined in [fuchsia.examples/echo.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/examples/fidl/fuchsia.examples/echo.test.fidl#20)*
 
 
 ### GetEcho {#fuchsia.examples/EchoLauncher.GetEcho}
