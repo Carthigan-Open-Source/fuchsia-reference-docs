@@ -256,6 +256,9 @@ executed.</p>
 Present() until the caller signals all acquire_fences. As a result, the updates associated
 with a Present() will not be visible to the user until the caller signals all
 acquire_fences.</p>
+<p>Flatland will signal all release_fences when the resources and shared buffers from this
+Present() are no longer in use. Callers should not modify shared resources, such as
+BufferCollections, until after these fences are signaled.</p>
 <p>TODO(36166): Present should stop execution, and kill the channel, when irrecoverable errors
 are detected.</p>
 <p>The client may only call Present() a certain number of times before it must wait for this
@@ -271,6 +274,11 @@ allowed to call Present() again.</p>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
             <td><code>acquire_fences</code></td>
+            <td>
+                <code>vector&lt;event&gt;[16]</code>
+            </td>
+        </tr><tr>
+            <td><code>release_fences</code></td>
             <td>
                 <code>vector&lt;event&gt;[16]</code>
             </td>
@@ -723,7 +731,7 @@ with an empty array being returned if no compositors were found at all.</p>
 </table>
 
 ### Flatland_Present_Response {#Flatland_Present_Response}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#168)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#174)*
 
 
 
@@ -977,7 +985,7 @@ LayoutInfo.</p>
 ## **UNIONS**
 
 ### Flatland_Present_Result {#Flatland_Present_Result}
-*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#168)*
+*Defined in [fuchsia.ui.scenic.internal/flatland.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic.internal/flatland.fidl#174)*
 
 
 <table>

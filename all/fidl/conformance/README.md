@@ -7,6 +7,38 @@
 
 ## **STRUCTS**
 
+### ArrayOfHandles {#ArrayOfHandles}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#20)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>handle[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### ArrayOfOptionalHandles {#ArrayOfOptionalHandles}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>a</code></td>
+            <td>
+                <code>handle[3]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ArrayStruct {#ArrayStruct}
 *Defined in [conformance/transformer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/transformer.test.fidl#279)*
 
@@ -484,6 +516,36 @@
             <td><code>body</code></td>
             <td>
                 <code><a class='link' href='#MixedFieldsBody'>MixedFieldsBody</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### MultipleHandleSubtypes {#MultipleHandleSubtypes}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#40)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>untyped</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>event</code></td>
+            <td>
+                <code>handle&lt;event&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr><tr>
+            <td><code>channel</code></td>
+            <td>
+                <code>handle&lt;channel&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -2804,6 +2866,38 @@
         </tr>
 </table>
 
+### SingleHandle {#SingleHandle}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#10)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### SingleOptionalHandle {#SingleOptionalHandle}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#15)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>h</code></td>
+            <td>
+                <code>handle&lt;handle&gt;?</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### SingleVariantUnionStruct {#SingleVariantUnionStruct}
 *Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/union.test.fidl#19)*
 
@@ -4185,6 +4279,38 @@
             <td><code>v</code></td>
             <td>
                 <code><a class='link' href='#UnionWithBoundString'>UnionWithBoundString</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VectorOfHandles {#VectorOfHandles}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#30)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### VectorOfOptionalHandles {#VectorOfOptionalHandles}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>v</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
