@@ -179,7 +179,7 @@
 
 
 ## ControlDevice {#ControlDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#23)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#80)*
 
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
@@ -225,6 +225,7 @@ all references to <code>vmo</code> have been closed. Fails if VMO is not
 associated with goldfish heap memory.</p>
 <p>Returns ZX_ERR_ALREADY_EXISTS if a buffer or color buffer has
 already been created for this VMO.</p>
+<p>This method is deprecated. Please use CreateColorBuffer2 instead.</p>
 
 #### Request
 <table>
@@ -259,6 +260,56 @@ already been created for this VMO.</p>
             <td><code>res</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### CreateColorBuffer2 {#fuchsia.hardware.goldfish/ControlDevice.CreateColorBuffer2}
+
+<p>Create shared color buffer. Color buffer is automatically freed when
+all references to <code>vmo</code> have been closed. Fails if VMO is not
+associated with goldfish heap memory.</p>
+<p>Arguments
+Refer to <code>CreateColorBuffer2Params</code> for input arguments.</p>
+<p>Return value
+<code>res</code>: <code>ZX_ERR_ALREADY_EXISTS</code> if a buffer or color buffer has
+already been created for this VMO.
+<code>ZX_ERR_INVALID_ARGS</code> if arguments are invalid.
+(see <code>CreateColorBuffer2Params</code>)
+Otherwise returns <code>ZX_OK</code>.
+<code>hw_address_page_offset</code>: memory page offset of the buffer's
+hardware-mapped memory. For color buffers with HOST_VISIBLE
+memory property bits, this value is a non-negative
+integer in [0, 4095]. For non-HOST_VISIBLE memory or
+failed allocation, this value is negative.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>create_params</code></td>
+            <td>
+                <code><a class='link' href='#CreateColorBuffer2Params'>CreateColorBuffer2Params</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>res</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr><tr>
+            <td><code>hw_address_page_offset</code></td>
+            <td>
+                <code>int32</code>
             </td>
         </tr></table>
 
@@ -302,7 +353,7 @@ Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
 
 <p>Get color buffer for VMO. Fails if VMO is not associated with a color
 buffer.</p>
-<p>This method is deprecated. Please use |GetBufferHandle| instead.</p>
+<p>This method is deprecated. Please use <code>GetBufferHandle</code> instead.</p>
 
 #### Request
 <table>
@@ -683,6 +734,81 @@ Type: <code>uint32</code>
 
 
 
+## **TABLES**
+
+### CreateColorBuffer2Params {#CreateColorBuffer2Params}
+
+
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#34)*
+
+<p>Input arguments of <code>ControlDevice.CreateColorBuffer2()</code> method.
+Includes necessary properties of a Vulkan-backed color buffer.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>width</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Width of the color buffer (unit: pixel).</p>
+<p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
+<code>ZX_ERR_INVALID_ARGS</code> if <code>width</code> is missing.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>height</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Height of the color buffer (unit: pixel).</p>
+<p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
+<code>ZX_ERR_INVALID_ARGS</code> if <code>height</code> is missing.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>format</code></td>
+            <td>
+                <code><a class='link' href='#ColorBufferFormatType'>ColorBufferFormatType</a></code>
+            </td>
+            <td><p>Color format type of the color buffer.</p>
+<p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
+<code>ZX_ERR_INVALID_ARGS</code> if <code>format</code> is missing.</p>
+</td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>memory_property</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Memory property flags the color buffer should support. Only bits
+from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
+<p>This argument is mandatory. <code>CreateColorBuffer2()</code> method returns
+<code>ZX_ERR_INVALID_ARGS</code> if <code>memory_property</code> is missing.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>physical_address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Goldfish address space device allocates a physical memory address
+for each host-visible color buffer. This address is mapped to a
+corresponding hardware address when that host-visible
+color buffer is created, and is unmapped when the color buffer is
+torn down.</p>
+<p>This field stores the physical memory address allocated by address
+space device.</p>
+<p>If <code>memory_property</code> has the bit <code>MEMORY_PROPERTY_HOST_VISIBLE</code> set,
+this argument is mandatory. If <code>physical_address</code> is missing,
+<code>CreateColorBuffer2()</code> returns <code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p>If <code>memory_property</code> doesn't have the <code>MEMORY_PROPERTY_HOST_VISIBLE</code>
+bit, this argument is ignored.</p>
+</td>
+        </tr></table>
+
 
 
 
@@ -692,7 +818,30 @@ Type: <code>uint32</code>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="SIGNAL_HANGUP">
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MEMORY_PROPERTY_DEVICE_LOCAL">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#26">MEMORY_PROPERTY_DEVICE_LOCAL</a></td>
+            <td>
+                    <code>1</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Memory property flags for color buffers and data buffers.</p>
+<p><code>MEMORY_PROPERTY_DEVICE_LOCAL</code> corresponds to Vulkan's memory property
+<code>VK_MEMORY_PROPERTY_DEVICE_LOCAL_BIT</code>. Memory allocated with this type
+is the most efficient for device access.</p>
+</td>
+        </tr>
+    <tr id="MEMORY_PROPERTY_HOST_VISIBLE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#30">MEMORY_PROPERTY_HOST_VISIBLE</a></td>
+            <td>
+                    <code>2</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p><code>MEMORY_PROPERTY_HOST_VISIBLE</code> corresponds to Vulkan's memory property
+<code>VK_MEMORY_PROPERTY_HOST_VISIBLE_BIT</code>. Memory allocated with this type
+can be mapped for host access using <code>vkMapMemory()</code>.</p>
+</td>
+        </tr>
+    <tr id="SIGNAL_HANGUP">
             <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl#19">SIGNAL_HANGUP</a></td>
             <td>
                     <code>67108864</code>
