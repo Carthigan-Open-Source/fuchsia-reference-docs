@@ -218,51 +218,6 @@ already been created for this VMO.</p>
             </td>
         </tr></table>
 
-### CreateColorBuffer {#fuchsia.hardware.goldfish/ControlDevice.CreateColorBuffer}
-
-<p>Create shared color buffer. Color buffer is automatically freed when
-all references to <code>vmo</code> have been closed. Fails if VMO is not
-associated with goldfish heap memory.</p>
-<p>Returns ZX_ERR_ALREADY_EXISTS if a buffer or color buffer has
-already been created for this VMO.</p>
-<p>This method is deprecated. Please use CreateColorBuffer2 instead.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr><tr>
-            <td><code>width</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>height</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>format</code></td>
-            <td>
-                <code><a class='link' href='#ColorBufferFormatType'>ColorBufferFormatType</a></code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr></table>
-
 ### CreateColorBuffer2 {#fuchsia.hardware.goldfish/ControlDevice.CreateColorBuffer2}
 
 <p>Create shared color buffer. Color buffer is automatically freed when
@@ -346,38 +301,6 @@ Fails if VMO is not associated with neither a color buffer nor a buffer.</p>
             <td><code>type</code></td>
             <td>
                 <code><a class='link' href='#BufferHandleType'>BufferHandleType</a></code>
-            </td>
-        </tr></table>
-
-### GetColorBuffer {#fuchsia.hardware.goldfish/ControlDevice.GetColorBuffer}
-
-<p>Get color buffer for VMO. Fails if VMO is not associated with a color
-buffer.</p>
-<p>This method is deprecated. Please use <code>GetBufferHandle</code> instead.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>vmo</code></td>
-            <td>
-                <code>handle&lt;vmo&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>res</code></td>
-            <td>
-                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
-            </td>
-        </tr><tr>
-            <td><code>id</code></td>
-            <td>
-                <code>uint32</code>
             </td>
         </tr></table>
 
