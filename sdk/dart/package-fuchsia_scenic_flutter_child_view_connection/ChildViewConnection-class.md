@@ -96,6 +96,11 @@ this connection.
 Sets properties on the remote Scene represented by this connection.   
 
 
+##### [setViewProperties](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md)({[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) focusable: true, [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) hitTestable: true}) void
+
+Sets properties on the remote Scene represented by this connection. [...](../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md)  
+
+
 ##### [toString](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)
 
 Returns a string representation of this object.   
