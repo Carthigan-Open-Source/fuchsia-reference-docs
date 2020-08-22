@@ -873,7 +873,7 @@ Video Distribution Profile (VDP)</p>
                 <code>handle&lt;socket&gt;</code>
             </td>
             <td><p>Socket interface for sending/receiving SDUs on the channel.
-Missing if there was an error opening the channel, present otherwise.</p>
+Always present.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -882,7 +882,7 @@ Missing if there was an error opening the channel, present otherwise.</p>
                 <code><a class='link' href='#ChannelMode'>ChannelMode</a></code>
             </td>
             <td><p>Channel mode accepted by the peer.
-Present when <code>socket</code> is provided.</p>
+Always present.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -891,7 +891,7 @@ Present when <code>socket</code> is provided.</p>
                 <code>uint16</code>
             </td>
             <td><p>Maximum SDU size the peer is capable of accepting.
-Present when <code>socket</code> is provided.</p>
+Always present.</p>
 </td>
         </tr><tr>
             <td>4</td>

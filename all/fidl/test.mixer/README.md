@@ -56,7 +56,7 @@ Type: <code>uint8</code>
     <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
     <tr>
             <td>1</td>
-            <td><code>t</code></td>
+            <td><code>s</code></td>
             <td>
                 <code>string</code>
             </td>
@@ -67,26 +67,26 @@ Type: <code>uint8</code>
 
 ## **UNIONS**
 
-### ExampleUnion {#ExampleUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#19)*
+### ExampleFlexibleUnion {#ExampleFlexibleUnion}
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#23)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>u</code></td>
+            <td><code>s</code></td>
             <td>
                 <code>string</code>
             </td>
             <td></td>
         </tr></table>
 
-### ExampleXUnion {#ExampleXUnion}
-*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#23)*
+### ExampleStrictUnion {#ExampleStrictUnion}
+*Defined in [test.mixer/mixer.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/tools/fidl/gidl/mixer/testdata/mixer.test.fidl#19)*
 
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>x</code></td>
+            <td><code>s</code></td>
             <td>
                 <code>string</code>
             </td>
