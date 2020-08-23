@@ -1331,13 +1331,6 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -1374,6 +1367,13 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/addTerminateListener.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -1488,6 +1488,8 @@ toc:
       path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/requestFocus.md
     - title: setChildProperties
       path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setChildProperties.md
+    - title: setViewProperties
+      path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/setViewProperties.md
     - heading: Properties
     - title: onAvailable
       path: /reference/dart/package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection/onAvailable.md

@@ -22,7 +22,10 @@ void updateRenderObject(BuildContext context, RenderObject renderObject) {
       ..hitTestable = hitTestable
       ..focusable = focusable;
   } else if (renderObject is ChildViewRenderBox2) {
-    renderObject.connection = connection;
+    renderObject
+      ..connection = connection
+      ..hitTestable = hitTestable
+      ..focusable = focusable;
   }
 }
 ```
