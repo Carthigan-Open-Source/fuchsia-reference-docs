@@ -1104,7 +1104,7 @@ This is ordered from lowest level (typically L2CAP) to highest.</p>
             <td>3</td>
             <td><code>additional_protocol_descriptor_lists</code></td>
             <td>
-                <code>vector&lt;vector&gt;[255]</code>
+                <code>vector&lt;vector&lt;<a class='link' href='#ProtocolDescriptor'>ProtocolDescriptor</a>&gt;&gt;[255]</code>
             </td>
             <td><p>Additional protocol descriptor lists, if the service requires more channels
 in addition to the main service.</p>

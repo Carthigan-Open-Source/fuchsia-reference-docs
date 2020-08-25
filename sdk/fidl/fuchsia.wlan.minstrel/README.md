@@ -74,7 +74,7 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>peers</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
