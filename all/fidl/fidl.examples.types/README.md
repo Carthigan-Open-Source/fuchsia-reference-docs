@@ -1053,84 +1053,84 @@
         </tr><tr>
             <td><code>b_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;bool&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i8_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;int8&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i16_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;int16&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i32_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;int32&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i64_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;int64&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u8_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u16_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint16&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u32_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint32&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u64_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint64&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f32_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;float32&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f64_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;float64&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>handle_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;handle&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1305,84 +1305,84 @@
         </tr><tr>
             <td><code>b_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;bool&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i8_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;int8&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i16_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;int16&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i32_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;int32&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i64_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;int64&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u8_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u16_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;uint16&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u32_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;uint32&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u64_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;uint64&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f32_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;float32&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f64_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;float64&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>handle_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]</code>
+                <code>vector&lt;vector&lt;handle&gt;&gt;[32]</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1473,84 +1473,84 @@
         </tr><tr>
             <td><code>b_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;bool&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i8_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;int8&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i16_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;int16&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i32_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;int32&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i64_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;int64&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u8_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u16_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;uint16&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u32_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;uint32&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u64_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;uint64&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f32_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;float32&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f64_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;float64&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>handle_nullable_1</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;handle&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1725,84 +1725,84 @@
         </tr><tr>
             <td><code>b_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;bool&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i8_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;int8&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i16_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;int16&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i32_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;int32&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>i64_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;int64&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u8_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u16_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;uint16&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u32_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;uint32&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>u64_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;uint64&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f32_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;float32&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>f64_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;float64&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>handle_nullable_sized_2</code></td>
             <td>
-                <code>vector&lt;vector&gt;[32]?</code>
+                <code>vector&lt;vector&lt;handle&gt;&gt;[32]?</code>
             </td>
             <td></td>
             <td>No default</td>

@@ -2398,7 +2398,7 @@ and is false if it's initiated remotely (e.g. due to disassoc frame)</p>
         </tr><tr>
             <td><code>ssid_list</code></td>
             <td>
-                <code>vector&lt;vector&gt;?</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;?</code>
             </td>
             <td></td>
             <td>No default</td>

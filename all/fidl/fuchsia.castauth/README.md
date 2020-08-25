@@ -76,7 +76,7 @@ succeeds. The signature algorithm is RSA-2048-PKCS1.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>cert_chain</code></td>
             <td>
-                <code>vector&lt;vector&gt;[16]</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[16]</code>
             </td>
             <td></td>
             <td>No default</td>

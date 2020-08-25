@@ -3752,7 +3752,7 @@
         </tr><tr>
             <td><code>vec_vec_int</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;int32&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -4427,11 +4427,11 @@ Type: <code>int16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>FIRST</code></td>
-            <td><code>1</code></td>
+            <td><code>258</code></td>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>4370</code></td>
             <td></td>
         </tr></table>
 
@@ -4445,11 +4445,11 @@ Type: <code>int32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>FIRST</code></td>
-            <td><code>1</code></td>
+            <td><code>16909060</code></td>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>286397204</code></td>
             <td></td>
         </tr></table>
 
@@ -4463,11 +4463,11 @@ Type: <code>int64</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>FIRST</code></td>
-            <td><code>1</code></td>
+            <td><code>72623859790382856</code></td>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>1230066625199609624</code></td>
             <td></td>
         </tr></table>
 
@@ -4485,7 +4485,7 @@ Type: <code>int8</code>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>17</code></td>
             <td></td>
         </tr></table>
 
@@ -4499,11 +4499,11 @@ Type: <code>uint16</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>FIRST</code></td>
-            <td><code>1</code></td>
+            <td><code>258</code></td>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>4370</code></td>
             <td></td>
         </tr></table>
 
@@ -4517,11 +4517,11 @@ Type: <code>uint32</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>FIRST</code></td>
-            <td><code>1</code></td>
+            <td><code>16909060</code></td>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>286397204</code></td>
             <td></td>
         </tr></table>
 
@@ -4535,11 +4535,11 @@ Type: <code>uint64</code>
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>FIRST</code></td>
-            <td><code>1</code></td>
+            <td><code>72623859790382856</code></td>
             <td></td>
         </tr><tr>
             <td><code>SECOND</code></td>
-            <td><code>2</code></td>
+            <td><code>1230066625199609624</code></td>
             <td></td>
         </tr></table>
 
@@ -5948,7 +5948,7 @@ Type: <code>uint8</code>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>v</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;<a class='link' href='#StructSize3Align1'>StructSize3Align1</a>&gt;&gt;</code>
             </td>
             <td></td>
         </tr></table>

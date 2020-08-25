@@ -548,7 +548,7 @@
         </tr><tr>
             <td><code>data</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1098,14 +1098,14 @@
         </tr><tr>
             <td><code>b</code></td>
             <td>
-                <code>vector&lt;vector&gt;[2]</code>
+                <code>vector&lt;vector&lt;int8&gt;&gt;[2]</code>
             </td>
             <td></td>
             <td>No default</td>
         </tr><tr>
             <td><code>c</code></td>
             <td>
-                <code>vector&lt;vector&gt;[2]</code>
+                <code>vector&lt;vector&lt;string&gt;&gt;[2]</code>
             </td>
             <td></td>
             <td>No default</td>

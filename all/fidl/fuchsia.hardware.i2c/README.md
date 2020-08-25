@@ -70,7 +70,7 @@ read.</p>
         </tr><tr>
             <td><code>write_segments_data</code></td>
             <td>
-                <code>vector&lt;vector&gt;[8]</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
             </td>
         </tr><tr>
             <td><code>read_segments_length</code></td>
@@ -103,7 +103,7 @@ read.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>read_segments_data</code></td>
             <td>
-                <code>vector&lt;vector&gt;[8]</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;[8]</code>
             </td>
             <td></td>
             <td>No default</td>

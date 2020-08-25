@@ -1677,7 +1677,7 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
             <td>10</td>
             <td><code>cors_exempt_headers</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
             </td>
             <td><p>Specifies a set of header names for which <a href="https://www.w3.org/TR/cors/">Cross-Origin Resource Sharing
 (CORS)</a> checks should not be enforced.</p>

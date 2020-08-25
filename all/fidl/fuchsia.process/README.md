@@ -30,7 +30,7 @@ starting it.</p>
     <tr>
             <td><code>args</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
             </td>
         </tr></table>
 
@@ -47,7 +47,7 @@ starting it.</p>
     <tr>
             <td><code>environ</code></td>
             <td>
-                <code>vector&lt;vector&gt;</code>
+                <code>vector&lt;vector&lt;uint8&gt;&gt;</code>
             </td>
         </tr></table>
 
