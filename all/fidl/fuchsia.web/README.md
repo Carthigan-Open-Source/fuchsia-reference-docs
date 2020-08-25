@@ -840,6 +840,32 @@ will be closed with <code>ERR_BAD_STATE</code>.</li>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
 
+## FrameHost {#FrameHost}
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#219)*
+
+<p>Used by web.Context clients to delegate web.Frame hosting capabilities to selected peers.</p>
+
+### CreateFrameWithParams {#fuchsia.web/FrameHost.CreateFrameWithParams}
+
+<p>Behaves identically to <a class='link' href='../fuchsia.web.Context/'>fuchsia.web.Context</a>/<a class='link' href='../fuchsia.web.Context/#CreateFrameWithParams'>CreateFrameWithParams</a>.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>params</code></td>
+            <td>
+                <code><a class='link' href='#CreateFrameParams'>CreateFrameParams</a></code>
+            </td>
+        </tr><tr>
+            <td><code>frame</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Frame'>Frame</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ## MessagePort {#MessagePort}
 *Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#325)*
 
