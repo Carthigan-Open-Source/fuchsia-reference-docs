@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Maintenance {#Maintenance}
-*Defined in [fuchsia.time/maintenance.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/maintenance.fidl#13)*
+*Defined in [fuchsia.time/maintenance.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/maintenance.fidl#15)*
 
 <p>Provides access to a UTC clock for the purposes of
 keeping it up-to-date with external time sources.</p>
