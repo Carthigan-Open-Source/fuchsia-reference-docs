@@ -44,6 +44,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="benchmarkfidlhandlearray/index">benchmarkfidlhandlearray</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="benchmarkfidlhardwaredisplay/index">benchmarkfidlhardwaredisplay</a></td>
     <td></td>
 </tr>

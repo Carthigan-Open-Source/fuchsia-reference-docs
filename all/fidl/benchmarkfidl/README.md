@@ -535,6 +535,22 @@
         </tr>
 </table>
 
+### HandleArray64 {#HandleArray64}
+*Defined in [benchmarkfidl/handle_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array.gen.test.fidl#9)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>handle[64]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Int32Array256 {#Int32Array256}
 *Defined in [benchmarkfidl/int32_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/int32_array.gen.test.fidl#9)*
 
