@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ClearKey {#ClearKey}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#100)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#103)*
 
 <p>A service hub providing access to the ClearKey key system. This key system
 is defined by the <a class='link' href='#W3C Encrypted Media Extensions'>W3C Encrypted Media Extensions</a>. It uses plain-text
@@ -91,6 +91,8 @@ If a <code>data_store_id</code> is provided, then the created
 <code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
 the <code>KeySystem</code> does not support data stores and one was provided, then
 the server should close the <code>cdm</code>.</p>
+<p>If the <code>data_store_id</code> does not exist, the <code>cdm</code> will be closed with a
+<code>ZX_ERR_NOT_FOUND</code> epitaph.</p>
 <ul>
 <li>request <code>data_store_id</code> the data store that should be used by the
 <code>ContentDecryptionModule</code>.</li>
@@ -464,6 +466,8 @@ If a <code>data_store_id</code> is provided, then the created
 <code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
 the <code>KeySystem</code> does not support data stores and one was provided, then
 the server should close the <code>cdm</code>.</p>
+<p>If the <code>data_store_id</code> does not exist, the <code>cdm</code> will be closed with a
+<code>ZX_ERR_NOT_FOUND</code> epitaph.</p>
 <ul>
 <li>request <code>data_store_id</code> the data store that should be used by the
 <code>ContentDecryptionModule</code>.</li>
@@ -750,7 +754,7 @@ state of the <code>LicenseSession</code>.</li>
         </tr></table>
 
 ## PlayReady {#PlayReady}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#147)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#150)*
 
 <p>A service hub providing access to the PlayReady key system.</p>
 <p>If the client closes the <code>PlayReady</code> channel, derived
@@ -833,6 +837,8 @@ If a <code>data_store_id</code> is provided, then the created
 <code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
 the <code>KeySystem</code> does not support data stores and one was provided, then
 the server should close the <code>cdm</code>.</p>
+<p>If the <code>data_store_id</code> does not exist, the <code>cdm</code> will be closed with a
+<code>ZX_ERR_NOT_FOUND</code> epitaph.</p>
 <ul>
 <li>request <code>data_store_id</code> the data store that should be used by the
 <code>ContentDecryptionModule</code>.</li>
@@ -1099,7 +1105,7 @@ provisioning server.</li>
         </tr></table>
 
 ## Widevine {#Widevine}
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#117)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#120)*
 
 <p>A service hub providing access to the Widevine key system.</p>
 <p>If the client closes the <code>Widevine</code> channel, derived
@@ -1182,6 +1188,8 @@ If a <code>data_store_id</code> is provided, then the created
 <code>KeySystem</code> requires a data store and <code>NO_DATA_STORE</code> was provided or
 the <code>KeySystem</code> does not support data stores and one was provided, then
 the server should close the <code>cdm</code>.</p>
+<p>If the <code>data_store_id</code> does not exist, the <code>cdm</code> will be closed with a
+<code>ZX_ERR_NOT_FOUND</code> epitaph.</p>
 <ul>
 <li>request <code>data_store_id</code> the data store that should be used by the
 <code>ContentDecryptionModule</code>.</li>
@@ -1675,7 +1683,7 @@ Type: <code>uint32</code>
 ### DataStoreParams {#DataStoreParams}
 
 
-*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#72)*
+*Defined in [fuchsia.media.drm/services.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/services.fidl#75)*
 
 
 
