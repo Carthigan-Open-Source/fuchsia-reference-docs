@@ -74,8 +74,9 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 ### ListenSafe {#fuchsia.logger/Log.ListenSafe}
 
-<p>Listens to new log entries by calling Log() on <code>log_listener</code>. A null <code>options</code> indicates no
-filtering is requested.</p>
+<p>Dumps all cached logs by calling LogMany() in batches followed by Log() for each new log
+message.
+A null <code>options</code> indicates no filtering is requested.</p>
 
 #### Request
 <table>
@@ -122,7 +123,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListener {#LogListener}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#159)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#160)*
 
 <p>Included temporarily for backwards compatiblity. Use <code>LogListenerSafe</code>.</p>
 
@@ -167,7 +168,7 @@ A null <code>options</code> indicates no filtering is requested.</p>
 
 
 ## LogListenerSafe {#LogListenerSafe}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#166)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#167)*
 
 <p>A listener who will notify the <code>Log</code> of the receipt of each message.</p>
 
@@ -228,7 +229,7 @@ each batch in order to continue receiving future messages.</p>
     </table>
 
 ## LogSink {#LogSink}
-*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#134)*
+*Defined in [fuchsia.logger/logger.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#135)*
 
 <p>Drains a program's logs.</p>
 
@@ -571,7 +572,7 @@ printable logs.</p>
 </td>
         </tr>
     <tr id="MAX_LOG_MANY_SIZE_BYTES">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#155">MAX_LOG_MANY_SIZE_BYTES</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.logger/logger.fidl#156">MAX_LOG_MANY_SIZE_BYTES</a></td>
             <td>
                     <code>16384</code>
                 </td>
