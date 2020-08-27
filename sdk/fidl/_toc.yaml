@@ -5,6 +5,10 @@ toc:
   section:
   - title: fidl.examples.echo
     path: /reference/fidl/fidl.examples.echo
+  - title: fidl.examples.routing.echo
+    path: /reference/fidl/fidl.examples.routing.echo
+  - title: fidl.test.components
+    path: /reference/fidl/fidl.test.components
   - title: fuchsia.accessibility.gesture
     path: /reference/fidl/fuchsia.accessibility.gesture
   - title: fuchsia.accessibility.semantics
@@ -387,6 +391,8 @@ toc:
     path: /reference/fidl/fuchsia.telephony.snoop
   - title: fuchsia.test
     path: /reference/fidl/fuchsia.test
+  - title: fuchsia.test.echofactory
+    path: /reference/fidl/fuchsia.test.echofactory
   - title: fuchsia.test.manager
     path: /reference/fidl/fuchsia.test.manager
   - title: fuchsia.thermal
