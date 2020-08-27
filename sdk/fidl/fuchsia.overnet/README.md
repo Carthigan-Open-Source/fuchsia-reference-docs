@@ -75,7 +75,7 @@
         </tr><tr>
             <td><code>options</code></td>
             <td>
-                <code><a class='link' href='#SocketLinkOptions'>SocketLinkOptions</a></code>
+                <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#SocketLinkOptions'>SocketLinkOptions</a></code>
             </td>
         </tr></table>
 
@@ -236,7 +236,7 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
 ### ConnectionInfo {#ConnectionInfo}
 
 
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#79)*
+*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#68)*
 
 <p>Information provided to a ServiceProvider about an incoming connection.</p>
 
@@ -250,37 +250,6 @@ If an existing service has the same <code>service_name</code>, it's replaced by 
                 <code><a class='link' href='../fuchsia.overnet.protocol/'>fuchsia.overnet.protocol</a>/<a class='link' href='../fuchsia.overnet.protocol/#NodeId'>NodeId</a></code>
             </td>
             <td><p>The peer address initiating this connection.</p>
-</td>
-        </tr></table>
-
-### SocketLinkOptions {#SocketLinkOptions}
-
-
-*Defined in [fuchsia.overnet/overnet.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.overnet/overnet.fidl#68)*
-
-<p>Extra arguments for attaching a socket link to an Overnet mesh.</p>
-
-
-<table>
-    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
-    <tr>
-            <td>1</td>
-            <td><code>connection_label</code></td>
-            <td>
-                <code>string[32]</code>
-            </td>
-            <td><p>A label that might be used for debugging purposes.</p>
-</td>
-        </tr><tr>
-            <td>2</td>
-            <td><code>bytes_per_second</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-            <td><p>How many bytes per second are transferable on this link (used to tune error recovery).
-If unset, error recovery will be disabled.
-If set, must not be 0, or else the receiving MeshController service will close the channel
-(as discussed in that protocol's documentation).</p>
 </td>
         </tr></table>
 
