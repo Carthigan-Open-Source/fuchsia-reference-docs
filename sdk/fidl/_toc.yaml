@@ -177,8 +177,6 @@ toc:
     path: /reference/fidl/fuchsia.hardware.pty
   - title: fuchsia.hardware.ram.metrics
     path: /reference/fidl/fuchsia.hardware.ram.metrics
-  - title: fuchsia.hardware.registers
-    path: /reference/fidl/fuchsia.hardware.registers
   - title: fuchsia.hardware.rpmb
     path: /reference/fidl/fuchsia.hardware.rpmb
   - title: fuchsia.hardware.rtc
