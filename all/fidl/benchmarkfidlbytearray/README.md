@@ -55,22 +55,6 @@
         </tr>
 </table>
 
-### ByteArray65536 {#ByteArray65536}
-*Defined in [benchmarkfidlbytearray/benchmarkfidlbytearray_byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlbytearray_byte_array.gen.test.fidl#23)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bytes</code></td>
-            <td>
-                <code>uint8[65536]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 
 
 

@@ -523,7 +523,7 @@
 </table>
 
 ### MultipleHandleSubtypes {#MultipleHandleSubtypes}
-*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#40)*
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#55)*
 
 
 
@@ -4558,6 +4558,28 @@ Type: <code>uint8</code>
         </tr><tr>
             <td><code>SECOND</code></td>
             <td><code>2</code></td>
+            <td></td>
+        </tr></table>
+
+### obj_type {#obj_type}
+Type: <code>uint32</code>
+
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>NONE</code></td>
+            <td><code>0</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CHANNEL</code></td>
+            <td><code>4</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>EVENT</code></td>
+            <td><code>5</code></td>
             <td></td>
         </tr></table>
 

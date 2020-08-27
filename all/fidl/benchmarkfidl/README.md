@@ -167,22 +167,6 @@
         </tr>
 </table>
 
-### ByteArray65536 {#ByteArray65536}
-*Defined in [benchmarkfidl/byte_array.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_array.gen.test.fidl#23)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>bytes</code></td>
-            <td>
-                <code>uint8[65536]</code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
 ### ByteVector {#ByteVector}
 *Defined in [benchmarkfidl/byte_vector.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/byte_vector.test.fidl#7)*
 
