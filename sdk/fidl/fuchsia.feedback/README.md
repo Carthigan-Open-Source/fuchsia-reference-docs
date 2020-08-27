@@ -494,6 +494,12 @@ unable to  recover from an error.</p>
             <td><p>The device rebooted because a core component was unable to recover from an error, e.g., the
 system manager crashed.</p>
 </td>
+        </tr><tr>
+            <td><code>FACTORY_DATA_RESET</code></td>
+            <td><code>14</code></td>
+            <td><p>The device rebooted following a data reset to factory defaults.
+See <a class='link' href='#fuchsia.recovery.FactoryReset'>fuchsia.recovery.FactoryReset</a>.</p>
+</td>
         </tr></table>
 
 
