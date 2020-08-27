@@ -19,6 +19,30 @@ channel[3] &lt;- image_isp + h264_encoder</p>
 <p>The number of channels and which bit patterns to use for each port
 are hardware specific.</p>
 
+### GetDdrWindowingResults {#fuchsia.hardware.ram.metrics/Device.GetDdrWindowingResults}
+
+<p>Retrieve the DDR Windowing tool results
+The windowing tool runs in the bootloader and stores results in a sticky register.</p>
+<p>The return on success is the register value</p>
+<p>The return on failure is ZX_ERR_NOT_SUPPORTED if the hardware does not support
+reading the sticky register.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetDdrWindowingResults_Result'>Device_GetDdrWindowingResults_Result</a></code>
+            </td>
+        </tr></table>
+
 ### MeasureBandwidth {#fuchsia.hardware.ram.metrics/Device.MeasureBandwidth}
 
 <p>Trigger one measurement. This can be called again before the reply
@@ -126,6 +150,22 @@ Other errors indicate internal failure.</p>
         </tr>
 </table>
 
+### Device_GetDdrWindowingResults_Response {#Device_GetDdrWindowingResults_Response}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#73)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>value</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### Device_MeasureBandwidth_Response {#Device_MeasureBandwidth_Response}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#64)*
 
@@ -182,6 +222,25 @@ returned is zero.</p>
 
 
 ## **UNIONS**
+
+### Device_GetDdrWindowingResults_Result {#Device_GetDdrWindowingResults_Result}
+*Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#73)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Device_GetDdrWindowingResults_Response'>Device_GetDdrWindowingResults_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Device_MeasureBandwidth_Result {#Device_MeasureBandwidth_Result}
 *Defined in [fuchsia.hardware.ram.metrics/metrics.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.ram.metrics/metrics.fidl#64)*
