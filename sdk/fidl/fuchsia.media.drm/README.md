@@ -586,17 +586,7 @@ keys maintained by this <a class='link' href='#LicenseSession'>LicenseSession</a
 
 ### GenerateLicenseRelease {#fuchsia.media.drm/LicenseSession.GenerateLicenseRelease}
 
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    </table>
-
-
-
-### GenerateLicenseRelease2 {#fuchsia.media.drm/LicenseSession.GenerateLicenseRelease2}
-
-<p>Inititiates the release process for the license session.</p>
+<p>Initiates the release process for the license session.</p>
 <p>This will cause the <a class='link' href='#LicenseSession'>LicenseSession</a> to destroy the license and/or
 keys associated with the session. If the session is temporary, the
 session will send the reply for this request once the license has been
@@ -611,6 +601,25 @@ the <code>LicenseSession</code> channel.</p>
 <ul>
 <li>error an <a class='link' href='#Error'>Error</a> indicating the reason for failure.</li>
 </ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LicenseSession_GenerateLicenseRelease_Result'>LicenseSession_GenerateLicenseRelease_Result</a></code>
+            </td>
+        </tr></table>
+
+### GenerateLicenseRelease2 {#fuchsia.media.drm/LicenseSession.GenerateLicenseRelease2}
+
 
 #### Request
 <table>
@@ -1382,6 +1391,15 @@ to the <a class='link' href='#LicenseSession'>LicenseSession</a> via <code>Proce
 </table>
 
 ### LicenseSession_GenerateLicenseRelease2_Response {#LicenseSession_GenerateLicenseRelease2_Response}
+*Defined in [fuchsia.media.drm/license_session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/license_session.fidl#105)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### LicenseSession_GenerateLicenseRelease_Response {#LicenseSession_GenerateLicenseRelease_Response}
 *Defined in [fuchsia.media.drm/license_session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/license_session.fidl#123)*
 
 
@@ -1873,7 +1891,7 @@ the list must not be empty.</p>
         </tr></table>
 
 ### LicenseSession_GenerateLicenseRelease2_Result {#LicenseSession_GenerateLicenseRelease2_Result}
-*Defined in [fuchsia.media.drm/license_session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/license_session.fidl#123)*
+*Defined in [fuchsia.media.drm/license_session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/license_session.fidl#105)*
 
 
 <table>
@@ -1881,6 +1899,25 @@ the list must not be empty.</p>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#LicenseSession_GenerateLicenseRelease2_Response'>LicenseSession_GenerateLicenseRelease2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#Error'>Error</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LicenseSession_GenerateLicenseRelease_Result {#LicenseSession_GenerateLicenseRelease_Result}
+*Defined in [fuchsia.media.drm/license_session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.drm/license_session.fidl#123)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LicenseSession_GenerateLicenseRelease_Response'>LicenseSession_GenerateLicenseRelease_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

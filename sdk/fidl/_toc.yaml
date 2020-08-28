@@ -131,6 +131,8 @@ toc:
     path: /reference/fidl/fuchsia.gpu.magma
   - title: fuchsia.hardware.acpi
     path: /reference/fidl/fuchsia.hardware.acpi
+  - title: fuchsia.hardware.adc
+    path: /reference/fidl/fuchsia.hardware.adc
   - title: fuchsia.hardware.audio
     path: /reference/fidl/fuchsia.hardware.audio
   - title: fuchsia.hardware.backlight
