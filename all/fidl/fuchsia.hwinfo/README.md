@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Board {#Board}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#57)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#59)*
 
 <p>Board provides an interface to retrieve hardware-specific information.</p>
 
@@ -30,7 +30,7 @@
         </tr></table>
 
 ## Device {#Device}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#45)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#47)*
 
 <p>Device provides an interface to retrieve device-specific properties.</p>
 
@@ -54,7 +54,7 @@
         </tr></table>
 
 ## Product {#Product}
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#51)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#53)*
 
 <p>Product provides an interface to retrieve product-specific properties.</p>
 
@@ -90,7 +90,7 @@
 ### BoardInfo {#BoardInfo}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#38)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#40)*
 
 <p>Collection of properties that are common among a set of devices based on
 hardware type</p>
@@ -128,7 +128,21 @@ hardware type</p>
             <td>1</td>
             <td><code>serial_number</code></td>
             <td>
-                <code>string</code>
+                <code>string[255]</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>is_retail_demo</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>retail_sku</code></td>
+            <td>
+                <code>string[255]</code>
             </td>
             <td></td>
         </tr></table>
@@ -136,7 +150,7 @@ hardware type</p>
 ### ProductInfo {#ProductInfo}
 
 
-*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#17)*
+*Defined in [fuchsia.hwinfo/hwinfo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#19)*
 
 <p>Collection of properties that is shared with other devices within the same
 product line.</p>
@@ -267,8 +281,8 @@ product line.</p>
 ## **CONSTANTS**
 
 <table>
-    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VALUE_LENGTH">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#8">MAX_VALUE_LENGTH</a></td>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_VALUE_SIZE">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hwinfo/hwinfo.fidl#8">MAX_VALUE_SIZE</a></td>
             <td>
                     <code>255</code>
                 </td>

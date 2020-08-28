@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## CaseIterator {#CaseIterator}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#84)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#88)*
 
 <p>Iterator for listing available test cases.</p>
 
@@ -31,7 +31,7 @@
         </tr></table>
 
 ## CaseListener {#CaseListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#68)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#72)*
 
 <p>Listens to updates from an individual test case run.</p>
 
@@ -53,7 +53,7 @@ available.</p>
 
 
 ## RunListener {#RunListener}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#75)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#79)*
 
 <p>Listens to updates from test runs.</p>
 
@@ -95,7 +95,7 @@ available.</p>
 
 
 ## Suite {#Suite}
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#90)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#94)*
 
 
 ### GetTests {#fuchsia.test/Suite.GetTests}
@@ -250,7 +250,7 @@ This field is not used by Suite protocol.</p>
 ### Result {#Result}
 
 
-*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#62)*
+*Defined in [fuchsia.test/suite.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.test/suite.fidl#66)*
 
 <p>Result of invoking a single test case.</p>
 
@@ -285,6 +285,15 @@ This field is not used by Suite protocol.</p>
             </td>
             <td><p>If set to true, test cases that have been disabled by the test author will nonetheless be
 executed.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>parallel</code></td>
+            <td>
+                <code>uint16</code>
+            </td>
+            <td><p>Defines maximum number of test cases to run simultaneously.
+By default tests are executed sequentially.</p>
 </td>
         </tr></table>
 
