@@ -113,6 +113,8 @@ toc:
     path: /reference/fidl/fuchsia.examples
   - title: fuchsia.exception
     path: /reference/fidl/fuchsia.exception
+  - title: fuchsia.exception.internal
+    path: /reference/fidl/fuchsia.exception.internal
   - title: fuchsia.factory
     path: /reference/fidl/fuchsia.factory
   - title: fuchsia.factory.lowpan

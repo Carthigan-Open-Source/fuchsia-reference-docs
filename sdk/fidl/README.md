@@ -233,6 +233,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.exception.internal/index">fuchsia.exception.internal</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.factory/index">fuchsia.factory</a></td>
     <td></td>
 </tr>
