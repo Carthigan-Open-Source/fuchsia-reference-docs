@@ -9,6 +9,21 @@
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#16)*
 
 
+### Crash {#fuchsia.developer.bridge/Daemon.Crash}
+
+<p>Crashes the daemon. Primarily used for testing.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ### EchoString {#fuchsia.developer.bridge/Daemon.EchoString}
 
 <p>Returns the input.</p>
@@ -117,7 +132,7 @@ TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
 ## **STRUCTS**
 
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#32)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
 
 
 
@@ -287,7 +302,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
-*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#32)*
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
 
 
 <table>
