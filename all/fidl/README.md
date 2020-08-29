@@ -609,6 +609,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.component.client.test/index">fuchsia.component.client.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.component.internal/index">fuchsia.component.internal</a></td>
     <td></td>
 </tr>
@@ -734,6 +738,10 @@
 </tr>
 <tr>
     <td><a href="fuchsia.exception/index">fuchsia.exception</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="fuchsia.exception.internal/index">fuchsia.exception.internal</a></td>
     <td></td>
 </tr>
 <tr>

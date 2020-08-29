@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SimpleServer {#SimpleServer}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#133)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#146)*
 
 
 ### Ping {#fidl.examples.bindingstest/SimpleServer.Ping}
@@ -755,7 +755,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#115)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#128)*
 
 
 
@@ -1181,6 +1181,54 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### FlexibleEnumFour {#FlexibleEnumFour}
+Type: <code>int32</code>
+
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#121)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ONE</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>TWO</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>THREE</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>CUSTOM_UNKNOWN</code></td>
+            <td><code>-123</code></td>
+            <td></td>
+        </tr></table>
+
+### FlexibleEnumThree {#FlexibleEnumThree}
+Type: <code>uint64</code>
+
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#115)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ONE</code></td>
+            <td><code>1</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>TWO</code></td>
+            <td><code>2</code></td>
+            <td></td>
+        </tr><tr>
+            <td><code>THREE</code></td>
+            <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -1564,7 +1612,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### UnionOne {#UnionOne}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#121)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#134)*
 
 
 <table>
@@ -1589,7 +1637,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### UnionTwo {#UnionTwo}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#127)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#140)*
 
 
 <table>

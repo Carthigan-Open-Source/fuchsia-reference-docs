@@ -301,6 +301,8 @@ toc:
     path: /reference/fidl/fuchsia.cobalt.test
   - title: fuchsia.component
     path: /reference/fidl/fuchsia.component
+  - title: fuchsia.component.client.test
+    path: /reference/fidl/fuchsia.component.client.test
   - title: fuchsia.component.internal
     path: /reference/fidl/fuchsia.component.internal
   - title: fuchsia.component.runner
@@ -365,6 +367,8 @@ toc:
     path: /reference/fidl/fuchsia.examples.shadertoy
   - title: fuchsia.exception
     path: /reference/fidl/fuchsia.exception
+  - title: fuchsia.exception.internal
+    path: /reference/fidl/fuchsia.exception.internal
   - title: fuchsia.factory
     path: /reference/fidl/fuchsia.factory
   - title: fuchsia.factory.camera
