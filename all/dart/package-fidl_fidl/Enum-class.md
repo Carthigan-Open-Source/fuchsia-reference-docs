@@ -32,6 +32,11 @@ _read-only, inherited_
 
 ## Methods
 
+##### [isUnknown](../package-fidl_fidl/Enum/isUnknown.md)() [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+
+   
+
+
 ##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
 Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)  

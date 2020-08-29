@@ -302,6 +302,9 @@ toc:
     - heading: Constructors
     - title: Enum
       path: /reference/dart/package-fidl_fidl/Enum/Enum.md
+    - heading: Methods
+    - title: isUnknown
+      path: /reference/dart/package-fidl_fidl/Enum/isUnknown.md
     - heading: Properties
     - title: $value
       path: /reference/dart/package-fidl_fidl/Enum/$value.md
