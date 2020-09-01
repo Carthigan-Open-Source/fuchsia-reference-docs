@@ -581,7 +581,7 @@ is running.</p>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#129)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#133)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
@@ -1132,7 +1132,7 @@ opening it.</p>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#114)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#118)*
 
 <p>The configuration necessary to connect to a mirror.</p>
 
@@ -1244,6 +1244,15 @@ being used to compromise resolvers during the trust initialization.</p>
             <td><p>The number of <code>root_keys</code> that need to have signed the root metadata for it
 to be considered trusted. This value must be greater than or equal to 1.
 Optional, defaulting to 1.</p>
+</td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>use_local_mirror</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the package resolver should check attached storage for blobs and
+repository metadata.</p>
 </td>
         </tr></table>
 
@@ -1423,7 +1432,7 @@ Optional, defaulting to 1.</p>
         </tr></table>
 
 ### RepositoryKeyConfig {#RepositoryKeyConfig}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#108)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#112)*
 
 <p>The keys used by the repository to authenticate its packages.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>
