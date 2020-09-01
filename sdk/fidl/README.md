@@ -365,6 +365,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.pci/index">fuchsia.hardware.pci</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.power.statecontrol/index">fuchsia.hardware.power.statecontrol</a></td>
     <td></td>
 </tr>
