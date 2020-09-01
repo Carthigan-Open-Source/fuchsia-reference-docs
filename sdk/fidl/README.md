@@ -297,6 +297,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.block.verified/index">fuchsia.hardware.block.verified</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.block.volume/index">fuchsia.hardware.block.volume</a></td>
     <td></td>
 </tr>

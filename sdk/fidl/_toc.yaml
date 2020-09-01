@@ -145,6 +145,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.block.encrypted
   - title: fuchsia.hardware.block.partition
     path: /reference/fidl/fuchsia.hardware.block.partition
+  - title: fuchsia.hardware.block.verified
+    path: /reference/fidl/fuchsia.hardware.block.verified
   - title: fuchsia.hardware.block.volume
     path: /reference/fidl/fuchsia.hardware.block.volume
   - title: fuchsia.hardware.bluetooth
