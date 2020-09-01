@@ -753,7 +753,7 @@ ConsumerControl device to the host.</p>
 
 *Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#21)*
 
-<p><code>ContactDescriptor</code> describes the fields associated with a touch on a touch device.</p>
+<p><code>ContactInputDescriptor</code> describes the fields associated with a touch on a touch device.</p>
 
 
 <table>
@@ -805,7 +805,7 @@ ConsumerControl device to the host.</p>
 
 *Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#60)*
 
-<p><code>Contact</code> describes one touch on a touch device.</p>
+<p><code>ContactInputReport</code> describes one touch on a touch device.</p>
 
 
 <table>
@@ -1603,7 +1603,7 @@ to the device.</p>
 
 *Defined in [fuchsia.input.report/touch.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/touch.fidl#87)*
 
-<p><code>TouchscreenReport</code> describes the current contacts recorded by the touchscreen.</p>
+<p><code>TouchInputReport</code> describes the current contacts recorded by the touchscreen.</p>
 
 
 <table>
