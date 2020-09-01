@@ -72,6 +72,95 @@ not known to be a font package.</li>
             </td>
         </tr></table>
 
+## LocalMirror {#LocalMirror}
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#11)*
+
+<p>A collection of TUF repositories contained in an attached storage device.</p>
+
+### GetBlob {#fuchsia.pkg/LocalMirror.GetBlob}
+
+<p>Obtains and returns a blob from an attached storage device.</p>
+<ul>
+<li>request <code>blob_id</code> the id of the blob to return.</li>
+<li>request <code>blob</code> a server end for a blob file to be opened with
+<code>OPEN_RIGHT_READABLE</code>.</li>
+</ul>
+<ul>
+<li>error a <code>GetBlobError</code> value</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>blob_id</code></td>
+            <td>
+                <code><a class='link' href='#BlobId'>BlobId</a></code>
+            </td>
+        </tr><tr>
+            <td><code>blob</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LocalMirror_GetBlob_Result'>LocalMirror_GetBlob_Result</a></code>
+            </td>
+        </tr></table>
+
+### GetMetadata {#fuchsia.pkg/LocalMirror.GetMetadata}
+
+<p>Obtains and returns a named TUF metadata file from an attached storage
+device.</p>
+<ul>
+<li>request <code>repo_url</code> the URL of the TUF repository for which to return
+metadata.</li>
+<li>request <code>path</code> the path of the metadata file in the TUF repository.</li>
+<li>request <code>metadata</code> a server end for a TUF metadata file to be opened
+with <code>OPEN_RIGHT_READABLE</code>.</li>
+</ul>
+<ul>
+<li>error a <code>GetMetadataError</code> value</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>repo_url</code></td>
+            <td>
+                <code><a class='link' href='#RepositoryUrl'>RepositoryUrl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
+            </td>
+        </tr><tr>
+            <td><code>metadata</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#File'>File</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#LocalMirror_GetMetadata_Result'>LocalMirror_GetMetadata_Result</a></code>
+            </td>
+        </tr></table>
+
 ## NeededBlobs {#NeededBlobs}
 *Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#71)*
 
@@ -492,7 +581,7 @@ is running.</p>
     </table>
 
 ## RepositoryIterator {#RepositoryIterator}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#129)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#133)*
 
 <p>The iterator over all the repositories defined in a <code>PackageResolver</code>.</p>
 
@@ -766,6 +855,24 @@ artifact's length in bytes.</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### LocalMirror_GetBlob_Response {#LocalMirror_GetBlob_Response}
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#36)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### LocalMirror_GetMetadata_Response {#LocalMirror_GetMetadata_Response}
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#25)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### NeededBlobs_Open_Response {#NeededBlobs_Open_Response}
 *Defined in [fuchsia.pkg/cache.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/cache.fidl#89)*
 
@@ -803,7 +910,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### PackageIndexEntry {#PackageIndexEntry}
-*Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#27)*
+*Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#33)*
 
 <p>A single entry in the package index.</p>
 
@@ -854,8 +961,8 @@ artifact's length in bytes.</p>
 ### PackageUrl {#PackageUrl}
 *Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#22)*
 
-<p>The URL for a package.
-https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
+<p>A fuchsia-pkg:// URL indicating a package.
+https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#package_identity</p>
 
 
 <table>
@@ -905,6 +1012,24 @@ https://fuchsia.dev/fuchsia-src/concepts/storage/package_url</p>
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
 </table>
 
+### RepositoryUrl {#RepositoryUrl}
+*Defined in [fuchsia.pkg/common.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/common.fidl#28)*
+
+<p>A fuchsia-pkg:// URL indicating a repository.
+https://fuchsia.dev/fuchsia-src/concepts/packages/package_url#repository_identity</p>
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>url</code></td>
+            <td>
+                <code>string[2048]</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### UpdatePolicy {#UpdatePolicy}
 *Defined in [fuchsia.pkg/resolver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/resolver.fidl#59)*
 
@@ -951,6 +1076,55 @@ Type: <code>uint64</code>
 </td>
         </tr></table>
 
+### GetBlobError {#GetBlobError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#54)*
+
+<p>Error type for <a class='link' href='#LocalMirror.GetBlob'>LocalMirror.GetBlob</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MISSING_BLOB</code></td>
+            <td><code>1</code></td>
+            <td><p>Attached storage does not have the requested blob.</p>
+</td>
+        </tr><tr>
+            <td><code>ERROR_OPENING_BLOB</code></td>
+            <td><code>2</code></td>
+            <td><p>The requested blob was found, but an error occured while opening it.</p>
+</td>
+        </tr></table>
+
+### GetMetadataError {#GetMetadataError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#40)*
+
+<p>Error type for <a class='link' href='#LocalMirror.GetMetadata'>LocalMirror.GetMetadata</a>.</p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>MISSING_REPO_URL_DIRECTORY</code></td>
+            <td><code>1</code></td>
+            <td><p>Attached storage does not have a directory corresponding to the provided
+<code>repo_url</code>.</p>
+</td>
+        </tr><tr>
+            <td><code>MISSING_METADATA_FILE</code></td>
+            <td><code>2</code></td>
+            <td><p>Attached storage does not have the requested metadata file.</p>
+</td>
+        </tr><tr>
+            <td><code>ERROR_OPENING_METADATA</code></td>
+            <td><code>3</code></td>
+            <td><p>The requested metadata file was found, but an error occurred while
+opening it.</p>
+</td>
+        </tr></table>
+
 
 
 ## **TABLES**
@@ -958,7 +1132,7 @@ Type: <code>uint64</code>
 ### MirrorConfig {#MirrorConfig}
 
 
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#114)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#118)*
 
 <p>The configuration necessary to connect to a mirror.</p>
 
@@ -1071,6 +1245,15 @@ being used to compromise resolvers during the trust initialization.</p>
 to be considered trusted. This value must be greater than or equal to 1.
 Optional, defaulting to 1.</p>
 </td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>use_local_mirror</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Whether the package resolver should check attached storage for blobs and
+repository metadata.</p>
+</td>
         </tr></table>
 
 
@@ -1092,6 +1275,44 @@ Optional, defaulting to 1.</p>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LocalMirror_GetBlob_Result {#LocalMirror_GetBlob_Result}
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#36)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LocalMirror_GetBlob_Response'>LocalMirror_GetBlob_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#GetBlobError'>GetBlobError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### LocalMirror_GetMetadata_Result {#LocalMirror_GetMetadata_Result}
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#25)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#LocalMirror_GetMetadata_Response'>LocalMirror_GetMetadata_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#GetMetadataError'>GetMetadataError</a></code>
             </td>
             <td></td>
         </tr></table>
@@ -1211,7 +1432,7 @@ Optional, defaulting to 1.</p>
         </tr></table>
 
 ### RepositoryKeyConfig {#RepositoryKeyConfig}
-*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#108)*
+*Defined in [fuchsia.pkg/repo.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/repo.fidl#112)*
 
 <p>The keys used by the repository to authenticate its packages.</p>
 <p>The only supported algorithm at the moment is ed25519.</p>
