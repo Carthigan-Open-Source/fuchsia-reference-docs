@@ -6,9 +6,27 @@
 ## **PROTOCOLS**
 
 ## Admin {#Admin}
-*Defined in [fuchsia.fs/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fs/admin.fidl#9)*
+*Defined in [fuchsia.fs/admin.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fs/admin.fidl#11)*
 
 <p>Administration functionality for filesystems.</p>
+
+### GetRoot {#fuchsia.fs/Admin.GetRoot}
+
+<p>Opens the given handle to the root directory of the filesystem.
+If the open fails, the handle will be closed with an epitaph indicating
+what went wrong.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>dir</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
 
 ### Shutdown {#fuchsia.fs/Admin.Shutdown}
 
