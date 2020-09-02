@@ -273,10 +273,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.adc/index">fuchsia.hardware.adc</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.audio/index">fuchsia.hardware.audio</a></td>
     <td></td>
 </tr>
