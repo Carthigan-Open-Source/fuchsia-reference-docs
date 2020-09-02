@@ -3,7 +3,7 @@
 
 
 
-[Stream](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/Stream-class.html)&lt;[LogRecord](../../package-logging_logging/LogRecord-class.md)> onRecord
+[Stream](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/Stream-class.html)&lt;[LogRecord](../../package-logging_logging/LogRecord-class.md)> onRecord
   
 
 

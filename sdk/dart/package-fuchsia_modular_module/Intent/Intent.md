@@ -4,7 +4,7 @@
 
 
 
-Intent({@required [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) action, [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) handler})
+Intent({@required [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) action, [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) handler})
 
 <p>Creates an <a href="../../package-fuchsia_modular_module/Intent-class.md">Intent</a> that is used to start
 a module which can handle the specified action.

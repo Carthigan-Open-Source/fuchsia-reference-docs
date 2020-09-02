@@ -2,7 +2,7 @@
 # MAX_MSG_HANDLES constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const MAX_MSG_HANDLES
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const MAX_MSG_HANDLES
   
 
 

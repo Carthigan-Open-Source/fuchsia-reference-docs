@@ -4,7 +4,7 @@
 
 
 [DoubleProperty](../../package-fuchsia_inspect_inspect/DoubleProperty-class.md) doubleProperty
-([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name)
+([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name)
 
 
 <p>Returns a <a href="../../package-fuchsia_inspect_inspect/DoubleProperty-class.md">DoubleProperty</a> with <code>name</code> on this node.</p>

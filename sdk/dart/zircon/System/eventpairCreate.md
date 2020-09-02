@@ -4,7 +4,7 @@
 
 
 [HandlePairResult](../../zircon/HandlePairResult-class.md) eventpairCreate
-([[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) options = 0])
+([[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) options = 0])
 
 
 

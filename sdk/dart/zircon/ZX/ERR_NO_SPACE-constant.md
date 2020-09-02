@@ -2,7 +2,7 @@
 # ERR_NO_SPACE constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const ERR_NO_SPACE
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const ERR_NO_SPACE
   
 
 

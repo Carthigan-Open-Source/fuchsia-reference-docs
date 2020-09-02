@@ -14,17 +14,17 @@ _const_
 
 ## Properties
 
-##### [$fields](../package-fidl_fidl/Table/$fields.md) &#8594; [Map](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html), dynamic>
+##### [$fields](../package-fidl_fidl/Table/$fields.md) &#8594; [Map](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Map-class.html)&lt;[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html), dynamic>
 
    
 _read-only_
 
-##### [hashCode](../package-fidl_fidl/Table/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-fidl_fidl/Table/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
 
 The hash code for this object. [...](../package-fidl_fidl/Table/hashCode.md)  
 _read-only, override_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Type-class.html)
+##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
@@ -32,17 +32,17 @@ _read-only, inherited_
 
 ## Methods
 
-##### [$field](../package-fidl_fidl/Table/$field.md)([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) index) dynamic
+##### [$field](../package-fidl_fidl/Table/$field.md)([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) index) dynamic
 
    
 
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
 _inherited_
 
-##### [toString](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)
+##### [toString](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/toString.html)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
 
 Returns a string representation of this object.   
 _inherited_
@@ -50,7 +50,7 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](../package-fidl_fidl/Table/operator_equals.md)(dynamic other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-fidl_fidl/Table/operator_equals.md)(dynamic other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
 The equality operator. [...](../package-fidl_fidl/Table/operator_equals.md)  
 _override_

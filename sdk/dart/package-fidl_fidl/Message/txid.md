@@ -3,7 +3,7 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) txid
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) txid
   
 
 
@@ -15,7 +15,7 @@ int get txid => data.getUint32(kMessageTxidOffset, Endian.little);
 ```
 
 txid=
-([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) value)  
+([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) value)  
 
 
 

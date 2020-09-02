@@ -4,7 +4,7 @@
 
 
 
-PseudoFile.readWrite([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) _capacity, [ReadFn](../../package-fuchsia_vfs_vfs/ReadFn.md) _readFn, [WriteFn](../../package-fuchsia_vfs_vfs/WriteFn.md) _writeFn)
+PseudoFile.readWrite([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) _capacity, [ReadFn](../../package-fuchsia_vfs_vfs/ReadFn.md) _readFn, [WriteFn](../../package-fuchsia_vfs_vfs/WriteFn.md) _writeFn)
 
 <p>Creates new <a href="../../package-fuchsia_vfs_vfs/PseudoFile-class.md">PseudoFile</a> backed by the specified read and write handlers.</p>
 <p>The read handler is called every time a read operation is performed on the file.  It is only

@@ -15,7 +15,7 @@ own level, make sure you use a value between those used in <a href="../package-l
 
 **Implemented types**
 
-- [Comparable](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Comparable-class.html)&lt;[Level](../package-logging_logging/Level-class.md)>
+- [Comparable](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Comparable-class.html)&lt;[Level](../package-logging_logging/Level-class.md)>
 
 
 
@@ -23,7 +23,7 @@ own level, make sure you use a value between those used in <a href="../package-l
 
 ## Constructors
 
-[Level](../package-logging_logging/Level/Level.md) ([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) name, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) value)
+[Level](../package-logging_logging/Level/Level.md) ([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) name, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) value)
 
    
 _const_ 
@@ -31,22 +31,22 @@ _const_
 
 ## Properties
 
-##### [hashCode](../package-logging_logging/Level/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+##### [hashCode](../package-logging_logging/Level/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
 
 The hash code for this object. [...](../package-logging_logging/Level/hashCode.md)  
 _read-only, override_
 
-##### [name](../package-logging_logging/Level/name.md) &#8594; [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)
+##### [name](../package-logging_logging/Level/name.md) &#8594; [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
 
    
 _final_
 
-##### [runtimeType](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Type-class.html)
+##### [runtimeType](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/runtimeType.html) &#8594; [Type](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Type-class.html)
 
 A representation of the runtime type of the object.   
 _read-only, inherited_
 
-##### [value](../package-logging_logging/Level/value.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+##### [value](../package-logging_logging/Level/value.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
 
 Unique value for this level. Used to order levels, so filtering can
 exclude messages whose level is under certain value.   
@@ -55,17 +55,17 @@ _final_
 
 ## Methods
 
-##### [compareTo](../package-logging_logging/Level/compareTo.md)([Level](../package-logging_logging/Level-class.md) other) [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)
+##### [compareTo](../package-logging_logging/Level/compareTo.md)([Level](../package-logging_logging/Level-class.md) other) [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
 
-Compares this object to another <a href="https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Comparable-class.html">Comparable</a> [...](../package-logging_logging/Level/compareTo.md)  
+Compares this object to another <a href="https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Comparable-class.html">Comparable</a> [...](../package-logging_logging/Level/compareTo.md)  
 _override_
 
-##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Invocation-class.html) invocation) dynamic
+##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
-Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object/noSuchMethod.html)  
+Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  
 _inherited_
 
-##### [toString](../package-logging_logging/Level/toString.md)() [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html)
+##### [toString](../package-logging_logging/Level/toString.md)() [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html)
 
 Returns a string representation of this object.   
 _override_
@@ -73,27 +73,27 @@ _override_
 
 ## Operators
 
-##### [operator <](../package-logging_logging/Level/operator_less.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+##### [operator <](../package-logging_logging/Level/operator_less.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
    
 
 
-##### [operator <=](../package-logging_logging/Level/operator_less_equal.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+##### [operator <=](../package-logging_logging/Level/operator_less_equal.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
    
 
 
-##### [operator ==](../package-logging_logging/Level/operator_equals.md)([Object](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+##### [operator ==](../package-logging_logging/Level/operator_equals.md)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
 The equality operator. [...](../package-logging_logging/Level/operator_equals.md)  
 _override_
 
-##### [operator >](../package-logging_logging/Level/operator_greater.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+##### [operator >](../package-logging_logging/Level/operator_greater.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
    
 
 
-##### [operator >=](../package-logging_logging/Level/operator_greater_equal.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html)
+##### [operator >=](../package-logging_logging/Level/operator_greater_equal.md)([Level](../package-logging_logging/Level-class.md) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
    
 
@@ -133,7 +133,7 @@ Key for highly detailed tracing (<a href="../package-logging_logging/Level/value
 Key for informational messages (<a href="../package-logging_logging/Level/value.md">value</a> = 800).   
 
 
-##### [LEVELS](../package-logging_logging/Level/LEVELS-constant.md) const [List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;[Level](../package-logging_logging/Level-class.md)>
+##### [LEVELS](../package-logging_logging/Level/LEVELS-constant.md) const [List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;[Level](../package-logging_logging/Level-class.md)>
 
    
 

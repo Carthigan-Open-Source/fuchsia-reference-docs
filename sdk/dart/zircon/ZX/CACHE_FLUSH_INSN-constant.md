@@ -2,7 +2,7 @@
 # CACHE_FLUSH_INSN constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const CACHE_FLUSH_INSN
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const CACHE_FLUSH_INSN
   
 
 

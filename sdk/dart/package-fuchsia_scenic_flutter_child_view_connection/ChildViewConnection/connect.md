@@ -3,8 +3,8 @@
 
 
 
-[Future](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/Future-class.html)&lt;void> connect
-({[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) hitTestable, [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) focusable})
+[Future](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/Future-class.html)&lt;void> connect
+({[bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) hitTestable, [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) focusable})
 
 
 <p>Called by <code>ChildViewRenderBox2</code> when the platform view is ready to
