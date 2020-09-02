@@ -57,7 +57,7 @@ communicating with the neighbor.</li>
 </ul>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
+<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if <code>interface</code> does not keep a neighbor
 table (e.g. point-to-point links).</li>
 </ul>
 
@@ -101,7 +101,7 @@ entries to be deleted.</li>
 </ul>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if <code>interface</code> does not exist.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
+<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if <code>interface</code> does not keep a neighbor
 table (e.g. point-to-point links).</li>
 </ul>
 
@@ -137,7 +137,7 @@ entry to be deleted.</li>
 <ul>
 <li>error <code>ZX_ERR_NOT_FOUND</code> if no entries match <code>interface</code> and
 <code>neighbor</code>.</li>
-<li>error <code>ZX_ERR_IO_REFUSED</code> if <code>interface</code> does not keep a neighbor
+<li>error <code>ZX_ERR_NOT_SUPPORTED</code> if <code>interface</code> does not keep a neighbor
 table (e.g. point-to-point links).</li>
 </ul>
 

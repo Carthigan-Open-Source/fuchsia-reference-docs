@@ -34,6 +34,26 @@
             </td>
         </tr></table>
 
+### SetLogPackets {#fuchsia.net.stack/Log.SetLogPackets}
+
+<p>Dynamically set packet logging.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>enabled</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
 ## Stack {#Stack}
 *Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#163)*
 
@@ -661,7 +681,7 @@ and destruction of the interface, or in accessing the interface using netdump.</
 </table>
 
 ### Log_SetLogLevel_Response {#Log_SetLogLevel_Response}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#233)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#235)*
 
 
 
@@ -1022,7 +1042,7 @@ of the next hop in the route.</p>
         </tr></table>
 
 ### Log_SetLogLevel_Result {#Log_SetLogLevel_Result}
-*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#233)*
+*Defined in [fuchsia.net.stack/stack.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.stack/stack.fidl#235)*
 
 
 <table>
