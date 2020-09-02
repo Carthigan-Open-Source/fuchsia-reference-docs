@@ -70,7 +70,7 @@
 
 
 ## Example {#Example}
-*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#11)*
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#16)*
 
 
 ### OnEvent {#fidl.test.coding/Example.OnEvent}
@@ -261,7 +261,7 @@
 
 
 ## Llcpp {#Llcpp}
-*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#7)*
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#11)*
 
 
 ### Action {#fidl.test.coding/Llcpp.Action}
@@ -283,8 +283,27 @@
             </td>
         </tr></table>
 
+### EnumAction {#fidl.test.coding/Llcpp.EnumAction}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>v</code></td>
+            <td>
+                <code><a class='link' href='#TestEnum'>TestEnum</a></code>
+            </td>
+        </tr></table>
+
 ## Simple {#Simple}
-*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#17)*
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#22)*
 
 
 ### Close {#fidl.test.coding/Simple.Close}
@@ -1496,6 +1515,20 @@ Type: <code>int8</code>
         </tr><tr>
             <td><code>VALID_42</code></td>
             <td><code>42</code></td>
+            <td></td>
+        </tr></table>
+
+### TestEnum {#TestEnum}
+Type: <code>uint32</code>
+
+*Defined in [fidl.test.coding/llcpp.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/c/walker_tests/llcpp.test.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>ONE</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr></table>
 
