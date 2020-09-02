@@ -3,7 +3,7 @@
 
 
 
-[FutureOr](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/FutureOr-class.html)&lt;T> ServiceProvider
+[FutureOr](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/FutureOr-class.html)&lt;T> ServiceProvider
 ()
 
 <p>The service provider function that is responsible to return a service that

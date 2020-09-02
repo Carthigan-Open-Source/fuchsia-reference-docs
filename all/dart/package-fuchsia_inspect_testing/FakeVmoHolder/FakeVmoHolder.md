@@ -4,7 +4,7 @@
 
 
 
-FakeVmoHolder([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) size)
+FakeVmoHolder([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) size)
 
 <p>Creates a new <a href="../../package-fuchsia_inspect_testing/FakeVmoHolder-class.md">FakeVmoHolder</a> of the given size.</p>
 

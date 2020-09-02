@@ -4,7 +4,7 @@
 
 
 [HandleWaiter](../../zircon/HandleWaiter-class.md) asyncWait
-([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) signals, [AsyncWaitCallback](../../zircon/AsyncWaitCallback.md) callback)
+([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) signals, [AsyncWaitCallback](../../zircon/AsyncWaitCallback.md) callback)
 
 
 

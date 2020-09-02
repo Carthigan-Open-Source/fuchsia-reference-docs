@@ -20,7 +20,7 @@ agent developers will face. At a high level, it is a wrapper around the
 
 ## Typedefs
 
-##### [ServiceProvider](../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T extends [Service](../package-fidl_fidl/Service-class.md)>() [FutureOr](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-async/FutureOr-class.html)&lt;T>
+##### [ServiceProvider](../package-fuchsia_modular_agent/ServiceProvider.md)&lt;T extends [Service](../package-fidl_fidl/Service-class.md)>() [FutureOr](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-async/FutureOr-class.html)&lt;T>
 
 The service provider function that is responsible to return a service that
 will be exposed upon receiving a service request. Where <code>T</code> represents the

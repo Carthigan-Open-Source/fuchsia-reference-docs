@@ -4,7 +4,7 @@
 
 
 
-ChildView({[ChildViewConnection](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection-class.md) connection, [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) hitTestable: true, [bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) focusable: true})
+ChildView({[ChildViewConnection](../../package-fuchsia_scenic_flutter_child_view_connection/ChildViewConnection-class.md) connection, [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) hitTestable: true, [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) focusable: true})
 
 <p>Creates a widget that is replaced by content from another process.</p>
 

@@ -4,7 +4,7 @@
 
 
 [FromFileResult](../../zircon/FromFileResult-class.md) vmoFromFile
-([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) path)
+([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) path)
 
 
 

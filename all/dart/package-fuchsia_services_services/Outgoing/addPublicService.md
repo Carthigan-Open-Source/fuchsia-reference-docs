@@ -3,8 +3,8 @@
 
 
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) addPublicService
-&lt;T>([Connector](../../package-fuchsia_vfs_vfs/Connector.md)&lt;T> connector, [String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) serviceName)
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) addPublicService
+&lt;T>([Connector](../../package-fuchsia_vfs_vfs/Connector.md)&lt;T> connector, [String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) serviceName)
 
 
 <p>Add and publish a public service.

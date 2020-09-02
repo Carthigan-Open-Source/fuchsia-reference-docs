@@ -4,8 +4,8 @@
 
 - @override
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) connect
-([int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) connect
+([int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) flags, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) mode, [InterfaceRequest](../../package-fidl_fidl/InterfaceRequest-class.md) request, [[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) parentFlags = Flags.fsRights])
 _override_
 
 <p>Connects to this instance of <a href="../../package-fuchsia_vfs_vfs/PseudoDir-class.md">PseudoDir</a> and serves

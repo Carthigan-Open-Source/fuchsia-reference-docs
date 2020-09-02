@@ -2,7 +2,7 @@
 # DEFAULT_BTI_RIGHTS constant
 
 
-[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) const DEFAULT_BTI_RIGHTS
+[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) const DEFAULT_BTI_RIGHTS
   
 
 

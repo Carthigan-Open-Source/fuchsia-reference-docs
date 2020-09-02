@@ -4,7 +4,7 @@
 
 
 
-AsyncBinding&lt;T>([String](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/String-class.html) $interfaceName)
+AsyncBinding&lt;T>([String](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/String-class.html) $interfaceName)
 
 <p>Creates a binding object in an unbound state.</p>
 <p>Rather than creating a <a href="../../package-fidl_fidl/AsyncBinding-class.md">AsyncBinding&lt;T&gt;</a> object directly, you typically create

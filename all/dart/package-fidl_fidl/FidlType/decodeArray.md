@@ -3,8 +3,8 @@
 
 
 
-[List](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/List-class.html)&lt;T> decodeArray
-([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) offset)
+[List](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/List-class.html)&lt;T> decodeArray
+([Decoder](../../package-fidl_fidl/Decoder-class.md) decoder, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) count, [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) offset)
 
 
 

@@ -4,7 +4,7 @@
 
 
 
-FakeVmoHolder.fromVmo([Vmo](../../zircon/Vmo-class.md) vmo, {[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html) retries: 1024})
+FakeVmoHolder.fromVmo([Vmo](../../zircon/Vmo-class.md) vmo, {[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html) retries: 1024})
 
 <p>Snapshots and loads a real VMO in this holder.</p>
 

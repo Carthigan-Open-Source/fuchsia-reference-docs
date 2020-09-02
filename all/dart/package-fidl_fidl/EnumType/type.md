@@ -2,7 +2,7 @@
 # type property
 
 
-[FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;[int](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/int-class.html)> type
+[FidlType](../../package-fidl_fidl/FidlType-class.md)&lt;[int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)> type
   
 _final_
 

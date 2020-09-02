@@ -3,7 +3,7 @@
 
 
 
-[bool](https://api.dart.dev/dev/2.10.0-3.0.dev/dart-core/bool-class.html) operator &gt;=
+[bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html) operator &gt;=
 ([Level](../../package-logging_logging/Level-class.md) other)
 
 
