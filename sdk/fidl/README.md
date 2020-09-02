@@ -436,10 +436,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.usb.virtual.bus/index">fuchsia.hardware.usb.virtual.bus</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.virtioconsole/index">fuchsia.hardware.virtioconsole</a></td>
     <td></td>
 </tr>
