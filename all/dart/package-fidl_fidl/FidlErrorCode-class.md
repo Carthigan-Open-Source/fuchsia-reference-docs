@@ -11,6 +11,11 @@
    
 
 
+##### fidlInvalidBit const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
+
+   
+
+
 ##### fidlInvalidEnumValue const [FidlErrorCode](../package-fidl_fidl/FidlErrorCode-class.md)
 
    
