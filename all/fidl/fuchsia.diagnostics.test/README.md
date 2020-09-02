@@ -8,7 +8,7 @@
 ## Controller {#Controller}
 *Defined in [fuchsia.diagnostics.test/controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/diagnostics/archivist/fidl/controller.fidl#10)*
 
-<p>Controller to control observer.cmx.
+<p>Controller for an embedded Archivist.
 This is only to be used from tests.</p>
 
 ### Stop {#fuchsia.diagnostics.test/Controller.Stop}
