@@ -272,7 +272,7 @@
 </table>
 
 ### FlexibleBitsStruct {#FlexibleBitsStruct}
-*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#26)*
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#53)*
 
 
 
@@ -288,7 +288,7 @@
 </table>
 
 ### FlexibleBitsUint64Struct {#FlexibleBitsUint64Struct}
-*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#30)*
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#57)*
 
 
 
@@ -3129,8 +3129,8 @@
         </tr>
 </table>
 
-### StrictBitsStruct {#StrictBitsStruct}
-*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#22)*
+### StrictBitsUint16Struct {#StrictBitsUint16Struct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#41)*
 
 
 
@@ -3138,7 +3138,55 @@
     <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
             <td><code>b</code></td>
             <td>
-                <code><a class='link' href='#StrictBits'>StrictBits</a></code>
+                <code><a class='link' href='#StrictBitsUint16'>StrictBitsUint16</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictBitsUint32Struct {#StrictBitsUint32Struct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#45)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#StrictBitsUint32'>StrictBitsUint32</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictBitsUint64Struct {#StrictBitsUint64Struct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#49)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#StrictBitsUint64'>StrictBitsUint64</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### StrictBitsUint8Struct {#StrictBitsUint8Struct}
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#37)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>b</code></td>
+            <td>
+                <code><a class='link' href='#StrictBitsUint8'>StrictBitsUint8</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -6310,7 +6358,7 @@ Type: <code>uint8</code>
 ### FlexibleBits {#FlexibleBits}
 Type: <code>uint32</code>
 
-*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#12)*
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#27)*
 
 
 
@@ -6328,6 +6376,42 @@ Type: <code>uint32</code>
 ### FlexibleBitsUint64 {#FlexibleBitsUint64}
 Type: <code>uint64</code>
 
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
+### StrictBitsUint16 {#StrictBitsUint16}
+Type: <code>uint16</code>
+
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#12)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
+### StrictBitsUint32 {#StrictBitsUint32}
+Type: <code>uint32</code>
+
 *Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#17)*
 
 
@@ -6343,8 +6427,26 @@ Type: <code>uint64</code>
             <td></td>
         </tr></table>
 
-### StrictBits {#StrictBits}
-Type: <code>uint32</code>
+### StrictBitsUint64 {#StrictBitsUint64}
+Type: <code>uint64</code>
+
+*Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#22)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>A</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>B</td>
+            <td>2</td>
+            <td></td>
+        </tr></table>
+
+### StrictBitsUint8 {#StrictBitsUint8}
+Type: <code>uint8</code>
 
 *Defined in [conformance/bits.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/bits.test.fidl#7)*
 
