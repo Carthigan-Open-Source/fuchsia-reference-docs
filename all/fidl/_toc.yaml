@@ -21,8 +21,10 @@ toc:
     path: /reference/fidl/benchmarkfidlfloatarray
   - title: benchmarkfidlgpumagma
     path: /reference/fidl/benchmarkfidlgpumagma
-  - title: benchmarkfidlhandlearray
-    path: /reference/fidl/benchmarkfidlhandlearray
+  - title: benchmarkfidlhandlearrayevent
+    path: /reference/fidl/benchmarkfidlhandlearrayevent
+  - title: benchmarkfidlhandlearrayplain
+    path: /reference/fidl/benchmarkfidlhandlearrayplain
   - title: benchmarkfidlhardwaredisplay
     path: /reference/fidl/benchmarkfidlhardwaredisplay
   - title: benchmarkfidlinline

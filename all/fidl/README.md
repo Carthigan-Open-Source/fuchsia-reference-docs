@@ -44,7 +44,11 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="benchmarkfidlhandlearray/index">benchmarkfidlhandlearray</a></td>
+    <td><a href="benchmarkfidlhandlearrayevent/index">benchmarkfidlhandlearrayevent</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="benchmarkfidlhandlearrayplain/index">benchmarkfidlhandlearrayplain</a></td>
     <td></td>
 </tr>
 <tr>
