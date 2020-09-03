@@ -52,6 +52,53 @@
             </td>
         </tr></table>
 
+## HandleArrayEvent64EchoCall {#HandleArrayEvent64EchoCall}
+*Defined in [benchmarkfidl/handle_array_event_protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array_event_protocol.test.fidl#11)*
+
+
+### Echo {#benchmarkfidl/HandleArrayEvent64EchoCall.Echo}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#HandleArrayEvent64'>HandleArrayEvent64</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#HandleArrayEvent64'>HandleArrayEvent64</a></code>
+            </td>
+        </tr></table>
+
+## HandleArrayEvent64EventProtocol {#HandleArrayEvent64EventProtocol}
+*Defined in [benchmarkfidl/handle_array_event_protocol.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array_event_protocol.test.fidl#7)*
+
+
+### Send {#benchmarkfidl/HandleArrayEvent64EventProtocol.Send}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#HandleArrayEvent64'>HandleArrayEvent64</a></code>
+            </td>
+        </tr></table>
+
 ## StreamPacketEchoCall {#StreamPacketEchoCall}
 *Defined in [benchmarkfidl/media.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/media.test.fidl#23)*
 
@@ -520,7 +567,7 @@
 </table>
 
 ### HandleArrayEvent64 {#HandleArrayEvent64}
-*Defined in [benchmarkfidl/handle_array_event.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array_event.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/handle_array_event.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array_event.gen.test.fidl#11)*
 
 
 
@@ -536,7 +583,7 @@
 </table>
 
 ### HandleArrayPlain64 {#HandleArrayPlain64}
-*Defined in [benchmarkfidl/handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array_plain.gen.test.fidl#10)*
+*Defined in [benchmarkfidl/handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/benchmarks/fidl/benchmark_suite/handle_array_plain.gen.test.fidl#9)*
 
 
 

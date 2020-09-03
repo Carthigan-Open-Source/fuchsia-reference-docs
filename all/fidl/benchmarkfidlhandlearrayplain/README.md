@@ -8,7 +8,7 @@
 ## **STRUCTS**
 
 ### HandleArrayPlain64 {#HandleArrayPlain64}
-*Defined in [benchmarkfidlhandlearrayplain/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl#10)*
+*Defined in [benchmarkfidlhandlearrayplain/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/fidling/gen/src/tests/benchmarks/fidl/benchmark_suite/benchmarkfidlhandlearrayplain_handle_array_plain.gen.test.fidl#9)*
 
 
 
