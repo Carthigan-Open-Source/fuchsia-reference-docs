@@ -80,6 +80,11 @@ the heap can get the vmo's koid for the heap's mapping.</p>
             <td>
                 <code>handle&lt;vmo&gt;</code>
             </td>
+        </tr><tr>
+            <td><code>buffer_settings</code></td>
+            <td>
+                <code><a class='link' href='#SingleBufferSettings'>SingleBufferSettings</a></code>
+            </td>
         </tr></table>
 
 
