@@ -90,7 +90,7 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
     </table>
 
 ## ChildIterator {#ChildIterator}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#85)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#88)*
 
 <p>A protocol to iterate over the list of children in a realm.</p>
 
@@ -396,8 +396,11 @@ created or destroyed while the iterator is live, but those changes
 won't be observed by the iterator after this method returns.</p>
 <p>Errors:</p>
 <ul>
-<li><code>INVALID_ARGUMENTS</code>: <code>collection</code> is not a valid reference.</li>
+<li><code>INVALID_ARGUMENTS</code>: <code>collection</code> is not a valid reference or <code>iter</code>
+does not have <code>ZX_RIGHT_WAIT</code>.</li>
 <li><code>COLLECTION_NOT_FOUND</code>: <code>collection</code> does not exist.</li>
+<li>If <code>iter</code> does not have standard channel rights, this function may
+return <code>ACCESS_DENIED</code> or component manager may close <code>iter</code>.</li>
 </ul>
 
 #### Request
@@ -819,7 +822,7 @@ Keys must be unique and sorted in lexicographically increasing order.</p>
 </table>
 
 ### Realm_ListChildren_Response {#Realm_ListChildren_Response}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#80)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#83)*
 
 
 
@@ -3624,7 +3627,7 @@ itself, or one of its other children.</p>
         </tr></table>
 
 ### Realm_ListChildren_Result {#Realm_ListChildren_Result}
-*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#80)*
+*Defined in [fuchsia.sys2/realm.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys2/realm.fidl#83)*
 
 
 <table>

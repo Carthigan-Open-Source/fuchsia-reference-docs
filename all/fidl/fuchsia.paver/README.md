@@ -35,7 +35,10 @@ The new configuration is not guaranteed to persist to storage before Flush() is 
 
 ### QueryActiveConfiguration {#fuchsia.paver/BootManager.QueryActiveConfiguration}
 
-<p>Queries active configuration.</p>
+<p>Queries the configuration which will be used as the default boot choice on a normal cold
+boot, which may differ from the currently running configuration. <code>Configuration::RECOVERY</code>
+should never be active.</p>
+<p>Returns <code>ZX_ERR_NOT_SUPPORTED</code> if <code>Configuration.RECOVERY</code> is active.</p>
 
 #### Request
 <table>
@@ -76,6 +79,28 @@ The new configuration is not guaranteed to persist to storage before Flush() is 
             <td><code>result</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryConfigurationStatus_Result'>BootManager_QueryConfigurationStatus_Result</a></code>
+            </td>
+        </tr></table>
+
+### QueryCurrentConfiguration {#fuchsia.paver/BootManager.QueryCurrentConfiguration}
+
+<p>Queries the configuration the system is currently running.</p>
+<p>Returns <code>ZX_ERR_NOT_SUPPORTED</code> if the <code>zvb.current_slot</code> boot argument cannot be read
+or is an unexpected value.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#BootManager_QueryCurrentConfiguration_Result'>BootManager_QueryCurrentConfiguration_Result</a></code>
             </td>
         </tr></table>
 
@@ -851,7 +876,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 ## **STRUCTS**
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#214)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#224)*
 
 
 
@@ -867,7 +892,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#220)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#230)*
 
 
 
@@ -876,6 +901,22 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
             <td><code>status</code></td>
             <td>
                 <code><a class='link' href='#ConfigurationStatus'>ConfigurationStatus</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### BootManager_QueryCurrentConfiguration_Response {#BootManager_QueryCurrentConfiguration_Response}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#217)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>configuration</code></td>
+            <td>
+                <code><a class='link' href='#Configuration'>Configuration</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -1021,7 +1062,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#214)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#224)*
 
 
 <table>
@@ -1040,7 +1081,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#220)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#230)*
 
 
 <table>
@@ -1048,6 +1089,25 @@ Type: <code>uint32</code>
             <td><code>response</code></td>
             <td>
                 <code><a class='link' href='#BootManager_QueryConfigurationStatus_Response'>BootManager_QueryConfigurationStatus_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### BootManager_QueryCurrentConfiguration_Result {#BootManager_QueryCurrentConfiguration_Result}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#217)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#BootManager_QueryCurrentConfiguration_Response'>BootManager_QueryCurrentConfiguration_Response</a></code>
             </td>
             <td></td>
         </tr><tr>

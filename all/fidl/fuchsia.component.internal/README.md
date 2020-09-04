@@ -14,7 +14,7 @@
 ### Config {#Config}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#13)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#14)*
 
 
 
@@ -49,12 +49,20 @@ to events before the root component has started.</p>
             </td>
             <td><p>Security policy configuration.</p>
 </td>
+        </tr><tr>
+            <td>4</td>
+            <td><code>namespace_capabilities</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.sys2/'>fuchsia.sys2</a>/<a class='link' href='../fuchsia.sys2/#CapabilityDecl'>CapabilityDecl</a>&gt;</code>
+            </td>
+            <td><p>Capabilities offered from component manager's namespace.</p>
+</td>
         </tr></table>
 
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#37)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#41)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -89,7 +97,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ### SecurityPolicy {#SecurityPolicy}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#31)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#35)*
 
 <p>Runtime security policy.</p>
 
@@ -116,7 +124,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_ALLOWLIST_SIZE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#11">MAX_ALLOWLIST_SIZE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#12">MAX_ALLOWLIST_SIZE</a></td>
             <td>
                     <code>128</code>
                 </td>

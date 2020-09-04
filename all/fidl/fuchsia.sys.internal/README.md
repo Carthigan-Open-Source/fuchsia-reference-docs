@@ -95,14 +95,14 @@ was connected to.</p>
 *Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl#11)*
 
 
-### FindComponentByProcessKoid {#fuchsia.sys.internal/CrashIntrospect.FindComponentByProcessKoid}
+### FindComponentByThreadKoid {#fuchsia.sys.internal/CrashIntrospect.FindComponentByThreadKoid}
 
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>process_koid</code></td>
+            <td><code>thread_koid</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#koid'>koid</a></code>
             </td>
@@ -115,7 +115,7 @@ was connected to.</p>
     <tr>
             <td><code>result</code></td>
             <td>
-                <code><a class='link' href='#CrashIntrospect_FindComponentByProcessKoid_Result'>CrashIntrospect_FindComponentByProcessKoid_Result</a></code>
+                <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Result'>CrashIntrospect_FindComponentByThreadKoid_Result</a></code>
             </td>
         </tr></table>
 
@@ -180,7 +180,7 @@ in order to allow appmgr to construct and buffer <code>LogConnectionListener</co
 
 ## **STRUCTS**
 
-### CrashIntrospect_FindComponentByProcessKoid_Response {#CrashIntrospect_FindComponentByProcessKoid_Response}
+### CrashIntrospect_FindComponentByThreadKoid_Response {#CrashIntrospect_FindComponentByThreadKoid_Response}
 *Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl#18)*
 
 
@@ -281,7 +281,7 @@ instance_id: 19226</p>
 
 ## **UNIONS**
 
-### CrashIntrospect_FindComponentByProcessKoid_Result {#CrashIntrospect_FindComponentByProcessKoid_Result}
+### CrashIntrospect_FindComponentByThreadKoid_Result {#CrashIntrospect_FindComponentByThreadKoid_Result}
 *Defined in [fuchsia.sys.internal/crash_introspect.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sys.internal/crash_introspect.fidl#18)*
 
 
@@ -289,7 +289,7 @@ instance_id: 19226</p>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
             <td><code>response</code></td>
             <td>
-                <code><a class='link' href='#CrashIntrospect_FindComponentByProcessKoid_Response'>CrashIntrospect_FindComponentByProcessKoid_Response</a></code>
+                <code><a class='link' href='#CrashIntrospect_FindComponentByThreadKoid_Response'>CrashIntrospect_FindComponentByThreadKoid_Response</a></code>
             </td>
             <td></td>
         </tr><tr>
