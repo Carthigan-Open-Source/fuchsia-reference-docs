@@ -35,38 +35,44 @@ performing the operation.</p>
             <td><p>The feature is not yet supported.</p>
 </td>
         </tr><tr>
-            <td><code>INSTANCE_NOT_FOUND</code></td>
+            <td><code>ACCESS_DENIED</code></td>
             <td><code>4</code></td>
+            <td><p>The caller did not have permission to perform the specified operation,
+or one of the handles provided to the call had insufficient rights.</p>
+</td>
+        </tr><tr>
+            <td><code>INSTANCE_NOT_FOUND</code></td>
+            <td><code>5</code></td>
             <td><p>The component instance was not found.</p>
 </td>
         </tr><tr>
             <td><code>INSTANCE_ALREADY_EXISTS</code></td>
-            <td><code>5</code></td>
+            <td><code>6</code></td>
             <td><p>The component instance already exists.</p>
 </td>
         </tr><tr>
             <td><code>INSTANCE_CANNOT_START</code></td>
-            <td><code>6</code></td>
+            <td><code>7</code></td>
             <td><p>The component instance could not be started.</p>
 </td>
         </tr><tr>
             <td><code>INSTANCE_CANNOT_RESOLVE</code></td>
-            <td><code>7</code></td>
+            <td><code>8</code></td>
             <td><p>Failed to resolve the component's declaration.</p>
 </td>
         </tr><tr>
             <td><code>COLLECTION_NOT_FOUND</code></td>
-            <td><code>8</code></td>
+            <td><code>9</code></td>
             <td><p>The component collection was not found.</p>
 </td>
         </tr><tr>
             <td><code>RESOURCE_UNAVAILABLE</code></td>
-            <td><code>9</code></td>
+            <td><code>10</code></td>
             <td><p>There were insufficient resources to perform the operation.</p>
 </td>
         </tr><tr>
             <td><code>INSTANCE_DIED</code></td>
-            <td><code>10</code></td>
+            <td><code>11</code></td>
             <td><p>The component instance died unexpectedly.</p>
 </td>
         </tr></table>
