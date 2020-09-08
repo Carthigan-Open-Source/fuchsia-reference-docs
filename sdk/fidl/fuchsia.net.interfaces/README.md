@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#68)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#74)*
 
 <p>Network interface state inspection and observation.</p>
 
@@ -41,7 +41,7 @@ observed.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#84)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#90)*
 
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
@@ -54,7 +54,7 @@ call to this method while a call is already pending will cause
 the channel to be closed.</p>
 <p>If there are N interfaces present at the time the channel was
 initialized, then the first N invocations of this method will return
-each existing interface, followed by an idle value indicating that
+<a class='link' href='#Event.existing'>Event.existing</a> followed by a single <a class='link' href='#Event.idle'>Event.idle</a> indicating that
 all existing interfaces have been sent. Subsequent calls will
 immediately return if there is a change to be reported, or block until a
 change occurs.</p>
@@ -108,7 +108,7 @@ if the property has changed.</li>
 ### Address {#Address}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#38)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#44)*
 
 <p>An address and its properties.</p>
 
@@ -128,7 +128,7 @@ if the property has changed.</li>
 ### Properties {#Properties}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#44)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#50)*
 
 <p>Properties of a network interface.</p>
 
@@ -142,7 +142,7 @@ if the property has changed.</li>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
             <td><p>An opaque identifier for the interface. Its value will not be reused
-even if the device is removed and subsequently re-added.</p>
+even if the device is removed and subsequently re-added. Immutable.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -158,7 +158,7 @@ even if the device is removed and subsequently re-added.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>The online status of the interface.</p>
+            <td><p>The device is enabled and its physical state is online.</p>
 </td>
         </tr><tr>
             <td>4</td>
@@ -166,7 +166,7 @@ even if the device is removed and subsequently re-added.</p>
             <td>
                 <code><a class='link' href='#DeviceClass'>DeviceClass</a></code>
             </td>
-            <td><p>The device class of the interface.</p>
+            <td><p>The device class of the interface. Immutable.</p>
 </td>
         </tr><tr>
             <td>5</td>
@@ -189,7 +189,7 @@ even if the device is removed and subsequently re-added.</p>
 ### WatcherOptions {#WatcherOptions}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#63)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#69)*
 
 <p>Options for configuring the interface state watcher.</p>
 
@@ -203,7 +203,7 @@ even if the device is removed and subsequently re-added.</p>
 ## **UNIONS**
 
 ### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#28)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#34)*
 
 <p>An interface's device class.</p>
 
@@ -231,39 +231,42 @@ even if the device is removed and subsequently re-added.</p>
 
 <table>
     <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
-            <td><code>exists</code></td>
+            <td><code>existing</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
-            <td><p>Properties of an existing interface.</p>
+            <td><p>Properties of an interface that existed when watching started.</p>
+<p>All fields are set.</p>
 </td>
         </tr><tr>
             <td><code>added</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
-            <td><p>Properties of an interface that was added.</p>
+            <td><p>Properties of an interface that was added while watching.</p>
+<p>All fields are set.</p>
 </td>
         </tr><tr>
             <td><code>removed</code></td>
             <td>
                 <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#interface_id'>interface_id</a></code>
             </td>
-            <td><p>ID of the interface that was removed.</p>
+            <td><p>ID of an interface that was removed while watching.</p>
 </td>
         </tr><tr>
             <td><code>changed</code></td>
             <td>
                 <code><a class='link' href='#Properties'>Properties</a></code>
             </td>
-            <td><p>Properties of an interface that have changed.</p>
+            <td><p>Properties of an interface that changed while watching.</p>
+<p>Only <a class='link' href='#Properties.id'>Properties.id</a> and changed fields are set.</p>
 </td>
         </tr><tr>
             <td><code>idle</code></td>
             <td>
                 <code><a class='link' href='#Empty'>Empty</a></code>
             </td>
-            <td><p>Sentinel value indicating there is no event to report.</p>
+            <td><p>Sentinel value indicating no more <a class='link' href='#existing'>existing</a> events will be sent.</p>
 </td>
         </tr></table>
 
