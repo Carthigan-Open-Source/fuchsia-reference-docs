@@ -57,12 +57,37 @@ to events before the root component has started.</p>
             </td>
             <td><p>Capabilities offered from component manager's namespace.</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>use_builtin_process_launcher</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, component_manager will serve an instance of fuchsia.process.Launcher and use this
+launcher for the built-in ELF component runner. The root component can additionally
+use and/or offer this service using <code>/builtin/fuchsia.process.Launcher</code> from realm.
+This flag exists because the built-in process launcher <em>only</em> works when
+component_manager runs under a job that has ZX_POL_NEW_PROCESS set to allow, like the root
+job. Otherwise, the component_manager process cannot directly create process through
+zx_process_create. When we run component_manager elsewhere, like in test environments, it
+has to use the fuchsia.process.Launcher service provided through its namespace instead.</p>
+</td>
+        </tr><tr>
+            <td>6</td>
+            <td><code>maintain_utc_clock</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>If true, component_manager will maintain a UTC kernel clock and vend write handles through
+an instance of <code>fuchsia.time.Maintenance</code>. This flag should only be used with the top-level
+component_manager.</p>
+</td>
         </tr></table>
 
 ### JobPolicyAllowlists {#JobPolicyAllowlists}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#41)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#56)*
 
 <p>Allowlists for Zircon job policy.</p>
 
@@ -97,7 +122,7 @@ their CML's <code>program</code> section and must be using the ELF runner.</p>
 ### SecurityPolicy {#SecurityPolicy}
 
 
-*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#35)*
+*Defined in [fuchsia.component.internal/config.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.component.internal/config.fidl#50)*
 
 <p>Runtime security policy.</p>
 
