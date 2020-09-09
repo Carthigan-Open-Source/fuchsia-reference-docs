@@ -421,60 +421,6 @@ offered than a generic <code>ServiceProvider</code>.</p>
 
 
 
-## SessionShellPresentationProvider {#SessionShellPresentationProvider}
-*Defined in [fuchsia.modular/session_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/session_shell.fidl#77)*
-
-<p>Session shell provides this service to the framework which may plumb it to
-different subscribers, such as story shell and intelligence provider.</p>
-<p>EXPERIMENTAL Service that allows consumers of a given story to get a
-connection to a Presentation, and visual state services provided by the user
-shell. This allows story shell implementations to coordinate event and focus
-handling. An analog mechanism exists between BaseShell and SessionShell.</p>
-
-### GetPresentation {#fuchsia.modular/SessionShellPresentationProvider.GetPresentation}
-
-<p>When a StoryShell calls StoryShellContext.GetPresentation(), this request
-arrives here.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#Presentation'>Presentation</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### WatchVisualState {#fuchsia.modular/SessionShellPresentationProvider.WatchVisualState}
-
-<p>When a StoryShell calls StoryShellContext.WatchVisualState(), this request
-arrives here.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>story_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#StoryVisualStateWatcher'>StoryVisualStateWatcher</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## StoryController {#StoryController}
 *Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_controller.fidl#12)*
 
@@ -968,7 +914,7 @@ annotations once they are updated.</p>
         </tr></table>
 
 ## StoryShell {#StoryShell}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#21)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#20)*
 
 <p>This interface is implemented by a story shell. Dependencies are passed to it
 in Initialize() on startup. The story shell is also expected to implement
@@ -1206,62 +1152,9 @@ caller to already be running, to update associated metadata.</p>
 
 
 ## StoryShellContext {#StoryShellContext}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#138)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#135)*
 
-<p>This interface provides the StoryShell instance with everything it needs to
-know or be able to do about the Story. Not much right now, but we expect this
-to increase.</p>
-
-### GetPresentation {#fuchsia.modular/StoryShellContext.GetPresentation}
-
-<p>Requests a Presentation connection from the SessionShell. See
-SessionShellPresenationProvider in session_shell.fidl.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.ui.policy/'>fuchsia.ui.policy</a>/<a class='link' href='../fuchsia.ui.policy/#Presentation'>Presentation</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### RequestView {#fuchsia.modular/StoryShellContext.RequestView}
-
-<p>Requests a view for a Surface.
-Requests that a view for <code>surface_id</code> is provided through
-StoryShell.ReconnectView().</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>surface_id</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr></table>
-
-
-
-### WatchVisualState {#fuchsia.modular/StoryShellContext.WatchVisualState}
-
-<p>Starts watching Story shell's visual state.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>watcher</code></td>
-            <td>
-                <code><a class='link' href='#StoryVisualStateWatcher'>StoryVisualStateWatcher</a></code>
-            </td>
-        </tr></table>
-
-
+<p>The story shell receives this protocol upon initialization.</p>
 
 ## StoryShellFactory {#StoryShellFactory}
 *Defined in [fuchsia.modular/story_shell_factory.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell_factory.fidl#11)*
@@ -1311,26 +1204,6 @@ This will be called before the story is stopped.</p>
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     </table>
-
-## StoryVisualStateWatcher {#StoryVisualStateWatcher}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#153)*
-
-<p>Implemented by StoryShell to get notified about visual state changes.</p>
-
-### OnVisualStateChange {#fuchsia.modular/StoryVisualStateWatcher.OnVisualStateChange}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>visual_state</code></td>
-            <td>
-                <code><a class='link' href='#StoryVisualState'>StoryVisualState</a></code>
-            </td>
-        </tr></table>
-
-
 
 ## StoryWatcher {#StoryWatcher}
 *Defined in [fuchsia.modular/story_controller.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_controller.fidl#45)*
@@ -1844,7 +1717,7 @@ StoryProvider#GetStories.</p>
 </table>
 
 ### SurfaceInfo {#SurfaceInfo}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#94)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#93)*
 
 <p>Contains metadata for a Surface.</p>
 
@@ -1924,7 +1797,7 @@ Influences relative areas of surfaces on screen.</p>
 </table>
 
 ### ViewConnection {#ViewConnection}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#76)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#75)*
 
 <p>A pair mapping a surface ID to a view (via <code>view_holder_token</code>).</p>
 
@@ -1950,7 +1823,7 @@ Influences relative areas of surfaces on screen.</p>
 </table>
 
 ### ViewConnection2 {#ViewConnection2}
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#85)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#84)*
 
 <p>DEPRECATED, for transition purposes only.</p>
 
@@ -2224,7 +2097,7 @@ Type: <code>uint32</code>
 ### StoryVisualState {#StoryVisualState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#158)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#139)*
 
 <p>Defines the visual state of the Story shell.</p>
 
@@ -2594,7 +2467,7 @@ this story.</p>
 ### SurfaceInfo2 {#SurfaceInfo2}
 
 
-*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#111)*
+*Defined in [fuchsia.modular/story_shell.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.modular/story_shell.fidl#110)*
 
 <p>Contains metadata for a Surface.</p>
 
