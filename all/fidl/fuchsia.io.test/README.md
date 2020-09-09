@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#54)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#57)*
 
 
 ### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
@@ -236,7 +236,7 @@ request to the remote.</p>
 
 
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#131)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#134)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxb/46082): Add separate io2 test harness api once we come up with a
@@ -341,6 +341,14 @@ support mutation.</p>
                 <code>bool</code>
             </td>
             <td><p>Vmofiles are not supported.</p>
+</td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>no_remote_dir</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Remote directories are not supported.</p>
 </td>
         </tr></table>
 

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## State {#State}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#74)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#77)*
 
 <p>Network interface state inspection and observation.</p>
 
@@ -41,7 +41,7 @@ observed.</li>
 
 
 ## Watcher {#Watcher}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#90)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#93)*
 
 <p>Observer protocol for changes to network interfaces (addition, deletion, and
 interface property changes).</p>
@@ -91,7 +91,7 @@ if the property has changed.</li>
 ## **STRUCTS**
 
 ### Empty {#Empty}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#10)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#11)*
 
 
 
@@ -108,7 +108,7 @@ if the property has changed.</li>
 ### Address {#Address}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#44)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#45)*
 
 <p>An address and its properties.</p>
 
@@ -128,7 +128,7 @@ if the property has changed.</li>
 ### Properties {#Properties}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#50)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#51)*
 
 <p>Properties of a network interface.</p>
 
@@ -184,12 +184,20 @@ even if the device is removed and subsequently re-added. Immutable.</p>
             </td>
             <td><p>Whether there is a default IPv6 route through this interface.</p>
 </td>
+        </tr><tr>
+            <td>7</td>
+            <td><code>name</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#interface_name'>interface_name</a></code>
+            </td>
+            <td><p>The name of the interface. Immutable.</p>
+</td>
         </tr></table>
 
 ### WatcherOptions {#WatcherOptions}
 
 
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#69)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#72)*
 
 <p>Options for configuring the interface state watcher.</p>
 
@@ -203,7 +211,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
 ## **UNIONS**
 
 ### DeviceClass {#DeviceClass}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#34)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#35)*
 
 <p>An interface's device class.</p>
 
@@ -225,7 +233,7 @@ even if the device is removed and subsequently re-added. Immutable.</p>
         </tr></table>
 
 ### Event {#Event}
-*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#14)*
+*Defined in [fuchsia.net.interfaces/interfaces.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.net.interfaces/interfaces.fidl#15)*
 
 <p>An interface-state change event.</p>
 
