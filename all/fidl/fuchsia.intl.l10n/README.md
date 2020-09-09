@@ -34,6 +34,10 @@ Type: <code>uint64</code>
             <td><code>866598603706046965</code></td>
             <td></td>
         </tr><tr>
+            <td><code>DEFAULT_NAVIGATION_GRANULARITY</code></td>
+            <td><code>4237510537412058592</code></td>
+            <td></td>
+        </tr><tr>
             <td><code>DOUBLE_TAP_HINT</code></td>
             <td><code>3608876214477187000</code></td>
             <td></td>
