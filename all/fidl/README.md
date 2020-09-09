@@ -1754,6 +1754,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.update.usb/index">fuchsia.update.usb</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.url/index">fuchsia.url</a></td>
     <td></td>
 </tr>

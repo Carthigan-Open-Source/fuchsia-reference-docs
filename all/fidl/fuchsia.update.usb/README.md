@@ -1,0 +1,179 @@
+[TOC]
+
+# fuchsia.update.usb
+
+
+## **PROTOCOLS**
+
+## Checker {#Checker}
+*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#12)*
+
+<p>The front door of an OTA via USB.</p>
+
+### Check {#fuchsia.update.usb/Checker.Check}
+
+<p>Triggers a USB OTA.</p>
+<ul>
+<li>request <code>update_url</code> the unpinned fuchsia-pkg:// URL of the update package to use for
+the OTA.</li>
+<li>request <code>logs_dir</code> an optional client end of a directory to which the <code>Checker</code> will
+write system logs.</li>
+<li>request <code>monitor</code> an optional client end on which the <code>Checker</code> will send status events
+for this update check. The monitor is only valid for the check started by this request
+and will be closed on completion.</li>
+</ul>
+<ul>
+<li>response <code>response</code> - the success state of the <code>Check</code>. If this was returned either the
+system was successfully updated, or the update package indicated by <code>update_url</code> was not
+newer than the system version, and no update was necessary.</li>
+<li>error - a <code>CheckError</code> value, indicating that the <code>Check</code> failed and did not complete a
+system update.</li>
+</ul>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>update_url</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.pkg/'>fuchsia.pkg</a>/<a class='link' href='../fuchsia.pkg/#PackageUrl'>PackageUrl</a></code>
+            </td>
+        </tr><tr>
+            <td><code>logs_dir</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>?</code>
+            </td>
+        </tr><tr>
+            <td><code>monitor</code></td>
+            <td>
+                <code><a class='link' href='#Monitor'>Monitor</a>?</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Checker_Check_Result'>Checker_Check_Result</a></code>
+            </td>
+        </tr></table>
+
+## Monitor {#Monitor}
+*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#46)*
+
+<p>Monitors a single update check.</p>
+
+### OnUpdateStarted {#fuchsia.update.usb/Monitor.OnUpdateStarted}
+
+<p>Called if and when <code>Checker.Check</code> triggers a system update.</p>
+<p>Never called if no update is needed.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+
+
+
+## **STRUCTS**
+
+### Checker_Check_Response {#Checker_Check_Response}
+*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#32)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#CheckSuccess'>CheckSuccess</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+
+
+## **ENUMS**
+
+### CheckError {#CheckError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#54)*
+
+<p>Error type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>INVALID_UPDATE_URL</code></td>
+            <td><code>1</code></td>
+            <td><p>The <code>update_url</code> parameter was an invalid fuchsia-pkg:// url.</p>
+</td>
+        </tr><tr>
+            <td><code>UPDATE_FAILED</code></td>
+            <td><code>2</code></td>
+            <td><p>A system update was attempted, but the update failed.</p>
+</td>
+        </tr></table>
+
+### CheckSuccess {#CheckSuccess}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#36)*
+
+<p>Success type for <a class='link' href='#Checker.Check'>Checker.Check</a></p>
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>UPDATE_PERFORMED</code></td>
+            <td><code>0</code></td>
+            <td><p>An update was installed successfully, and the device should be rebooted
+now to switch to the updated system.</p>
+</td>
+        </tr><tr>
+            <td><code>UPDATE_NOT_NEEDED</code></td>
+            <td><code>1</code></td>
+            <td><p>The update package's version was equal to or older than the currently
+installed system version, so no update needs to be installed.</p>
+</td>
+        </tr></table>
+
+
+
+
+
+## **UNIONS**
+
+### Checker_Check_Result {#Checker_Check_Result}
+*Defined in [fuchsia.update.usb/usb.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.update.usb/usb.fidl#32)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Checker_Check_Response'>Checker_Check_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#CheckError'>CheckError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+
+
+
+
