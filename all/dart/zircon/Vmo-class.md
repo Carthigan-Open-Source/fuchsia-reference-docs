@@ -28,9 +28,9 @@
    
 _read-only, inherited_
 
-##### [hashCode](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
+##### [hashCode](../zircon/Vmo/hashCode.md) &#8594; [int](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/int-class.html)
 
-The hash code for this object. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/hashCode.html)  
+The hash code for this object. [...](../zircon/Vmo/hashCode.md)  
 _read-only, inherited_
 
 ##### [isValid](../zircon/Vmo/isValid.md) &#8594; [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
@@ -100,9 +100,9 @@ _inherited_
 
 ## Operators
 
-##### [operator ==](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
+##### [operator ==](../zircon/Vmo/operator_equals.md)([Object](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object-class.html) other) [bool](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/bool-class.html)
 
-The equality operator. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/operator_equals.html)  
+The equality operator. [...](../zircon/Vmo/operator_equals.md)  
 _inherited_
 
 

@@ -1341,13 +1341,6 @@ toc:
 - heading: fuchsia_logger
 - title: logger
   path: /reference/dart/package-fuchsia_logger_logger/package-fuchsia_logger_logger-library.md
-  section:
-  - heading: Functions
-  - title: setupLogger
-    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
-  - heading: Top-level Properties
-  - title: log
-    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - heading: fuchsia_modular
 - title: agent
   path: /reference/dart/package-fuchsia_modular_agent/package-fuchsia_modular_agent-library.md
@@ -1384,6 +1377,13 @@ toc:
       path: /reference/dart/package-fuchsia_modular_lifecycle/Lifecycle/addTerminateListener.md
 - title: logger
   path: /reference/dart/package-fuchsia_modular_logger/package-fuchsia_modular_logger-library.md
+  section:
+  - heading: Functions
+  - title: setupLogger
+    path: /reference/dart/package-fuchsia_logger_logger/setupLogger.md
+  - heading: Top-level Properties
+  - title: log
+    path: /reference/dart/package-fuchsia_logger_logger/log.md
 - title: module
   path: /reference/dart/package-fuchsia_modular_module/package-fuchsia_modular_module-library.md
   section:
@@ -1942,6 +1942,8 @@ toc:
     - heading: Methods
     - title: close
       path: /reference/dart/zircon/Channel/close.md
+    - title: operator ==
+      path: /reference/dart/zircon/Channel/operator_equals.md
     - title: passHandle
       path: /reference/dart/zircon/Channel/passHandle.md
     - title: queryAndRead
@@ -1953,6 +1955,8 @@ toc:
     - heading: Properties
     - title: handle
       path: /reference/dart/zircon/Channel/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Channel/hashCode.md
     - title: isValid
       path: /reference/dart/zircon/Channel/isValid.md
   - title: ChannelPair
@@ -2022,6 +2026,8 @@ toc:
       path: /reference/dart/zircon/EventPair/close.md
     - title: duplicate
       path: /reference/dart/zircon/EventPair/duplicate.md
+    - title: operator ==
+      path: /reference/dart/zircon/EventPair/operator_equals.md
     - title: passHandle
       path: /reference/dart/zircon/EventPair/passHandle.md
     - title: toString
@@ -2029,6 +2035,8 @@ toc:
     - heading: Properties
     - title: handle
       path: /reference/dart/zircon/EventPair/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/EventPair/hashCode.md
     - title: isValid
       path: /reference/dart/zircon/EventPair/isValid.md
   - title: EventPairPair
@@ -2221,6 +2229,8 @@ toc:
     - heading: Methods
     - title: close
       path: /reference/dart/zircon/Socket/close.md
+    - title: operator ==
+      path: /reference/dart/zircon/Socket/operator_equals.md
     - title: passHandle
       path: /reference/dart/zircon/Socket/passHandle.md
     - title: read
@@ -2232,6 +2242,8 @@ toc:
     - heading: Properties
     - title: handle
       path: /reference/dart/zircon/Socket/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Socket/hashCode.md
     - title: isValid
       path: /reference/dart/zircon/Socket/isValid.md
   - title: SocketPair
@@ -2338,6 +2350,8 @@ toc:
       path: /reference/dart/zircon/Vmo/getSize.md
     - title: map
       path: /reference/dart/zircon/Vmo/map.md
+    - title: operator ==
+      path: /reference/dart/zircon/Vmo/operator_equals.md
     - title: passHandle
       path: /reference/dart/zircon/Vmo/passHandle.md
     - title: read
@@ -2351,6 +2365,8 @@ toc:
     - heading: Properties
     - title: handle
       path: /reference/dart/zircon/Vmo/handle.md
+    - title: hashCode
+      path: /reference/dart/zircon/Vmo/hashCode.md
     - title: isValid
       path: /reference/dart/zircon/Vmo/isValid.md
   - title: WriteResult
