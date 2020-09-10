@@ -672,7 +672,7 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.device.devhost.test/index">fuchsia.device.devhost.test</a></td>
+    <td><a href="fuchsia.device.environment.test/index">fuchsia.device.environment.test</a></td>
     <td></td>
 </tr>
 <tr>
