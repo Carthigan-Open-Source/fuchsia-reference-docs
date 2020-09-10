@@ -193,10 +193,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.device.devhost.test/index">fuchsia.device.devhost.test</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.device.manager/index">fuchsia.device.manager</a></td>
     <td></td>
 </tr>
