@@ -256,6 +256,13 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.test.coding.fuchsia/index">fidl.test.coding.fuchsia</a></td>
+    <td> This library is for types only supported on fuchsia.
+ Where possible, new definitions should go into extra_messages.test.fidl
+ instead.
+</td>
+</tr>
+<tr>
     <td><a href="fidl.test.compatibility/index">fidl.test.compatibility</a></td>
     <td></td>
 </tr>
