@@ -119,6 +119,8 @@ toc:
     path: /reference/fidl/fidl.rust.test.compilation
   - title: fidl.rust.test.compilation.compose
     path: /reference/fidl/fidl.rust.test.compilation.compose
+  - title: fidl.service.test
+    path: /reference/fidl/fidl.service.test
   - title: fidl.test.after
     path: /reference/fidl/fidl.test.after
   - title: fidl.test.before
@@ -935,6 +937,8 @@ toc:
     path: /reference/fidl/test.component.mockrunner
   - title: test.dart.fidl.json
     path: /reference/fidl/test.dart.fidl.json
+  - title: test.fidl.connector
+    path: /reference/fidl/test.fidl.connector
   - title: test.fidlcodec.composedinto
     path: /reference/fidl/test.fidlcodec.composedinto
   - title: test.fidlcodec.examples

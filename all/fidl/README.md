@@ -240,6 +240,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fidl.service.test/index">fidl.service.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fidl.test.after/index">fidl.test.after</a></td>
     <td></td>
 </tr>
@@ -1891,6 +1895,10 @@
 </tr>
 <tr>
     <td><a href="test.dart.fidl.json/index">test.dart.fidl.json</a></td>
+    <td></td>
+</tr>
+<tr>
+    <td><a href="test.fidl.connector/index">test.fidl.connector</a></td>
     <td></td>
 </tr>
 <tr>
