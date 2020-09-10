@@ -122,9 +122,12 @@ device.</p>
 <ul>
 <li>request <code>repo_url</code> the URL of the TUF repository for which to return
 metadata.</li>
-<li>request <code>path</code> the path of the metadata file in the TUF repository.</li>
+<li>request <code>path</code> the path of the metadata file, relative to the
+repository_metadata directory for the specific TUF repository.</li>
 <li>request <code>metadata</code> a server end for a TUF metadata file to be opened
-with <code>OPEN_RIGHT_READABLE</code>.</li>
+with <code>OPEN_RIGHT_READABLE | OPEN_FLAG_DESCRIBE</code>. If the metadata
+directory exists but the requested file does not, the client end
+will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
 </ul>
 <ul>
 <li>error a <code>GetMetadataError</code> value</li>
@@ -856,7 +859,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### LocalMirror_GetBlob_Response {#LocalMirror_GetBlob_Response}
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#36)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#39)*
 
 
 
@@ -865,7 +868,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### LocalMirror_GetMetadata_Response {#LocalMirror_GetMetadata_Response}
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#25)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#28)*
 
 
 
@@ -1079,7 +1082,7 @@ Type: <code>uint64</code>
 ### GetBlobError {#GetBlobError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#54)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#50)*
 
 <p>Error type for <a class='link' href='#LocalMirror.GetBlob'>LocalMirror.GetBlob</a>.</p>
 
@@ -1100,28 +1103,17 @@ Type: <code>uint32</code>
 ### GetMetadataError {#GetMetadataError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#40)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#43)*
 
 <p>Error type for <a class='link' href='#LocalMirror.GetMetadata'>LocalMirror.GetMetadata</a>.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MISSING_REPO_URL_DIRECTORY</code></td>
-            <td><code>1</code></td>
-            <td><p>Attached storage does not have a directory corresponding to the provided
-<code>repo_url</code>.</p>
-</td>
-        </tr><tr>
-            <td><code>MISSING_METADATA_FILE</code></td>
-            <td><code>2</code></td>
-            <td><p>Attached storage does not have the requested metadata file.</p>
-</td>
-        </tr><tr>
             <td><code>ERROR_OPENING_METADATA</code></td>
-            <td><code>3</code></td>
-            <td><p>The requested metadata file was found, but an error occurred while
-opening it.</p>
+            <td><code>1</code></td>
+            <td><p>An error occured when opening requested metadata file. This may (though
+does not necessarily) indicate the metadata directory does not exist.</p>
 </td>
         </tr></table>
 
@@ -1280,7 +1272,7 @@ repository metadata.</p>
         </tr></table>
 
 ### LocalMirror_GetBlob_Result {#LocalMirror_GetBlob_Result}
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#36)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#39)*
 
 
 <table>
@@ -1299,7 +1291,7 @@ repository metadata.</p>
         </tr></table>
 
 ### LocalMirror_GetMetadata_Result {#LocalMirror_GetMetadata_Result}
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#25)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#28)*
 
 
 <table>
