@@ -97,8 +97,6 @@ toc:
     path: /reference/fidl/fuchsia.device.devhost.test
   - title: fuchsia.device.manager
     path: /reference/fidl/fuchsia.device.manager
-  - title: fuchsia.device.mock
-    path: /reference/fidl/fuchsia.device.mock
   - title: fuchsia.device.test
     path: /reference/fidl/fuchsia.device.test
   - title: fuchsia.devicesettings

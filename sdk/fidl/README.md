@@ -201,10 +201,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.device.mock/index">fuchsia.device.mock</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.device.test/index">fuchsia.device.test</a></td>
     <td></td>
 </tr>
