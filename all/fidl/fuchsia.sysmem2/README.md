@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Heap {#Heap}
-*Defined in [fuchsia.sysmem2/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/heap.fidl#30)*
+*Defined in [fuchsia.sysmem2/heap.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/heap.fidl#32)*
 
 <p>Manages resources on a specific sysmem heap.</p>
 
@@ -862,6 +862,14 @@ on which sysmem can select the correct Heap to use.</p>
                 <code><a class='link' href='#CoherencyDomainSupport'>CoherencyDomainSupport</a></code>
             </td>
             <td><p>Status of support for coherency domains.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>need_clear</code></td>
+            <td>
+                <code>bool</code>
+            </td>
+            <td><p>Indicates whether sysmem needs to clear VMOs allocated by the Heap.</p>
 </td>
         </tr></table>
 
