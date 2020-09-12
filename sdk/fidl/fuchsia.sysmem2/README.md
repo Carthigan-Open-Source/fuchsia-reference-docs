@@ -154,7 +154,7 @@ triggered only once per Heap instance.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#208)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#211)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -286,6 +286,11 @@ and should not be set.</p>
             <td><code>GOLDFISH_DEVICE_LOCAL</code></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
+</td>
+        </tr><tr>
+            <td><code>GOLDFISH_HOST_VISIBLE</code></td>
+            <td><code>1152921504606978049</code></td>
+            <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
 </td>
         </tr></table>
 
@@ -614,7 +619,7 @@ use to the participant.</p>
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#173)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#176)*
 
 
 
@@ -876,7 +881,7 @@ on which sysmem can select the correct Heap to use.</p>
 ### ImageFormat {#ImageFormat}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#339)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#342)*
 
 <p>Describes how an image is represented.</p>
 
@@ -972,7 +977,7 @@ means.</p>
 ### ImageFormatConstraints {#ImageFormatConstraints}
 
 
-*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#216)*
+*Defined in [fuchsia.sysmem2/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem2/constraints.fidl#219)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
