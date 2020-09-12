@@ -1313,7 +1313,7 @@ no other value is correct.</p>
 </table>
 
 ### BufferMemoryConstraints {#BufferMemoryConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#230)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#233)*
 
 
 
@@ -1397,7 +1397,7 @@ memory is allocated on should leave this field 0.</p>
 </table>
 
 ### BufferMemorySettings {#BufferMemorySettings}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#273)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#276)*
 
 
 
@@ -1584,7 +1584,7 @@ Defaults to 1 if not specified.</p>
 </table>
 
 ### ImageFormatConstraints {#ImageFormatConstraints}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#286)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#289)*
 
 <p>Describes constraints on layout of image data in buffers.</p>
 
@@ -1832,7 +1832,7 @@ dimensions / alternate required bounds for another main aspect ratio.
 </table>
 
 ### ImageFormat_2 {#ImageFormat_2}
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#414)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#417)*
 
 <p>Describes how an image is represented.</p>
 
@@ -2233,7 +2233,7 @@ BufferMemorySettings.size_bytes before the end of the VMO.</p>
 ### CoherencyDomain {#CoherencyDomain}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#266)*
+*Defined in [fuchsia.sysmem/constraints.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.sysmem/constraints.fidl#269)*
 
 <p>Inaccessible is only for cases where there is no CPU-based access to the
 buffers.  A secure_required buffer can still have CoherencyDomain Cpu or
@@ -2365,6 +2365,11 @@ and should not be set.</p>
             <td><code>GOLDFISH_DEVICE_LOCAL</code></td>
             <td><code>1152921504606978048</code></td>
             <td><p>Heap used by goldfish vulkan for device-local memory.</p>
+</td>
+        </tr><tr>
+            <td><code>GOLDFISH_HOST_VISIBLE</code></td>
+            <td><code>1152921504606978049</code></td>
+            <td><p>Heap used by goldfish vulkan for host-visible memory.</p>
 </td>
         </tr></table>
 
