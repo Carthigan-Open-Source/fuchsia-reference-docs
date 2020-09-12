@@ -82,8 +82,10 @@ not known to be a font package.</li>
 <p>Obtains and returns a blob from an attached storage device.</p>
 <ul>
 <li>request <code>blob_id</code> the id of the blob to return.</li>
-<li>request <code>blob</code> a server end for a blob file to be opened with
-<code>OPEN_RIGHT_READABLE</code>.</li>
+<li>request <code>blob</code> a server end for a blob file to be opened
+with <code>OPEN_RIGHT_READABLE | OPEN_FLAG_DESCRIBE</code>. If the blobs
+directory exists but the requested file does not, the client end
+will receive an OnOpen with <code>Status::NOT_FOUND</code>.</li>
 </ul>
 <ul>
 <li>error a <code>GetBlobError</code> value</li>
@@ -859,7 +861,7 @@ artifact's length in bytes.</p>
 </table>
 
 ### LocalMirror_GetBlob_Response {#LocalMirror_GetBlob_Response}
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#39)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#41)*
 
 
 
@@ -1082,28 +1084,24 @@ Type: <code>uint64</code>
 ### GetBlobError {#GetBlobError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#50)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#52)*
 
 <p>Error type for <a class='link' href='#LocalMirror.GetBlob'>LocalMirror.GetBlob</a>.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
-            <td><code>MISSING_BLOB</code></td>
-            <td><code>1</code></td>
-            <td><p>Attached storage does not have the requested blob.</p>
-</td>
-        </tr><tr>
             <td><code>ERROR_OPENING_BLOB</code></td>
-            <td><code>2</code></td>
-            <td><p>The requested blob was found, but an error occured while opening it.</p>
+            <td><code>1</code></td>
+            <td><p>An error occurred when opening the requested blob. This may (though
+does not necessarily) indicate the blobs directory does not exist.</p>
 </td>
         </tr></table>
 
 ### GetMetadataError {#GetMetadataError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#43)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#45)*
 
 <p>Error type for <a class='link' href='#LocalMirror.GetMetadata'>LocalMirror.GetMetadata</a>.</p>
 
@@ -1112,7 +1110,7 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>ERROR_OPENING_METADATA</code></td>
             <td><code>1</code></td>
-            <td><p>An error occured when opening requested metadata file. This may (though
+            <td><p>An error occurred when opening the requested metadata file. This may (though
 does not necessarily) indicate the metadata directory does not exist.</p>
 </td>
         </tr></table>
@@ -1272,7 +1270,7 @@ repository metadata.</p>
         </tr></table>
 
 ### LocalMirror_GetBlob_Result {#LocalMirror_GetBlob_Result}
-*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#39)*
+*Defined in [fuchsia.pkg/local_mirror.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.pkg/local_mirror.fidl#41)*
 
 
 <table>

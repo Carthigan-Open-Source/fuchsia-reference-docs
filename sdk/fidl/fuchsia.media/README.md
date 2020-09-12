@@ -8,7 +8,28 @@
 ## ActivityReporter {#ActivityReporter}
 *Defined in [fuchsia.media/activity_reporter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media/activity_reporter.fidl#11)*
 
-<p>A protocol for monitoring the usage activity of the AudioRenderers.</p>
+<p>A protocol for monitoring the usage activity of the AudioRenderers and AudioCapturers.</p>
+
+### WatchCaptureActivity {#fuchsia.media/ActivityReporter.WatchCaptureActivity}
+
+<p>Notifies the client whenever there is a change in the set of active AudioCaptureUsages.
+It returns immediately the first time that it is called.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>active_usages</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#AudioCaptureUsage'>AudioCaptureUsage</a>&gt;[4]</code>
+            </td>
+        </tr></table>
 
 ### WatchRenderActivity {#fuchsia.media/ActivityReporter.WatchRenderActivity}
 
