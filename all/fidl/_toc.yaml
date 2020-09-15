@@ -927,6 +927,8 @@ toc:
     path: /reference/fidl/fuchsia.zircon.benchmarks
   - title: llcpptest.flexible.test
     path: /reference/fidl/llcpptest.flexible.test
+  - title: llcpptest.handles.test
+    path: /reference/fidl/llcpptest.handles.test
   - title: llcpptest.protocol.test
     path: /reference/fidl/llcpptest.protocol.test
   - title: llcpptest.transitional.test

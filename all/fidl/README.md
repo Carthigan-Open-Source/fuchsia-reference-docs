@@ -1881,6 +1881,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="llcpptest.handles.test/index">llcpptest.handles.test</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="llcpptest.protocol.test/index">llcpptest.protocol.test</a></td>
     <td></td>
 </tr>

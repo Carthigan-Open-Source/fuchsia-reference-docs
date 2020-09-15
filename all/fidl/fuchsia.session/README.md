@@ -6,12 +6,22 @@
 ## **PROTOCOLS**
 
 ## ElementController {#ElementController}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#38)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#74)*
 
+<p>An interface that gives clients of <code>ElementManager</code> (element proposers) control
+over the proposed element's lifecycle and annotations.</p>
+<h2>Lifecycle</h2>
+<p>The client must keep <code>ElementController</code> connected to ensure the element
+remains in the session and is not destroyed. Once <code>ElementController</code> is closed,
+the element and its component will be terminated. The element may also terminate
+itself, which will cause <code>ElementController</code> to close.</p>
 
 ### GetAnnotations {#fuchsia.session/ElementController.GetAnnotations}
 
-<p>Returns the current <code>Annotations</code> for the controlled element.</p>
+<p>Returns the current <code>Annotations</code> for the element.</p>
+<ul>
+<li>error <code>AnnotationError.NOT_FOUND</code> if the annotations could not be read.</li>
+</ul>
 
 #### Request
 <table>
@@ -31,11 +41,26 @@
 
 ### SetAnnotations {#fuchsia.session/ElementController.SetAnnotations}
 
-<p>The server is expected to adhere to the following conventions:</p>
+<p>Adds, updates, or removes annotations on the element.</p>
+<p>When <code>annotations.custom_annotations</code> is specified, the server is
+expected to adhere to the following conventions:</p>
 <ul>
-<li>If a key is new, a new annotation is added.</li>
-<li>If a key already exists, the annotation is updated.</li>
-<li>If a key exists with a null value, the annotation is deleted.</li>
+<li>
+<p>If a key is new, a new annotation is added</p>
+</li>
+<li>
+<p>If a key already exists and the value is not null,
+the annotation value is updated</p>
+</li>
+<li>
+<p>If a key already exists and the value is null,
+the annotation is deleted</p>
+</li>
+<li>
+<p>error <code>AnnotationError.REJECTED</code> if the <code>annotations</code> could not be set
+(the exact reason depends on the session implementation;
+see <a class='link' href='#AnnotationError.REJECTED'>AnnotationError.REJECTED</a> for some specific examples)</p>
+</li>
 </ul>
 
 #### Request
@@ -60,29 +85,62 @@
         </tr></table>
 
 ## ElementManager {#ElementManager}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#21)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#26)*
 
-<p>The ElementManager is responsible for service requests to add elements to a
-session.</p>
-<p>An Element is a component which is expected to be instantiated as a child
-of the session and interact with the user in some way.</p>
-<p>For example, a component acting as an element proposer may be listening to
-the network for instructions to display an element to the user. When such
-a network command is received, the element proposer proposes to add an
-element to the session via the <code>ElementManager</code> protocol.</p>
+<p>An interface used to add elements to a session.</p>
+<p>An <em>element</em> is a component that is expected to be instantiated as a child
+of the session and to interact with the user in some way. An <em>element proposer</em>
+is a component that calls <code>ProposeElement</code> to add an element to the session.</p>
+<p>The session will typically implement <code>ElementManager</code> and provide it
+to its child element proposers.</p>
+<p>For example, an element proposer may be a non-interactive application that
+listens to the network for a command to display an element to the user.
+When it receives the command, the element proposer proposes to add an
+element to the session via the <code>ElementManager</code> protocol. Similarly,
+the element proposer may be part of an interactive user interface that
+proposes elements based on user input.</p>
 
 ### ProposeElement {#fuchsia.session/ElementManager.ProposeElement}
 
-<p>Proposes to add an Element to the session.</p>
-<p>If <code>ProposeElement()</code> returns without error, the caller can assume
+<p>Proposes to add an element to the session.</p>
+<p>If <code>ProposeElement</code> returns without error, the caller can assume
 the element is now part of the session. However, whether or not the
-element component is actively running, or not, is left to the session's
-discretion. For example, a session may decide to conserve resources by
-suspending an element which is not in focus, or delay the running of an
+element component is actively running, or not, depends on the session
+implementation. For example, a session may decide to conserve resources by
+suspending an element which is not visible, or delay the running of an
 element until a more appropriate time.</p>
-<p><code>spec</code> describes the Element to add.
-<code>element_controller</code> can be used to set and get annotations on the Element
-created by the <code>ElementManager</code>.</p>
+<h2>ElementSpec</h2>
+<ul>
+<li><code>spec.component_url</code> is required</li>
+</ul>
+<p>If <code>spec.additional_services</code> is specified,</p>
+<ul>
+<li>
+<p><code>spec.component_url</code> must point to a CFv1 component
+(<code>additional_services</code> is not supported for CFv2 components)</p>
+</li>
+<li>
+<p>The <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.host_directory'>ServiceList.host_directory</a> field in
+<code>spec.additional_services</code> must be set to a channel to a directory hosting
+the services (<a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a> is not supported
+and must be null)</p>
+</li>
+</ul>
+<ul>
+<li><code>spec</code> describes the element to add</li>
+<li><code>element_controller</code> can be used to observe and affect the lifecycle of the
+element, and to set and get annotations on the element</li>
+</ul>
+<ul>
+<li>error <code>ProposeElementError.NOT_FOUND</code> if <code>spec.component_url</code> is
+missing or could not be resolved</li>
+<li>error <code>ProposeElementError.REJECTED</code> if <code>spec.additional_services</code> is
+specified for a CFv2 <code>spec.component_url</code></li>
+<li>error <code>ProposeElementError.REJECTED</code> if <code>spec.additional_services</code>
+does not have a valid <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.host_directory'>ServiceList.host_directory</a></li>
+<li>error <code>ProposeElementError.REJECTED</code> if <code>spec.additional_services</code>
+contains a non-null <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a></li>
+</ul>
 
 #### Request
 <table>
@@ -111,28 +169,35 @@ created by the <code>ElementManager</code>.</p>
         </tr></table>
 
 ## GraphicalPresenter {#GraphicalPresenter}
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#22)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#17)*
 
-<p>A <code>GraphicalPresenter</code> organizes and presents graphical views.</p>
+<p>An interface used to present graphical views.</p>
+<p>The <code>GraphicalPresenter</code> protocol is typically implemented by a session component or
+its child that presents element views.</p>
 <p>The presented views can be annotated with <code>fuchsia.session.Annotations</code> to communicate
 presentation properties to the <code>GraphicalPresenter</code>.</p>
-<p>The <code>GraphicalPresenter</code> protocol is used, for example, when a session component written
-in Rust wants to delegate presenting element views to a child component written in
-Flutter.</p>
-<p>For example, a session component that manages the lifecycle of elements may delegate
-presentation of element views to a different child component that implements
-<code>GraphicalPresenter</code>.</p>
 
 ### PresentView {#fuchsia.session/GraphicalPresenter.PresentView}
 
 <p>Presents the view described by <code>view_spec</code>.</p>
-<p><code>view_controller_request</code> allows clients to control aspects of the presented view.
-If the <code>view_controller_request</code> is closed by the <code>GraphicalPresenter</code>, the client
-can assume that the view is no longer being presented.</p>
-<p>If the client closes the <code>view_controller_request</code>, or there is no request, the
-<code>GraphicalPresenter</code> may dismiss the view at any time with no signal to the
-client.</p>
-<p>The client is notified of view events via the <code>ViewController</code>.</p>
+<h2>ViewSpec</h2>
+<p><code>view_spec.view_holder_token</code> and <code>view_spec.view_ref</code> must be valid,
+otherwise <code>PresentView</code> will fail with <code>ViewControllerEpitaph.INVALID_VIEW_SPEC</code>.</p>
+<h2>ViewController</h2>
+<p><code>view_controller_request</code> allows clients to receive a <code>ViewController</code> for the
+presented view. The client can use the <code>ViewController</code> to control the view's
+presentation and receive events.</p>
+<p>If <code>view_controller_request</code> is closed, the client can assume that the view is
+no longer being presented, and will not be presented in the future.</p>
+<p>If the client closes the <code>view_controller_request</code>, or does not provide a request
+to <code>PresentView</code>, the view may be dismissed at any time with no signal to the client.</p>
+<h2>Errors</h2>
+<p><code>PresentView</code> errors are signaled by closing <code>view_controller_request</code>
+with an epitaph, <code>ViewControllerEpitaph</code>. See <a class='link' href='#ViewController'>ViewController</a>.</p>
+<ul>
+<li><code>view_spec</code> describes the view to present</li>
+<li><code>view_controller_request</code> an optional request for a controller for the view</li>
+</ul>
 
 #### Request
 <table>
@@ -159,8 +224,16 @@ client.</p>
 ### LaunchSession {#fuchsia.session/Launcher.LaunchSession}
 
 <p>Launches the session detailed in <code>configuration</code>.</p>
-<p>If a session is currently running, the component associated with the running session will
-be destroyed.</p>
+<p>If a session is currently running, the component associated with the running
+session will be destroyed.</p>
+<ul>
+<li><code>configuration</code> describes the session to launch</li>
+</ul>
+<ul>
+<li>error <code>LaunchSessionError.NOT_FOUND</code> if <code>configuration.session_url</code> is
+missing or could not be resolved</li>
+<li>error <code>LaunchSessionError.FAILED</code> if the session failed to launch</li>
+</ul>
 
 #### Request
 <table>
@@ -186,7 +259,10 @@ be destroyed.</p>
 ### RestartSession {#fuchsia.session/Launcher.RestartSession}
 
 <p>Restarts the current session.</p>
-<p>An error is returned if there is no current session or the session failed to restart.</p>
+<ul>
+<li>error <code>LaunchSessionError.NOT_FOUND</code> if no session is currently running,
+or <code>LaunchSessionError.FAILED</code> if it failed to restart</li>
+</ul>
 
 #### Request
 <table>
@@ -205,29 +281,39 @@ be destroyed.</p>
         </tr></table>
 
 ## ViewController {#ViewController}
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#79)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#102)*
 
-<p>A <code>ViewController</code> gives clients of <code>GraphicalPresenter</code> control over the views
-they present.</p>
-<p>EPITAPH</p>
-<p>This interface uses a FIDL epitaph to indicate that the view:</p>
+<p>An interface that gives clients of <code>GraphicalPresenter</code> control over a view
+that was presented.</p>
+<h2>Lifecycle</h2>
+<p>The client must keep <code>ViewController</code> connected to ensure the view is
+presented. Once <code>ViewController</code> is closed, the view will be
+permanently dismissed.</p>
+<p>For example, if the view originates from an element, the component
+that manages the element's lifecycle may choose to stop the element's
+component once the <code>ViewController</code> is closed.</p>
+<h2>Epitaph</h2>
+<p>This protocol is closed with an epitaph:</p>
 <ul>
-<li>failed to be presented: <code>INVALID_VIEW_SPEC</code></li>
-<li>presentation was rejected: <code>REJECTED</code></li>
-<li>view was dismissed: <code>ZX_OK</code></li>
+<li><code>ViewControllerEpitaph.INVALID_VIEW_SPEC</code> if the view failed to be
+presented because of a malformed <code>ViewSpec</code>
+(see <a class='link' href='#GraphicalPresenter.PresentView'>GraphicalPresenter.PresentView</a>)</li>
+<li><code>ViewControllerEpitaph.REJECTED</code> if the presenter rejected the request
+to present the view (see <a class='link' href='#GraphicalPresenter.PresentView'>GraphicalPresenter.PresentView</a>)</li>
+<li><code>ViewControllerEpitaph.ZX_OK</code> when the view is dismissed</li>
 </ul>
 
 ### Annotate {#fuchsia.session/ViewController.Annotate}
 
-<p>Annotates the view with <code>annotations</code>.
-The presenter must observe incoming annotation requests and update
+<p>Annotates the view with <code>annotations</code>.</p>
+<p>The presenter must observe incoming annotation requests and update
 the presentation accordingly.</p>
 <p>The presenter must adhere to the following rules for annotation updates:</p>
 <ul>
-<li>Annotations are added when their <code>Annotation.key</code> was not present in a previous
-set of annotations.</li>
-<li>Annotations are updated when their <code>Annotation.value</code> is non-null.</li>
-<li>Annotations are deleted when their <code>Annotation.value</code> is null.</li>
+<li>Annotations are added when their <code>Annotation.key</code> was not present in a
+previous set of annotations</li>
+<li>Annotations are updated when their <code>Annotation.value</code> is non-null</li>
+<li>Annotations are deleted when their <code>Annotation.value</code> is null</li>
 </ul>
 <p>When the <code>Annotate</code> call returns, clients can assume that annotations have
 been updated and incorporated into the presentation.</p>
@@ -282,9 +368,9 @@ instance serving the view can be terminated.</p>
 *Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#22)*
 
 <p>An annotation defined dynamically by key/value pair.</p>
-<p>The <code>Key</code>, <code>Value</code> type, and legal values are not enforced by the Session Framework. Cooperating
-components that exchange annotations must define and validate annotation entries based on their
-own conventions.</p>
+<p>The Session Framework does not constrain the contents of <code>key</code> and <code>value</code>
+in any way. Cooperating components that exchange annotations must define
+and validate annotation entries based on their own conventions.</p>
 
 
 <table>
@@ -308,7 +394,7 @@ own conventions.</p>
 </table>
 
 ### ElementController_GetAnnotations_Response {#ElementController_GetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#46)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#94)*
 
 
 
@@ -324,7 +410,7 @@ own conventions.</p>
 </table>
 
 ### ElementController_SetAnnotations_Response {#ElementController_SetAnnotations_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#43)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#89)*
 
 
 
@@ -333,7 +419,7 @@ own conventions.</p>
 </table>
 
 ### ElementManager_ProposeElement_Response {#ElementManager_ProposeElement_Response}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#35)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#62)*
 
 
 
@@ -342,7 +428,7 @@ own conventions.</p>
 </table>
 
 ### Launcher_LaunchSession_Response {#Launcher_LaunchSession_Response}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#16)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#21)*
 
 
 
@@ -351,7 +437,7 @@ own conventions.</p>
 </table>
 
 ### Launcher_RestartSession_Response {#Launcher_RestartSession_Response}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#21)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#27)*
 
 
 
@@ -368,33 +454,33 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#31)*
 
-<p>Error returned from calls to SetAnnotations() or GetAnnotations().</p>
+<p>Error returned from methods that operate on annotations.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>REJECTED</code></td>
             <td><code>1</code></td>
-            <td><p>The session rejected the annotations to add to the controlled element.
-Reasons for rejection may be due to annotations that violate defined
+            <td><p>The session rejected the provided annotations.</p>
+<p>Reasons for rejection may be due to annotations that violate defined
 type constraints, such as:</p>
 <ul>
-<li>The <code>Value</code> size exceeds the maximum length.</li>
+<li>The <code>Value</code> size exceeds the maximum length</li>
 <li>The total number of annotations on an element exceeds <code>MAX</code></li>
 </ul>
 </td>
         </tr><tr>
             <td><code>NOT_FOUND</code></td>
             <td><code>2</code></td>
-            <td><p>The element failed to return the annotations from a call to get_annotations()/
-Reasons for the failure may be due to inability to read buffer bytes.</p>
+            <td><p>The annotations on an element could not be returned.</p>
+<p>Reasons for this failure may be due to inability to read buffer bytes.</p>
 </td>
         </tr></table>
 
 ### LaunchSessionError {#LaunchSessionError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#25)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#31)*
 
 <p>Errors returned when a session fails to launch or restart.</p>
 
@@ -403,7 +489,7 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
-            <td><p>There was an error resolving the session's component url.</p>
+            <td><p>There was an error resolving the session's component URL.</p>
 </td>
         </tr><tr>
             <td><code>FAILED</code></td>
@@ -415,32 +501,31 @@ Type: <code>uint32</code>
 ### ProposeElementError {#ProposeElementError}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#50)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#98)*
 
-<p>Errors which can be returned when attempting to add elements to a session.</p>
+<p>Errors that can be returned when attempting to add elements to a session.</p>
 
 
 <table>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>NOT_FOUND</code></td>
             <td><code>1</code></td>
-            <td><p>There was an error resolving the element's component url.</p>
+            <td><p>The element's component URL could not be resolved.</p>
 </td>
         </tr><tr>
             <td><code>REJECTED</code></td>
             <td><code>2</code></td>
-            <td><p>The session rejected the proposal to add the element. Reasons may include
-errors with components of the ElementSpec. (See <code>AnnotationError</code> for
-some specific examples.)</p>
+            <td><p>The session rejected the proposal to add the element.</p>
+<p>This may be because of a malformed <code>ElementSpec</code>.</p>
 </td>
         </tr></table>
 
 ### ViewControllerEpitaph {#ViewControllerEpitaph}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#38)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#48)*
 
-<p>Errors returned by <code>GraphicalPresenter.PresentView</code>.</p>
+<p>Epitaph returned when <code>ViewController</code> is closed to signal an error.</p>
 
 
 <table>
@@ -465,7 +550,7 @@ Type: <code>uint32</code>
 
 *Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#48)*
 
-<p>Contains the annotations applied to an Element.</p>
+<p>The annotations applied to an element.</p>
 
 
 <table>
@@ -483,9 +568,9 @@ Type: <code>uint32</code>
 ### ElementSpec {#ElementSpec}
 
 
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#61)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#109)*
 
-<p>Describes an Element to be added to a session.</p>
+<p>Description of an element to be added to a session.</p>
 
 
 <table>
@@ -496,7 +581,7 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='../fuchsia.url/'>fuchsia.url</a>/<a class='link' href='../fuchsia.url/#Url'>Url</a></code>
             </td>
-            <td><p>The component URL of the Element.</p>
+            <td><p>The component URL of the element. Required.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -504,7 +589,7 @@ Type: <code>uint32</code>
             <td>
                 <code><a class='link' href='#Annotations'>Annotations</a></code>
             </td>
-            <td><p>Initial metadata on the element. Optional.</p>
+            <td><p>Initial annotations on the element. Optional.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -513,19 +598,13 @@ Type: <code>uint32</code>
                 <code><a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList'>ServiceList</a></code>
             </td>
             <td><p>A list of services passed to the Element. Optional.</p>
-<p>If specified, <code>ElementSpec.component_url</code> must point to a CFv1 component.
-This is not supported for CFv2 components. If this field is set,
-proposing a CFv2 component will fail.</p>
-<p>The <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.provider'>ServiceList.provider</a> field is not supported
-and must be null. Instead, <a class='link' href='../fuchsia.sys/'>fuchsia.sys</a>/<a class='link' href='../fuchsia.sys/#ServiceList.host_directory'>ServiceList.host_directory</a>
-must be set to a channel for a directory hosting the services.</p>
 </td>
         </tr></table>
 
 ### SessionConfiguration {#SessionConfiguration}
 
 
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#34)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#40)*
 
 <p>Describes a session to launch.</p>
 
@@ -545,9 +624,9 @@ must be set to a channel for a directory hosting the services.</p>
 ### ViewSpec {#ViewSpec}
 
 
-*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#46)*
+*Defined in [fuchsia.session/graphical_presenter.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/graphical_presenter.fidl#57)*
 
-<p>A <code>ViewSpec</code> contains all the information <code>GraphicalPresenter</code> needs to present a view.</p>
+<p>A description of a view that can be presented by a <code>GraphicalPresenter</code>.</p>
 
 
 <table>
@@ -558,8 +637,7 @@ must be set to a channel for a directory hosting the services.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewHolderToken'>ViewHolderToken</a></code>
             </td>
-            <td><p>The view holder token for the presented view.
-Required.</p>
+            <td><p>The view holder token for the presented view.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -567,8 +645,7 @@ Required.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.views/'>fuchsia.ui.views</a>/<a class='link' href='../fuchsia.ui.views/#ViewRef'>ViewRef</a></code>
             </td>
-            <td><p>The <code>ViewRef</code> of the presented view.
-Required.</p>
+            <td><p>The <code>ViewRef</code> of the presented view.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -593,7 +670,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ## **UNIONS**
 
 ### ElementController_GetAnnotations_Result {#ElementController_GetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#46)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#94)*
 
 
 <table>
@@ -612,7 +689,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### ElementController_SetAnnotations_Result {#ElementController_SetAnnotations_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#43)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#89)*
 
 
 <table>
@@ -631,7 +708,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### ElementManager_ProposeElement_Result {#ElementManager_ProposeElement_Result}
-*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#35)*
+*Defined in [fuchsia.session/element_manager.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/element_manager.fidl#62)*
 
 
 <table>
@@ -650,7 +727,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### Launcher_LaunchSession_Result {#Launcher_LaunchSession_Result}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#16)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#21)*
 
 
 <table>
@@ -669,7 +746,7 @@ an annotation, the presenter can expect that annotation to be passed back in
         </tr></table>
 
 ### Launcher_RestartSession_Result {#Launcher_RestartSession_Result}
-*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#21)*
+*Defined in [fuchsia.session/launcher.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/launcher.fidl#27)*
 
 
 <table>
@@ -690,7 +767,7 @@ an annotation, the presenter can expect that annotation to be passed back in
 ### Value {#Value}
 *Defined in [fuchsia.session/annotation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.session/annotation.fidl#12)*
 
-<p>The value of a <a class='link' href='#Entry'>Entry</a>.</p>
+<p>The value of an <a class='link' href='#Annotation'>Annotation</a>.</p>
 <p>The actual field used depends on the type of annotation.</p>
 
 <table>
