@@ -1518,7 +1518,9 @@ dashes.</p>
             <td>
                 <code>string</code>
             </td>
-            <td><p>The cookie value.</p>
+            <td><p>The cookie value.
+RFC6265 does not specify an upper limit on cookie size, but recommends
+that at least 4096 bytes are supported.</p>
 </td>
         </tr></table>
 
