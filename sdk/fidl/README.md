@@ -384,10 +384,6 @@
     <td></td>
 </tr>
 <tr>
-    <td><a href="fuchsia.hardware.securemem/index">fuchsia.hardware.securemem</a></td>
-    <td></td>
-</tr>
-<tr>
     <td><a href="fuchsia.hardware.serial/index">fuchsia.hardware.serial</a></td>
     <td></td>
 </tr>
