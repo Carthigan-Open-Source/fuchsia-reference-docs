@@ -57,6 +57,100 @@
             </td>
         </tr></table>
 
+### TestNameClashesEvent {#fidl.rust.test.compilation/TestInterface.TestNameClashesEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+### TestNameClashesOneWay {#fidl.rust.test.compilation/TestInterface.TestNameClashesOneWay}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### TestNameClashesTwoWay {#fidl.rust.test.compilation/TestInterface.TestNameClashesTwoWay}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
 ### TestNullableXUnion {#fidl.rust.test.compilation/TestInterface.TestNullableXUnion}
 
 
@@ -86,7 +180,7 @@
 ## **STRUCTS**
 
 ### HasBigArray {#HasBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#26)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#31)*
 
 
 
@@ -102,7 +196,7 @@
 </table>
 
 ### HasHostFidlHandleStubbing {#HasHostFidlHandleStubbing}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#39)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#44)*
 
 
 
@@ -118,7 +212,7 @@
 </table>
 
 ### Result {#Result}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#35)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#40)*
 
 
 
@@ -171,7 +265,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### HasStructWithBigArray {#HasStructWithBigArray}
-*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#30)*
+*Defined in [fidl.rust.test.compilation/compilation.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/rust/compilation_tests/compilation.test.fidl#35)*
 
 
 <table>

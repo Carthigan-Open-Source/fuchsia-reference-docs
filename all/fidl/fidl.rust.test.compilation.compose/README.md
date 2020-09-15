@@ -57,6 +57,100 @@
             </td>
         </tr></table>
 
+### TestNameClashesEvent {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNameClashesEvent}
+
+
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+### TestNameClashesOneWay {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNameClashesOneWay}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+
+### TestNameClashesTwoWay {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNameClashesTwoWay}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bytes</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>handles</code></td>
+            <td>
+                <code>vector&lt;handle&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>header</code></td>
+            <td>
+                <code>string</code>
+            </td>
+        </tr></table>
+
 ### TestNewMethod {#fidl.rust.test.compilation.compose/TestComposeInterface.TestNewMethod}
 
 
