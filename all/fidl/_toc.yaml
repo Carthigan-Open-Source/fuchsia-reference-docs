@@ -431,6 +431,8 @@ toc:
     path: /reference/fidl/fuchsia.hardware.cpu.insntrace
   - title: fuchsia.hardware.display
     path: /reference/fidl/fuchsia.hardware.display
+  - title: fuchsia.hardware.dsi
+    path: /reference/fidl/fuchsia.hardware.dsi
   - title: fuchsia.hardware.ethernet
     path: /reference/fidl/fuchsia.hardware.ethernet
   - title: fuchsia.hardware.ethertap
