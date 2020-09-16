@@ -357,6 +357,8 @@ toc:
     path: /reference/fidl/fuchsia.diagnostics.stream
   - title: fuchsia.diagnostics.test
     path: /reference/fidl/fuchsia.diagnostics.test
+  - title: fuchsia.driver.test
+    path: /reference/fidl/fuchsia.driver.test
   - title: fuchsia.example.fostr
     path: /reference/fidl/fuchsia.example.fostr
   - title: fuchsia.examples
