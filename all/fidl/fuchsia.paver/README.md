@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## BootManager {#BootManager}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#212)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#215)*
 
 <p>Protocol for managing boot configurations.</p>
 <p>All functions will first check the A/B/R metadata and reset it to
@@ -193,7 +193,7 @@ error during health check. This method would be then called on the new configura
         </tr></table>
 
 ## DataSink {#DataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#123)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#126)*
 
 <p>Protocol for reading and writing boot partitions.</p>
 <p>A note on DataSink.Flush() (and BootManager.Flush() coming after):</p>
@@ -459,7 +459,7 @@ configurations.</p>
         </tr></table>
 
 ## DynamicDataSink {#DynamicDataSink}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#193)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#196)*
 
 <p>Specialized DataSink with dynamic partition tables.</p>
 
@@ -795,6 +795,22 @@ auto-discovery to find it. If multiple devices are found suitable, error is retu
 
 
 
+### FindSysconfig {#fuchsia.paver/Paver.FindSysconfig}
+
+<p>Find Sysconfig service.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>sysconfig</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Sysconfig'>Sysconfig</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+
 ### UseBlockDevice {#fuchsia.paver/Paver.UseBlockDevice}
 
 <p>Provide a block device to use as a data sink. Assets and volumes will be paved to
@@ -871,12 +887,124 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
             </td>
         </tr></table>
 
+## Sysconfig {#Sysconfig}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#271)*
+
+<p>Protocol that provides access to sysconfig-data sub-partition in sysconfig partition.
+The main user of the protocol are pkg-solver and system update-checker, which need to
+read/write sysconfig-data channel.</p>
+
+### Flush {#fuchsia.paver/Sysconfig.Flush}
+
+<p>Flush all previously buffered data to persistent storage.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### GetPartitionSize {#fuchsia.paver/Sysconfig.GetPartitionSize}
+
+<p>Get sub-partition size.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Sysconfig_GetPartitionSize_Result'>Sysconfig_GetPartitionSize_Result</a></code>
+            </td>
+        </tr></table>
+
+### Read {#fuchsia.paver/Sysconfig.Read}
+
+<p>Read from the sub-partition</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Sysconfig_Read_Result'>Sysconfig_Read_Result</a></code>
+            </td>
+        </tr></table>
+
+### Wipe {#fuchsia.paver/Sysconfig.Wipe}
+
+<p>Wipe all data in the sub-partition (write 0 to all bytes).</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### Write {#fuchsia.paver/Sysconfig.Write}
+
+<p>Writes to the sub-partition</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>payload</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>status</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
 ### BootManager_QueryActiveConfiguration_Response {#BootManager_QueryActiveConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#224)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#227)*
 
 
 
@@ -892,7 +1020,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### BootManager_QueryConfigurationStatus_Response {#BootManager_QueryConfigurationStatus_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#230)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#233)*
 
 
 
@@ -908,7 +1036,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### BootManager_QueryCurrentConfiguration_Response {#BootManager_QueryCurrentConfiguration_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#217)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#220)*
 
 
 
@@ -924,7 +1052,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DataSink_ReadAsset_Response {#DataSink_ReadAsset_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#127)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#130)*
 
 
 
@@ -940,7 +1068,7 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
 </table>
 
 ### DataSink_WipeVolume_Response {#DataSink_WipeVolume_Response}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#189)*
 
 
 
@@ -976,6 +1104,38 @@ Any subsequent calls will return ZX_ERR_ALREADY_BOUND.</p>
             </td>
             <td><p>Size of read data.</p>
 </td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Sysconfig_GetPartitionSize_Response {#Sysconfig_GetPartitionSize_Response}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#279)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
+### Sysconfig_Read_Response {#Sysconfig_Read_Response}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#273)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>data</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Buffer'>Buffer</a></code>
+            </td>
+            <td></td>
             <td>No default</td>
         </tr>
 </table>
@@ -1062,7 +1222,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### BootManager_QueryActiveConfiguration_Result {#BootManager_QueryActiveConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#224)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#227)*
 
 
 <table>
@@ -1081,7 +1241,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryConfigurationStatus_Result {#BootManager_QueryConfigurationStatus_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#230)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#233)*
 
 
 <table>
@@ -1100,7 +1260,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### BootManager_QueryCurrentConfiguration_Result {#BootManager_QueryCurrentConfiguration_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#217)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#220)*
 
 
 <table>
@@ -1119,7 +1279,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_ReadAsset_Result {#DataSink_ReadAsset_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#127)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#130)*
 
 
 <table>
@@ -1138,7 +1298,7 @@ Type: <code>uint32</code>
         </tr></table>
 
 ### DataSink_WipeVolume_Result {#DataSink_WipeVolume_Result}
-*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#186)*
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#189)*
 
 
 <table>
@@ -1182,6 +1342,44 @@ Type: <code>uint32</code>
             </td>
             <td><p>Information about location of successfully read data within pre-registered VMO.</p>
 </td>
+        </tr></table>
+
+### Sysconfig_GetPartitionSize_Result {#Sysconfig_GetPartitionSize_Result}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#279)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Sysconfig_GetPartitionSize_Response'>Sysconfig_GetPartitionSize_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Sysconfig_Read_Result {#Sysconfig_Read_Result}
+*Defined in [fuchsia.paver/paver.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.paver/paver.fidl#273)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Sysconfig_Read_Response'>Sysconfig_Read_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
         </tr></table>
 
 ### WriteFirmwareResult {#WriteFirmwareResult}
