@@ -567,26 +567,6 @@ controlled by clients who have permission to do so.</p>
             </td>
         </tr></table>
 
-### PublishPlayer {#fuchsia.media.sessions2/Publisher.PublishPlayer}
-
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>player</code></td>
-            <td>
-                <code><a class='link' href='#Player'>Player</a></code>
-            </td>
-        </tr><tr>
-            <td><code>registration</code></td>
-            <td>
-                <code><a class='link' href='#PlayerRegistration'>PlayerRegistration</a></code>
-            </td>
-        </tr></table>
-
-
-
 ## SessionControl {#SessionControl}
 *Defined in [fuchsia.media.sessions2/discovery.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.media.sessions2/discovery.fidl#53)*
 
