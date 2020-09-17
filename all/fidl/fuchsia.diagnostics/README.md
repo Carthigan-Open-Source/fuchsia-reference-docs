@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## ArchiveAccessor {#ArchiveAccessor}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#114)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#123)*
 
 <p>Outer protocol for interacting with the different diagnostics data sources.</p>
 
@@ -59,7 +59,7 @@ specifies how to configure the stream.</p>
 
 
 ## BatchIterator {#BatchIterator}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#137)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#146)*
 
 <p>Conceptually, a directory iterator, where each element in the iterator is a single
 complete file that can be concatenated with other results.</p>
@@ -111,7 +111,7 @@ FormattedDataHierarchies.</li>
 ## **STRUCTS**
 
 ### BatchIterator_GetNext_Response {#BatchIterator_GetNext_Response}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#162)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
 
 
 
@@ -485,6 +485,20 @@ connection. The client can request a specific subset of data using a vector
 of provided selectors, or can specify that they want all available data.
 NOTE: REQUIRED</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>batch_retrieval_timeout_seconds</code></td>
+            <td>
+                <code>int64</code>
+            </td>
+            <td><p>Configuration specifying max number of seconds to wait for a single
+component to have its diagnostics data &quot;pumped&quot;. This value can used
+for testing or if you know the component you are interested is in under
+heavy load.
+If not provided, then PER_COMPONENT_ASYNC_TIMEOUT_SECONDS as defined
+in //src/diagnostics/archivist/src/constants.rs will be used.
+NOTE: OPTIONAL</p>
+</td>
         </tr></table>
 
 
@@ -492,7 +506,7 @@ NOTE: REQUIRED</p>
 ## **UNIONS**
 
 ### BatchIterator_GetNext_Result {#BatchIterator_GetNext_Result}
-*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#162)*
+*Defined in [fuchsia.diagnostics/reader.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.diagnostics/reader.fidl#171)*
 
 
 <table>

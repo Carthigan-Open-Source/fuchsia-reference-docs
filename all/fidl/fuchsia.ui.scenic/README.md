@@ -128,10 +128,28 @@ not contain BGRA data if <code>success</code> is false.</p>
         </tr></table>
 
 ## Session {#Session}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#53)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#54)*
 
 <p>Client use Sessions to interact with a Scenic instance by enqueuing commands
 that create or modify resources.</p>
+
+### DeregisterBufferCollection {#fuchsia.ui.scenic/Session.DeregisterBufferCollection}
+
+<p>Deregisters the BufferCollection previously registered with the <code>buffer_id</code> and sets it
+to be garbage collected as soon as it is no longer referenced by any resources.</p>
+<p>Only <code>buffer_id</code> that have been previously registered and not yet deregistered are valid.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr></table>
+
+
 
 ### Enqueue {#fuchsia.ui.scenic/Session.Enqueue}
 
@@ -321,6 +339,31 @@ what arguments are passed in and their role.</p>
             </td>
         </tr></table>
 
+### RegisterBufferCollection {#fuchsia.ui.scenic/Session.RegisterBufferCollection}
+
+<p>Registers BufferCollection referenced by the <code>token</code> and sets contraints on it.
+It does not block on the buffers being allocated until content backed by one of the
+collection's VMOs is created, e.g. an Image2.</p>
+<p>A value of 0 for the <code>buffer_id</code> is invalid. All other values are valid as long as they
+are not currently in use.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>buffer_id</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>token</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#BufferCollectionToken'>BufferCollectionToken</a></code>
+            </td>
+        </tr></table>
+
+
+
 ### RequestPresentationTimes {#fuchsia.ui.scenic/Session.RequestPresentationTimes}
 
 <p>Returns information about future presentation times, and their
@@ -371,7 +414,7 @@ output in things such as logging and trace events.</p>
 
 
 ## SessionListener {#SessionListener}
-*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#216)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#231)*
 
 <p>Listens for events which occur within the session.</p>
 
@@ -452,7 +495,7 @@ struct.</p>
 ### Present2Args {#Present2Args}
 
 
-*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#12)*
+*Defined in [fuchsia.ui.scenic/session.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.scenic/session.fidl#13)*
 
 <p>Arguments passed into Present2(). Note that every argument is mandatory.</p>
 
