@@ -179,7 +179,7 @@
 
 
 ## ControlDevice {#ControlDevice}
-*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#80)*
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#113)*
 
 <p>Interface for the Goldfish control driver providing color buffers and
 data buffers.</p>
@@ -215,6 +215,52 @@ already been created for this VMO.</p>
             <td><code>res</code></td>
             <td>
                 <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+        </tr></table>
+
+### CreateBuffer2 {#fuchsia.hardware.goldfish/ControlDevice.CreateBuffer2}
+
+<p>Create shared data buffer. Buffer is automatically freed when
+all references to <code>vmo</code> have been closed. Fails if VMO is not
+associated with goldfish heap memory.</p>
+<p>Arguments
+Refer to <code>CreateBuffer2Params</code> for input arguments.</p>
+<p>Return value
+Error:
+- <code>ZX_ERR_ALREADY_EXISTS</code> if a buffer or color buffer has
+already been created for this VMO.
+- <code>ZX_ERR_INVALID_ARGS</code> if arguments are invalid.
+(see <code>CreateBuffer2Params</code>)</p>
+<pre><code> `hw_address_page_offset`:
+     Memory page offset of the buffer's hardware-mapped memory.
+     For buffers with HOST_VISIBLE memory property bits, this
+     value is a non-negative integer in [0, 4095]. For
+     non-HOST_VISIBLE memory, this value is negative.
+</code></pre>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>vmo</code></td>
+            <td>
+                <code>handle&lt;vmo&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>create_params</code></td>
+            <td>
+                <code><a class='link' href='#CreateBuffer2Params'>CreateBuffer2Params</a></code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#ControlDevice_CreateBuffer2_Result'>ControlDevice_CreateBuffer2_Result</a></code>
             </td>
         </tr></table>
 
@@ -598,6 +644,22 @@ particular child drivers.</p>
         </tr>
 </table>
 
+### ControlDevice_CreateBuffer2_Response {#ControlDevice_CreateBuffer2_Response}
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#157)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>hw_address_page_offset</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 
 
 ## **ENUMS**
@@ -661,6 +723,58 @@ Type: <code>uint32</code>
 
 
 ## **TABLES**
+
+### CreateBuffer2Params {#CreateBuffer2Params}
+
+
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#80)*
+
+<p>Input arguments of <code>ControlDevice.CreateBuffer2()</code> method.
+Includes necessary properties of a Vulkan-backed data buffer.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>size</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Size of the buffer (unit: byte).</p>
+<p>This argument is mandatory. <code>CreateBuffer2()</code> method returns
+<code>ZX_ERR_INVALID_ARGS</code> if <code>size</code> is missing.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>memory_property</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Memory property flags the buffer should support. Only bits
+from <code>fuchsia.hardware.goldfish.MEMORY_PROPERTY_*</code> are allowed.</p>
+<p>This argument is mandatory. <code>CreateBuffer2()</code> method returns
+<code>ZX_ERR_INVALID_ARGS</code> if <code>memory_property</code> is missing.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>physical_address</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+            <td><p>Goldfish address space device allocates a physical memory address
+for each host-visible buffer. This address is mapped to a
+corresponding hardware address when that host-visible buffer is
+created, and is unmapped when the buffer is torn down.</p>
+<p>This field stores the physical memory address allocated by address
+space device.</p>
+<p>If <code>memory_property</code> has the bit <code>MEMORY_PROPERTY_HOST_VISIBLE</code> set,
+this argument is mandatory. If <code>physical_address</code> is missing,
+<code>CreateBuffer2()</code> returns <code>ZX_ERR_INVALID_ARGS</code>.</p>
+<p>If <code>memory_property</code> doesn't have the <code>MEMORY_PROPERTY_HOST_VISIBLE</code>
+bit, this argument is ignored.</p>
+</td>
+        </tr></table>
 
 ### CreateColorBuffer2Params {#CreateColorBuffer2Params}
 
@@ -736,6 +850,27 @@ bit, this argument is ignored.</p>
         </tr></table>
 
 
+
+## **UNIONS**
+
+### ControlDevice_CreateBuffer2_Result {#ControlDevice_CreateBuffer2_Result}
+*Defined in [fuchsia.hardware.goldfish/goldfish_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.goldfish/goldfish_control.fidl#157)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#ControlDevice_CreateBuffer2_Response'>ControlDevice_CreateBuffer2_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='../zx/'>zx</a>/<a class='link' href='../zx/#status'>status</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
