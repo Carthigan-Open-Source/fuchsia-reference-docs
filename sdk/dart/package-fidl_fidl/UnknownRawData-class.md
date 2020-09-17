@@ -37,6 +37,11 @@ _read-only, inherited_
 
 ## Methods
 
+##### [closeHandles](../package-fidl_fidl/UnknownRawData/closeHandles.md)() void
+
+Attempts to close all stored handles, ignoring any errors.   
+
+
 ##### [noSuchMethod](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)([Invocation](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Invocation-class.html) invocation) dynamic
 
 Invoked when a non-existent method or property is accessed. [...](https://api.dart.dev/dev/2.10.0-79.0.dev/dart-core/Object/noSuchMethod.html)  

@@ -20,19 +20,24 @@ T decode(Decoder decoder, int offset) {
     if (!nullable) {
       throw FidlError('Zero xunion ordinal on non-nullable');
     }
-    _decodeEnvelope(
-        decoder, envelopeOffset, _envelopeMode.kMustBeAbsent, null);
+    _decodeEnvelope(decoder, envelopeOffset, null, isEmpty: true);
     return null;
   } else {
-    var fieldType = members[ordinal];
-    if (fieldType == null && !flexible)
-      throw FidlError('Bad xunion ordinal: $ordinal',
-          FidlErrorCode.fidlStrictXUnionUnknownField);
-
     final header = _decodeEnvelopeHeader(decoder, envelopeOffset);
-    fieldType ??= UnknownRawDataType(header.numBytes, header.numHandles);
-    final field = _decodeEnvelopeContent(
-        decoder, _envelopeMode.kDisallowUnknown, header, fieldType);
+    var fieldType = members[ordinal];
+    if (fieldType == null) {
+      final unknownData = _decodeEnvelopeContent(decoder, header,
+          UnknownRawDataType(header.numBytes, header.numHandles), false);
+      if (unknownData == null) throw FidlError('Bad xunion: missing content');
+
+      if (!flexible) {
+        unknownData.closeHandles();
+        throw FidlError('Bad xunion ordinal: $ordinal',
+            FidlErrorCode.fidlStrictXUnionUnknownField);
+      }
+      return ctor(ordinal, unknownData);
+    }
+    final field = _decodeEnvelopeContent(decoder, header, fieldType, false);
     if (field == null) throw FidlError('Bad xunion: missing content');
     return ctor(ordinal, field);
   }

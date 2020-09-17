@@ -938,6 +938,8 @@ toc:
     - title: UnknownRawData
       path: /reference/dart/package-fidl_fidl/UnknownRawData/UnknownRawData.md
     - heading: Methods
+    - title: closeHandles
+      path: /reference/dart/package-fidl_fidl/UnknownRawData/closeHandles.md
     - title: operator ==
       path: /reference/dart/package-fidl_fidl/UnknownRawData/operator_equals.md
     - title: toString

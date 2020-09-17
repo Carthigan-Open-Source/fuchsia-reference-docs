@@ -43,8 +43,7 @@ T decode(Decoder decoder, int offset) {
     } else {
       fieldType = null;
     }
-    final field = _decodeEnvelope(
-        decoder, envelopeOffset, _envelopeMode.kAllowUnknown, fieldType);
+    final field = _decodeEnvelope(decoder, envelopeOffset, fieldType);
     if (field != null) argv[ordinal] = field;
     envelopeOffset += _kEnvelopeSize;
   }
