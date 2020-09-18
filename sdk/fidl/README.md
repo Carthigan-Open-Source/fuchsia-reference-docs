@@ -317,6 +317,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.hardware.dsi/index">fuchsia.hardware.dsi</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.hardware.ethernet/index">fuchsia.hardware.ethernet</a></td>
     <td></td>
 </tr>
