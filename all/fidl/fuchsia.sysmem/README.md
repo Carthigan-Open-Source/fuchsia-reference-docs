@@ -98,6 +98,36 @@ with their own BufferCollection channel to the logical BufferCollection.</p>
 
 
 
+### SetDebugClientInfo {#fuchsia.sysmem/Allocator.SetDebugClientInfo}
+
+<p>Set information about the current client that can be used by sysmem to
+help debug leaking memory and hangs waiting for constraints. |name| can
+be an arbitrary string, but the current process name (see
+fsl::GetCurrentProcessName()) is a good default. |id| can be an arbitrary
+id, but the current process ID (see fsl::GetCurrentProcessKoid()) is a
+good default.
+This information is propagated to all BufferCollections created using
+BindSharedCollection() or AllocateNonSharedCollection() from this
+allocator. It does not affect BufferCollectionTokens, since they are
+often passed cross-process and should have their names managed manually.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>name</code></td>
+            <td>
+                <code>string[64]</code>
+            </td>
+        </tr><tr>
+            <td><code>id</code></td>
+            <td>
+                <code>uint64</code>
+            </td>
+        </tr></table>
+
+
+
 ### ValidateBufferCollectionToken {#fuchsia.sysmem/Allocator.ValidateBufferCollectionToken}
 
 <p>Validate that a BufferCollectionToken is known to the sysmem server.</p>
