@@ -1487,7 +1487,7 @@ If absent, shall be interpreted as DUAL_MODE</p>
 ### Peer {#Peer}
 
 
-*Defined in [fuchsia.bluetooth.sys/peer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/peer.fidl#16)*
+*Defined in [fuchsia.bluetooth.sys/peer.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/peer.fidl#20)*
 
 <p>Represents a remote BR/EDR, LE, or dual-mode BR/EDR/LE peer.</p>
 
@@ -1587,9 +1587,30 @@ appearance information was obtained over advertising and/or GATT.</p>
             <td>11</td>
             <td><code>services</code></td>
             <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;</code>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
             </td>
             <td><p>The list of service UUIDs known to be available on this peer.</p>
+<p>This is a legacy field that should not be depended on for new code.</p>
+</td>
+        </tr><tr>
+            <td>12</td>
+            <td><code>le_services</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+            </td>
+            <td><p>The list of service UUIDs known to be available on the LE transport.</p>
+<p>Never present if technology is CLASSIC.</p>
+</td>
+        </tr><tr>
+            <td>13</td>
+            <td><code>bredr_services</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Uuid'>Uuid</a>&gt;[65535]</code>
+            </td>
+            <td><p>The cached list of service UUIDs previously discovered on the BR/EDR transport.
+Services are not removed if peer is disconnected if subsequent searches don't find them.</p>
+<p>Never present if technology is LOW_ENERGY.</p>
+<p>This is a legacy field that should not be depended on for new code.</p>
 </td>
         </tr></table>
 
@@ -1811,6 +1832,22 @@ requirements of Secure Connections Only mode are disconnected.</p>
 
 
 
+
+## **CONSTANTS**
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Type</th><th>Description</th></tr><tr id="MAX_PEER_SERVICES">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.bluetooth.sys/peer.fidl#17">MAX_PEER_SERVICES</a></td>
+            <td>
+                    <code>65535</code>
+                </td>
+                <td><code>uint16</code></td>
+            <td><p>Maximum number of discovered services for each transport. Currently set to the number of valid
+16-bit handles or PSMs used to access services.</p>
+</td>
+        </tr>
+    
+</table>
 
 
 
