@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#180)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#182)*
 
 <p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of
 <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
@@ -841,7 +841,7 @@ will be closed with <code>ERR_BAD_STATE</code>.</li>
     </table>
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#219)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#221)*
 
 <p>Used by web.Context clients to delegate web.Frame hosting capabilities to selected peers.</p>
 
@@ -1110,7 +1110,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#201)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#203)*
 
 
 
@@ -1564,7 +1564,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams {#CreateContextParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#95)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#96)*
 
 
 
@@ -1661,8 +1661,9 @@ additional services in <code>service_directory</code>.</p>
             </td>
             <td><p>Enables PlayReady CDM for the Context using the specified string as a key system
 string. The string should be a reverse domain name, as required by
-<a href="https://www.w3.org/TR/encrypted-media/#key-system">EME API</a>. Requires
-<a class='link' href='#fuchsia.media.drm.PlayReady'>fuchsia.media.drm.PlayReady</a> service.</p>
+<a href="https://www.w3.org/TR/encrypted-media/#key-system">EME API</a>.
+Requires <a class='link' href='#fuchsia.media.drm.PlayReady'>fuchsia.media.drm.PlayReady</a> service.
+Requires that a <a class='link' href='../fuchsia.web.CreateContextParams/'>fuchsia.web.CreateContextParams</a>/<a class='link' href='../fuchsia.web.CreateContextParams/#cdm_data_directory'>cdm_data_directory</a> be specified.</p>
 </td>
         </tr><tr>
             <td>9</td>
@@ -1714,7 +1715,7 @@ the Context will attempt to purge some data to meet the specified quota.</p>
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#204)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#206)*
 
 
 
@@ -2134,7 +2135,7 @@ client.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#201)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#203)*
 
 
 <table>
@@ -2391,7 +2392,8 @@ Requires the <a class='link' href='#HARDWARE_VIDEO_DECODER'>HARDWARE_VIDEO_DECOD
             <td>WIDEVINE_CDM</td>
             <td>32</td>
             <td><p>Enables Widevine CDM modules for EME API. <code>VULKAN</code> feature must be enabled as well.
-Requires <a class='link' href='#fuchsia.media.drm.Widevine'>fuchsia.media.drm.Widevine</a> service.</p>
+Requires <a class='link' href='#fuchsia.media.drm.Widevine'>fuchsia.media.drm.Widevine</a> service.
+Requires that a <a class='link' href='../fuchsia.web.CreateContextParams/'>fuchsia.web.CreateContextParams</a>/<a class='link' href='../fuchsia.web.CreateContextParams/#cdm_data_directory'>cdm_data_directory</a> be specified.</p>
 </td>
         </tr><tr>
             <td>HEADLESS</td>
