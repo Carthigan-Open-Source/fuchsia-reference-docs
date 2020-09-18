@@ -1913,6 +1913,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="test.componentmanager.stresstests/index">test.componentmanager.stresstests</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="test.dart.fidl.json/index">test.dart.fidl.json</a></td>
     <td></td>
 </tr>

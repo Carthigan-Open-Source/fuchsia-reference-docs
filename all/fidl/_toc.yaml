@@ -943,6 +943,8 @@ toc:
     path: /reference/fidl/test.appmgr.integration
   - title: test.component.mockrunner
     path: /reference/fidl/test.component.mockrunner
+  - title: test.componentmanager.stresstests
+    path: /reference/fidl/test.componentmanager.stresstests
   - title: test.dart.fidl.json
     path: /reference/fidl/test.dart.fidl.json
   - title: test.fidl.connector
