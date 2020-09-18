@@ -2,7 +2,6 @@
 
 Command | Description
 ------- | -----------
-[aemu](cmd/aemu.md) | DEPRECATED! deprecated: alias for fx emu
 [cp](cmd/cp.md) | copy a file to/from a target device
 [flash](cmd/flash.md) | flash and, optionally, pave a connected device
 [reboot](cmd/reboot.md) | reboot a target fuchsia system

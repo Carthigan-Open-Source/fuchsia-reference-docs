@@ -1,6 +1,4 @@
 toc:
-- title: "DEPRECATED! aemu"
-  path: /reference/tools/fx/cmd/aemu.md
 - title: "cp"
   path: /reference/tools/fx/cmd/cp.md
 - title: "flash"

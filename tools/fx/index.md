@@ -12,12 +12,11 @@ Also see the [global options and flags](fx.md) that affect all subcommands.
 
 ## Main subcommands
 
-Subcommands that are part of the [fx workflow](/docs/development/workflows/fx.md).
+Subcommands that are part of the [fx workflow](/docs/development/build/fx.md).
 
 Command | Category | Description
 ------- | -------- | -----------
 [add-update-source](cmd/add-update-source.md) | [Software delivery](software_delivery) | register dev host as target's update source
-[aemu](cmd/aemu.md) | [Device management](device_management) | DEPRECATED! deprecated: alias for fx emu
 [args](cmd/args.md) | [Build](build) | manually edit args.gn for the current build directory
 [build](cmd/build.md) | [Build](build) | Run Ninja to build Fuchsia
 [build-push](cmd/build-push.md) | [Software delivery](software_delivery) | DEPRECATED! build Fuchsia and push to device
@@ -31,7 +30,9 @@ Command | Category | Description
 [fargo](cmd/fargo.md) | [Build](build) | Fargo is a prototype Fuchsia-specific wrapper around Cargo
 [fdt](cmd/fdt.md) | [Run, inspect and debug](run_inspect_and_debug) | run fuchsia devtools
 [flash](cmd/flash.md) | [Device management](device_management) | flash and, optionally, pave a connected device
+[flash-remote](cmd/flash-remote.md) | [Other](other) | Remotely build, fetch and flash
 [gen](cmd/gen.md) | [Build](build) | run `gn gen` against the Zircon and Fuchsia build directories.
+[get-build-artifacts](cmd/get-build-artifacts.md) | [Internal api](internal_api) | Builds and returns a list of a desired set of build artifacts
 [get-build-dir](cmd/get-build-dir.md) | [Build](build) | print the current fuchsia build directory
 [get-device](cmd/get-device.md) | [Device discovery](device_discovery) | print the current selected device name
 [get-device-addr](cmd/get-device-addr.md) | [Device discovery](device_discovery) | print the Fuchsia address of the current selected device
@@ -41,6 +42,7 @@ Command | Category | Description
 [helpdoc](cmd/helpdoc.md) | [Documentation](documentation) | create markdown docs for fx subcommands
 [is-package-server-running](cmd/is-package-server-running.md) | [Software delivery](software_delivery) | check if the package server is running
 [jiri](cmd/jiri.md) | [Source tree](source_tree) | multi-purpose tool for multi-repo development.
+[jq](cmd/jq.md) | [Other](other) | jq is a utility for manipulating JSON on the command-line.
 [klog](cmd/klog.md) | [Run, inspect and debug](run_inspect_and_debug) | listen for kernel logs
 [list-boards](cmd/list-boards.md) | [Build](build) | list boards available for building
 [list-devices](cmd/list-devices.md) | [Device discovery](device_discovery) | list all nearby devices
@@ -53,6 +55,7 @@ Command | Category | Description
 [multi](cmd/multi.md) | [Other](other) | Run an `fx` command across multiple build directories.
 [netaddr](cmd/netaddr.md) | [Device discovery](device_discovery) | get the address of a running fuchsia system
 [netboot](cmd/netboot.md) | [Software delivery](software_delivery) | run bootserver for netbooting
+[netboot-remote](cmd/netboot-remote.md) | [Other](other) | Remotely build, fetch and netboot
 [netls](cmd/netls.md) | [Device discovery](device_discovery) | list running fuchsia systems on the local network
 [ninja](cmd/ninja.md) | [Build](build) | directly run the build system. Don't use for regular workflows.
 [ninjatrace2json](cmd/ninjatrace2json.md) | [Build](build) | Collect Ninja trace information for analysis in chrome://tracing
@@ -60,6 +63,7 @@ Command | Category | Description
 [pave](cmd/pave.md) | [Software delivery](software_delivery) | run bootserver for paving
 [pave-remote](cmd/pave-remote.md) | [Other](other) | Remotely build, fetch and pave
 [pave-zedboot](cmd/pave-zedboot.md) | [Software delivery](software_delivery) | run bootserver for paving zedboot
+[pave-zedboot-remote](cmd/pave-zedboot-remote.md) | [Other](other) | Remotely build, fetch and pave zedboot
 [push-package](cmd/push-package.md) | [Software delivery](software_delivery) | DEPRECATED! push packages to a device
 [qemu](cmd/qemu.md) | [Run, inspect and debug](run_inspect_and_debug) | start fuchsia in qemu with a FVM disk
 [reboot](cmd/reboot.md) | [Device management](device_management) | reboot a target fuchsia system
@@ -105,8 +109,7 @@ Command | Category | Description
 [bindc](cmd/bindc.md) | [Run, inspect and debug](run_inspect_and_debug) | run the bind program compiler and debugger
 [binutils](cmd/binutils.md) | [Run, inspect and debug](run_inspect_and_debug) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | [Run, inspect and debug](run_inspect_and_debug) | compute some blobfs statistics from the build
-[bt-snoop-from-bugreport](cmd/bt-snoop-from-bugreport.md) | [Other](other) | extract a snoop log from a bugreport as pcap formatted data
-[bugreport](cmd/bugreport.md) | [Run, inspect and debug](run_inspect_and_debug) | Obtain and parse a bugreport from a connected target.
+[bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | [Other](other) | extract a snoop log from a snapshot as pcap formatted data
 [check-deps](cmd/check-deps.md) | [Build](build) | checks dependency graph in areas
 [check-licenses](cmd/check-licenses.md) | [Documentation](documentation) | analyze the license state of a given package or directory
 [clang-tidy](cmd/clang-tidy.md) | [Source tree](source_tree) | runs clang-tidy on specified files
@@ -115,7 +118,7 @@ Command | Category | Description
 [component-graph](cmd/component-graph.md) | [Run, inspect and debug](run_inspect_and_debug) | start component graph server to map component topology
 [component-surveyor](cmd/component-surveyor.md) | [Other](other) | produce a dump of v1 components in CSV form.
 [core-tests](cmd/core-tests.md) | [Run, inspect and debug](run_inspect_and_debug) | run zircon core-tests
-[cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of CPU stats from a bugreport
+[cpu-stats](cmd/cpu-stats.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of CPU stats from a snapshot
 [dart-remote-test](cmd/dart-remote-test.md) | [Run, inspect and debug](run_inspect_and_debug) | runs a single remote test target through //scripts/run-dart-action.py
 [dart-tunnel](cmd/dart-tunnel.md) | [Run, inspect and debug](run_inspect_and_debug) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | [Run, inspect and debug](run_inspect_and_debug) | run the debug agent on target and connect to it with zxdb
@@ -150,6 +153,7 @@ Command | Category | Description
 [run-recovery](cmd/run-recovery.md) | [Run, inspect and debug](run_inspect_and_debug) | start Fuchsia System Recovery in qemu
 [run-zbi-test](cmd/run-zbi-test.md) | [Run, inspect and debug](run_inspect_and_debug) | Run a ZBI test
 [run-zbi-test.py](cmd/run-zbi-test.py.md) | [Other](other) | 
+[run-zbi-test-remote](cmd/run-zbi-test-remote.md) | [Run, inspect and debug](run_inspect_and_debug) | Remotely build a ZBI test, fetch and run it
 [rustdoc](cmd/rustdoc.md) | [Other](other) | Runs a Rust helper script inside the fx environment
 [rustdoc](cmd/rustdoc.md) | [Documentation](documentation) | generate documentation for Rust code
 [rustfmt](cmd/rustfmt.md) | [Other](other) | Runs a Rust helper script inside the fx environment
@@ -162,12 +166,13 @@ Command | Category | Description
 [setup-usb-ethernet](cmd/setup-usb-ethernet.md) | [Other](other) | Setup udev rules for USB CDC ethernet
 [smoke-test](cmd/smoke-test.md) | [Other](other) | Runs a Python helper script inside the fx environment
 [smoke-test](cmd/smoke-test.md) | [Build](build) | Finds and runs tests affected by the current change.
+[snapshot](cmd/snapshot.md) | [Run, inspect and debug](run_inspect_and_debug) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | [Run, inspect and debug](run_inspect_and_debug) | packet capture and display tool
 [symbol-index](cmd/symbol-index.md) | [Build](build) | manipulate the symbol-index file
 [sync-from-stem](cmd/sync-from-stem.md) | [Source tree](source_tree) | sync integration and deps to a state matching fuchsia.git state
 [traceutil](cmd/traceutil.md) | [Run, inspect and debug](run_inspect_and_debug) | Fuchsia tracing utility
 [triage](cmd/triage.md) | [Run, inspect and debug](run_inspect_and_debug) | generate a report of error conditions
-[unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery) | unarchive a Fuchsia package in FAR format
+[unarchive-package](cmd/unarchive-package.md) | [Software delivery](software_delivery) | unarchive a Fuchsia package archive in FAR format
 [update-rustc-third-party](cmd/update-rustc-third-party.md) | [Source tree](source_tree) | updates rustc\_library and rustc\_binary third\_party dependencies
 [wipe-partition-tables](cmd/wipe-partition-tables.md) | [Other](other) | run bootserver for wiping partition tables
 [zedmon](cmd/zedmon.md) | [Other](other) | run zedmon client

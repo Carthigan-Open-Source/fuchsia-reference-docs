@@ -3,7 +3,8 @@
 run zircon core-tests
 
 ```none
-usage: core-tests [-...`fx run-zbi-test` switches...] [gtest-filter]
+usage: core-tests [-...`fx run-zbi-test` switches...] [--gtest-filter=<FILTER>]
+       [--gtest_repeat=<REPEAT>]
 ```
 
 [core-tests source code](https://fuchsia.googlesource.com/fuchsia/+/master/tools/devshell/contrib/core-tests)

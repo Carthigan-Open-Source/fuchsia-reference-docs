@@ -18,11 +18,10 @@ Command | Description
 [bindc](cmd/bindc.md) | run the bind program compiler and debugger
 [binutils](cmd/binutils.md) | Provides a shortcut to the prebuilt LLVM binutils tools
 [blobstats](cmd/blobstats.md) | compute some blobfs statistics from the build
-[bugreport](cmd/bugreport.md) | Obtain and parse a bugreport from a connected target.
 [codesize](cmd/codesize.md) | Code size attribution on binaries from the system image
 [component-graph](cmd/component-graph.md) | start component graph server to map component topology
 [core-tests](cmd/core-tests.md) | run zircon core-tests
-[cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a bugreport
+[cpu-stats](cmd/cpu-stats.md) | generate a report of CPU stats from a snapshot
 [dart-remote-test](cmd/dart-remote-test.md) | runs a single remote test target through //scripts/run-dart-action.py
 [dart-tunnel](cmd/dart-tunnel.md) | forward local ports to Dart VMs on the device.
 [debug](cmd/debug.md) | run the debug agent on target and connect to it with zxdb
@@ -36,6 +35,8 @@ Command | Description
 [run-in-build](cmd/run-in-build.md) | Run a command in the build directory
 [run-recovery](cmd/run-recovery.md) | start Fuchsia System Recovery in qemu
 [run-zbi-test](cmd/run-zbi-test.md) | Run a ZBI test
+[run-zbi-test-remote](cmd/run-zbi-test-remote.md) | Remotely build a ZBI test, fetch and run it
+[snapshot](cmd/snapshot.md) | Obtain and parse a snapshot from a connected target.
 [sniff](cmd/sniff.md) | packet capture and display tool
 [traceutil](cmd/traceutil.md) | Fuchsia tracing utility
 [triage](cmd/triage.md) | generate a report of error conditions

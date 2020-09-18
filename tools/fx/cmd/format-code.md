@@ -20,6 +20,7 @@ Usage: fx format-code
             commit in the upstream branch (or against HEAD if no such commit
             is found).  Files that are locally modified, staged or touched by
             any commits introduced on the local branch are formatted.
+  --verbose Print all formatting commands prior to execution.
    -- PATTERN
             For --all or --git, passes along -- PATTERN to `git ls-files`
             to filter what files are affected.

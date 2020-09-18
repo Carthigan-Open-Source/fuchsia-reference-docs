@@ -19,6 +19,10 @@ toc:
   path: /reference/tools/fx/documentation
   section:
   - include: /reference/tools/fx/documentation_toc.yaml
+- title: "Internal api commands"
+  path: /reference/tools/fx/internal_api
+  section:
+  - include: /reference/tools/fx/internal_api_toc.yaml
 - title: "Other commands"
   path: /reference/tools/fx/other
   section:

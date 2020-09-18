@@ -3,7 +3,7 @@
 
 
 ```none
-Roll a new compiler into goma or into Fuchsia
+Roll a new compiler (really, any CIPD package) into Fuchsia
 Usage: See `fx roll-compiler --help`
 ```
 

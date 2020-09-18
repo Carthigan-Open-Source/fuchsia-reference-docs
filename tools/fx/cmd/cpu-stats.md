@@ -1,6 +1,6 @@
 # fx cpu-stats
 
-generate a report of CPU stats from a bugreport
+generate a report of CPU stats from a snapshot
 
 ```none
 No help found. Try `fx cpu-stats -h`

@@ -3,17 +3,19 @@
 Remotely run emulator
 
 ```none
-usage: fx emu-remote [--no-emu] [--no-turn] [--no-open] [--display DPY]
-[--port PORT] HOST [DIR] [-- ARGS]
+usage: fx emu-remote [--no-build] [--stream [--no-emu] [--no-turn] [--no-open] [--display DPY] [--port PORT]] HOST [DIR] [-- ARGS]
 
-Connect to HOST, run a build using fx from DIR, start the emulator,
-and open WebRTC connection using local browser.
+Connect to HOST, run a build using fx from DIR, fetch the artifacts and
+start the emulator. Alternatively, start the emulator on HOST,
+and open an WebRTC connection to it using local browser.
 
- --no-emu      only tunnel, do not start emulator
- --no-turn     do not use turn configuration
- --no-open     do not open https://web-femu.appspot.com, just run emulator
- --display DPY do not start virtual display, use DPY instead
- --port PORT   port used on local machine to connect with emulator over HTTP (default: 8080).
+ --no-build    do not build, just pull artifacts already present
+ --stream      stream output from remote emulator using WebRTC instead of fetching artifacts
+ --no-emu      only tunnel, do not start remote emulator
+ --no-turn     do not use turn configuration for remote emulator
+ --no-open     do not open https://web-femu.appspot.com, just run remote emulator
+ --display DPY do not start remote virtual display, use DPY instead
+ --port PORT   port used on local machine to connect with remote emulator over HTTP (default: 8080)
 
  HOST          the hostname to connect to
  DIR           defaults to ~/fuchsia, the path to the FUCHSIA_DIR on HOST

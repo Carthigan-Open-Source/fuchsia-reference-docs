@@ -4,17 +4,21 @@ Command | Description
 ------- | -----------
 [emu-remote](cmd/emu-remote.md) | Remotely run emulator
 [exec](cmd/exec.md) | read the current build config, then exec
+[flash-remote](cmd/flash-remote.md) | Remotely build, fetch and flash
+[jq](cmd/jq.md) | jq is a utility for manipulating JSON on the command-line.
 [list-usb-disks](cmd/list-usb-disks.md) | list attached usb disks
 [metrics](cmd/metrics.md) | manage collection of metrics in fx tools
 [multi](cmd/multi.md) | Run an `fx` command across multiple build directories.
+[netboot-remote](cmd/netboot-remote.md) | Remotely build, fetch and netboot
 [pave-remote](cmd/pave-remote.md) | Remotely build, fetch and pave
+[pave-zedboot-remote](cmd/pave-zedboot-remote.md) | Remotely build, fetch and pave zedboot
 [self-test](cmd/self-test.md) | run tests of fx and subcommands
 [serve-remote](cmd/serve-remote.md) | serve from a remote workstation
 [setup-macos](cmd/setup-macos.md) | register host tools at MacOS Application Firewall
 [setup-ufw](cmd/setup-ufw.md) | setup Linux firewall rules to allow Fuchsia device and emulator traffic.
 [status](cmd/status.md) | print relevant information about the developer setup
 [vendor](cmd/vendor.md) | forward commands to vendor/\*/scripts/devshell
-[bt-snoop-from-bugreport](cmd/bt-snoop-from-bugreport.md) | extract a snoop log from a bugreport as pcap formatted data
+[bt-snoop-from-snapshot](cmd/bt-snoop-from-snapshot.md) | extract a snoop log from a snapshot as pcap formatted data
 [component-surveyor](cmd/component-surveyor.md) | produce a dump of v1 components in CSV form.
 [exec-host-tests](cmd/exec-host-tests.md) | 
 [extract-zbi](cmd/extract-zbi.md) | 
