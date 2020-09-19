@@ -203,7 +203,7 @@ channel, delete any associated data and rely on the client to re-register.</p>
 ### Action {#Action}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#10)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#13)*
 
 <p>Represents actions that can be applied to Nodes.</p>
 
@@ -256,7 +256,7 @@ want to skip 30 seconds each step change.</p>
 ### CheckedState {#CheckedState}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#83)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#108)*
 
 <p>Represents the state of a UI checkbox.</p>
 
@@ -287,7 +287,7 @@ Type: <code>uint32</code>
 ### Role {#Role}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#35)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#38)*
 
 <p>Represents a role of an element on a UI.</p>
 
@@ -323,6 +323,21 @@ Type: <code>uint32</code>
             <td><code>6</code></td>
             <td><p>A slider, e.g. a volume slider or a time slider of a video.</p>
 </td>
+        </tr><tr>
+            <td><code>LINK</code></td>
+            <td><code>7</code></td>
+            <td><p>A link, e.g. a link on a webpage.</p>
+</td>
+        </tr><tr>
+            <td><code>CHECK_BOX</code></td>
+            <td><code>8</code></td>
+            <td><p>A check box that can be toggled.</p>
+</td>
+        </tr><tr>
+            <td><code>RADIO_BUTTON</code></td>
+            <td><code>9</code></td>
+            <td><p>A radio button that selects an option among a group of options.</p>
+</td>
         </tr></table>
 
 
@@ -332,7 +347,7 @@ Type: <code>uint32</code>
 ### Attributes {#Attributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#65)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#86)*
 
 <p>An attribute is an essential property to describe an element. Unlike states, attributes do not
 change over the life of an element.
@@ -377,6 +392,15 @@ for truncating the label.</p>
             <td><p>The range attributes are filled if the element is a slider / a range
 control.</p>
 </td>
+        </tr><tr>
+            <td>5</td>
+            <td><code>set</code></td>
+            <td>
+                <code><a class='link' href='#SetAttributes'>SetAttributes</a></code>
+            </td>
+            <td><p>Set attributes are filled if the element is part of some type of set.
+For example, radio buttons that are related are part of the same set.</p>
+</td>
         </tr></table>
 
 ### Hit {#Hit}
@@ -413,7 +437,7 @@ node_id will not be filled when there is no hit.</p>
 ### Node {#Node}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#123)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#148)*
 
 <p>The Node represents a semantic element on an interface. This may
 be a button, a text field, a checkbox or any element that has a relevant
@@ -502,7 +526,7 @@ the x, y, and z components</p>
 ### RangeAttributes {#RangeAttributes}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#51)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#60)*
 
 <p>Slider / range control attributes.</p>
 
@@ -536,10 +560,48 @@ INCREMENT are invoked.</p>
 </td>
         </tr></table>
 
+### SetAttributes {#SetAttributes}
+
+
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#73)*
+
+<p>Set attributes that control how an element is connected to others in the
+same set. For example, a group of radio buttons in html containing the same
+name attribute are part of the same set.</p>
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>size</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Size of the set.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>index</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>Element index in the set, starting from one.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>set_element_ids</code></td>
+            <td>
+                <code>vector&lt;uint32&gt;[100]</code>
+            </td>
+            <td><p>Node ids of other elements in this set.</p>
+</td>
+        </tr></table>
+
 ### States {#States}
 
 
-*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#97)*
+*Defined in [fuchsia.accessibility.semantics/node.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#122)*
 
 <p>A state is a dynamic property of an element that may change in response to
 user action or automated processes. Thus, they are different from attributes
@@ -635,6 +697,15 @@ as this is generated by the client and just adjusted by the user.</p>
                 </td>
                 <td><code>uint64</code></td>
             <td><p>Maximum number of semantic nodes that may be sent in a single update.</p>
+</td>
+        </tr>
+    <tr id="MAX_SET_ELEMENTS">
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.accessibility.semantics/node.fidl#10">MAX_SET_ELEMENTS</a></td>
+            <td>
+                    <code>100</code>
+                </td>
+                <td><code>uint32</code></td>
+            <td><p>Max number of elements in a semantic set.</p>
 </td>
         </tr>
     <tr id="MAX_TREE_DEPTH">
