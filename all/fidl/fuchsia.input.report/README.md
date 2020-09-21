@@ -388,6 +388,11 @@ the host's configuration.</p>
             <td><code>6</code></td>
             <td><p>This button represents rebooting the host.</p>
 </td>
+        </tr><tr>
+            <td><code>CAMERA_DISABLE</code></td>
+            <td><code>7</code></td>
+            <td><p>This button represents disabling the camera on the host.</p>
+</td>
         </tr></table>
 
 ### LedType {#LedType}
@@ -689,7 +694,7 @@ will be greater than 0xFFFF, which is the max HID VendorId.</p>
 ### ConsumerControlDescriptor {#ConsumerControlDescriptor}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/consumer_control.fidl#43)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/consumer_control.fidl#46)*
 
 <p>A Fuchsia ConsumerControl represents a device thats purpose is to change
 values on the host. Typical controls are Volume, Power, Media Playback.
@@ -710,7 +715,7 @@ values on the host. Typical controls are Volume, Power, Media Playback.
 ### ConsumerControlInputDescriptor {#ConsumerControlInputDescriptor}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/consumer_control.fidl#35)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/consumer_control.fidl#38)*
 
 <p>Describes the format of the input report that will be sent from the
 ConsumerControl device to the host.</p>
@@ -731,7 +736,7 @@ ConsumerControl device to the host.</p>
 ### ConsumerControlInputReport {#ConsumerControlInputReport}
 
 
-*Defined in [fuchsia.input.report/consumer_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/consumer_control.fidl#48)*
+*Defined in [fuchsia.input.report/consumer_control.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.input.report/consumer_control.fidl#51)*
 
 <p>A single report created by a ConsumerControl device.</p>
 
