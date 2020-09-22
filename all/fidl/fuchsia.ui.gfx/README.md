@@ -295,11 +295,15 @@ in all directions.</p>
 </table>
 
 ### BoundingBox {#BoundingBox}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#208)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#214)*
 
-<p>Represents an axis-aligned bounding box.  If any of the dimensions has a
-negative extent (e.g. max.x &lt; min.x) then the bounding box is treated as
-empty.</p>
+<p>Represents an axis-aligned bounding box.</p>
+<p>If any of the dimensions has a negative extent (e.g. max.x &lt; min.x) then the
+bounding box is treated as empty. It is valid for a client to define an
+empty bounding box.</p>
+<p>An &quot;empty bounding box&quot; is one that does not admit a point inhabitant.
+Note that a zero-volume, zero-area bounding box (e.g., a point like
+(0,0,0)-(0,0,0), or a line like (0,0,0)-(1,0,0)) is thus not empty.</p>
 
 
 <table>
@@ -3543,7 +3547,7 @@ this event will be delivered immediately when the View attempts to connect.</p>
 </table>
 
 ### ViewProperties {#ViewProperties}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#214)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#220)*
 
 <p>Represents the properties for a View.</p>
 
@@ -3624,7 +3628,7 @@ the View's properties.</p>
 </table>
 
 ### ViewState {#ViewState}
-*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#241)*
+*Defined in [fuchsia.ui.gfx/types.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.ui.gfx/types.fidl#247)*
 
 <p>Represents the state of a View in Scenic.</p>
 
