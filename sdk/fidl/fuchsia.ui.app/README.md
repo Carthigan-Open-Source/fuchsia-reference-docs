@@ -41,7 +41,7 @@ events such as touches, key presses, and <code>fuchsia.ui.view.ViewProperty</cod
 changes using other Scenic interfaces such as <code>fuchsia.ui.Scenic</code>
 and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
-<p>TODO(SCN-1198): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
+<p>TODO(fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
 ### Attach {#fuchsia.ui.app/View.Attach}
 

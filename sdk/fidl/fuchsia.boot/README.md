@@ -283,7 +283,7 @@ Note: ZX_PROP_VMO_CONTENT_SIZE will be set to the actual file content size</p>
 *Defined in [fuchsia.boot/root-job.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.boot/root-job.fidl#13)*
 
 <p>Protocol for providing the root job.</p>
-<p>TODO(ZX-4072): Do not use this without first consulting the Zircon team.</p>
+<p>TODO(fxbug.dev/33856): Do not use this without first consulting the Zircon team.</p>
 
 ### Get {#fuchsia.boot/RootJob.Get}
 
