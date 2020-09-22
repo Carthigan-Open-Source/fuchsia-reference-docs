@@ -114,7 +114,7 @@ read.</p>
 *Defined in [fuchsia.hardware.i2c/i2c.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.hardware.i2c/i2c.fidl#25)*
 
 <p>Segment header for a serialized SubordinateTransfer.
-TODO(ZX-3029): Avoid requiring serialization and have SubordinateTransfer take an argument of
+TODO(fxbug.dev/32864): Avoid requiring serialization and have SubordinateTransfer take an argument of
 <code>vector&lt;Segment&gt;:MAX_SEGMENTS</code> instead once we have better support in the C bindings or for C++.</p>
 
 

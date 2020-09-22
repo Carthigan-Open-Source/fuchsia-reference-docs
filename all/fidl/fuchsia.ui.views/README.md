@@ -121,7 +121,7 @@ above.</li>
 as <code>fuchsia.ui.Scenic</code> and <code>fuchsia.ui.SessionListener</code>.</li>
 </ul>
 <p>See also: <code>fuchsia.intl.PropertyProvider</code>, <code>fuchsia.accessibility.PropertyProvider</code>.</p>
-<p>TODO(SCN-1198): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
+<p>TODO(fxbug.dev/24402): Migrate all implementations of <code>ViewProvider</code> to use <code>View</code>.</p>
 
 ### Present {#fuchsia.ui.views/View.Present}
 
@@ -134,7 +134,7 @@ newly-created View resource using a <code>fuchsia.ui.gfx.AddChildCmd</code>.</p>
 <p>If the implementation already owns a View resource (because <code>Present()</code>
 had already been called before), then it should terminate the connection
 with an error.</p>
-<p>TODO(SCN-1271): Allow re-parenting <code>View</code>s with a new <code>Present()</code> call.</p>
+<p>TODO(fxbug.dev/24470): Allow re-parenting <code>View</code>s with a new <code>Present()</code> call.</p>
 
 #### Request
 <table>

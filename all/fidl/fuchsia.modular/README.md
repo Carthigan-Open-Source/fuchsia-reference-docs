@@ -1492,7 +1492,7 @@ with the data for this parameter under a link called <code>name</code>.</p>
             </td>
             <td><p>The relative path from the root of the package where the Module executable
 file can be found.
-TODO(MF-94): Extract a module's URL from its cmx manifest instead of
+TODO(fxbug.dev/16039): Extract a module's URL from its cmx manifest instead of
 here.</p>
 </td>
             <td>No default</td>
