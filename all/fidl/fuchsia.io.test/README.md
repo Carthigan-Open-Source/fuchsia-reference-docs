@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## Io1Harness {#Io1Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#57)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#92)*
 
 
 ### GetConfig {#fuchsia.io.test/Io1Harness.GetConfig}
@@ -29,99 +29,20 @@
             </td>
         </tr></table>
 
-### GetDirectoryWithDirectory {#fuchsia.io.test/Io1Harness.GetDirectoryWithDirectory}
+### GetDirectory {#fuchsia.io.test/Io1Harness.GetDirectory}
 
-<p>Serves a directory with a single directory inside.</p>
-<ul>
-<li><code>name</code> the name of the child directory in the root directory.</li>
-<li><code>flags</code> the flags the served directory connection has.</li>
-<li><code>directory_request</code> the server end of the root directory connection.</li>
-</ul>
+<p>Serves a directory with the given contents.</p>
+<p><code>root</code> describes the initial layout of the filesystem that will be
+used for the test case. The root directory that is served (returned via
+<code>directory_request</code>) will have the equivalent contents.</p>
 
 #### Request
 <table>
     <tr><th>Name</th><th>Type</th></tr>
     <tr>
-            <td><code>name</code></td>
+            <td><code>root</code></td>
             <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### GetDirectoryWithEmptyFile {#fuchsia.io.test/Io1Harness.GetDirectoryWithEmptyFile}
-
-<p>Serves a directory with a single file inside.</p>
-<ul>
-<li><code>name</code> the name of the file in the root directory.</li>
-<li><code>flags</code> the flags the served directory connection has.</li>
-<li><code>directory_request</code> the server end of the root directory connection.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
-### GetDirectoryWithNestedDirectory {#fuchsia.io.test/Io1Harness.GetDirectoryWithNestedDirectory}
-
-<p>Serves a directory with the following structure:</p>
-<p>/                                           &lt;--root directory
-/<code>name</code>                                     &lt;--child directory
-/<code>name</code>/<code>nested_name</code>                       &lt;--nested child directory</p>
-<ul>
-<li><code>dirname</code> the name of the child directory in the root directory.</li>
-<li><code>nested_dirname</code> the name of the nested child directory in the child
-directory.</li>
-<li><code>flags</code> the flags the served directory connection has.</li>
-<li><code>directory_request</code> the server end of the root directory connection.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>nested_name</code></td>
-            <td>
-                <code>string</code>
-            </td>
-        </tr><tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
+                <code><a class='link' href='#Directory'>Directory</a></code>
             </td>
         </tr><tr>
             <td><code>directory_request</code></td>
@@ -146,6 +67,8 @@ request to the remote.</p>
 <li><code>flags</code> the flags the served directory connection has.</li>
 <li><code>directory_request</code> the server end of the root directory connection.</li>
 </ul>
+<p>TODO(fxbug.dev/33880): Add suppport for remote directories to
+GetDirectory and then delete this method.</p>
 
 #### Request
 <table>
@@ -182,6 +105,8 @@ request to the remote.</p>
 <li><code>flags</code> the flags the served directory connection has.</li>
 <li><code>directory_request</code> the server end of the root directory connection.</li>
 </ul>
+<p>TODO(fxbug.dev/33880): Add suppport for VMO files to GetDirectory and
+then delete this method.</p>
 
 #### Request
 <table>
@@ -210,33 +135,8 @@ request to the remote.</p>
 
 
 
-### GetEmptyDirectory {#fuchsia.io.test/Io1Harness.GetEmptyDirectory}
-
-<p>Serves an empty directory.</p>
-<ul>
-<li><code>flags</code> the flags the served directory connection has.</li>
-<li><code>directory_request</code> the server end of the root directory connection.</li>
-</ul>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>flags</code></td>
-            <td>
-                <code>uint32</code>
-            </td>
-        </tr><tr>
-            <td><code>directory_request</code></td>
-            <td>
-                <code>request&lt;<a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-
 ## Io2Harness {#Io2Harness}
-*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#134)*
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#142)*
 
 <p>Stub harness api for the io2.fidl protocol.
 TODO(fxb/46082): Add separate io2 test harness api once we come up with a
@@ -281,6 +181,74 @@ and directory entires should be read-only.</p>
 
 
 ## **TABLES**
+
+### Directory {#Directory}
+
+
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#56)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td><p>Name not required for root directory.</p>
+</td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>fuchsia.io OPEN_RIGHT_* flags for the directory.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>entries</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='#DirectoryEntry'>DirectoryEntry</a>&gt;</code>
+            </td>
+            <td><p>Nullable to sidestep recursion rules. Don't actually supply nulls.</p>
+</td>
+        </tr></table>
+
+### File {#File}
+
+
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#67)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>fuchsia.io OPEN_RIGHT_* flags for the file.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>contents</code></td>
+            <td>
+                <code>vector&lt;uint8&gt;</code>
+            </td>
+            <td></td>
+        </tr></table>
 
 ### Io1Config {#Io1Config}
 
@@ -352,7 +320,67 @@ support mutation.</p>
 </td>
         </tr></table>
 
+### VmoFile {#VmoFile}
 
+
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#76)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>name</code></td>
+            <td>
+                <code>string</code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td>2</td>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+            <td><p>fuchsia.io OPEN_RIGHT_* flags for the VMO file.</p>
+</td>
+        </tr><tr>
+            <td>3</td>
+            <td><code>buffer</code></td>
+            <td>
+                <code><a class='link' href='../fuchsia.mem/'>fuchsia.mem</a>/<a class='link' href='../fuchsia.mem/#Range'>Range</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+
+
+## **UNIONS**
+
+### DirectoryEntry {#DirectoryEntry}
+*Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#85)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>directory</code></td>
+            <td>
+                <code><a class='link' href='#Directory'>Directory</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>file</code></td>
+            <td>
+                <code><a class='link' href='#File'>File</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>vmo_file</code></td>
+            <td>
+                <code><a class='link' href='#VmoFile'>VmoFile</a></code>
+            </td>
+            <td></td>
+        </tr></table>
 
 
 
