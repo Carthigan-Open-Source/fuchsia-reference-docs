@@ -49,6 +49,38 @@
             </td>
         </tr></table>
 
+### GetFastboot {#fuchsia.developer.bridge/Daemon.GetFastboot}
+
+<p>Gets a fastboot proxy for the given target.
+The target param expects an exact match with a target's
+nodename.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>target</code></td>
+            <td>
+                <code>string[255]</code>
+            </td>
+        </tr><tr>
+            <td><code>fastboot</code></td>
+            <td>
+                <code>request&lt;<a class='link' href='#Fastboot'>Fastboot</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetFastboot_Result'>Daemon_GetFastboot_Result</a></code>
+            </td>
+        </tr></table>
+
 ### GetRemoteControl {#fuchsia.developer.bridge/Daemon.GetRemoteControl}
 
 <p>Gets a remote control proxy for the given target.
@@ -127,12 +159,63 @@ TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
             </td>
         </tr></table>
 
+## Fastboot {#Fastboot}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#12)*
+
+
+### Flash {#fuchsia.developer.bridge/Fastboot.Flash}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>partition_name</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[256]</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_Flash_Result'>Fastboot_Flash_Result</a></code>
+            </td>
+        </tr></table>
+
 
 
 ## **STRUCTS**
 
+### Daemon_GetFastboot_Response {#Daemon_GetFastboot_Response}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#42)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
 ### Daemon_GetRemoteControl_Response {#Daemon_GetRemoteControl_Response}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr>
+</table>
+
+### Fastboot_Flash_Response {#Fastboot_Flash_Response}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#13)*
 
 
 
@@ -186,6 +269,20 @@ Type: <code>uint32</code>
         </tr><tr>
             <td><code>RCS_CONNECTION_ERROR</code></td>
             <td><code>3</code></td>
+            <td></td>
+        </tr></table>
+
+### FastbootError {#FastbootError}
+Type: <code>uint32</code>
+
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#7)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td><code>GENERIC</code></td>
+            <td><code>1</code></td>
             <td></td>
         </tr></table>
 
@@ -301,6 +398,25 @@ Type: <code>uint32</code>
 
 ## **UNIONS**
 
+### Daemon_GetFastboot_Result {#Daemon_GetFastboot_Result}
+*Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#42)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Daemon_GetFastboot_Response'>Daemon_GetFastboot_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### Daemon_GetRemoteControl_Result {#Daemon_GetRemoteControl_Result}
 *Defined in [fuchsia.developer.bridge/daemon.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/daemon.fidl#35)*
 
@@ -316,6 +432,25 @@ Type: <code>uint32</code>
             <td><code>err</code></td>
             <td>
                 <code><a class='link' href='#DaemonError'>DaemonError</a></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### Fastboot_Flash_Result {#Fastboot_Flash_Result}
+*Defined in [fuchsia.developer.bridge/fastboot.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.developer.bridge/fastboot.fidl#13)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>response</code></td>
+            <td>
+                <code><a class='link' href='#Fastboot_Flash_Response'>Fastboot_Flash_Response</a></code>
+            </td>
+            <td></td>
+        </tr><tr>
+            <td><code>err</code></td>
+            <td>
+                <code><a class='link' href='#FastbootError'>FastbootError</a></code>
             </td>
             <td></td>
         </tr></table>
