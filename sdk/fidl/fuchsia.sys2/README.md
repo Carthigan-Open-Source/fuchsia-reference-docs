@@ -70,8 +70,9 @@ to some event in the requested <code>events</code>.</li>
 
 ### Open {#fuchsia.sys2/CapabilityProvider.Open}
 
-<p>Called to bind a server end of a channel to the provided framework capability.
-TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
+<p>Called to bind a server end of a channel to the provided capability.
+The flags, mode and path specified here are passed on from the fuchsia.io.Directory.Open
+FIDL call that caused this capability routing to occur.</p>
 
 #### Request
 <table>
@@ -80,6 +81,21 @@ TODO(xbhatnag): provide all arguments (flags, mode, path) to this method.</p>
             <td><code>server_end</code></td>
             <td>
                 <code>handle&lt;channel&gt;</code>
+            </td>
+        </tr><tr>
+            <td><code>flags</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>mode</code></td>
+            <td>
+                <code>uint32</code>
+            </td>
+        </tr><tr>
+            <td><code>path</code></td>
+            <td>
+                <code>string[4096]</code>
             </td>
         </tr></table>
 
