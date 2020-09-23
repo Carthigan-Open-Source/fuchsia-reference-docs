@@ -512,8 +512,8 @@ have only one parent.</p>
             <td>
                 <code><a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#mat4'>mat4</a></code>
             </td>
-            <td><p>Transform from parent coordinate space to local space. 4x4 for compatibility with scenic.
-This matrix is required to have the form</p>
+            <td><p>Transform from this node's coordinate space to its parent's space. 4x4 for compatibility
+with scenic.  This matrix is required to have the form</p>
 <p>[ Sx   0    0    Tx ]
 [ 0    Sy   0    Ty ]
 [ 0    0    Sz   Tz ]
