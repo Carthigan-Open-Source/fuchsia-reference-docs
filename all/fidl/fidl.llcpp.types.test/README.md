@@ -33,6 +33,99 @@
             </td>
         </tr></table>
 
+## MsgWrapper {#MsgWrapper}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#112)*
+
+<p>Certain traits are only implemented for top level (i.e. request/response struct)
+types, since LLCPP only calls encode/decode on those top level types.
+Types used in tests that exercise these codepaths (e.g. involving HasFlexibleEnvelope)
+should be put in a request/response struct instead of a regular struct in order
+to reflect the actual paths exercised within a protocol.</p>
+<p>For example, to test a union MyUnion, instead of:</p>
+<ul>
+<li>declaring wrapper struct <code>struct MyUnionStruct { MyUnion xu };</code></li>
+<li>writing encode/decode tests in C++ using MyUnionStruct
+do:</li>
+<li>add method <code>MyUnion() -&gt; (MyUnion result);</code></li>
+<li>write tests in C++ using MsgWrapper::MyUnionResponse</li>
+</ul>
+
+### TestNonResourceXUnion {#fidl.llcpp.types.test/MsgWrapper.TestNonResourceXUnion}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestNonResourceXUnion'>TestNonResourceXUnion</a></code>
+            </td>
+        </tr></table>
+
+### TestResourceTable {#fidl.llcpp.types.test/MsgWrapper.TestResourceTable}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestResourceTable'>TestResourceTable</a></code>
+            </td>
+        </tr></table>
+
+### TestTable {#fidl.llcpp.types.test/MsgWrapper.TestTable}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestTable'>TestTable</a></code>
+            </td>
+        </tr></table>
+
+### TestXUnion {#fidl.llcpp.types.test/MsgWrapper.TestXUnion}
+
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    </table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>result</code></td>
+            <td>
+                <code><a class='link' href='#TestXUnion'>TestXUnion</a></code>
+            </td>
+        </tr></table>
+
 ## TestInterface {#TestInterface}
 *Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#62)*
 
@@ -140,7 +233,7 @@
 </table>
 
 ### TestStrictXUnionInStruct {#TestStrictXUnionInStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#37)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#33)*
 
 
 
@@ -149,22 +242,6 @@
             <td><code>xu</code></td>
             <td>
                 <code><a class='link' href='#TestStrictXUnion'>TestStrictXUnion</a></code>
-            </td>
-            <td></td>
-            <td>No default</td>
-        </tr>
-</table>
-
-### TestXUnionInStruct {#TestXUnionInStruct}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#28)*
-
-
-
-<table>
-    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
-            <td><code>xu</code></td>
-            <td>
-                <code><a class='link' href='#TestXUnion'>TestXUnion</a></code>
             </td>
             <td></td>
             <td>No default</td>
@@ -270,12 +347,61 @@ Type: <code>uint32</code>
             <td></td>
         </tr></table>
 
+### TestResourceTable {#TestResourceTable}
+
+
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#96)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>x</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### TestTable {#TestTable}
+
+
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#92)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
+            <td><code>x</code></td>
+            <td>
+                <code>uint8</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 
 
 ## **UNIONS**
 
+### TestNonResourceXUnion {#TestNonResourceXUnion}
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#37)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>primitive</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
 ### TestStrictXUnion {#TestStrictXUnion}
-*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#32)*
+*Defined in [fidl.llcpp.types.test/types.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/lib/fidl/llcpp/tests/types.test.fidl#28)*
 
 
 <table>
