@@ -152,7 +152,7 @@ be able to access its own store.</p>
 *Defined in [fuchsia.stash/stash.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.stash/stash.fidl#116)*
 
 <p>A copy of |Store| in all but name. Behaves identically to |Store|.
-See: fxb/48802</p>
+See: fxbug.dev/48802</p>
 
 ### CreateAccessor {#fuchsia.stash/Store2.CreateAccessor}
 

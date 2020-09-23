@@ -1164,7 +1164,7 @@ required_ fields aggregate by taking the union.</p>
 <p>If set, the required_max_coded_width and required_max_coded_height will
 cause the allocated buffers to be large enough to hold an image that is
 required_max_coded_width * required_max_coded_height.</p>
-<p>TODO(fxb/34192): Make it easier to allocate buffers of minimal size
+<p>TODO(fxbug.dev/34192): Make it easier to allocate buffers of minimal size
 that can (optionally) also handle 90 degree rotated version of the max
 dimensions / alternate required bounds for another main aspect ratio.
 un-set is treated as 0xFFFFFFFF.</p>
