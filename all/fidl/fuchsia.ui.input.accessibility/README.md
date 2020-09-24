@@ -10,7 +10,7 @@
 
 <p>A PointerEventListener receives pointer events and decides to consume them
 or not.
-TODO(fxb/36429): Investigate flow control mechanisms for a11y input events.</p>
+TODO(fxbug.dev/36429): Investigate flow control mechanisms for a11y input events.</p>
 
 ### OnEvent {#fuchsia.ui.input.accessibility/PointerEventListener.OnEvent}
 

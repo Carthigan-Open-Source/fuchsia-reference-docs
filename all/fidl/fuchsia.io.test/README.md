@@ -139,7 +139,7 @@ then delete this method.</p>
 *Defined in [fuchsia.io.test/io.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io.test/io.test.fidl#142)*
 
 <p>Stub harness api for the io2.fidl protocol.
-TODO(fxb/46082): Add separate io2 test harness api once we come up with a
+TODO(fxbug.dev/46082): Add separate io2 test harness api once we come up with a
 good enough set of functions that we have enough flexibility to create
 variable directory structures to with explicit permission settings for tests.</p>
 

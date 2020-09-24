@@ -1061,7 +1061,7 @@ starts.</p>
             <td><code>6</code></td>
             <td><p>Destruction of an instance has begun. The instance may/may not be stopped by this point.
 The instance still exists in the parent's realm but will soon be removed.
-TODO(fxb/39417): Ensure the instance is stopped before this event.</p>
+TODO(fxbug.dev/39417): Ensure the instance is stopped before this event.</p>
 </td>
         </tr><tr>
             <td><code>RESOLVED</code></td>
@@ -1838,7 +1838,7 @@ This will be absent if this is an async event.</p>
                 <code>string[100]</code>
             </td>
             <td><p>A string describing the error that occurred.
-TODO(fxb/49792): We should be sending structured errors, and not simply strings.
+TODO(fxbug.dev/49792): We should be sending structured errors, and not simply strings.
 This is a placeholder pending further internal component manager refactors.</p>
 </td>
         </tr><tr>

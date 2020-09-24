@@ -1519,7 +1519,7 @@ with. If not present, defaults to PairingSecurityLevel.AUTHENTICATED.</p>
             </td>
             <td><p>If not present or false, the pairing will default to bondable mode. Otherwise, setting this
 parameter to true will initiate a non-bondable pairing.</p>
-<p>TODO(fxb/42403): Only implemented for LE transport. Support this for BR/EDR.</p>
+<p>TODO(fxbug.dev/42403): Only implemented for LE transport. Support this for BR/EDR.</p>
 </td>
         </tr><tr>
             <td>3</td>

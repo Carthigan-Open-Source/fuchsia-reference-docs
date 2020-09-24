@@ -2469,6 +2469,22 @@
         </tr>
 </table>
 
+### ReservedFieldTableStruct {#ReservedFieldTableStruct}
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#65)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>table</code></td>
+            <td>
+                <code><a class='link' href='#ReservedFieldTable'>ReservedFieldTable</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### ReverseOrdinalUnionStruct {#ReverseOrdinalUnionStruct}
 *Defined in [conformance/union.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/union.test.fidl#31)*
 
@@ -5049,6 +5065,24 @@ Type: <code>uint32</code>
             <td></td>
         </tr><tr>
             <td>7</td>
+            <td><code></code></td>
+            <td>
+                <code></code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### ReservedFieldTable {#ReservedFieldTable}
+
+
+*Defined in [conformance/handles.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/tests/fidl/conformance_suite/handles.test.fidl#61)*
+
+
+
+<table>
+    <tr><th>Ordinal</th><th>Name</th><th>Type</th><th>Description</th></tr>
+    <tr>
+            <td>1</td>
             <td><code></code></td>
             <td>
                 <code></code>

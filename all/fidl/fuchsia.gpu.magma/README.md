@@ -77,7 +77,7 @@
 
 ### Query {#fuchsia.gpu.magma/Device.Query}
 
-<p>Deprecated(fxb/54105)</p>
+<p>Deprecated(fxbug.dev/54105)</p>
 
 #### Request
 <table>

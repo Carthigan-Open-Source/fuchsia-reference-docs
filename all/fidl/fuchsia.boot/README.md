@@ -14,7 +14,7 @@
 
 <p>Get all boot arguments with keys starting with
 <code>prefix</code>. Returns a vector with strings of the form 'key=value'.
-TODO(fxb/33460) - remove Collect once boot arguments have been componentised.</p>
+TODO(fxbug.dev/33460) - remove Collect once boot arguments have been componentised.</p>
 
 #### Request
 <table>

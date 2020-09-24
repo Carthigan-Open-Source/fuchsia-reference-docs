@@ -116,7 +116,7 @@ nodename.</p>
 ### ListTargets {#fuchsia.developer.bridge/Daemon.ListTargets}
 
 <p>Lists targets by nodename.
-TODO(fxb/52798): Use an iterator instead of a limited vector.</p>
+TODO(fxbug.dev/52798): Use an iterator instead of a limited vector.</p>
 
 #### Request
 <table>
