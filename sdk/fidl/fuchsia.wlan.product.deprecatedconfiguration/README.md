@@ -10,23 +10,6 @@
 
 <p>Allows for the configuration of WLAN devices to support legacy applications.</p>
 
-### SetPreferredAccessPointMacAddress {#fuchsia.wlan.product.deprecatedconfiguration/DeprecatedConfigurator.SetPreferredAccessPointMacAddress}
-
-<p>Suggests a MAC address for <a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#AccessPointProvider'>AccessPointProvider</a> to use when creating
-new access point interfaces.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>mac</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#MacAddress'>MacAddress</a></code>
-            </td>
-        </tr></table>
-
-
-
 ### SuggestAccessPointMacAddress {#fuchsia.wlan.product.deprecatedconfiguration/DeprecatedConfigurator.SuggestAccessPointMacAddress}
 
 <p>Suggests a MAC address for <a class='link' href='../fuchsia.wlan.policy/'>fuchsia.wlan.policy</a>/<a class='link' href='../fuchsia.wlan.policy/#AccessPointProvider'>AccessPointProvider</a> to use when creating
@@ -58,7 +41,7 @@ new soft access point interfaces and notifies when the request is complete.</p>
 ## **STRUCTS**
 
 ### DeprecatedConfigurator_SuggestAccessPointMacAddress_Response {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Response}
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl#26)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl#22)*
 
 
 
@@ -97,7 +80,7 @@ Type: <code>uint32</code>
 ## **UNIONS**
 
 ### DeprecatedConfigurator_SuggestAccessPointMacAddress_Result {#DeprecatedConfigurator_SuggestAccessPointMacAddress_Result}
-*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl#26)*
+*Defined in [fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.wlan.product.deprecatedconfiguration/wlan_deprecated_configuration.fidl#22)*
 
 
 <table>
