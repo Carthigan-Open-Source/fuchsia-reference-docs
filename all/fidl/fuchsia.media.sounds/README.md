@@ -46,7 +46,7 @@ connection.</p>
 If <code>id</code> identifies an existing sound in the collection, the service will close the
 connection. Returns the duration of the sound or an error status returned from an I/O
 operation.</p>
-<p>Currently, only PCM WAV files are supported.</p>
+<p>Currently, only PCM WAV files and Ogg/Opus files are supported.</p>
 
 #### Request
 <table>

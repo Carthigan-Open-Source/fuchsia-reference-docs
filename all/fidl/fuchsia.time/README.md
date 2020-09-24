@@ -36,7 +36,7 @@ a lease in order to keep the time synchronized.</p>
 ## Utc {#Utc}
 *Defined in [fuchsia.time/utc.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.time/utc.fidl#10)*
 
-<p>Metadata about a device's approximation of UTC time, commonly referred to as &quot;system time.&quot;</p>
+<p>Metadata about a device's approximation of UTC time, commonly referred to as &quot;system time&quot;.</p>
 
 ### WatchState {#fuchsia.time/Utc.WatchState}
 
@@ -83,10 +83,17 @@ Type: <code>uint32</code>
             <td><p>The clock has been initialized to a known-prior reference time but may be highly inaccurate.</p>
 </td>
         </tr><tr>
+            <td><code>UNVERIFIED</code></td>
+            <td><code>4</code></td>
+            <td><p>The clock has been initialized from a time source that is believed to be to accurate but
+that could not be verified. An example might be a battery-backed real time clock.</p>
+</td>
+        </tr><tr>
             <td><code>EXTERNAL</code></td>
             <td><code>3</code></td>
-            <td><p>The clock has been initialized from a suitably accurate external time source. For many
-devices the most common external time source is a network time server.</p>
+            <td><p>The clock has been initialized from a suitably accurate and verified external time source.
+For many devices the most common external time source is a network time server using some
+protocol with cryptographic authentication such as Roughtime or HTTPSdate.</p>
 </td>
         </tr></table>
 

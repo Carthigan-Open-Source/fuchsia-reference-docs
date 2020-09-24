@@ -7,8 +7,24 @@
 
 ## **STRUCTS**
 
+### BasicResourceXUnionStruct {#BasicResourceXUnionStruct}
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#26)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th><th>Default</th></tr><tr>
+            <td><code>val</code></td>
+            <td>
+                <code><a class='link' href='#BasicResourceXUnion'>BasicResourceXUnion</a></code>
+            </td>
+            <td></td>
+            <td>No default</td>
+        </tr>
+</table>
+
 ### BasicUnionStruct {#BasicUnionStruct}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#22)*
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#30)*
 
 
 
@@ -24,7 +40,7 @@
 </table>
 
 ### BasicXUnionStruct {#BasicXUnionStruct}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#18)*
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#22)*
 
 
 
@@ -40,7 +56,7 @@
 </table>
 
 ### SingleVariantUnionStruct {#SingleVariantUnionStruct}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#30)*
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#38)*
 
 
 
@@ -56,7 +72,7 @@
 </table>
 
 ### SingleVariantUnionStructWithHeader {#SingleVariantUnionStructWithHeader}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#34)*
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#42)*
 
 
 
@@ -86,8 +102,21 @@
 
 ## **UNIONS**
 
-### BasicUnion {#BasicUnion}
+### BasicResourceXUnion {#BasicResourceXUnion}
 *Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#14)*
+
+
+<table>
+    <tr><th>Name</th><th>Type</th><th>Description</th></tr><tr>
+            <td><code>i32</code></td>
+            <td>
+                <code>int32</code>
+            </td>
+            <td></td>
+        </tr></table>
+
+### BasicUnion {#BasicUnion}
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#18)*
 
 
 <table>
@@ -113,7 +142,7 @@
         </tr></table>
 
 ### SingleVariantUnion {#SingleVariantUnion}
-*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#26)*
+*Defined in [fidl.test.unionmigration/union_migration.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/lib/fidl/cpp/union_migration.test.fidl#34)*
 
 
 <table>
