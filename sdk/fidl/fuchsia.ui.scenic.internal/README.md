@@ -824,9 +824,9 @@ Type: <code>uint32</code>
     <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
             <td><code>CONTENT_HAS_PRESENTED</code></td>
             <td><code>0</code></td>
-            <td><p>The underlying Graph has connected its Link, called Present(), the acquisition fences of
-the Present() call have all be reached, and the Graph's content has been rendered to an
-output device.</p>
+            <td><p>The underlying Graph has connected its Link, called Present(), and the acquisition fences
+of the Present() call have all be reached, indicating that it has some content ready to be
+displayed.</p>
 </td>
         </tr></table>
 
