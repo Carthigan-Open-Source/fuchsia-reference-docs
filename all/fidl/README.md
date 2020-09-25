@@ -740,6 +740,11 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.examples.docs/index">fuchsia.examples.docs</a></td>
+    <td> Library containing example FIDL used throughout the Fuchsia documentation.
+</td>
+</tr>
+<tr>
     <td><a href="fuchsia.examples.hello/index">fuchsia.examples.hello</a></td>
     <td></td>
 </tr>
@@ -1553,10 +1558,6 @@
 </tr>
 <tr>
     <td><a href="fuchsia.telephony.snoop/index">fuchsia.telephony.snoop</a></td>
-    <td></td>
-</tr>
-<tr>
-    <td><a href="fuchsia.terminal/index">fuchsia.terminal</a></td>
     <td></td>
 </tr>
 <tr>

@@ -365,6 +365,8 @@ toc:
     path: /reference/fidl/fuchsia.example.fostr
   - title: fuchsia.examples
     path: /reference/fidl/fuchsia.examples
+  - title: fuchsia.examples.docs
+    path: /reference/fidl/fuchsia.examples.docs
   - title: fuchsia.examples.hello
     path: /reference/fidl/fuchsia.examples.hello
   - title: fuchsia.examples.inspect
@@ -765,8 +767,6 @@ toc:
     path: /reference/fidl/fuchsia.telephony.ril
   - title: fuchsia.telephony.snoop
     path: /reference/fidl/fuchsia.telephony.snoop
-  - title: fuchsia.terminal
-    path: /reference/fidl/fuchsia.terminal
   - title: fuchsia.test
     path: /reference/fidl/fuchsia.test
   - title: fuchsia.test.echofactory

@@ -6,7 +6,7 @@
 ## **PROTOCOLS**
 
 ## SimpleServer {#SimpleServer}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#146)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#151)*
 
 
 ### Ping {#fidl.examples.bindingstest/SimpleServer.Ping}
@@ -24,7 +24,7 @@
     </table>
 
 ## TestServer {#TestServer}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#52)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#57)*
 
 
 ### CloseConnection {#fidl.examples.bindingstest/TestServer.CloseConnection}
@@ -755,7 +755,7 @@
 </table>
 
 ### HandleStruct {#HandleStruct}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#128)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#133)*
 
 
 
@@ -951,7 +951,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorEnumMore_Response {#TestServer_ReplyWithErrorEnumMore_Response}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#95)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#100)*
 
 
 
@@ -974,7 +974,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorEnumOne_Response {#TestServer_ReplyWithErrorEnumOne_Response}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#94)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#99)*
 
 
 
@@ -990,7 +990,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorEnumZero_Response {#TestServer_ReplyWithErrorEnumZero_Response}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#93)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#98)*
 
 
 
@@ -999,7 +999,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorMore_Response {#TestServer_ReplyWithErrorMore_Response}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#91)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#96)*
 
 
 
@@ -1022,7 +1022,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorOne_Response {#TestServer_ReplyWithErrorOne_Response}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#90)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#95)*
 
 
 
@@ -1038,7 +1038,7 @@
 </table>
 
 ### TestServer_ReplyWithErrorZero_Response {#TestServer_ReplyWithErrorZero_Response}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#89)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#94)*
 
 
 
@@ -1140,7 +1140,7 @@
 ### EnumOne {#EnumOne}
 Type: <code>uint32</code>
 
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#103)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#108)*
 
 
 
@@ -1162,7 +1162,7 @@ Type: <code>uint32</code>
 ### EnumTwo {#EnumTwo}
 Type: <code>uint32</code>
 
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#109)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#114)*
 
 
 
@@ -1184,7 +1184,7 @@ Type: <code>uint32</code>
 ### FlexibleEnumFour {#FlexibleEnumFour}
 Type: <code>int32</code>
 
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#121)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#126)*
 
 
 
@@ -1210,7 +1210,7 @@ Type: <code>int32</code>
 ### FlexibleEnumThree {#FlexibleEnumThree}
 Type: <code>uint64</code>
 
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#115)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#120)*
 
 
 
@@ -1498,7 +1498,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumMore_Result {#TestServer_ReplyWithErrorEnumMore_Result}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#95)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#100)*
 
 
 <table>
@@ -1517,7 +1517,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumOne_Result {#TestServer_ReplyWithErrorEnumOne_Result}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#94)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#99)*
 
 
 <table>
@@ -1536,7 +1536,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorEnumZero_Result {#TestServer_ReplyWithErrorEnumZero_Result}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#93)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#98)*
 
 
 <table>
@@ -1555,7 +1555,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorMore_Result {#TestServer_ReplyWithErrorMore_Result}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#91)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#96)*
 
 
 <table>
@@ -1574,7 +1574,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorOne_Result {#TestServer_ReplyWithErrorOne_Result}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#90)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#95)*
 
 
 <table>
@@ -1593,7 +1593,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### TestServer_ReplyWithErrorZero_Result {#TestServer_ReplyWithErrorZero_Result}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#89)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#94)*
 
 
 <table>
@@ -1612,7 +1612,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### UnionOne {#UnionOne}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#134)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#139)*
 
 
 <table>
@@ -1637,7 +1637,7 @@ Type: <code>uint64</code>
         </tr></table>
 
 ### UnionTwo {#UnionTwo}
-*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#140)*
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#145)*
 
 
 <table>
@@ -1684,6 +1684,24 @@ Type: <code>uint32</code>
         </tr><tr>
             <td>MEMBER_C</td>
             <td>8</td>
+            <td></td>
+        </tr></table>
+
+### FlexibleBits {#FlexibleBits}
+Type: <code>uint32</code>
+
+*Defined in [fidl.examples.bindingstest/bindings_test.test.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/topaz/bin/fidl_bindings_test/fidl/bindings_test.test.fidl#51)*
+
+
+
+<table>
+    <tr><th>Name</th><th>Value</th><th>Description</th></tr><tr>
+            <td>ONE</td>
+            <td>1</td>
+            <td></td>
+        </tr><tr>
+            <td>TWO</td>
+            <td>2</td>
             <td></td>
         </tr></table>
 
