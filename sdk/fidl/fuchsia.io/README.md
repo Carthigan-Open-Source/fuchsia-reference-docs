@@ -271,7 +271,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path.</p>
+and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
+a leading &quot;/&quot;.</p>
 <p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
 The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
 on the <code>object</code> handle, indicating the type of object opened.</p>
@@ -569,7 +570,7 @@ Options must be zero; it is reserved.</p>
         </tr></table>
 
 ## DirectoryAdmin {#DirectoryAdmin}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#644)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#645)*
 
 <p>DirectoryAdmin defines a directory which is capable of handling
 administrator tasks within the filesystem.</p>
@@ -924,7 +925,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path.</p>
+and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
+a leading &quot;/&quot;.</p>
 <p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
 The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
 on the <code>object</code> handle, indicating the type of object opened.</p>
@@ -2187,7 +2189,7 @@ connection that does not have the capability to read.</p>
 </table>
 
 ### FilesystemInfo {#FilesystemInfo}
-*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#613)*
+*Defined in [fuchsia.io/io.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#614)*
 
 
 
@@ -2750,7 +2752,7 @@ This capacity is currently set somewhat arbitrarily.</p>
 </td>
         </tr>
     <tr id="MAX_FS_NAME_BUFFER">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#610">MAX_FS_NAME_BUFFER</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#611">MAX_FS_NAME_BUFFER</a></td>
             <td>
                     <code>32</code>
                 </td>
@@ -2830,7 +2832,7 @@ for a node type is to take 'mode', bitwise AND it with the
             <td></td>
         </tr>
     <tr id="MOUNT_CREATE_FLAG_REPLACE">
-            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#608">MOUNT_CREATE_FLAG_REPLACE</a></td>
+            <td><a href="https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.io/io.fidl#609">MOUNT_CREATE_FLAG_REPLACE</a></td>
             <td>
                     <code>1</code>
                 </td>
