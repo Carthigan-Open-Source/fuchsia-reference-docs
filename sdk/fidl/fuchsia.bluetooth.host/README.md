@@ -10,33 +10,6 @@
 
 <p>Interface for interacting with a Bluetooth host device (bt-host)</p>
 
-### AddBondedDevices {#fuchsia.bluetooth.host/Host.AddBondedDevices}
-
-<p>Adds existing bonded devices to the host. The host will be configured to automatically connect
-to these devices when they are in range and connectable. Future connections will be encrypted
-using the provided bonding data.</p>
-
-#### Request
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>bonds</code></td>
-            <td>
-                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#BondingData'>BondingData</a>&gt;</code>
-            </td>
-        </tr></table>
-
-
-#### Response
-<table>
-    <tr><th>Name</th><th>Type</th></tr>
-    <tr>
-            <td><code>status</code></td>
-            <td>
-                <code><a class='link' href='../fuchsia.bluetooth/'>fuchsia.bluetooth</a>/<a class='link' href='../fuchsia.bluetooth/#Status'>Status</a></code>
-            </td>
-        </tr></table>
-
 ### Close {#fuchsia.bluetooth.host/Host.Close}
 
 <p>Shuts down the host, ending all active Bluetooth procedures:</p>
@@ -222,10 +195,11 @@ disconnected or deleted and still exists.</p>
 
 ### Pair {#fuchsia.bluetooth.host/Host.Pair}
 
-<p>Initiates pairing to the peer with the supplied <code>id</code> and <code>options</code>. Returns an error
-variant of fuchsia.bluetooth.Status if no connected peer with <code>id</code> is found or the pairing
-procedure fails. If already paired, this will do nothing unless the pairing is over LE and
-the PairingOptions.le_security_level is more secure than the current security level.</p>
+<p>Initiates pairing to the peer with the supplied <code>id</code> and <code>options</code>. Returns an error if no
+connected peer with <code>id</code> is found or the pairing procedure fails.</p>
+<p>If <code>options</code> specifies a higher security level than the current pairing, this method
+attempts to raise the security level. Otherwise this method has no effect and returns
+success.</p>
 <p>NOTE: This is intended to satisfy test scenarios that require pairing procedures to be
 initiated without relying on service access. In normal operation, Bluetooth security is
 enforced during service access.</p>
@@ -318,6 +292,38 @@ the bt-host device will close its end of the given channel.</p>
         </tr></table>
 
 
+
+### RestoreBonds {#fuchsia.bluetooth.host/Host.RestoreBonds}
+
+<p>Restores existing bonded devices to the host. An authenticated session will be established
+for future connections using the provided bonding data.</p>
+<p>If bonding data for the LE transport is available, then the host will automatically
+establish a connection when the peer is in range and connectable.</p>
+<p>If any of the entries in <code>bonds</code> could not be restored, then they will be returned in
+<code>errors</code>. This can happen for entries that are malformed and for peers that are already
+known to the bt-host. An empty <code>errors</code> list indicates that all bonds were successfully
+restored.</p>
+
+#### Request
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>bonds</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#BondingData'>BondingData</a>&gt;</code>
+            </td>
+        </tr></table>
+
+
+#### Response
+<table>
+    <tr><th>Name</th><th>Type</th></tr>
+    <tr>
+            <td><code>errors</code></td>
+            <td>
+                <code>vector&lt;<a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#BondingData'>BondingData</a>&gt;</code>
+            </td>
+        </tr></table>
 
 ### SetConnectable {#fuchsia.bluetooth.host/Host.SetConnectable}
 
@@ -423,7 +429,7 @@ security requirements of Secure Connections Only mode will be disconnected.</p>
     <tr>
             <td><code>host_data</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#HostData'>HostData</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#HostData'>HostData</a></code>
             </td>
         </tr></table>
 
@@ -606,7 +612,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_Forget_Response {#Host_Forget_Response}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#141)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#143)*
 
 
 
@@ -615,7 +621,7 @@ by a higher layer.</p>
 </table>
 
 ### Host_Pair_Response {#Host_Pair_Response}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#132)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#134)*
 
 
 
@@ -715,7 +721,7 @@ by a higher layer.</p>
         </tr></table>
 
 ### Host_Forget_Result {#Host_Forget_Result}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#141)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#143)*
 
 
 <table>
@@ -734,7 +740,7 @@ by a higher layer.</p>
         </tr></table>
 
 ### Host_Pair_Result {#Host_Pair_Result}
-*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#132)*
+*Defined in [fuchsia.bluetooth.host/host.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/src/connectivity/bluetooth/fidl/host.fidl#134)*
 
 
 <table>
