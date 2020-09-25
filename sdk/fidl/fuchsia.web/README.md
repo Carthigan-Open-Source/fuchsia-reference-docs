@@ -6,19 +6,17 @@
 ## **PROTOCOLS**
 
 ## Context {#Context}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#182)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#186)*
 
-<p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of
-<a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
+<p>Manages browsing state (e.g. LocalStorage, cookies, etc) associated with a set of <a class='link' href='#Frame'>Frame</a>.</p>
 
 ### CreateFrame {#fuchsia.web/Context.CreateFrame}
 
-<p>Creates a new <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> under this <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a>. Destruction of a
-<a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a> triggers the destruction of all of its associated
-<a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>. <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> can be transferred to another component but
-cannot be shared across multiple components.</p>
+<p>Creates a new <a class='link' href='#Frame'>Frame</a> under this <a class='link' href='#Context'>Context</a>. Destruction of a <a class='link' href='#Context'>Context</a> triggers the
+destruction of all of its associated <a class='link' href='#Frame'>Frame</a>. <a class='link' href='#Frame'>Frame</a> can be transferred to another
+component but cannot be shared across multiple components.</p>
 <ul>
-<li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</li>
+<li><code>frame</code>: An interface request that will be bound to the created <a class='link' href='#Frame'>Frame</a>.</li>
 </ul>
 
 #### Request
@@ -35,7 +33,7 @@ cannot be shared across multiple components.</p>
 
 ### CreateFrameWithParams {#fuchsia.web/Context.CreateFrameWithParams}
 
-<p>Similar to <a class='link' href='../fuchsia.web.Context/'>fuchsia.web.Context</a>/<a class='link' href='../fuchsia.web.Context/#CreateFrame'>CreateFrame</a>, with extra parameters.</p>
+<p>Similar to <a class='link' href='#Context.CreateFrame'>Context.CreateFrame</a>, with extra parameters.</p>
 
 #### Request
 <table>
@@ -74,10 +72,10 @@ cannot be shared across multiple components.</p>
 
 <p>Waits until debugging is available on one or more Frames, and returns the DevTools port
 number. Multiple calls may be queued to received the port number.</p>
-<p>If an error occured, the <a class='link' href='#fuchsia.web.ContextError'>fuchsia.web.ContextError</a> will be set to this value:</p>
+<p>If an error occured, the <a class='link' href='#ContextError'>ContextError</a> will be set to this value:</p>
 <ul>
 <li><code>REMOTE_DEBUGGING_PORT_NOT_OPENED</code>: <code>remote_debugging_port</code> was not set in
-<a class='link' href='#fuchsia.web.CreateContextParams'>fuchsia.web.CreateContextParams</a> or the remote debugging service failed to start.</li>
+<a class='link' href='#CreateContextParams'>CreateContextParams</a> or the remote debugging service failed to start.</li>
 </ul>
 
 #### Request
@@ -103,10 +101,10 @@ number. Multiple calls may be queued to received the port number.</p>
 
 ### Create {#fuchsia.web/ContextProvider.Create}
 
-<p>Creates a new browser <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a> whose state is wholly independent and
-isolated from other Contexts.</p>
+<p>Creates a new browser <a class='link' href='#Context'>Context</a> whose state is wholly independent and isolated from other
+<a class='link' href='#Context'>Context</a>(<code>Contexts</code>).</p>
 <ul>
-<li><code>context</code>: An interface request which will receive a bound <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a>
+<li><code>context</code>: An interface request which will receive a bound <a class='link' href='#Context'>Context</a>
 service.</li>
 </ul>
 
@@ -224,10 +222,10 @@ may be stored.</p>
 
 ### EnableDevTools {#fuchsia.web/Debug.EnableDevTools}
 
-<p>Enables the DevTools service on every subsequent Context creation and
-and delivers subsequent DevTools events to the supplied <code>listener</code>.
-The callback indicates when the WebEngine is in a debuggable state.
-Events will be sent to every <code>listener</code> registered with this method.</p>
+<p>Enables the DevTools service on every subsequent <a class='link' href='#Context'>Context</a> creation and delivers
+subsequent DevTools events to the supplied <code>listener</code>. The callback indicates when the
+WebEngine is in a debuggable state. Events will be sent to every <code>listener</code> registered with
+this method.</p>
 
 #### Request
 <table>
@@ -252,10 +250,11 @@ Events will be sent to every <code>listener</code> registered with this method.<
 
 ### OnContextDevToolsAvailable {#fuchsia.web/DevToolsListener.OnContextDevToolsAvailable}
 
-<p>Called when the DevTools service is available on a new Context.</p>
-<p><code>listener</code>: Channel over which DevTools events for the new Context will
-be delivered. This channel will disconnect when the Context
-is detroyed.</p>
+<p>Called when the DevTools service is available on a new <a class='link' href='#Context'>Context</a>.</p>
+<ul>
+<li><code>listener</code>: Channel over which DevTools events for the new <a class='link' href='#Context'>Context</a> will
+be delivered. This channel will disconnect when the <a class='link' href='#Context'>Context</a> is destroyed.</li>
+</ul>
 
 #### Request
 <table>
@@ -270,16 +269,17 @@ is detroyed.</p>
 
 
 ## DevToolsPerContextListener {#DevToolsPerContextListener}
-*Defined in [fuchsia.web/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/debug.fidl#29)*
+*Defined in [fuchsia.web/debug.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/debug.fidl#27)*
 
-<p>Interface supplied by the debugging component to observe the DevTools
-service opening event.</p>
+<p>Interface supplied by the debugging component to observe the DevTools service opening event.</p>
 
 ### OnHttpPortOpen {#fuchsia.web/DevToolsPerContextListener.OnHttpPortOpen}
 
-<p>Called when the DevTools service starts accepting TCP connections on
-<code>port</code>. <code>port</code> will remain open until the Context is destroyed.</p>
-<p><code>port</code>: The port used by the service.</p>
+<p>Called when the DevTools service starts accepting TCP connections on <code>port</code>. <code>port</code> will
+remain open until the <a class='link' href='#Context'>Context</a> is destroyed.</p>
+<ul>
+<li><code>port</code>: The port used by the service.</li>
+</ul>
 
 #### Request
 <table>
@@ -294,14 +294,14 @@ service opening event.</p>
 
 
 ## Frame {#Frame}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#109)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#108)*
 
 
 ### AddBeforeLoadJavaScript {#fuchsia.web/Frame.AddBeforeLoadJavaScript}
 
-<p>Executes a UTF-8 encoded <code>script</code> for every subsequent page load where the
-<a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>'s URL has an origin reflected in <code>origins</code>. The script is executed
-early, prior to the execution of the document's scripts.</p>
+<p>Executes a UTF-8 encoded <code>script</code> for every subsequent page load where the <a class='link' href='#Frame'>Frame</a>'s URL
+has an origin reflected in <code>origins</code>. The script is executed early, prior to the execution
+of the document's scripts.</p>
 <p>Scripts are identified by a client-managed identifier <code>id</code>. Any script previously injected
 using the same <code>id</code> will be replaced.</p>
 <p>The order in which multiple bindings are executed is the same as the order in which the
@@ -309,7 +309,7 @@ bindings were added. If a script is added which clobbers an existing script of t
 <code>id</code>, the previous script's precedence in the injection order will be preserved.</p>
 <p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;*&quot;</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
-<p>If an error occured, the <a class='link' href='#fuchsia.web.FrameError'>fuchsia.web.FrameError</a> will be set to one of these values:</p>
+<p>If an error occured, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
 <ul>
 <li><code>BUFFER_NOT_UTF8</code>: <code>script</code> is not UTF-8 encoded.</li>
 <li><code>INVALID_ORIGIN</code>: <code>origins</code> is an empty vector.</li>
@@ -349,7 +349,7 @@ bindings were added. If a script is added which clobbers an existing script of t
 ### ConfigureInputTypes {#fuchsia.web/Frame.ConfigureInputTypes}
 
 <p>Enables or disables the processing of the specified <code>types</code> of user inputs.
-<code>enable</code> specifies whether to enable or disable the specified <code>types</code>.
+<code>allow</code> specifies whether to enable or disable the specified <code>types</code>.
 All input types are enabled by default.</p>
 
 #### Request
@@ -372,7 +372,7 @@ All input types are enabled by default.</p>
 ### CreateView {#fuchsia.web/Frame.CreateView}
 
 <p>Creates a new view using the specified <code>view_token</code>. Caller should pass the other end of
-the token to <a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/'>fuchsia.ui.gfx.ViewHolderArgs</a>/<a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/#token'>token</a> to attach the new view to a view tree.</p>
+the token to <a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#ViewHolderArgs'>ViewHolderArgs</a> to attach the new view to a view tree.</p>
 <ul>
 <li><code>view_token</code>: Token for the new view.</li>
 </ul>
@@ -392,10 +392,10 @@ the token to <a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/'>fuchsia.ui
 ### CreateViewWithViewRef {#fuchsia.web/Frame.CreateViewWithViewRef}
 
 <p>Creates a new view using the specified <code>view_token</code>. Caller should pass the other end of
-the token to <a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/'>fuchsia.ui.gfx.ViewHolderArgs</a>/<a class='link' href='../fuchsia.ui.gfx.ViewHolderArgs/#token'>token</a> to attach the new view to a view tree.
+the token to <a class='link' href='../fuchsia.ui.gfx/'>fuchsia.ui.gfx</a>/<a class='link' href='../fuchsia.ui.gfx/#ViewHolderArgs'>ViewHolderArgs</a> to attach the new view to a view tree.
 <code>view_ref</code> can be cloned before passing it to this method, which will allow clients to
-track the view.
-<code>view_ref_control</code> must not have the ZX_RIGHT_DUPLICATE set, or view creation will fail
+track the view.</p>
+<p><code>view_ref_control</code> must not have the <code>ZX_RIGHT_DUPLICATE</code> set, or view creation will fail
 and <code>view_token</code> will be closed.</p>
 
 #### Request
@@ -422,8 +422,8 @@ and <code>view_token</code> will be closed.</p>
 
 ### DisableHeadlessRendering {#fuchsia.web/Frame.DisableHeadlessRendering}
 
-<p>Stops headless rendering of the Frame.
-May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
+<p>Stops headless rendering of the Frame.</p>
+<p>May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
 
 #### Request
 <table>
@@ -434,8 +434,8 @@ May only be used on a Context created with the <code>HEADLESS</code> feature fla
 
 ### EnableHeadlessRendering {#fuchsia.web/Frame.EnableHeadlessRendering}
 
-<p>Enables headless rendering of the Frame.
-This is used when content depends on layout and/or animation events firing normally.
+<p>Enables headless rendering of the Frame.</p>
+<p>This is used when content depends on layout and/or animation events firing normally.
 May only be used on a Context created with the <code>HEADLESS</code> feature flag.</p>
 
 #### Request
@@ -447,8 +447,8 @@ May only be used on a Context created with the <code>HEADLESS</code> feature fla
 
 ### ExecuteJavaScript {#fuchsia.web/Frame.ExecuteJavaScript}
 
-<p>Executes a UTF-8 encoded <code>script</code> in the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> if the
-<a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>'s URL has an origin which matches entries in <code>origins</code>.</p>
+<p>Executes a UTF-8 encoded <code>script</code> in the <a class='link' href='#Frame'>Frame</a> if the <a class='link' href='#Frame'>Frame</a>'s URL has an origin
+which matches entries in <code>origins</code>.</p>
 <p>At least one <code>origins</code> entry must be specified. If a wildcard <code>&quot;*&quot;</code> is specified in
 <code>origins</code>, then the script will be evaluated unconditionally.</p>
 <p>Returns the result of executing <code>script</code>, as a JSON-encoded string.</p>
@@ -458,8 +458,8 @@ the script in arbitrary or unpredictable ways.</p>
 <p>If an error occured, the FrameError will be set to one of these values:</p>
 <ul>
 <li><code>BUFFER_NOT_UTF8</code>: <code>script</code> is not UTF-8 encoded.</li>
-<li><code>INVALID_ORIGIN</code>: The <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>'s current URL does not match any of the
-values in <code>origins</code> or <code>origins</code> is an empty vector.</li>
+<li><code>INVALID_ORIGIN</code>: The <a class='link' href='#Frame'>Frame</a>'s current URL does not match any of the values in
+<code>origins</code> or <code>origins</code> is an empty vector.</li>
 </ul>
 
 #### Request
@@ -490,8 +490,8 @@ values in <code>origins</code> or <code>origins</code> is an empty vector.</li>
 
 ### ExecuteJavaScriptNoResult {#fuchsia.web/Frame.ExecuteJavaScriptNoResult}
 
-<p>Variant of <a class='link' href='../fuchsia.web.Frame/'>fuchsia.web.Frame</a>/<a class='link' href='../fuchsia.web.Frame/#ExecuteJavaScript'>ExecuteJavaScript</a> which executes the supplied script
-without returning a result.</p>
+<p>Variant of <a class='link' href='#Frame.ExecuteJavaScript'>Frame.ExecuteJavaScript</a> which executes the supplied script without returning
+a result.</p>
 
 #### Request
 <table>
@@ -540,9 +540,9 @@ remove any prior forced content dimensions.</p>
 
 ### GetMediaPlayer {#fuchsia.web/Frame.GetMediaPlayer}
 
-<p>Returns a <a class='link' href='#fuchsia.media.sessions2.Player'>fuchsia.media.sessions2.Player</a> interface through which media (i.e.
+<p>Returns a <a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a> interface through which media (i.e.
 video/audio) playback in the frame may be observed, and/or controlled. Only one
-<a class='link' href='#fuchsia.media.sessions2.Player'>fuchsia.media.sessions2.Player</a> may be active at a time, for each <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
+<a class='link' href='../fuchsia.media.sessions2/'>fuchsia.media.sessions2</a>/<a class='link' href='../fuchsia.media.sessions2/#Player'>Player</a> may be active at a time, for each <a class='link' href='#Frame'>Frame</a>.</p>
 
 #### Request
 <table>
@@ -558,11 +558,11 @@ video/audio) playback in the frame may be observed, and/or controlled. Only one
 
 ### GetNavigationController {#fuchsia.web/Frame.GetNavigationController}
 
-<p>Returns an interface through which the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> may be navigated to a desired
-URL, reloaded, etc.</p>
+<p>Returns an interface through which the <a class='link' href='#Frame'>Frame</a> may be navigated to a desired URL,
+reloaded, etc.</p>
 <ul>
-<li><code>controller</code>: An asynchronous interface request for the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>'s
-<a class='link' href='#fuchsia.web.NavigationController'>fuchsia.web.NavigationController</a>.</li>
+<li><code>controller</code>: An asynchronous interface request for the <a class='link' href='#Frame'>Frame</a>'s
+<a class='link' href='#NavigationController'>NavigationController</a>.</li>
 </ul>
 
 #### Request
@@ -604,9 +604,9 @@ document. The returned size might not reflect the memory usage of embedded ifram
 <p><code>target_origin</code> restricts message delivery to the specified origin. If <code>target_origin</code> is
 <code>&quot;*&quot;</code>, then the message will be sent to the document regardless of its origin.
 See the
-[https://html.spec.whatwg.org/multipage/web-messaging.html#posting-messages](HTML spec)
+<a href="https://html.spec.whatwg.org/multipage/web-messaging.html#posting-messages">HTML spec</a>
 section 9.4.3 for more details on how the target origin policy is applied.</p>
-<p>If an error occured, the <a class='link' href='#fuchsia.web.FrameError'>fuchsia.web.FrameError</a> will be set to one of these values:</p>
+<p>If an error occured, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these values:</p>
 <ul>
 <li><code>INTERNAL_ERROR</code>: The WebEngine failed to create a message pipe.</li>
 <li><code>BUFFER_NOT_UTF8</code>: The script in <code>message</code>'s <code>data</code> property is not UTF-8 encoded.</li>
@@ -660,12 +660,12 @@ is no JavaScript snippet identified by <code>id</code>.</p>
 ### SetBlockMediaLoading {#fuchsia.web/Frame.SetBlockMediaLoading}
 
 <p>Sets whether to block all HTMLMediaElements in the frame from fetching and loading media
-resources.
-May be used, for example, to prevent loading media in frames that are not visible.</p>
+resources.</p>
+<p>May be used, for example, to prevent loading media in frames that are not visible.</p>
 <p>While media loading is blocked, elements with <code>autoplay</code> set to <code>true</code> will not start
 playback. The promises returned by calls to <code>play()</code> will remain unresolved until loading is
-unblocked by a call to this method.
-When media loading is unblocked, elements will begin fetching, resource, loading, and
+unblocked by a call to this method.</p>
+<p>When media loading is unblocked, elements will begin fetching, resource, loading, and
 playing as appropriate.</p>
 <p>Any elements that have begun fetching or loading media resources for the current source
 before media loading was blocked will continue to fetch, load, and start playback as
@@ -685,6 +685,7 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 
 ### SetEnableInput {#fuchsia.web/Frame.SetEnableInput}
 
+<p>Deprecated. Use <a class='link' href='#Frame.ConfigureInputTypes'>Frame.ConfigureInputTypes</a> instead.</p>
 
 #### Request
 <table>
@@ -700,18 +701,19 @@ appropriate. This includes calls to <code>play()</code> even after media loading
 
 ### SetJavaScriptLogLevel {#fuchsia.web/Frame.SetJavaScriptLogLevel}
 
-<p>If set to a value other than <a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuchsia.web.ConsoleLogLevel</a>/<a class='link' href='../fuchsia.web.ConsoleLogLevel/#NONE'>NONE</a>, allows web content to
-log messages to the system logger using the console APIs (<code>debug()</code>, <code>log()</code>, <code>info()</code>,
-<code>warn()</code> and <code>error()</code>).
-The default value is <a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuchsia.web.ConsoleLogLevel</a>/<a class='link' href='../fuchsia.web.ConsoleLogLevel/#NONE'>NONE</a>.</p>
-<p>As the system log may be persisted, it is recommended that
-<a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuchsia.web.ConsoleLogLevel</a>/<a class='link' href='../fuchsia.web.ConsoleLogLevel/#NONE'>NONE</a> be used in Incognito and other private browsing modes.</p>
+<p>If set to a value other than <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a>, allows web content to log messages
+to the system logger using the console APIs (<code>debug()</code>, <code>log()</code>, <code>info()</code>, <code>warn()</code> and
+<code>error()</code>).
+The default value is <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a>.</p>
+<p>As the system log may be persisted, it is recommended that <a class='link' href='#ConsoleLogLevel.NONE'>ConsoleLogLevel.NONE</a> be used
+in Incognito and other private browsing modes.</p>
 <p>When logged to the system logger:</p>
 <ul>
-<li><code>debug()</code>, <code>log()</code> and <code>info()</code> logs are logged with
-<a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#INFO'>INFO</a> severity level.</li>
-<li><code>warn()</code> logs are logged with <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#WARNING'>WARNING</a> severity level.</li>
-<li><code>error()</code> logs are logged with <a class='link' href='../fuchsia.logger.LogLevelFilter/'>fuchsia.logger.LogLevelFilter</a>/<a class='link' href='../fuchsia.logger.LogLevelFilter/#ERROR'>ERROR</a> severity level.</li>
+<li><code>debug()</code>, <code>log()</code> and <code>info()</code> logs are logged with <code>INFO</code> severity level in
+<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter'>LogLevelFilter</a>.</li>
+<li><code>warn()</code> logs are logged with <code>WARN</code> severity level in <a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter'>LogLevelFilter</a>.</li>
+<li><code>error()</code> logs are logged with <code>ERROR</code> severity level in
+<a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogLevelFilter'>LogLevelFilter</a>.</li>
 </ul>
 
 #### Request
@@ -728,10 +730,10 @@ The default value is <a class='link' href='../fuchsia.web.ConsoleLogLevel/'>fuch
 
 ### SetMediaSessionId {#fuchsia.web/Frame.SetMediaSessionId}
 
-<p>Sets <code>session_id</code> to pass to the <a class='link' href='#fuchsia.media.AudioConsumer'>fuchsia.media.AudioConsumer</a> when playing audio. The
+<p>Sets <code>session_id</code> to pass to the <a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#AudioConsumer'>AudioConsumer</a> when playing audio. The
 specified value is not applied retroactively to audio streams that were started before this
 message is processed. If the caller needs to ensure the value is applied to all streams it
-should call this method before <a class='link' href='../fuchsia.web.Frame/'>fuchsia.web.Frame</a>/<a class='link' href='../fuchsia.web.Frame/#GetNavigationController'>GetNavigationController</a>.</p>
+should call this method before <a class='link' href='#Frame.GetNavigationController'>Frame.GetNavigationController</a>.</p>
 
 #### Request
 <table>
@@ -813,15 +815,14 @@ present, then any new popup frame will be blocked.</p>
 
 ### SetUrlRequestRewriteRules {#fuchsia.web/Frame.SetUrlRequestRewriteRules}
 
-<p>Supplies a set of <a class='link' href='#fuchsia.web.UrlRequestRewriteRule'>fuchsia.web.UrlRequestRewriteRule</a> to apply on every subsequent URL
-request.</p>
+<p>Supplies a set of <a class='link' href='#UrlRequestRewriteRule'>UrlRequestRewriteRule</a> to apply on every subsequent URL request.</p>
 <ul>
 <li><code>rules</code> are cumulative and applied in order.</li>
-<li><code>rules</code> will be validated before being applied. If <code>rules</code> are invalid, the
-<a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> will be closed with <code>ERR_INVALID_ARGS</code>.</li>
-<li><a class='link' href='../fuchsia.web.Frame/'>fuchsia.web.Frame</a>/<a class='link' href='../fuchsia.web.Frame/#SetUrlRequestRewriteRules'>SetUrlRequestRewriteRules</a> must not be called again until its
-acknowledgement callback has been processed. If this happens, the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>
-will be closed with <code>ERR_BAD_STATE</code>.</li>
+<li><code>rules</code> will be validated before being applied. If <code>rules</code> are invalid, the <a class='link' href='#Frame'>Frame</a>
+will be closed with <code>ERR_INVALID_ARGS</code>.</li>
+<li><a class='link' href='#Frame.SetUrlRequestRewriteRules'>Frame.SetUrlRequestRewriteRules</a> must not be called again until its acknowledgement
+callback has been processed. If this happens, the <a class='link' href='#Frame'>Frame</a> will be closed with
+<code>ERR_BAD_STATE</code>.</li>
 </ul>
 
 #### Request
@@ -841,13 +842,13 @@ will be closed with <code>ERR_BAD_STATE</code>.</li>
     </table>
 
 ## FrameHost {#FrameHost}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#221)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#224)*
 
-<p>Used by web.Context clients to delegate web.Frame hosting capabilities to selected peers.</p>
+<p>Used by <a class='link' href='#Context'>Context</a> clients to delegate <a class='link' href='#Frame'>Frame</a> hosting capabilities to selected peers.</p>
 
 ### CreateFrameWithParams {#fuchsia.web/FrameHost.CreateFrameWithParams}
 
-<p>Behaves identically to <a class='link' href='../fuchsia.web.Context/'>fuchsia.web.Context</a>/<a class='link' href='../fuchsia.web.Context/#CreateFrameWithParams'>CreateFrameWithParams</a>.</p>
+<p>Behaves identically to <a class='link' href='#Context.CreateFrameWithParams'>Context.CreateFrameWithParams</a>.</p>
 
 #### Request
 <table>
@@ -867,7 +868,7 @@ will be closed with <code>ERR_BAD_STATE</code>.</li>
 
 
 ## MessagePort {#MessagePort}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#325)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#328)*
 
 <p>Represents one end of an HTML5 MessageChannel. Can be used to send and exchange Messages with
 the peered MessagePort in the Frame's script context. The port is destroyed when either end of
@@ -875,10 +876,10 @@ the MessagePort channel is torn down.</p>
 
 ### PostMessage {#fuchsia.web/MessagePort.PostMessage}
 
-<p>Sends a <a class='link' href='#fuchsia.web.WebMessage'>fuchsia.web.WebMessage</a> to the peer. These are processed in order, one at a
+<p>Sends a <a class='link' href='#WebMessage'>WebMessage</a> to the peer. These are processed in order, one at a
 time. It is not necessary for the caller to wait for the completion callback before calling
-<a class='link' href='../fuchsia.web.MessagePort/'>fuchsia.web.MessagePort</a>/<a class='link' href='../fuchsia.web.MessagePort/#PostMessage'>PostMessage</a> again.</p>
-<p>If an error occured, the <a class='link' href='#fuchsia.web.FrameError'>fuchsia.web.FrameError</a> will be set to one of these value:</p>
+<a class='link' href='#MessagePort.PostMessage'>MessagePort.PostMessage</a> again.</p>
+<p>If an error occured, the <a class='link' href='#FrameError'>FrameError</a> will be set to one of these value:</p>
 <ul>
 <li><code>BUFFER_NOT_UTF8</code>: The script in <code>message</code>'s <code>data</code> property is not UTF-8 encoded.</li>
 <li><code>NO_DATA_IN_MESSAGE</code>: The <code>data</code> property is missing in <code>message</code>.</li>
@@ -930,7 +931,7 @@ on the sender's side and bounded by its available resources.</p>
 ## NavigationController {#NavigationController}
 *Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#31)*
 
-<p>Provides methods for controlling and querying the navigation state of a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
+<p>Provides methods for controlling and querying the navigation state of a <a class='link' href='#Frame'>Frame</a>.</p>
 
 ### GetVisibleEntry {#fuchsia.web/NavigationController.GetVisibleEntry}
 
@@ -955,7 +956,7 @@ empty entry if no content is being displayed.</p>
 
 ### GoBack {#fuchsia.web/NavigationController.GoBack}
 
-<p>Tells the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> to navigate to the previous page in its history, if any.</p>
+<p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to the previous page in its history, if any.</p>
 
 #### Request
 <table>
@@ -966,7 +967,7 @@ empty entry if no content is being displayed.</p>
 
 ### GoForward {#fuchsia.web/NavigationController.GoForward}
 
-<p>Tells the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> to navigate to the next page in its history, if any.</p>
+<p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to the next page in its history, if any.</p>
 
 #### Request
 <table>
@@ -977,18 +978,16 @@ empty entry if no content is being displayed.</p>
 
 ### LoadUrl {#fuchsia.web/NavigationController.LoadUrl}
 
-<p>Tells the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> to navigate to a <code>url</code>.</p>
+<p>Tells the <a class='link' href='#Frame'>Frame</a> to navigate to a <code>url</code>.</p>
 <ul>
-<li><code>url</code>:    The address to navigate to.</li>
-<li><code>params</code>: Additional parameters that affect how the resource will be
-loaded (e.g. cookies, HTTP headers, etc.)</li>
+<li><code>url</code>: The address to navigate to.</li>
+<li><code>params</code>: Additional parameters that affect how the resource will be  loaded (e.g.
+cookies, HTTP headers, etc.)</li>
 </ul>
-<p>If an error occured, the <a class='link' href='#fuchsia.web.NavigationControllerError'>fuchsia.web.NavigationControllerError</a> will be set to one of
-these values:</p>
+<p>If an error occured, the <a class='link' href='#NavigationControllerError'>NavigationControllerError</a> will be set to one of these values:</p>
 <ul>
 <li><code>INVALID_URL</code>: The <code>url</code> parameter is invalid.</li>
-<li><code>INVALID_HEADER</code>: At least one of the headers in <a class='link' href='../fuchsia.web.LoadUrlParams/'>fuchsia.web.LoadUrlParams</a>/<a class='link' href='../fuchsia.web.LoadUrlParams/#headers'>headers</a>
-is invalid.</li>
+<li><code>INVALID_HEADER</code>: At least one of the headers in <a class='link' href='#LoadUrlParams.headers'>LoadUrlParams.headers</a> is invalid.</li>
 </ul>
 
 #### Request
@@ -1019,7 +1018,7 @@ is invalid.</li>
 
 ### Reload {#fuchsia.web/NavigationController.Reload}
 
-<p>Tells the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> to reload the current page.</p>
+<p>Tells the <a class='link' href='#Frame'>Frame</a> to reload the current page.</p>
 
 #### Request
 <table>
@@ -1035,7 +1034,7 @@ is invalid.</li>
 
 ### Stop {#fuchsia.web/NavigationController.Stop}
 
-<p>Tells the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> to stop the current navigation if a navigation is ongoing.</p>
+<p>Tells the <a class='link' href='#Frame'>Frame</a> to stop the current navigation if a navigation is ongoing.</p>
 
 #### Request
 <table>
@@ -1048,14 +1047,14 @@ is invalid.</li>
 *Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#11)*
 
 <p>Interface supplied by the embedder for receiving notifications about navigation events in a
-<a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>.</p>
+<a class='link' href='#Frame'>Frame</a>.</p>
 
 ### OnNavigationStateChanged {#fuchsia.web/NavigationEventListener.OnNavigationStateChanged}
 
-<p>Called when user-visible navigation state has changed since <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> creation
-or the last acknowledgement callback, whichever occurred last. <code>change</code> will contain all
-the differences in navigation state since the last acknowledgement. Any unchanged
-properties will be left unset in <code>change</code>.</p>
+<p>Called when user-visible navigation state has changed since <a class='link' href='#Frame'>Frame</a> creation or the last
+acknowledgement callback, whichever occurred last. <code>change</code> will contain all the
+differences in navigation state since the last acknowledgement. Any unchanged properties
+will be left unset in <code>change</code>.</p>
 <p>Implementer must call the acknowledgement callback to receive new navigation events.</p>
 
 #### Request
@@ -1075,14 +1074,14 @@ properties will be left unset in <code>change</code>.</p>
     </table>
 
 ## PopupFrameCreationListener {#PopupFrameCreationListener}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#351)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#354)*
 
 
 ### OnPopupFrameCreated {#fuchsia.web/PopupFrameCreationListener.OnPopupFrameCreated}
 
-<p>Called when a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> has created a new popup <code>frame</code>. Information about the
-popup frame, and how it was created, is provided via <code>info</code>. Additional popup frames are
-delivered after the the acknowledgement callback is invoked.</p>
+<p>Called when a <a class='link' href='#Frame'>Frame</a> has created a new popup <code>frame</code>. Information about the popup frame,
+and how it was created, is provided via <code>info</code>. Additional popup frames are delivered after
+the acknowledgement callback is invoked.</p>
 
 #### Request
 <table>
@@ -1110,7 +1109,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 ## **STRUCTS**
 
 ### Context_GetRemoteDebuggingPort_Response {#Context_GetRemoteDebuggingPort_Response}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#203)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#206)*
 
 
 
@@ -1126,7 +1125,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_AddBeforeLoadJavaScript_Response {#Frame_AddBeforeLoadJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#197)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#199)*
 
 
 
@@ -1135,7 +1134,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_ExecuteJavaScriptNoResult_Response {#Frame_ExecuteJavaScriptNoResult_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#174)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#176)*
 
 
 
@@ -1144,7 +1143,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_ExecuteJavaScript_Response {#Frame_ExecuteJavaScript_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#167)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#169)*
 
 
 
@@ -1160,7 +1159,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 </table>
 
 ### Frame_PostMessage_Response {#Frame_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#217)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#219)*
 
 
 
@@ -1169,7 +1168,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 </table>
 
 ### MessagePort_PostMessage_Response {#MessagePort_PostMessage_Response}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#333)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#336)*
 
 
 
@@ -1178,7 +1177,7 @@ delivered after the the acknowledgement callback is invoked.</p>
 </table>
 
 ### NavigationController_LoadUrl_Response {#NavigationController_LoadUrl_Response}
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#44)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#42)*
 
 
 
@@ -1195,8 +1194,8 @@ Type: <code>int32</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#59)*
 
-<p>Controls whether ConfigureInputTypes() should allow or deny processing of
-the specified <a class='link' href='#fuchsia.web.InputTypes'>fuchsia.web.InputTypes</a>.</p>
+<p>Controls whether <a class='link' href='#Frame.ConfigureInputTypes()'>Frame.ConfigureInputTypes()</a> should allow or deny processing of the
+specified <a class='link' href='#InputTypes'>InputTypes</a>.</p>
 
 
 <table>
@@ -1265,7 +1264,7 @@ Type: <code>int32</code>
 
 *Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#65)*
 
-<p>Represents the return status of a <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> method.</p>
+<p>Represents the return status of a <a class='link' href='#Frame'>Frame</a> method.</p>
 
 
 <table>
@@ -1287,16 +1286,16 @@ Type: <code>int32</code>
         </tr><tr>
             <td><code>NO_DATA_IN_MESSAGE</code></td>
             <td><code>4</code></td>
-            <td><p>The required <code>data</code> property is missing from a <a class='link' href='#fuchsia.web.WebMessage'>fuchsia.web.WebMessage</a>.</p>
+            <td><p>The required <code>data</code> property is missing from a <a class='link' href='#WebMessage'>WebMessage</a>.</p>
 </td>
         </tr></table>
 
 ### LoadUrlReason {#LoadUrlReason}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#115)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#111)*
 
-<p>Characterizes the origin of a <a class='link' href='../fuchsia.web.NavigationController/'>fuchsia.web.NavigationController</a>/<a class='link' href='../fuchsia.web.NavigationController/#LoadUrl'>LoadUrl</a> request.</p>
+<p>Characterizes the origin of a <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> request.</p>
 
 
 <table>
@@ -1317,7 +1316,7 @@ Type: <code>int32</code>
 
 *Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#22)*
 
-<p>Represents the return status of a <a class='link' href='#fuchsia.web.NavigationController'>fuchsia.web.NavigationController</a> method.</p>
+<p>Represents the return status of a <a class='link' href='#NavigationController'>NavigationController</a> method.</p>
 
 
 <table>
@@ -1336,9 +1335,9 @@ Type: <code>int32</code>
 ### PageType {#PageType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#124)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#120)*
 
-<p>Characterizes the page type in a <a class='link' href='#fuchsia.web.NavigationState'>fuchsia.web.NavigationState</a>.</p>
+<p>Characterizes the page type in a <a class='link' href='#NavigationState'>NavigationState</a>.</p>
 
 
 <table>
@@ -1357,7 +1356,7 @@ Type: <code>uint32</code>
 ### PermissionState {#PermissionState}
 Type: <code>uint8</code>
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#101)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#100)*
 
 <p>A state for a web permission.</p>
 
@@ -1409,7 +1408,7 @@ Type: <code>uint16</code>
 ### ReloadType {#ReloadType}
 Type: <code>uint32</code>
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#106)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#102)*
 
 <p>Characterizes the type of reload.</p>
 
@@ -1456,7 +1455,7 @@ Type: <code>int32</code>
 
 *Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#46)*
 
-<p>Defines a provider which hosts resources from a <a class='link' href='#fuchsia.io.Directory'>fuchsia.io.Directory</a>. Content can <code>GET</code>
+<p>Defines a provider which hosts resources from a <a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a>. Content can <code>GET</code>
 resource files via the provider, but not enumerate directories. Resources can be accessed by
 their URLs: <code>fuchsia-dir://&lt;provider-name&gt;/&lt;path/to/resource&gt;</code></p>
 <p>By default the MIME types of files are determined automatically by &quot;sniffing&quot; the contents of
@@ -1564,7 +1563,7 @@ e.g. &quot;/&quot; allows access from all paths.</p>
 ### CreateContextParams {#CreateContextParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#96)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#98)*
 
 
 
@@ -1579,20 +1578,20 @@ e.g. &quot;/&quot; allows access from all paths.</p>
             <td><p>Service directory to be used by the context. The following services must be present in the
 directory:</p>
 <ul>
-<li><a class='link' href='#fuchsia.device.NameProvider'>fuchsia.device.NameProvider</a></li>
-<li><a class='link' href='#fuchsia.fonts.Provider'>fuchsia.fonts.Provider</a></li>
-<li><a class='link' href='#fuchsia.intl.PropertyProvider'>fuchsia.intl.PropertyProvider</a></li>
-<li><a class='link' href='#fuchsia.logger.LogSink'>fuchsia.logger.LogSink</a></li>
-<li><a class='link' href='#fuchsia.memorypressure.Provider'>fuchsia.memorypressure.Provider</a></li>
-<li><a class='link' href='#fuchsia.process.Launcher'>fuchsia.process.Launcher</a></li>
+<li><a class='link' href='../fuchsia.device/'>fuchsia.device</a>/<a class='link' href='../fuchsia.device/#NameProvider'>NameProvider</a></li>
+<li><a class='link' href='../fuchsia.fonts/'>fuchsia.fonts</a>/<a class='link' href='../fuchsia.fonts/#Provider'>Provider</a></li>
+<li><a class='link' href='../fuchsia.intl/'>fuchsia.intl</a>/<a class='link' href='../fuchsia.intl/#PropertyProvider'>PropertyProvider</a></li>
+<li><a class='link' href='../fuchsia.logger/'>fuchsia.logger</a>/<a class='link' href='../fuchsia.logger/#LogSink'>LogSink</a></li>
+<li><a class='link' href='../fuchsia.memorypressure/'>fuchsia.memorypressure</a>/<a class='link' href='../fuchsia.memorypressure/#Provider'>Provider</a></li>
+<li><a class='link' href='../fuchsia.process/'>fuchsia.process</a>/<a class='link' href='../fuchsia.process/#Launcher'>Launcher</a></li>
 </ul>
 <p>The following services must be present in order to present web content in a Scenic view
-using <a class='link' href='../fuchsia.web.Frame/'>fuchsia.web.Frame</a>/<a class='link' href='../fuchsia.web.Frame/#CreateView'>CreateView</a>:</p>
+using <a class='link' href='#Frame.CreateView'>Frame.CreateView</a>:</p>
 <ul>
-<li><a class='link' href='#fuchsia.accessibility.semantics.SemanticsManager'>fuchsia.accessibility.semantics.SemanticsManager</a></li>
-<li><a class='link' href='#fuchsia.ui.input.ImeService'>fuchsia.ui.input.ImeService</a></li>
-<li><a class='link' href='#fuchsia.ui.input.ImeVisibilityService'>fuchsia.ui.input.ImeVisibilityService</a></li>
-<li><a class='link' href='#fuchsia.ui.scenic.Scenic'>fuchsia.ui.scenic.Scenic</a></li>
+<li><a class='link' href='../fuchsia.accessibility.semantics/'>fuchsia.accessibility.semantics</a>/<a class='link' href='../fuchsia.accessibility.semantics/#SemanticsManager'>SemanticsManager</a></li>
+<li><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#ImeService'>ImeService</a></li>
+<li><a class='link' href='../fuchsia.ui.input/'>fuchsia.ui.input</a>/<a class='link' href='../fuchsia.ui.input/#ImeVisibilityService'>ImeVisibilityService</a></li>
+<li><a class='link' href='../fuchsia.ui.scenic/'>fuchsia.ui.scenic</a>/<a class='link' href='../fuchsia.ui.scenic/#Scenic'>Scenic</a></li>
 </ul>
 </td>
         </tr><tr>
@@ -1601,10 +1600,10 @@ using <a class='link' href='../fuchsia.web.Frame/'>fuchsia.web.Frame</a>/<a clas
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
-            <td><p>Handle to the directory that will contain the <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a>'s persistent data. If
-it is left unset, then the created <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a> will be stateless, with all of
-its data discarded upon <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a> destruction.</p>
-<p>If set, <code>data_directory</code> must not be shared with any other <a class='link' href='#fuchsia.web.Context'>fuchsia.web.Context</a>.</p>
+            <td><p>Handle to the directory that will contain the <a class='link' href='#Context'>Context</a>'s persistent data. If it is left
+unset, then the created <a class='link' href='#Context'>Context</a> will be stateless, with all of its data discarded upon
+<a class='link' href='#Context'>Context</a> destruction.</p>
+<p>If set, <code>data_directory</code> must not be shared with any other <a class='link' href='#Context'>Context</a>.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -1623,8 +1622,8 @@ Requires that <code>user_agent_version</code> is also specified.</p>
             <td>
                 <code>string[128]</code>
             </td>
-            <td><p>Optional version for the embedding product to append to the User-Agent string.
-Requires that <code>user_agent_product</code> is also specified.</p>
+            <td><p>Optional version for the embedding product to append to the User-Agent string.</p>
+<p>Requires that <code>user_agent_product</code> is also specified.</p>
 </td>
         </tr><tr>
             <td>5</td>
@@ -1634,7 +1633,7 @@ Requires that <code>user_agent_product</code> is also specified.</p>
             </td>
             <td><p>Enables Frames to be created with remote debugging enabled using the DevTools protocol. If
 <code>port</code> is 0, then an ephemeral port will be used, which can be queried via the
-<a class='link' href='../fuchsia.web.Context/'>fuchsia.web.Context</a>/<a class='link' href='../fuchsia.web.Context/#GetRemoteDebuggingPort'>GetRemoteDebuggingPort</a> API.</p>
+<a class='link' href='#Context.GetRemoteDebuggingPort'>Context.GetRemoteDebuggingPort</a> API.</p>
 </td>
         </tr><tr>
             <td>6</td>
@@ -1661,9 +1660,11 @@ additional services in <code>service_directory</code>.</p>
             </td>
             <td><p>Enables PlayReady CDM for the Context using the specified string as a key system
 string. The string should be a reverse domain name, as required by
-<a href="https://www.w3.org/TR/encrypted-media/#key-system">EME API</a>.
-Requires <a class='link' href='#fuchsia.media.drm.PlayReady'>fuchsia.media.drm.PlayReady</a> service.
-Requires that a <a class='link' href='../fuchsia.web.CreateContextParams/'>fuchsia.web.CreateContextParams</a>/<a class='link' href='../fuchsia.web.CreateContextParams/#cdm_data_directory'>cdm_data_directory</a> be specified.</p>
+<a href="https://www.w3.org/TR/encrypted-media/#key-system">EME API</a>.</p>
+<ul>
+<li>Requires <a class='link' href='../fuchsia.media.drm/'>fuchsia.media.drm</a>/<a class='link' href='../fuchsia.media.drm/#PlayReady'>PlayReady</a> service.</li>
+<li>Requires that a <code>cdm_data_directory</code> be specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>.</li>
+</ul>
 </td>
         </tr><tr>
             <td>9</td>
@@ -1672,9 +1673,9 @@ Requires that a <a class='link' href='../fuchsia.web.CreateContextParams/'>fuchs
                 <code>vector&lt;string&gt;[100]</code>
             </td>
             <td><p>Treat given insecure origins as secure origins. For the definition of secure contexts, see
-https://w3c.github.io/webappsec-secure-contexts/ and
-https://www.w3.org/TR/powerful-features/#is-origin-trustworthy.
-Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>.</p>
+<a href="https://w3c.github.io/webappsec-secure-contexts/">Secure Contexts</a> and
+<a href="https://www.w3.org/TR/powerful-features/#is-origin-trustworthy">origin trustworthiness</a>.</p>
+<p>Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>.</p>
 </td>
         </tr><tr>
             <td>10</td>
@@ -1691,14 +1692,14 @@ Example value: <code>{&quot;http://a.com&quot;, &quot;http://b.com&quot;}</code>
             <td>
                 <code><a class='link' href='../fuchsia.io/'>fuchsia.io</a>/<a class='link' href='../fuchsia.io/#Directory'>Directory</a></code>
             </td>
-            <td><p>Specifies the storage to use to persistent content licensing related
-data (e.g. provisioning data, persistent session data). By default these
-data will be placed under the |data_directory|, if specified.</p>
-<p>If neither |data_directory| nor |cdm_data_directory| are specified, then
-content licensing features requiring persistent storage (e.g. persistent
-licensing sessions) will not be available to the Context.</p>
-<p>Note that not all content licensing systems support persistent sessions,
-regardless of whether persistent storage is provided.</p>
+            <td><p>Specifies the storage to use to persistent content licensing related data (e.g.
+provisioning data, persistent session data). By default these data will be placed under the
+<code>data_directory</code>, if specified.</p>
+<p>If neither <code>data_directory</code> nor <code>cdm_data_directory</code> are specified, then content licensing
+features requiring persistent storage (e.g. persistent licensing sessions) will not be
+available to the <a class='link' href='#Context'>Context</a>.</p>
+<p>Note that not all content licensing systems support persistent sessions, regardless of
+whether persistent storage is provided.</p>
 </td>
         </tr><tr>
             <td>12</td>
@@ -1706,16 +1707,16 @@ regardless of whether persistent storage is provided.</p>
             <td>
                 <code>uint64</code>
             </td>
-            <td><p>Specifies a target maximum size for |cdm_data_directory| contents, in
-bytes. If the amount of persisted CDM data exceeds this threshold, then
-the Context will attempt to purge some data to meet the specified quota.</p>
+            <td><p>Specifies a target maximum size for <code>cdm_data_directory</code> contents, in bytes. If the amount
+of persisted CDM data exceeds this threshold, then the <a class='link' href='#Context'>Context</a> will attempt to purge
+some data to meet the specified quota.</p>
 </td>
         </tr></table>
 
 ### CreateFrameParams {#CreateFrameParams}
 
 
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#206)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#209)*
 
 
 
@@ -1727,9 +1728,9 @@ the Context will attempt to purge some data to meet the specified quota.</p>
             <td>
                 <code>bool</code>
             </td>
-            <td><p>Set to true to enable remote debugging. The <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a> will be closed with
+            <td><p>Set to true to enable remote debugging. The <a class='link' href='#Frame'>Frame</a> will be closed with
 <code>ERR_INVALID_ARGS</code> if <code>remote_debugging_port</code> was not set in
-<a class='link' href='#fuchsia.web.CreateContextParams'>fuchsia.web.CreateContextParams</a>.</p>
+<a class='link' href='#CreateContextParams'>CreateContextParams</a>.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1747,10 +1748,9 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
 ### LoadUrlParams {#LoadUrlParams}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#65)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#62)*
 
-<p>Additional parameters for modifying the behavior of
-<a class='link' href='../fuchsia.web.NavigationController/'>fuchsia.web.NavigationController</a>/<a class='link' href='../fuchsia.web.NavigationController/#LoadUrl'>LoadUrl</a>.</p>
+<p>Additional parameters for modifying the behavior of <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a>.</p>
 
 
 <table>
@@ -1761,8 +1761,7 @@ Popup Frames created by the Frame will have a name derived from the parent Frame
             <td>
                 <code><a class='link' href='#LoadUrlReason'>LoadUrlReason</a></code>
             </td>
-            <td><p>Provides a hint to the browser UI about how <a class='link' href='../fuchsia.web.NavigationController/'>fuchsia.web.NavigationController</a>/<a class='link' href='../fuchsia.web.NavigationController/#LoadUrl'>LoadUrl</a>
-was triggered.</p>
+            <td><p>Provides a hint to the browser UI about how <a class='link' href='#NavigationController.LoadUrl'>NavigationController.LoadUrl</a> was triggered.</p>
 </td>
         </tr><tr>
             <td>2</td>
@@ -1796,9 +1795,9 @@ size of headers.</p>
 ### NavigationState {#NavigationState}
 
 
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#84)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#80)*
 
-<p>Contains information about the <a class='link' href='#fuchsia.web.Frame'>fuchsia.web.Frame</a>'s navigation state.</p>
+<p>Contains information about the <a class='link' href='#Frame'>Frame</a>'s navigation state.</p>
 
 
 <table>
@@ -1857,10 +1856,9 @@ TITLE tags not exceed 64 characters in length, there is no actual limit.</p>
 ### PermissionDescriptor {#PermissionDescriptor}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#96)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#95)*
 
-<p>Describes a web permission. In the future, it may be extended with
-type-specific fields.</p>
+<p>Describes a web permission. In the future, it may be extended with type-specific fields.</p>
 
 
 <table>
@@ -1877,7 +1875,7 @@ type-specific fields.</p>
 ### PopupFrameCreationInfo {#PopupFrameCreationInfo}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#342)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#345)*
 
 <p>Specifies additional information about a newly created popup frame.</p>
 
@@ -1912,7 +1910,7 @@ link was clicked).</p>
 it will be overwritten.</p>
 <ul>
 <li><code>headers</code> must be set.</li>
-<li>Each <a class='link' href='#fuchsia.net.http.Header'>fuchsia.net.http.Header</a> in <code>headers</code> must have a valid HTTP header name and value,
+<li>Each <a class='link' href='../fuchsia.net.http/'>fuchsia.net.http</a>/<a class='link' href='../fuchsia.net.http/#Header'>Header</a> in <code>headers</code> must have a valid HTTP header name and value,
 per <a href="https://tools.ietf.org/html/rfc7230#section-3.2">RFC 7230 section  3.2</a>.</li>
 </ul>
 
@@ -2096,7 +2094,7 @@ Requests are allowed by default.</p>
 ### WebMessage {#WebMessage}
 
 
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#301)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#306)*
 
 
 
@@ -2116,8 +2114,7 @@ Requests are allowed by default.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#IncomingTransferable'>IncomingTransferable</a>&gt;</code>
             </td>
-            <td><p>Optional list of objects transferred into the <a class='link' href='#fuchsia.web.MessagePort'>fuchsia.web.MessagePort</a> from the FIDL
-client.</p>
+            <td><p>Optional list of objects transferred into the <a class='link' href='#MessagePort'>MessagePort</a> from the FIDL client.</p>
 </td>
         </tr><tr>
             <td>3</td>
@@ -2125,8 +2122,7 @@ client.</p>
             <td>
                 <code>vector&lt;<a class='link' href='#OutgoingTransferable'>OutgoingTransferable</a>&gt;</code>
             </td>
-            <td><p>Optional list of objects transferred out of the <a class='link' href='#fuchsia.web.MessagePort'>fuchsia.web.MessagePort</a> to the FIDL
-client.</p>
+            <td><p>Optional list of objects transferred out of the <a class='link' href='#MessagePort'>MessagePort</a> to the FIDL client.</p>
 </td>
         </tr></table>
 
@@ -2135,7 +2131,7 @@ client.</p>
 ## **UNIONS**
 
 ### Context_GetRemoteDebuggingPort_Result {#Context_GetRemoteDebuggingPort_Result}
-*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#203)*
+*Defined in [fuchsia.web/context.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/context.fidl#206)*
 
 
 <table>
@@ -2154,7 +2150,7 @@ client.</p>
         </tr></table>
 
 ### Frame_AddBeforeLoadJavaScript_Result {#Frame_AddBeforeLoadJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#197)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#199)*
 
 
 <table>
@@ -2173,7 +2169,7 @@ client.</p>
         </tr></table>
 
 ### Frame_ExecuteJavaScriptNoResult_Result {#Frame_ExecuteJavaScriptNoResult_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#174)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#176)*
 
 
 <table>
@@ -2192,7 +2188,7 @@ client.</p>
         </tr></table>
 
 ### Frame_ExecuteJavaScript_Result {#Frame_ExecuteJavaScript_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#167)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#169)*
 
 
 <table>
@@ -2211,7 +2207,7 @@ client.</p>
         </tr></table>
 
 ### Frame_PostMessage_Result {#Frame_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#217)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#219)*
 
 
 <table>
@@ -2230,7 +2226,7 @@ client.</p>
         </tr></table>
 
 ### IncomingTransferable {#IncomingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#318)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#321)*
 
 
 <table>
@@ -2243,7 +2239,7 @@ client.</p>
         </tr></table>
 
 ### MessagePort_PostMessage_Result {#MessagePort_PostMessage_Result}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#333)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#336)*
 
 
 <table>
@@ -2262,7 +2258,7 @@ client.</p>
         </tr></table>
 
 ### NavigationController_LoadUrl_Result {#NavigationController_LoadUrl_Result}
-*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#44)*
+*Defined in [fuchsia.web/navigation.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/navigation.fidl#42)*
 
 
 <table>
@@ -2281,7 +2277,7 @@ client.</p>
         </tr></table>
 
 ### OutgoingTransferable {#OutgoingTransferable}
-*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#314)*
+*Defined in [fuchsia.web/frame.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.web/frame.fidl#317)*
 
 
 <table>
@@ -2346,7 +2342,7 @@ Type: <code>uint64</code>
 
 <p>Feature flags that allow augmenting Context behavior. Some features require additional services
 in the service directory provided during context initialization. See
-<a class='link' href='../fuchsia.web.CreateContextParams/'>fuchsia.web.CreateContextParams</a>/<a class='link' href='../fuchsia.web.CreateContextParams/#service_directory'>service_directory</a>.</p>
+<a class='link' href='#CreateContextParams.service_directory'>CreateContextParams.service_directory</a>.</p>
 
 
 <table>
@@ -2355,56 +2351,62 @@ in the service directory provided during context initialization. See
             <td>1</td>
             <td><p>Enables network access. Requires the following services:</p>
 <ul>
-<li><a class='link' href='#fuchsia.net.NameLookup'>fuchsia.net.NameLookup</a></li>
-<li><a class='link' href='#fuchsia.netstack.Netstack'>fuchsia.netstack.Netstack</a></li>
-<li><a class='link' href='#fuchsia.posix.socket.Provider'>fuchsia.posix.socket.Provider</a></li>
+<li><a class='link' href='../fuchsia.net/'>fuchsia.net</a>/<a class='link' href='../fuchsia.net/#NameLookup'>NameLookup</a></li>
+<li><a class='link' href='../fuchsia.netstack/'>fuchsia.netstack</a>/<a class='link' href='../fuchsia.netstack/#Netstack'>Netstack</a></li>
+<li><a class='link' href='../fuchsia.posix.socket/'>fuchsia.posix.socket</a>/<a class='link' href='../fuchsia.posix.socket/#Provider'>Provider</a></li>
 </ul>
 </td>
         </tr><tr>
             <td>AUDIO</td>
             <td>2</td>
-            <td><p>Enables audio input and output. Requires <a class='link' href='#fuchsia.media.Audio'>fuchsia.media.Audio</a> and
-<a class='link' href='#fuchsia.media.SessionAudioConsumerFactory'>fuchsia.media.SessionAudioConsumerFactory</a> service.</p>
+            <td><p>Enables audio input and output. Requires the following services:</p>
+<ul>
+<li><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#Audio'>Audio</a></li>
+<li><a class='link' href='../fuchsia.media/'>fuchsia.media</a>/<a class='link' href='../fuchsia.media/#SessionAudioConsumerFactory'>SessionAudioConsumerFactory</a></li>
+</ul>
 </td>
         </tr><tr>
             <td>VULKAN</td>
             <td>4</td>
             <td><p>Enables GPU-accelerated rendering of the web content. Requires the following services:</p>
 <ul>
-<li><a class='link' href='#fuchsia.sysmem.Allocator'>fuchsia.sysmem.Allocator</a></li>
-<li><a class='link' href='#fuchsia.vulkan.loader.Loader'>fuchsia.vulkan.loader.Loader</a></li>
+<li><a class='link' href='../fuchsia.sysmem/'>fuchsia.sysmem</a>/<a class='link' href='../fuchsia.sysmem/#Allocator'>Allocator</a></li>
+<li><a class='link' href='../fuchsia.vulkan.loader/'>fuchsia.vulkan.loader</a>/<a class='link' href='../fuchsia.vulkan.loader/#Loader'>Loader</a></li>
 </ul>
 </td>
         </tr><tr>
             <td>HARDWARE_VIDEO_DECODER</td>
             <td>8</td>
-            <td><p>Enables hardware video decoding. <code>VULKAN</code> must be enabled as well. Requires
-<a class='link' href='#fuchsia.mediacodec.CodecFactory'>fuchsia.mediacodec.CodecFactory</a> service.</p>
+            <td><p>Enables hardware video decoding. <code>VULKAN</code> must be enabled as well. Requires the following
+service:</p>
+<ul>
+<li><a class='link' href='../fuchsia.mediacodec/'>fuchsia.mediacodec</a>/<a class='link' href='../fuchsia.mediacodec/#CodecFactory'>CodecFactory</a></li>
+</ul>
 </td>
         </tr><tr>
             <td>HARDWARE_VIDEO_DECODER_ONLY</td>
             <td>16</td>
             <td><p>Disables all software video decoders. Videos will be rendered only if they can be decoded
-in hardware using <a class='link' href='#fuchsia.mediacodec.CodecFactory'>fuchsia.mediacodec.CodecFactory</a>.
-Requires the <a class='link' href='#HARDWARE_VIDEO_DECODER'>HARDWARE_VIDEO_DECODER</a> flag.</p>
+in hardware using <a class='link' href='../fuchsia.mediacodec/'>fuchsia.mediacodec</a>/<a class='link' href='../fuchsia.mediacodec/#CodecFactory'>CodecFactory</a>. Requires the
+<code>HARDWARE_VIDEO_DECODER</code> flag.</p>
 </td>
         </tr><tr>
             <td>WIDEVINE_CDM</td>
             <td>32</td>
             <td><p>Enables Widevine CDM modules for EME API. <code>VULKAN</code> feature must be enabled as well.
-Requires <a class='link' href='#fuchsia.media.drm.Widevine'>fuchsia.media.drm.Widevine</a> service.
-Requires that a <a class='link' href='../fuchsia.web.CreateContextParams/'>fuchsia.web.CreateContextParams</a>/<a class='link' href='../fuchsia.web.CreateContextParams/#cdm_data_directory'>cdm_data_directory</a> be specified.</p>
+Requires <a class='link' href='../fuchsia.media.drm/'>fuchsia.media.drm</a>/<a class='link' href='../fuchsia.media.drm/#Widevine'>Widevine</a> service. Requires that a <code>cdm_data_directory</code> be
+specified in <a class='link' href='#CreateContextParams'>CreateContextParams</a>.</p>
 </td>
         </tr><tr>
             <td>HEADLESS</td>
             <td>64</td>
             <td><p>Allows embedders to render web content without graphical output or Scenic.
-Not compatible with the <a class='link' href='#VULKAN'>VULKAN</a> flag.</p>
+Not compatible with the <code>VULKAN</code> flag.</p>
 </td>
         </tr><tr>
             <td>LEGACYMETRICS</td>
             <td>128</td>
-            <td><p>Report telemetry data to the <a class='link' href='#fuchsia.legacymetrics.MetricsRecorder'>fuchsia.legacymetrics.MetricsRecorder</a>.</p>
+            <td><p>Report telemetry data to the <a class='link' href='../fuchsia.legacymetrics/'>fuchsia.legacymetrics</a>/<a class='link' href='../fuchsia.legacymetrics/#MetricsRecorder'>MetricsRecorder</a>.</p>
 </td>
         </tr></table>
 
