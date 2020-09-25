@@ -735,6 +735,10 @@
     <td></td>
 </tr>
 <tr>
+    <td><a href="fuchsia.settings.policy/index">fuchsia.settings.policy</a></td>
+    <td></td>
+</tr>
+<tr>
     <td><a href="fuchsia.space/index">fuchsia.space</a></td>
     <td></td>
 </tr>
