@@ -36,7 +36,7 @@
 *Defined in [fuchsia.fonts/font_provider.fidl](https://fuchsia.googlesource.com/fuchsia/+/master/sdk/fidl/fuchsia.fonts/font_provider.fidl#109)*
 
 <p>Provider of digital font files and metadata.</p>
-<p>TODO(I18N-12): Remove deprecated methods and move to provider.fidl.</p>
+<p>TODO(fxbug.dev/8903): Remove deprecated methods and move to provider.fidl.</p>
 
 ### GetFamilyInfo {#fuchsia.fonts/Provider.GetFamilyInfo}
 
