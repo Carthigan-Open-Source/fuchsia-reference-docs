@@ -274,7 +274,8 @@ object. If the status is <code>ZX_OK</code>, <code>info</code> contains descript
 
 <p>Opens a new object relative to this directory object.</p>
 <p><code>path</code> may contain multiple segments, separated by &quot;/&quot; characters,
-and should never be empty; i.e., &quot;&quot; is an invalid path.</p>
+and should never be empty; i.e., &quot;&quot; is an invalid path. Paths should not contain
+a leading &quot;/&quot;.</p>
 <p><code>flags</code> may be any of the <code>OPEN_FLAG_*</code> and <code>OPEN_RIGHT_*</code> values, bitwise ORed together.
 The <code>OPEN_FLAG_DESCRIBE</code> flag may cause an <code>OnOpen</code> event to be transmitted
 on the <code>object</code> handle, indicating the type of object opened.</p>
