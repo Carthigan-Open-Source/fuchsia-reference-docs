@@ -179,7 +179,7 @@ disconnected or deleted and still exists.</p>
 
 ### OnNewBondingData {#fuchsia.bluetooth.host/Host.OnNewBondingData}
 
-<p>Notifies when bonding data for a device has been updated.</p>
+<p>Notifies when bonding data for a peer has been updated.</p>
 
 
 
@@ -189,7 +189,7 @@ disconnected or deleted and still exists.</p>
     <tr>
             <td><code>data</code></td>
             <td>
-                <code><a class='link' href='../fuchsia.bluetooth.control/'>fuchsia.bluetooth.control</a>/<a class='link' href='../fuchsia.bluetooth.control/#BondingData'>BondingData</a></code>
+                <code><a class='link' href='../fuchsia.bluetooth.sys/'>fuchsia.bluetooth.sys</a>/<a class='link' href='../fuchsia.bluetooth.sys/#BondingData'>BondingData</a></code>
             </td>
         </tr></table>
 
